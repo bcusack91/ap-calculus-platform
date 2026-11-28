@@ -5,6 +5,7 @@ import { useEffect } from 'react'
 import { usePathname } from 'next/navigation'
 import { useConsent } from '@/components/ConsentProvider'
 import { CHILD_COOKIE, CHILD_ROUTE_PREFIXES, isChildClient } from '@/lib/child-safety'
+import { useFirstInteraction } from '@/lib/use-first-interaction'
 
 /**
  * Regions where analytics needs opt-in consent (EU/EEA, UK, Switzerland), as ISO 3166 codes for
@@ -53,6 +54,10 @@ export function consentDefaultsScript(): string {
 export default function GoogleAnalytics({ measurementId }: { measurementId: string }) {
   const { analytics, advertising, decided } = useConsent()
   const pathname = usePathname()
+  // gtag.js loads only after the first real interaction (pointer, scroll, key, touch). Scrapers that
+  // run JavaScript but never interact (2026-11-26: a farm of disguised "Chrome" crawlers from
+  // Singapore) are then never counted. Events sent before it loads wait in dataLayer.
+  const engaged = useFirstInteraction()
 
   // Live changes after load: a banner choice, or moving onto a child-directed page. A visitor who
   // has not chosen keeps the region default from consentDefaultsScript().
@@ -82,18 +87,22 @@ export default function GoogleAnalytics({ measurementId }: { measurementId: stri
       <Script id="google-consent-default" strategy="afterInteractive">
         {consentDefaultsScript()}
       </Script>
-      <Script
-        src={`https://www.googletagmanager.com/gtag/js?id=${measurementId}`}
-        strategy="afterInteractive"
-      />
-      <Script id="google-analytics" strategy="afterInteractive">
-        {`
-          window.dataLayer = window.dataLayer || [];
-          function gtag(){dataLayer.push(arguments);}
-          gtag('js', new Date());
-          gtag('config', '${measurementId}');
-        `}
-      </Script>
+      {engaged && (
+        <>
+          <Script
+            src={`https://www.googletagmanager.com/gtag/js?id=${measurementId}`}
+            strategy="afterInteractive"
+          />
+          <Script id="google-analytics" strategy="afterInteractive">
+            {`
+              window.dataLayer = window.dataLayer || [];
+              function gtag(){dataLayer.push(arguments);}
+              gtag('js', new Date());
+              gtag('config', '${measurementId}');
+            `}
+          </Script>
+        </>
+      )}
     </>
   )
 }
