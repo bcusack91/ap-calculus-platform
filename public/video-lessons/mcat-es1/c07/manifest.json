@@ -1,0 +1,57 @@
+{
+ "key": "mcat-es1",
+ "video": 7,
+ "stem": "mcat_es1_c07_forces",
+ "topic": "electrostatics-part1-charge-coulomb",
+ "clips": [
+  {
+   "section": "02-superposition",
+   "file": "02-superposition.mp4",
+   "seconds": 58.8,
+   "source": "p1 c07 Superposition of Forces v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "03-method",
+   "file": "03-method.mp4",
+   "seconds": 76.2,
+   "source": "p1 c07 Superposition of Forces v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "04-one-dimension",
+   "file": "04-one-dimension.mp4",
+   "seconds": 73.7,
+   "source": "p1 c07 Superposition of Forces v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "05-two-dimensions",
+   "file": "05-two-dimensions.mp4",
+   "seconds": 92.0,
+   "source": "p1 c07 Superposition of Forces v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "06-symmetry",
+   "file": "06-symmetry.mp4",
+   "seconds": 45.7,
+   "source": "p1 c07 Superposition of Forces v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "07-zero-force",
+   "file": "07-zero-force.mp4",
+   "seconds": 109.4,
+   "source": "p1 c07 Superposition of Forces v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "08-recap",
+   "file": "08-recap.mp4",
+   "seconds": 41.2,
+   "source": "p1 c07 Superposition of Forces v1.mov",
+   "voiced": true
+  }
+ ]
+}

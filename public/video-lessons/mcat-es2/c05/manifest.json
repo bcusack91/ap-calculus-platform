@@ -1,0 +1,57 @@
+{
+ "key": "mcat-es2",
+ "video": 5,
+ "stem": "mcat_es2_c05_lines",
+ "topic": "electrostatics-part2-electric-fields",
+ "clips": [
+  {
+   "section": "02-field-lines",
+   "file": "02-field-lines.mp4",
+   "seconds": 74.3,
+   "source": "p2 c05 Field Lines, Dipoles and Conductors v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "03-density",
+   "file": "03-density.mp4",
+   "seconds": 52.7,
+   "source": "p2 c05 Field Lines, Dipoles and Conductors v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "04-two-charges",
+   "file": "04-two-charges.mp4",
+   "seconds": 51.7,
+   "source": "p2 c05 Field Lines, Dipoles and Conductors v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "05-dipole-field",
+   "file": "05-dipole-field.mp4",
+   "seconds": 54.0,
+   "source": "p2 c05 Field Lines, Dipoles and Conductors v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "06-conductors",
+   "file": "06-conductors.mp4",
+   "seconds": 93.2,
+   "source": "p2 c05 Field Lines, Dipoles and Conductors v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "07-dipole-torque",
+   "file": "07-dipole-torque.mp4",
+   "seconds": 78.4,
+   "source": "p2 c05 Field Lines, Dipoles and Conductors v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "08-recap",
+   "file": "08-recap.mp4",
+   "seconds": 41.2,
+   "source": "p2 c05 Field Lines, Dipoles and Conductors v1.mov",
+   "voiced": true
+  }
+ ]
+}

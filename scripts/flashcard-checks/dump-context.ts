@@ -24,6 +24,9 @@ const VIDEO_LESSON_OF_TOPIC: Record<string, string> = {
   'mcat-physics-electricity-emf-capacitors-mcat': 'mcat-circ3',
   'mcat-physics-electricity-rc-circuits-mcat': 'mcat-circ4',
   'mcat-physics-mechanics-fluids-mcat': 'mcat-fl1',
+  'mcat-physics-electricity-electrostatics-mcat': 'mcat-es1',
+  'mcat-physics-electricity-electric-fields-mcat': 'mcat-es2',
+  'mcat-physics-electricity-electric-potential-mcat': 'mcat-es3',
   'mcat-physics-mechanics-buoyancy-mcat': 'mcat-fl2',
   'mcat-physics-mechanics-fluid-dynamics-mcat': 'mcat-fl3',
   'mcat-physics-mechanics-viscosity-mcat': 'mcat-fl4',
@@ -31,10 +34,12 @@ const VIDEO_LESSON_OF_TOPIC: Record<string, string> = {
 
 async function videoQuestions(lessonKey: string, topicSlug: string): Promise<{ src: string; question: string; options?: string[] }[]> {
   const fluids = lessonKey.startsWith('mcat-fl')
-  const n = lessonKey.replace(/^mcat-(circ|fl)/, '')
-  const { LESSON } = await import(`../video-lessons/${fluids ? 'fluids' : 'circuits'}${n}-lesson`)
+  const es = lessonKey.startsWith('mcat-es')
+  const n = lessonKey.replace(/^mcat-(circ|fl|es)/, '')
+  const { LESSON } = await import(`../video-lessons/${es ? 'electrostatics' : fluids ? 'fluids' : 'circuits'}${n}-lesson`)
   const FLUIDS_SHOTS: Record<string, string> = {'1': 'fluids-part1-density-pressure', '2': 'fluids-part2-buoyancy-surface-tension', '3': 'fluids-part3-continuity-bernoulli', '4': 'fluids-part4-viscosity-blood-flow'}
-  const { shotList } = await import(`../../src/data/video-shot-lists/mcat-prep/${fluids ? FLUIDS_SHOTS[n] : topicSlug}`)
+  const ES_SHOTS: Record<string, string> = {'1': 'electrostatics-part1-charge-coulomb', '2': 'electrostatics-part2-electric-fields', '3': 'electrostatics-part3-electric-potential'}
+  const { shotList } = await import(`../../src/data/video-shot-lists/mcat-prep/${es ? ES_SHOTS[n] : fluids ? FLUIDS_SHOTS[n] : topicSlug}`)
   const lesson: Q[] = LESSON.videos.flatMap((v: { sections: { questions?: Q[] }[] }) => v.sections.flatMap((s) => s.questions ?? []))
   const shots: Q[] = shotList.clips.flatMap((c: { checkpoint: Q[] }) => c.checkpoint)
   return [...lesson.map((q) => ({ src: 'video', question: q.question, options: q.options })), ...shots.map((q) => ({ src: 'shot-list', question: q.question, options: q.options }))]

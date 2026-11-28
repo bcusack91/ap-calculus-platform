@@ -1,0 +1,57 @@
+{
+ "key": "mcat-es3",
+ "video": 3,
+ "stem": "mcat_es3_c03_potential",
+ "topic": "electrostatics-part3-electric-potential",
+ "clips": [
+  {
+   "section": "02-potential",
+   "file": "02-potential.mp4",
+   "seconds": 80.8,
+   "source": "p3 c03 Electric Potential v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "03-energy-and-ev",
+   "file": "03-energy-and-ev.mp4",
+   "seconds": 107.1,
+   "source": "p3 c03 Electric Potential v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "04-point-charge",
+   "file": "04-point-charge.mp4",
+   "seconds": 75.3,
+   "source": "p3 c03 Electric Potential v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "05-add-potentials",
+   "file": "05-add-potentials.mp4",
+   "seconds": 63.3,
+   "source": "p3 c03 Electric Potential v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "06-v-and-e",
+   "file": "06-v-and-e.mp4",
+   "seconds": 60.0,
+   "source": "p3 c03 Electric Potential v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "07-which-way",
+   "file": "07-which-way.mp4",
+   "seconds": 66.3,
+   "source": "p3 c03 Electric Potential v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "08-recap",
+   "file": "08-recap.mp4",
+   "seconds": 42.7,
+   "source": "p3 c03 Electric Potential v1.mov",
+   "voiced": true
+  }
+ ]
+}

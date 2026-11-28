@@ -79,3 +79,6 @@ Fix every `ERROR` and rerun until it prints `OK`. Look at each `warn` and fix it
 
 ## Report (under 150 words)
 The validator's final summary line, and a short list of cards where a question may be unfair or the card itself looked wrong.
+
+## The site reads generated JSON (2026-11-28)
+The site does not import these TS files: `src/data/flashcard-checks/index.ts` reads `generated/*.json`, built from the TS by `npx tsx scripts/flashcard-checks/build-json.ts` (register.ts runs it for you). After adding or editing a check or variant file, or the video-deck tables (now in `src/data/flashcard-checks/compose.ts`), run register.ts or build-json.ts and commit the JSON with the TS; `tests/lib/flashcard-checks-json.test.ts` fails while it is stale.

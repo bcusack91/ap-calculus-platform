@@ -1,0 +1,57 @@
+{
+ "key": "mcat-es3",
+ "video": 1,
+ "stem": "mcat_es3_c01_work",
+ "topic": "electrostatics-part3-electric-potential",
+ "clips": [
+  {
+   "section": "02-stored-energy",
+   "file": "02-stored-energy.mp4",
+   "seconds": 67.6,
+   "source": "p3 c01 Electric Potential Energy v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "03-pair-energy",
+   "file": "03-pair-energy.mp4",
+   "seconds": 80.2,
+   "source": "p3 c01 Electric Potential Energy v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "04-reading-the-sign",
+   "file": "04-reading-the-sign.mp4",
+   "seconds": 52.7,
+   "source": "p3 c01 Electric Potential Energy v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "05-work",
+   "file": "05-work.mp4",
+   "seconds": 50.2,
+   "source": "p3 c01 Electric Potential Energy v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "06-distance-scaling",
+   "file": "06-distance-scaling.mp4",
+   "seconds": 50.3,
+   "source": "p3 c01 Electric Potential Energy v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "07-three-charges",
+   "file": "07-three-charges.mp4",
+   "seconds": 57.8,
+   "source": "p3 c01 Electric Potential Energy v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "08-recap",
+   "file": "08-recap.mp4",
+   "seconds": 41.2,
+   "source": "p3 c01 Electric Potential Energy v1.mov",
+   "voiced": true
+  }
+ ]
+}

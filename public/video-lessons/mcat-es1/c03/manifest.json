@@ -1,0 +1,57 @@
+{
+ "key": "mcat-es1",
+ "video": 3,
+ "stem": "mcat_es1_c03_charging",
+ "topic": "electrostatics-part1-charge-coulomb",
+ "clips": [
+  {
+   "section": "02-conductors-insulators",
+   "file": "02-conductors-insulators.mp4",
+   "seconds": 64.0,
+   "source": "p1 c03 Conductors, Insulators and Charging v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "03-friction",
+   "file": "03-friction.mp4",
+   "seconds": 46.1,
+   "source": "p1 c03 Conductors, Insulators and Charging v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "04-contact",
+   "file": "04-contact.mp4",
+   "seconds": 63.3,
+   "source": "p1 c03 Conductors, Insulators and Charging v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "05-induction",
+   "file": "05-induction.mp4",
+   "seconds": 95.9,
+   "source": "p1 c03 Conductors, Insulators and Charging v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "06-polarization",
+   "file": "06-polarization.mp4",
+   "seconds": 72.8,
+   "source": "p1 c03 Conductors, Insulators and Charging v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "07-membranes",
+   "file": "07-membranes.mp4",
+   "seconds": 44.6,
+   "source": "p1 c03 Conductors, Insulators and Charging v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "08-recap",
+   "file": "08-recap.mp4",
+   "seconds": 41.2,
+   "source": "p1 c03 Conductors, Insulators and Charging v1.mov",
+   "voiced": true
+  }
+ ]
+}

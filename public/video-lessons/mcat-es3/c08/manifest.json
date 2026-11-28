@@ -1,0 +1,92 @@
+{
+ "key": "mcat-es3",
+ "video": 8,
+ "stem": "mcat_es3_c08_accel_examples",
+ "topic": "electrostatics-part3-electric-potential",
+ "clips": [
+  {
+   "section": "02-ex1-problem",
+   "file": "02-ex1-problem.mp4",
+   "seconds": 74.7,
+   "source": "p3 c08 Energy Conservation for Charges Examples v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "03-ex1-solution-a",
+   "file": "03-ex1-solution-a.mp4",
+   "seconds": 42.1,
+   "source": "p3 c08 Energy Conservation for Charges Examples v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "03-ex1-solution-b",
+   "file": "03-ex1-solution-b.mp4",
+   "seconds": 45.6,
+   "source": "p3 c08 Energy Conservation for Charges Examples v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "03-ex1-solution-c",
+   "file": "03-ex1-solution-c.mp4",
+   "seconds": 61.9,
+   "source": "p3 c08 Energy Conservation for Charges Examples v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "03-ex1-solution-d",
+   "file": "03-ex1-solution-d.mp4",
+   "seconds": 56.4,
+   "source": "p3 c08 Energy Conservation for Charges Examples v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "04-ex2-problem",
+   "file": "04-ex2-problem.mp4",
+   "seconds": 58.4,
+   "source": "p3 c08 Energy Conservation for Charges Examples v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "05-ex2-solution-a",
+   "file": "05-ex2-solution-a.mp4",
+   "seconds": 36.4,
+   "source": "p3 c08 Energy Conservation for Charges Examples v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "05-ex2-solution-b",
+   "file": "05-ex2-solution-b.mp4",
+   "seconds": 49.2,
+   "source": "p3 c08 Energy Conservation for Charges Examples v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "05-ex2-solution-c",
+   "file": "05-ex2-solution-c.mp4",
+   "seconds": 47.1,
+   "source": "p3 c08 Energy Conservation for Charges Examples v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "05-ex2-solution-d",
+   "file": "05-ex2-solution-d.mp4",
+   "seconds": 25.0,
+   "source": "p3 c08 Energy Conservation for Charges Examples v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "06-membrane-ions",
+   "file": "06-membrane-ions.mp4",
+   "seconds": 88.4,
+   "source": "p3 c08 Energy Conservation for Charges Examples v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "07-recap",
+   "file": "07-recap.mp4",
+   "seconds": 40.6,
+   "source": "p3 c08 Energy Conservation for Charges Examples v1.mov",
+   "voiced": true
+  }
+ ]
+}

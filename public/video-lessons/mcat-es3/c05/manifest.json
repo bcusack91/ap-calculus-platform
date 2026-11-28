@@ -1,0 +1,57 @@
+{
+ "key": "mcat-es3",
+ "video": 5,
+ "stem": "mcat_es3_c05_equip",
+ "topic": "electrostatics-part3-electric-potential",
+ "clips": [
+  {
+   "section": "02-equipotentials",
+   "file": "02-equipotentials.mp4",
+   "seconds": 60.6,
+   "source": "p3 c05 Equipotentials and E = \u0394V\u2044d v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "03-right-angles",
+   "file": "03-right-angles.mp4",
+   "seconds": 73.8,
+   "source": "p3 c05 Equipotentials and E = \u0394V\u2044d v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "04-spacing",
+   "file": "04-spacing.mp4",
+   "seconds": 91.3,
+   "source": "p3 c05 Equipotentials and E = \u0394V\u2044d v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "05-plates",
+   "file": "05-plates.mp4",
+   "seconds": 83.0,
+   "source": "p3 c05 Equipotentials and E = \u0394V\u2044d v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "06-conductor",
+   "file": "06-conductor.mp4",
+   "seconds": 51.7,
+   "source": "p3 c05 Equipotentials and E = \u0394V\u2044d v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "07-membrane",
+   "file": "07-membrane.mp4",
+   "seconds": 54.2,
+   "source": "p3 c05 Equipotentials and E = \u0394V\u2044d v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "08-recap",
+   "file": "08-recap.mp4",
+   "seconds": 44.2,
+   "source": "p3 c05 Equipotentials and E = \u0394V\u2044d v1.mov",
+   "voiced": true
+  }
+ ]
+}

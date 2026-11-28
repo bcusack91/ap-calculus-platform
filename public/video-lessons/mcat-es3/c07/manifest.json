@@ -1,0 +1,57 @@
+{
+ "key": "mcat-es3",
+ "video": 7,
+ "stem": "mcat_es3_c07_accel",
+ "topic": "electrostatics-part3-electric-potential",
+ "clips": [
+  {
+   "section": "02-conservation",
+   "file": "02-conservation.mp4",
+   "seconds": 67.7,
+   "source": "p3 c07 Energy Conservation for Charges v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "03-from-rest",
+   "file": "03-from-rest.mp4",
+   "seconds": 92.5,
+   "source": "p3 c07 Energy Conservation for Charges v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "04-direction",
+   "file": "04-direction.mp4",
+   "seconds": 64.2,
+   "source": "p3 c07 Energy Conservation for Charges v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "05-speed",
+   "file": "05-speed.mp4",
+   "seconds": 86.0,
+   "source": "p3 c07 Energy Conservation for Charges v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "06-pairs",
+   "file": "06-pairs.mp4",
+   "seconds": 60.1,
+   "source": "p3 c07 Energy Conservation for Charges v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "07-energy-first",
+   "file": "07-energy-first.mp4",
+   "seconds": 54.6,
+   "source": "p3 c07 Energy Conservation for Charges v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "08-recap",
+   "file": "08-recap.mp4",
+   "seconds": 41.2,
+   "source": "p3 c07 Energy Conservation for Charges v1.mov",
+   "voiced": true
+  }
+ ]
+}

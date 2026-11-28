@@ -1,0 +1,57 @@
+{
+ "key": "mcat-es2",
+ "video": 7,
+ "stem": "mcat_es2_c07_plates",
+ "topic": "electrostatics-part2-electric-fields",
+ "clips": [
+  {
+   "section": "02-uniform-field",
+   "file": "02-uniform-field.mp4",
+   "seconds": 71.1,
+   "source": "p2 c07 Charges in a Uniform Field v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "03-voltage-gap",
+   "file": "03-voltage-gap.mp4",
+   "seconds": 78.3,
+   "source": "p2 c07 Charges in a Uniform Field v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "04-same-force",
+   "file": "04-same-force.mp4",
+   "seconds": 51.0,
+   "source": "p2 c07 Charges in a Uniform Field v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "05-acceleration",
+   "file": "05-acceleration.mp4",
+   "seconds": 72.4,
+   "source": "p2 c07 Charges in a Uniform Field v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "06-parabola",
+   "file": "06-parabola.mp4",
+   "seconds": 62.1,
+   "source": "p2 c07 Charges in a Uniform Field v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "07-gravity",
+   "file": "07-gravity.mp4",
+   "seconds": 79.4,
+   "source": "p2 c07 Charges in a Uniform Field v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "08-recap",
+   "file": "08-recap.mp4",
+   "seconds": 42.2,
+   "source": "p2 c07 Charges in a Uniform Field v1.mov",
+   "voiced": true
+  }
+ ]
+}

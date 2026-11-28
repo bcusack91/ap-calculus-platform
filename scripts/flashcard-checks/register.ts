@@ -5,6 +5,7 @@
  *
  *   npx tsx scripts/flashcard-checks/register.ts
  */
+import { execFileSync } from 'child_process'
 import { readdirSync, writeFileSync } from 'fs'
 import { join } from 'path'
 
@@ -45,3 +46,7 @@ writeFileSync(join(vdir, 'index.ts'), [
   '',
 ].join('\n'))
 console.log('registered', parts.length, 'variant parts in', sets.length, 'sets')
+
+// The site reads card checks from generated JSON (src/data/flashcard-checks/generated/), not the TS
+// above; rebuild it in a fresh process so it sees the index files just written.
+execFileSync('npx', ['tsx', join(__dirname, 'build-json.ts')], { stdio: 'inherit' })

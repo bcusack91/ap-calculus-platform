@@ -1,0 +1,57 @@
+{
+ "key": "mcat-es1",
+ "video": 5,
+ "stem": "mcat_es1_c05_coulomb",
+ "topic": "electrostatics-part1-charge-coulomb",
+ "clips": [
+  {
+   "section": "02-coulombs-law",
+   "file": "02-coulombs-law.mp4",
+   "seconds": 50.1,
+   "source": "p1 c05 Coulomb's Law v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "03-direction",
+   "file": "03-direction.mp4",
+   "seconds": 46.6,
+   "source": "p1 c05 Coulomb's Law v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "04-third-law",
+   "file": "04-third-law.mp4",
+   "seconds": 44.3,
+   "source": "p1 c05 Coulomb's Law v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "05-ratios",
+   "file": "05-ratios.mp4",
+   "seconds": 74.0,
+   "source": "p1 c05 Coulomb's Law v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "06-gravity",
+   "file": "06-gravity.mp4",
+   "seconds": 70.1,
+   "source": "p1 c05 Coulomb's Law v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "07-size-check",
+   "file": "07-size-check.mp4",
+   "seconds": 63.0,
+   "source": "p1 c05 Coulomb's Law v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "08-recap",
+   "file": "08-recap.mp4",
+   "seconds": 42.7,
+   "source": "p1 c05 Coulomb's Law v1.mov",
+   "voiced": true
+  }
+ ]
+}

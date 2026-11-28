@@ -1,0 +1,78 @@
+{
+ "key": "mcat-es3",
+ "video": 4,
+ "stem": "mcat_es3_c04_potential_examples",
+ "topic": "electrostatics-part3-electric-potential",
+ "clips": [
+  {
+   "section": "02-ex1-problem",
+   "file": "02-ex1-problem.mp4",
+   "seconds": 67.3,
+   "source": "p3 c04 Electric Potential Examples v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "03-ex1-solution-a",
+   "file": "03-ex1-solution-a.mp4",
+   "seconds": 77.5,
+   "source": "p3 c04 Electric Potential Examples v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "03-ex1-solution-b",
+   "file": "03-ex1-solution-b.mp4",
+   "seconds": 25.8,
+   "source": "p3 c04 Electric Potential Examples v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "03-ex1-solution-c",
+   "file": "03-ex1-solution-c.mp4",
+   "seconds": 41.134,
+   "source": "p3 c04 Electric Potential Examples v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "03-ex1-solution-d",
+   "file": "03-ex1-solution-d.mp4",
+   "seconds": 44.15,
+   "source": "p3 c04 Electric Potential Examples v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "04-ex2-problem",
+   "file": "04-ex2-problem.mp4",
+   "seconds": 45.7,
+   "source": "p3 c04 Electric Potential Examples v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "05-ex2-solution-a",
+   "file": "05-ex2-solution-a.mp4",
+   "seconds": 66.2,
+   "source": "p3 c04 Electric Potential Examples v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "05-ex2-solution-b",
+   "file": "05-ex2-solution-b.mp4",
+   "seconds": 72.1,
+   "source": "p3 c04 Electric Potential Examples v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "05-ex2-solution-c",
+   "file": "05-ex2-solution-c.mp4",
+   "seconds": 26.4,
+   "source": "p3 c04 Electric Potential Examples v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "06-recap",
+   "file": "06-recap.mp4",
+   "seconds": 39.1,
+   "source": "p3 c04 Electric Potential Examples v1.mov",
+   "voiced": true
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "key": "mcat-es2",
+ "video": 3,
+ "stem": "mcat_es2_c03_null",
+ "topic": "electrostatics-part2-electric-fields",
+ "clips": [
+  {
+   "section": "02-superposition",
+   "file": "02-superposition.mp4",
+   "seconds": 69.2,
+   "source": "p2 c03 Field Superposition and Null Points v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "03-on-a-line",
+   "file": "03-on-a-line.mp4",
+   "seconds": 66.1,
+   "source": "p2 c03 Field Superposition and Null Points v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "04-null-points",
+   "file": "04-null-points.mp4",
+   "seconds": 80.9,
+   "source": "p2 c03 Field Superposition and Null Points v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "05-locate",
+   "file": "05-locate.mp4",
+   "seconds": 80.4,
+   "source": "p2 c03 Field Superposition and Null Points v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "06-components",
+   "file": "06-components.mp4",
+   "seconds": 75.7,
+   "source": "p2 c03 Field Superposition and Null Points v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "07-no-force",
+   "file": "07-no-force.mp4",
+   "seconds": 49.4,
+   "source": "p2 c03 Field Superposition and Null Points v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "08-recap",
+   "file": "08-recap.mp4",
+   "seconds": 41.2,
+   "source": "p2 c03 Field Superposition and Null Points v1.mov",
+   "voiced": true
+  }
+ ]
+}

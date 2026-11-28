@@ -1,0 +1,50 @@
+{
+ "key": "mcat-es2",
+ "video": 1,
+ "stem": "mcat_es2_c01_field",
+ "topic": "electrostatics-part2-electric-fields",
+ "clips": [
+  {
+   "section": "02-field-idea",
+   "file": "02-field-idea.mp4",
+   "seconds": 49.8,
+   "source": "p2 c01 The Electric Field v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "03-field-definition",
+   "file": "03-field-definition.mp4",
+   "seconds": 68.1,
+   "source": "p2 c01 The Electric Field v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "04-force-from-field",
+   "file": "04-force-from-field.mp4",
+   "seconds": 74.5,
+   "source": "p2 c01 The Electric Field v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "05-point-charge",
+   "file": "05-point-charge.mp4",
+   "seconds": 64.7,
+   "source": "p2 c01 The Electric Field v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "06-inverse-square",
+   "file": "06-inverse-square.mp4",
+   "seconds": 51.8,
+   "source": "p2 c01 The Electric Field v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "07-recap",
+   "file": "07-recap.mp4",
+   "seconds": 41.2,
+   "source": "p2 c01 The Electric Field v1.mov",
+   "voiced": true
+  }
+ ]
+}

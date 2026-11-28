@@ -50,6 +50,10 @@ const nextConfig: NextConfig = {
     '/opengraph-image': ['./src/lib/og/fonts/*.ttf'],
     '/**/opengraph-image': ['./src/lib/og/fonts/*.ttf'],
     '/**/twitter-image': ['./src/lib/og/fonts/*.ttf'],
+    // Card-check questions are read from JSON at run time (src/data/flashcard-checks/index.ts),
+    // not compiled into the bundle, so the routes that read them must ship the files.
+    '/api/flashcards/check': ['./src/data/flashcard-checks/generated/*.json'],
+    '/api/teacher/classrooms/[id]/engagement': ['./src/data/flashcard-checks/generated/*.json'],
   },
   // Vercel's 16 GB build container is OOM-killed in "Linting and checking
   // validity of types" (2026-10-20 and -21, with the default and a 12 GB heap

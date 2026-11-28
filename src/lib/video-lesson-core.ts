@@ -22,7 +22,8 @@ import { gradeNumeric } from '@/lib/numeric-answer'
  * (User.lessonIncludeLowYield), exactly like the text lessons.
  */
 
-export const MAX_STEPS = 80
+/** Clips per lesson. 160 since 2026-11-28: AP Physics 2 Electric Fields & Potential reuses 16 MCAT videos (~135 sections). */
+export const MAX_STEPS = 160
 export const MAX_QUESTIONS_PER_STEP = 3
 
 /**

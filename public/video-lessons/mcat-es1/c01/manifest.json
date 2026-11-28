@@ -1,0 +1,57 @@
+{
+ "key": "mcat-es1",
+ "video": 1,
+ "stem": "mcat_es1_c01_charge",
+ "topic": "electrostatics-part1-charge-coulomb",
+ "clips": [
+  {
+   "section": "02-two-kinds",
+   "file": "02-two-kinds.mp4",
+   "seconds": 52.1,
+   "source": "p1 c01 Electric Charge v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "03-like-unlike",
+   "file": "03-like-unlike.mp4",
+   "seconds": 44.9,
+   "source": "p1 c01 Electric Charge v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "04-gaining-losing",
+   "file": "04-gaining-losing.mp4",
+   "seconds": 70.4,
+   "source": "p1 c01 Electric Charge v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "05-quantization",
+   "file": "05-quantization.mp4",
+   "seconds": 79.7,
+   "source": "p1 c01 Electric Charge v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "06-conservation",
+   "file": "06-conservation.mp4",
+   "seconds": 59.8,
+   "source": "p1 c01 Electric Charge v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "07-mass",
+   "file": "07-mass.mp4",
+   "seconds": 42.5,
+   "source": "p1 c01 Electric Charge v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "08-recap",
+   "file": "08-recap.mp4",
+   "seconds": 42.2,
+   "source": "p1 c01 Electric Charge v1.mov",
+   "voiced": true
+  }
+ ]
+}

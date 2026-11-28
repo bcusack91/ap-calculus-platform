@@ -1,0 +1,85 @@
+{
+ "key": "mcat-es1",
+ "video": 8,
+ "stem": "mcat_es1_c08_forces_examples",
+ "topic": "electrostatics-part1-charge-coulomb",
+ "clips": [
+  {
+   "section": "02-ex1-problem",
+   "file": "02-ex1-problem.mp4",
+   "seconds": 57.6,
+   "source": "p1 c08 Superposition of Forces Examples v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "03-ex1-solution-a",
+   "file": "03-ex1-solution-a.mp4",
+   "seconds": 43.1,
+   "source": "p1 c08 Superposition of Forces Examples v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "03-ex1-solution-b",
+   "file": "03-ex1-solution-b.mp4",
+   "seconds": 40.7,
+   "source": "p1 c08 Superposition of Forces Examples v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "03-ex1-solution-c",
+   "file": "03-ex1-solution-c.mp4",
+   "seconds": 37.7,
+   "source": "p1 c08 Superposition of Forces Examples v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "03-ex1-solution-d",
+   "file": "03-ex1-solution-d.mp4",
+   "seconds": 84.9,
+   "source": "p1 c08 Superposition of Forces Examples v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "04-ex2-problem",
+   "file": "04-ex2-problem.mp4",
+   "seconds": 54.1,
+   "source": "p1 c08 Superposition of Forces Examples v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "05-ex2-solution-a",
+   "file": "05-ex2-solution-a.mp4",
+   "seconds": 41.2,
+   "source": "p1 c08 Superposition of Forces Examples v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "05-ex2-solution-b",
+   "file": "05-ex2-solution-b.mp4",
+   "seconds": 37.4,
+   "source": "p1 c08 Superposition of Forces Examples v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "05-ex2-solution-c",
+   "file": "05-ex2-solution-c.mp4",
+   "seconds": 37.6,
+   "source": "p1 c08 Superposition of Forces Examples v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "05-ex2-solution-d",
+   "file": "05-ex2-solution-d.mp4",
+   "seconds": 33.2,
+   "source": "p1 c08 Superposition of Forces Examples v1.mov",
+   "voiced": true
+  },
+  {
+   "section": "06-recap",
+   "file": "06-recap.mp4",
+   "seconds": 39.1,
+   "source": "p1 c08 Superposition of Forces Examples v1.mov",
+   "voiced": true
+  }
+ ]
+}
