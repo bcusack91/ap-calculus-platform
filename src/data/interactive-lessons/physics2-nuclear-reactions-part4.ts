@@ -51,21 +51,21 @@ $$Q = (m_{\\text{reactants}} - m_{\\text{products}}) \\times c^2$$
       content: `
 ## Worked Example: Mass Defect of Helium-4
 
-**Given masses:** $m_p = 1.00728$ u, $m_n = 1.00866$ u, $m_{\\text{He-4}} = 4.00260$ u
+**Given masses:** $m_p = 1.00728$ u, $m_n = 1.00866$ u, $m_{\\text{He-4 nucleus}} = 4.00151$ u
 
 **Step 1: Sum of individual nucleons**
 $$M_{\\text{parts}} = 2(1.00728) + 2(1.00866) = 2.01456 + 2.01732 = 4.03188 \\text{ u}$$
 
 **Step 2: Mass defect**
-$$\\Delta m = 4.03188 - 4.00260 = 0.02928 \\text{ u}$$
+$$\\Delta m = 4.03188 - 4.00151 = 0.03037 \\text{ u}$$
 
 **Step 3: Binding energy**
-$$BE = 0.02928 \\times 931.5 = 27.28 \\text{ MeV}$$
+$$BE = 0.03037 \\times 931.5 = 28.29 \\text{ MeV}$$
 
 **Step 4: Binding energy per nucleon**
-$$BE/A = 27.28/4 = 6.82 \\text{ MeV/nucleon}$$
+$$BE/A = 28.29/4 = 7.07 \\text{ MeV/nucleon}$$
 
-This is why helium-4 is so stable — you'd need 27.28 MeV to break it apart into individual protons and neutrons.
+This is why helium-4 is so stable — you'd need 28.3 MeV to break it apart into individual protons and neutrons.
 
 ---
 

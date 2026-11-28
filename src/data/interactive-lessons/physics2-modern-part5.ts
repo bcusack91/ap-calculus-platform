@@ -171,7 +171,7 @@ where 1 u = 1 atomic mass unit = $1.66 \\times 10^{-27}$ kg.
       content: `
 **Binding Energy Drill**
 
-The mass of $^{4}_{2}\\text{He}$ is 4.0026 u. Use $m_p = 1.0073$ u, $m_n = 1.0087$ u, and 1 u = 931.5 MeV/$c^2$.
+The mass of a $^{4}_{2}\\text{He}$ nucleus is 4.0015 u. Use $m_p = 1.0073$ u, $m_n = 1.0087$ u, and 1 u = 931.5 MeV/$c^2$.
 
 1) Total mass of 2 free protons + 2 free neutrons (in u, to 4 decimal places)
 
@@ -183,11 +183,11 @@ The mass of $^{4}_{2}\\text{He}$ is 4.0026 u. Use $m_p = 1.0073$ u, $m_n = 1.008
       `,
       exercise: {
         boxes: 4,
-        correctAnswers: ['4.0320', '0.0294', '27.4', '4.38e-12'],
+        correctAnswers: ['4.0320', '0.0305', '28.4', '4.54e-12'],
         hint1: 'Total mass $= 2(1.0073) + 2(1.0087)$.',
-        hint2: '$\\Delta m = 4.0320 - 4.0026$.',
+        hint2: '$\\Delta m = 4.0320 - 4.0015$.',
         hint3: '$E_b = \\Delta m \\times 931.5$ MeV. In joules: multiply by $1.6 \\times 10^{-13}$ J/MeV.',
-        explanation: 'Total mass $= 2(1.0073) + 2(1.0087) = 2.0146 + 2.0174 = 4.0320$ u. $\\Delta m = 4.0320 - 4.0026 = 0.0294$ u. $E_b = 0.0294 \\times 931.5 = 27.39 \\approx 27.4$ MeV. In joules: $(27.4)(1.6 \\times 10^{-13}) = 4.38 \\times 10^{-12}$ J.'
+        explanation: 'Total mass $= 2(1.0073) + 2(1.0087) = 2.0146 + 2.0174 = 4.0320$ u. $\\Delta m = 4.0320 - 4.0015 = 0.0305$ u. $E_b = 0.0305 \\times 931.5 = 28.41 \\approx 28.4$ MeV. In joules: $(28.4)(1.6 \\times 10^{-13}) = 4.54 \\times 10^{-12}$ J. (Use the nucleus mass with bare proton masses; an atomic mass of 4.0026 u includes 2 electrons and would need hydrogen-atom masses instead.)'
       }
     },
     {

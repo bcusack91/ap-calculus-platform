@@ -175,7 +175,7 @@ A student performs a double-slit experiment with $\\lambda = 632.8$ nm (He-Ne la
             explanation: 'One phase shift → constructive: $\\lambda = 2nt/(m + \\frac{1}{2})$. For $m = 0$: $\\lambda = 2(1.33)(300)/0.5 = 1596$ nm (IR). For $m = 1$: $\\lambda = 798/1.5 = 532$ nm (green, visible!). For $m = 2$: $\\lambda = 798/2.5 = 319$ nm (UV).'
           },
           {
-            question: 'A grating with 1000 lines/mm is used with white light. The 2nd-order spectrum for red (700 nm) overlaps with the 3rd-order spectrum for which wavelength?',
+            question: 'A grating with 300 lines/mm is used with white light. The 2nd-order spectrum for red (700 nm) overlaps with the 3rd-order spectrum for which wavelength?',
             options: [
               '350 nm',
               '467 nm',
