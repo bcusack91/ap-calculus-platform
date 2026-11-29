@@ -11,6 +11,9 @@ import {
   questionSettled,
   resumeIndex,
   shuffledQuestion,
+  choicePartLetters,
+  problemResult,
+  solutionExcused,
   solutionSkippable,
   stepMeta,
   studentSteps,
@@ -152,17 +155,76 @@ describe('video lesson rules', () => {
     const recap = step(2, 'r', [q('Recap')], null, 20, ['video-2', 'section-06-recap', 'role-teach'])
     const v = visibleSteps([recap, solution, problem], false)
     const right: ProgressSteps = { p: { ranges: [[0, 30]], answered: { '0': { correct: true, at: 'x', attempts: 1, parts: [true, true] } } } }
-    expect(solutionSkippable(v[1], v[0], right)).toBe(true)
+    expect(solutionSkippable(v, 1, right)).toBe(true)
     expect(isLessonComplete(v, right)).toBe(false)
     expect(resumeIndex(v, right)).toBe(2)
     const wrong: ProgressSteps = { p: { ranges: [[0, 30]], answered: { '0': { correct: false, at: 'x', attempts: 1, parts: [true, false] } } } }
-    expect(solutionSkippable(v[1], v[0], wrong)).toBe(false)
+    expect(solutionSkippable(v, 1, wrong)).toBe(false)
     expect(resumeIndex(v, wrong)).toBe(1)
     const out = studentSteps(v, { 2: 'Current: Worked Examples' })
     expect(out[0].role).toBe('problem')
     expect(out[0].videoTitle).toBe('Current: Worked Examples')
     expect(JSON.stringify(out)).not.toMatch(/answer|expected|explanation/)
     expect(out[0].questions[0]).toMatchObject({ kind: 'numeric', parts: [{ label: 'a', unit: 'C' }, { label: 'b', unit: null }] })
+  })
+  it('excuses a student from the solution of each part answered right, not the others', () => {
+    const problem = step(0, 'p', [numeric], null, 30, ['video-2', 'section-02-ex1-problem', 'role-problem'])
+    const solA = step(1, 'sa', [], null, 30, ['video-2', 'section-03-ex1-solution-a', 'role-solution'])
+    const solB = step(2, 'sb', [], null, 30, ['video-2', 'section-03-ex1-solution-b', 'role-solution'])
+    const next = step(3, 'n', [], null, 20, ['video-2', 'section-04-ex2-problem', 'role-problem'])
+    const v = visibleSteps([problem, solA, solB, next], false)
+    // Missed only (b): excused from (a)'s solution, not (b)'s.
+    const missB: ProgressSteps = { p: { ranges: [[0, 30]], answered: { '0': { correct: false, at: 'x', attempts: 1, parts: [true, false] } } } }
+    expect(solutionSkippable(v, 1, missB)).toBe(true)
+    expect(solutionSkippable(v, 2, missB)).toBe(false)
+    expect(resumeIndex(v, missB)).toBe(2)
+    // A later attempt keeps the FIRST try's parts.
+    const retried: ProgressSteps = { p: { ranges: [[0, 30]], answered: { '0': { correct: true, at: 'x', attempts: 2, parts: [true, true], firstParts: [false, true] } } } }
+    expect(solutionSkippable(v, 1, retried)).toBe(false)
+    expect(solutionSkippable(v, 2, retried)).toBe(true)
+    // No first-try record on a retried question: nothing excused.
+    const oldRetry: ProgressSteps = { p: { ranges: [[0, 30]], answered: { '0': { correct: true, at: 'x', attempts: 2, parts: [true, true] } } } }
+    expect(solutionSkippable(v, 1, oldRetry)).toBe(false)
+    // Not answered yet: nothing excused.
+    expect(solutionSkippable(v, 1, {})).toBe(false)
+    // The part sections tell the student page which part they explain.
+    expect(studentSteps(v).map((s) => s.solutionPart)).toEqual([undefined, 'a', 'b', undefined])
+  })
+
+  it('reads repeated part labels (one part asked in two units) together', () => {
+    const num = (labels: string[], right: boolean[] | null) => ({ numeric: true, labels, right })
+    // es1 Example 1: (a) in C and in μC, then (b), then (c).
+    const r = [num(['a', 'a', 'b', 'c'], [true, false, true, true])]
+    expect(solutionExcused('a', r)).toBe(false)
+    expect(solutionExcused('b', r)).toBe(true)
+    expect(solutionExcused(null, r)).toBe(false)
+    // A letter nothing asks about: treated as the whole solution.
+    expect(solutionExcused('d', r)).toBe(false)
+    expect(solutionExcused('d', [num(['a'], [true])])).toBe(true)
+    // Several numeric questions on one problem (a–b, then c) count together.
+    expect(solutionExcused('c', [num(['a', 'b'], [false, false]), num(['c'], [true])])).toBe(true)
+    // Not answered yet.
+    expect(solutionExcused('a', [num(['a'], null)])).toBe(false)
+  })
+
+  it('counts a multiple-choice question on the problem toward the parts it names', () => {
+    expect(choicePartLetters('Example 2, parts (c) and (d). Where does the final charge sit?')).toEqual(['c', 'd'])
+    expect(choicePartLetters('Example 2, the direction in (b), and part (d). Toward which electrode …')).toEqual(['b', 'd'])
+    expect(choicePartLetters('Example 1, directions. Which way does the field point?')).toEqual([])
+    expect(choicePartLetters('Is the filament bulb ohmic? (a) yes')).toEqual([])
+    const numericAB = problemResult({ kind: 'numeric', parts: [{ label: 'a' }, { label: 'b' }] }, [true, false])
+    const choiceC = (right: boolean | null) => problemResult({ question: 'Example 2, part (c). Could that reading be right?' }, right)
+    // es1 Example 2: (a), (b) typed, (c) multiple choice.
+    expect(solutionExcused('a', [numericAB, choiceC(false)])).toBe(true)
+    expect(solutionExcused('b', [numericAB, choiceC(true)])).toBe(false)
+    expect(solutionExcused('c', [numericAB, choiceC(true)])).toBe(true)
+    expect(solutionExcused('c', [numericAB, choiceC(false)])).toBe(false)
+    expect(solutionExcused(null, [problemResult({ kind: 'numeric', parts: [{ label: 'a' }] }, [true]), choiceC(false)])).toBe(false)
+    // A question naming no part bears on every part.
+    const directions = problemResult({ question: 'Example 1, directions. Which way?' }, false)
+    expect(solutionExcused('a', [problemResult({ kind: 'numeric', parts: [{ label: 'a' }] }, [true]), directions])).toBe(false)
+    // Only multiple choice: nothing is excused (no typed answers).
+    expect(solutionExcused('c', [choiceC(true)])).toBe(false)
   })
 })
 

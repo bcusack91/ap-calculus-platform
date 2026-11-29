@@ -33,7 +33,7 @@ export function finishedModules(steps: readonly VisibleStep[], progress: Progres
     const lessonKey = steps[part.start]?.meta.lesson
     if (!lessonKey) return
     for (let i = part.start; i < part.end; i++) {
-      const d = stepDone(steps[i], progress, steps[i - 1])
+      const d = stepDone(steps, i, progress)
       if (!d.watched || !d.answered) return
     }
     out.push({ module: k + 1, lessonKey, videos: part.videos })
@@ -52,7 +52,7 @@ export function finishedVideos(steps: readonly VisibleStep[], progress: Progress
     const video = step.meta.video
     const lessonKey = step.meta.lesson
     if (video === null || !lessonKey) return
-    const d = stepDone(step, progress, steps[i - 1])
+    const d = stepDone(steps, i, progress)
     const cur = byVideo.get(video) ?? { module: partOfVideo(video), lessonKey, done: true }
     cur.done = cur.done && d.watched && d.answered
     byVideo.set(video, cur)

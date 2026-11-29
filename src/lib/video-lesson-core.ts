@@ -13,8 +13,9 @@ import { gradeNumeric } from '@/lib/numeric-answer'
  * `video-N` (which video it came from), `section-<id>` and a role,
  * `role-teach` | `role-problem` | `role-solution`. A problem clip ends on
  * "pause and try it" and carries a NUMERIC question whose parts the student
- * types answers to; the solution clip that follows IS the explanation, so a
- * student who got every part right may skip it.
+ * types answers to; the solution clip(s) that follow ARE the explanation, so a
+ * student is excused from the solution of every part answered right (see
+ * solutionExcused).
  *
  * Questions come in two kinds: multiple choice (the lesson-exercise shape;
  * `kind` omitted or 'choice') and numeric entry (`kind: 'numeric'`, 1–4 parts).
@@ -216,7 +217,12 @@ export type StoredStep = {
  * finished, and the owner waived it (scripts/video-lessons/exempt-recap-questions.ts).
  * It counts as settled and is left out of the checkpoint score.
  */
-export type AnsweredRecord = { correct: boolean; at: string; attempts?: number; parts?: boolean[]; exempt?: boolean }
+/**
+ * `parts` (numeric): each part right or not on the LATEST attempt;
+ * `firstParts`: the same on the first attempt, written once a second attempt
+ * replaces `parts` (it decides which solution sections the student is excused from).
+ */
+export type AnsweredRecord = { correct: boolean; at: string; attempts?: number; parts?: boolean[]; firstParts?: boolean[]; exempt?: boolean }
 export type ClipProgress = {
   /** When the clip's review flashcards were finished (recap sections with a deck). */
   cardsDone?: string
@@ -273,39 +279,121 @@ export function visibleSteps(steps: readonly StoredStep[], includeLowYield: bool
     }))
 }
 
+// ── Worked-example solutions: which sections a student is excused from ────
+
 /**
- * A solution clip may be skipped when the problem clip before it was answered
- * fully right on the first try: the student already has the answer.
+ * A worked example's solution is either ONE section (the whole solution) or
+ * one section per lettered part (`03-ex1-solution-a`, `-b`, …; owner,
+ * 2026-11-21). The part a section explains comes from its id: "b", or null
+ * for a whole solution.
  */
-export function solutionSkippable(step: VisibleStep, prev: VisibleStep | undefined, progress: ProgressSteps): boolean {
-  if (step.meta.role !== 'solution' || !prev || prev.meta.role !== 'problem') return false
-  const p = progress[prev.clipId]?.answered ?? {}
-  const numeric = prev.visibleQuestions.filter(({ q }) => isNumericQuestion(q))
-  return numeric.length > 0 && numeric.every(({ index }) => {
-    const a = p[String(index)]
-    return !!a?.correct && (a.attempts ?? 1) === 1
-  })
+export function solutionPartOf(section: string | null | undefined): string | null {
+  const m = /-solution-([a-z])$/.exec(section ?? '')
+  return m ? m[1] : null
 }
 
-export function stepDone(step: VisibleStep, progress: ProgressSteps, prev?: VisibleStep): { watched: boolean; answered: boolean } {
+/** Which parts of a numeric checkpoint were right on the FIRST try; null = not answered yet. */
+export function firstTryParts(a: AnsweredRecord | undefined, partCount: number): boolean[] | null {
+  if (!a) return null
+  if (a.firstParts?.length === partCount) return a.firstParts
+  const once = (a.attempts ?? 1) === 1
+  if (once && a.parts?.length === partCount) return a.parts
+  // No per-part record of the first try: all right only when the whole question was.
+  return Array(partCount).fill(once && !!a.correct)
+}
+
+/**
+ * The parts a multiple-choice question on a problem section asks about, from
+ * its lead: "Example 2, parts (c) and (d). …" → ['c', 'd'];
+ * "Example 2, the direction in (b), and part (d). …" → ['b', 'd']. None
+ * ("Example 1, directions. …"): the question bears on every part.
+ */
+export function choicePartLetters(question: string): string[] {
+  const lead = question.split('. ')[0]
+  if (!/^Example \d/.test(lead)) return []
+  return [...lead.matchAll(/\(([a-z])\)/g)].map((m) => m[1])
+}
+
+/** One checkpoint of a problem section: the parts it covers ('*' = all) and which were right on the first try (null = not answered yet). */
+export type ProblemResult = { numeric: boolean; labels: readonly string[]; right: readonly boolean[] | null }
+
+/** A problem-section checkpoint's result for solutionExcused; `firstTry` is per part (numeric) or one flag (choice). */
+export function problemResult(
+  q: { kind: 'numeric'; parts: readonly { label: string }[] } | { kind?: 'choice'; question: string },
+  firstTry: readonly boolean[] | boolean | null,
+): ProblemResult {
+  if (q.kind === 'numeric') return { numeric: true, labels: q.parts.map((p) => p.label), right: Array.isArray(firstTry) ? firstTry : null }
+  const letters = choicePartLetters(q.question)
+  const labels = letters.length > 0 ? letters : ['*']
+  return { numeric: false, labels, right: firstTry === null ? null : labels.map(() => firstTry === true) }
+}
+
+/**
+ * A solution section is EXCUSED (counts as done without being watched) when
+ * every part it explains was answered right on the first try: a whole
+ * solution needs every checkpoint right, a part's section only the
+ * checkpoints on that part (owner, 2026-11-28: miss only part (b) and you
+ * watch only part (b)'s solution). A multiple-choice question naming no part
+ * counts for every part; a part letter nothing asks about is treated as the
+ * whole solution. A problem with no typed (numeric) answers excuses nothing.
+ */
+export function solutionExcused(part: string | null, results: readonly ProblemResult[]): boolean {
+  if (!results.some((r) => r.numeric)) return false
+  const all = results.flatMap((r) => r.labels.map((label, k) => ({ label, right: !!r.right?.[k] })))
+  const asked = part !== null && all.some((p) => p.label === part)
+  return (asked ? all.filter((p) => p.label === part || p.label === '*') : all).every((p) => p.right)
+}
+
+/** The problem step a solution step belongs to (back over the example's other part sections), or -1. */
+export function problemStepOf(roles: readonly StepRole[], i: number): number {
+  if (roles[i] !== 'solution') return -1
+  let j = i - 1
+  while (j >= 0 && roles[j] === 'solution') j--
+  return j >= 0 && roles[j] === 'problem' ? j : -1
+}
+
+/** Steps [i, end) of the solution that starts at step i (its part sections, in order). */
+export function solutionRunFrom(roles: readonly StepRole[], i: number): number {
+  let j = i
+  while (j < roles.length && roles[j] === 'solution') j++
+  return j
+}
+
+/** Step i is a solution section the student is excused from (see solutionExcused). */
+export function solutionSkippable(steps: readonly VisibleStep[], i: number, progress: ProgressSteps): boolean {
+  const k = problemStepOf(steps.map((s) => s.meta.role), i)
+  if (k === -1) return false
+  const prob = steps[k]
+  const answered = progress[prob.clipId]?.answered ?? {}
+  const results = prob.visibleQuestions.map(({ index, q }) => {
+    const a = answered[String(index)]
+    return isNumericQuestion(q)
+      ? problemResult(q, firstTryParts(a, q.parts.length))
+      : problemResult(q, a ? !!a.correct && (a.attempts ?? 1) === 1 : null)
+  })
+  return solutionExcused(solutionPartOf(steps[i].meta.section), results)
+}
+
+export function stepDone(steps: readonly VisibleStep[], i: number, progress: ProgressSteps): { watched: boolean; answered: boolean } {
+  const step = steps[i]
   const p = progress[step.clipId] ?? {}
-  const watched = isClipWatched(p.ranges ?? [], step.clip.durationSec) || solutionSkippable(step, prev, progress)
+  const watched = isClipWatched(p.ranges ?? [], step.clip.durationSec) || solutionSkippable(steps, i, progress)
   const answered = step.visibleQuestions.every(({ index, q }) => questionSettled(q, p.answered?.[String(index)]))
   return { watched, answered }
 }
 
 /** Every visible step watched (or skippable) and every visible checkpoint settled. */
 export function isLessonComplete(steps: readonly VisibleStep[], progress: ProgressSteps): boolean {
-  return steps.length > 0 && steps.every((s, i) => {
-    const d = stepDone(s, progress, steps[i - 1])
+  return steps.length > 0 && steps.every((_, i) => {
+    const d = stepDone(steps, i, progress)
     return d.watched && d.answered
   })
 }
 
 /** The first step not yet finished (or the last one when all are done). */
 export function resumeIndex(steps: readonly VisibleStep[], progress: ProgressSteps): number {
-  const i = steps.findIndex((s, k) => {
-    const d = stepDone(s, progress, steps[k - 1])
+  const i = steps.findIndex((_, k) => {
+    const d = stepDone(steps, k, progress)
     return !(d.watched && d.answered)
   })
   return i === -1 ? Math.max(steps.length - 1, 0) : i
@@ -345,6 +433,8 @@ export type StudentStep = {
   durationSec: number
   lowYield: boolean
   role: StepRole
+  /** On a solution section cut per part: the part it explains ("b"); absent for a whole solution. */
+  solutionPart?: string
   /** Which source video this section came from (1-based), with its title. */
   video: number | null
   videoTitle: string | null
@@ -366,6 +456,7 @@ export function studentSteps(
     durationSec: s.clip.durationSec,
     lowYield: s.yield === 'LOW',
     role: s.meta.role,
+    ...(s.meta.role === 'solution' && solutionPartOf(s.meta.section) ? { solutionPart: solutionPartOf(s.meta.section)! } : {}),
     video: s.meta.video,
     videoTitle: s.meta.video !== null ? videoTitles[s.meta.video] ?? null : null,
     ...recapCards(s.meta, reviewCards),

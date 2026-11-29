@@ -90,6 +90,8 @@ export async function POST(request: Request, { params }: { params: Promise<{ id:
           at: new Date().toISOString(),
           attempts,
           ...(graded ? { parts: graded.parts } : {}),
+          // The first try's parts decide which solution sections are excused: keep them.
+          ...(before?.firstParts ? { firstParts: before.firstParts } : before?.parts && (before.attempts ?? 1) === 1 ? { firstParts: before.parts } : {}),
         },
       },
     }

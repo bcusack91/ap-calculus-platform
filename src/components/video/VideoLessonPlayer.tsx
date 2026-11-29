@@ -13,7 +13,7 @@ import { LessonFigure } from '@/components/lesson/LessonFigure'
 import { useActivitySurface } from '@/hooks/useActivitySurface'
 import { TOPIC_CLEAR_PERCENT } from '@/lib/mastery'
 import { addPlayback, isClipWatched, mergeRanges, watchedFraction, type WatchRange } from '@/lib/video-watch'
-import { PART_NOUN, type ProgressSteps, type ReviewCard, type StudentQuestion, type StudentStep } from '@/lib/video-lesson-core'
+import { PART_NOUN, firstTryParts, problemResult, problemStepOf, solutionExcused, solutionRunFrom, type ProgressSteps, type ReviewCard, type StudentQuestion, type StudentStep } from '@/lib/video-lesson-core'
 
 /**
  * The student video-lesson player (/topics/<slug>/video/<instructor>).
@@ -29,8 +29,11 @@ import { PART_NOUN, type ProgressSteps, type ReviewCard, type StudentQuestion, t
  *   asks again; a second miss reveals the answer and explanation;
  * - a worked example's problem section ends on "pause and try it", and the
  *   student types an answer for each part. Every part right earns a green
- *   check and the solution may be skipped; any miss plays the solution
- *   section, which is the explanation.
+ *   check and the solution may be skipped; a miss plays the solution, which
+ *   is the explanation. A solution cut one section per part excuses the
+ *   student from the parts right on the first try: "Watch only part (b)"
+ *   plays just the missed parts' sections (running on past the others), and
+ *   "Watch the whole solution" plays them all.
  *
  * Watch time is saved about every 15 s while playing and on pause, end, clip
  * change and page hide; the server caps claims by wall time, so saves send
@@ -90,7 +93,8 @@ export type VideoLessonPlayerProps = {
   openCheckpointOnLoad?: boolean
 }
 
-type AnswerState = { correct: boolean; attempts: number; settled: boolean; exempt?: boolean }
+/** `firstTry` (numeric): each part right on the first try, which decides the solution sections the student is excused from. */
+type AnswerState = { correct: boolean; attempts: number; settled: boolean; exempt?: boolean; firstTry?: boolean[] | null }
 type Answered = Record<string, Record<string, AnswerState>>
 type Phase = 'video' | 'checkpoint' | 'done' | 'cards'
 type Result =
@@ -164,7 +168,13 @@ function initialAnswered(steps: StudentStep[], progress: ProgressSteps): Answere
       const a = progress[s.clipId]?.answered?.[String(q.index)]
       if (!a) continue
       const attempts = a.attempts ?? 1
-      ;(out[s.clipId] ??= {})[String(q.index)] = { correct: !!a.correct, attempts, settled: !!a.exempt || settledFor(q, !!a.correct, attempts), ...(a.exempt && !a.correct ? { exempt: true } : {}) }
+      ;(out[s.clipId] ??= {})[String(q.index)] = {
+        correct: !!a.correct,
+        attempts,
+        settled: !!a.exempt || settledFor(q, !!a.correct, attempts),
+        ...(a.exempt && !a.correct ? { exempt: true } : {}),
+        ...(q.kind === 'numeric' ? { firstTry: firstTryParts(a, q.parts.length) } : {}),
+      }
     }
   }
   return out
@@ -278,17 +288,22 @@ export default function VideoLessonPlayer({
 
   const step = steps[index]
 
-  /** A solution section may be skipped when the problem before it was solved fully on the first try. */
+  const roles = steps.map((s) => s.role)
+  /**
+   * A solution section the student is excused from: every part it explains
+   * (all of them, for a whole solution) was right on the first try. Same rule
+   * as the server's (video-lesson-core solutionExcused).
+   */
   const solutionSkippable = useCallback(
     (i: number, ans: Answered) => {
-      const s = steps[i]
-      const prev = steps[i - 1]
-      if (!s || s.role !== 'solution' || !prev || prev.role !== 'problem') return false
-      const numeric = prev.questions.filter((q) => q.kind === 'numeric')
-      return numeric.length > 0 && numeric.every((q) => {
-        const a = ans[prev.clipId]?.[String(q.index)]
-        return !!a?.correct && a.attempts === 1
+      const k = problemStepOf(steps.map((s) => s.role), i)
+      if (k === -1) return false
+      const prob = steps[k]
+      const results = prob.questions.map((q) => {
+        const a = ans[prob.clipId]?.[String(q.index)]
+        return q.kind === 'numeric' ? problemResult(q, a?.firstTry ?? null) : problemResult(q, a ? a.correct && a.attempts === 1 : null)
       })
+      return solutionExcused(steps[i].solutionPart ?? null, results)
     },
     [steps],
   )
@@ -468,8 +483,32 @@ export default function VideoLessonPlayer({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [openCheckpointOnLoad])
 
+  /**
+   * "Watch the whole solution": play every part section, including the parts
+   * the student got right. Otherwise running on from a section passes over the
+   * solution sections the student is excused from. Cleared on leaving the solution.
+   */
+  const watchWholeRef = useRef(false)
+
+  /** Where playback runs on to after step i: the next step, past excused solution sections. */
+  const nextStepAfter = (i: number) => {
+    let j = i + 1
+    if (!watchWholeRef.current) while (j < steps.length && steps[j].role === 'solution' && solutionSkippable(j, answeredRef.current)) j++
+    return j
+  }
+  /** Run on from step i (see nextStepAfter); the end screen after the last step. */
+  const runOnFrom = (i: number) => {
+    const j = nextStepAfter(i)
+    if (j < steps.length) advanceTo(j, true)
+    else {
+      void save()
+      setPhase('done')
+    }
+  }
+
   /** Move to step i without the unlock check (the caller just made it reachable). */
   const advanceTo = (i: number, play: boolean) => {
+    if (steps[i]?.role !== 'solution') watchWholeRef.current = false
     void save()
     retryRef.current = null
     indexRef.current = i
@@ -533,9 +572,9 @@ export default function VideoLessonPlayer({
       return
     }
     setSkipNotice(false)
-    // A section with nothing to ask runs straight on.
+    // A section with nothing to ask runs straight on (past solution parts the student is excused from).
     if (step && step.questions.length === 0 && retryRef.current === null && index + 1 < steps.length) {
-      advanceTo(index + 1, true)
+      runOnFrom(index)
       return
     }
     openCheckpoint(retryRef.current ?? undefined)
@@ -610,7 +649,14 @@ export default function VideoLessonPlayer({
           ...prev,
           [step.clipId]: {
             ...prev[step.clipId],
-            [String(q.index)]: { correct: everCorrect, attempts, settled: settledFor(q, everCorrect, attempts) },
+            [String(q.index)]: {
+              correct: everCorrect,
+              attempts,
+              settled: settledFor(q, everCorrect, attempts),
+              ...(q.kind === 'numeric'
+                ? { firstTry: attempts === 1 ? q.parts.map((_, i) => !!body.parts?.[i]?.correct) : before?.firstTry ?? null }
+                : {}),
+            },
           },
         }
       })
@@ -657,14 +703,35 @@ export default function VideoLessonPlayer({
   const nextIsSolution = !!step && steps[index + 1]?.role === 'solution'
   /** The question on screen is the step's last one (a problem may ask parts a–b, then c). */
   const lastInStep = !!step && qPos + 1 >= step.questions.length
-  /** Every numeric question of this problem right on the first try: the solution may be skipped. */
-  const stepSolvedFirstTry = nextIsSolution && solutionSkippable(index + 1, answered)
+  /** The solution's sections (one, or one per part): steps [index + 1, solutionEnd). */
+  const solutionEnd = nextIsSolution ? solutionRunFrom(roles, index + 1) : index + 1
+  const solutionSteps = steps.slice(index + 1, solutionEnd).map((s, k) => ({ s, i: index + 1 + k }))
+  /** The solution sections still to watch: the parts not right on the first try. */
+  const solutionNeeded = solutionSteps.filter(({ i }) => !solutionSkippable(i, answered))
+  /** Every part right on the first try: the whole solution may be skipped. */
+  const stepSolvedFirstTry = nextIsSolution && solutionNeeded.length === 0
+  /** Some parts right, some not, and the solution is cut per part: offer only the missed parts. */
+  const partlySolved = nextIsSolution && solutionNeeded.length > 0 && solutionNeeded.length < solutionSteps.length
+  const neededLetters = solutionNeeded.map(({ s }) => s.solutionPart).filter((l): l is string => !!l)
+  const neededLabel =
+    neededLetters.length === 1
+      ? `part (${neededLetters[0]})`
+      : `parts ${neededLetters.slice(0, -1).map((l) => `(${l})`).join(', ')} and (${neededLetters[neededLetters.length - 1]})`
   const skipSolution = () => {
-    if (index + 2 < steps.length) advanceTo(index + 2, true)
+    watchWholeRef.current = false
+    if (solutionEnd < steps.length) advanceTo(solutionEnd, true)
     else {
       void save()
       setPhase('done')
     }
+  }
+  const watchWholeSolution = () => {
+    watchWholeRef.current = true
+    advanceTo(index + 1, true)
+  }
+  const watchMissedParts = () => {
+    watchWholeRef.current = false
+    advanceTo(solutionNeeded[0].i, true)
   }
 
   // ── Derived display values ──
@@ -851,6 +918,40 @@ export default function VideoLessonPlayer({
   const primaryBtn = 'inline-flex items-center justify-center gap-2 rounded-xl bg-accent px-5 py-2.5 font-semibold text-white hover:bg-accent-hover'
   const secondaryBtn = 'inline-flex items-center justify-center gap-2 rounded-xl border-2 border-gray-300 px-5 py-2.5 font-semibold text-gray-700 hover:bg-gray-50 dark:border-gray-600 dark:text-gray-200 dark:hover:bg-gray-800'
 
+  /**
+   * After the LAST checkpoint of a worked example's problem (typed or
+   * multiple choice): skip the solution (every part right), watch only the
+   * missed parts' sections (solution cut per part, some right), or watch it all.
+   */
+  const solutionButtons = stepSolvedFirstTry ? (
+      <>
+        <button type="button" onClick={watchWholeSolution} className={secondaryBtn}>
+          <PlayCircle className="h-4 w-4" aria-hidden /> Watch the solution anyway
+        </button>
+        <button type="button" onClick={skipSolution} className={primaryBtn}>
+          <SkipForward className="h-4 w-4" aria-hidden /> Skip the solution
+        </button>
+      </>
+    ) : partlySolved ? (
+      <>
+        <button type="button" onClick={watchWholeSolution} className={secondaryBtn}>
+          <PlayCircle className="h-4 w-4" aria-hidden /> Watch the whole solution
+        </button>
+        <button type="button" onClick={watchMissedParts} className={primaryBtn}>
+          <PlayCircle className="h-4 w-4" aria-hidden /> Watch only {neededLabel}
+        </button>
+      </>
+    ) : (
+      <button type="button" onClick={watchWholeSolution} className={primaryBtn}>
+        <PlayCircle className="h-4 w-4" aria-hidden /> Watch the solution
+      </button>
+    )
+  const solutionPartsHint = partlySolved ? (
+    <p className="mt-2 text-sm text-gray-700 dark:text-gray-300">
+      You only need the solution for {neededLabel}: the parts you got right are marked done. You can also watch the whole solution, or pick any part from the section list.
+    </p>
+  ) : null
+
   const endScreen = (
     <div ref={endRef} className="scroll-mt-20 rounded-2xl border border-gray-200 bg-white p-6 text-center shadow-sm dark:border-gray-700 dark:bg-gray-900 sm:p-8" data-testid="video-lesson-end">
       <CheckCircle2 className="mx-auto mb-3 h-12 w-12 text-green-600 dark:text-green-400" aria-hidden />
@@ -986,6 +1087,7 @@ export default function VideoLessonPlayer({
               <p className="font-semibold text-red-700 dark:text-red-400">Not quite. Watch this section again, then try once more.</p>
             )}
             {r.reveal && r.explanation && <MathText text={r.explanation} className="mt-1 text-sm text-gray-700 dark:text-gray-300" />}
+            {nextIsSolution && lastInStep && (r.correct || r.reveal) && solutionPartsHint}
             <div className="mt-4 flex flex-col gap-2 sm:flex-row sm:justify-end">
               {!r.correct && !r.reveal ? (
                 <button type="button" onClick={rewatch} className={primaryBtn}>
@@ -998,9 +1100,13 @@ export default function VideoLessonPlayer({
                       <RotateCcw className="h-4 w-4" aria-hidden /> Rewatch this section
                     </button>
                   )}
-                  <button type="button" onClick={continueAfterQuestion} className={primaryBtn}>
-                    Continue <ArrowRight className="h-4 w-4" aria-hidden />
-                  </button>
+                  {nextIsSolution && lastInStep ? (
+                    solutionButtons
+                  ) : (
+                    <button type="button" onClick={continueAfterQuestion} className={primaryBtn}>
+                      Continue <ArrowRight className="h-4 w-4" aria-hidden />
+                    </button>
+                  )}
                 </>
               )}
             </div>
@@ -1046,7 +1152,7 @@ export default function VideoLessonPlayer({
               const pr = r?.parts[i]
               const ring = pr ? (pr.correct ? 'border-green-500 bg-green-50 dark:border-green-500 dark:bg-green-900/20' : 'border-red-500 bg-red-50 dark:border-red-500 dark:bg-red-900/20') : 'border-gray-200 dark:border-gray-700'
               return (
-                <div key={p.label} className={`rounded-xl border-2 px-3 py-2.5 ${ring}`}>
+                <div key={`${p.label}-${i}`} className={`rounded-xl border-2 px-3 py-2.5 ${ring}`}>
                   <label htmlFor={`np-${step.clipId}-${q.index}-${i}`} className="block text-sm font-medium text-gray-900 dark:text-gray-100">
                     ({p.label}) <MathText text={p.prompt} inline />
                   </label>
@@ -1081,29 +1187,24 @@ export default function VideoLessonPlayer({
                 <p className="font-semibold text-green-700 dark:text-green-400">All correct. Nice work.</p>
               ) : (
                 <p className="font-semibold text-red-700 dark:text-red-400">
-                  Not quite. {nextIsSolution ? (lastInStep ? 'Watch the full solution next.' : 'Keep going — the full solution plays after the last part.') : ''}
+                  Not quite.{' '}
+                  {nextIsSolution
+                    ? !lastInStep
+                      ? 'Keep going — the full solution plays after the last part.'
+                      : partlySolved
+                        ? ''
+                        : 'Watch the full solution next.'
+                    : ''}
                 </p>
               )}
+              {nextIsSolution && lastInStep && solutionPartsHint}
               {(!r.correct || !nextIsSolution) && r.explanation && <MathText text={r.explanation} className="mt-1 text-sm text-gray-700 dark:text-gray-300" />}
               <div className="mt-4 flex flex-col gap-2 sm:flex-row sm:justify-end">
                 {/* A problem section may hold several numeric questions (parts
                     a–b, then c): the solution choice comes only after the LAST
                     one, and skipping needs every question right first time. */}
                 {nextIsSolution && lastInStep ? (
-                  stepSolvedFirstTry ? (
-                    <>
-                      <button type="button" onClick={() => advanceTo(index + 1, true)} className={secondaryBtn}>
-                        <PlayCircle className="h-4 w-4" aria-hidden /> Watch the solution anyway
-                      </button>
-                      <button type="button" onClick={skipSolution} className={primaryBtn}>
-                        <SkipForward className="h-4 w-4" aria-hidden /> Skip the solution
-                      </button>
-                    </>
-                  ) : (
-                    <button type="button" onClick={() => advanceTo(index + 1, true)} className={primaryBtn}>
-                      <PlayCircle className="h-4 w-4" aria-hidden /> Watch the solution
-                    </button>
-                  )
+                  solutionButtons
                 ) : (
                   <button type="button" onClick={continueAfterQuestion} className={primaryBtn}>
                     Continue <ArrowRight className="h-4 w-4" aria-hidden />

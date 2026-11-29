@@ -14,10 +14,11 @@
  *
  * From this part on, a worked example's solution is one section per lettered
  * part (`03-ex1-solution-a`, `-b`, …; owner, 2026-11-21). Every part section
- * is listed in order with the role `solution`. The player's "Skip the
- * solution" covers only the section straight after the problem (part a) today;
- * a per-part skip is a known follow-up (src/lib/video-lesson-core.ts
- * `solutionSkippable`), not built here.
+ * is listed in order with the role `solution`. The player excuses a
+ * student from each part's section answered right on the first try (typed
+ * parts by label, a multiple-choice part by the "part (c)" in its lead; see
+ * src/lib/video-lesson-core.ts `solutionExcused`), and offers "Watch only
+ * part (b)" beside "Watch the whole solution".
  *
  * Sections 07-clinical-units (video 1) and 07-blood-vessels (video 3) are
  * MCAT-only: an AP Physics 1 lesson built from these clips leaves them, and
