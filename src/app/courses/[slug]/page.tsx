@@ -1,5 +1,7 @@
 import { notFound } from 'next/navigation'
 import Link from 'next/link'
+import { McatLessonsHome } from '@/components/mcat/McatLessonSections'
+import { MCAT_COURSE_SLUG, summarizeMcatSection } from '@/lib/mcat-sections'
 import { prisma } from '@/lib/prisma'
 import type { Metadata } from 'next'
 import { InArticleAd } from '@/components/ad-banner'
@@ -182,9 +184,8 @@ export default async function CoursePage({ params }: CoursePageProps) {
     </div>
   )
 
-  return (
-    <div className="container py-10">
-      {/* JSON-LD Structured Data */}
+  const structuredData = (
+    <>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
@@ -219,7 +220,40 @@ export default async function CoursePage({ params }: CoursePageProps) {
           }),
         }}
       />
+    </>
+  )
 
+  // The MCAT Learn page is five section cards and nothing else (owner,
+  // 2026-12-04): a section's page (/categories/<slug>) lists its subjects and
+  // lessons. Exit-quiz mode (?exitQuiz=true) still swaps in the quiz.
+  if (slug === MCAT_COURSE_SLUG) {
+    return (
+      <div className="container py-10">
+        {structuredData}
+        <CourseExitQuizGate
+          courseSlug={slug}
+          courseName={course.name}
+          categories={allCategories.map((cat) => ({
+            id: cat.id,
+            name: cat.name,
+            slug: cat.slug ?? cat.id,
+            description: cat.description,
+            icon: cat.icon,
+            topics: cat.topics.map((t) => ({ id: t.id, slug: t.slug, title: t.title, description: t.description, subtopicCount: t.subtopicCount })),
+          }))}
+          normalContent={
+            <McatLessonsHome
+              sections={allCategories.map((cat) => summarizeMcatSection({ slug: cat.slug ?? cat.id, name: cat.name, icon: cat.icon, topics: cat.topics }))}
+            />
+          }
+        />
+      </div>
+    )
+  }
+
+  return (
+    <div className="container py-10">
+      {structuredData}
       <div className="mx-auto max-w-6xl">
         {/* Course Header */}
         <div className={`relative overflow-hidden rounded-3xl bg-gradient-to-br ${colors.bg} p-8 sm:p-12 mb-12 ring-1 ring-black/5 dark:ring-white/10`}>

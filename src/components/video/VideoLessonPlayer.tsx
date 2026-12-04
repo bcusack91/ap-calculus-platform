@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 import Link from 'next/link'
 import { useRouter } from 'next/navigation'
-import { ArrowRight, BookOpen, CheckCircle2, Circle, Layers, Lock, PlayCircle, Printer, RotateCcw, SkipForward, Users, XCircle } from 'lucide-react'
+import { ArrowRight, BookOpen, CheckCircle2, Circle, Layers, Lock, PlayCircle, Printer, RotateCcw, SkipForward, UserPlus, Users, XCircle } from 'lucide-react'
 import VideoPlayer, { type VideoPlayerHandle } from './VideoPlayer'
 import { PreferVideoToggle } from './PreferVideoToggle'
 import ReviewFlashcards from './ReviewFlashcards'
@@ -11,6 +11,7 @@ import { InstructorAvatar } from './InstructorAvatar'
 import { MathText } from '@/components/MathText'
 import { LessonFigure } from '@/components/lesson/LessonFigure'
 import { useActivitySurface } from '@/hooks/useActivitySurface'
+import { saveGuestAnswer, saveGuestWatch } from '@/lib/video-lesson-guest'
 import { TOPIC_CLEAR_PERCENT } from '@/lib/mastery'
 import { addPlayback, isClipWatched, mergeRanges, watchedFraction, type WatchRange } from '@/lib/video-watch'
 import { PART_NOUN, firstTryParts, problemResult, problemStepOf, solutionExcused, solutionRunFrom, type ProgressSteps, type ReviewCard, type StudentQuestion, type StudentStep } from '@/lib/video-lesson-core'
@@ -87,6 +88,13 @@ export type VideoLessonPlayerProps = {
   /** The lesson's printable note sheets for this module, when the topic has them. */
   notesHref?: string | null
   exitQuizHref: string | null
+  /**
+   * A signed-out visitor on their one free module (src/lib/video-lesson-guest.ts):
+   * progress and answers stay in this browser, answers are graded by
+   * /guest-answer, and every way on (the next module, the exit quiz) leads to
+   * creating a free account, which then imports this progress.
+   */
+  guest?: { signupHref: string; signinHref: string } | null
   /** Every review flashcard of the lesson: offered on the last end screen, before the exit quiz. */
   allReviewCards?: ReviewCard[]
   /** Arrived from a short link (/v/<code>): open this clip's checkpoint straight away. */
@@ -226,6 +234,7 @@ export default function VideoLessonPlayer({
   readHref,
   notesHref = null,
   exitQuizHref,
+  guest = null,
   allReviewCards = [],
   openCheckpointOnLoad = false,
 }: VideoLessonPlayerProps) {
@@ -337,6 +346,14 @@ export default function VideoLessonPlayer({
   const save = useCallback(
     (keepalive = false): Promise<void> => {
       const run = async () => {
+        if (guest) {
+          // No account: watch time and finished flashcard runs stay in this browser.
+          dirtyRef.current.clear()
+          activeRef.current.seconds = 0
+          lastSaveAtRef.current = Date.now()
+          saveGuestWatch(lessonId, rangesRef.current, cardsDoneRef.current)
+          return
+        }
         const clips = [...dirtyRef.current]
         const active = Math.min(3600, Math.floor(activeRef.current.seconds))
         if (clips.length === 0 && active < 1) return
@@ -380,7 +397,7 @@ export default function VideoLessonPlayer({
       chainRef.current = chainRef.current.then(run, run)
       return chainRef.current
     },
-    [lessonId, steps],
+    [lessonId, steps, guest],
   )
 
   // Page hide / tab switch / leaving the page: flush what's unsaved.
@@ -600,11 +617,13 @@ export default function VideoLessonPlayer({
     }
     setSubmitting(true)
     setAnswerError(null)
+    // A guest's answer is graded without an account; the page counts the attempts.
+    const guestAttempt = (answeredRef.current[step.clipId]?.[String(q.index)]?.attempts ?? 0) + 1
     const post = () =>
-      fetch(`/api/video-lessons/${encodeURIComponent(lessonId)}/answer`, {
+      fetch(`/api/video-lessons/${encodeURIComponent(lessonId)}/${guest ? 'guest-answer' : 'answer'}`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(payload),
+        body: JSON.stringify(guest ? { ...payload, attempt: guestAttempt, durationMs: undefined } : payload),
       })
     try {
       let res = await post()
@@ -625,6 +644,15 @@ export default function VideoLessonPlayer({
       const body = await res.json()
       const correct = !!body.correct
       const attempts = Number(body.attempts) || 1
+      if (guest) {
+        saveGuestAnswer(
+          lessonId,
+          step.clipId,
+          q.index,
+          { correct, ...(q.kind === 'numeric' ? { parts: q.parts.map((_, i) => !!body.parts?.[i]?.correct) } : {}) },
+          q.kind === 'numeric' ? { values: payload.values as string[] } : { chosenIndex: payload.chosenIndex as number },
+        )
+      }
       if (q.kind === 'numeric') {
         setResult({
           kind: 'numeric',
@@ -749,7 +777,8 @@ export default function VideoLessonPlayer({
   // Parts: the current part's "done" is live; a part opens once every part before it is done.
   const multiPart = parts.length > 1
   const partLiveDone = (k: number) => (k === partIndex ? allDone : parts[k]?.done ?? false)
-  const partOpen = (k: number) => parts.slice(0, k).every((_, j) => partLiveDone(j))
+  // A guest has this one module; the others need an account.
+  const partOpen = (k: number) => (guest ? k === partIndex : parts.slice(0, k).every((_, j) => partLiveDone(j)))
   const nextPart = multiPart && partIndex + 1 < parts.length ? parts[partIndex + 1] : null
   const lessonDone = complete || (allDone && parts.every((p, k) => k === partIndex || p.done))
   const [leaving, setLeaving] = useState(false)
@@ -776,6 +805,23 @@ export default function VideoLessonPlayer({
   if (!step) {
     return <p className="py-10 text-center text-gray-600 dark:text-gray-400">This video lesson has no clips yet.</p>
   }
+
+  /** Sign-up that returns to module k + 1 of this lesson (the guest's progress is imported there). */
+  const guestPartHref = (k: number) =>
+    guest ? guest.signupHref.replace(/callbackUrl=([^&]*)/, (_, cb: string) => `callbackUrl=${encodeURIComponent(`${decodeURIComponent(cb).split('?')[0]}?part=${k + 1}`)}`) : '#'
+  const guestBanner = guest && (
+    <div data-testid="guest-banner" className="mb-4 flex flex-col gap-3 rounded-2xl border border-accent-light bg-accent-subtle p-4 text-sm text-gray-800 sm:flex-row sm:items-center sm:justify-between dark:border-accent-hover dark:bg-accent-light/20 dark:text-gray-100">
+      <p>
+        <span className="font-semibold">{multiPart ? `You can watch ${PART_NOUN} 1 without an account.` : 'You can watch this lesson without an account.'}</span> Your progress is kept on this device. Create a free account to save it{multiPart ? ' and open the rest of the lesson' : ''}.
+      </p>
+      <span className="flex shrink-0 items-center gap-3">
+        <Link href={guest.signinHref} className="font-medium text-accent hover:text-accent-hover dark:text-accent-muted">Sign in</Link>
+        <Link href={guest.signupHref} className="inline-flex items-center gap-1.5 rounded-lg bg-accent px-3 py-1.5 font-semibold text-white hover:bg-accent-hover">
+          <UserPlus className="h-4 w-4" aria-hidden /> Create a free account
+        </Link>
+      </span>
+    </div>
+  )
 
   const header = (
     <div className="mb-4 rounded-2xl border border-gray-200 bg-white p-4 shadow-sm dark:border-gray-700 dark:bg-gray-900 sm:p-5">
@@ -827,7 +873,7 @@ export default function VideoLessonPlayer({
                     <span className="block text-sm font-semibold text-gray-900 dark:text-gray-100">{p.title}</span>
                     <span className="block text-xs text-gray-500 dark:text-gray-400">
                       {p.videoTitles.length} {p.videoTitles.length === 1 ? 'video' : 'videos'} · {p.minutes} min
-                      {done ? ' · done' : !open ? ' · locked' : ''}
+                      {done ? ' · done' : !open ? (guest ? ' · free account' : ' · locked') : ''}
                     </span>
                   </span>
                 </>
@@ -837,7 +883,9 @@ export default function VideoLessonPlayer({
                   ? 'border-accent-muted bg-accent-subtle dark:border-accent-hover dark:bg-accent-light/20'
                   : open
                     ? 'border-gray-200 hover:bg-gray-50 dark:border-gray-700 dark:hover:bg-gray-800'
-                    : 'cursor-not-allowed border-gray-200 opacity-50 dark:border-gray-700'
+                    : guest
+                      ? 'border-gray-200 opacity-70 hover:opacity-100 dark:border-gray-700'
+                      : 'cursor-not-allowed border-gray-200 opacity-50 dark:border-gray-700'
               }`
               return (
                 <li key={p.href} className="min-w-[10rem] flex-1">
@@ -845,6 +893,9 @@ export default function VideoLessonPlayer({
                     <div aria-current="page" className={cls}>{body}</div>
                   ) : open ? (
                     <button type="button" onClick={() => void goToPart(p.href)} className={`w-full ${cls}`}>{body}</button>
+                  ) : guest ? (
+                    // A guest's other modules lead to a free account (their progress here is carried over).
+                    <button type="button" onClick={() => void goToPart(guestPartHref(k))} className={`w-full ${cls}`}>{body}</button>
                   ) : (
                     <div aria-disabled="true" className={cls}>{body}</div>
                   )}
@@ -981,7 +1032,29 @@ export default function VideoLessonPlayer({
           {flashcards.newCards} new flashcard{flashcards.newCards === 1 ? '' : 's'} unlocked{flashcards.topicTitle ? ` for ${flashcards.topicTitle}` : ''}.
         </p>
       )}
-      {nextPart ? (
+      {guest ? (
+        <>
+          {allDone ? (
+            <Link
+              href={nextPart ? guestPartHref(partIndex + 1) : guest.signupHref}
+              data-testid="guest-continue"
+              className="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-xl bg-accent px-8 py-4 text-lg font-bold text-white shadow-lg transition-colors hover:bg-accent-hover sm:w-auto"
+            >
+              <UserPlus className="h-5 w-5" aria-hidden />
+              {nextPart ? `Create a free account for ${PART_NOUN} ${partIndex + 2}` : 'Create a free account to finish'}
+            </Link>
+          ) : (
+            <p className="mx-auto mt-5 max-w-md text-sm text-gray-600 dark:text-gray-400">Finish every section here first.</p>
+          )}
+          <p className="mx-auto mt-3 max-w-md text-sm text-gray-600 dark:text-gray-400">
+            {nextPart
+              ? `Next: ${nextPart.title} (${nextPart.videoTitles.join(' and ')}, ${nextPart.minutes} min). Your progress on this ${PART_NOUN.toLowerCase()} comes with you.`
+              : `Your progress comes with you${exitQuizHref ? `, and the exit quiz for ${topicTitle} opens` : ''}.`}{' '}
+            Already have one?{' '}
+            <Link href={guest.signinHref} className="font-medium text-accent hover:text-accent-hover dark:text-accent-muted">Sign in</Link>
+          </p>
+        </>
+      ) : nextPart ? (
         <>
           <button
             type="button"
@@ -1302,6 +1375,7 @@ export default function VideoLessonPlayer({
 
   return (
     <div>
+      {guestBanner}
       {header}
       <div className="grid gap-4 lg:grid-cols-[minmax(0,1fr)_320px]">
         <div className="min-w-0">
@@ -1351,7 +1425,7 @@ export default function VideoLessonPlayer({
               Take the exit quiz <ArrowRight className="h-4 w-4" aria-hidden />
             </Link>
           )}
-          <PreferVideoToggle />
+          {!guest && <PreferVideoToggle />}
         </div>
       </div>
     </div>

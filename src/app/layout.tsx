@@ -6,6 +6,7 @@ import "./globals.css";
 import "katex/dist/katex.min.css";
 import { Providers } from "@/components/providers";
 import { Navbar } from "@/components/navbar";
+import McatCourseStripGate from "@/components/mcat/McatCourseStripGate";
 import { CookieConsent } from "@/components/cookie-consent";
 import GoogleAnalytics from "@/components/GoogleAnalytics";
 import MicrosoftClarity from "@/components/MicrosoftClarity";
@@ -174,6 +175,7 @@ export default function RootLayout({
               Skip to content
             </a>
             <Navbar />
+            <McatCourseStripGate />
             <main id="main-content" className="flex-1">{children}</main>
             <Footer />
           </div>

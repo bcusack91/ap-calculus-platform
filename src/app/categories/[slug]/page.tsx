@@ -5,6 +5,8 @@ import type { Metadata } from 'next'
 import { breadcrumbJsonLd } from '@/lib/jsonld'
 import { ArticleByline } from '@/components/ArticleByline'
 import { visibleTopics } from '@/lib/course-hub-sections'
+import { McatSectionLessons } from '@/components/mcat/McatLessonSections'
+import { MCAT_COURSE_SLUG } from '@/lib/mcat-sections'
 
 // ISR: revalidate content every hour
 export const revalidate = 3600
@@ -85,6 +87,8 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
         },
         orderBy: { order: 'asc' },
         include: {
+          // A topic's own lessons, listed on an MCAT section's page.
+          subtopics: { orderBy: { order: 'asc' }, select: { slug: true, title: true } },
           _count: {
             select: {
               exampleProblems: true,
@@ -103,6 +107,37 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
   // Legacy (308) and retired topic rows are never listed: they bounce to the
   // canonical topic when clicked (src/lib/legacy-topic-redirects.ts).
   category.topics = visibleTopics(category.topics)
+
+  // An MCAT section: the five sections as tabs, then each subject with its
+  // lessons under it (owner, 2026-12-04). Every other course keeps the page below.
+  if (category.course.slug === MCAT_COURSE_SLUG) {
+    const sections = await prisma.category.findMany({
+      where: { courseId: category.courseId },
+      orderBy: { order: 'asc' },
+      select: { slug: true, name: true },
+    })
+    return (
+      <div className="container py-10">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(breadcrumbJsonLd([
+              { name: 'Home', url: '/' },
+              { name: category.course.name, url: `/courses/${category.course.slug}` },
+              { name: category.name, url: `/categories/${category.slug}` },
+            ])),
+          }}
+        />
+        <McatSectionLessons
+          current={category.slug}
+          name={category.name}
+          description={category.description}
+          sections={sections}
+          subjects={category.topics.map((t) => ({ slug: t.slug, title: t.title, lessons: visibleTopics(t.subtopics) }))}
+        />
+      </div>
+    )
+  }
 
   // Map course colors to Tailwind classes
   const colorMap: Record<string, { bg: string; gradient: string; border: string }> = {

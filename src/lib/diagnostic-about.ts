@@ -173,7 +173,7 @@ export const DIAGNOSTIC_ABOUT: Record<string, DiagnosticAboutConfig> = {
   'mcat-diagnostic': {
     displayName: 'MCAT',
     courseSlugs: ['mcat-prep'],
-    links: [{ href: '/mcat-practice', label: 'Practice questions' }, { href: '/mcat-unit-tests', label: 'Unit tests' }, { href: '/mcat-study-plans', label: 'Study plans' }, { href: '/mcat-daily-question', label: 'Daily question' }, { href: '/mcat-score-predictor', label: 'Score predictor' }],
+    links: [{ href: '/mcat-practice', label: 'Practice questions' }, { href: '/mcat-unit-tests', label: 'Subject tests' }, { href: '/mcat-study-plans', label: 'Study plans' }, { href: '/mcat-daily-question', label: 'Daily question' }, { href: '/mcat-score-predictor', label: 'Score predictor' }],
   },
   'ochem-diagnostic': {
     rotatesForms: true,

@@ -76,6 +76,8 @@ export interface UnitTestsClientProps {
 }
 
 export default function UnitTestsClient({ config, theme }: UnitTestsClientProps) {
+  // What the tests are called here (MCAT: "subject tests"; see CourseUnitTestConfig.naming).
+  const naming = config.naming ?? { plural: 'Unit Tests', singular: 'unit test', unit: 'unit', exam: 'AP' }
   const variantCount = variantCountFor(config)
   // ?unit=<id> deep link — a UNIT_TEST assignment targeting a specific unit
   // lands here. Highlight and scroll to that unit rather than auto-starting:
@@ -248,13 +250,13 @@ export default function UnitTestsClient({ config, theme }: UnitTestsClientProps)
               ← Back to {config.courseTitle}
             </Link>
             <div className={`mt-4 mb-3 inline-flex items-center gap-2 rounded-full ${badgeClass}`}>
-              📝 Unit Tests
+              📝 {naming.plural}
             </div>
             <h1 className="mb-3 text-3xl font-black tracking-tight text-gray-900 sm:text-4xl md:text-5xl dark:text-white">
-              {config.courseTitle} Unit Tests
+              {config.courseTitle} {naming.plural}
             </h1>
             <p className="mx-auto max-w-2xl text-base text-gray-600 sm:text-lg dark:text-gray-400">
-              Pick a unit to drill it head-on. Each unit has{' '}
+              Pick a {naming.unit} to drill it head-on. Each {naming.unit} has{' '}
               <span className="font-semibold text-gray-800 dark:text-gray-200">
                 {variantCount} different test variations
               </span>{' '}
@@ -286,12 +288,12 @@ export default function UnitTestsClient({ config, theme }: UnitTestsClientProps)
           </div>
 
           <div className={`mx-auto mt-10 max-w-3xl rounded-2xl border p-6 text-sm ${accentBlock}`}>
-            <p className="font-semibold">How unit tests work</p>
+            <p className="font-semibold">How {naming.singular}s work</p>
             <ul className="mt-2 list-inside list-disc space-y-1">
-              <li>Focused on a single AP unit, between a single-topic quiz and the full diagnostic.</li>
-              <li>{variantCount} variations per unit — pick a fresh variation any time you retake.</li>
-              <li>Roughly 90 seconds per question — the same pacing as the AP exam.</li>
-              <li>You&apos;ll get a unit-level score, recommended topics to review, and a question-by-question explanation.</li>
+              <li>Focused on a single {naming.exam} {naming.unit}, between a single-topic quiz and the full diagnostic.</li>
+              <li>{variantCount} variations per {naming.unit} — pick a fresh variation any time you retake.</li>
+              <li>Roughly 90 seconds per question — the same pacing as the {naming.exam} exam.</li>
+              <li>You&apos;ll get a {naming.unit}-level score, recommended topics to review, and a question-by-question explanation.</li>
             </ul>
           </div>
         </section>
@@ -313,7 +315,7 @@ export default function UnitTestsClient({ config, theme }: UnitTestsClientProps)
             <div className="mb-4 flex items-center justify-between">
               <button
                 onClick={() => {
-                  if (window.confirm('Quit this unit test? Your progress will not be saved.')) goToMenu()
+                  if (window.confirm(`Quit this ${naming.singular}? Your progress will not be saved.`)) goToMenu()
                 }}
                 className="text-sm font-medium text-gray-500 hover:text-rose-600 dark:text-gray-400 dark:hover:text-rose-400"
               >

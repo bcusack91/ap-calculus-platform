@@ -492,3 +492,45 @@ function recapCards(meta: StepMeta, lookup: ReviewCardLookup | undefined): { rev
   const cards = lookup(meta.lesson, meta.video)
   return cards && cards.length > 0 ? { reviewCards: cards.map((c) => ({ front: c.front, back: c.back })) } : {}
 }
+
+// ── The same "done" rule on what the page holds (no answer keys) ──────────
+
+/**
+ * stepDone for a StudentStep: watched (or an excused solution section) and
+ * every checkpoint settled. The guest player (one free module without an
+ * account, src/lib/video-lesson-guest.ts) keeps its progress in the browser,
+ * so it works out the resume point and "module finished" from this.
+ */
+export function studentStepDone(steps: readonly StudentStep[], i: number, progress: ProgressSteps): boolean {
+  const step = steps[i]
+  if (!step) return false
+  const record = (s: StudentStep, q: StudentQuestion) => progress[s.clipId]?.answered?.[String(q.index)]
+  const answered = step.questions.every((q) => {
+    const a = record(step, q)
+    return !!a && (a.correct || !!a.exempt || q.kind === 'numeric' || (a.attempts ?? 1) >= 2)
+  })
+  if (!answered) return false
+  if (isClipWatched(progress[step.clipId]?.ranges ?? [], step.durationSec)) return true
+  const k = problemStepOf(steps.map((s) => s.role), i)
+  if (k === -1) return false
+  const prob = steps[k]
+  const results = prob.questions.map((q) => {
+    const a = record(prob, q)
+    return q.kind === 'numeric'
+      ? problemResult(q, firstTryParts(a, q.parts.length))
+      : problemResult(q, a ? !!a.correct && (a.attempts ?? 1) === 1 : null)
+  })
+  return solutionExcused(step.solutionPart ?? null, results)
+}
+
+/** Every step done (a module's page is finished). */
+export function studentStepsComplete(steps: readonly StudentStep[], progress: ProgressSteps): boolean {
+  return steps.length > 0 && steps.every((_, i) => studentStepDone(steps, i, progress))
+}
+
+/** The first step not yet done (the last one when all are). */
+export function studentResumeIndex(steps: readonly StudentStep[], progress: ProgressSteps): number {
+  const i = steps.findIndex((_, k) => !studentStepDone(steps, k, progress))
+  return i === -1 ? Math.max(steps.length - 1, 0) : i
+}
+

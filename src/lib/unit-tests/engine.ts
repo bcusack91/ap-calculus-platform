@@ -36,6 +36,12 @@ export interface CourseUnitTestConfig {
   courseSlug: string         // e.g. 'ap-chemistry' (course landing page)
   courseHubHref: string      // e.g. '/ap-chemistry'
   courseTitle: string        // e.g. 'AP Chemistry'
+  /**
+   * What this page calls its tests when "unit test" means something else in
+   * the course. MCAT: "subject test" (its "unit test" is the 25-question test
+   * that ends a study plan), and its units are subjects, not AP units.
+   */
+  naming?: { plural: string; singular: string; unit: string; exam: string }
   unitTestRoute: string      // e.g. '/ap-chem-unit-tests'
   units: UnitDef[]
   pool: UnitPoolQuestion[]

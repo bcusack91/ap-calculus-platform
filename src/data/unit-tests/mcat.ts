@@ -43,6 +43,7 @@ export const MCAT_UNIT_TESTS_CONFIG: CourseUnitTestConfig = {
   courseSlug: 'mcat-prep',
   courseHubHref: '/mcat',
   courseTitle: 'MCAT',
+  naming: { plural: 'Subject Tests', singular: 'subject test', unit: 'subject', exam: 'MCAT' },
   unitTestRoute: '/mcat-unit-tests',
   units: MCAT_UNITS,
   pool,

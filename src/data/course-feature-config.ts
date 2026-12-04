@@ -257,7 +257,7 @@ export const courseUnitTestsMap: Record<string, SimpleLinkConfig> = {
   'ap-world-history': { href: '/ap-world-history-unit-tests', label: 'Unit Tests' },
   'geometry': { href: '/geometry-unit-tests', label: 'Unit Tests' },
   'grade-8-math': { href: '/grade8-math-unit-tests', label: 'Unit Tests' },
-  'mcat': { href: '/mcat-unit-tests', label: 'Unit Tests' },
+  'mcat': { href: '/mcat-unit-tests', label: 'Subject Tests' },
   'organic-chemistry-1': { href: '/ochem1-unit-tests', label: 'Unit Tests' },
   'organic-chemistry-2': { href: '/ochem2-unit-tests', label: 'Unit Tests' },
   'pre-algebra': { href: '/prealgebra-unit-tests', label: 'Unit Tests' },

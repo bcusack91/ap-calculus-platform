@@ -124,6 +124,56 @@ export function planFromGenericPayload(body: unknown, courseKey: string): PlanSt
   }
 }
 
+/**
+ * A step that follows the plan's topics (the unit test, the next diagnostic):
+ * a link when it is the step to do, plain text while it is still ahead.
+ */
+function PlanStepRow({
+  icon,
+  name,
+  state,
+  doneLabel,
+  laterLabel,
+  href,
+  rowHover,
+  todo,
+  testId,
+}: {
+  icon: string
+  name: string
+  state: 'done' | 'todo' | 'later'
+  doneLabel: string
+  laterLabel: string
+  href: string
+  rowHover: string
+  todo: string
+  testId: string
+}) {
+  const inner = (
+    <>
+      <div className="flex items-center gap-3">
+        <span className="text-lg" aria-hidden>{state === 'done' ? '✅' : icon}</span>
+        <span className={`font-medium ${state === 'done' ? 'text-green-900 dark:text-green-300' : state === 'later' ? 'text-gray-500 dark:text-gray-400' : 'text-gray-900 dark:text-gray-100'}`}>
+          {name}
+        </span>
+      </div>
+      <span className={`shrink-0 text-sm font-semibold ${state === 'done' ? 'text-green-700 dark:text-green-400' : state === 'later' ? 'font-normal text-gray-500 dark:text-gray-400' : todo}`}>
+        {state === 'done' ? doneLabel : state === 'later' ? laterLabel : 'To do →'}
+      </span>
+    </>
+  )
+  const base = 'flex items-center justify-between gap-3 rounded-xl border px-4 py-3'
+  return (
+    <li data-testid={testId} data-state={state}>
+      {state === 'todo' ? (
+        <Link href={href} className={`${base} transition border-gray-200 dark:border-gray-600 ${rowHover}`}>{inner}</Link>
+      ) : (
+        <div className={`${base} ${state === 'done' ? 'border-green-200 bg-green-50 dark:border-green-800 dark:bg-green-900/20' : 'border-dashed border-gray-200 dark:border-gray-700'}`}>{inner}</div>
+      )}
+    </li>
+  )
+}
+
 interface CourseStudyPlanProps {
   /** CLASS_PLAN_COURSES key (e.g. 'calcab', 'sat') — plan-status's `courseKey`. */
   courseKey: string
@@ -136,6 +186,8 @@ interface CourseStudyPlanProps {
   accent?: CourseStudyPlanAccent
   /** Wrapper classes; defaults to a page-width container for hub pages. */
   className?: string
+  /** Leave out the mistake-log and practice-set rows: the page lists them itself (the MCAT home's Practice and Track groups). */
+  hideToolLinks?: boolean
 }
 
 /**
@@ -155,6 +207,7 @@ export default function CourseStudyPlan({
   diagnosticHref,
   accent,
   className = 'container pb-8',
+  hideToolLinks = false,
 }: CourseStudyPlanProps) {
   const { status } = useSession()
   const [plan, setPlan] = useState<PlanStatus | null>(null)
@@ -375,7 +428,7 @@ export default function CourseStudyPlan({
         )}
 
         {/* Missed and flagged questions, until answered correctly twice (MCAT, SAT, every AP course) */}
-        {status === 'authenticated' && loaded && hubToolCourse(courseKey, courseSlug) && (
+        {!hideToolLinks && status === 'authenticated' && loaded && hubToolCourse(courseKey, courseSlug) && (
           <Link
             href={mistakesHref(hubToolCourse(courseKey, courseSlug)!)}
             className="flex items-center gap-2 rounded-xl border border-gray-200 bg-white px-4 py-3 text-sm text-gray-700 transition hover:border-accent-muted hover:text-accent focus:outline-none focus-visible:ring-2 focus-visible:ring-accent-ring dark:border-gray-700 dark:bg-gray-800 dark:text-gray-200"
@@ -388,7 +441,7 @@ export default function CourseStudyPlan({
         )}
 
         {/* Custom question bank: pick sections (AP: units), topics, difficulty, timed or tutor (MCAT, SAT, every AP course) */}
-        {status === 'authenticated' && loaded && hubToolCourse(courseKey, courseSlug) && (
+        {!hideToolLinks && status === 'authenticated' && loaded && hubToolCourse(courseKey, courseSlug) && (
           <Link
             href={qbankHref(hubToolCourse(courseKey, courseSlug)!)}
             className="flex items-center gap-2 rounded-xl border border-gray-200 bg-white px-4 py-3 text-sm text-gray-700 transition hover:border-accent-muted hover:text-accent focus:outline-none focus-visible:ring-2 focus-visible:ring-accent-ring dark:border-gray-700 dark:bg-gray-800 dark:text-gray-200"
@@ -451,6 +504,31 @@ export default function CourseStudyPlan({
                   </Link>
                 </li>
               ))}
+              {/* After the topics: the unit test, then the next diagnostic, so the whole loop is on the page. */}
+              {plan!.unitTest && (
+                <PlanStepRow
+                  icon="📝"
+                  name={`${unitTestName(plan!.unitTest)[0].toUpperCase()}${unitTestName(plan!.unitTest).slice(1)} (${plan!.unitTest.questionCount} questions)`}
+                  state={plan!.unitTest.passed ? 'done' : allDone ? 'todo' : 'later'}
+                  doneLabel="Passed"
+                  laterLabel="After your topics"
+                  href={plan!.unitTest.path}
+                  rowHover={a.rowHover}
+                  todo={a.todo}
+                  testId="plan-step-unit-test"
+                />
+              )}
+              <PlanStepRow
+                icon="🩺"
+                name={`Next ${label} diagnostic`}
+                state={allDone && !unitTestIsNextStep(plan!.unitTest, plan!.canRetakeDiagnostic, { requireAvailable: false }) ? 'todo' : 'later'}
+                doneLabel=""
+                laterLabel={plan!.unitTest && !plan!.unitTest.passed ? `After the ${unitTestName(plan!.unitTest)}` : 'After your topics'}
+                href={diagHref}
+                rowHover={a.rowHover}
+                todo={a.todo}
+                testId="plan-step-diagnostic"
+              />
             </ul>
             {!allDone && (
               <p className="mt-4 text-xs text-gray-500 dark:text-gray-400">

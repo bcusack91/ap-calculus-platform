@@ -1,9 +1,9 @@
 import Link from 'next/link'
-import CourseUniqueIntro from '@/components/CourseUniqueIntro'
 import type { Metadata } from 'next'
 import MCATOrganSystemChart from '@/components/MCATOrganSystemChart'
 import { InArticleAd } from '@/components/ad-banner'
-import CourseToolGrid from '@/components/CourseToolGrid'
+import McatToolGroups from '@/components/mcat/McatToolGroups'
+import { McatHubTop, SignedOutOnly } from '@/components/mcat/McatAudience'
 import { courseJsonLd } from '@/lib/jsonld'
 import CourseHero from '@/components/CourseHero'
 
@@ -17,181 +17,10 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'MCAT Prep | Free MCAT Practice & Review',
     description:
-      'Master the MCAT with practice questions across all 4 sections, diagnostic assessments, interactive lessons for 29 topics, and personalized study plans.',
+      'Master the MCAT with a free diagnostic, a study plan built from it, lessons and flashcards for every topic, and practice across all 4 sections.',
     url: 'https://www.studymondo.com/mcat',
   },
 }
-
-const features = [
-  {
-    title: 'Full-Length Exam',
-    description: 'A passage-based, four-section simulation with two-pane passage reading and section-aware 472–528 scoring — the real test-day format.',
-    href: '/mcat-full-length',
-    icon: (
-      <svg className="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 17v-2m3 2v-4m3 4v-6m2 10H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
-      </svg>
-    ),
-    color: 'from-indigo-500 to-blue-600',
-    stats: '4 sections · 472–528 scaled',
-  },
-  {
-    title: 'CARS Practice',
-    description: 'Full-length humanities and social-science passages with answer explanations — the timed passage reps the CARS section demands.',
-    href: '/mcat-cars',
-    icon: (
-      <svg className="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
-      </svg>
-    ),
-    color: 'from-purple-500 to-pink-500',
-    stats: '76 passages · humanities + soc sci',
-  },
-  {
-    title: 'Chem/Phys Passage Practice',
-    description: 'Experimental, data-table passages across general chemistry, physics, organic, and biochemistry — with full answer explanations.',
-    href: '/mcat-chem-phys',
-    icon: (
-      <svg className="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z" />
-      </svg>
-    ),
-    color: 'from-orange-500 to-red-600',
-    stats: 'experimental passages',
-  },
-  {
-    title: 'Bio/Biochem Passage Practice',
-    description: 'Lab-driven passages — gels, enzyme kinetics, ELISA, PCR — across biochemistry, molecular biology, genetics, and physiology.',
-    href: '/mcat-bio-biochem',
-    icon: (
-      <svg className="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M7 4v16M7 4c2 1.5 8 1.5 10 0M7 12c2 1.5 8 1.5 10 0M7 20c2-1.5 8-1.5 10 0M17 4v16" />
-      </svg>
-    ),
-    color: 'from-emerald-500 to-green-600',
-    stats: 'experimental passages',
-  },
-  {
-    title: 'Psych/Soc Passage Practice',
-    description: 'Research-study passages with results tables across psychology, sociology, and the biological basis of behavior.',
-    href: '/mcat-psych-soc',
-    icon: (
-      <svg className="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z M9.5 9.5a2.5 2.5 0 115 0c0 1.5-1 2-2.5 3M12 16.5h.01" />
-      </svg>
-    ),
-    color: 'from-indigo-500 to-purple-600',
-    stats: 'study-based passages',
-  },
-  {
-    title: 'Practice Questions',
-    description: 'Section-specific MCAT practice with passage-based and discrete questions across all four sections.',
-    href: '/mcat-practice',
-    icon: (
-      <svg className="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
-      </svg>
-    ),
-    color: 'from-emerald-500 to-teal-500',
-    stats: 'Single-section drills',
-  },
-  {
-    title: 'Diagnostic Test',
-    description: 'Quick assessment across all MCAT domains to identify your strengths and weak areas with a personalized study plan.',
-    href: '/mcat-diagnostic',
-    icon: (
-      <svg className="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4" />
-      </svg>
-    ),
-    color: 'from-blue-500 to-indigo-500',
-    stats: '45 questions · 55 min',
-  },
-  {
-    title: 'Interactive Lessons',
-    description: 'Step-by-step lessons for every MCAT topic with practice problems, explanations, and review questions.',
-    href: '/courses/mcat-prep',
-    icon: (
-      <svg className="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
-      </svg>
-    ),
-    color: 'from-amber-500 to-orange-500',
-    stats: '29 topics · 170+ lesson parts',
-  },
-  {
-    title: 'Study schedules',
-    description: 'Pre-built 3-month, 6-month, and 12-month study schedules with daily tasks, auto-populated to your dashboard.',
-    href: '/mcat-study-plans',
-    icon: (
-      <svg className="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
-      </svg>
-    ),
-    color: 'from-cyan-500 to-blue-500',
-    stats: '3 templates · 3–12 months',
-  },
-  {
-    title: 'Daily question',
-    description: 'A fresh MCAT question every day from a rotating section. Build consistency with daily practice.',
-    href: '/mcat-daily-question',
-    icon: (
-      <svg className="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
-      </svg>
-    ),
-    color: 'from-rose-500 to-pink-500',
-    stats: '1 question · Daily',
-  },
-  {
-    title: 'Score Predictor',
-    description: 'Project your MCAT score from ongoing quiz performance and mastery progress across sections.',
-    href: '/mcat-score-predictor',
-    icon: (
-      <svg className="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M3 3v18h18M7 14l3-3 3 2 4-5" />
-      </svg>
-    ),
-    color: 'from-teal-500 to-emerald-500',
-    stats: 'Live estimate · 472-528',
-  },
-  {
-    title: 'Reference Sheets',
-    description: 'High-yield equations, constants, amino acids, hormones, neurotransmitters, and theories worth memorizing cold — organized by section.',
-    href: '/mcat-reference',
-    icon: (
-      <svg className="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M4 6h16M4 10h16M4 14h10M4 18h10" />
-      </svg>
-    ),
-    color: 'from-cyan-500 to-blue-500',
-    stats: '3 sheets · 200+ facts',
-  },
-  {
-    title: 'Flashcards',
-    description: 'Spaced-repetition decks across every subject — amino acids, enzyme kinetics, organ systems, psych/soc, and more.',
-    href: '/flashcards/review/start',
-    icon: (
-      <svg className="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M5 4h14a1 1 0 011 1v10a1 1 0 01-1 1H5a1 1 0 01-1-1V5a1 1 0 011-1zm3 16h8" />
-      </svg>
-    ),
-    color: 'from-fuchsia-500 to-purple-600',
-    stats: 'spaced repetition',
-  },
-  {
-    title: 'Your Study Time',
-    description: 'See how much time you have put in: lessons, entrance and exit quizzes, flashcards and tests, for the last 7 days, the last 30 days or all time.',
-    href: '/study-time?course=mcat',
-    icon: (
-      <svg className="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
-      </svg>
-    ),
-    color: 'from-violet-500 to-indigo-500',
-    stats: 'Sign in to see yours',
-  },
-]
 
 const sections = [
   {
@@ -279,47 +108,25 @@ export default function MCATLandingPage() {
           canonicalPath: '/mcat',
         })) }}
       />
-      {/* Hero */}
-      <CourseUniqueIntro slug="mcat" />
-      <CourseHero
-        courseName='MCAT'
-        tagline='Practice questions across all 4 MCAT sections, diagnostic assessments, 170+ interactive lesson parts, study schedules, and daily practice.'
-        primaryCta={{ href: '/mcat-diagnostic', label: 'Start with the free diagnostic' }}
-        secondaryCta={{ href: '/mcat-practice', label: 'Practice Questions' }}
-        accentFrom="emerald"
-        accentTo="teal"
-        leadWord='Conquer the'
+      {/* Top: a visitor gets the hero (owner, 2026-12-04: no intro paragraphs above it); a signed-in student gets their next step and study plan */}
+      <McatHubTop
+        visitor={
+          <>
+            <CourseHero
+              courseName='MCAT'
+              tagline='A free diagnostic, a study plan built from it, lessons and flashcards for every topic, and practice across all 4 sections.'
+              primaryCta={{ href: '/mcat-diagnostic', label: 'Start with the free diagnostic' }}
+              secondaryCta={{ href: '/mcat-practice', label: 'Practice Questions' }}
+              accentFrom="emerald"
+              accentTo="teal"
+              leadWord='Conquer the'
+            />
+          </>
+        }
       />
 
-      {/* Features Grid */}
-      <section className="container pb-12">
-        <div className="mx-auto max-w-5xl">
-          <div className="grid gap-6 sm:grid-cols-2">
-            {features.map(f => (
-              <Link
-                key={f.title}
-                href={f.href}
-                className="group rounded-2xl border border-gray-200 bg-white p-6 shadow-sm transition hover:shadow-lg dark:border-gray-700 dark:bg-gray-800"
-              >
-                <div className="mb-4 flex items-center justify-between">
-                  <div
-                    className={`flex h-12 w-12 items-center justify-center rounded-xl bg-gradient-to-r text-white ${f.color}`}
-                  >
-                    {f.icon}
-                  </div>
-                  <span className="text-xs font-medium text-gray-400 dark:text-gray-400">
-                    {f.stats}
-                  </span>
-                </div>
-                <h3 className="mb-1 text-lg font-bold text-gray-900 group-hover:text-emerald-600 dark:text-white dark:group-hover:text-emerald-400">
-                  {f.title}
-                </h3>
-                <p className="text-sm text-gray-600 dark:text-gray-400">{f.description}</p>
-              </Link>
-            ))}
-          </div>
-        </div>
-      </section>
+      {/* Everything else, in four groups (src/lib/mcat-nav.ts) */}
+      <McatToolGroups />
 
       <div className="container pb-12">
         <div className="mx-auto max-w-2xl">
@@ -327,6 +134,8 @@ export default function MCATLandingPage() {
         </div>
       </div>
 
+      {/* For visitors: what the exam covers. A signed-in student's page ends at the four groups. */}
+      <SignedOutOnly>
       {/* What's Covered */}
       <section className="container pb-12">
         <div className="mx-auto max-w-5xl">
@@ -417,7 +226,7 @@ export default function MCATLandingPage() {
           </div>
         </div>
       </section>
-      <CourseToolGrid courseSlug="mcat-prep" />
+      </SignedOutOnly>
     </div>
   )
 }

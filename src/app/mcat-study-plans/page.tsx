@@ -96,10 +96,10 @@ export default function MCATStudyPlansPage() {
             MCAT Prep
           </Link>
           <h1 className="mb-3 text-3xl font-black tracking-tight text-gray-900 sm:text-4xl dark:text-white">
-            MCAT Study Plan Templates
+            MCAT Study Schedules
           </h1>
           <p className="text-gray-600 dark:text-gray-400">
-            Choose a pre-built study schedule that fits your timeline. Each plan includes
+            Choose a pre-built study schedule that fits your timeline. Each schedule includes
             lessons, quizzes, practice sections, and review tasks — automatically scheduled
             for you.
           </p>
@@ -108,7 +108,7 @@ export default function MCATStudyPlansPage() {
         {/* Success Banner */}
         {success && (
           <div className="mx-auto mb-8 max-w-lg rounded-xl bg-green-100 p-4 text-center text-green-800 dark:bg-green-900/30 dark:text-green-300">
-            <p className="font-semibold">Plan adopted! Redirecting to your dashboard…</p>
+            <p className="font-semibold">Schedule added! Redirecting to your dashboard…</p>
           </div>
         )}
 
@@ -238,7 +238,7 @@ export default function MCATStudyPlansPage() {
                         </p>
                       ) : (
                         <p className="rounded-lg bg-gray-50 p-2.5 text-xs text-gray-600 dark:bg-gray-700/50 dark:text-gray-300">
-                          No exam date set — tasks follow the template&apos;s full {plan.durationWeeks}-week schedule. Add your test date above to fit the plan to it.
+                          No exam date set — tasks follow the template&apos;s full {plan.durationWeeks}-week schedule. Add your test date above to fit the schedule to it.
                         </p>
                       )}
                       <button
@@ -246,7 +246,7 @@ export default function MCATStudyPlansPage() {
                         disabled={!!adopting}
                         className="w-full rounded-xl bg-gradient-to-r from-emerald-600 to-teal-600 py-2.5 font-semibold text-white shadow transition hover:shadow-lg disabled:opacity-50"
                       >
-                        {adopting === plan.id ? 'Creating Plan…' : 'Start This Plan'}
+                        {adopting === plan.id ? 'Creating schedule…' : 'Start this schedule'}
                       </button>
                       <button
                         onClick={() => setSelectedPlan(null)}
@@ -260,7 +260,7 @@ export default function MCATStudyPlansPage() {
                       onClick={() => setSelectedPlan(plan.id)}
                       className="w-full rounded-xl border-2 border-emerald-500 py-2.5 font-semibold text-emerald-600 transition hover:bg-emerald-50 dark:text-emerald-400 dark:hover:bg-emerald-900/20"
                     >
-                      Select Plan
+                      Select schedule
                     </button>
                   )}
                 </div>
@@ -272,7 +272,7 @@ export default function MCATStudyPlansPage() {
         {/* Footer Info */}
         <div className="mx-auto mt-10 max-w-2xl text-center text-sm text-gray-500 dark:text-gray-400">
           <p>
-            Plans are added to your{' '}
+            Schedules are added to your{' '}
             <Link href="/dashboard" className="font-medium text-emerald-600 hover:underline dark:text-emerald-400">
               dashboard
             </Link>{' '}
