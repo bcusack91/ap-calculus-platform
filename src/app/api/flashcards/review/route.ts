@@ -12,6 +12,7 @@ import { yieldPrefsFor } from '@/lib/flashcard-yield-prefs'
 import { applyFlashcardRating } from '@/lib/flashcard-rating'
 import { interleaveCards } from '@/lib/user-flashcard-ids'
 import { earlierDue, loadOwnQueue, ownCardAsReviewRow } from '@/lib/user-flashcards'
+import { schedulerPrefsForUser } from '@/lib/flashcard-scheduler-server'
 
 /**
  * POST /api/flashcards/review
@@ -119,6 +120,8 @@ export async function GET(req: NextRequest) {
     // Only the yield tiers this student opted into reach any queue query below.
     const prefs = await yieldPrefsFor(session.user.id)
     const yieldWhere = servedProgressWhere(prefs)
+    // Sent with every queue so button previews and offline ratings use the student's scheduler.
+    const scheduler = await schedulerPrefsForUser(session.user.id)
 
     // Build query
     const now = new Date()
@@ -176,6 +179,7 @@ export async function GET(req: NextRequest) {
       const ownNew = own.cards.filter((c) => c.reviewCount === 0).length
       return NextResponse.json({
         cards: own.cards.map(ownCardAsReviewRow),
+        scheduler,
         stats: {
           total: own.total,
           due: own.due,
@@ -263,6 +267,7 @@ export async function GET(req: NextRequest) {
       if (ownParam === null) {
         return NextResponse.json({
           cards: siteRows,
+          scheduler,
           stats: {
             total: totalCards,
             // "Due" is today's remaining workload under the daily limits.
@@ -284,6 +289,7 @@ export async function GET(req: NextRequest) {
       const own = await loadOwnQueue(session.user.id, { now, endOfStudentDay, take: includeOwn ? ownTake : 0 })
       return NextResponse.json({
         cards: includeOwn ? interleaveCards<unknown>(siteRows, own.cards.map(ownCardAsReviewRow)) : siteRows,
+        scheduler,
         stats: {
           total: totalCards,
           due: dailyState.dueToday,
@@ -372,6 +378,7 @@ export async function GET(req: NextRequest) {
 
     return NextResponse.json({
       cards: dueCards,
+      scheduler,
       stats: {
         total: totalCards,
         due: dueCount,

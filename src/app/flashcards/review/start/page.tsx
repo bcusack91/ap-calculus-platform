@@ -9,7 +9,8 @@ import { CardCheckBanner } from '@/components/CardCheckBanner'
 import { FLASHCARD_UNLOCK_RULE, topicFlashcardBrowseHref } from '@/lib/flashcard-links'
 import ReactMarkdown from 'react-markdown'
 import { escapeCurrencyMath } from '@/lib/escape-currency-math'
-import { previewIntervals, formatIntervalShort } from '@/lib/spaced-repetition'
+import { formatIntervalShort } from '@/lib/spaced-repetition'
+import { parseSchedulerPrefs, previewSchedule, STANDARD_SCHEDULER, type SchedulerPrefs } from '@/lib/flashcard-scheduler'
 import remarkMath from 'remark-math'
 import rehypeKatex from 'rehype-katex'
 import 'katex/dist/katex.min.css'
@@ -68,6 +69,10 @@ interface FlashcardProgress {
   isMinuteInterval?: boolean
   nextReview: Date | string
   reviewCount: number
+  /** FSRS memory and last rating time (used only under the FSRS scheduler). */
+  fsrsStability?: number | null
+  fsrsDifficulty?: number | null
+  lastReviewed?: Date | string | null
   flashcard: Flashcard
 }
 
@@ -127,6 +132,8 @@ function FlashcardReviewSession() {
   const ownOnly = !topicSlug && searchParams.get('mine') === '1'
   const [includeOwn, setIncludeOwn] = useIncludeOwnCards()
   const [cards, setCards] = useState<FlashcardProgress[]>([])
+  // The student's scheduler (standard or FSRS): sent with the queue, cached with the offline pack.
+  const [scheduler, setScheduler] = useState<SchedulerPrefs>(STANDARD_SCHEDULER)
   const [currentIndex, setCurrentIndex] = useState(0)
   const [isFlipped, setIsFlipped] = useState(false)
   const [showHint, setShowHint] = useState(false)
@@ -179,6 +186,7 @@ function FlashcardReviewSession() {
       return
     }
     packOwnerRef.current = pack.userId
+    setScheduler(parseSchedulerPrefs(pack.scheduler))
     setOfflineNoPack(false)
     const now = Date.now()
     const scoped = filterOfflineCards(pack.cards, { topicSlug, ownOnly, includeOwn })
@@ -216,7 +224,7 @@ function FlashcardReviewSession() {
       if (!res.ok) return
       const data = await res.json()
       if (!Array.isArray(data.cards)) return
-      if (await savePack({ userId, savedAt: Date.now(), cards: data.cards })) {
+      if (await savePack({ userId, savedAt: Date.now(), cards: data.cards, scheduler: parseSchedulerPrefs(data.scheduler) })) {
         packSavedAtRef.current = Date.now()
         packOwnerRef.current = userId
       }
@@ -249,6 +257,7 @@ function FlashcardReviewSession() {
       setOffline(false)
       setOfflineNoPack(false)
       setCards(data.cards)
+      setScheduler(parseSchedulerPrefs(data.scheduler))
       setStats(data.stats)
       // A fresh fetch already includes every card that is due now, and the
       // server re-serves not-yet-due learning cards once they are.
@@ -402,7 +411,7 @@ function FlashcardReviewSession() {
     const owner = userId ?? packOwnerRef.current
     const now = Date.now()
     const tzOffset = new Date().getTimezoneOffset()
-    const local = applyLocalRating(card, rating, now, tzOffset)
+    const local = applyLocalRating(card, rating, now, tzOffset, scheduler)
     const saved = owner
       ? await enqueueRating({
           id: newRatingId(),
@@ -480,6 +489,9 @@ function FlashcardReviewSession() {
           isMinuteInterval: p.isMinuteInterval,
           reviewCount: p.reviewCount,
           nextReview: p.nextReview,
+          fsrsStability: p.fsrsStability,
+          fsrsDifficulty: p.fsrsDifficulty,
+          lastReviewed: p.lastReviewed,
         }
         nextPending = scheduleReturn(pending, updated, result.interval, cardId)
       }
@@ -816,12 +828,7 @@ function FlashcardReviewSession() {
             topicTitle={currentCard.flashcard.topic.title}
             onRate={handleRating}
             reviewing={reviewing}
-            intervals={previewIntervals(
-              currentCard.easeFactor,
-              currentCard.interval,
-              currentCard.repetitions,
-              currentCard.isMinuteInterval ?? false,
-            )}
+            intervals={previewSchedule(currentCard, { prefs: scheduler, tzOffsetMinutes: new Date().getTimezoneOffset() })}
           />
         ) : (
           <>
@@ -913,12 +920,7 @@ function FlashcardReviewSession() {
             rating would produce for this card's current state (they grow as
             the card matures), not static labels. */}
         {isFlipped && (() => {
-          const preview = previewIntervals(
-            currentCard.easeFactor,
-            currentCard.interval,
-            currentCard.repetitions,
-            currentCard.isMinuteInterval ?? false,
-          )
+          const preview = previewSchedule(currentCard, { prefs: scheduler, tzOffsetMinutes: new Date().getTimezoneOffset() })
           const buttons = [
             { key: 'again' as const, label: 'Again', time: preview.again, cls: 'bg-red-100 hover:bg-red-200 border-red-300 text-red-900 dark:bg-red-950/50 dark:hover:bg-red-900/60 dark:border-red-700 dark:text-red-200' },
             { key: 'hard' as const, label: 'Hard', time: preview.hard, cls: 'bg-orange-100 hover:bg-orange-200 border-orange-300 text-orange-900 dark:bg-orange-950/50 dark:hover:bg-orange-900/60 dark:border-orange-700 dark:text-orange-200' },
@@ -976,8 +978,17 @@ function FlashcardReviewSession() {
               <div className="text-muted-foreground">{currentCard.reviewCount}</div>
             </div>
             <div>
-              <div className="font-semibold text-foreground">Ease</div>
-              <div className="text-muted-foreground">{(currentCard.easeFactor * 100).toFixed(0)}%</div>
+              {scheduler.mode === 'fsrs' && typeof currentCard.fsrsDifficulty === 'number' ? (
+                <>
+                  <div className="font-semibold text-foreground">Difficulty</div>
+                  <div className="text-muted-foreground">{currentCard.fsrsDifficulty.toFixed(1)} / 10</div>
+                </>
+              ) : (
+                <>
+                  <div className="font-semibold text-foreground">Ease</div>
+                  <div className="text-muted-foreground">{(currentCard.easeFactor * 100).toFixed(0)}%</div>
+                </>
+              )}
             </div>
             <div>
               <div className="font-semibold text-foreground">Interval</div>

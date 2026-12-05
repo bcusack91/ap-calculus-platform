@@ -33,6 +33,8 @@ vi.mock('@/lib/prisma', () => ({
     },
     flashcardReviewLog: { create: (...a: unknown[]) => mockLogCreate(...a) },
     flashcard: { findUnique: (...a: unknown[]) => mockCardFind(...a) },
+    // The student's scheduler setting: the standard schedule.
+    user: { findUnique: async () => ({ flashcardScheduler: 'standard', flashcardDesiredRetention: null }) },
     $executeRaw: (...a: unknown[]) => mockExecuteRaw(...a),
   },
 }))

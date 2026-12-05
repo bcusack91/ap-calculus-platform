@@ -7,6 +7,7 @@ import { servedFlashcardWhere, servedProgressWhere } from '@/lib/flashcard-yield
 import { yieldPrefsFor } from '@/lib/flashcard-yield-prefs'
 import { interleaveCards } from '@/lib/user-flashcard-ids'
 import { earlierDue, loadOwnQueue, ownCardAsSessionCard } from '@/lib/user-flashcards'
+import { schedulerPrefsForUser } from '@/lib/flashcard-scheduler-server'
 
 /**
  * GET /api/flashcards/session?topicSlug=xxx&limit=20
@@ -33,6 +34,8 @@ export async function GET(req: NextRequest) {
     const drillEverything = !!topicSlug && req.nextUrl.searchParams.get('includeLowYield') === '1'
     const prefs = drillEverything ? { includeMedium: true, includeLow: true } : await yieldPrefsFor(userId)
     const yieldWhere = servedProgressWhere(prefs)
+    // Sent with the cards so the rating-button previews use the student's scheduler.
+    const scheduler = await schedulerPrefsForUser(userId)
 
     // UNSCOPED (the dashboard widget): serve only the user's own deck — cards
     // already unlocked into the active study context. The old query served
@@ -102,7 +105,7 @@ export async function GET(req: NextRequest) {
           // New badge; the SRS preview defaults match a fresh row anyway).
           progress: r.reviewCount === 0
             ? null
-            : { flashcardId: r.flashcardId, nextReview: r.nextReview, repetitions: r.repetitions, easeFactor: r.easeFactor, interval: r.interval, isMinuteInterval: r.isMinuteInterval },
+            : { flashcardId: r.flashcardId, nextReview: r.nextReview, repetitions: r.repetitions, easeFactor: r.easeFactor, interval: r.interval, isMinuteInterval: r.isMinuteInterval, fsrsStability: r.fsrsStability, fsrsDifficulty: r.fsrsDifficulty, lastReviewed: r.lastReviewed },
       }))
 
       // Student-made cards: `own=1` interleaves due own cards (they keep their
@@ -119,6 +122,7 @@ export async function GET(req: NextRequest) {
 
       return NextResponse.json({
         cards,
+        scheduler,
         stats: {
           // Today's remaining workload under the daily limits.
           dueCount: dailyState.dueToday,
@@ -153,7 +157,7 @@ export async function GET(req: NextRequest) {
           topic: { select: { slug: true, title: true } },
           progress: {
             where: { userId, context },
-            select: { flashcardId: true, nextReview: true, repetitions: true, easeFactor: true, interval: true, isMinuteInterval: true },
+            select: { flashcardId: true, nextReview: true, repetitions: true, easeFactor: true, interval: true, isMinuteInterval: true, fsrsStability: true, fsrsDifficulty: true, lastReviewed: true },
             take: 1,
           },
         },
@@ -192,6 +196,7 @@ export async function GET(req: NextRequest) {
         topicTitle: fc.topic?.title,
         progress: progressMap.get(fc.id) ?? null,
       })),
+      scheduler,
       stats: {
         dueCount: dueCards.length,
         newCount: newCards.length,

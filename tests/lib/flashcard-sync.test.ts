@@ -21,7 +21,11 @@ const mockExecuteRaw = vi.fn()
 
 const key = (w: { userId: string; flashcardId: string; context: string }) => `${w.userId}|${w.flashcardId}|${w.context}`
 
+/** The student's scheduler setting (standard unless a test switches it). */
+let schedulerSetting: { flashcardScheduler: string; flashcardDesiredRetention: number | null } = { flashcardScheduler: 'standard', flashcardDesiredRetention: null }
+
 const db = {
+  user: { findUnique: vi.fn(async () => schedulerSetting) },
   flashcard: {
     findUnique: vi.fn(async ({ where }: { where: { id: string } }) =>
       siteCards.has(where.id) ? { id: where.id, topic: { slug: 'amino-acids', category: { course: { slug: 'mcat-prep' } } } } : null,
@@ -98,11 +102,37 @@ beforeEach(() => {
   ownCards.clear()
   upsertCalls.length = 0
   failUpsertFor = null
+  schedulerSetting = { flashcardScheduler: 'standard', flashcardDesiredRetention: null }
   mockExecuteRaw.mockResolvedValue(1)
   mockAssignment.mockResolvedValue(undefined)
 })
 
 describe('POST /api/flashcards/sync', () => {
+  it('a student on FSRS: synced ratings are scheduled by FSRS and the memory is stored', async () => {
+    schedulerSetting = { flashcardScheduler: 'fsrs', flashcardDesiredRetention: 0.85 }
+    const now = Date.now()
+    await sync({
+      sentAt: now,
+      ratings: [
+        { id: 'rating-fsrs-1', cardId: 'card-a', rating: 'good', at: now - 10 * 60_000, tzOffset: 300 },
+        { id: 'rating-fsrs-2', cardId: 'card-a', rating: 'good', at: now - 4 * 60_000, tzOffset: 300 },
+      ],
+    })
+    const row = progress.get('student-1|card-a|personal')!
+    // Same 5-minute learning step, then graduation to the FSRS interval for 85% (4 days; the standard schedule gives 1).
+    expect(upsertCalls.map((c) => [c.interval, c.isMinuteInterval])).toEqual([[5, true], [4, false]])
+    expect(row.fsrsStability as number).toBeGreaterThan(2)
+    expect(row.fsrsDifficulty as number).toBeGreaterThanOrEqual(1)
+  })
+
+  it('a student on the standard schedule stores no FSRS memory', async () => {
+    const now = Date.now()
+    await sync({ sentAt: now, ratings: [{ id: 'rating-std-1', cardId: 'card-a', rating: 'good', at: now - 60_000 }] })
+    const row = progress.get('student-1|card-a|personal')!
+    expect(row.fsrsStability).toBeNull()
+    expect(row.fsrsDifficulty).toBeNull()
+  })
+
   it('applies ratings in time order regardless of array order', async () => {
     const now = Date.now()
     const res = await sync({

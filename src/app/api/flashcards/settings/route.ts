@@ -10,6 +10,8 @@ import {
   NEW_PER_DAY_MIN,
   effectiveDailyLimits,
 } from '@/lib/flashcard-daily-limits'
+import { schedulerPrefsFor } from '@/lib/flashcard-scheduler'
+import { DEFAULT_DESIRED_RETENTION, DESIRED_RETENTION_MAX, DESIRED_RETENTION_MIN } from '@/lib/fsrs'
 
 /**
  * Flashcard daily-limit settings.
@@ -22,25 +24,43 @@ import {
  * PATCH /api/flashcards/settings — update either or both limits. A field set
  *      to null resets it to the code default; an omitted field is unchanged.
  *      Bounds: newPerDay 1-500, maxReviewsPerDay 10-1000.
+ *      Advanced: `scheduler` ('standard' | 'fsrs') and `desiredRetention`
+ *      (0.70-0.97, null = 0.90), the FSRS target retention.
  */
+
+const SETTINGS_SELECT = {
+  flashcardNewPerDay: true,
+  flashcardMaxReviewsPerDay: true,
+  flashcardIncludeMediumYield: true,
+  flashcardIncludeLowYield: true,
+  flashcardScheduler: true,
+  flashcardDesiredRetention: true,
+} as const
 
 function settingsPayload(user: {
   flashcardNewPerDay: number | null
   flashcardMaxReviewsPerDay: number | null
   flashcardIncludeMediumYield: boolean
   flashcardIncludeLowYield: boolean
+  flashcardScheduler: string
+  flashcardDesiredRetention: number | null
 }) {
+  const scheduler = schedulerPrefsFor(user)
   return {
     newPerDay: user.flashcardNewPerDay,
     maxReviewsPerDay: user.flashcardMaxReviewsPerDay,
     // Exam-yield tiers: ultra-high and high always; medium (default on) and low (default off) opt-in.
     includeMediumYield: user.flashcardIncludeMediumYield,
     includeLowYield: user.flashcardIncludeLowYield,
+    // Advanced: 'standard' (the site's schedule) or 'fsrs' with a target retention.
+    scheduler: scheduler.mode,
+    desiredRetention: scheduler.desiredRetention,
     effective: effectiveDailyLimits(user),
     defaults: { newPerDay: DEFAULT_NEW_PER_DAY, maxReviewsPerDay: DEFAULT_MAX_REVIEWS_PER_DAY },
     bounds: {
       newPerDay: { min: NEW_PER_DAY_MIN, max: NEW_PER_DAY_MAX },
       maxReviewsPerDay: { min: MAX_REVIEWS_PER_DAY_MIN, max: MAX_REVIEWS_PER_DAY_MAX },
+      desiredRetention: { min: DESIRED_RETENTION_MIN, max: DESIRED_RETENTION_MAX, default: DEFAULT_DESIRED_RETENTION },
     },
   }
 }
@@ -52,7 +72,7 @@ export async function GET() {
   }
   const user = await prisma.user.findUnique({
     where: { id: session.user.id },
-    select: { flashcardNewPerDay: true, flashcardMaxReviewsPerDay: true, flashcardIncludeMediumYield: true, flashcardIncludeLowYield: true },
+    select: SETTINGS_SELECT,
   })
   if (!user) {
     return NextResponse.json({ error: 'Not found' }, { status: 404 })
@@ -100,6 +120,8 @@ export async function PATCH(request: Request) {
     flashcardMaxReviewsPerDay?: number | null
     flashcardIncludeMediumYield?: boolean
     flashcardIncludeLowYield?: boolean
+    flashcardScheduler?: 'standard' | 'fsrs'
+    flashcardDesiredRetention?: number | null
   } = {}
 
   if ('newPerDay' in body) {
@@ -131,6 +153,26 @@ export async function PATCH(request: Request) {
     }
     data.flashcardIncludeLowYield = body.includeLowYield
   }
+  if ('scheduler' in body) {
+    if (body.scheduler !== 'standard' && body.scheduler !== 'fsrs') {
+      return NextResponse.json({ error: 'scheduler must be "standard" or "fsrs"' }, { status: 400 })
+    }
+    data.flashcardScheduler = body.scheduler
+  }
+  if ('desiredRetention' in body) {
+    if (body.desiredRetention === null) {
+      data.flashcardDesiredRetention = null
+    } else {
+      const r = body.desiredRetention
+      if (typeof r !== 'number' || !Number.isFinite(r) || r < DESIRED_RETENTION_MIN || r > DESIRED_RETENTION_MAX) {
+        return NextResponse.json(
+          { error: `Target retention must be between ${Math.round(DESIRED_RETENTION_MIN * 100)}% and ${Math.round(DESIRED_RETENTION_MAX * 100)}%` },
+          { status: 400 },
+        )
+      }
+      data.flashcardDesiredRetention = Math.round(r * 100) / 100
+    }
+  }
   if (Object.keys(data).length === 0) {
     return NextResponse.json({ error: 'Nothing to update' }, { status: 400 })
   }
@@ -138,7 +180,7 @@ export async function PATCH(request: Request) {
   const user = await prisma.user.update({
     where: { id: session.user.id },
     data,
-    select: { flashcardNewPerDay: true, flashcardMaxReviewsPerDay: true, flashcardIncludeMediumYield: true, flashcardIncludeLowYield: true },
+    select: SETTINGS_SELECT,
   })
   return NextResponse.json(settingsPayload(user))
 }

@@ -27,6 +27,8 @@ const stored = {
   flashcardMaxReviewsPerDay: null,
   flashcardIncludeMediumYield: true,
   flashcardIncludeLowYield: false,
+  flashcardScheduler: 'standard',
+  flashcardDesiredRetention: null,
 }
 
 beforeEach(() => {
@@ -92,5 +94,45 @@ describe('PATCH /api/flashcards/settings includeLowYield', () => {
     expect(res.status).toBe(200)
     const data = mockUpdate.mock.calls[0][0].data
     expect(data).not.toHaveProperty('flashcardIncludeLowYield')
+  })
+})
+
+describe('advanced scheduling settings', () => {
+  it('reports the standard scheduler and a 90% target by default', async () => {
+    const { GET } = await import('@/app/api/flashcards/settings/route')
+    const json = await (await GET()).json()
+    expect(json.scheduler).toBe('standard')
+    expect(json.desiredRetention).toBe(0.9)
+    expect(json.bounds.desiredRetention).toEqual({ min: 0.7, max: 0.97, default: 0.9 })
+  })
+
+  it('switches to FSRS and back', async () => {
+    const res = await patch({ scheduler: 'fsrs' })
+    expect(res.status).toBe(200)
+    expect(mockUpdate).toHaveBeenLastCalledWith(expect.objectContaining({ data: { flashcardScheduler: 'fsrs' } }))
+    expect((await res.json()).scheduler).toBe('fsrs')
+    await patch({ scheduler: 'standard' })
+    expect(mockUpdate).toHaveBeenLastCalledWith(expect.objectContaining({ data: { flashcardScheduler: 'standard' } }))
+  })
+
+  it('rejects an unknown scheduler', async () => {
+    for (const scheduler of ['sm2', '', null, true]) {
+      expect((await patch({ scheduler })).status).toBe(400)
+    }
+    expect(mockUpdate).not.toHaveBeenCalled()
+  })
+
+  it('saves a target retention inside 70–97%, and null resets it', async () => {
+    expect((await patch({ desiredRetention: 0.85 })).status).toBe(200)
+    expect(mockUpdate).toHaveBeenLastCalledWith(expect.objectContaining({ data: { flashcardDesiredRetention: 0.85 } }))
+    expect((await patch({ desiredRetention: null })).status).toBe(200)
+    expect(mockUpdate).toHaveBeenLastCalledWith(expect.objectContaining({ data: { flashcardDesiredRetention: null } }))
+  })
+
+  it('rejects a target retention outside the bounds or not a number', async () => {
+    for (const desiredRetention of [0.5, 0.99, 85, '0.9', true]) {
+      expect((await patch({ desiredRetention })).status).toBe(400)
+    }
+    expect(mockUpdate).not.toHaveBeenCalled()
   })
 })

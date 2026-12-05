@@ -1,14 +1,16 @@
 import { randomUUID, createHash } from 'node:crypto'
 import { Prisma, type FlashcardRating } from '@prisma/client'
 import { prisma } from '@/lib/prisma'
-import { calculateNextReview, buttonToQuality } from '@/lib/spaced-repetition'
+import { scheduleReview, type SchedulerPrefs } from '@/lib/flashcard-scheduler'
+import { schedulerPrefsForUser } from '@/lib/flashcard-scheduler-server'
 import { classroomIdFromContext } from '@/lib/study-tracking'
 import { rawOwnCardId, isOwnCardId } from '@/lib/user-flashcard-ids'
 
 /**
  * The ONE place a flashcard rating is applied — shared by the live rating
  * endpoint (POST /api/flashcards/review) and the offline batch sync
- * (POST /api/flashcards/sync), so both schedule with calculateNextReview and
+ * (POST /api/flashcards/sync), so both schedule with scheduleReview (the
+ * student's scheduler: standard or FSRS, src/lib/flashcard-scheduler.ts) and
  * write the same progress, daily-rollup and review-log rows.
  *
  * Site cards write FlashcardProgress in the active study context. Own cards
@@ -99,12 +101,14 @@ export async function applyFlashcardRating(input: ApplyRatingInput): Promise<App
     const seen = await prisma.flashcardReviewLog.findUnique({ where: { id: input.ledgerId }, select: { id: true } })
     if (seen) return { status: 'duplicate' }
   }
-  return isOwnCardId(input.cardId) ? applyOwnCardRating(input) : applySiteCardRating(input)
+  // The student's scheduler (standard unless they chose FSRS under Advanced).
+  const prefs = await schedulerPrefsForUser(input.userId)
+  return isOwnCardId(input.cardId) ? applyOwnCardRating(input, prefs) : applySiteCardRating(input, prefs)
 }
 
 // ── Site cards ────────────────────────────────────────────────────────────
 
-async function applySiteCardRating(input: ApplyRatingInput): Promise<ApplyRatingOutcome> {
+async function applySiteCardRating(input: ApplyRatingInput, prefs: SchedulerPrefs): Promise<ApplyRatingOutcome> {
   const { userId, context, cardId: flashcardId, rating, tzOffset, durationMs, ledgerId } = input
   const synced = !!ledgerId
   const reviewedAt = input.reviewedAt ?? new Date()
@@ -158,14 +162,19 @@ async function applySiteCardRating(input: ApplyRatingInput): Promise<ApplyRating
 
     // Day-scale intervals anchor to the student's 4am local day rollover
     // when tzOffset is provided; synced ratings schedule from their own time.
-    const result = calculateNextReview(
-      buttonToQuality(rating),
-      easeFactor,
-      interval,
-      repetitions,
-      isMinuteInterval,
-      tzOffset,
-      reviewedAt,
+    const result = scheduleReview(
+      rating,
+      {
+        easeFactor,
+        interval,
+        repetitions,
+        isMinuteInterval,
+        fsrsStability: progress?.fsrsStability,
+        fsrsDifficulty: progress?.fsrsDifficulty,
+        // An unlocked, never-rated row's lastReviewed is only its creation time.
+        lastReviewed: reviewCount > 0 ? progress?.lastReviewed : null,
+      },
+      { prefs, tzOffsetMinutes: tzOffset, now: reviewedAt },
     )
 
     const schedule = {
@@ -175,6 +184,8 @@ async function applySiteCardRating(input: ApplyRatingInput): Promise<ApplyRating
       repetitions: result.repetitions,
       nextReview: result.nextReview,
       lastReviewed: reviewedAt,
+      fsrsStability: result.fsrsStability,
+      fsrsDifficulty: result.fsrsDifficulty,
     }
     const updated = await db.flashcardProgress.upsert({
       where: { userId_flashcardId_context: { userId, flashcardId, context } },
@@ -257,7 +268,7 @@ async function applySiteCardRating(input: ApplyRatingInput): Promise<ApplyRating
 
 // ── Own cards ─────────────────────────────────────────────────────────────
 
-async function applyOwnCardRating(input: ApplyRatingInput): Promise<ApplyRatingOutcome> {
+async function applyOwnCardRating(input: ApplyRatingInput, prefs: SchedulerPrefs): Promise<ApplyRatingOutcome> {
   const { userId, context, cardId, rating, tzOffset, durationMs, ledgerId } = input
   const synced = !!ledgerId
   const reviewedAt = input.reviewedAt ?? new Date()
@@ -286,15 +297,7 @@ async function applyOwnCardRating(input: ApplyRatingInput): Promise<ApplyRatingO
       if (stale) return { missing: false as const, stale: true as const }
     }
 
-    const result = calculateNextReview(
-      buttonToQuality(rating),
-      card.easeFactor,
-      card.interval,
-      card.repetitions,
-      card.isMinuteInterval,
-      tzOffset,
-      reviewedAt,
-    )
+    const result = scheduleReview(rating, card, { prefs, tzOffsetMinutes: tzOffset, now: reviewedAt })
     const updated = await db.userFlashcard.update({
       where: { id: card.id },
       data: {
@@ -304,6 +307,8 @@ async function applyOwnCardRating(input: ApplyRatingInput): Promise<ApplyRatingO
         repetitions: result.repetitions,
         nextReview: result.nextReview,
         lastReviewed: reviewedAt,
+        fsrsStability: result.fsrsStability,
+        fsrsDifficulty: result.fsrsDifficulty,
         reviewCount: card.reviewCount + 1,
       },
     })

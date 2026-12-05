@@ -33,6 +33,10 @@ model User {
   // ULTRA_HIGH + HIGH. Progress rows for hidden cards are never deleted.
   flashcardIncludeMediumYield Boolean                       @default(true)
   flashcardIncludeLowYield    Boolean                       @default(false)
+  // Advanced flashcard scheduling (src/lib/flashcard-scheduler.ts): 'standard'
+  // = the site's own schedule (default), 'fsrs' = FSRS with a target retention.
+  flashcardScheduler          String                        @default("standard")
+  flashcardDesiredRetention   Float? // FSRS target retention, 0.70-0.97 (null = 0.90)
   // Interactive lessons: show low-yield passages and questions (hidden by default).
   lessonIncludeLowYield       Boolean                       @default(false)
   // How study-plan links open a topic: 'TEXT' (interactive lesson) or 'VIDEO'
@@ -445,6 +449,10 @@ model FlashcardProgress {
   nextReview       DateTime  @default(now())
   lastReviewed     DateTime  @default(now())
   reviewCount      Int       @default(0)
+  /// FSRS memory (src/lib/fsrs.ts). Written only while the student schedules
+  /// with FSRS; NULL otherwise (rebuilt from the interval on switching back).
+  fsrsStability    Float?
+  fsrsDifficulty   Float?
   flashcard        Flashcard @relation(fields: [flashcardId], references: [id], onDelete: Cascade)
   user             User      @relation(fields: [userId], references: [id], onDelete: Cascade)
 
@@ -765,6 +773,8 @@ model UserFlashcard {
   nextReview       DateTime  @default(now())
   lastReviewed     DateTime?
   reviewCount      Int       @default(0)
+  fsrsStability    Float?
+  fsrsDifficulty   Float?
   createdAt        DateTime  @default(now())
   updatedAt        DateTime  @updatedAt
   user             User      @relation(fields: [userId], references: [id], onDelete: Cascade)

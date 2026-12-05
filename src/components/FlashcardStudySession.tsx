@@ -6,7 +6,7 @@ import { renderRichText } from '@/lib/render-rich-text'
 import { formatFlashcardContent } from '@/lib/format-flashcard-content'
 import { preloadKatex } from '@/lib/katex-lazy'
 import { detectCloze, maskClozeText, revealClozeText } from '@/lib/cloze-utils'
-import { previewIntervals } from '@/lib/spaced-repetition'
+import { parseSchedulerPrefs, previewSchedule, STANDARD_SCHEDULER, type SchedulableCard, type SchedulerPrefs } from '@/lib/flashcard-scheduler'
 import { formatTimeUntil } from '@/lib/format-due-time'
 import { useCardShownTimer } from '@/hooks/useCardShownTimer'
 import { useIncludeOwnCards } from '@/hooks/useIncludeOwnCards'
@@ -20,7 +20,7 @@ interface SessionCard {
   back: string
   topicSlug?: string
   topicTitle?: string
-  progress: { repetitions: number; easeFactor: number; interval: number; isMinuteInterval?: boolean } | null
+  progress: SchedulableCard | null
 }
 
 interface SessionStats {
@@ -51,6 +51,8 @@ interface FlashcardStudySessionProps {
 
 export default function FlashcardStudySession({ topicSlug, onComplete }: FlashcardStudySessionProps) {
   const [cards, setCards] = useState<SessionCard[]>([])
+  // The student's scheduler (standard or FSRS), sent with the cards.
+  const [scheduler, setScheduler] = useState<SchedulerPrefs>(STANDARD_SCHEDULER)
   const [stats, setStats] = useState<SessionStats | null>(null)
   const [currentIndex, setCurrentIndex] = useState(0)
   const [flipped, setFlipped] = useState(false)
@@ -83,6 +85,7 @@ export default function FlashcardStudySession({ topicSlug, onComplete }: Flashca
       .then((r) => { if (!r.ok) throw new Error('Failed to load flashcards'); return r.json() })
       .then((data) => {
         setCards(data.cards ?? [])
+        setScheduler(parseSchedulerPrefs(data.scheduler))
         setStats(data.stats ?? null)
         if (!data.cards?.length) setSessionComplete(true)
       })
@@ -131,6 +134,9 @@ export default function FlashcardStudySession({ topicSlug, onComplete }: Flashca
               easeFactor: p.easeFactor,
               interval: p.interval,
               isMinuteInterval: p.isMinuteInterval,
+              fsrsStability: p.fsrsStability,
+              fsrsDifficulty: p.fsrsDifficulty,
+              lastReviewed: p.lastReviewed,
             },
           }
           nextPending = scheduleReturn(pending, updated, result.interval, (c) => c.id)
@@ -364,12 +370,7 @@ export default function FlashcardStudySession({ topicSlug, onComplete }: Flashca
       {/* Rating buttons — times are the real schedule each rating would set
           for this card's current state: they grow as the card matures */}
       {flipped && (() => {
-        const preview = previewIntervals(
-          card.progress?.easeFactor ?? 2.5,
-          card.progress?.interval ?? 0,
-          card.progress?.repetitions ?? 0,
-          card.progress?.isMinuteInterval ?? false,
-        )
+        const preview = previewSchedule(card.progress, { prefs: scheduler, tzOffsetMinutes: new Date().getTimezoneOffset() })
         return (
           <div className="grid grid-cols-4 gap-2 mt-4">
             {[

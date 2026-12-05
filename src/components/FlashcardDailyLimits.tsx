@@ -1,7 +1,7 @@
 'use client'
 
 import { useEffect, useRef, useState } from 'react'
-import { SlidersHorizontal } from 'lucide-react'
+import { ChevronDown, SlidersHorizontal } from 'lucide-react'
 import {
   DEFAULT_MAX_REVIEWS_PER_DAY,
   DEFAULT_NEW_PER_DAY,
@@ -10,6 +10,7 @@ import {
   NEW_PER_DAY_MAX,
   NEW_PER_DAY_MIN,
 } from '@/lib/flashcard-daily-limits'
+import { DEFAULT_DESIRED_RETENTION, DESIRED_RETENTION_MAX, DESIRED_RETENTION_MIN } from '@/lib/fsrs'
 
 /**
  * "Daily limits" control for the flashcard review dashboard.
@@ -21,7 +22,24 @@ import {
  * (the MCAT deck and the AP Chemistry, AP Biology, AP Physics 1, AP Calculus
  * AB and AP Calculus BC decks); for everyone else they would change nothing
  * and just raise questions.
+ *
+ * "Advanced" (closed by default) holds the scheduler choice: the site's
+ * standard schedule, or FSRS with a target retention, as in Anki (owner,
+ * 2026-12-04). See src/lib/flashcard-scheduler.ts.
  */
+
+const RETENTION_MIN_PCT = Math.round(DESIRED_RETENTION_MIN * 100)
+const RETENTION_MAX_PCT = Math.round(DESIRED_RETENTION_MAX * 100)
+const RETENTION_DEFAULT_PCT = Math.round(DEFAULT_DESIRED_RETENTION * 100)
+
+/** A typed target retention as a whole percent inside the bounds, or null. */
+export function parseRetentionPercent(raw: string): number | null {
+  const text = raw.trim().replace(/%$/, '')
+  if (text === '') return null
+  const num = Number(text)
+  if (!Number.isFinite(num) || !Number.isInteger(num) || num < RETENTION_MIN_PCT || num > RETENTION_MAX_PCT) return null
+  return num
+}
 
 /**
  * Show the medium/low-yield toggles? Only when the student has cards that
@@ -75,6 +93,11 @@ export default function FlashcardDailyLimits({ onChanged }: FlashcardDailyLimits
   const [includeMediumYield, setIncludeMediumYield] = useState(true)
   const [includeLowYield, setIncludeLowYield] = useState(false)
   const [showYield, setShowYield] = useState(false)
+  // Advanced: scheduler ('standard' | 'fsrs') and the FSRS target retention (whole percent).
+  const [advancedOpen, setAdvancedOpen] = useState(false)
+  const [scheduler, setScheduler] = useState<'standard' | 'fsrs'>('standard')
+  const [retention, setRetention] = useState(String(RETENTION_DEFAULT_PCT))
+  const confirmedRetention = useRef(String(RETENTION_DEFAULT_PCT))
   // Last server-confirmed values, for reverting a failed optimistic save.
   const confirmed = useRef<Record<FieldKey, string>>({ newPerDay: '', maxReviewsPerDay: '' })
   const savedTimer = useRef<ReturnType<typeof setTimeout> | null>(null)
@@ -94,6 +117,13 @@ export default function FlashcardDailyLimits({ onChanged }: FlashcardDailyLimits
         setIncludeMediumYield(data.includeMediumYield !== false)
         setIncludeLowYield(!!data.includeLowYield)
         setShowYield(shouldShowYieldToggles(data))
+        const fsrs = data.scheduler === 'fsrs'
+        setScheduler(fsrs ? 'fsrs' : 'standard')
+        // A student already on FSRS sees their setting without having to open the section.
+        setAdvancedOpen(fsrs)
+        const pct = typeof data.desiredRetention === 'number' ? String(Math.round(data.desiredRetention * 100)) : String(RETENTION_DEFAULT_PCT)
+        confirmedRetention.current = pct
+        setRetention(pct)
       })
       .catch(() => {})
     return () => {
@@ -124,6 +154,53 @@ export default function FlashcardDailyLimits({ onChanged }: FlashcardDailyLimits
     } catch (e) {
       set(!next)
       setError(e instanceof Error ? e.message : 'Failed to save — please try again.')
+    }
+  }
+
+  /** PATCH one advanced setting; resolves false (with the error shown) if it did not save. */
+  async function saveAdvanced(body: Record<string, unknown>): Promise<boolean> {
+    setError(null)
+    try {
+      const res = await fetch('/api/flashcards/settings', {
+        method: 'PATCH',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(body),
+      })
+      if (!res.ok) {
+        const data = await res.json().catch(() => null)
+        throw new Error(data?.error || 'Failed to save')
+      }
+      setSaved(true)
+      if (savedTimer.current) clearTimeout(savedTimer.current)
+      savedTimer.current = setTimeout(() => setSaved(false), 2500)
+      onChanged?.()
+      return true
+    } catch (e) {
+      setError(e instanceof Error ? e.message : 'Failed to save — please try again.')
+      return false
+    }
+  }
+
+  async function chooseScheduler(next: 'standard' | 'fsrs') {
+    if (next === scheduler) return
+    const previous = scheduler
+    setScheduler(next)
+    if (!(await saveAdvanced({ scheduler: next }))) setScheduler(previous)
+  }
+
+  async function commitRetention() {
+    if (retention.trim() === confirmedRetention.current) return
+    const pct = parseRetentionPercent(retention)
+    if (pct === null) {
+      setError(`Target retention must be a whole number between ${RETENTION_MIN_PCT} and ${RETENTION_MAX_PCT}.`)
+      setRetention(confirmedRetention.current)
+      return
+    }
+    if (await saveAdvanced({ desiredRetention: pct / 100 })) {
+      confirmedRetention.current = String(pct)
+      setRetention(String(pct))
+    } else {
+      setRetention(confirmedRetention.current)
     }
   }
 
@@ -248,6 +325,87 @@ export default function FlashcardDailyLimits({ onChanged }: FlashcardDailyLimits
           </label>
         </>
       )}
+      <div className="mt-5 border-t border-gray-200 dark:border-gray-700 pt-4">
+        <button
+          type="button"
+          onClick={() => setAdvancedOpen((v) => !v)}
+          aria-expanded={advancedOpen}
+          aria-controls="flashcard-advanced"
+          className="flex items-center gap-1.5 text-sm font-semibold text-accent hover:text-accent-hover dark:text-accent-muted"
+        >
+          <ChevronDown className={`h-4 w-4 transition-transform ${advancedOpen ? 'rotate-180' : ''}`} aria-hidden />
+          Advanced
+        </button>
+        {advancedOpen && (
+          <div id="flashcard-advanced" className="mt-3">
+            <fieldset>
+              <legend className="text-sm font-semibold text-gray-900 dark:text-white">Scheduling</legend>
+              <p className="mt-1 text-xs text-gray-500 dark:text-gray-400">
+                How the gap before a card&apos;s next review is chosen. You can switch at any time; your cards and
+                review history are kept.
+              </p>
+              <label className="mt-3 flex items-start gap-3 text-sm text-gray-900 dark:text-white">
+                <input
+                  type="radio"
+                  name="flashcard-scheduler"
+                  checked={scheduler === 'standard'}
+                  onChange={() => chooseScheduler('standard')}
+                  className="mt-0.5 h-4 w-4 border-gray-300 dark:border-gray-600 text-accent focus:ring-accent"
+                />
+                <span>
+                  <span className="font-semibold">Standard</span>
+                  <span className="block text-xs text-gray-500 dark:text-gray-400">
+                    The Study Mondo schedule: 1, 2, 3, 5, 8, 13, 21, 34 days, then slower growth. Recommended for most students.
+                  </span>
+                </span>
+              </label>
+              <label className="mt-2 flex items-start gap-3 text-sm text-gray-900 dark:text-white">
+                <input
+                  type="radio"
+                  name="flashcard-scheduler"
+                  checked={scheduler === 'fsrs'}
+                  onChange={() => chooseScheduler('fsrs')}
+                  className="mt-0.5 h-4 w-4 border-gray-300 dark:border-gray-600 text-accent focus:ring-accent"
+                />
+                <span>
+                  <span className="font-semibold">FSRS</span>
+                  <span className="block text-xs text-gray-500 dark:text-gray-400">
+                    The scheduler Anki offers. It estimates how well you remember each card and shows it again when your
+                    chance of recalling it falls to your target.
+                  </span>
+                </span>
+              </label>
+            </fieldset>
+            {scheduler === 'fsrs' && (
+              <div className="mt-4 sm:max-w-xs">
+                <label htmlFor="flashcard-desired-retention" className="block text-sm font-semibold text-gray-900 dark:text-white mb-1">
+                  Target retention (%)
+                </label>
+                <input
+                  id="flashcard-desired-retention"
+                  type="number"
+                  inputMode="numeric"
+                  min={RETENTION_MIN_PCT}
+                  max={RETENTION_MAX_PCT}
+                  step={1}
+                  value={retention}
+                  onChange={(e) => setRetention(e.target.value)}
+                  onBlur={commitRetention}
+                  onKeyDown={(e) => {
+                    if (e.key === 'Enter') (e.target as HTMLInputElement).blur()
+                  }}
+                  aria-describedby="flashcard-desired-retention-help"
+                  className="w-full px-3 py-2 rounded-lg border-2 border-gray-200 dark:border-gray-600 focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent-light text-gray-900 dark:text-white bg-white dark:bg-gray-700"
+                />
+                <p id="flashcard-desired-retention-help" className="mt-1 text-xs text-gray-500 dark:text-gray-400">
+                  The share of cards you want to still remember when they come up ({RETENTION_MIN_PCT} to {RETENTION_MAX_PCT},
+                  default {RETENTION_DEFAULT_PCT}). Higher means more reviews each day; lower means fewer reviews and more forgotten cards.
+                </p>
+              </div>
+            )}
+          </div>
+        )}
+      </div>
       {error && (
         <p role="alert" className="mt-3 text-sm text-red-700 dark:text-red-300 bg-red-50 dark:bg-red-900/20 border border-red-200 dark:border-red-800 rounded-lg px-3 py-2">
           {error}

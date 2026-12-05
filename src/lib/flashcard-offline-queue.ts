@@ -5,14 +5,14 @@
  *
  * Flow: while online, /flashcards/review/start caches the next ~200 due
  * cards (site + own) as an "offline pack". Offline, the page serves the
- * pack, schedules each rating locally with the SAME calculateNextReview the
- * server uses (so the next card's button previews and in-session returns are
+ * pack, schedules each rating locally with the SAME scheduleReview the
+ * server uses (and the student's scheduler, cached with the pack) (so the next card's button previews and in-session returns are
  * right), and queues the rating with a client-generated id + timestamp. On
  * reconnect the queue is POSTed to /api/flashcards/sync, which replays the
  * ratings in time order through the live rating path, idempotently.
  */
 
-import { buttonToQuality, calculateNextReview } from '@/lib/spaced-repetition'
+import { scheduleReview, type SchedulerPrefs } from '@/lib/flashcard-scheduler'
 import { isOwnCardId } from '@/lib/user-flashcard-ids'
 
 export type OfflineRating = 'again' | 'hard' | 'good' | 'easy'
@@ -27,6 +27,10 @@ export interface OfflineCard {
   isMinuteInterval?: boolean
   nextReview: string | Date
   reviewCount: number
+  /** FSRS memory and the last rating time (used only when the student schedules with FSRS). */
+  fsrsStability?: number | null
+  fsrsDifficulty?: number | null
+  lastReviewed?: string | Date | null
   flashcard: {
     id: string
     front: string
@@ -41,6 +45,8 @@ export interface OfflinePack {
   userId: string
   savedAt: number
   cards: OfflineCard[]
+  /** The student's scheduler when the pack was cached (absent in older packs = standard). */
+  scheduler?: SchedulerPrefs
 }
 
 export interface QueuedRating {
@@ -109,16 +115,9 @@ export function applyLocalRating(
   rating: OfflineRating,
   now: number,
   tzOffset?: number,
+  prefs?: SchedulerPrefs | null,
 ): { card: OfflineCard; interval: number; isMinuteInterval: boolean } {
-  const r = calculateNextReview(
-    buttonToQuality(rating),
-    card.easeFactor,
-    card.interval,
-    card.repetitions,
-    card.isMinuteInterval ?? false,
-    tzOffset,
-    new Date(now),
-  )
+  const r = scheduleReview(rating, card, { prefs, tzOffsetMinutes: tzOffset, now: new Date(now) })
   return {
     card: {
       ...card,
@@ -128,6 +127,9 @@ export function applyLocalRating(
       isMinuteInterval: r.isMinuteInterval,
       nextReview: r.nextReview.toISOString(),
       reviewCount: card.reviewCount + 1,
+      fsrsStability: r.fsrsStability,
+      fsrsDifficulty: r.fsrsDifficulty,
+      lastReviewed: new Date(now).toISOString(),
     },
     interval: r.interval,
     isMinuteInterval: r.isMinuteInterval,
@@ -137,7 +139,7 @@ export function applyLocalRating(
 /** Fold the server's response to a live rating into the cached copy of the card. */
 export function mergeServerProgress(
   card: OfflineCard,
-  p: { easeFactor?: number; interval?: number; repetitions?: number; isMinuteInterval?: boolean; nextReview?: string | Date; reviewCount?: number } | null | undefined,
+  p: { easeFactor?: number; interval?: number; repetitions?: number; isMinuteInterval?: boolean; nextReview?: string | Date; reviewCount?: number; fsrsStability?: number | null; fsrsDifficulty?: number | null; lastReviewed?: string | Date | null } | null | undefined,
 ): OfflineCard {
   if (!p) return card
   return {
@@ -148,6 +150,9 @@ export function mergeServerProgress(
     isMinuteInterval: p.isMinuteInterval ?? card.isMinuteInterval,
     nextReview: p.nextReview ? new Date(p.nextReview).toISOString() : card.nextReview,
     reviewCount: p.reviewCount ?? card.reviewCount,
+    fsrsStability: p.fsrsStability === undefined ? card.fsrsStability : p.fsrsStability,
+    fsrsDifficulty: p.fsrsDifficulty === undefined ? card.fsrsDifficulty : p.fsrsDifficulty,
+    lastReviewed: p.lastReviewed ? new Date(p.lastReviewed).toISOString() : card.lastReviewed,
   }
 }
 

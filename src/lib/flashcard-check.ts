@@ -305,7 +305,8 @@ export async function submitCardCheck(
     try {
       await prisma.flashcardProgress.updateMany({
         where: { userId, flashcardId: it.flashcardId, context: it.context },
-        data: { nextReview: due, interval: 1, isMinuteInterval: false, repetitions: 0 },
+        // The FSRS memory is cleared with the ladder: a missed check restarts the card under either scheduler.
+        data: { nextReview: due, interval: 1, isMinuteInterval: false, repetitions: 0, fsrsStability: null, fsrsDifficulty: null },
       })
     } catch (err) {
       console.error('card check pull-back failed (non-fatal):', err)

@@ -90,6 +90,9 @@ export function ownCardAsReviewRow(card: UserFlashcard) {
     isMinuteInterval: card.isMinuteInterval,
     nextReview: card.nextReview,
     reviewCount: card.reviewCount,
+    fsrsStability: card.fsrsStability,
+    fsrsDifficulty: card.fsrsDifficulty,
+    lastReviewed: card.lastReviewed,
     flashcard: {
       id,
       front: card.front,
@@ -118,6 +121,9 @@ export function ownCardAsSessionCard(card: UserFlashcard) {
             easeFactor: card.easeFactor,
             interval: card.interval,
             isMinuteInterval: card.isMinuteInterval,
+            fsrsStability: card.fsrsStability,
+            fsrsDifficulty: card.fsrsDifficulty,
+            lastReviewed: card.lastReviewed,
           },
   }
 }
