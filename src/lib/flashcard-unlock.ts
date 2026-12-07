@@ -6,6 +6,10 @@ import { hasExitQuiz } from '@/data/exit-quizzes'
 import { getInteractiveTopicConfig } from '@/data/interactive-lessons/registry'
 import { effectiveDailyLimits } from '@/lib/flashcard-daily-limits'
 import { mcatCreditSlugs } from '@/lib/mcat-topic-split'
+import { satCreditSlugs } from '@/lib/sat-topic-split'
+
+/** `slug` plus any retired topic whose passes and attendance count toward it (MCAT and SAT splits). */
+const creditSlugs = (slug: string) => [...new Set([...mcatCreditSlugs(slug), ...satCreditSlugs(slug)])]
 
 /** A topic at or above this masteryLevel is "mastered" (progress/save sets MASTERED here too). */
 export const MASTERY_THRESHOLD = 0.9
@@ -139,7 +143,7 @@ export async function maybeUnlockFlashcards(
   if (hasExitQuiz(topicSlug) && !entranceMastered) {
     const quizAttempt = await prisma.exitQuizAttempt.findFirst({
       // A split topic's retired slug counts for each of its successors.
-      where: { userId, topicSlug: { in: mcatCreditSlugs(topicSlug) } },
+      where: { userId, topicSlug: { in: creditSlugs(topicSlug) } },
       select: { id: true },
     })
     if (!quizAttempt) return LOCKED
@@ -150,7 +154,7 @@ export async function maybeUnlockFlashcards(
   let lessonDone = progress?.status === 'COMPLETED' || progress?.status === 'MASTERED'
   if (!lessonDone) {
     const presented = await prisma.slideDeck.findFirst({
-      where: { topicSlug: { in: mcatCreditSlugs(topicSlug) }, session: { attendance: { some: { userId } } } },
+      where: { topicSlug: { in: creditSlugs(topicSlug) }, session: { attendance: { some: { userId } } } },
       select: { id: true },
     })
     lessonDone = presented !== null

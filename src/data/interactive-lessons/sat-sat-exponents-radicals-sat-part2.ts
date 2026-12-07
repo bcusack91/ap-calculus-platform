@@ -166,7 +166,9 @@ The SAT often asks you to rewrite an expression. Know these equivalences:
 | The negative exponent is a reciprocal | $y^{1/2} = \\frac{1}{3}$ |
 | Square | $y = \\frac{1}{9}$ |
 
-> **SAT Tip:** Ignoring the negative sign gives $y = 9$, which will be a choice. So will $3$ and $\\frac{1}{3}$, the values on the way.`
+> **SAT Tip:** Ignoring the negative sign gives $y = 9$, which will be a choice. So will $3$ and $\\frac{1}{3}$, the values on the way.
+
+> **Estimating a square root:** find the perfect squares on each side. $49 < 50 < 64$, so $\\sqrt{50}$ is between $7$ and $8$, and close to $7$: about $7.1$.`
     },
     {
       id: 'er2-quiz2',

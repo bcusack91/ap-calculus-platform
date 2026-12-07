@@ -12,6 +12,7 @@ import { hasExitQuiz } from '@/data/exit-quizzes'
 import { hasEntranceQuiz } from '@/data/entrance-quizzes'
 import { hasInteractiveLesson } from '@/data/interactive-lessons/registry'
 import { LEGACY_TOPIC_REDIRECTS } from '@/lib/legacy-topic-redirects'
+import { satSuccessors } from '@/lib/sat-topic-split'
 
 const RETIRED = ['sat-conciseness-redundancy', 'sat-complex-numbers']
 const read = (p: string) => fs.readFileSync(path.join(process.cwd(), p), 'utf8')
@@ -37,7 +38,9 @@ describe('retired SAT topics stay retired', () => {
       const target = canonicalizeSlug(r)
       expect(RETIRED).not.toContain(target)
       expect(DIAGNOSTIC_DOMAINS.some((d) => d.slugs.includes(target))).toBe(true)
-      expect(LEGACY_TOPIC_REDIRECTS[r]).toBe(target)
+      // The link lands on the tested topic's page: its first lesson when the
+      // topic was cut into one-hour lessons (src/lib/sat-topic-split.ts).
+      expect(LEGACY_TOPIC_REDIRECTS[r]).toBe(satSuccessors(target)[0])
     }
   })
 

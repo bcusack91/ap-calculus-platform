@@ -102,7 +102,51 @@ Both solutions: $x = 6$ and $x = -1$.
 | Add 4 to all parts | $1 \\leq x \\leq 7$ |
 | In interval notation | $[1, 7]$ |
 
-> **SAT Tip:** $|x - a| \\leq d$ means "$x$ is within $d$ units of $a$."  So $|x - 4| \\leq 3$ means $x$ is within 3 of 4.`
+> **SAT Tip:** $|x - a| \\leq d$ means "$x$ is within $d$ units of $a$."  So $|x - 4| \\leq 3$ means $x$ is within 3 of 4.
+
+### Worked Example 4 — Absolute Value on Both Sides
+
+**Solve $|x - 6| = 2|x|$.**
+
+| Case | Equation | Solution |
+|------|----------|----------|
+| Same sign | $x - 6 = 2x$ | $x = -6$ |
+| Opposite sign | $x - 6 = -2x$ | $x = 2$ |
+
+Check both in the original: $|-12| = 2|-6|$ ✓ and $|-4| = 2|2|$ ✓. Two solutions.
+
+### How Many Solutions Does $|ax + b| = k$ Have?
+
+| Value of $k$ | Solutions |
+|--------------|-----------|
+| $k > 0$ | Two |
+| $k = 0$ | Exactly one: $ax + b = 0$ |
+| $k < 0$ | None |
+
+**Example:** $|3x - 12| = k$ has exactly one solution only when $k = 0$, and that solution is $x = 4$.
+
+### Worked Example 5 — A Two-Rate Model, Solved Backward
+
+**A data plan costs 30 dollars for the first 5 GB and 4 dollars for each GB after that. A bill is 54 dollars. How many GB were used?**
+
+| Step | Work |
+|------|------|
+| Write the rule past the cutoff | $C = 30 + 4(g - 5)$ for $g > 5$ |
+| Set it equal to the bill | $30 + 4(g - 5) = 54$ |
+| Solve | $4(g - 5) = 24$ → $g = 11$ |
+
+> **SAT Tip:** The higher rate applies only to the amount PAST the cutoff. Dividing the whole bill by one rate is the planted mistake.
+
+### Worked Example 6 — "Each Hour or Part of an Hour"
+
+**Parking costs 3 dollars for each hour or part of an hour, up to a maximum of 20 dollars a day. What do 4 hours 10 minutes cost? What do 9 hours cost?**
+
+| Time | Hours charged | Cost |
+|------|---------------|------|
+| 4 h 10 min | Round UP to 5 | $5 \\times 3 = 15$ dollars |
+| 9 h | 9, but $27$ is over the maximum | $20$ dollars |
+
+"Each hour or part of an hour" rounds up. "Each FULL hour" rounds down.`
     },
     {
       id: 'fn4-quiz2',

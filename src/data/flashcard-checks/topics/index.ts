@@ -120,12 +120,18 @@ import { checks as t117 } from './mcat-test-day-strategy-mcat'
 import { checks as t118 } from './mcat-test-day-strategy-section-specific-mcat'
 import { checks as t119 } from './mcat-test-day-strategy-study-planning-mcat'
 import { checks as t120 } from './mcat-test-day-strategy-test-day-logistics-mcat'
-import { checks as t121 } from './sat-exponents-radicals'
-import { checks as t122 } from './sat-exponents-radicals-advanced'
-import { checks as t123 } from './sat-polynomial-rational-expressions'
-import { checks as t124 } from './sat-polynomial-rational-expressions-advanced'
-import { checks as t125 } from './sat-quadratic-equations'
-import { checks as t126 } from './sat-quadratic-equations-advanced'
+import { checks as t121 } from './sat-exponent-rules-scientific-notation'
+import { checks as t122 } from './sat-exponential-growth-decay'
+import { checks as t123 } from './sat-exponential-radical-equations'
+import { checks as t124 } from './sat-exponents-radicals-advanced'
+import { checks as t125 } from './sat-polynomial-operations-factoring'
+import { checks as t126 } from './sat-polynomial-rational-expressions'
+import { checks as t127 } from './sat-polynomial-rational-expressions-advanced'
+import { checks as t128 } from './sat-quadratic-equations-advanced'
+import { checks as t129 } from './sat-quadratics-graphs'
+import { checks as t130 } from './sat-quadratics-solving'
+import { checks as t131 } from './sat-quadratics-word-problems'
+import { checks as t132 } from './sat-radicals-rational-exponents'
 
 /**
  * Card-check questions for each topic's own cards, by topic slug.
@@ -253,10 +259,16 @@ export const TOPIC_CHECKS: Record<string, Record<string, CardCheck>> = {
   'mcat-test-day-strategy-section-specific-mcat': t118,
   'mcat-test-day-strategy-study-planning-mcat': t119,
   'mcat-test-day-strategy-test-day-logistics-mcat': t120,
-  'sat-exponents-radicals': t121,
-  'sat-exponents-radicals-advanced': t122,
-  'sat-polynomial-rational-expressions': t123,
-  'sat-polynomial-rational-expressions-advanced': t124,
-  'sat-quadratic-equations': t125,
-  'sat-quadratic-equations-advanced': t126,
+  'sat-exponent-rules-scientific-notation': t121,
+  'sat-exponential-growth-decay': t122,
+  'sat-exponential-radical-equations': t123,
+  'sat-exponents-radicals-advanced': t124,
+  'sat-polynomial-operations-factoring': t125,
+  'sat-polynomial-rational-expressions': t126,
+  'sat-polynomial-rational-expressions-advanced': t127,
+  'sat-quadratic-equations-advanced': t128,
+  'sat-quadratics-graphs': t129,
+  'sat-quadratics-solving': t130,
+  'sat-quadratics-word-problems': t131,
+  'sat-radicals-rational-exponents': t132,
 }

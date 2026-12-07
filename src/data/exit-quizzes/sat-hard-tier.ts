@@ -1,4 +1,5 @@
 import type { ExitQuizQuestion } from './sat-linear-equations-inequalities'
+import splitPools from './sat-split-pools.json'
 
 /**
  * 700-800 tier SAT items.
@@ -1968,6 +1969,16 @@ Which choice completes the text with the most logical and precise word?`, option
   ],
 }
 
+/**
+ * The 700-800 items of a topic. An Advanced Math topic cut to a one-hour
+ * lesson (src/lib/sat-topic-split.ts) has the items of the old tiers that its
+ * own lesson teaches (sat-split-pools.json).
+ */
 export function hardTierFor(slug: string): ExitQuizQuestion[] {
-  return SAT_HARD_TIER[slug] ?? []
+  const own = SAT_HARD_TIER[slug]
+  if (own) return own
+  const split = (splitPools as Record<string, { hard: string[] }>)[slug]
+  if (!split) return []
+  const ids = new Set(split.hard)
+  return Object.values(SAT_HARD_TIER).flat().filter((q) => ids.has(q.id))
 }

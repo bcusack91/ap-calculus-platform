@@ -82,6 +82,32 @@ When powers are **added or subtracted**, you cannot combine exponents — you fa
 **Planted choices:** $10$ (the factor of $3$ from the bottom forgotten) and $27$ (from $3^{n+2} \\div 3^{n-1}$ alone). Any expression that is the same for every $n$ is a factor-and-cancel item.`
     },
     {
+      id: 'expr-adv-p1-q1',
+      type: 'quiz' as const,
+      question: 'If $8^{3x-2} = 16^{x+3}$, what is the value of $x$?',
+      options: [
+        '$\\frac{5}{2}$',
+        '$\\frac{9}{8}$',
+        '$\\frac{18}{5}$',
+        '$18$'
+      ],
+      correctAnswer: 2,
+      explanation: 'Convert to base $2$: $8^{3x-2} = 2^{9x-6}$ and $16^{x+3} = 2^{4x+12}$. Equal bases force $9x - 6 = 4x + 12$, so $5x = 18$ and $x = \\frac{18}{5}$. The distractors: $\\frac{5}{2}$ comes from skipping the conversion entirely and setting $3x - 2 = x + 3$; $\\frac{9}{8}$ converts only the left side ($9x - 6 = x + 3$); and $18$ is the value of $5x$, the intermediate result one division short of the answer.'
+    },
+    {
+      id: 'expr-adv-p1-q2',
+      type: 'quiz' as const,
+      question: 'If $2^{x+2} + 2^{x} = 80$, what is the value of $2^{x+3}$?',
+      options: [
+        '$4$',
+        '$16$',
+        '$64$',
+        '$128$'
+      ],
+      correctAnswer: 3,
+      explanation: 'Factor the common power: $2^{x+2} + 2^{x} = 2^{x}(4 + 1) = 5 \\cdot 2^{x} = 80$, so $2^{x} = 16$ and $x = 4$. The question asks for $2^{x+3} = 2^{7} = 128$. The distractors are the three values you pass through on the way: $4$ is $x$ itself, $16$ is $2^{x}$, and $64$ is $2^{x+2}$ — one power short of what was requested.'
+    },
+    {
       id: 'expr-adv-p1-arch3',
       type: 'text' as const,
       content: `### Archetype 3: Rational Exponents Are Scaling Rules
@@ -129,6 +155,19 @@ The signature trap is the **inverted exponent**: $5^{4/3}$ offered next to $5^{3
 | Answer the question | $y = 20(10) = 200$ |
 
 **Planted choices:** $10$ (that is $x$) and $100$ (that is $x^{2}$).`
+    },
+    {
+      id: 'expr-adv-p1-q3',
+      type: 'quiz' as const,
+      question: 'For a certain species of tree, the mass $M$ of the trunk is proportional to $h^{5/2}$, where $h$ is the tree’s height. If two trees have the same shape and one is $4$ times as tall as the other, the mass of the taller trunk is how many times the mass of the shorter?',
+      options: [
+        '$32$',
+        '$4^{2/5}$',
+        '$10$',
+        '$1024$'
+      ],
+      correctAnswer: 0,
+      explanation: 'Write $M = kh^{5/2}$. Replacing $h$ with $4h$ gives $k(4h)^{5/2} = 4^{5/2} \\cdot kh^{5/2}$, and $4^{5/2} = (\\sqrt{4})^{5} = 2^{5} = 32$. The distractors: $4^{2/5} \\approx 1.74$ inverts the exponent, the single most common rational-exponent error. $10$ multiplies $4$ by $\\frac{5}{2}$ instead of raising to it. $1024 = 4^{5}$ applies the power but ignores the square root in the denominator of the exponent.'
     },
     {
       id: 'expr-adv-p1-arch45',
@@ -312,45 +351,6 @@ Every scientific-notation hard item needs a unit conversion, and the answer in t
 ### The Question Behind the Question
 
 Look at what the examples above actually ask for: not $x$, but $4^{x-5}$. Not $x$, but $y$. Not $x$, but $5^{x+2}$. Not the new skid length, but how many **more** feet. In every case the value you naturally produce first is a wrong answer choice. Circle the requested quantity before you start.`
-    },
-    {
-      id: 'expr-adv-p1-q1',
-      type: 'quiz' as const,
-      question: 'If $8^{3x-2} = 16^{x+3}$, what is the value of $x$?',
-      options: [
-        '$\\frac{5}{2}$',
-        '$\\frac{9}{8}$',
-        '$\\frac{18}{5}$',
-        '$18$'
-      ],
-      correctAnswer: 2,
-      explanation: 'Convert to base $2$: $8^{3x-2} = 2^{9x-6}$ and $16^{x+3} = 2^{4x+12}$. Equal bases force $9x - 6 = 4x + 12$, so $5x = 18$ and $x = \\frac{18}{5}$. The distractors: $\\frac{5}{2}$ comes from skipping the conversion entirely and setting $3x - 2 = x + 3$; $\\frac{9}{8}$ converts only the left side ($9x - 6 = x + 3$); and $18$ is the value of $5x$, the intermediate result one division short of the answer.'
-    },
-    {
-      id: 'expr-adv-p1-q2',
-      type: 'quiz' as const,
-      question: 'If $2^{x+2} + 2^{x} = 80$, what is the value of $2^{x+3}$?',
-      options: [
-        '$4$',
-        '$16$',
-        '$64$',
-        '$128$'
-      ],
-      correctAnswer: 3,
-      explanation: 'Factor the common power: $2^{x+2} + 2^{x} = 2^{x}(4 + 1) = 5 \\cdot 2^{x} = 80$, so $2^{x} = 16$ and $x = 4$. The question asks for $2^{x+3} = 2^{7} = 128$. The distractors are the three values you pass through on the way: $4$ is $x$ itself, $16$ is $2^{x}$, and $64$ is $2^{x+2}$ — one power short of what was requested.'
-    },
-    {
-      id: 'expr-adv-p1-q3',
-      type: 'quiz' as const,
-      question: 'For a certain species of tree, the mass $M$ of the trunk is proportional to $h^{5/2}$, where $h$ is the tree’s height. If two trees have the same shape and one is $4$ times as tall as the other, the mass of the taller trunk is how many times the mass of the shorter?',
-      options: [
-        '$32$',
-        '$4^{2/5}$',
-        '$10$',
-        '$1024$'
-      ],
-      correctAnswer: 0,
-      explanation: 'Write $M = kh^{5/2}$. Replacing $h$ with $4h$ gives $k(4h)^{5/2} = 4^{5/2} \\cdot kh^{5/2}$, and $4^{5/2} = (\\sqrt{4})^{5} = 2^{5} = 32$. The distractors: $4^{2/5} \\approx 1.74$ inverts the exponent, the single most common rational-exponent error. $10$ multiplies $4$ by $\\frac{5}{2}$ instead of raising to it. $1024 = 4^{5}$ applies the power but ignores the square root in the denominator of the exponent.'
     }
   ]
 };

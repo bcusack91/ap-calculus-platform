@@ -31,6 +31,8 @@ $f(x) = (x - 3)^2(x + 1)$:
 | Odd | Positive | ↓ | ↑ |
 | Odd | Negative | ↑ | ↓ |
 
+The ends of an odd-degree polynomial go opposite ways, so its graph must cross the $x$-axis: it has at least one real zero. An even-degree polynomial may have none.
+
 ### SAT Connection
 
 The SAT asks: "How many x-intercepts does the graph of $f(x) = x^3 - 4x$ have?"

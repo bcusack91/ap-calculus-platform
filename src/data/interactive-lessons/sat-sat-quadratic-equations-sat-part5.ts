@@ -257,6 +257,33 @@ Name one unknown, write an area equation or the Pythagorean theorem, solve the q
 **Example:** Profit is $P(x) = -3(x - 2)(x - 10)$, where $x$ is in hundreds of units. The vertex is midway between the zeros, at $x = 6$, so profit is greatest at $600$ units.`
     },
     {
+      id: 'qe5-quiz3',
+      type: 'multiple-choice' as const,
+      content: '**Geometry Set-Ups** 🎯',
+      exercise: {
+        questions: [
+          {
+            question: 'A rectangular pen uses 40 feet of fencing for three sides, with a wall as the fourth side. Its area is 150 square feet. Which gives the possible lengths, in feet, of each side that meets the wall?',
+            options: ['$5$ or $15$', '$10$ only', '$5$ only', '$7.5$ or $20$'],
+            correctAnswer: 0,
+            explanation: 'With $w$ for each side meeting the wall, $w(40 - 2w) = 150$, so $w^2 - 20w + 75 = 0$ and $(w - 5)(w - 15) = 0$. Both $5$ and $15$ give a real pen ($5$ by $30$, or $15$ by $10$).'
+          },
+          {
+            question: 'A 4-inch by 6-inch picture has a frame of uniform width $x$ on all four sides. The picture and frame together cover 80 square inches. What is $x$, in inches?',
+            options: ['$2$', '$7$', '$4$', '$1$'],
+            correctAnswer: 0,
+            explanation: '$(4 + 2x)(6 + 2x) = 80$ gives $4x^2 + 20x + 24 = 80$, so $x^2 + 5x - 14 = 0$ and $(x + 7)(x - 2) = 0$. The width is $2$; $-7$ is rejected.'
+          },
+          {
+            question: 'Profit is $P(x) = -2(x - 1)(x - 9)$, where $x$ is the number of units made, in hundreds. How many units give the greatest profit?',
+            options: ['$500$', '$5$', '$32$', '$900$'],
+            correctAnswer: 0,
+            explanation: 'The vertex is midway between the zeros $1$ and $9$, at $x = 5$. Since $x$ is in hundreds, that is $500$ units. $5$ forgets the units, and $32$ is the greatest profit $P(5)$.'
+          }
+        ]
+      }
+    },
+    {
       id: 'qe5-summary',
       type: 'text' as const,
       content: `### Key Takeaways — Part 5

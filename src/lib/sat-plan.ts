@@ -4,6 +4,7 @@ import { isEntranceMastery } from '@/lib/flashcard-unlock'
 import { hasExitQuiz } from '@/data/exit-quizzes'
 import { canonicalizeSlug, satPlanCandidatePool, slugToName } from '@/data/sat-practice/diagnostic-generator'
 import { HARD_MODULE_CATEGORY, hardTrackStatus } from '@/data/sat-practice/hard-modules'
+import { isSplitSatTopic, satCreditSlugs, satSplitTitle, satSuccessors } from '@/lib/sat-topic-split'
 import {
   CORE_MODULE_CATEGORY,
   coreSkillsTrackStatus,
@@ -284,7 +285,9 @@ export async function buildSatPlan(userId: string): Promise<SatPlan> {
   const baseSlugs = Array.from(new Set([...stored, ...pool].map((t) => t.slug)))
   const routedCandidates = lane === 'regular' ? [] : baseSlugs.map((s) => trackSlugFor(s, lane))
   const topicRows = await prisma.topic.findMany({
-    where: { slug: { in: Array.from(new Set([...baseSlugs, ...routedCandidates])) } },
+    // A base topic cut into one-hour lessons (sat-topic-split.ts) is studied
+    // as those lessons wherever the student has no track twin for it.
+    where: { slug: { in: Array.from(new Set([...baseSlugs, ...routedCandidates, ...baseSlugs.flatMap(satSuccessors)])) } },
     select: { id: true, slug: true, title: true },
   })
   const topicBySlug = new Map(topicRows.map((t) => [t.slug, t]))
@@ -319,7 +322,7 @@ export async function buildSatPlan(userId: string): Promise<SatPlan> {
     }
   }
 
-  const universe = Array.from(new Set([...routedStored, ...routedPool].map((t) => t.slug)))
+  const universe = Array.from(new Set([...routedStored, ...routedPool].flatMap((t) => [t.slug, ...satSuccessors(t.slug)])))
   const universeTopics = topicRows.filter((t) => universe.includes(t.slug))
   const topicIdToSlug = new Map(universeTopics.map((t) => [t.id, t.slug]))
 
@@ -369,8 +372,19 @@ export async function buildSatPlan(userId: string): Promise<SatPlan> {
   const quizlessLessonDone = (slug: string) => !hasExitQuiz(slug) && (progressBySlug.get(slug)?.masteryLevel ?? 0) >= 1
 
   const takenAt = latestDiagnostic.createdAt.getTime()
-  const clearedBeforeThisDiagnostic = (slug: string) => {
-    const firstPass = firstPassAtBySlug.get(slug)
+  // A lesson cut from a retired topic is also cleared by a pass on that topic.
+  const bestExitFor = (slug: string) =>
+    satCreditSlugs(slug)
+      .map((s) => bestExitBySlug.get(s))
+      .reduce<ReturnType<typeof bestExitBySlug.get>>((best, x) => (x && (!best || x.scorePercent > best.scorePercent) ? x : best), undefined)
+  const firstPassFor = (slug: string) =>
+    satCreditSlugs(slug)
+      .map((s) => firstPassAtBySlug.get(s))
+      .reduce<Date | undefined>((first, x) => (x && (!first || x < first) ? x : first), undefined)
+  const clearedBeforeThisDiagnostic = (slug: string): boolean => {
+    // A split topic was cleared when every one of its lessons was.
+    if (isSplitSatTopic(slug)) return satSuccessors(slug).every(clearedBeforeThisDiagnostic)
+    const firstPass = firstPassFor(slug)
     if (firstPass && firstPass.getTime() <= takenAt) return true
     const completedAt = progressBySlug.get(slug)?.completedAt
     if (!completedAt || completedAt.getTime() > takenAt) return false
@@ -386,10 +400,17 @@ export async function buildSatPlan(userId: string): Promise<SatPlan> {
     limit: Math.min(5, routedStored.length),
   })
 
-  const recommendedTopics: SatPlanTopic[] = selected.map((topic) => {
+  // The plan is CHOSEN by base topic (so its size is what the scorer picked)
+  // and STUDIED lesson by lesson: a split topic is listed as its lessons.
+  const lessons = selected.flatMap((topic) =>
+    isSplitSatTopic(topic.slug)
+      ? satSuccessors(topic.slug).map((slug) => ({ ...topic, slug, name: topicBySlug.get(slug)?.title ?? satSplitTitle(slug) ?? topic.name }))
+      : [topic],
+  )
+  const recommendedTopics: SatPlanTopic[] = lessons.map((topic) => {
     const progress = progressBySlug.get(topic.slug)
     const masteryLevel = progress?.masteryLevel ?? 0
-    const bestExit = bestExitBySlug.get(topic.slug)
+    const bestExit = bestExitFor(topic.slug)
     const entranceSatisfied = entranceMastered(topic.slug)
     const exitSatisfied = (bestExit?.scorePercent ?? 0) >= SAT_REQUIRED_SCORE_PERCENT
     return {

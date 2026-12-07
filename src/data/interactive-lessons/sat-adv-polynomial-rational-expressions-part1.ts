@@ -73,6 +73,19 @@ For $f(x) = \\frac{2x^{2} - 18}{x^{2} + 2x - 3} = \\frac{2(x - 3)(x + 3)}{(x + 3
 Whichever one the question names, the others are the wrong choices. **Label each number as you compute it.** When the ask is a SUM and one value is negative, subtracting by mistake gives a clean-looking option too: for $\\frac{x - 6}{x + 4}$, the $x$-intercept $6$ plus the $y$-intercept $-\\frac{3}{2}$ is $\\frac{9}{2}$, and $\\frac{15}{2}$ will be on the list.`
     },
     {
+      id: 'prex1-q1',
+      type: 'quiz' as const,
+      question: 'The graph of $f(x) = \\frac{x^{2} + 2x - 35}{x^{2} - 25}$ has exactly one hole (removable discontinuity). What is the sum of the coordinates of that hole?',
+      options: [
+        '$-5$',
+        '$\\frac{6}{5}$',
+        '$5$',
+        '$\\frac{31}{5}$'
+      ],
+      correctAnswer: 3,
+      explanation: 'Factor both parts: $\\frac{(x+7)(x-5)}{(x-5)(x+5)}$. The common factor $x - 5$ cancels, so there is a hole at $x = 5$ and the simplified rule is $\\frac{x+7}{x+5}$. The hole\'s height is $\\frac{5+7}{5+5} = \\frac{12}{10} = \\frac{6}{5}$, so the hole is at $\\left(5, \\frac{6}{5}\\right)$ and the sum is $5 + \\frac{6}{5} = \\frac{31}{5}$. The traps: $\\frac{6}{5}$ is the $y$-coordinate alone, the natural end of the computation. $5$ is the $x$-coordinate alone. $-5$ is the VERTICAL ASYMPTOTE — the excluded value whose factor did not cancel, which is a different feature of the same graph.'
+    },
+    {
       id: 'prex1-equations',
       type: 'text' as const,
       content: `### Archetype 2: Extraneous Solutions
@@ -153,6 +166,19 @@ This archetype has exactly three planted outcomes: keeping the extraneous root, 
 | Only the numerator matters | $-3x + 11 = 0$ → $x = \\frac{11}{3}$ |
 
 **Planted choices:** $\\frac{1}{3}$ (distributing $-5$ as $-5x - 5$), and $1$ (an excluded value).`
+    },
+    {
+      id: 'prex1-q2',
+      type: 'quiz' as const,
+      question: 'Solve $\\frac{3x}{x-4} = 2 + \\frac{12}{x-4}$.',
+      options: [
+        '$x = 4$',
+        '$x = -4$',
+        'There is no solution.',
+        '$x = \\frac{14}{3}$'
+      ],
+      correctAnswer: 2,
+      explanation: 'The domain requires $x \\ne 4$. Multiplying every term by $x - 4$ gives $3x = 2(x - 4) + 12$, so $3x = 2x + 4$ and $x = 4$. That single candidate is exactly the excluded value, so it is extraneous and must be discarded; no candidates remain, and the equation has NO solution. The traps: $x = 4$ is the extraneous root itself, kept by anyone who never wrote down the domain restriction. $x = -4$ is a sign slip on that same root. $x = \\frac{14}{3}$ comes from multiplying only the fraction on the right by $x - 4$ and leaving the $2$ untouched, giving $3x = 2 + 12$.'
     },
     {
       id: 'prex1-context',
@@ -248,43 +274,6 @@ $C(x) = \\frac{a + x}{b + x}$ — pure substance added to both numerator and den
 If a ratio's top rises $10$ percent and its bottom rises $25$ percent, the ratio is multiplied by $\\frac{1.10}{1.25} = 0.88$: a $12$ percent **decrease**. The planted errors are the reciprocal ratio, the subtracted percents ($15$), and the wrong direction.`
     },
     {
-      id: 'prex1-manipulation',
-      type: 'text' as const,
-      content: `### Archetype 4: Algebraic Manipulation Under Time Pressure
-
-- **Combining into one fraction.** $\\frac{3}{x+2} + \\frac{4}{x-2} = \\frac{3(x-2) + 4(x+2)}{x^{2}-4} = \\frac{7x+2}{x^{2}-4}$, then the ask is $a + b = 9$. Pairing each numerator with the wrong factor gives $\\frac{7x-2}{x^{2}-4}$ and a beautifully wrong $a + b = 5$.
-- **Complex fractions.** $\\frac{\\frac{1}{x} - \\frac{1}{4}}{x-4}$: combine the top into $\\frac{4-x}{4x}$, then use $4 - x = -(x-4)$ to cancel, leaving $-\\frac{1}{4x}$. **That sign flip is the entire item.**
-- **Negative exponents.** Rewrite first: $\\frac{x^{-1} - y^{-1}}{x^{-2} - y^{-2}} = \\frac{\\frac{y - x}{xy}}{\\frac{(y - x)(y + x)}{x^{2}y^{2}}} = \\frac{xy}{x + y}$. At $x = 3$, $y = 6$ that is $2$.
-- **Factor theorem.** "$\\frac{x^{2}+kx-12}{x-4}$ has no remainder" means the numerator is $0$ at $x = 4$: $16 + 4k - 12 = 0$, so $k = -1$ and the quotient is $x + 3$. Then answer whatever is actually asked about the quotient — $k$ itself is a choice.
-- **Counting after canceling.** $\\frac{n^{2} - 64}{n - 8} = n + 8$ for $n \\neq 8$. For $1 \\leq n \\leq 20$, the values with $n + 8 \\leq 20$ are $n = 1$ through $12$, minus the excluded $n = 8$: $11$ values, not $12$.`
-    },
-    {
-      id: 'prex1-q1',
-      type: 'quiz' as const,
-      question: 'The graph of $f(x) = \\frac{x^{2} + 2x - 35}{x^{2} - 25}$ has exactly one hole (removable discontinuity). What is the sum of the coordinates of that hole?',
-      options: [
-        '$-5$',
-        '$\\frac{6}{5}$',
-        '$5$',
-        '$\\frac{31}{5}$'
-      ],
-      correctAnswer: 3,
-      explanation: 'Factor both parts: $\\frac{(x+7)(x-5)}{(x-5)(x+5)}$. The common factor $x - 5$ cancels, so there is a hole at $x = 5$ and the simplified rule is $\\frac{x+7}{x+5}$. The hole\'s height is $\\frac{5+7}{5+5} = \\frac{12}{10} = \\frac{6}{5}$, so the hole is at $\\left(5, \\frac{6}{5}\\right)$ and the sum is $5 + \\frac{6}{5} = \\frac{31}{5}$. The traps: $\\frac{6}{5}$ is the $y$-coordinate alone, the natural end of the computation. $5$ is the $x$-coordinate alone. $-5$ is the VERTICAL ASYMPTOTE — the excluded value whose factor did not cancel, which is a different feature of the same graph.'
-    },
-    {
-      id: 'prex1-q2',
-      type: 'quiz' as const,
-      question: 'Solve $\\frac{3x}{x-4} = 2 + \\frac{12}{x-4}$.',
-      options: [
-        '$x = 4$',
-        '$x = -4$',
-        'There is no solution.',
-        '$x = \\frac{14}{3}$'
-      ],
-      correctAnswer: 2,
-      explanation: 'The domain requires $x \\ne 4$. Multiplying every term by $x - 4$ gives $3x = 2(x - 4) + 12$, so $3x = 2x + 4$ and $x = 4$. That single candidate is exactly the excluded value, so it is extraneous and must be discarded; no candidates remain, and the equation has NO solution. The traps: $x = 4$ is the extraneous root itself, kept by anyone who never wrote down the domain restriction. $x = -4$ is a sign slip on that same root. $x = \\frac{14}{3}$ comes from multiplying only the fraction on the right by $x - 4$ and leaving the $2$ untouched, giving $3x = 2 + 12$.'
-    },
-    {
       id: 'prex1-q3',
       type: 'quiz' as const,
       question: 'A pottery studio has fixed monthly costs of $\\$7{,}200$ plus $\\$15$ per class in materials, so the average cost per class for $x$ classes is $A(x) = \\frac{7{,}200 + 15x}{x}$. This month the studio ran enough classes for the average cost to be exactly $\\$45$ per class. How many ADDITIONAL classes must it run for the average cost to fall to $\\$33$ per class?',
@@ -296,6 +285,17 @@ If a ratio's top rises $10$ percent and its bottom rises $25$ percent, the ratio
       ],
       correctAnswer: 0,
       explanation: 'Current level: $\\frac{7200 + 15x}{x} = 45$ gives $7200 + 15x = 45x$, so $30x = 7200$ and $x = 240$ classes. Target level: $\\frac{7200 + 15x}{x} = 33$ gives $7200 + 15x = 33x$, so $18x = 7200$ and $x = 400$ classes. The increase is $400 - 240 = 160$ additional classes. The traps: $400$ is the new production level — the natural end of the second computation, and the answer to a question that was not asked. $240$ is the current level. $640$ adds the two levels instead of subtracting them.'
+    },
+    {
+      id: 'prex1-manipulation',
+      type: 'text' as const,
+      content: `### Archetype 4: Algebraic Manipulation Under Time Pressure
+
+- **Combining into one fraction.** $\\frac{3}{x+2} + \\frac{4}{x-2} = \\frac{3(x-2) + 4(x+2)}{x^{2}-4} = \\frac{7x+2}{x^{2}-4}$, then the ask is $a + b = 9$. Pairing each numerator with the wrong factor gives $\\frac{7x-2}{x^{2}-4}$ and a beautifully wrong $a + b = 5$.
+- **Complex fractions.** $\\frac{\\frac{1}{x} - \\frac{1}{4}}{x-4}$: combine the top into $\\frac{4-x}{4x}$, then use $4 - x = -(x-4)$ to cancel, leaving $-\\frac{1}{4x}$. **That sign flip is the entire item.**
+- **Negative exponents.** Rewrite first: $\\frac{x^{-1} - y^{-1}}{x^{-2} - y^{-2}} = \\frac{\\frac{y - x}{xy}}{\\frac{(y - x)(y + x)}{x^{2}y^{2}}} = \\frac{xy}{x + y}$. At $x = 3$, $y = 6$ that is $2$.
+- **Factor theorem.** "$\\frac{x^{2}+kx-12}{x-4}$ has no remainder" means the numerator is $0$ at $x = 4$: $16 + 4k - 12 = 0$, so $k = -1$ and the quotient is $x + 3$. Then answer whatever is actually asked about the quotient — $k$ itself is a choice.
+- **Counting after canceling.** $\\frac{n^{2} - 64}{n - 8} = n + 8$ for $n \\neq 8$. For $1 \\leq n \\leq 20$, the values with $n + 8 \\leq 20$ are $n = 1$ through $12$, minus the excluded $n = 8$: $11$ values, not $12$.`
     }
   ]
 };

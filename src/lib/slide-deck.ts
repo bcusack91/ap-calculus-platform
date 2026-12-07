@@ -63,6 +63,110 @@ const MAX_DECK_POLLS = 16
  */
 export const MIN_OWN_POLLS = 6
 
+/**
+ * Owner, 2026-12-07 (reviewing the SAT decks): a poll must come AFTER the
+ * slides that teach its problem type, test what was just taught, and arrive
+ * as a set of two every 6 to 10 slides.
+ *
+ * A lesson's own practice questions already sit where the lesson teaches them
+ * (each quiz section follows the text it checks), so they are anchored to that
+ * place instead of being matched to slides by vocabulary: a question can only
+ * appear once the last slide of the text section before it has been shown.
+ */
+export const POLL_SET_SIZE = 2
+export const POLL_GAP_MIN = 6
+export const POLL_GAP_MAX = 10
+
+export type AnchoredPoll<P> = {
+  poll: P
+  /** Index of the lesson text section the question follows. */
+  section: number
+  /** Position among the lesson's questions. */
+  order: number
+  /** Restates a worked problem on the slides: used only when nothing else is waiting. */
+  twin?: boolean
+  /** Words that identify what the question is about (for questions stacked at the end of a part). */
+  terms?: ReadonlySet<string>
+}
+
+export type AnchoredGroup<S> = {
+  /** The lesson text section these slides came from. */
+  section: number
+  part: number | undefined
+  slides: S[]
+  /** A recap ("Key Takeaways"): questions go before it, never after. */
+  recap?: boolean
+  terms?: ReadonlySet<string>
+}
+
+/**
+ * Interleave anchored polls with the content, in lesson order.
+ *  - A set of two is shown once two questions are waiting and at least
+ *    POLL_GAP_MIN content slides have passed since the last set.
+ *  - No more than POLL_GAP_MAX content slides pass without a check when one
+ *    is waiting: a set is shown early (after at least half of POLL_GAP_MIN
+ *    slides) when the next section would push past that, and a part never
+ *    ends (or reaches its recap) with questions still waiting.
+ *  - Questions left over when a set is shown are dropped: they would test
+ *    slides the class left behind.
+ *  - Questions stacked at the end of a long part (more than POLL_GAP_MAX
+ *    slides since the previous question) move back to the section of that
+ *    stretch they share the most words with, so they follow what they test.
+ */
+export function placeAnchoredPolls<S, P>(groups: readonly AnchoredGroup<S>[], polls: readonly AnchoredPoll<P>[]): (S | P)[] {
+  const indexOf = new Map(groups.map((g, i) => [g.section, i]))
+  const anchored = polls.filter((p) => indexOf.has(p.section)).map((p) => ({ ...p, at: indexOf.get(p.section)! }))
+  // Re-anchor stacked questions.
+  const anchorsUsed = [...new Set(anchored.map((p) => p.at))].sort((a, b) => a - b)
+  for (const at of anchorsUsed) {
+    const part = groups[at].part
+    const prev = anchorsUsed.filter((x) => x < at && groups[x].part === part).pop()
+    let from = at
+    while (from - 1 >= 0 && groups[from - 1].part === part && (prev === undefined || from - 1 > prev)) from--
+    const stretch = groups.slice(from, at + 1).filter((g) => !g.recap)
+    if (stretch.reduce((n, g) => n + g.slides.length, 0) <= POLL_GAP_MAX) continue
+    for (const p of anchored.filter((x) => x.at === at)) {
+      if (!p.terms || p.terms.size === 0) continue
+      let best = -1, bestScore = 0
+      for (let i = from; i <= at; i++) {
+        const terms = groups[i].terms
+        if (!terms || groups[i].recap) continue
+        const score = [...p.terms].filter((t) => terms.has(t)).length
+        if (score > 0 && score >= bestScore) { best = i; bestScore = score }
+      }
+      if (best >= 0) p.at = best
+    }
+  }
+  const out: (S | P)[] = []
+  let since = 0
+  let waiting: typeof anchored = []
+  const emit = () => {
+    const ranked = [...waiting].sort((a, b) => Number(!!a.twin) - Number(!!b.twin) || b.at - a.at || b.order - a.order)
+    const first = ranked[0]
+    const second = ranked.find((p) => p !== first && p.at !== first.at && !p.twin) ?? ranked.find((p) => p !== first)
+    const set = [first, ...(second ? [second] : [])].slice(0, POLL_SET_SIZE).sort((a, b) => a.at - b.at || a.order - b.order)
+    out.push(...set.map((p) => p.poll))
+    waiting = []
+    since = 0
+  }
+  groups.forEach((g, i) => {
+    out.push(...g.slides)
+    if (!g.recap) since += g.slides.length
+    waiting.push(...anchored.filter((p) => p.at === i).sort((a, b) => a.order - b.order))
+    const next = groups[i + 1]
+    const partEnds = !next || next.part !== g.part || !!next.recap
+    if (waiting.length === 0) return
+    // Waiting for the next section would run past POLL_GAP_MAX slides.
+    const tooLongIfWeWait = !partEnds && since + next!.slides.length > POLL_GAP_MAX
+    const enough = since >= Math.ceil(POLL_GAP_MIN / 2)
+    if (waiting.length >= POLL_SET_SIZE && since >= POLL_GAP_MIN) emit()
+    else if (since >= POLL_GAP_MAX) emit()
+    else if ((partEnds || tooLongIfWeWait) && enough) emit()
+    else if (partEnds) waiting = []
+  })
+  return out
+}
+
 /** The lesson practice questions that are not also exit-quiz items (compared by question text). */
 export function ownPolls<T extends { question: string }>(lessonQuestions: readonly T[], exitQuizStems: ReadonlySet<string>): T[] {
   const norm = (q: string) => q.replace(/\s+/g, ' ').trim().toLowerCase()
@@ -765,6 +869,9 @@ export async function generateSlideDeck(topicSlug: string): Promise<{ title: str
 
   const lessonPolls: PollSlide[] = []
   const lessonPollPart = new Map<PollSlide, number>()
+  const lessonPollSection = new Map<PollSlide, number>() // index into lessonMd of the text section a question follows
+  const slideSection = new Map<Slide, number>()
+  let anchoredPolls = false
   // Lesson text is gathered first and chunked once the whole lesson is known:
   // the slide budget depends on whether the lesson is prose or math and on
   // how many parts it has (deckLimits). A registered lesson is ALWAYS mined
@@ -816,6 +923,7 @@ export async function generateSlideDeck(topicSlug: string): Promise<{ title: str
               }
               lessonPolls.push(lessonPoll)
               lessonPollPart.set(lessonPoll, part)
+              lessonPollSection.set(lessonPoll, lessonMd.length - 1)
             }
           }
         }
@@ -839,6 +947,7 @@ export async function generateSlideDeck(topicSlug: string): Promise<{ title: str
       polls = own
       pollPart.clear()
       for (const p of own) pollPart.set(p, lessonPollPart.get(p)!)
+      anchoredPolls = true
       if (process.env.DECK_DEBUG) console.error(`[deck] ${topicSlug}: polls from ${own.length} lesson practice questions (no exit-quiz items)`)
     } else if (process.env.DECK_DEBUG) {
       console.error(`[deck] ${topicSlug}: only ${own.length} lesson practice questions of its own; polls still come from the exit-quiz pool`)
@@ -864,6 +973,7 @@ export async function generateSlideDeck(topicSlug: string): Promise<{ title: str
       const made = lessonMd.flatMap((md, i) => {
         const out = contentSlidesFrom(md, lessonMdTitle[i] ?? topic.title, limits, budgetFor(lessonMdPart[i]))
         for (const s of out) slidePart.set(s, lessonMdPart[i])
+        for (const s of out) slideSection.set(s, i)
         return out
       }).filter((s) => s.blocks.length > 0)
       return { slides: made, dropped: [...budgets.values()].flatMap((b) => b.dropped) }
@@ -1183,13 +1293,49 @@ export async function generateSlideDeck(topicSlug: string): Promise<{ title: str
   }
 
   // ---- Assemble: beats of concepts → worked example(s) → matched poll ----
-  segments.forEach((seg, i) => {
-    slides.push(...seg)
-    slides.push(...(examplesBySeg.get(i) ?? []))
-    slides.push(...(chosenBySeg.get(i) ?? []))
-  })
-  slides.push(...tailExamples)
-  slides.push(...chosenReview) // review checks — everything has been covered by now
+  if (anchoredPolls && content.some((c) => slideSection.has(c))) {
+    // The lesson's own questions, shown where the lesson asks them
+    // (placeAnchoredPolls). A slide added after mining (a figure) belongs to
+    // the section of the unit it sits in, else to the section before it.
+    const sectionOf = content.map((c, i) => {
+      if (slideSection.has(c)) return slideSection.get(c)!
+      const key = slideUnitKey(c.title)
+      const next = content.slice(i + 1).find((t) => slideSection.has(t) && slideUnitKey(t.title) === key)
+      const prev = content.slice(0, i).reverse().find((t) => slideSection.has(t))
+      return slideSection.get(next ?? prev ?? content.find((t) => slideSection.has(t))!)!
+    })
+    const groups: AnchoredGroup<ContentSlide>[] = []
+    content.forEach((c, i) => {
+      const last = groups[groups.length - 1]
+      if (last && last.section === sectionOf[i]) last.slides.push(c)
+      else groups.push({ section: sectionOf[i], part: lessonMdPart[sectionOf[i]], slides: [c] })
+    })
+    for (const g of groups) {
+      g.recap = g.slides.every((x) => isRecapSlide(x.title))
+      const terms = new Set<string>()
+      for (const x of g.slides) for (const t of termsOf(slideText(x))) if (!deckCommon.has(t)) terms.add(t)
+      g.terms = terms
+    }
+    const anchored: AnchoredPoll<PollSlide>[] = (polls as PollSlide[]).map((p, order) => ({
+      poll: p,
+      section: lessonPollSection.get(p) ?? -1,
+      order,
+      twin: twins.has(p),
+      terms: new Set([...termsOf(`${p.question} ${p.options.join(' ')}`)].filter((t) => !deckCommon.has(t))),
+    }))
+    slides.push(...placeAnchoredPolls<ContentSlide, PollSlide>(groups, anchored))
+    // A lesson this long carries its own worked examples; the topic's older
+    // stand-alone examples would only trail in after its recap.
+    if (content.length < SUMMARY_REDUNDANT_AT) slides.push(...exampleGroups.flat())
+  } else {
+    segments.forEach((seg, i) => {
+      slides.push(...seg)
+      slides.push(...(examplesBySeg.get(i) ?? []))
+      slides.push(...(chosenBySeg.get(i) ?? []))
+    })
+    slides.push(...tailExamples)
+    slides.push(...chosenReview) // review checks — everything has been covered by now
+  }
   slides.push({ kind: 'quiz', topicSlug, title: topic.title })
 
   return { title: topic.title, slides: slides.map(displayTitled) }

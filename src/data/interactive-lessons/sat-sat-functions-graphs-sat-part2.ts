@@ -117,7 +117,11 @@ Sometimes the SAT gives the value of a composition and asks for the input.
 |------|------|
 | Peel off the outer function | $2 \\cdot g(k) + 3 = 21$, so $g(k) = 9$ |
 | Solve the inner function | $k^2 = 9$, so $k = 3$ or $k = -3$ |
-| Apply the condition $k > 0$ | $k = 3$ |`
+| Apply the condition $k > 0$ | $k = 3$ |
+
+### When Is a Composition Defined?
+
+$f(g(x))$ exists only when $g(x)$ is in the domain of $f$. If $f(x) = \\sqrt{x}$ and $g(x) = x - 5$, then $f(g(x)) = \\sqrt{x - 5}$ needs $x \\geq 5$.`
     },
     {
       id: 'fn2-quiz2',

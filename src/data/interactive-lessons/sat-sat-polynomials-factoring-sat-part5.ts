@@ -222,6 +222,33 @@ The $y$-value the graph approaches as $x$ gets very large in either direction. C
 | Top higher than bottom | None | $\\frac{x^2 + 3}{x - 2}$ |`
     },
     {
+      id: 'pf5-quiz3',
+      type: 'multiple-choice' as const,
+      content: '**Opposite Factors, Holes & Asymptotes** 🎯',
+      exercise: {
+        questions: [
+          {
+            question: 'For $x \\neq 7$, what is $\\frac{x - 7}{7 - x}$ equal to?',
+            options: ['$-1$', '$1$', '$0$', '$x - 7$'],
+            correctAnswer: 0,
+            explanation: '$7 - x = -(x - 7)$, so the fraction is $\\frac{x - 7}{-(x - 7)} = -1$. Opposite factors cancel to $-1$, not $1$.'
+          },
+          {
+            question: 'The function $y = \\frac{(x - 2)(x + 3)}{(x - 2)(x - 5)}$ has which features?',
+            options: ['A hole at $x = 2$ and a vertical asymptote at $x = 5$', 'A hole at $x = 5$ and a vertical asymptote at $x = 2$', 'A hole at $x = -3$ and a vertical asymptote at $x = 5$', 'Vertical asymptotes at $x = 2$ and $x = 5$'],
+            correctAnswer: 0,
+            explanation: 'The factor $(x - 2)$ cancels, so $x = 2$ is a hole. The factor $(x - 5)$ stays in the denominator, so $x = 5$ is a vertical asymptote. $x = -3$ is a zero.'
+          },
+          {
+            question: 'What is the horizontal asymptote of $y = \\frac{6x + 1}{2x - 5}$?',
+            options: ['$y = 3$', '$y = 6$', '$y = \\frac{5}{2}$', '$y = 0$'],
+            correctAnswer: 0,
+            explanation: 'The degrees match, so divide the leading coefficients: $\\frac{6}{2} = 3$. $x = \\frac{5}{2}$ is the VERTICAL asymptote.'
+          }
+        ]
+      }
+    },
+    {
       id: 'pf5-text4',
       type: 'text' as const,
       content: `### Solving Rational Equations
@@ -256,6 +283,27 @@ The $y$-value the graph approaches as $x$ gets very large in either direction. C
 | Check | $-7$ is not excluded ✓ |
 
 > **SAT Tip:** Distribute the minus sign to both terms. Some equations leave only $x^2$: $\\frac{3}{x - 1} - \\frac{3}{x + 1} = 1$ becomes $6 = x^2 - 1$, so $x = \\pm\\sqrt{7}$ and the product of the solutions is $-7$.`
+    },
+    {
+      id: 'pf5-quiz4',
+      type: 'multiple-choice' as const,
+      content: '**Rational Equations** 🎯',
+      exercise: {
+        questions: [
+          {
+            question: 'What is the solution of $\\frac{x}{x - 3} = \\frac{3}{x - 3} + 2$?',
+            options: ['There is no solution', '$x = 3$', '$x = -3$', '$x = 6$'],
+            correctAnswer: 0,
+            explanation: 'Multiply every term by $(x - 3)$: $x = 3 + 2(x - 3)$, so $x = 2x - 3$ and $x = 3$. But $x = 3$ makes the denominators zero, so it is extraneous and there is no solution.'
+          },
+          {
+            question: 'What are the solutions of $\\frac{6}{x} = x - 1$?',
+            options: ['$x = 3$ and $x = -2$', '$x = -3$ and $x = 2$', '$x = 3$ only', '$x = 6$ and $x = 1$'],
+            correctAnswer: 0,
+            explanation: 'Multiply by $x$: $6 = x^2 - x$, so $x^2 - x - 6 = 0$ and $(x - 3)(x + 2) = 0$. Neither value makes a denominator zero, so both $x = 3$ and $x = -2$ are solutions.'
+          }
+        ]
+      }
     },
     {
       id: 'pf5-text5',
@@ -339,6 +387,33 @@ The $y$-value the graph approaches as $x$ gets very large in either direction. C
 | Greatest value | $10$ (it happens at $t = 3$) |
 
 > **SAT Tip:** In Desmos, graph the model and click the peak. Report the height ($10$), not the time ($3$).`
+    },
+    {
+      id: 'pf5-quiz5',
+      type: 'multiple-choice' as const,
+      content: '**Rates, Averages & Work** 🎯',
+      exercise: {
+        questions: [
+          {
+            question: 'One pipe fills a tank in 3 hours and another fills it in 6 hours. Working together, how many hours do they take?',
+            options: ['$2$', '$4.5$', '$9$', '$3$'],
+            correctAnswer: 0,
+            explanation: 'Add the rates: $\\frac{1}{3} + \\frac{1}{6} = \\frac{1}{2}$ of the tank per hour, so the tank takes $2$ hours. $4.5$ averages the two times; $9$ adds them.'
+          },
+          {
+            question: 'A driver travels 60 miles at 30 miles per hour and returns the same 60 miles at 60 miles per hour. What is the average speed for the whole trip, in miles per hour?',
+            options: ['$40$', '$45$', '$50$', '$36$'],
+            correctAnswer: 0,
+            explanation: 'Total distance is $120$ miles and total time is $2 + 1 = 3$ hours, so the average speed is $\\frac{120}{3} = 40$. $45$ averages the two speeds, which is wrong because more time is spent at the slower speed.'
+          },
+          {
+            question: 'Making $x$ shirts costs $200 + 5x$ dollars in total. What is the average cost per shirt, in dollars, when 50 shirts are made?',
+            options: ['$9$', '$5$', '$4$', '$450$'],
+            correctAnswer: 0,
+            explanation: 'Average cost is $\\frac{200 + 5(50)}{50} = \\frac{450}{50} = 9$. $450$ is the total cost; $5$ ignores the fixed 200 dollars.'
+          }
+        ]
+      }
     },
     {
       id: 'pf5-summary',

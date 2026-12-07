@@ -8,14 +8,6 @@ export const satQuadraticsPart7Data = {
 
 **Part 7 of 7 — SAT Quadratics Review & Hard Problems**
 
-### Everything You Need to Know
-
-| Form | Formula | Best For |
-|------|---------|----------|
-| Standard | $ax^2 + bx + c$ | y-intercept, discriminant |
-| Factored | $a(x - r)(x - s)$ | Roots/zeros |
-| Vertex | $a(x - h)^2 + k$ | Max/min, vertex |
-
 ### Sum and Product of Roots (Vieta's Formulas)
 
 For $ax^2 + bx + c = 0$ with roots $r$ and $s$:
@@ -37,18 +29,7 @@ This saves time when the SAT asks for $r + s$ or $rs$ without needing individual
 | Identity | $p^2 + q^2 = (p+q)^2 - 2pq$ |
 | Substitute | $= 25 - 7 = 18$ |
 
-### Worked Example 2 — Converting Forms
-
-**Write $2x^2 + 12x + 7$ in vertex form.**
-
-| Step | Work |
-|------|------|
-| Factor out $a$ from $x$-terms | $2(x^2 + 6x) + 7$ |
-| Complete the square inside | $2(x^2 + 6x + 9 - 9) + 7$ |
-| Simplify | $2(x + 3)^2 - 18 + 7$ |
-| Final answer | $2(x + 3)^2 - 11$ |
-
-### Worked Example 3 — Building from Roots
+### Worked Example 2 — Building from Roots
 
 **A quadratic has roots $3$ and $-5$ and passes through $(1, -24)$. Find the equation.**
 
@@ -72,10 +53,10 @@ This saves time when the SAT asks for $r + s$ or $rs$ without needing individual
             explanation: 'Sum of roots $= -b/a = -k/1 = -k$. If the sum is $-6$, then $-k = -6$ → $k = 6$.'
           },
           {
-            question: 'Which is equivalent to $3x^2 - 24x + 50$?',
-            options: ['$3(x - 4)^2 + 2$', '$3(x - 4)^2 - 2$', '$3(x + 4)^2 + 2$', '$3(x - 8)^2 + 2$'],
+            question: 'The solutions of $x^2 - 9x + 14 = 0$ are $r$ and $s$. What is the value of $rs - (r + s)$?',
+            options: ['$5$', '$23$', '$-5$', '$-23$'],
             correctAnswer: 0,
-            explanation: '$3(x^2 - 8x) + 50 = 3(x^2 - 8x + 16 - 16) + 50 = 3(x - 4)^2 - 48 + 50 = 3(x - 4)^2 + 2$.'
+            explanation: 'Sum $r + s = 9$ and product $rs = 14$, so $rs - (r + s) = 14 - 9 = 5$. Getting $23$ adds instead of subtracting; the negative values flip the sign of the sum.'
           },
           {
             question: 'A quadratic function has zeros at $x = -2$ and $x = 7$ and passes through $(0, -28)$. What is the function?',
@@ -103,7 +84,7 @@ Don't solve for $x$! Just substitute: $7 + 5 = 12$.
 
 ---
 
-### Worked Example 4
+### Worked Example 3
 
 **For what values of $k$ does $kx^2 + 6x + k = 0$ have two distinct real roots?**
 
@@ -115,7 +96,7 @@ Don't solve for $x$! Just substitute: $7 + 5 = 12$.
 | But also $k \\neq 0$ | (otherwise it's linear, not quadratic) |
 | Answer | $-3 < k < 3$, $k \\neq 0$ |
 
-### Worked Example 5
+### Worked Example 4
 
 **If $2x^2 - 5x + 1 = 0$, find $\\frac{1}{r} + \\frac{1}{s}$ where $r, s$ are the roots.**
 
@@ -125,7 +106,7 @@ Don't solve for $x$! Just substitute: $7 + 5 = 12$.
 | Vieta's | $r + s = 5/2$, $rs = 1/2$ |
 | Substitute | $= \\frac{5/2}{1/2} = 5$ |
 
-### Worked Example 6 — Two Times at the Same Height
+### Worked Example 5 — Two Times at the Same Height
 
 **A ball's height in feet is $h = -16t^2 + 80t + 6$. It is $70$ feet high at two different times. What is the sum of those times?**
 
@@ -137,7 +118,7 @@ Don't solve for $x$! Just substitute: $7 + 5 = 12$.
 
 > **SAT Tip:** Move the $70$ over before using Vieta's. The peak time, $2.5$, is the AVERAGE of the two times, not their sum.
 
-### Worked Example 7 — The Difference of the Roots
+### Worked Example 6 — The Difference of the Roots
 
 **The solutions of $2x^2 - 7x + 3 = 0$ are $p$ and $q$, with $p > q$. What is $p - q$?**
 
@@ -149,7 +130,7 @@ Don't solve for $x$! Just substitute: $7 + 5 = 12$.
 
 > **SAT Tip:** Vieta's gives the sum ($\\frac{7}{2}$) and the product ($\\frac{3}{2}$), not the difference. Shortcut: $p - q = \\frac{\\sqrt{b^2 - 4ac}}{a}$.
 
-### Worked Example 8 — Integer Roots From Factor Pairs
+### Worked Example 7 — Integer Roots From Factor Pairs
 
 **The equation $x^2 + bx + 12 = 0$ has two different positive integer solutions. What is the greatest possible value of $b$?**
 
@@ -160,7 +141,7 @@ Don't solve for $x$! Just substitute: $7 + 5 = 12$.
 | Values of $b$ | $-13$, $-8$, $-7$ |
 | Greatest | $b = -7$ |
 
-### Worked Example 9 — Roots as Side Lengths
+### Worked Example 8 — Roots as Side Lengths
 
 **The solutions of $x^2 - 10x + 21 = 0$ are the lengths of the legs of a right triangle. What is the length of the hypotenuse?**
 
@@ -196,10 +177,10 @@ Don't solve for $x$! Just substitute: $7 + 5 = 12$.
             explanation: 'Exactly one solution → $\\Delta = 0$: $b^2 - 4(3)(12) = 0$ → $b^2 = 144$ → $b = \\pm 12$. Since $b > 0$, $b = 12$. Check: $3x^2 + 12x + 12 = 3(x + 2)^2$ ✓. ($144$ forgets the square root; $4$ is the product of the roots, $12/3$.)'
           },
           {
-            question: 'If $f(x) = x^2 - 4x + 3$, at what value of $x$ does $f(x)$ reach its minimum?',
-            options: ['$2$', '$-2$', '$3$', '$1$'],
+            question: 'If $x^2 - 3x = 10$, what is the value of $2x^2 - 6x + 1$?',
+            options: ['$21$', '$11$', '$20$', '$31$'],
             correctAnswer: 0,
-            explanation: 'Vertex $x = -b/(2a) = 4/2 = 2$. Or complete the square: $f(x) = (x-2)^2 - 1$, min at $x = 2$.'
+            explanation: '$2x^2 - 6x = 2(x^2 - 3x) = 2(10) = 20$, so the expression is $20 + 1 = 21$. No need to solve for $x$.'
           }
         ]
       }
@@ -225,20 +206,18 @@ Don't solve for $x$! Just substitute: $7 + 5 = 12$.
     {
       id: 'qe7-summary',
       type: 'text' as const,
-      content: `### Key Takeaways — Part 7 (Full Review)
+      content: `### Key Takeaways — Part 7
 
 | Concept | Key Formula / Idea |
 |---------|-------------------|
-| Standard form | $ax^2 + bx + c$ — gives $y$-int ($c$) and discriminant |
-| Vertex form | $a(x-h)^2 + k$ — gives vertex and max/min |
-| Factored form | $a(x-r)(x-s)$ — gives roots directly |
-| Vieta's: sum | $r + s = -b/a$ |
-| Vieta's: product | $r \\cdot s = c/a$ |
-| Discriminant | $\\Delta = b^2 - 4ac$ — 2, 1, or 0 real roots |
-| Vertex $x$-coordinate | $x = -b/(2a)$ |
-| Completing the square | Factor out $a$, add & subtract $(b/2a)^2$ |
+| Sum of the roots | $r + s = -b/a$ |
+| Product of the roots | $r \\cdot s = c/a$ |
+| Built from the roots | $r^2 + s^2 = (r + s)^2 - 2rs$ and $\\frac{1}{r} + \\frac{1}{s} = \\frac{r + s}{rs}$ |
+| Discriminant | $\\Delta = b^2 - 4ac$: 2, 1, or 0 real roots |
+| From roots to equation | $y = a(x - r)(x - s)$, then use a point to find $a$ |
+| Nested expression | Substitute the whole expression; do not solve for $x$ |
 
-> **Final SAT Tip:** Before solving, ask: "What is the question actually asking for?" Often you can use Vieta's or substitution without finding individual roots.`
+> **Final SAT Tip:** Before solving, ask: "What is the question actually asking for?" Often you can use the sum and product of the roots or substitution without finding individual roots.`
     }
   ]
 };

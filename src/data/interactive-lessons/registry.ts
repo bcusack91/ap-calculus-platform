@@ -33,6 +33,7 @@ import { registryChunk4 } from './registry-chunk-4'
 import { registryExtra } from './registry-extra'
 import { registrySatAdvanced } from './registry-sat-advanced'
 import { registrySatCoreSkills } from './registry-sat-core-skills'
+import { registrySatSplit } from './registry-sat-split'
 
 const interactiveLessonRegistry: Record<string, InteractiveTopicConfig> = {
   ...registryChunk0,
@@ -48,6 +49,8 @@ const interactiveLessonRegistry: Record<string, InteractiveTopicConfig> = {
   // SAT Core Skills track: short `<slug>-core-skills` lessons for students
   // placed under 950 (see scripts/build-sat-core-skills.ts).
   ...registrySatCoreSkills,
+  // SAT Advanced Math, one topic per one-hour lesson (src/lib/sat-topic-split.ts).
+  ...registrySatSplit,
 }
 
 // ---------------------------------------------------------------------------
@@ -173,7 +176,6 @@ const slugAliases: Record<string, string> = {
   'sat-systems-equations': 'sat-linear-equations-sat',
   'sat-systems-linear-equations': 'sat-linear-equations-sat',
   'sat-nonlinear-equations-functions': 'sat-functions-graphs-sat',
-  'sat-polynomial-rational-expressions': 'sat-polynomials-factoring-sat',
   'sat-time-management': 'sat-test-day-strategy-sat',
   // SAT — legacy linking slugs used by daily-question/test-generator vocab
   'sat-command-evidence': 'sat-reading-evidence-sat',

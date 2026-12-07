@@ -695,7 +695,20 @@ const entranceQuizLoaders: Record<string, EntranceQuizLoader> = {
   'sat-exponents-radicals': () => import('./sat-exponents-radicals-sat'),
   'sat-exponential-functions': () => import('./sat-exponential-functions-sat'),
   'sat-polynomials-factoring': () => import('./sat-polynomials-factoring-sat'),
-  'sat-polynomial-rational-expressions': () => import('./sat-polynomials-factoring-sat'),
+  // Advanced Math cut to one-hour lessons (sat-split.ts): the old quiz's questions for the parts each lesson keeps.
+  'sat-polynomial-operations-factoring': () => import('./sat-split').then((m) => m.pickParts(() => import('./sat-polynomials-factoring-sat'), [1, 2, 7], ["Polynomial Operations", "Factoring Techniques", "Grouping, Disguised Quadratics & Identities"])),
+  'sat-polynomial-division-zeros-graphs': () => import('./sat-split').then((m) => m.pickParts(() => import('./sat-polynomials-factoring-sat'), [3, 4, 6], ["Division & the Remainder Theorem", "Zeros, Multiplicity & End Behavior", "Polynomial Graphs & Transformations"])),
+  'sat-polynomial-rational-expressions': () => import('./sat-split').then((m) => m.pickParts(() => import('./sat-polynomials-factoring-sat'), [5], ["Simplifying, Operations & Graph Features"])),
+  'sat-quadratics-solving': () => import('./sat-split').then((m) => m.pickParts(() => import('./sat-quadratic-equations-sat'), [1, 2], ["Solving by Factoring", "The Quadratic Formula & the Discriminant"])),
+  'sat-quadratics-graphs': () => import('./sat-split').then((m) => m.pickParts(() => import('./sat-quadratic-equations-sat'), [3, 4, 6], ["Vertex Form & Completing the Square", "Graphs of Parabolas", "Lines, Parabolas & Intersections"])),
+  'sat-quadratics-word-problems': () => import('./sat-split').then((m) => m.pickParts(() => import('./sat-quadratic-equations-sat'), [5, 7], ["Quadratic Word Problems", "Sum and Product of Roots & Hard Patterns"])),
+  'sat-exponent-rules-scientific-notation': () => import('./sat-split').then((m) => m.pickParts(() => import('./sat-exponents-radicals-sat'), [1, 3], ["Laws of Exponents", "Scientific Notation"])),
+  'sat-radicals-rational-exponents': () => import('./sat-split').then((m) => m.pickParts(() => import('./sat-exponents-radicals-sat'), [2, 6], ["Radicals & Rational Exponents", "Operations With Radicals"])),
+  'sat-exponential-radical-equations': () => import('./sat-split').then((m) => m.pickParts(() => import('./sat-exponents-radicals-sat'), [4, 5, 7], ["Exponential Equations", "Radical Equations", "Traps & Mixed Review"])),
+  'sat-exponential-growth-decay': () => import('./sat-split').then((m) => m.pickParts(() => import('./sat-exponential-functions-sat'), [1, 2, 4, 6], ["Growth & Decay Models", "Compound Interest", "Half-Life & Doubling Time", "Rewriting the Base & the Time Unit"])),
+  'sat-exponential-graphs-models': () => import('./sat-split').then((m) => m.pickParts(() => import('./sat-exponential-functions-sat'), [3, 5, 7], ["Exponential Graphs", "Linear vs. Exponential", "Finding & Interpreting the Equation"])),
+  'sat-functions-notation-composition': () => import('./sat-split').then((m) => m.pickParts(() => import('./sat-functions-graphs-sat'), [1, 2, 7], ["Function Notation, Domain & Range", "Composition & Combining Functions", "Hard Function Patterns"])),
+  'sat-function-transformations-graphs': () => import('./sat-split').then((m) => m.pickParts(() => import('./sat-functions-graphs-sat'), [3, 4, 5], ["Transformations", "Piecewise & Absolute Value Functions", "Reading Graphs: Rate of Change & Extremes"])),
   // An alias must use the entrance quiz of the SAME lesson bundle the topic
   // renders (interactive-lessons/registry.ts): quiz part N credits lesson
   // part N, so a quiz from another bundle skipped unrelated lesson parts.

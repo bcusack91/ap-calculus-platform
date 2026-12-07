@@ -60,6 +60,19 @@ A line and a parabola "intersect at exactly one point," or an equation "has no r
 No discriminant needed. $k = h(4) = 80$ is the value the discriminant route produces first, and it is planted. So is $8$, the time the ball lands.`
     },
     {
+      id: 'qa1-q1',
+      type: 'quiz' as const,
+      question: 'In the $xy$-plane, the graph of $y = x^{2} + 4x + k$ and the line $y = 2x - 5$ intersect at exactly one point. What is the value of $k$?',
+      options: [
+        '$-6$',
+        '$-5$',
+        '$-4$',
+        '$-1$'
+      ],
+      correctAnswer: 2,
+      explanation: 'Set equal: $x^{2} + 4x + k = 2x - 5$ gives $x^{2} + 2x + (k + 5) = 0$. One intersection means discriminant zero: $4 - 4(k + 5) = 0$, so $k + 5 = 1$ and $k = -4$. The trap choices: $-1$ is the $x$-coordinate of the tangent point (from $x^{2} + 2x + 1 = 0$), $-6$ comes from the sign slip $4 + 4(k+5) = 0$, and $-5$ comes from setting the constant term $k + 5$ equal to $0$ instead of the discriminant.'
+    },
+    {
       id: 'qa1-optimize',
       type: 'text' as const,
       content: `### Archetype 2: Vertex Optimization With a Hidden Step
@@ -121,6 +134,19 @@ Max height, max revenue, min cost. Vertex at $t = -\\frac{b}{2a}$, then substitu
 | Whole job | $2{,}000 \\times 1.50 = 3{,}000$ dollars |
 
 **Planted choices:** $40$ and $1.50$ are both steps on the way.`
+    },
+    {
+      id: 'qa1-q2',
+      type: 'quiz' as const,
+      question: 'A drone\'s height in meters, $t$ seconds after launch, is $h(t) = -5t^{2} + 30t + 2$. What is the maximum height, in meters, the drone reaches?',
+      options: [
+        '$3$',
+        '$45$',
+        '$47$',
+        '$92$'
+      ],
+      correctAnswer: 2,
+      explanation: 'Vertex at $t = -\\frac{30}{2(-5)} = 3$ seconds. Then $h(3) = -5(9) + 30(3) + 2 = -45 + 90 + 2 = 47$ meters. The classic trap: $3$ is the TIME of the maximum, not the height — always the most-picked wrong answer. $45$ is the size of the squared term $-5(9)$ alone, and $92$ is $90 + 2$ with the $-45$ dropped.'
     },
     {
       id: 'qa1-vieta',
@@ -190,6 +216,19 @@ When the item asks for the greatest or least $b$, list every pair first, then ch
 | Hypotenuse | $c = \\sqrt{84} \\approx 9.2$ |
 
 **Planted choices:** $84$ (that is $c^{2}$) and $12$ (the sum of the legs).`
+    },
+    {
+      id: 'qa1-q3',
+      type: 'quiz' as const,
+      question: 'The solutions of $2x^{2} - 9x + 4 = 0$ are $r$ and $s$. What is the value of $r^{2} + s^{2}$?',
+      options: [
+        '$\\frac{65}{4}$',
+        '$\\frac{73}{4}$',
+        '$\\frac{81}{4}$',
+        '$\\frac{97}{4}$'
+      ],
+      correctAnswer: 0,
+      explanation: 'Vieta: $r + s = \\frac{9}{2}$ and $rs = 2$. Then $r^{2} + s^{2} = (r+s)^{2} - 2rs = \\frac{81}{4} - 4 = \\frac{65}{4}$. (Check: the roots are $\\frac{1}{2}$ and $4$, and $\\frac{1}{4} + 16 = \\frac{65}{4}$.) $\\frac{81}{4}$ forgets to subtract $2rs$ entirely; $\\frac{73}{4}$ subtracts $rs$ only once; $\\frac{97}{4}$ ADDS $2rs$ instead of subtracting.'
     },
     {
       id: 'qa1-geometry',
@@ -289,45 +328,6 @@ A profit model and a threshold: at least some amount, or operating at a loss. Th
 | Count | $33 - 17 + 1 = 17$ |
 
 **Planted choices:** $16$ forgets the $+1$. $18$ rounds an endpoint outward. Multiplying by $-1$ flips the inequality: forget that and you count the wrong region.`
-    },
-    {
-      id: 'qa1-q1',
-      type: 'quiz' as const,
-      question: 'In the $xy$-plane, the graph of $y = x^{2} + 4x + k$ and the line $y = 2x - 5$ intersect at exactly one point. What is the value of $k$?',
-      options: [
-        '$-6$',
-        '$-5$',
-        '$-4$',
-        '$-1$'
-      ],
-      correctAnswer: 2,
-      explanation: 'Set equal: $x^{2} + 4x + k = 2x - 5$ gives $x^{2} + 2x + (k + 5) = 0$. One intersection means discriminant zero: $4 - 4(k + 5) = 0$, so $k + 5 = 1$ and $k = -4$. The trap choices: $-1$ is the $x$-coordinate of the tangent point (from $x^{2} + 2x + 1 = 0$), $-6$ comes from the sign slip $4 + 4(k+5) = 0$, and $-5$ comes from setting the constant term $k + 5$ equal to $0$ instead of the discriminant.'
-    },
-    {
-      id: 'qa1-q2',
-      type: 'quiz' as const,
-      question: 'A drone\'s height in meters, $t$ seconds after launch, is $h(t) = -5t^{2} + 30t + 2$. What is the maximum height, in meters, the drone reaches?',
-      options: [
-        '$3$',
-        '$45$',
-        '$47$',
-        '$92$'
-      ],
-      correctAnswer: 2,
-      explanation: 'Vertex at $t = -\\frac{30}{2(-5)} = 3$ seconds. Then $h(3) = -5(9) + 30(3) + 2 = -45 + 90 + 2 = 47$ meters. The classic trap: $3$ is the TIME of the maximum, not the height — always the most-picked wrong answer. $45$ is the size of the squared term $-5(9)$ alone, and $92$ is $90 + 2$ with the $-45$ dropped.'
-    },
-    {
-      id: 'qa1-q3',
-      type: 'quiz' as const,
-      question: 'The solutions of $2x^{2} - 9x + 4 = 0$ are $r$ and $s$. What is the value of $r^{2} + s^{2}$?',
-      options: [
-        '$\\frac{65}{4}$',
-        '$\\frac{73}{4}$',
-        '$\\frac{81}{4}$',
-        '$\\frac{97}{4}$'
-      ],
-      correctAnswer: 0,
-      explanation: 'Vieta: $r + s = \\frac{9}{2}$ and $rs = 2$. Then $r^{2} + s^{2} = (r+s)^{2} - 2rs = \\frac{81}{4} - 4 = \\frac{65}{4}$. (Check: the roots are $\\frac{1}{2}$ and $4$, and $\\frac{1}{4} + 16 = \\frac{65}{4}$.) $\\frac{81}{4}$ forgets to subtract $2rs$ entirely; $\\frac{73}{4}$ subtracts $rs$ only once; $\\frac{97}{4}$ ADDS $2rs$ instead of subtracting.'
     }
   ]
 };

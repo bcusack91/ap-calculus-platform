@@ -11,6 +11,8 @@
 //                                     COMPETITIVE_PRACTICE assignment completion)
 
 /** The 4 competitive-bank pseudo-slugs SAT matches are created under. */
+import { satSplitBase } from '@/lib/sat-topic-split'
+
 export const SAT_BANK_SLUGS = [
   'sat-math',
   'sat-reading',
@@ -93,6 +95,8 @@ const SAT_PUNCTUATION_TOPICS = new Set([
  * slugs return null.
  */
 export function satBankSlugsForCourseTopic(topicSlug: string): SatBankSlug[] | null {
+  // An Advanced Math topic cut to a one-hour lesson is covered by what covered the topic it was cut from.
+  topicSlug = satSplitBase(topicSlug) ?? topicSlug
   if (SAT_MATH_TOPICS.has(topicSlug)) return ['sat-math']
   if (SAT_READING_TOPICS.has(topicSlug)) return ['sat-reading']
   if (SAT_PUNCTUATION_TOPICS.has(topicSlug)) return ['sat-punctuation', 'sat-punctuation-commas-semicolons']
@@ -242,7 +246,7 @@ const CURRICULUM_TO_SKILLS: Record<string, string[]> = {
 
 /** Competitive skill slugs that cover a curriculum topic ([] if none). */
 export function skillSlugsForCourseTopic(topicSlug: string): string[] {
-  return CURRICULUM_TO_SKILLS[topicSlug] ?? []
+  return CURRICULUM_TO_SKILLS[topicSlug] ?? CURRICULUM_TO_SKILLS[satSplitBase(topicSlug) ?? ''] ?? []
 }
 
 /**

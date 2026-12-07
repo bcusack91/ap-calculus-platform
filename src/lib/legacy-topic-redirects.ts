@@ -89,7 +89,7 @@ export const LEGACY_TOPIC_REDIRECTS: Record<string, string> = {
       // SAT topics retired 2026-09-28 because the digital SAT does not test
       // them: send old links to the tested skill of the same domain.
       'sat-conciseness-redundancy': 'sat-effective-language-use',
-      'sat-complex-numbers': 'sat-quadratic-equations',
+      'sat-complex-numbers': 'sat-quadratics-solving',
       // Phase 1 (Oct 2026): topics retired because the May 2027 exam does not test them.
       // List and CED reasons: src/data/retired-ap-topics.ts. Each target is an on-exam topic.
       'newtons-method': 'linearization-differentials-calcab',
@@ -164,6 +164,13 @@ export const LEGACY_TOPIC_REDIRECTS: Record<string, string> = {
       // src/lib/mcat-topic-split.ts). The old slug forwards to the first part.
       'mcat-physics-electricity-circuits-mcat': 'mcat-physics-electricity-dc-circuits-mcat',
       'mcat-physics-mechanics-fluids-waves-mcat': 'mcat-physics-mechanics-fluids-mcat',
+      // SAT Advanced Math: topics cut to one-hour lessons (Dec 2026,
+      // src/lib/sat-topic-split.ts). The old slug forwards to its first lesson.
+      'sat-polynomials-factoring': 'sat-polynomial-operations-factoring',
+      'sat-quadratic-equations': 'sat-quadratics-solving',
+      'sat-exponents-radicals': 'sat-exponent-rules-scientific-notation',
+      'sat-exponential-functions': 'sat-exponential-growth-decay',
+      'sat-nonlinear-equations-functions': 'sat-functions-notation-composition',
 }
 
 export function isLegacyTopicSlug(slug: string): boolean {

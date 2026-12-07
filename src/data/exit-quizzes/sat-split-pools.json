@@ -1,0 +1,442 @@
+{
+ "sat-polynomial-operations-factoring": {
+  "templates": {
+   "sat-quadratic-equations": [
+    "sqe-q5",
+    "sqe-q6"
+   ],
+   "sat-polynomials-factoring": [
+    "pf-q1",
+    "pf-q2",
+    "pf-q3",
+    "pf-q4",
+    "pf-q5",
+    "pf-q6",
+    "pf-q7",
+    "pf-q8",
+    "pf-q9",
+    "pf-q10",
+    "pf-q11",
+    "pf-q12",
+    "pf-q13",
+    "pf-q26",
+    "pf-q28",
+    "pf-q30",
+    "pf-q31",
+    "pf-q32",
+    "pf-q36"
+   ]
+  },
+  "hard": [
+   "sat-polynomials-factoring-hard-14",
+   "sat-polynomials-factoring-hard-21"
+  ]
+ },
+ "sat-polynomial-division-zeros-graphs": {
+  "templates": {
+   "sat-polynomials-factoring": [
+    "pf-q14",
+    "pf-q16",
+    "pf-q17",
+    "pf-q18",
+    "pf-q19",
+    "pf-q20",
+    "pf-q21",
+    "pf-q22",
+    "pf-q27",
+    "pf-q29",
+    "pf-q33",
+    "pf-q34",
+    "pf-q35",
+    "pf-q37",
+    "pf-q38",
+    "pf-q39",
+    "pf-q40"
+   ]
+  },
+  "hard": [
+   "sat-polynomials-factoring-hard-1",
+   "sat-polynomials-factoring-hard-2",
+   "sat-polynomials-factoring-hard-3",
+   "sat-polynomials-factoring-hard-4",
+   "sat-polynomials-factoring-hard-6",
+   "sat-polynomials-factoring-hard-7",
+   "sat-polynomials-factoring-hard-8",
+   "sat-polynomials-factoring-hard-9",
+   "sat-polynomials-factoring-hard-10",
+   "sat-polynomials-factoring-hard-11",
+   "sat-polynomials-factoring-hard-12",
+   "sat-polynomials-factoring-hard-13",
+   "sat-polynomials-factoring-hard-15",
+   "sat-polynomials-factoring-hard-17",
+   "sat-polynomials-factoring-hard-18",
+   "sat-polynomials-factoring-hard-19",
+   "sat-polynomials-factoring-hard-20",
+   "sat-polynomials-factoring-hard-22",
+   "sat-polynomials-factoring-hard-23",
+   "sat-polynomials-factoring-hard-24",
+   "sat-polynomials-factoring-hard-25"
+  ]
+ },
+ "sat-quadratics-solving": {
+  "templates": {
+   "sat-quadratic-equations": [
+    "sqe-q1",
+    "sqe-q2",
+    "sqe-q4",
+    "sqe-q7",
+    "sqe-q8",
+    "sqe-q9",
+    "sqe-q10",
+    "sqe-q12",
+    "sqe-q38",
+    "sqe-q39"
+   ],
+   "sat-polynomials-factoring": [
+    "pf-q15",
+    "pf-q25"
+   ]
+  },
+  "hard": [
+   "sat-quadratic-equations-hard-5",
+   "sat-quadratic-equations-hard-6",
+   "sat-quadratic-equations-hard-23"
+  ]
+ },
+ "sat-quadratics-graphs": {
+  "templates": {
+   "sat-quadratic-equations": [
+    "sqe-q13",
+    "sqe-q14",
+    "sqe-q15",
+    "sqe-q16",
+    "sqe-q17",
+    "sqe-q18",
+    "sqe-q19",
+    "sqe-q20",
+    "sqe-q21",
+    "sqe-q22",
+    "sqe-q23",
+    "sqe-q24",
+    "sqe-q25",
+    "sqe-q26",
+    "sqe-q27",
+    "sqe-q28",
+    "sqe-q36",
+    "sqe-q37",
+    "sqe-q40"
+   ],
+   "sat-nonlinear-equations-functions": [
+    "nl-q27",
+    "nl-q38"
+   ]
+  },
+  "hard": [
+   "sat-quadratic-equations-hard-17",
+   "sat-quadratic-equations-hard-18",
+   "sat-quadratic-equations-hard-19",
+   "sat-polynomials-factoring-hard-5",
+   "sat-polynomials-factoring-hard-16",
+   "sat-nonlinear-equations-functions-hard-1",
+   "sat-nonlinear-equations-functions-hard-2",
+   "sat-nonlinear-equations-functions-hard-10",
+   "sat-nonlinear-equations-functions-hard-13",
+   "sat-nonlinear-equations-functions-hard-16",
+   "sat-nonlinear-equations-functions-hard-20",
+   "sat-nonlinear-equations-functions-hard-24"
+  ]
+ },
+ "sat-quadratics-word-problems": {
+  "templates": {
+   "sat-quadratic-equations": [
+    "sqe-q29",
+    "sqe-q30",
+    "sqe-q31",
+    "sqe-q32",
+    "sqe-q33",
+    "sqe-q34",
+    "sqe-q3",
+    "sqe-q11",
+    "sqe-q35"
+   ],
+   "sat-polynomials-factoring": [
+    "pf-q24"
+   ]
+  },
+  "hard": [
+   "sat-quadratic-equations-hard-1",
+   "sat-quadratic-equations-hard-2",
+   "sat-quadratic-equations-hard-3",
+   "sat-quadratic-equations-hard-4",
+   "sat-quadratic-equations-hard-7",
+   "sat-quadratic-equations-hard-11",
+   "sat-quadratic-equations-hard-12",
+   "sat-quadratic-equations-hard-13",
+   "sat-quadratic-equations-hard-14",
+   "sat-quadratic-equations-hard-16",
+   "sat-quadratic-equations-hard-21",
+   "sat-quadratic-equations-hard-22",
+   "sat-quadratic-equations-hard-25",
+   "sat-quadratic-equations-hard-8",
+   "sat-quadratic-equations-hard-9",
+   "sat-quadratic-equations-hard-10",
+   "sat-quadratic-equations-hard-15",
+   "sat-quadratic-equations-hard-20",
+   "sat-quadratic-equations-hard-24"
+  ]
+ },
+ "sat-exponent-rules-scientific-notation": {
+  "templates": {
+   "sat-exponents-radicals": [
+    "ser-q1",
+    "ser-q2",
+    "ser-q3",
+    "ser-q4",
+    "ser-q5",
+    "ser-q6",
+    "ser-q7",
+    "ser-q8",
+    "ser-q9",
+    "ser-q10",
+    "ser-q11",
+    "ser-q28",
+    "ser-q29",
+    "ser-q30",
+    "ser-q31",
+    "ser-q32",
+    "ser-q39"
+   ]
+  },
+  "hard": [
+   "sat-exponents-radicals-hard-6",
+   "sat-exponents-radicals-hard-15",
+   "sat-exponents-radicals-hard-20",
+   "sat-exponents-radicals-hard-23",
+   "sat-exponents-radicals-hard-24"
+  ]
+ },
+ "sat-radicals-rational-exponents": {
+  "templates": {
+   "sat-exponents-radicals": [
+    "ser-q12",
+    "ser-q13",
+    "ser-q14",
+    "ser-q15",
+    "ser-q16",
+    "ser-q17",
+    "ser-q18",
+    "ser-q19",
+    "ser-q20",
+    "ser-q21",
+    "ser-q22",
+    "ser-q40"
+   ],
+   "sat-nonlinear-equations-functions": [
+    "nl-q5",
+    "nl-q8"
+   ]
+  },
+  "hard": [
+   "sat-exponents-radicals-hard-3",
+   "sat-exponents-radicals-hard-4",
+   "sat-exponents-radicals-hard-5",
+   "sat-exponents-radicals-hard-9",
+   "sat-exponents-radicals-hard-12",
+   "sat-exponents-radicals-hard-13",
+   "sat-exponents-radicals-hard-14",
+   "sat-exponents-radicals-hard-16",
+   "sat-exponents-radicals-hard-18",
+   "sat-exponents-radicals-hard-19",
+   "sat-exponents-radicals-hard-21",
+   "sat-exponents-radicals-hard-25"
+  ]
+ },
+ "sat-exponential-radical-equations": {
+  "templates": {
+   "sat-exponents-radicals": [
+    "ser-q23",
+    "ser-q24",
+    "ser-q25",
+    "ser-q26",
+    "ser-q27"
+   ],
+   "sat-exponential-functions": [
+    "sef-q27",
+    "sef-q28",
+    "sef-q29",
+    "sef-q30",
+    "sef-q31",
+    "sef-q32",
+    "sef-q33"
+   ],
+   "sat-nonlinear-equations-functions": [
+    "nl-q7",
+    "nl-q25",
+    "nl-q29"
+   ]
+  },
+  "hard": [
+   "sat-exponents-radicals-hard-1",
+   "sat-exponents-radicals-hard-2",
+   "sat-exponents-radicals-hard-7",
+   "sat-exponents-radicals-hard-8",
+   "sat-exponents-radicals-hard-10",
+   "sat-exponents-radicals-hard-11",
+   "sat-exponents-radicals-hard-17",
+   "sat-exponents-radicals-hard-22",
+   "sat-nonlinear-equations-functions-hard-4",
+   "sat-nonlinear-equations-functions-hard-5",
+   "sat-nonlinear-equations-functions-hard-12",
+   "sat-nonlinear-equations-functions-hard-17",
+   "sat-nonlinear-equations-functions-hard-21"
+  ]
+ },
+ "sat-exponential-growth-decay": {
+  "templates": {
+   "sat-exponents-radicals": [
+    "ser-q33",
+    "ser-q34",
+    "ser-q35",
+    "ser-q36",
+    "ser-q37",
+    "ser-q38"
+   ],
+   "sat-exponential-functions": [
+    "sef-q1",
+    "sef-q2",
+    "sef-q3",
+    "sef-q4",
+    "sef-q5",
+    "sef-q6",
+    "sef-q7",
+    "sef-q8",
+    "sef-q9",
+    "sef-q10",
+    "sef-q11",
+    "sef-q12",
+    "sef-q14",
+    "sef-q15",
+    "sef-q16",
+    "sef-q17",
+    "sef-q18",
+    "sef-q19",
+    "sef-q37",
+    "sef-q38",
+    "sef-q40"
+   ]
+  },
+  "hard": [
+   "sat-exponential-functions-hard-1",
+   "sat-exponential-functions-hard-2",
+   "sat-exponential-functions-hard-3",
+   "sat-exponential-functions-hard-5",
+   "sat-exponential-functions-hard-6",
+   "sat-exponential-functions-hard-7",
+   "sat-exponential-functions-hard-8",
+   "sat-exponential-functions-hard-10",
+   "sat-exponential-functions-hard-11",
+   "sat-exponential-functions-hard-12",
+   "sat-exponential-functions-hard-13",
+   "sat-exponential-functions-hard-14",
+   "sat-exponential-functions-hard-15",
+   "sat-exponential-functions-hard-16",
+   "sat-exponential-functions-hard-19",
+   "sat-exponential-functions-hard-20",
+   "sat-exponential-functions-hard-22",
+   "sat-exponential-functions-hard-23",
+   "sat-exponential-functions-hard-24",
+   "sat-exponential-functions-hard-25"
+  ]
+ },
+ "sat-exponential-graphs-models": {
+  "templates": {
+   "sat-exponential-functions": [
+    "sef-q13",
+    "sef-q20",
+    "sef-q21",
+    "sef-q22",
+    "sef-q23",
+    "sef-q24",
+    "sef-q25",
+    "sef-q26",
+    "sef-q34",
+    "sef-q35",
+    "sef-q36",
+    "sef-q39"
+   ],
+   "sat-nonlinear-equations-functions": [
+    "nl-q35"
+   ]
+  },
+  "hard": [
+   "sat-exponential-functions-hard-4",
+   "sat-exponential-functions-hard-9",
+   "sat-exponential-functions-hard-17",
+   "sat-exponential-functions-hard-18",
+   "sat-exponential-functions-hard-21"
+  ]
+ },
+ "sat-functions-notation-composition": {
+  "templates": {
+   "sat-polynomials-factoring": [
+    "pf-q23"
+   ],
+   "sat-nonlinear-equations-functions": [
+    "nl-q6",
+    "nl-q16",
+    "nl-q17",
+    "nl-q18",
+    "nl-q19",
+    "nl-q21",
+    "nl-q22",
+    "nl-q26",
+    "nl-q30",
+    "nl-q32",
+    "nl-q33",
+    "nl-q34",
+    "nl-q37"
+   ]
+  },
+  "hard": []
+ },
+ "sat-function-transformations-graphs": {
+  "templates": {
+   "sat-nonlinear-equations-functions": [
+    "nl-q1",
+    "nl-q2",
+    "nl-q3",
+    "nl-q4",
+    "nl-q9",
+    "nl-q10",
+    "nl-q11",
+    "nl-q12",
+    "nl-q13",
+    "nl-q14",
+    "nl-q15",
+    "nl-q20",
+    "nl-q23",
+    "nl-q24",
+    "nl-q28",
+    "nl-q31",
+    "nl-q36",
+    "nl-q39",
+    "nl-q40"
+   ]
+  },
+  "hard": [
+   "sat-nonlinear-equations-functions-hard-3",
+   "sat-nonlinear-equations-functions-hard-6",
+   "sat-nonlinear-equations-functions-hard-7",
+   "sat-nonlinear-equations-functions-hard-8",
+   "sat-nonlinear-equations-functions-hard-9",
+   "sat-nonlinear-equations-functions-hard-11",
+   "sat-nonlinear-equations-functions-hard-14",
+   "sat-nonlinear-equations-functions-hard-15",
+   "sat-nonlinear-equations-functions-hard-18",
+   "sat-nonlinear-equations-functions-hard-19",
+   "sat-nonlinear-equations-functions-hard-22",
+   "sat-nonlinear-equations-functions-hard-23",
+   "sat-nonlinear-equations-functions-hard-25"
+  ]
+ }
+}
