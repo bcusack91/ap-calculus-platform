@@ -6,6 +6,7 @@
  *
  *   npx tsx scripts/backfill-flashcard-decks.ts [email]            # local, dry run
  *   PROD=1 APPLY=1 npx tsx scripts/backfill-flashcard-decks.ts     # every student, prod
+ *   PROD=1 CLASS_MEMBERS=1 APPLY=1 npx tsx scripts/backfill-flashcard-decks.ts   # only students in a class
  */
 import { config } from 'dotenv'
 config({ path: process.env.PROD ? '.env' : '.env.local', override: true })
@@ -17,7 +18,8 @@ async function main() {
   const { syncStudentDecks } = await import('../src/lib/flashcard-deck-sync')
   const email = process.argv[2]
   const users = await prisma.user.findMany({
-    where: email ? { email } : { flashcardProgress: { some: {} } },
+    // CLASS_MEMBERS=1: only students who are in a class (everyone else is caught up when they next switch deck or unlock a topic).
+    where: email ? { email } : { flashcardProgress: { some: {} }, ...(process.env.CLASS_MEMBERS ? { classroomMemberships: { some: { isActive: true } } } : {}) },
     select: { id: true, email: true },
   })
   const dryRun = process.env.APPLY !== '1'
