@@ -29,6 +29,22 @@ This means:
       `
     },
     {
+      id: 'sat-ct4-axes',
+      type: 'text' as const,
+      content: `## Angles on the Axes
+
+At $0°$, $90°$, $180°$ and $270°$ the point on the unit circle sits on an axis, so the values are $0$, $1$ or $-1$.
+
+| $\\theta$ | Point | $\\cos \\theta$ | $\\sin \\theta$ | $\\tan \\theta$ |
+|---|---|---|---|---|
+| $0°$ | $(1, 0)$ | $1$ | $0$ | $0$ |
+| $90°$ | $(0, 1)$ | $0$ | $1$ | undefined |
+| $180°$ | $(-1, 0)$ | $-1$ | $0$ | $0$ |
+| $270°$ | $(0, -1)$ | $0$ | $-1$ | undefined |
+
+Tangent is $\\frac{\\sin \\theta}{\\cos \\theta}$, so it is undefined wherever $\\cos \\theta = 0$.`
+    },
+    {
       id: 'sat-ct4-reference',
       type: 'text' as const,
       content: `
@@ -93,6 +109,24 @@ A handy mnemonic for which trig functions are positive:
           }
         ]
       }
+    },
+    {
+      id: 'sat-ct4-wheel',
+      type: 'text' as const,
+      content: `## Bigger Circles: Scale by the Radius
+
+On a circle of radius $r$ centered at the origin, the point at angle $\\theta$ is $(r\\cos\\theta,\\, r\\sin\\theta)$: the unit-circle point, stretched by $r$.
+
+### Worked Example: Height on a Wheel
+
+| Step | Work |
+|---|---|
+| **Problem** | A Ferris wheel has radius $20$ m and its center is $22$ m above the ground. A rider starts at the lowest point and the wheel turns through $\\frac{2\\pi}{3}$ radians. How high is the rider? |
+| **Measure from the bottom** | A rider who has turned through $\\theta$ from the lowest point is at height $\\text{center} - r\\cos\\theta$ |
+| **Value** | $\\cos\\frac{2\\pi}{3} = -\\frac{1}{2}$ (Quadrant II, reference angle $\\frac{\\pi}{3}$) |
+| **Height** | $22 - 20\\left(-\\frac{1}{2}\\right) = 32$ m |
+
+Check with easy angles: $\\theta = 0$ gives $22 - 20 = 2$ m (the bottom) and $\\theta = \\pi$ gives $42$ m (the top).`
     },
     {
       id: 'sat-ct4-input',

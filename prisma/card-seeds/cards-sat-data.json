@@ -1,0 +1,362 @@
+[
+ {
+  "topicSlug": "sat-ratios-rates-conversions",
+  "front": "How to set up a proportion?",
+  "back": "$\\frac{a}{b} = \\frac{c}{d}$, then cross-multiply: $ad = bc$.\n\nMake sure the units match on each side."
+ },
+ {
+  "topicSlug": "sat-ratios-rates-conversions",
+  "front": "How do you use a part-to-part ratio like $3:5$ to find one group from a total?",
+  "back": "Add the parts to get the whole ($3 + 5 = 8$), then take that group's fraction of the total: girls are $\\frac{5}{8}$ of 40, which is 25. Using $\\frac{5}{3}$ or $\\frac{3}{5}$ of the total is the planted error; a part-to-part ratio is not a fraction of the whole."
+ },
+ {
+  "topicSlug": "sat-ratios-rates-conversions",
+  "front": "What is a unit rate, and how do you use it to compare two deals?",
+  "back": "A unit rate is an amount per ONE unit: divide. 5 pounds for 8.50 dollars is 1.70 dollars per pound; 3 pounds for 4.80 dollars is 1.60 dollars per pound, so the second is cheaper. Always divide the same way round (dollars by pounds) for both."
+ },
+ {
+  "topicSlug": "sat-ratios-rates-conversions",
+  "front": "Three amounts are in the ratio $2 : 3 : 5$ and total $60$. How do you find each amount?",
+  "back": "Add the parts: $2 + 3 + 5 = 10$. One part is $60 \\div 10 = 6$. The amounts are $12$, $18$ and $30$. The ratio numbers are parts, not the amounts themselves."
+ },
+ {
+  "topicSlug": "sat-ratios-rates-conversions",
+  "front": "How do you convert units with dimensional analysis?",
+  "back": "Multiply by fractions equal to $1$, arranged so the unwanted unit cancels. $5$ gallons per minute to quarts per hour: $5 \\times 4$ quarts per gallon $\\times 60$ minutes per hour $= 1200$ quarts per hour. Write the units and cancel them before you multiply."
+ },
+ {
+  "topicSlug": "sat-ratios-rates-conversions",
+  "front": "How do you convert an AREA from square feet to square yards?",
+  "back": "Divide by $3^{2} = 9$, not by $3$, because both dimensions convert. A $12$ ft by $15$ ft room is $180$ square feet $= 20$ square yards. For volume the factor is cubed."
+ },
+ {
+  "topicSlug": "sat-ratios-rates-conversions",
+  "front": "A dose is given in milligrams per kilogram per day, but the weight is in pounds. What are the steps?",
+  "back": "Convert the weight first, then multiply, then split. $132$ pounds $\\div 2.2 = 60$ kg; at $10$ mg per kg that is $600$ mg a day; in $4$ equal doses, $150$ mg each. Skipping the unit conversion is the planted mistake."
+ },
+ {
+  "topicSlug": "sat-ratios-rates-conversions",
+  "front": "Something is sold only in whole units (spools, boxes, cans). How do you find the cost of a job?",
+  "back": "Find the amount needed, divide by the unit size, and round UP to a whole number of units before pricing. $900$ g from $500$-g spools is $1.8$, so buy $2$ spools. The price of $1.8$ spools is planted."
+ },
+ {
+  "topicSlug": "sat-ratios-rates-conversions",
+  "front": "A map scale is $1$ inch $= 12$ miles. How do you go between map and real distances?",
+  "back": "Set up a proportion with the same order on both sides: $1$ inch is to $12$ miles as $5$ inches is to $x$ miles, so $x = 60$ miles. Going the other way, $150$ miles is $150 \\div 12 = 12.5$ inches."
+ },
+ {
+  "topicSlug": "sat-ratios-rates-conversions",
+  "front": "A figure is scaled by a factor of $k$. What happens to its lengths, its area and its volume?",
+  "back": "Lengths multiply by $k$, areas by $k^{2}$, volumes by $k^{3}$. Doubling every side makes the area $4$ times and the volume $8$ times as large. A blueprint at $1$ inch $= 4$ feet turns $1$ square inch into $16$ square feet."
+ },
+ {
+  "topicSlug": "sat-ratios-rates-conversions",
+  "front": "A pole and a tree cast shadows at the same time. How do you find the tree's height?",
+  "back": "The triangles are similar, so height over shadow is the same for both. A $6$-ft pole with a $4$-ft shadow and a tree with a $20$-ft shadow: $\\frac{6}{4} = \\frac{h}{20}$, so $h = 30$ feet."
+ },
+ {
+  "topicSlug": "sat-ratios-rates-conversions",
+  "front": "A machine fills bottles at a steady rate, each bottle holds a set amount, and the liquid has a price per liter. How do you chain these?",
+  "back": "Multiply the rates so the units cancel: bottles per minute $\\times$ liters per bottle $\\times$ dollars per liter $=$ dollars per minute. $20 \\times 0.5 \\times 2 = 20$ dollars per minute. Then multiply or divide by the time or the budget the question gives."
+ },
+ {
+  "topicSlug": "sat-percents-variation-mixtures",
+  "front": "Percent change formula?",
+  "back": "$\\text{Percent change} = \\frac{\\text{new} - \\text{original}}{\\text{original}} \\times 100\\%$"
+ },
+ {
+  "topicSlug": "sat-percents-variation-mixtures",
+  "front": "What is the difference between 'A is 20% of B' and 'A is 20% more than B'?",
+  "back": "'20% of B' means $A = 0.20B$; '20% more than B' means $A = 1.20B$. The planted wrong answer uses $0.20$ when the question says 'more than,' or $1.20$ when it says 'of.'"
+ },
+ {
+  "topicSlug": "sat-percents-variation-mixtures",
+  "front": "After a 15% discount, a laptop costs 680 dollars. What was the original price?",
+  "back": "800 dollars. The sale price is 85% of the original, so divide: $\\frac{680}{0.85} = 800$. Planted: adding 15% of the sale price, $680 \\times 1.15 = 782$, which fails because the discount was taken from the original price, not the sale price."
+ },
+ {
+  "topicSlug": "sat-percents-variation-mixtures",
+  "front": "A price rises from 80 dollars to 100 dollars. Why is that a 25% increase, when falling from 100 dollars back to 80 dollars is only a 20% decrease?",
+  "back": "Percent change always divides the change by the STARTING value: $\\frac{20}{80} = 0.25$ going up, but $\\frac{20}{100} = 0.20$ coming down. Dividing by the new value is the planted wrong answer."
+ },
+ {
+  "topicSlug": "sat-percents-variation-mixtures",
+  "front": "An investment of 1,000 dollars rises 10% one year and falls 10% the next. What is it worth, and why isn't it back to 1,000 dollars?",
+  "back": "990 dollars, a 1% net decrease: $1000(1.10)(0.90) = 990$. The 10% loss is taken from the larger amount, 1,100 dollars, so it removes more than the gain added. Multiply the factors; never add or cancel the percents."
+ },
+ {
+  "topicSlug": "sat-percents-variation-mixtures",
+  "front": "A 45-dollar shirt is 20% off, and 8% sales tax is applied after the discount. What single expression gives the total cost?",
+  "back": "$45(0.80)(1.08) = 38.88$, so 38.88 dollars. Each percent change becomes one multiplier: a 20% discount keeps $0.80$ of the price, and 8% tax multiplies by $1.08$. Planted: $45(0.88)$, which nets the two percents first and gives 39.60 dollars."
+ },
+ {
+  "topicSlug": "sat-percents-variation-mixtures",
+  "front": "How do you find a percent OF a number, and how do you find what percent one number is of another?",
+  "back": "Percent of: multiply. $40\\%$ of $190$ is $0.40 \\times 190 = 76$. What percent: divide part by whole. $19$ out of $50$ is $\\frac{19}{50} = 38\\%$. If $30$ is $5\\%$ of a number, the number is $30 \\div 0.05 = 600$."
+ },
+ {
+  "topicSlug": "sat-percents-variation-mixtures",
+  "front": "What single multiplier gives a $15\\%$ increase? A $15\\%$ decrease?",
+  "back": "Increase: $1.15$. Decrease: $0.85$. For several changes in a row, multiply the multipliers: up $25\\%$ then down $20\\%$ is $1.25 \\times 0.80 = 1.00$, back to the start. Percents in a row are never added."
+ },
+ {
+  "topicSlug": "sat-percents-variation-mixtures",
+  "front": "Two discounts were applied one after the other and you know the FINAL price. How do you find the original?",
+  "back": "Multiply the two multipliers, then divide the final price by the result. $20\\%$ off then $10\\%$ off is $0.80 \\times 0.90 = 0.72$; a final price of $108$ dollars means an original of $108 \\div 0.72 = 150$ dollars."
+ },
+ {
+  "topicSlug": "sat-percents-variation-mixtures",
+  "front": "What do direct variation and inverse variation look like as equations?",
+  "back": "Direct: $y = kx$, so $\\frac{y}{x}$ is constant and doubling $x$ doubles $y$. Inverse: $y = \\frac{k}{x}$, so $xy$ is constant and doubling $x$ halves $y$. Workers and time for a fixed job vary inversely: $5$ workers for $18$ days is $90$ worker-days, so $9$ workers take $10$ days."
+ },
+ {
+  "topicSlug": "sat-percents-variation-mixtures",
+  "front": "Two solutions of different strengths are mixed to make a target strength. What equation do you write?",
+  "back": "Amount of pure substance in $=$ amount out. Mixing $x$ mL of $20\\%$ with $(100 - x)$ mL of $50\\%$ to get $100$ mL of $32\\%$: $0.20x + 0.50(100 - x) = 32$, so $x = 60$. The strength of a mixture is always between the two strengths."
+ },
+ {
+  "topicSlug": "sat-percents-variation-mixtures",
+  "front": "A store marks an item up from its cost, then discounts the marked price. How do you find the profit as a percent of cost?",
+  "back": "Follow the price: cost $\\times$ markup multiplier $\\times$ discount multiplier, subtract the cost, divide by the cost. Cost $80$, up $50\\%$, then $20\\%$ off: $80 \\times 1.5 \\times 0.8 = 96$, profit $16$, which is $20\\%$ of cost."
+ },
+ {
+  "topicSlug": "sat-center-spread",
+  "front": "How do outliers affect mean vs. median?",
+  "back": "Outliers **pull the mean** toward them but have **little effect on the median**. Use median for skewed data."
+ },
+ {
+  "topicSlug": "sat-center-spread",
+  "front": "Standard deviation — what does it measure?",
+  "back": "How spread out data points are from the mean. **Small SD** = data clustered near mean. **Large SD** = data widely spread."
+ },
+ {
+  "topicSlug": "sat-center-spread",
+  "front": "Mean, median, and mode — definitions?",
+  "back": "**Mean**: Sum of all values ÷ number of values (average)\n**Median**: Middle value when data is sorted\n**Mode**: Most frequently occurring value"
+ },
+ {
+  "topicSlug": "sat-center-spread",
+  "front": "How do you find the median from a dot plot or a frequency table?",
+  "back": "Count the total number of values $n$, then find the value in position $\\frac{n + 1}{2}$ by counting up from the smallest (for even $n$, average the two middle positions). Picking the middle ROW of the table, or the value with the tallest bar, is the planted error."
+ },
+ {
+  "topicSlug": "sat-center-spread",
+  "front": "A value is added to a data set with a known mean. What is the fastest route to the new mean?",
+  "back": "Convert the mean to a total first: total $=$ mean $\\times$ count. Add the new value to the total and divide by the NEW count. For 8 values with mean 72, adding 90 gives $\\frac{576 + 90}{9} = 74$."
+ },
+ {
+  "topicSlug": "sat-center-spread",
+  "front": "Why can't you just average two group means to get the combined mean?",
+  "back": "Because the groups differ in size. Weight each mean by its group's count: $\\frac{20(78) + 30(84)}{50} = 81.6$, not $81$. The simple average of the two means is right only when the groups are the same size."
+ },
+ {
+  "topicSlug": "sat-center-spread",
+  "front": "When comparing two box plots, what should you look for?",
+  "back": "Compare: (1) Centers — which has a higher median? (2) Spread — which has a larger IQR or range? (3) Symmetry — is either skewed? (4) Outliers — does either have extreme values?"
+ },
+ {
+  "topicSlug": "sat-center-spread",
+  "front": "How do you read a histogram?",
+  "back": "Each bar represents an interval. The HEIGHT of the bar is the FREQUENCY (count). The WIDTH represents the range of values. Total = sum of all bar heights. Median: count from left until you reach the middle position."
+ },
+ {
+  "topicSlug": "sat-center-spread",
+  "front": "In a box plot, what does the box represent?",
+  "back": "The box spans from $Q_1$ to $Q_3$ and contains the middle 50% of the data. The line inside the box is the median. The whiskers extend to the minimum and maximum (or to the last non-outlier values)."
+ },
+ {
+  "topicSlug": "sat-center-spread",
+  "front": "What is the range of a data set, and what is the interquartile range?",
+  "back": "Range $=$ greatest $-$ least. Interquartile range $= Q_3 - Q_1$, the spread of the middle half of the data. One extreme value changes the range a lot and the interquartile range very little."
+ },
+ {
+  "topicSlug": "sat-center-spread",
+  "front": "Every value in a data set has the same number added to it, or is multiplied by the same number. What happens to the mean, the median and the standard deviation?",
+  "back": "Add $k$: mean and median go up by $k$; the standard deviation and range do not change. Multiply by $k$: mean, median, standard deviation and range are all multiplied by $k$ (by $|k|$ for the spread)."
+ },
+ {
+  "topicSlug": "sat-center-spread",
+  "front": "A score was entered wrongly and is corrected. How does the mean change?",
+  "back": "The total changes by (correct $-$ wrong), so the mean changes by that amount divided by the number of values. With $20$ scores, changing an $86$ to a $68$ lowers the mean by $\\frac{18}{20} = 0.9$."
+ },
+ {
+  "topicSlug": "sat-center-spread",
+  "front": "You need a mean of AT LEAST some value and scores are whole numbers. How do you find the least score needed?",
+  "back": "Needed total $=$ target mean $\\times$ number of scores. Subtract the total so far. If the result is not a whole number, round UP for 'at least' and DOWN for 'at most.' A mean of $82$ on $5$ quizzes needs a $94$ on the sixth for a mean of at least $84$."
+ },
+ {
+  "topicSlug": "sat-scatterplots-best-fit",
+  "front": "What does the slope of a line of best fit represent?",
+  "back": "The predicted change in the $y$-variable for each 1-unit increase in the $x$-variable. Always interpret it in the context of the problem."
+ },
+ {
+  "topicSlug": "sat-scatterplots-best-fit",
+  "front": "What is a residual and how do you calculate it?",
+  "back": "Residual = Actual value − Predicted value. Positive residual means the point is ABOVE the line; negative means BELOW the line."
+ },
+ {
+  "topicSlug": "sat-scatterplots-best-fit",
+  "front": "What is the difference between interpolation and extrapolation?",
+  "back": "**Interpolation:** predicting within the data range — reliable. **Extrapolation:** predicting outside the data range — less reliable, especially far from the data."
+ },
+ {
+  "topicSlug": "sat-scatterplots-best-fit",
+  "front": "What does the $y$-intercept of a line of best fit mean in context, and when is it meaningless?",
+  "back": "It is the predicted $y$ when $x = 0$, for example the predicted price of a car that is 0 years old. If $x = 0$ lies far outside the data, the intercept is an extrapolation and may have no real meaning, such as a negative weight."
+ },
+ {
+  "topicSlug": "sat-scatterplots-best-fit",
+  "front": "What does a pattern in a residual plot indicate?",
+  "back": "A pattern (like a curve) in the residual plot suggests the linear model is NOT a good fit for the data. A good model produces randomly scattered residuals."
+ },
+ {
+  "topicSlug": "sat-scatterplots-best-fit",
+  "front": "What is an outlier in a scatterplot?",
+  "back": "A point that falls far from the general pattern of the data, far from the line of best fit, so it has a large residual. An outlier can change the slope and intercept of the line of best fit and make the association look weaker."
+ },
+ {
+  "topicSlug": "sat-scatterplots-best-fit",
+  "front": "The points in a scatterplot fall close to a line that slopes downward from left to right. How do you describe the association?",
+  "back": "A strong negative linear association: as $x$ increases, $y$ tends to decrease, and the points stay close to a line. Points spread widely around the line would make it weak; a curved pattern would make it nonlinear."
+ },
+ {
+  "topicSlug": "sat-scatterplots-best-fit",
+  "front": "How do you use a line of best fit to find the $x$-value for a given prediction?",
+  "back": "Set the equation equal to the predicted value and solve. For $y = 2.5x + 12$, a prediction of $47$ means $2.5x + 12 = 47$, so $x = 14$. Substituting the $47$ for $x$ is the planted mistake."
+ },
+ {
+  "topicSlug": "sat-scatterplots-best-fit",
+  "front": "How do you find the difference between two predictions from the same line of best fit?",
+  "back": "Multiply the slope by the difference in $x$. The intercept cancels. For $y = 12.5x + 3$, predictions at $x = 10$ and $x = 6$ differ by $12.5 \\times 4 = 50$."
+ },
+ {
+  "topicSlug": "sat-scatterplots-best-fit",
+  "front": "A point far from the pattern is added at the far right of a scatterplot. What happens to the line of best fit?",
+  "back": "That end of the line is pulled toward the point, so the slope changes, and the association becomes weaker. An outlier near the middle $x$-values mostly slides the line up or down and barely changes the slope."
+ },
+ {
+  "topicSlug": "sat-scatterplots-best-fit",
+  "front": "Two models are fit to the same data. How do you tell which fits better from the residuals?",
+  "back": "The better model has residuals that are smaller in SIZE and show no pattern. Do not add the residuals: positives and negatives cancel. A curved pattern in the residual plot means a line is the wrong type of model."
+ },
+ {
+  "topicSlug": "sat-scatterplots-best-fit",
+  "front": "A strong association appears in a scatterplot. What can you NOT conclude from it?",
+  "back": "That one variable causes the other. A scatterplot from observed data shows association only; another factor may drive both. Cause needs an experiment with random assignment."
+ },
+ {
+  "topicSlug": "sat-tables-probability",
+  "front": "A survey counts 40 French students, 30 Spanish students, and 15 taking both. How do you count students taking French or Spanish?",
+  "back": "Add the groups and subtract the overlap once: 40 + 30 − 15 = 55. Adding alone double-counts the 15 both-takers."
+ },
+ {
+  "topicSlug": "sat-tables-probability",
+  "front": "If an outcome has probability 0.15, about how many times would you expect it in 400 trials?",
+  "back": "About $0.15 \\times 400 = 60$ times. Multiply the probability by the number of trials. The SAT also runs this backward: 60 successes in 400 trials means a probability of $\\frac{60}{400} = 0.15$."
+ },
+ {
+  "topicSlug": "sat-tables-probability",
+  "front": "On the SAT, what is the fastest way to find the probability something does NOT happen?",
+  "back": "Subtract from 1 — or count the other outcomes directly. If the probability of rain is 0.3, the probability of no rain is 0.7."
+ },
+ {
+  "topicSlug": "sat-tables-probability",
+  "front": "On the SAT, how is conditional probability asked, and what is the key move?",
+  "back": "In WORDS from a two-way table: \"If a person is selected at random from those who…\". The group named after \"from\" becomes your denominator — use that row or column total, not the grand total."
+ },
+ {
+  "topicSlug": "sat-tables-probability",
+  "front": "How do you complete a missing cell in a two-way table?",
+  "back": "Each row and column must add up to its total. Use subtraction: Missing cell = Row total − Sum of known cells in that row (or Column total − Sum of known cells in that column)."
+ },
+ {
+  "topicSlug": "sat-tables-probability",
+  "front": "In a two-way table, what is the denominator for 'a randomly chosen person is a student AND prefers pizza,' and for 'a randomly chosen person is a student'?",
+  "back": "The grand total both times, because neither question restricts the group you choose from. The 'and' question puts one cell on top (students who prefer pizza); the one-category question puts the whole student row total on top. Only wording like 'of the students' or 'given that' changes the denominator."
+ },
+ {
+  "topicSlug": "sat-tables-probability",
+  "front": "If a probability equals 0, what does that mean? What about probability = 1?",
+  "back": "$P = 0$ means the event is IMPOSSIBLE (can never happen). $P = 1$ means the event is CERTAIN (always happens). All probabilities fall between 0 and 1."
+ },
+ {
+  "topicSlug": "sat-tables-probability",
+  "front": "Two marbles are drawn without replacement. How do you find the probability that both are red?",
+  "back": "Multiply, and change the second fraction: one red marble and one marble in total are gone. With $5$ red out of $12$: $\\frac{5}{12} \\times \\frac{4}{11} = \\frac{5}{33}$. Using $\\frac{5}{12}$ twice treats the first marble as put back."
+ },
+ {
+  "topicSlug": "sat-tables-probability",
+  "front": "A box is chosen at random and then a marble is drawn from it. How do you find the probability of red?",
+  "back": "Multiply along each path and add the paths. Box 1 has $3$ red of $10$, Box 2 has $6$ red of $8$: $\\frac{1}{2} \\cdot \\frac{3}{10} + \\frac{1}{2} \\cdot \\frac{6}{8} = \\frac{21}{40}$. Pooling all the marbles ($\\frac{9}{18}$) is wrong because the boxes, not the marbles, are equally likely."
+ },
+ {
+  "topicSlug": "sat-tables-probability",
+  "front": "What is a relative frequency?",
+  "back": "A probability estimated from data: the number of times something happened divided by the number of trials. Heads on $28$ of $50$ flips is a relative frequency of $0.56$. In a table it is a cell divided by the total you are told to use."
+ },
+ {
+  "topicSlug": "sat-tables-probability",
+  "front": "How many times as likely is one group to do something as another group?",
+  "back": "Find each group's fraction using ITS OWN row total, then divide one fraction by the other. $60$ of $120$ ninth graders ($0.5$) and $40$ of $160$ tenth graders ($0.25$) take the bus: ninth graders are $2$ times as likely."
+ },
+ {
+  "topicSlug": "sat-tables-probability",
+  "front": "How many items must be added to reach a target probability?",
+  "back": "Write the new fraction with the added amount in every place it changes, and solve. With $6$ red and $9$ blue, adding $x$ red for a probability of $\\frac{1}{2}$: $\\frac{6 + x}{15 + x} = \\frac{1}{2}$, so $x = 3$. The total grows too."
+ },
+ {
+  "topicSlug": "sat-sampling-study-design",
+  "front": "Why is random assignment important in experiments?",
+  "back": "**To allow cause-and-effect conclusions**\n\nRandom assignment controls for confounding variables, enabling causal conclusions."
+ },
+ {
+  "topicSlug": "sat-sampling-study-design",
+  "front": "Can you conclude causation from an observational study?",
+  "back": "No! Observational studies can only show ASSOCIATION. Only randomized controlled experiments can establish causation."
+ },
+ {
+  "topicSlug": "sat-sampling-study-design",
+  "front": "What makes a sample representative of a population?",
+  "back": "The sample must be RANDOMLY selected from the population. Every member of the population should have an equal chance of being selected. Convenience samples, voluntary responses, or biased selections are not representative."
+ },
+ {
+  "topicSlug": "sat-sampling-study-design",
+  "front": "What is sampling bias?",
+  "back": "When the sample does not accurately represent the population due to the selection method. Examples: surveying only gym members about exercise habits, or using an online poll (only reaches internet users)."
+ },
+ {
+  "topicSlug": "sat-sampling-study-design",
+  "front": "What is the difference between a population parameter and a sample statistic?",
+  "back": "A **parameter** describes the entire population (usually unknown). A **statistic** describes a sample and is used to ESTIMATE the parameter. Example: The sample mean $\\bar{x}$ estimates the population mean $\\mu$."
+ },
+ {
+  "topicSlug": "sat-sampling-study-design",
+  "front": "What does a survey's margin of error tell you?",
+  "back": "It gives the plausible range around the sample result: the true population value is likely within estimate ± margin of error. A larger random sample produces a smaller margin of error."
+ },
+ {
+  "topicSlug": "sat-sampling-study-design",
+  "front": "Two survey estimates, each with a margin of error, have overlapping ranges. Can you conclude one population value is larger?",
+  "back": "No. If the ranges (estimate plus or minus the margin of error) overlap, the data do not establish a difference: 52% and 48%, each with a 4% margin, could both be 50%. Only ranges that do not overlap support saying one population value is larger."
+ },
+ {
+  "topicSlug": "sat-sampling-study-design",
+  "front": "Random sampling versus random assignment: what conclusion does each allow?",
+  "back": "Random SELECTION of participants lets you generalize the results to the population they were drawn from. Random ASSIGNMENT to groups lets you conclude cause and effect. A study can have one without the other, and the SAT asks which conclusion a given design supports."
+ },
+ {
+  "topicSlug": "sat-sampling-study-design",
+  "front": "An experiment has a control group. What is it for?",
+  "back": "It gives a baseline to compare with: the control group does not get the treatment (or gets a placebo). With people placed in the two groups at random, a difference at the end can be credited to the treatment."
+ },
+ {
+  "topicSlug": "sat-sampling-study-design",
+  "front": "A poll reports 46 percent with a margin of error of 4 percentage points. Which claims does that support?",
+  "back": "That the true percent is plausibly between 42 and 50. It does not support 'exactly 46 percent' or 'a majority', because values below 50 are in the range. The margin describes sampling, not mistakes in answers."
+ },
+ {
+  "topicSlug": "sat-sampling-study-design",
+  "front": "How does the size of a random sample affect the margin of error?",
+  "back": "A larger random sample gives a smaller margin of error; a smaller sample gives a larger one. A bigger sample does not fix a biased method: a huge voluntary online poll is still biased."
+ }
+]

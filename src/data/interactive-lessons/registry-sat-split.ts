@@ -1,5 +1,5 @@
 /**
- * Lessons of the SAT Advanced Math topics cut to one-hour lessons
+ * Lessons of the SAT math topics cut to one-hour lessons
  * (src/lib/sat-topic-split.ts). Each is a pick of the parts of an existing
  * seven-part lesson; no content is copied. A part is relabelled as it loads:
  * its "Part 3 of 7" line and its title heading are rewritten for the new
@@ -87,8 +87,64 @@ const FN: Record<number, () => Promise<LessonData>> = {
 }
 const fn = (n: number) => FN[n]
 
+const LE: Record<number, () => Promise<LessonData>> = {
+  1: () => import('./sat-sat-linear-equations-sat-part1').then((m) => m.satLinearEquationsPart1Data),
+  2: () => import('./sat-sat-linear-equations-sat-part2').then((m) => m.satLinearEquationsPart2Data),
+  3: () => import('./sat-sat-linear-equations-sat-part3').then((m) => m.satLinearEquationsPart3Data),
+  4: () => import('./sat-sat-linear-equations-sat-part4').then((m) => m.satLinearEquationsPart4Data),
+  5: () => import('./sat-sat-linear-equations-sat-part5').then((m) => m.satLinearEquationsPart5Data),
+  6: () => import('./sat-sat-linear-equations-sat-part6').then((m) => m.satLinearEquationsPart6Data),
+  7: () => import('./sat-sat-linear-equations-sat-part7').then((m) => m.satLinearEquationsPart7Data),
+  8: () => import('./sat-sat-linear-equations-sat-part8').then((m) => m.satLinearEquationsPart8Data),
+}
+const le = (n: number) => LE[n]
+const RP: Record<number, () => Promise<LessonData>> = {
+  1: () => import('./sat-sat-ratios-proportions-sat-part1').then((m) => m.satRatiosPart1Data),
+  2: () => import('./sat-sat-ratios-proportions-sat-part2').then((m) => m.satRatiosPart2Data),
+  3: () => import('./sat-sat-ratios-proportions-sat-part3').then((m) => m.satRatiosPart3Data),
+  4: () => import('./sat-sat-ratios-proportions-sat-part4').then((m) => m.satRatiosPart4Data),
+  5: () => import('./sat-sat-ratios-proportions-sat-part5').then((m) => m.satRatiosPart5Data),
+  6: () => import('./sat-sat-ratios-proportions-sat-part6').then((m) => m.satRatiosPart6Data),
+}
+const rp = (n: number) => RP[n]
+const DS: Record<number, () => Promise<LessonData>> = {
+  1: () => import('./sat-sat-data-statistics-sat-part1').then((m) => m.satDataStatsPart1Data),
+  2: () => import('./sat-sat-data-statistics-sat-part2').then((m) => m.satDataStatsPart2Data),
+  3: () => import('./sat-sat-data-statistics-sat-part3').then((m) => m.satDataStatsPart3Data),
+  4: () => import('./sat-sat-data-statistics-sat-part4').then((m) => m.satDataStatsPart4Data),
+  5: () => import('./sat-sat-data-statistics-sat-part5').then((m) => m.satDataStatsPart5Data),
+  6: () => import('./sat-sat-data-statistics-sat-part6').then((m) => m.satDataStatsPart6Data),
+}
+const ds = (n: number) => DS[n]
+const PSD: Record<number, () => Promise<LessonData>> = {
+  4: () => import('./sat-sat-problem-solving-data-sat-part4').then((m) => m.satProbSolvDataPart4Data),
+  5: () => import('./sat-sat-problem-solving-data-sat-part5').then((m) => m.satProbSolvDataPart5Data),
+  6: () => import('./sat-sat-problem-solving-data-sat-part6').then((m) => m.satProbSolvDataPart6Data),
+}
+const psd = (n: number) => PSD[n]
+const GEO: Record<number, () => Promise<LessonData>> = {
+  1: () => import('./sat-sat-geometry-angles-sat-part1').then((m) => m.satGeometryPart1Data),
+  2: () => import('./sat-sat-geometry-angles-sat-part2').then((m) => m.satGeometryPart2Data),
+  3: () => import('./sat-sat-geometry-angles-sat-part3').then((m) => m.satGeometryPart3Data),
+  4: () => import('./sat-sat-geometry-angles-sat-part4').then((m) => m.satGeometryPart4Data),
+  5: () => import('./sat-sat-geometry-angles-sat-part5').then((m) => m.satGeometryPart5Data),
+  6: () => import('./sat-sat-geometry-angles-sat-part6').then((m) => m.satGeometryPart6Data),
+}
+const geo = (n: number) => GEO[n]
+const CT: Record<number, () => Promise<LessonData>> = {
+  2: () => import('./sat-sat-circles-trig-sat-part2').then((m) => m.satCirclesTrigPart2Data),
+  3: () => import('./sat-sat-circles-trig-sat-part3').then((m) => m.satCirclesTrigPart3Data),
+  4: () => import('./sat-sat-circles-trig-sat-part4').then((m) => m.satCirclesTrigPart4Data),
+  5: () => import('./sat-sat-circles-trig-sat-part5').then((m) => m.satCirclesTrigPart5Data),
+}
+const ct = (n: number) => CT[n]
+
 /** Rational expressions: the old Part 5, cut in two. */
 const RATIONAL_SECOND = new Set(['pf5-text4', 'pf5-quiz4', 'pf5-text5', 'pf5-quiz5', 'pf5-summary'])
+/** Solving absolute value equations and inequalities is taught once, with inequalities (not in Functions). */
+const ABSOLUTE_VALUE_SOLVING = new Set(['fn4-text2', 'fn4-quiz2'])
+/** Literal equations: the second half of the old Part 6 (its absolute value half is not used). */
+const LITERAL_EQUATIONS = new Set(['le6-text2', 'le6-quiz2'])
 
 export const registrySatSplit: Record<string, InteractiveTopicConfig> = {
   'sat-polynomial-operations-factoring': lesson('sat-polynomial-operations-factoring', 'Polynomials: Operations & Factoring', [
@@ -149,7 +205,72 @@ export const registrySatSplit: Record<string, InteractiveTopicConfig> = {
   ]),
   'sat-function-transformations-graphs': lesson('sat-function-transformations-graphs', 'Functions: Transformations, Piecewise & Graph Features', [
     { title: 'Transformations', load: fn(3) },
-    { title: 'Piecewise & Absolute Value Functions', load: fn(4) },
+    { title: 'Piecewise & Absolute Value Functions', load: fn(4), keep: (id) => !ABSOLUTE_VALUE_SOLVING.has(id) },
     { title: 'Reading Graphs: Rate of Change & Extremes', load: fn(5) },
+  ]),
+  // ---- Algebra, Problem-Solving and Data Analysis, Geometry (same day) ----
+  'sat-linear-equations-solving': lesson('sat-linear-equations-solving', "Linear Equations: Solving & Rearranging", [
+    { title: "Solving Linear Equations", load: le(8) },
+    { title: "Rearranging Formulas", load: le(6), keep: (id) => LITERAL_EQUATIONS.has(id) },
+  ]),
+  'sat-lines-slope-forms': lesson('sat-lines-slope-forms', "Lines: Slope, Equations & Parallel/Perpendicular", [
+    { title: "Slope & the Forms of a Line", load: le(1) },
+    { title: "Parallel & Perpendicular Lines, Midpoint & Distance", load: le(4) },
+  ]),
+  'sat-linear-models-word-problems': lesson('sat-linear-models-word-problems', "Linear Models & Word Problems", [
+    { title: "Linear Models & Word Problems", load: le(5) },
+    { title: "Hard Mixed Linear Problems", load: le(7) },
+  ]),
+  'sat-systems-of-equations': lesson('sat-systems-of-equations', "Systems of Linear Equations", [
+    { title: "Systems of Linear Equations", load: le(2) },
+  ]),
+  'sat-linear-inequalities': lesson('sat-linear-inequalities', "Linear & Absolute Value Inequalities", [
+    { title: "Linear Inequalities & Their Graphs", load: le(3) },
+    { title: "Absolute Value Equations & Inequalities", load: fn(4), keep: (id) => ABSOLUTE_VALUE_SOLVING.has(id) },
+  ]),
+  'sat-ratios-rates-conversions': lesson('sat-ratios-rates-conversions', "Ratios, Rates & Unit Conversions", [
+    { title: "Ratios, Rates & Proportions", load: rp(1) },
+    { title: "Unit Conversions", load: rp(4) },
+    { title: "Scale Factors & Similar Figures", load: rp(5) },
+  ]),
+  'sat-percents-variation-mixtures': lesson('sat-percents-variation-mixtures', "Percents, Variation & Mixtures", [
+    { title: "Percentages", load: rp(2) },
+    { title: "Direct & Inverse Variation", load: rp(3) },
+    { title: "Mixture & Work Problems", load: rp(6) },
+  ]),
+  'sat-center-spread': lesson('sat-center-spread', "Mean, Median & Spread", [
+    { title: "Mean, Median, Mode & Range", load: ds(1) },
+    { title: "Standard Deviation & Spread", load: ds(2) },
+    { title: "Choosing a Measure & Changing the Data", load: psd(4) },
+  ]),
+  'sat-scatterplots-best-fit': lesson('sat-scatterplots-best-fit', "Scatterplots & Lines of Best Fit", [
+    { title: "Scatterplots & the Line of Best Fit", load: ds(3) },
+    { title: "Trends, Predictions & Choosing a Model", load: psd(5) },
+  ]),
+  'sat-tables-probability': lesson('sat-tables-probability', "Two-Way Tables & Probability", [
+    { title: "Two-Way Tables", load: ds(4) },
+    { title: "Probability", load: ds(5) },
+    { title: "Probability From Tables & Predicting a Count", load: psd(6) },
+  ]),
+  'sat-sampling-study-design': lesson('sat-sampling-study-design', "Sampling, Study Design & Margin of Error", [
+    { title: "Sampling, Study Design & Margin of Error", load: ds(6) },
+  ]),
+  'sat-angles-triangles': lesson('sat-angles-triangles', "Lines, Angles & Triangles", [
+    { title: "Angle Relationships", load: geo(1) },
+    { title: "Triangles: Special, Similar & Congruent", load: geo(2) },
+  ]),
+  'sat-area-volume': lesson('sat-area-volume', "Area, Polygons & Volume", [
+    { title: "Area & Polygons", load: geo(3) },
+    { title: "Volume & Surface Area", load: geo(5) },
+  ]),
+  'sat-circles-coordinate-geometry': lesson('sat-circles-coordinate-geometry', "Circles & Coordinate Geometry", [
+    { title: "Circles: Arcs, Sectors, Angles & Tangents", load: geo(4) },
+    { title: "Distance, Midpoint & the Equation of a Circle", load: geo(6) },
+  ]),
+  'sat-trigonometry': lesson('sat-trigonometry', "Right-Triangle Trigonometry & Radians", [
+    { title: "Radian Measure", load: ct(2) },
+    { title: "SOH-CAH-TOA & Special Triangles", load: ct(3) },
+    { title: "The Unit Circle", load: ct(4) },
+    { title: "Complementary Angles & Identities", load: ct(5) },
   ]),
 }

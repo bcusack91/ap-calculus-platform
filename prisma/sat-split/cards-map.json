@@ -104,12 +104,126 @@
   "How do you write a model for a quantity that doubles every $k$ hours?": "sat-exponential-growth-decay"
  },
  "sat-nonlinear-equations-functions": {
-  "How do you tell how many solutions $f(x) = k$ has from a graph of $f$?": "sat-functions-notation-composition",
-  "When solving a radical equation, why must you check your solutions?": "sat-exponential-radical-equations",
-  "How do you solve an absolute value equation $|ax + b| = c$?": "sat-function-transformations-graphs",
+  "How do you solve an absolute value equation $|ax + b| = c$?": "sat-linear-inequalities",
   "How many times can a line intersect a parabola?": "sat-quadratics-graphs",
   "What is the domain of $f(x) = \\sqrt{x - 3}$?": "sat-functions-notation-composition",
   "What does the graph of $y = |x|$ look like?": "sat-function-transformations-graphs",
-  "How do you solve a linear-quadratic system?": "sat-quadratics-graphs"
+  "How do you solve a linear-quadratic system?": "sat-quadratics-graphs",
+  "How do you tell how many solutions $f(x) = k$ has from a graph of $f$?": "sat-function-transformations-graphs",
+  "When solving a radical equation, why must you check your solutions?": "sat-exponential-radical-equations"
+ },
+ "sat-linear-equations-inequalities": {
+  "Slope formula?": "sat-lines-slope-forms",
+  "Slope-intercept form?": "sat-lines-slope-forms",
+  "Point-slope form?": "sat-lines-slope-forms",
+  "When does a one-variable equation like $3(x + 2) = 3x + k$ have no solution, and when does it have infinitely many?": "sat-linear-equations-solving"
+ },
+ "sat-systems-linear-equations": {
+  "When should you use substitution vs. elimination to solve a system?": "sat-systems-of-equations",
+  "How can you tell if a system of equations has no solution by looking at the equations?": "sat-systems-of-equations",
+  "What is the fastest way to find $x + y$ when given two equations?": "sat-systems-of-equations",
+  "How do you know if a system has infinitely many solutions?": "sat-systems-of-equations",
+  "On the SAT, how do you handle a system where one equation has fractions?": "sat-systems-of-equations",
+  "What does the intersection point of two lines represent?": "sat-systems-of-equations",
+  "In a system word problem, how do you set up the equations?": "sat-systems-of-equations"
+ },
+ "sat-linear-inequalities-graphs": {
+  "When graphing an inequality, when do you use a solid line vs. a dashed line?": "sat-linear-inequalities",
+  "How do you determine which side of the line to shade?": "sat-linear-inequalities",
+  "Where does the solution to a system of inequalities exist on a graph?": "sat-linear-inequalities",
+  "In an SAT word problem with two constraints, where do you look for the greatest or least possible value?": "sat-linear-inequalities",
+  "What translates to \"no fewer than 10\" in math?": "sat-linear-inequalities",
+  "How do you graph $-3 < x \\leq 5$ on a number line?": "sat-linear-inequalities",
+  "What does \"at most\" mean in an inequality?": "sat-linear-inequalities"
+ },
+ "sat-functions": {
+  "What is the difference between f(x + 2) and f(x) + 2?": "sat-functions-notation-composition",
+  "If f(3) = 7, what is 2f(3)?": "sat-functions-notation-composition",
+  "If you are told $f(x) = 12$, how do you find $x$?": "sat-functions-notation-composition",
+  "How do you evaluate a composition $f(g(x))$?": "sat-functions-notation-composition",
+  "What are the zeros (roots) of a function?": "sat-functions-notation-composition",
+  "What does $f(3) = 7$ mean?": "sat-functions-notation-composition",
+  "How does $f(x - h)$ transform the graph of $f(x)$?": "sat-function-transformations-graphs",
+  "How does $f(x) + k$ transform the graph of $f(x)$?": "sat-function-transformations-graphs",
+  "What is the domain of a function?": "sat-functions-notation-composition",
+  "What is the range of a function?": "sat-functions-notation-composition"
+ },
+ "sat-ratios-proportions-percents": {
+  "Percent change formula?": "sat-percents-variation-mixtures",
+  "How to set up a proportion?": "sat-ratios-rates-conversions",
+  "What is the difference between 'A is 20% of B' and 'A is 20% more than B'?": "sat-percents-variation-mixtures",
+  "How do you use a part-to-part ratio like $3:5$ to find one group from a total?": "sat-ratios-rates-conversions",
+  "After a 15% discount, a laptop costs 680 dollars. What was the original price?": "sat-percents-variation-mixtures",
+  "A price rises from 80 dollars to 100 dollars. Why is that a 25% increase, when falling from 100 dollars back to 80 dollars is only a 20% decrease?": "sat-percents-variation-mixtures",
+  "An investment of 1,000 dollars rises 10% one year and falls 10% the next. What is it worth, and why isn't it back to 1,000 dollars?": "sat-percents-variation-mixtures",
+  "A 45-dollar shirt is 20% off, and 8% sales tax is applied after the discount. What single expression gives the total cost?": "sat-percents-variation-mixtures"
+ },
+ "sat-statistics-data-interpretation": {
+  "How do outliers affect mean vs. median?": "sat-center-spread",
+  "Standard deviation — what does it measure?": "sat-center-spread",
+  "Mean, median, and mode — definitions?": "sat-center-spread",
+  "How do you find the median from a dot plot or a frequency table?": "sat-center-spread",
+  "A value is added to a data set with a known mean. What is the fastest route to the new mean?": "sat-center-spread",
+  "Why can't you just average two group means to get the combined mean?": "sat-center-spread",
+  "Why is random assignment important in experiments?": "sat-sampling-study-design"
+ },
+ "sat-data-statistics": {
+  "When comparing two box plots, what should you look for?": "sat-center-spread",
+  "Can you conclude causation from an observational study?": "sat-sampling-study-design",
+  "What makes a sample representative of a population?": "sat-sampling-study-design",
+  "What is sampling bias?": "sat-sampling-study-design",
+  "How do you read a histogram?": "sat-center-spread",
+  "In a box plot, what does the box represent?": "sat-center-spread",
+  "What is the difference between a population parameter and a sample statistic?": "sat-sampling-study-design",
+  "What does a survey's margin of error tell you?": "sat-sampling-study-design",
+  "Two survey estimates, each with a margin of error, have overlapping ranges. Can you conclude one population value is larger?": "sat-sampling-study-design",
+  "Random sampling versus random assignment: what conclusion does each allow?": "sat-sampling-study-design"
+ },
+ "sat-probability-two-way-tables": {
+  "A survey counts 40 French students, 30 Spanish students, and 15 taking both. How do you count students taking French or Spanish?": "sat-tables-probability",
+  "If an outcome has probability 0.15, about how many times would you expect it in 400 trials?": "sat-tables-probability",
+  "On the SAT, what is the fastest way to find the probability something does NOT happen?": "sat-tables-probability",
+  "On the SAT, how is conditional probability asked, and what is the key move?": "sat-tables-probability",
+  "How do you complete a missing cell in a two-way table?": "sat-tables-probability",
+  "In a two-way table, what is the denominator for 'a randomly chosen person is a student AND prefers pizza,' and for 'a randomly chosen person is a student'?": "sat-tables-probability",
+  "If a probability equals 0, what does that mean? What about probability = 1?": "sat-tables-probability"
+ },
+ "sat-scatterplots-line-fit": {
+  "What does the slope of a line of best fit represent?": "sat-scatterplots-best-fit",
+  "What is a residual and how do you calculate it?": "sat-scatterplots-best-fit",
+  "What is the difference between interpolation and extrapolation?": "sat-scatterplots-best-fit",
+  "What does the $y$-intercept of a line of best fit mean in context, and when is it meaningless?": "sat-scatterplots-best-fit",
+  "What does a pattern in a residual plot indicate?": "sat-scatterplots-best-fit",
+  "What is an outlier in a scatterplot?": "sat-scatterplots-best-fit",
+  "The points in a scatterplot fall close to a line that slopes downward from left to right. How do you describe the association?": "sat-scatterplots-best-fit"
+ },
+ "sat-geometry-basics": {
+  "Parallel lines are cut by a transversal. Which angles are equal?": "sat-angles-triangles",
+  "Similar triangles: what is true about their angles and sides?": "sat-angles-triangles",
+  "Pythagorean theorem?": "sat-angles-triangles",
+  "Area of a triangle?": "sat-area-volume",
+  "Special right triangles?": "sat-angles-triangles",
+  "Volume of a cylinder?": "sat-area-volume",
+  "Distance formula?": "sat-circles-coordinate-geometry"
+ },
+ "sat-geometry-trigonometry": {
+  "What is SOH CAH TOA?": "sat-trigonometry",
+  "What are the side ratios in a 30-60-90 triangle?": "sat-angles-triangles",
+  "What are the side ratios in a 45-45-90 triangle?": "sat-angles-triangles",
+  "What is the relationship between $\\sin(x)$ and $\\cos(90° - x)$?": "sat-trigonometry",
+  "How do you convert degrees to radians?": "sat-trigonometry",
+  "What are the most common Pythagorean triples?": "sat-angles-triangles",
+  "What is the Triangle Inequality Theorem?": "sat-angles-triangles"
+ },
+ "sat-circles": {
+  "What is the standard form of a circle's equation?": "sat-circles-coordinate-geometry",
+  "How do you find the arc length?": "sat-circles-coordinate-geometry",
+  "What is the relationship between an inscribed angle and a central angle?": "sat-circles-coordinate-geometry",
+  "How do you complete the square to find a circle's center and radius?": "sat-circles-coordinate-geometry",
+  "What is special about a tangent line to a circle?": "sat-circles-coordinate-geometry",
+  "If a circle has area $36\\pi$, what is its circumference?": "sat-circles-coordinate-geometry",
+  "An inscribed angle subtends a semicircle (diameter). What is the angle?": "sat-circles-coordinate-geometry",
+  "What are the formulas for circumference and area of a circle?": "sat-circles-coordinate-geometry",
+  "How do you find the area of a sector with central angle $\\theta$?": "sat-circles-coordinate-geometry"
  }
 }

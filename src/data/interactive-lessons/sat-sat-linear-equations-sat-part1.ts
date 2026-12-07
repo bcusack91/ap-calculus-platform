@@ -143,6 +143,65 @@ $$m = \\frac{y_2 - y_1}{x_2 - x_1} = \\frac{\\text{rise}}{\\text{run}}$$
       }
     },
     {
+      id: 'le1-text3',
+      type: 'text' as const,
+      content: `### Horizontal and Vertical Lines
+
+- $y = 4$ is a horizontal line: slope $0$, and it crosses the $y$-axis at $4$.
+- $x = -2$ is a vertical line: its slope is undefined, and it never crosses the $y$-axis.
+
+### Worked Example 5 — Intercepts From Standard Form
+
+**Find the intercepts and the slope of $3x - 4y = 24$.**
+
+| Feature | Work | Result |
+|---------|------|--------|
+| $x$-intercept | Set $y = 0$: $3x = 24$ | $(8, 0)$ |
+| $y$-intercept | Set $x = 0$: $-4y = 24$ | $(0, -6)$ |
+| Slope | $-\\frac{A}{B} = -\\frac{3}{-4}$ | $\\frac{3}{4}$ |
+
+### Worked Example 6 — A Missing Coordinate
+
+**The line through $(2, k)$ and $(6, 11)$ has slope $2$. What is $k$?**
+
+| Step | Work |
+|------|------|
+| Slope formula | $\\frac{11 - k}{6 - 2} = 2$ |
+| Multiply by 4 | $11 - k = 8$ |
+| Solve | $k = 3$ |
+
+### Worked Example 7 — Is the Point on the Line?
+
+**Is $(4, 5)$ on the line $y = 3x - 7$?** Substitute: $3(4) - 7 = 5$ ✓. A point is on a line exactly when its coordinates make the equation true.`
+    },
+    {
+      id: 'le1-quiz3',
+      type: 'multiple-choice' as const,
+      content: '**Intercepts and Points on a Line** 🎯',
+      exercise: {
+        questions: [
+          {
+            question: 'What is the $x$-intercept of the line $2x + 5y = 20$?',
+            options: ['$(10, 0)$', '$(0, 4)$', '$(4, 0)$', '$(0, 10)$'],
+            correctAnswer: 0,
+            explanation: 'Set $y = 0$: $2x = 20$, so $x = 10$. The point $(0, 4)$ is the $y$-intercept.'
+          },
+          {
+            question: 'The line through $(1, 3)$ and $(5, k)$ has slope $-2$. What is the value of $k$?',
+            options: ['$-5$', '$11$', '$-8$', '$1$'],
+            correctAnswer: 0,
+            explanation: '$\\frac{k - 3}{5 - 1} = -2$, so $k - 3 = -8$ and $k = -5$. $-8$ is $k - 3$, the change in $y$.'
+          },
+          {
+            question: 'Which point lies on the line $y = -2x + 9$?',
+            options: ['$(3, 3)$', '$(3, 15)$', '$(2, 7)$', '$(9, 0)$'],
+            correctAnswer: 0,
+            explanation: 'Substitute $x = 3$: $-2(3) + 9 = 3$, so $(3, 3)$ is on the line. At $x = 2$ the line is at $5$, and at $x = 9$ it is at $-9$.'
+          }
+        ]
+      }
+    },
+    {
       id: 'le1-dropdown',
       type: 'dropdown-select' as const,
       content: '**Identify the Form** 🔍\n\nFor each equation, select the correct form it is written in.',

@@ -54,4 +54,22 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: "Never reaching the axis means no real zeros, so the discriminant must be negative: $16 - 8c < 0$, so $c > 2$ and the least integer is $3$. The boundary $c = 2$ makes the discriminant zero, so the graph touches the axis once. The value $1$ reverses the inequality, and $5$ comes from $16 - 4c < 0$, which drops the leading coefficient.",
   },
+  ["Before you factor to solve $x^{2} - 3x = 10$, what must you do first?"]: {
+    question: "Which list gives every number that makes $x^{2} + 2x = 24$ a true statement?",
+    options: ["$x = 24$ or $x = 22$", "$x = 4$ or $x = -6$", "$x = 0$ or $x = -2$", "$x = -4$ or $x = 6$"],
+    correctAnswer: 1,
+    explanation: "Get $0$ on one side first: $x^{2} + 2x - 24 = 0$, so $(x + 6)(x - 4) = 0$ and $x = 4$ or $x = -6$. Getting $24$ and $22$ writes $x(x + 2) = 24$ and sets each factor equal to $24$. Getting $0$ and $-2$ sets those factors equal to $0$ as if the $24$ were not there, and $-4$ and $6$ flips the signs of the correct solutions.",
+  },
+  ["How do you solve an equation of the form $ax^{2} - k = 0$, such as $4x^{2} - 25 = 0$?"]: {
+    question: "Which choice gives every number that satisfies $9x^{2} - 16 = 0$?",
+    options: ["$x = \\frac{4}{3}$ only", "$x = \\pm\\frac{3}{4}$", "$x = \\pm\\frac{4}{3}$", "$x = \\pm\\frac{16}{9}$"],
+    correctAnswer: 2,
+    explanation: "Isolate the square: $x^{2} = \\frac{16}{9}$, then take square roots with both signs, so $x = \\pm\\frac{4}{3}$. Listing $\\frac{4}{3}$ only drops the negative root, which also satisfies the equation. The value $\\frac{3}{4}$ turns the fraction upside down, and $\\frac{16}{9}$ stops at $x^{2}$ without taking the square root.",
+  },
+  ["What are $a$, $b$ and $c$ for the quadratic formula when the equation is $3x^{2} = 5x - 1$?"]: {
+    question: "The quadratic formula is used to solve $2x^{2} = 9x + 3$. Which expression gives the solutions?",
+    options: ["$\\frac{9 \\pm \\sqrt{105}}{4}$", "$\\frac{-9 \\pm \\sqrt{57}}{4}$", "$\\frac{-9 \\pm \\sqrt{105}}{4}$", "$\\frac{9 \\pm \\sqrt{57}}{4}$"],
+    correctAnswer: 0,
+    explanation: "Write it in standard form first: $2x^{2} - 9x - 3 = 0$, so $a = 2$, $b = -9$, $c = -3$. Then $-b = 9$ and $b^{2} - 4ac = 81 + 24 = 105$. Starting with $-9$ reads $b = 9$ straight off the original equation, and $\\sqrt{57}$ reads $c = 3$ the same way, which gives $81 - 24$.",
+  },
 }

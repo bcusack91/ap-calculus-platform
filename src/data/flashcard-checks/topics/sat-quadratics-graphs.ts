@@ -6,6 +6,18 @@ import type { CardCheck } from '@/lib/flashcard-check-core'
  * (scripts/flashcard-checks/move-checks.ts).
  */
 export const checks: Record<string, CardCheck> = {
+  ["How many times can a line intersect a parabola?"]: {
+    question: "The graphs of $y = x^{2} - 4x + 6$ and $y = 2x - 4$ are drawn on the same axes. At how many places do the two graphs cross or touch?",
+    options: ["$2$", "$1$", "$0$", "$3$"],
+    correctAnswer: 2,
+    explanation: "Set them equal and move everything to one side: $x^{2} - 6x + 10 = 0$, whose discriminant is $36 - 40 = -4$. A negative discriminant means the graphs never meet. Two places comes from leaving the $-4$ behind, which gives $36 - 24 = 12$. One place would need a discriminant of exactly zero, and three is impossible because a quadratic has at most two solutions.",
+  },
+  ["How do you solve a linear-quadratic system?"]: {
+    question: "The system $y = x^{2} + x - 7$ and $y = 3x + 1$ has two solutions $(x, y)$. In the solution where $x$ is negative, what is the value of $y$?",
+    options: ["$-2$", "$13$", "$7$", "$-5$"],
+    correctAnswer: 3,
+    explanation: "Set the two equal: $x^{2} - 2x - 8 = 0$, so $(x - 4)(x + 2) = 0$ and $x = 4$ or $x = -2$. The last step is the matching $y$: $3(-2) + 1 = -5$. The value $-2$ stops at $x$ and never finds $y$. The value $13$ is the $y$ that goes with $x = 4$, and $7$ comes from using $x = 2$, a sign slip in the factoring.",
+  },
   ["Vertex form of a quadratic?"]: {
     question: "Which statement describes the graph of $y = -2(x + 3)^{2} + 7$?",
     options: ["Vertex $(-3, 7)$, opens down", "Vertex $(3, 7)$, opens down", "Vertex $(-3, 7)$, opens up", "Vertex $(3, -7)$, opens up"],

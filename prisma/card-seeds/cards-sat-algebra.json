@@ -1,0 +1,317 @@
+[
+ {
+  "topicSlug": "sat-linear-equations-solving",
+  "front": "When does a one-variable equation like $3(x + 2) = 3x + k$ have no solution, and when does it have infinitely many?",
+  "back": "Simplify both sides. If the $x$-terms cancel and a false statement remains ($6 = k$ with $k \\neq 6$), there is no solution. If a true statement remains ($k = 6$ gives $6 = 6$), every $x$ works."
+ },
+ {
+  "topicSlug": "sat-linear-equations-solving",
+  "front": "What is the order of steps for solving a linear equation such as $3(x + 5) + 4 = 31$?",
+  "back": "Distribute, combine like terms, move the variable terms to one side and the numbers to the other, then divide. Here: $3x + 19 = 31$, so $3x = 12$ and $x = 4$. Check by substituting back."
+ },
+ {
+  "topicSlug": "sat-linear-equations-solving",
+  "front": "How do you solve an equation with the variable on both sides, such as $5x - 9 = 2x + 12$?",
+  "back": "Subtract the smaller variable term from both sides so the variable is on one side only: $3x - 9 = 12$, then $3x = 21$ and $x = 7$. The answer need not be a whole number: $4x + 7 = x + 2$ gives $x = -\\frac{5}{3}$."
+ },
+ {
+  "topicSlug": "sat-linear-equations-solving",
+  "front": "What is the fastest way to solve an equation that contains fractions?",
+  "back": "Multiply EVERY term on both sides by the least common denominator. For $\\frac{x}{2} + \\frac{x - 1}{3} = 3$, multiply by $6$: $3x + 2(x - 1) = 18$, so $x = 4$. Forgetting to multiply a term that has no fraction is the usual slip."
+ },
+ {
+  "topicSlug": "sat-linear-equations-solving",
+  "front": "The question gives $6x + 5 = 29$ and asks for $6x$. What should you do?",
+  "back": "Stop as soon as you have what is asked: $6x = 24$. You do not need $x$. When a question asks for $6x$, $3x$ or $x + 2$, the value of $x$ itself is planted as a wrong choice."
+ },
+ {
+  "topicSlug": "sat-linear-equations-solving",
+  "front": "After simplifying a linear equation, how can you tell how many solutions it has?",
+  "back": "If you get $x =$ a number, there is exactly one. If the $x$-terms cancel and a false statement is left ($4 = 7$), there is none. If the $x$-terms cancel and a true statement is left ($14 = 14$), there are infinitely many."
+ },
+ {
+  "topicSlug": "sat-linear-equations-solving",
+  "front": "An equation with an unknown constant, such as $4x + 9 = a(2x - 3) + 1$, has NO solution. How do you find the constant?",
+  "back": "Make the $x$-coefficients equal: $4 = 2a$, so $a = 2$. Then check that the constants are different ($9$ and $-5$), which is what leaves a false statement."
+ },
+ {
+  "topicSlug": "sat-linear-equations-solving",
+  "front": "An equation such as $a(3x + 2) = 15x + b$ is true for ALL values of $x$. How do you find $a$ and $b$?",
+  "back": "Both sides must be the same expression. Match the $x$-coefficients ($3a = 15$, so $a = 5$) and match the constants ($b = 2a = 10$)."
+ },
+ {
+  "topicSlug": "sat-linear-equations-solving",
+  "front": "How do you check whether two linear expressions are equivalent?",
+  "back": "Distribute and combine like terms on each, then compare. $2(x + 4) + 3x = 5x + 8$. The planted choices forget to multiply the second term inside the parentheses ($5x + 4$) or drop a term."
+ },
+ {
+  "topicSlug": "sat-linear-equations-solving",
+  "front": "How do you solve a formula for one of its variables, such as $A = \\frac{1}{2}bh$ for $h$?",
+  "back": "Treat every other letter as a number and undo the operations in reverse order. Multiply by $2$: $2A = bh$. Divide by $b$: $h = \\frac{2A}{b}$."
+ },
+ {
+  "topicSlug": "sat-linear-equations-solving",
+  "front": "How do you solve $F = \\frac{9}{5}C + 32$ for $C$?",
+  "back": "Subtract $32$ first, then multiply by the reciprocal $\\frac{5}{9}$: $C = \\frac{5}{9}(F - 32)$. The subtraction must happen before the multiplication, so the parentheses are required."
+ },
+ {
+  "topicSlug": "sat-linear-equations-solving",
+  "front": "A question asks you to solve an equation and then evaluate an expression such as $x^2 - x$. What is the trap?",
+  "back": "Stopping at $x$. Solve first ($x = 5$), then substitute into the expression asked for ($5^2 - 5 = 20$). The value of $x$ is always among the choices."
+ },
+ {
+  "topicSlug": "sat-lines-slope-forms",
+  "front": "Slope formula?",
+  "back": "$m = \\frac{y_2 - y_1}{x_2 - x_1}$\n\nRise over run."
+ },
+ {
+  "topicSlug": "sat-lines-slope-forms",
+  "front": "Slope-intercept form?",
+  "back": "$y = mx + b$\n\nm = slope, b = y-intercept"
+ },
+ {
+  "topicSlug": "sat-lines-slope-forms",
+  "front": "Point-slope form?",
+  "back": "$y - y_1 = m(x - x_1)$\n\nUseful when you have a point and slope."
+ },
+ {
+  "topicSlug": "sat-lines-slope-forms",
+  "front": "Standard form of a line, and how do you read its slope and intercepts?",
+  "back": "$Ax + By = C$. The slope is $-\\frac{A}{B}$. For the $x$-intercept set $y = 0$; for the $y$-intercept set $x = 0$. For $3x - 4y = 24$: slope $\\frac{3}{4}$, intercepts $(8, 0)$ and $(0, -6)$."
+ },
+ {
+  "topicSlug": "sat-lines-slope-forms",
+  "front": "How do you find the equation of a line through two points?",
+  "back": "Find the slope first, then use point-slope form with either point. Through $(1, 2)$ and $(4, 11)$: slope $3$, so $y - 2 = 3(x - 1)$, which is $y = 3x - 1$."
+ },
+ {
+  "topicSlug": "sat-lines-slope-forms",
+  "front": "What do you know about the slopes of parallel lines?",
+  "back": "They are equal, and the $y$-intercepts are different. $y = 4x - 1$ and $y = 4x + 1$ are parallel. Equal slopes AND equal intercepts mean the two equations are the same line."
+ },
+ {
+  "topicSlug": "sat-lines-slope-forms",
+  "front": "What do you know about the slopes of perpendicular lines?",
+  "back": "They are negative reciprocals: their product is $-1$. A line perpendicular to slope $2$ has slope $-\\frac{1}{2}$; perpendicular to slope $-\\frac{2}{3}$ has slope $\\frac{3}{2}$."
+ },
+ {
+  "topicSlug": "sat-lines-slope-forms",
+  "front": "What are the slopes of a horizontal line and of a vertical line?",
+  "back": "A horizontal line $y = c$ has slope $0$. A vertical line $x = c$ has an undefined slope. They are perpendicular to each other."
+ },
+ {
+  "topicSlug": "sat-lines-slope-forms",
+  "front": "How do you tell whether a point is on a line?",
+  "back": "Substitute its coordinates into the equation. $(4, 5)$ is on $y = 3x - 7$ because $3(4) - 7 = 5$. If the two sides are not equal, the point is not on the line."
+ },
+ {
+  "topicSlug": "sat-lines-slope-forms",
+  "front": "Midpoint formula?",
+  "back": "$\\left(\\frac{x_1 + x_2}{2}, \\frac{y_1 + y_2}{2}\\right)$: average the $x$-coordinates and average the $y$-coordinates. The midpoint of $(2, 5)$ and $(8, -1)$ is $(5, 2)$."
+ },
+ {
+  "topicSlug": "sat-lines-slope-forms",
+  "front": "Distance formula?",
+  "back": "$d = \\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}$. It is the Pythagorean theorem on the horizontal and vertical changes. From $(0, 0)$ to $(3, 4)$ the distance is $5$."
+ },
+ {
+  "topicSlug": "sat-lines-slope-forms",
+  "front": "Two lines are given in standard form. How do you decide whether they are parallel, perpendicular or neither?",
+  "back": "Rewrite both in slope-intercept form and compare slopes. $2x + 3y = 6$ has slope $-\\frac{2}{3}$ and $3x - 2y = 8$ has slope $\\frac{3}{2}$; the product is $-1$, so they are perpendicular. Do not compare the coefficients directly."
+ },
+ {
+  "topicSlug": "sat-linear-models-word-problems",
+  "front": "In a linear model $y = mx + b$ built from a situation, what do $m$ and $b$ mean?",
+  "back": "$m$ is the rate of change: how much $y$ changes for each increase of 1 in $x$ (dollars per month, miles per hour). $b$ is the starting value: the amount when $x = 0$ (a sign-up fee, an initial balance)."
+ },
+ {
+  "topicSlug": "sat-linear-models-word-problems",
+  "front": "How do you write a model for a one-time fee plus a fixed amount per unit?",
+  "back": "Total $=$ (rate)(number of units) $+$ fee. A gym that charges 30 dollars to join and 8 dollars per class costs $30 + 8n$ dollars for $n$ classes. The fee is added once, not multiplied."
+ },
+ {
+  "topicSlug": "sat-linear-models-word-problems",
+  "front": "Two plans each have a fee and a rate. How do you find when they cost the same?",
+  "back": "Write both totals and set them equal. $40 + 0.05t = 25 + 0.15t$ gives $15 = 0.10t$, so $t = 150$. To find when they DIFFER by an amount, set the difference of the two totals equal to that amount instead."
+ },
+ {
+  "topicSlug": "sat-linear-models-word-problems",
+  "front": "A flat fee plus a rate is described by two totals (a 2-hour job costs 155 dollars, a 5-hour job costs 320 dollars). How do you find the rate and the fee?",
+  "back": "The rate is the slope between the two data points: $\\frac{320 - 155}{5 - 2} = 55$ dollars per hour. The fee is what is left: $155 - 2(55) = 45$ dollars. Then any other total follows from the model."
+ },
+ {
+  "topicSlug": "sat-linear-models-word-problems",
+  "front": "How do you set up a problem about consecutive integers?",
+  "back": "Call them $x$, $x + 1$, $x + 2$. Consecutive EVEN or ODD integers go up by 2: $x$, $x + 2$, $x + 4$. If three consecutive integers add to $72$, then $3x + 3 = 72$ and the integers are $23$, $24$, $25$."
+ },
+ {
+  "topicSlug": "sat-linear-models-word-problems",
+  "front": "A length is cut into pieces described in terms of one another. How do you set it up?",
+  "back": "Name one piece $x$, write every other piece in terms of $x$, and set the sum equal to the whole. Then answer the exact comparison asked for: the first piece $x$ is usually a planted wrong answer."
+ },
+ {
+  "topicSlug": "sat-linear-models-word-problems",
+  "front": "A rectangle's perimeter and a relationship between its sides are given. How do you find its area?",
+  "back": "Write one side in terms of the other and use $2(\\text{length} + \\text{width}) = \\text{perimeter}$. Perimeter $58$ with length $2w + 5$: $3w + 5 = 29$, so $w = 8$ and the length is $21$. Area $= 168$."
+ },
+ {
+  "topicSlug": "sat-linear-models-word-problems",
+  "front": "A job is a fraction done, then a known amount more is done and a larger fraction is done. How do you find the whole?",
+  "back": "Subtract the fractions to see what fraction the known amount is. From $\\frac{1}{4}$ done to $\\frac{7}{10}$ done is $\\frac{9}{20}$ of the job; if that is 90 square feet, the whole is $200$."
+ },
+ {
+  "topicSlug": "sat-linear-models-word-problems",
+  "front": "Two objects move toward each other. How do you find when they meet?",
+  "back": "Add their speeds: together they close the gap at the combined rate. Starting $330$ miles apart at $50$ and $60$ miles per hour, $110t = 330$, so they meet after $3$ hours."
+ },
+ {
+  "topicSlug": "sat-linear-models-word-problems",
+  "front": "One quantity is draining and another is filling. How do you find when one is twice the other?",
+  "back": "Write each amount as a linear expression in time and write the comparison as an equation: $100 - 4t = 2(10 + 2t)$. Solve for $t$, then substitute back if the question asks for an amount instead of a time."
+ },
+ {
+  "topicSlug": "sat-linear-models-word-problems",
+  "front": "A model gives one quantity (pages, miles) but the question asks for another (minutes, gallons). What is the last step?",
+  "back": "Use the model to find the quantity it is written in, then convert with the given rate. If $0.05p + 8 = 26$ gives $p = 360$ pages at $40$ pages per minute, the answer is $9$ minutes, not $360$."
+ },
+ {
+  "topicSlug": "sat-linear-models-word-problems",
+  "front": "How do you find a linear function's rule from a table of values?",
+  "back": "The slope is the change in $y$ divided by the change in $x$ between any two rows. Then solve for the $y$-intercept with one row. From $(2, 11)$ and $(5, 20)$: slope $3$, intercept $5$, so $y = 3x + 5$."
+ },
+ {
+  "topicSlug": "sat-systems-of-equations",
+  "front": "When should you use substitution vs. elimination to solve a system?",
+  "back": "Use **substitution** when one variable is already isolated (e.g., $y = 3x + 1$). Use **elimination** when coefficients can be easily matched by multiplication."
+ },
+ {
+  "topicSlug": "sat-systems-of-equations",
+  "front": "How can you tell if a system of equations has no solution by looking at the equations?",
+  "back": "The lines are parallel: same slope, different $y$-intercepts. In standard form: $\\frac{a_1}{a_2} = \\frac{b_1}{b_2} \\neq \\frac{c_1}{c_2}$. No point of intersection exists."
+ },
+ {
+  "topicSlug": "sat-systems-of-equations",
+  "front": "What is the fastest way to find $x + y$ when given two equations?",
+  "back": "Try adding or subtracting the equations directly! If $2x + y = 10$ and $x + 2y = 8$, adding gives $3(x + y) = 18$, so $x + y = 6$. No need to solve for individual variables."
+ },
+ {
+  "topicSlug": "sat-systems-of-equations",
+  "front": "How do you know if a system has infinitely many solutions?",
+  "back": "The two equations represent the same line — one is a scalar multiple of the other. In standard form: $\\frac{a_1}{a_2} = \\frac{b_1}{b_2} = \\frac{c_1}{c_2}$."
+ },
+ {
+  "topicSlug": "sat-systems-of-equations",
+  "front": "On the SAT, how do you handle a system where one equation has fractions?",
+  "back": "Multiply the entire equation by the LCD to clear fractions FIRST, then solve with elimination or substitution. Example: $\\frac{x}{2} + \\frac{y}{3} = 5$ → multiply by 6 → $3x + 2y = 30$."
+ },
+ {
+  "topicSlug": "sat-systems-of-equations",
+  "front": "What does the intersection point of two lines represent?",
+  "back": "The solution to the system of equations — the $(x, y)$ values that satisfy BOTH equations simultaneously. Graphically, it is where the two lines cross."
+ },
+ {
+  "topicSlug": "sat-systems-of-equations",
+  "front": "In a system word problem, how do you set up the equations?",
+  "back": "Identify two unknowns and define variables. Then identify two different relationships (e.g., total quantity and total value) to create two equations. Example: \"40 tickets sold, adult tickets 10 dollars and child tickets 5 dollars, 350 dollars total\" gives $a + c = 40$ and $10a + 5c = 350$."
+ },
+ {
+  "topicSlug": "sat-systems-of-equations",
+  "front": "How do you solve a system by substitution?",
+  "back": "Solve one equation for one variable, substitute that expression into the other equation, and solve. With $y = 4x$ and $x + y = 40$: $5x = 40$, so $x = 8$ and $y = 32$."
+ },
+ {
+  "topicSlug": "sat-systems-of-equations",
+  "front": "How do you solve a system by elimination when no coefficients match?",
+  "back": "Multiply one or both equations so that one variable has opposite coefficients, then add. For $5x + 2y = 24$ and $3x + 4y = 20$, multiply the first by $-2$ and add: $-7x = -28$, so $x = 4$ and $y = 2$."
+ },
+ {
+  "topicSlug": "sat-systems-of-equations",
+  "front": "A system has NO solution and one coefficient is an unknown constant. How do you find it?",
+  "back": "The left sides must be multiples of each other while the right sides are not. For $2x - 5y = 7$ and $ax + 15y = 4$: the multiplier is $-3$, so $a = -6$, and $-21 \\neq 4$ confirms no solution."
+ },
+ {
+  "topicSlug": "sat-systems-of-equations",
+  "front": "A system has infinitely many solutions and TWO constants are unknown. How do you find them?",
+  "back": "One equation must be an exact multiple of the other, constants included. For $2x - 8y = 6$ and $5x + cy = d$: the multiplier is $2.5$, so $c = -20$ and $d = 15$."
+ },
+ {
+  "topicSlug": "sat-systems-of-equations",
+  "front": "A word problem gives a total count and a total value for two kinds of item. What two equations do you write?",
+  "back": "A count equation and a value equation: $s + l = 60$ and $2s + 5l = 204$. Solve, then check what is asked: the number of one item, the money from one item, or a difference."
+ },
+ {
+  "topicSlug": "sat-systems-of-equations",
+  "front": "How do you find $x^2 - y^2$ from a system without solving for $x$ and $y$ separately?",
+  "back": "Add and subtract the equations to get $x + y$ and $x - y$, then multiply: $x^2 - y^2 = (x + y)(x - y)$. With $x + y = 8$ and $x - y = -2$, the value is $-16$."
+ },
+ {
+  "topicSlug": "sat-linear-inequalities",
+  "front": "How do you solve an absolute value equation $|ax + b| = c$?",
+  "back": "If $c \\geq 0$: Split into two cases. Case 1: $ax + b = c$. Case 2: $ax + b = -c$. If $c < 0$: NO solution (absolute value can't be negative)."
+ },
+ {
+  "topicSlug": "sat-linear-inequalities",
+  "front": "When graphing an inequality, when do you use a solid line vs. a dashed line?",
+  "back": "**Solid line** for $\\leq$ or $\\geq$ (boundary IS included). **Dashed line** for $<$ or $>$ (boundary is NOT included)."
+ },
+ {
+  "topicSlug": "sat-linear-inequalities",
+  "front": "How do you determine which side of the line to shade?",
+  "back": "Pick a test point NOT on the line ($(0,0)$ is easiest). Plug it into the inequality. If true, shade that side. If false, shade the other side."
+ },
+ {
+  "topicSlug": "sat-linear-inequalities",
+  "front": "Where does the solution to a system of inequalities exist on a graph?",
+  "back": "In the region where ALL inequalities overlap (all shadings coincide). A point must satisfy EVERY inequality to be in the solution region."
+ },
+ {
+  "topicSlug": "sat-linear-inequalities",
+  "front": "In an SAT word problem with two constraints, where do you look for the greatest or least possible value?",
+  "back": "At the corners of the overlapping shaded region — where the two boundary lines cross, or where a boundary meets an axis. Test those corner values, and round to whole numbers if the quantities must be whole (people, tickets, boxes)."
+ },
+ {
+  "topicSlug": "sat-linear-inequalities",
+  "front": "What translates to \"no fewer than 10\" in math?",
+  "back": "$\\geq 10$ (greater than or equal to 10). \"No fewer than\" is the same as \"at least.\""
+ },
+ {
+  "topicSlug": "sat-linear-inequalities",
+  "front": "How do you graph $-3 < x \\leq 5$ on a number line?",
+  "back": "Open circle at $-3$ (not included because $<$), closed circle at $5$ (included because $\\leq$), shade the region between them."
+ },
+ {
+  "topicSlug": "sat-linear-inequalities",
+  "front": "What does \"at most\" mean in an inequality?",
+  "back": "\"At most\" means $\\leq$ (less than or equal to). Example: \"She can spend at most 50 dollars\" means $\\text{spending} \\leq 50$."
+ },
+ {
+  "topicSlug": "sat-linear-inequalities",
+  "front": "What happens to an inequality when you multiply or divide both sides by a negative number?",
+  "back": "The inequality sign flips. $-2x + 5 > 11$ gives $-2x > 6$, so $x < -3$. Adding or subtracting never flips the sign."
+ },
+ {
+  "topicSlug": "sat-linear-inequalities",
+  "front": "How do you solve a compound inequality such as $-7 < 3x + 2 \\leq 14$?",
+  "back": "Do the same operation to all three parts. Subtract $2$: $-9 < 3x \\leq 12$. Divide by $3$: $-3 < x \\leq 4$. The strict and inclusive signs stay where they are."
+ },
+ {
+  "topicSlug": "sat-linear-inequalities",
+  "front": "An inequality word problem asks for the greatest (or least) whole number. How do you round?",
+  "back": "\"At most\" problems round DOWN and \"at least\" problems round UP, whatever the decimal is. $p \\leq 11.5$ means at most $11$; $t \\geq 25.3$ means at least $26$. Rounding to the nearest whole number is the planted mistake."
+ },
+ {
+  "topicSlug": "sat-linear-inequalities",
+  "front": "How do you solve $|x - a| < d$ and $|x - a| > d$ (with $d$ positive)?",
+  "back": "Less than means BETWEEN: $a - d < x < a + d$. Greater than means OUTSIDE: $x < a - d$ or $x > a + d$. Isolate the absolute value first: $3|x - 2| + 1 \\leq 16$ becomes $|x - 2| \\leq 5$, so $-3 \\leq x \\leq 7$."
+ },
+ {
+  "topicSlug": "sat-linear-inequalities",
+  "front": "What is the solution of an absolute value inequality whose other side is negative, such as $|x + 3| < -2$ or $|2x - 1| \\geq -5$?",
+  "back": "An absolute value is never negative. So $|x + 3| < -2$ has no solution, and $|2x - 1| \\geq -5$ is true for all real numbers."
+ },
+ {
+  "topicSlug": "sat-linear-inequalities",
+  "front": "A point with one known coordinate, such as $(4, b)$, lies in the region of a system of inequalities. How do you find the possible values of $b$?",
+  "back": "Substitute the known coordinate into every inequality; each gives a bound on $b$. With $y < -\\frac{1}{2}x + 9$ and $y \\geq x - 3$ at $x = 4$: $1 \\leq b < 7$. A strict inequality excludes its endpoint, so the greatest integer is $6$."
+ }
+]

@@ -152,6 +152,162 @@ No need to find $x$ and $y$ separately!
       }
     },
     {
+      id: 'le2-text3',
+      type: 'text' as const,
+      content: `### What a Solution Means on a Graph
+
+The solution of a system is the point where the two lines cross. Lines that cross once give one solution; parallel lines give none; the same line written twice gives infinitely many.
+
+**Example:** $y = 2x - 1$ and $y = -x + 8$ cross where $2x - 1 = -x + 8$, so $x = 3$ and $y = 5$: the point $(3, 5)$.
+
+### Worked Example 5 — No Solution, With an Unknown Constant
+
+**The system $2x - 5y = 7$ and $ax + 15y = 4$ has no solution. What is the value of $a$?**
+
+| Step | Work |
+|------|------|
+| Compare the $y$-coefficients | $15 = -3 \\times (-5)$: the second equation is the first times $-3$ on the left |
+| Scale the $x$-coefficient the same way | $a = -3 \\times 2 = -6$ |
+| Check the constants do NOT scale | $-3 \\times 7 = -21 \\neq 4$ ✓ |
+
+### Worked Example 6 — Infinitely Many Solutions, Two Unknown Constants
+
+**The system $2x - 8y = 6$ and $5x + cy = d$ has infinitely many solutions. What is the value of $c + d$?**
+
+| Step | Work |
+|------|------|
+| Find the multiplier | $5 = 2.5 \\times 2$ |
+| Scale everything | $c = 2.5 \\times (-8) = -20$ and $d = 2.5 \\times 6 = 15$ |
+| Answer the question | $c + d = -5$ |
+
+### Worked Example 7 — Lines in Slope-Intercept Form
+
+**The system $y = 5x - 2$ and $y = mx + 9$ has no solution. What is the value of $4m$?** Parallel lines have equal slopes, so $m = 5$ and $4m = 20$.
+
+### Worked Example 8 — Clear the Fractions First
+
+**Solve $\\frac{1}{3}x + \\frac{1}{2}y = 4$ and $x - y = 2$.**
+
+| Step | Work |
+|------|------|
+| Multiply the first equation by 6 | $2x + 3y = 24$ |
+| Substitute $x = y + 2$ | $2(y + 2) + 3y = 24$ |
+| Solve | $5y = 20$ → $y = 4$, $x = 6$ |`
+    },
+    {
+      id: 'le2-quiz3',
+      type: 'multiple-choice' as const,
+      content: '**Graphs and Unknown Constants** 🎯',
+      exercise: {
+        questions: [
+          {
+            question: 'At what point do the lines $y = 3x - 4$ and $y = -x + 8$ intersect?',
+            options: ['$(3, 5)$', '$(5, 3)$', '$(3, -5)$', '$(4, 4)$'],
+            correctAnswer: 0,
+            explanation: 'Set them equal: $3x - 4 = -x + 8$, so $4x = 12$ and $x = 3$. Then $y = 3(3) - 4 = 5$.'
+          },
+          {
+            question: 'The system $3x + 2y = 8$ and $9x + ky = 10$ has no solution. What is the value of $k$?',
+            options: ['$6$', '$2$', '$24$', '$-6$'],
+            correctAnswer: 0,
+            explanation: 'The left side of the second equation must be $3$ times the left side of the first: $9x + 6y$, so $k = 6$. The constants $24$ and $10$ differ, so there is no solution.'
+          },
+          {
+            question: 'The system $x - 3y = 4$ and $2x + cy = d$ has infinitely many solutions. What is the value of $c + d$?',
+            options: ['$2$', '$14$', '$-2$', '$4$'],
+            correctAnswer: 0,
+            explanation: 'The second equation must be the first times $2$: $2x - 6y = 8$. So $c = -6$, $d = 8$ and $c + d = 2$.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'le2-text4',
+      type: 'text' as const,
+      content: `### Systems From Word Problems
+
+Two unknowns need two relationships. The most common pair is a COUNT equation and a VALUE equation.
+
+### Worked Example 9 — Count and Value
+
+**A stand sells small cups for $2$ dollars and large cups for $5$ dollars. It sold $60$ cups for $204$ dollars. How much of the money came from large cups?**
+
+| Step | Work |
+|------|------|
+| Count | $s + l = 60$ |
+| Value | $2s + 5l = 204$ |
+| Substitute $s = 60 - l$ | $120 + 3l = 204$ → $l = 28$ |
+| Answer the question | $28 \\times 5 = 140$ dollars |
+
+### Worked Example 10 — One Quantity Described by the Other
+
+**Adult tickets cost $12$ dollars and child tickets cost $7$ dollars. The number of child tickets sold was $4$ more than twice the number of adult tickets, and sales totaled $262$ dollars. How many tickets were sold in all?**
+
+| Step | Work |
+|------|------|
+| Relationship | $c = 2a + 4$ |
+| Value | $12a + 7(2a + 4) = 262$ |
+| Solve | $26a = 234$ → $a = 9$, $c = 22$ |
+| Answer the question | $31$ tickets |
+
+### Worked Example 11 — A Blend
+
+**Nuts costing $6$ dollars a pound are mixed with nuts costing $10$ dollars a pound to make $20$ pounds worth $7.20$ dollars a pound. How many pounds of the $10$-dollar nuts are used?**
+
+| Step | Work |
+|------|------|
+| Count | $x + y = 20$ |
+| Value | $6x + 10y = 20(7.20) = 144$ |
+| Substitute $x = 20 - y$ | $120 + 4y = 144$ → $y = 6$ pounds |
+
+### Worked Example 12 — Combine Instead of Solving
+
+**If $3x + 7y = 44$ and $7x + 3y = 36$, what are $x + y$ and $x^2 - y^2$?**
+
+| Step | Work |
+|------|------|
+| Add the equations | $10x + 10y = 80$ → $x + y = 8$ |
+| Subtract the first from the second | $4x - 4y = -8$ → $x - y = -2$ |
+| Difference of squares | $x^2 - y^2 = (x + y)(x - y) = -16$ |
+
+### Worked Example 13 — Two Rates Toward Each Other
+
+**Two hikers start $42$ miles apart and walk toward each other. One walks $2$ miles per hour faster than the other, and they meet after $3$ hours. How far does the faster hiker walk?**
+
+| Step | Work |
+|------|------|
+| Speeds | $r$ and $r + 2$ |
+| Together they cover 42 miles | $3(2r + 2) = 42$ → $r = 6$ |
+| Answer the question | The faster hiker walks $3 \\times 8 = 24$ miles |`
+    },
+    {
+      id: 'le2-quiz4',
+      type: 'multiple-choice' as const,
+      content: '**Systems in Context** 🎯',
+      exercise: {
+        questions: [
+          {
+            question: 'A shop sells pens for $2$ dollars and notebooks for $6$ dollars. A customer buys $30$ items for $100$ dollars. How many notebooks did the customer buy?',
+            options: ['$10$', '$20$', '$15$', '$25$'],
+            correctAnswer: 0,
+            explanation: '$p + n = 30$ and $2p + 6n = 100$. Substituting $p = 30 - n$ gives $60 + 4n = 100$, so $n = 10$. $20$ is the number of pens.'
+          },
+          {
+            question: 'If $4x + 3y = 31$ and $3x + 4y = 25$, what is the value of $x - y$?',
+            options: ['$6$', '$8$', '$56$', '$1$'],
+            correctAnswer: 0,
+            explanation: 'Subtract the second equation from the first: $x - y = 6$. Adding them instead gives $7(x + y) = 56$, so $8$ is $x + y$.'
+          },
+          {
+            question: 'A jar holds $20$ coins, all dimes and quarters, worth $3.20$ dollars in total. How many quarters are in the jar?',
+            options: ['$8$', '$12$', '$10$', '$6$'],
+            correctAnswer: 0,
+            explanation: 'In cents: $10d + 25q = 320$ with $d + q = 20$. Substituting $d = 20 - q$ gives $200 + 15q = 320$, so $q = 8$. $12$ is the number of dimes.'
+          }
+        ]
+      }
+    },
+    {
       id: 'le2-dropdown',
       type: 'dropdown-select' as const,
       content: '**Classify the System** 🔍\n\nFor each system, determine the number of solutions.',

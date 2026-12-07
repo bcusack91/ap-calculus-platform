@@ -12,7 +12,7 @@
  * tests/lib/sat-math-topics.test.ts fails if the two ever drift apart.
  */
 
-import { isSatAdvancedMathTopic } from './sat-topic-split'
+import { isSatSplitTopic } from './sat-topic-split'
 
 /** Base SAT math topic slugs, by the blueprint domain they belong to. */
 export const SAT_MATH_TOPIC_SLUGS: readonly string[] = [
@@ -55,8 +55,8 @@ const TRACK_SUFFIXES = ['-core-skills', '-advanced'] as const
 export function isSatMathTopic(slug: string | null | undefined): boolean {
   if (!slug) return false
   const s = slug.toLowerCase()
-  // The Advanced Math topics cut to one-hour lessons are not base (bank) slugs.
-  if (BASE.has(s) || isSatAdvancedMathTopic(s)) return true
+  // The topics cut to one-hour lessons are not base (bank) slugs.
+  if (BASE.has(s) || isSatSplitTopic(s)) return true
   for (const suffix of TRACK_SUFFIXES) {
     if (s.endsWith(suffix) && BASE.has(s.slice(0, -suffix.length))) return true
   }

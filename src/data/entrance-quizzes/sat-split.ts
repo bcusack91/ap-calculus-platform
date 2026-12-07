@@ -22,3 +22,16 @@ export async function pickParts(load: () => Promise<EntranceModule>, oldParts: n
     getEntranceQuizParts: () => titles.map((partTitle, i) => ({ partNumber: i + 1, partTitle })),
   }
 }
+
+/** The same for a lesson built from the parts of several old lessons: `picks[i]` becomes part i + 1. */
+export async function pickFrom(picks: { load: () => Promise<EntranceModule>; part: number }[], titles: string[]): Promise<EntranceModule> {
+  const mods = await Promise.all(picks.map((p) => p.load()))
+  return {
+    generateEntranceQuiz: () =>
+      picks.flatMap((p, i) =>
+        mods[i].generateEntranceQuiz()
+          .filter((q) => q.partNumber === p.part)
+          .map((q) => ({ ...q, partNumber: i + 1, partTitle: titles[i] }))),
+    getEntranceQuizParts: () => titles.map((partTitle, i) => ({ partNumber: i + 1, partTitle })),
+  }
+}

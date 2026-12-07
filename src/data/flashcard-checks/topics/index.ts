@@ -120,18 +120,37 @@ import { checks as t117 } from './mcat-test-day-strategy-mcat'
 import { checks as t118 } from './mcat-test-day-strategy-section-specific-mcat'
 import { checks as t119 } from './mcat-test-day-strategy-study-planning-mcat'
 import { checks as t120 } from './mcat-test-day-strategy-test-day-logistics-mcat'
-import { checks as t121 } from './sat-exponent-rules-scientific-notation'
-import { checks as t122 } from './sat-exponential-growth-decay'
-import { checks as t123 } from './sat-exponential-radical-equations'
-import { checks as t124 } from './sat-exponents-radicals-advanced'
-import { checks as t125 } from './sat-polynomial-operations-factoring'
-import { checks as t126 } from './sat-polynomial-rational-expressions'
-import { checks as t127 } from './sat-polynomial-rational-expressions-advanced'
-import { checks as t128 } from './sat-quadratic-equations-advanced'
-import { checks as t129 } from './sat-quadratics-graphs'
-import { checks as t130 } from './sat-quadratics-solving'
-import { checks as t131 } from './sat-quadratics-word-problems'
-import { checks as t132 } from './sat-radicals-rational-exponents'
+import { checks as t121 } from './sat-angles-triangles'
+import { checks as t122 } from './sat-area-volume'
+import { checks as t123 } from './sat-center-spread'
+import { checks as t124 } from './sat-circles-coordinate-geometry'
+import { checks as t125 } from './sat-exponent-rules-scientific-notation'
+import { checks as t126 } from './sat-exponential-graphs-models'
+import { checks as t127 } from './sat-exponential-growth-decay'
+import { checks as t128 } from './sat-exponential-radical-equations'
+import { checks as t129 } from './sat-exponents-radicals-advanced'
+import { checks as t130 } from './sat-function-transformations-graphs'
+import { checks as t131 } from './sat-functions-notation-composition'
+import { checks as t132 } from './sat-linear-equations-solving'
+import { checks as t133 } from './sat-linear-inequalities'
+import { checks as t134 } from './sat-linear-models-word-problems'
+import { checks as t135 } from './sat-lines-slope-forms'
+import { checks as t136 } from './sat-percents-variation-mixtures'
+import { checks as t137 } from './sat-polynomial-division-zeros-graphs'
+import { checks as t138 } from './sat-polynomial-operations-factoring'
+import { checks as t139 } from './sat-polynomial-rational-expressions'
+import { checks as t140 } from './sat-polynomial-rational-expressions-advanced'
+import { checks as t141 } from './sat-quadratic-equations-advanced'
+import { checks as t142 } from './sat-quadratics-graphs'
+import { checks as t143 } from './sat-quadratics-solving'
+import { checks as t144 } from './sat-quadratics-word-problems'
+import { checks as t145 } from './sat-radicals-rational-exponents'
+import { checks as t146 } from './sat-ratios-rates-conversions'
+import { checks as t147 } from './sat-sampling-study-design'
+import { checks as t148 } from './sat-scatterplots-best-fit'
+import { checks as t149 } from './sat-systems-of-equations'
+import { checks as t150 } from './sat-tables-probability'
+import { checks as t151 } from './sat-trigonometry'
 
 /**
  * Card-check questions for each topic's own cards, by topic slug.
@@ -259,16 +278,35 @@ export const TOPIC_CHECKS: Record<string, Record<string, CardCheck>> = {
   'mcat-test-day-strategy-section-specific-mcat': t118,
   'mcat-test-day-strategy-study-planning-mcat': t119,
   'mcat-test-day-strategy-test-day-logistics-mcat': t120,
-  'sat-exponent-rules-scientific-notation': t121,
-  'sat-exponential-growth-decay': t122,
-  'sat-exponential-radical-equations': t123,
-  'sat-exponents-radicals-advanced': t124,
-  'sat-polynomial-operations-factoring': t125,
-  'sat-polynomial-rational-expressions': t126,
-  'sat-polynomial-rational-expressions-advanced': t127,
-  'sat-quadratic-equations-advanced': t128,
-  'sat-quadratics-graphs': t129,
-  'sat-quadratics-solving': t130,
-  'sat-quadratics-word-problems': t131,
-  'sat-radicals-rational-exponents': t132,
+  'sat-angles-triangles': t121,
+  'sat-area-volume': t122,
+  'sat-center-spread': t123,
+  'sat-circles-coordinate-geometry': t124,
+  'sat-exponent-rules-scientific-notation': t125,
+  'sat-exponential-graphs-models': t126,
+  'sat-exponential-growth-decay': t127,
+  'sat-exponential-radical-equations': t128,
+  'sat-exponents-radicals-advanced': t129,
+  'sat-function-transformations-graphs': t130,
+  'sat-functions-notation-composition': t131,
+  'sat-linear-equations-solving': t132,
+  'sat-linear-inequalities': t133,
+  'sat-linear-models-word-problems': t134,
+  'sat-lines-slope-forms': t135,
+  'sat-percents-variation-mixtures': t136,
+  'sat-polynomial-division-zeros-graphs': t137,
+  'sat-polynomial-operations-factoring': t138,
+  'sat-polynomial-rational-expressions': t139,
+  'sat-polynomial-rational-expressions-advanced': t140,
+  'sat-quadratic-equations-advanced': t141,
+  'sat-quadratics-graphs': t142,
+  'sat-quadratics-solving': t143,
+  'sat-quadratics-word-problems': t144,
+  'sat-radicals-rational-exponents': t145,
+  'sat-ratios-rates-conversions': t146,
+  'sat-sampling-study-design': t147,
+  'sat-scatterplots-best-fit': t148,
+  'sat-systems-of-equations': t149,
+  'sat-tables-probability': t150,
+  'sat-trigonometry': t151,
 }

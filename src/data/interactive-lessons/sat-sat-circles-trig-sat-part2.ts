@@ -4,19 +4,13 @@ export const satCirclesTrigPart2Data = {
     {
       id: 'sat-ct2-intro',
       type: 'text' as const,
-      content: `
-# 📐 Arc Length & Sector Area
+      content: `# 📐 Radian Measure
 
 **Part 2 of 7 — Formulas, Degree ↔ Radian Conversion**
 
-When a central angle $\\theta$ (in **radians**) intercepts an arc of a circle with radius $r$:
+A **radian** measures an angle by the arc it cuts off. An angle of $\\theta$ radians at the center of a circle of radius $r$ cuts off an arc of length $r\\theta$, so $\\theta = \\frac{\\text{arc}}{\\text{radius}}$. One full turn cuts off the whole circumference, $2\\pi r$, so a full circle is $2\\pi$ radians.
 
-| Quantity | Formula (radians) | Formula (degrees) |
-|----------|-------------------|--------------------|
-| Arc length | $s = r\\theta$ | $s = \\frac{\\theta}{360} \\cdot 2\\pi r$ |
-| Sector area | $A = \\frac{1}{2}r^2\\theta$ | $A = \\frac{\\theta}{360} \\cdot \\pi r^2$ |
-
-**Degree ↔ Radian Conversion:**
+### Converting Between Degrees and Radians
 
 $$
 \\text{radians} = \\text{degrees} \\times \\frac{\\pi}{180}
@@ -32,30 +26,24 @@ $$
 | $90°$ | $\\frac{\\pi}{2}$ |
 | $180°$ | $\\pi$ |
 | $360°$ | $2\\pi$ |
-      `
+
+Arc length and sector area problems are in Circles & Coordinate Geometry. Here radians are the angle unit for the trig that follows.`
     },
     {
       id: 'sat-ct2-examples',
       type: 'text' as const,
-      content: `
-## Worked Examples
+      content: `## Worked Examples
 
-**Example 1 — Arc Length:** A circle has radius $10$ cm. Find the length of the arc intercepted by a central angle of $\\frac{\\pi}{3}$ radians.
-
-$$s = r\\theta = 10 \\cdot \\frac{\\pi}{3} = \\frac{10\\pi}{3} \\approx 10.47 \\text{ cm}$$
-
-**Example 2 — Sector Area:** A pizza slice has radius $8$ inches and a central angle of $45°$.
-
-1. Convert: $45° = 45 \\times \\frac{\\pi}{180} = \\frac{\\pi}{4}$ radians.
-2. Area: $A = \\frac{1}{2}(8)^2 \\cdot \\frac{\\pi}{4} = \\frac{1}{2}(64)\\cdot \\frac{\\pi}{4} = 8\\pi \\approx 25.13$ sq in.
-
-**Example 3 — Degree Method:** A sector has radius $6$ and central angle $120°$.
-$$A = \\frac{120}{360} \\cdot \\pi(6)^2 = \\frac{1}{3} \\cdot 36\\pi = 12\\pi$$
+| Question | Work | Answer |
+|---|---|---|
+| Convert $210°$ to radians | $210 \\times \\frac{\\pi}{180} = \\frac{7\\pi}{6}$ | $\\frac{7\\pi}{6}$ |
+| Convert $\\frac{5\\pi}{3}$ radians to degrees | $\\frac{5\\pi}{3} \\times \\frac{180}{\\pi} = 300$ | $300°$ |
+| An arc of length $15$ on a circle of radius $6$: the angle in radians | $\\theta = \\frac{15}{6}$ | $2.5$ radians |
+| A minute hand in $20$ minutes | $\\frac{1}{3}$ of a turn: $\\frac{1}{3}(2\\pi)$ | $\\frac{2\\pi}{3}$ radians |
 
 ---
 
-**SAT Tip:** Always check whether the angle is given in degrees or radians. Using the wrong formula is the #1 mistake on these problems.
-      `
+**SAT Tip:** An angle written with $\\pi$ and no degree sign is in radians. One radian is about $57°$, so $2$ radians is more than a right angle.`
     },
     {
       id: 'sat-ct2-mcq1',
@@ -66,16 +54,16 @@ $$A = \\frac{120}{360} \\cdot \\pi(6)^2 = \\frac{1}{3} \\cdot 36\\pi = 12\\pi$$
       exercise: {
         questions: [
           {
-            question: 'A circle has radius $12$. What is the arc length for a central angle of $\\frac{\\pi}{6}$?',
-            options: ['$2\\pi$', '$6\\pi$', '$12\\pi$', '$\\frac{\\pi}{72}$'],
+            question: 'Which of the following is equal to $240°$?',
+            options: ['$\\frac{4\\pi}{3}$ radians', '$\\frac{3\\pi}{4}$ radians', '$\\frac{2\\pi}{3}$ radians', '$\\frac{5\\pi}{3}$ radians'],
             correctAnswer: 0,
-            explanation: '$s = r\\theta = 12 \\cdot \\frac{\\pi}{6} = 2\\pi$.'
+            explanation: '$240 \\times \\frac{\\pi}{180} = \\frac{4\\pi}{3}$. $\\frac{2\\pi}{3}$ is $120°$ and $\\frac{5\\pi}{3}$ is $300°$.'
           },
           {
-            question: 'A sector has radius $5$ and area $\\frac{25\\pi}{4}$. What is the central angle in radians?',
-            options: ['$\\frac{\\pi}{4}$', '$\\frac{\\pi}{2}$', '$\\pi$', '$\\frac{\\pi}{5}$'],
-            correctAnswer: 1,
-            explanation: '$A = \\frac{1}{2}r^2\\theta \\Rightarrow \\frac{25\\pi}{4} = \\frac{1}{2}(25)\\theta \\Rightarrow \\theta = \\frac{25\\pi/4}{25/2} = \\frac{\\pi}{2}$.'
+            question: 'An angle measures $\\frac{7\\pi}{4}$ radians. What is its measure in degrees?',
+            options: ['$315°$', '$225°$', '$210°$', '$330°$'],
+            correctAnswer: 0,
+            explanation: '$\\frac{7\\pi}{4} \\times \\frac{180}{\\pi} = \\frac{7 \\times 180}{4} = 315°$.'
           }
         ]
       }
@@ -155,16 +143,16 @@ $$\\frac{3\\pi}{4} \\times \\frac{180}{\\pi} = \\frac{3 \\times 180}{4} = 135°$
       exercise: {
         questions: [
           {
-            question: 'A circular track has a radius of $50$ meters. A runner completes $\\frac{3}{8}$ of a lap. How far did the runner travel, in meters?',
-            options: ['$\\frac{75\\pi}{2}$', '$\\frac{25\\pi}{4}$', '$\\frac{75\\pi}{4}$', '$\\frac{100\\pi}{3}$'],
+            question: 'An arc of length $18$ lies on a circle of radius $4$. What is the measure, in radians, of the central angle that cuts off the arc?',
+            options: ['$4.5$', '$72$', '$\\frac{2}{9}$', '$4.5\\pi$'],
             correctAnswer: 0,
-            explanation: 'Full circumference $= 2\\pi(50)=100\\pi$. $\\frac{3}{8}$ of that $= \\frac{3}{8}\\cdot100\\pi = \\frac{300\\pi}{8} = \\frac{75\\pi}{2}$. Using $\\pi r = 50\\pi$ instead of the full circumference gives $\\frac{75\\pi}{4}$, half the true distance.'
+            explanation: '$\\theta = \\frac{\\text{arc}}{\\text{radius}} = \\frac{18}{4} = 4.5$ radians. $72$ multiplies instead of dividing, and $\\frac{2}{9}$ divides the wrong way.'
           },
           {
-            question: 'A sector of a circle with radius $r$ has perimeter $5r$. What is the central angle in radians?',
-            options: ['$2$', '$3$', '$5$', '$\\pi$'],
-            correctAnswer: 1,
-            explanation: 'Perimeter of a sector $= 2r + r\\theta = r(2 + \\theta)$. Set equal to $5r$: $2 + \\theta = 5$, so $\\theta = 3$ radians.'
+            question: 'Through how many radians does the minute hand of a clock turn in $45$ minutes?',
+            options: ['$\\frac{3\\pi}{2}$', '$\\frac{3\\pi}{4}$', '$\\frac{\\pi}{2}$', '$270$'],
+            correctAnswer: 0,
+            explanation: '$45$ minutes is $\\frac{3}{4}$ of a full turn: $\\frac{3}{4}(2\\pi) = \\frac{3\\pi}{2}$. $270$ is the same angle in degrees, not radians.'
           }
         ]
       }

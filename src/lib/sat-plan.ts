@@ -402,11 +402,15 @@ export async function buildSatPlan(userId: string): Promise<SatPlan> {
 
   // The plan is CHOSEN by base topic (so its size is what the scorer picked)
   // and STUDIED lesson by lesson: a split topic is listed as its lessons.
-  const lessons = selected.flatMap((topic) =>
-    isSplitSatTopic(topic.slug)
-      ? satSuccessors(topic.slug).map((slug) => ({ ...topic, slug, name: topicBySlug.get(slug)?.title ?? satSplitTitle(slug) ?? topic.name }))
-      : [topic],
-  )
+  // Two base topics can share a lesson (they taught the same thing): list it once.
+  const listed = new Set<string>()
+  const lessons = selected
+    .flatMap((topic) =>
+      isSplitSatTopic(topic.slug)
+        ? satSuccessors(topic.slug).map((slug) => ({ ...topic, slug, name: topicBySlug.get(slug)?.title ?? satSplitTitle(slug) ?? topic.name }))
+        : [topic],
+    )
+    .filter((t) => (listed.has(t.slug) ? false : (listed.add(t.slug), true)))
   const recommendedTopics: SatPlanTopic[] = lessons.map((topic) => {
     const progress = progressBySlug.get(topic.slug)
     const masteryLevel = progress?.masteryLevel ?? 0

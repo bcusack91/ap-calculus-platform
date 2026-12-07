@@ -134,6 +134,77 @@ In "shaded region" problems, make sure you subtract the RIGHT shape. Draw the ov
       }
     },
     {
+      id: 'geo3-text3',
+      type: 'text' as const,
+      content: `## Polygons and Harder Area Set-Ups
+
+### Interior Angles of a Polygon
+
+A polygon with $n$ sides has interior angles that add to $(n - 2) \\times 180°$.
+
+| Polygon | Sides | Angle sum | Each angle if regular |
+|---|---|---|---|
+| Quadrilateral | $4$ | $360°$ | $90°$ |
+| Pentagon | $5$ | $540°$ | $108°$ |
+| Octagon | $8$ | $1080°$ | $135°$ |
+
+### Worked Example 3: One Area, Two Bases
+
+| Step | Work |
+|---|---|
+| **Problem** | A triangle has sides $13$, $13$ and $10$. Find the altitude drawn to one of the sides of length $13$. |
+| **Easy altitude first** | The altitude to the base $10$ splits it into $5$ and $5$: $\\sqrt{13^2 - 5^2} = 12$ |
+| **Area** | $\\frac{1}{2}(10)(12) = 60$ |
+| **Same area, other base** | $\\frac{1}{2}(13)(h) = 60$ → $h = \\frac{120}{13} \\approx 9.2$ |
+
+### Worked Example 4: Split the Shape Into Right Triangles
+
+| Step | Work |
+|---|---|
+| **Problem** | In quadrilateral $ABCD$, angles $B$ and $D$ are right angles, $AB = 7$, $BC = 24$ and $CD = 15$. Find the area. |
+| **Draw diagonal $AC$** | It is the hypotenuse of BOTH right triangles: $AC = \\sqrt{49 + 576} = 25$ |
+| **Missing side** | $AD = \\sqrt{25^2 - 15^2} = 20$ |
+| **Area** | $\\frac{1}{2}(7)(24) + \\frac{1}{2}(15)(20) = 84 + 150 = 234$ |
+
+### Worked Example 5: A Polygon on the Coordinate Plane
+
+| Step | Work |
+|---|---|
+| **Problem** | Find the area of the quadrilateral with vertices $(0, 3)$, $(5, 0)$, $(9, 4)$ and $(3, 8)$. |
+| **Box it** | The rectangle from $x = 0$ to $9$ and $y = 0$ to $8$ has area $72$ |
+| **Cut off the four corner triangles** | $\\frac{1}{2}(5)(3) + \\frac{1}{2}(4)(4) + \\frac{1}{2}(6)(4) + \\frac{1}{2}(3)(5) = 7.5 + 8 + 12 + 7.5 = 35$ |
+| **Area** | $72 - 35 = 37$ |
+
+When two sides are vertical (or horizontal), the shape is a trapezoid: vertices $(0,0)$, $(8,0)$, $(8,5)$, $(0,9)$ give $\\frac{1}{2}(9 + 5)(8) = 56$. A line and the two axes enclose a right triangle whose legs are the two intercepts.`
+    },
+    {
+      id: 'geo3-quiz3',
+      type: 'multiple-choice' as const,
+      content: '**Polygons & Harder Areas** 🎯',
+      exercise: {
+        questions: [
+          {
+            question: 'What is the sum of the interior angles of a polygon with $7$ sides?',
+            options: ['$900°$', '$1260°$', '$720°$', '$630°$'],
+            correctAnswer: 0,
+            explanation: '$(7 - 2) \\times 180° = 900°$. Getting $1260°$ multiplies $7 \\times 180°$ without subtracting $2$.'
+          },
+          {
+            question: 'A triangle has sides $5$, $5$ and $6$. What is the length of the altitude drawn to one of the sides of length $5$?',
+            options: ['$4.8$', '$4$', '$6$', '$2.4$'],
+            correctAnswer: 0,
+            explanation: 'The altitude to the side of length $6$ is $\\sqrt{25 - 9} = 4$, so the area is $\\frac{1}{2}(6)(4) = 12$. Then $\\frac{1}{2}(5)(h) = 12$ gives $h = 4.8$. $4$ is the altitude to the OTHER side.'
+          },
+          {
+            question: 'In the $xy$-plane, what is the area of the quadrilateral with vertices $(0, 0)$, $(6, 0)$, $(6, 4)$ and $(0, 10)$?',
+            options: ['$42$', '$60$', '$84$', '$36$'],
+            correctAnswer: 0,
+            explanation: 'The two vertical sides are parallel, with lengths $10$ and $4$, and they are $6$ apart: $\\frac{1}{2}(10 + 4)(6) = 42$. $60$ is the full $6$ by $10$ rectangle.'
+          }
+        ]
+      }
+    },
+    {
       id: 'geo3-dropdown',
       type: 'dropdown-select' as const,
       content: '**Choose the Right Formula** — Select the correct area formula for each shape.',
@@ -154,7 +225,7 @@ In "shaded region" problems, make sure you subtract the RIGHT shape. Draw the ov
     {
       id: 'geo3-summary',
       type: 'text' as const,
-      content: `## Part 3 Summary: Area & Perimeter
+      content: `### Key Takeaways — Area & Perimeter
 
 | Shape | Area | Perimeter |
 |---|---|---|
@@ -164,12 +235,10 @@ In "shaded region" problems, make sure you subtract the RIGHT shape. Draw the ov
 | Parallelogram | $bh$ (NOT side  \\times  side) | $2a + 2b$ |
 | Trapezoid | $\\frac{1}{2}(b_1 + b_2)h$ | Sum of all sides |
 
-### Key Strategies
+**Key Strategies**
 - **Shaded regions:** Total area − unshaded area. Draw and label clearly.
 - **Coordinate plane:** Use horizontal/vertical sides as base when possible.
-- **Height trap:** Always use the PERPENDICULAR height, not the slant side.
-
-*Next: Circle geometry — arcs, sectors, and central angles →*`
+- **Height trap:** Always use the PERPENDICULAR height, not the slant side.`
     }
   ]
 };

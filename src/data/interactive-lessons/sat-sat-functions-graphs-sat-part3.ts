@@ -106,7 +106,32 @@ Apply transformations in this order:
 | Original point | $(3, 10)$ |
 | $f(x + 5)$: left 5 | $x$-coordinate: $3 - 5 = -2$ |
 | $- 2$: down 2 | $y$-coordinate: $10 - 2 = 8$ |
-| New point | $(-2, 8)$ |`
+| New point | $(-2, 8)$ |
+
+### Worked Example 4 — Follow a Point Through Several Transformations
+
+**The graph of $y = f(x)$ passes through $(5, 2)$. It is shifted $3$ units left and $4$ units up, and the result is reflected across the $x$-axis to give $y = g(x)$. Which point is on the graph of $g$?**
+
+| Step | Point |
+|------|-------|
+| Start | $(5, 2)$ |
+| Left $3$ | $(2, 2)$ |
+| Up $4$ | $(2, 6)$ |
+| Reflect across the $x$-axis | $(2, -6)$, so $g(2) = -6$ |
+
+> **SAT Tip:** Do the steps in the order given. Reflecting first and then moving up would give $(2, 2)$, which is planted. If you are given two points on $f$, move both and use the one whose new $x$-coordinate is the one asked about.
+
+### Worked Example 5 — A Transformation Described in Words
+
+**$h(t)$ is the height of a plant $t$ days after it was planted. A second plant is planted $4$ days later and is always $10$ percent shorter than the first was at the same age. Which expression gives the second plant's height $t$ days after the FIRST was planted?**
+
+| What the words say | What it does to $h$ |
+|--------------------|---------------------|
+| Planted $4$ days later | Its age is $t - 4$: replace $t$ with $t - 4$ (inside) |
+| $10$ percent shorter | Multiply by $0.9$ (outside) |
+| Result | $0.9\\,h(t - 4)$ |
+
+"Later" subtracts inside the function. A percent taller or shorter multiplies outside it. $0.9\\,h(t + 4)$ and $h(t - 4) - 0.1$ are the planted choices.`
     },
     {
       id: 'fn3-quiz2',

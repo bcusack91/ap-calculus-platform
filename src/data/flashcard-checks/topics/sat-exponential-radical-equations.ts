@@ -12,6 +12,12 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 1,
     explanation: "Since $8 = 2^{3}$ and $32 = 2^{5}$, the equation is $2^{3x} = 2^{5}$, so $3x = 5$ and $x = \\frac{5}{3}$. The value $\\frac{3}{5}$ divides the exponents the wrong way round, $4$ divides $32$ by $8$, and $2$ subtracts the exponents $5 - 3$.",
   },
+  ["When solving a radical equation, why must you check your solutions?"]: {
+    question: "Squaring both sides of $\\sqrt{5x + 6} = x$ gives $x^{2} - 5x - 6 = 0$. What is the sum of all values of $x$ that satisfy the original equation?",
+    options: ["$5$", "$-1$", "$6$", "$-5$"],
+    correctAnswer: 2,
+    explanation: "The squared equation factors as $(x - 6)(x + 1) = 0$, so the candidates are $6$ and $-1$. In the original, $x = 6$ gives $\\sqrt{36} = 6$, which is true, but $x = -1$ gives $\\sqrt{1} = -1$, which is false, so the only solution is $6$. The value $5$ adds both candidates without checking, $-1$ keeps the extraneous one, and $-5$ adds candidates with their signs flipped.",
+  },
   ["What is the difference between $(-3)^{2}$ and $-3^{2}$?"]: {
     question: "What is the value of $-5^{2} + (-2)^{3}$?",
     options: ["$-33$", "$17$", "$33$", "$-17$"],

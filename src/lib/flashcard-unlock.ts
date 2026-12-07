@@ -201,7 +201,7 @@ export async function maybeUnlockFlashcards(
   // mode when the student has it, plus an active class deck. Never a different
   // course's mode — that mixed SAT cards into the MCAT deck and vice versa.
   const [{ contexts, activeContext }, user] = await Promise.all([
-    resolveUnlockContexts(userId, courseSlug),
+    resolveUnlockContexts(userId, courseSlug, creditSlugs(topicSlug)),
     prisma.user.findUnique({
       where: { id: userId },
       select: { flashcardNewPerDay: true },

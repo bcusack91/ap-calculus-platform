@@ -112,7 +112,27 @@ When converting rates, both the numerator and denominator units may change.
 
 The numerator and denominator conversions partially cancel — a common SAT shortcut.
 
-### Conversion Chain Template
+### Worked Example 5 — A Dose by Weight, Split Into Equal Doses
+
+**A medicine is prescribed at $10$ milligrams per kilogram of body weight per day, in $4$ equal doses. A patient weighs $132$ pounds, and $1$ kilogram $= 2.2$ pounds. How many milligrams are in each dose?**
+
+| Step | Work |
+|------|------|
+| Convert the weight | $132 \\div 2.2 = 60$ kg |
+| Daily amount | $60 \\times 10 = 600$ mg |
+| Each dose | $600 \\div 4 = 150$ mg |
+
+### Worked Example 6 — A Rate, a Time and a Price
+
+**A machine uses $15$ grams of wire per hour and runs $60$ hours. Wire is sold only in full $500$-gram spools at $18$ dollars each. What does the wire for the job cost?**
+
+| Step | Work |
+|------|------|
+| Wire needed | $15 \\times 60 = 900$ g |
+| Spools | $900 \\div 500 = 1.8$, so $2$ full spools |
+| Cost | $2 \\times 18 = 36$ dollars |
+
+> **SAT Tip:** When something is sold only in whole units, round UP the number of units before pricing. The answer for $1.8$ spools is planted.### Conversion Chain Template
 
 $$\\text{Start}  \\times  \\frac{\\text{new unit}}{\\text{old unit}}  \\times  \\frac{\\text{new unit}}{\\text{old unit}} = \\text{Result}$$
 

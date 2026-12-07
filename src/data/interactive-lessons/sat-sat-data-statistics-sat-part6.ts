@@ -149,6 +149,142 @@ When the SAT says "95% confidence interval is $52\\% \\pm 3\\%$":
       }
     },
     {
+      id: 'ds6-text3',
+      type: 'text' as const,
+      content: `### Experiments: Treatment and Control
+
+In an experiment the researcher GIVES a treatment. To show that the treatment causes a result:
+
+- there is a **control group** that does not get the treatment (or gets a placebo),
+- people are put into the groups **at random**, so the groups are alike in every other way,
+- the two groups are compared at the end.
+
+### Worked Example 3b — Does the Conclusion Follow?
+
+**$80$ volunteers with headaches are randomly assigned to a new medicine or a placebo. The medicine group reports faster relief. Which conclusion is supported?**
+
+The medicine caused faster relief FOR PEOPLE LIKE THESE VOLUNTEERS. Random assignment supports cause. Volunteers are not a random sample, so the result cannot be generalized to all people with headaches.
+
+### Random Sampling vs. Random Assignment
+
+| | What is random | What it lets you say |
+|---|---|---|
+| **Random sampling** | WHO is in the study | The result applies to the population the sample was drawn from |
+| **Random assignment** | Which GROUP each person is put in | The treatment CAUSED the difference |
+| Both | Both | Cause, for the whole population |
+| Neither | Nothing | Only that an association was seen in this group |
+
+### Parameter vs. Statistic
+
+A **parameter** describes the whole population (the true percent of all voters). A **statistic** describes the sample (the percent of the $500$ voters polled). A statistic is used to ESTIMATE a parameter.
+
+### Worked Example 4 — Who Does the Result Apply To?
+
+**A researcher randomly selects $150$ juniors at one high school and finds that $62\\%$ sleep less than $7$ hours. To which group can this result be generalized?**
+
+Only to the juniors at that school: that is the population the random sample came from. Not to all students at the school, and not to juniors everywhere.
+
+### Three Ways a Survey Goes Wrong
+
+| Problem | Example | Fix |
+|---------|---------|-----|
+| Convenience sample | Asking people leaving a gym about exercise | Select at random from the whole population |
+| Voluntary response | An online poll anyone can answer | Choose who is asked; do not let people choose themselves |
+| Leading wording | "Don't you agree that..." | Ask a neutral question |
+
+A larger sample does NOT fix a biased method. It only gives a more precise wrong answer.`
+    },
+    {
+      id: 'ds6-quiz3',
+      type: 'multiple-choice' as const,
+      content: '**Sampling and Conclusions** 🎯',
+      exercise: {
+        questions: [
+          {
+            question: 'A company randomly selects 200 of its 3,000 employees and asks about remote work. To which group can the results be generalized?',
+            options: ['All 3,000 employees of the company', 'Only the 200 employees surveyed', 'All employees in the industry', 'All adults who work remotely'],
+            correctAnswer: 0,
+            explanation: 'A random sample lets you generalize to the population it was drawn from: the company\'s 3,000 employees. It says nothing about other companies.'
+          },
+          {
+            question: 'A study finds that students who eat breakfast have higher grades. Students chose for themselves whether to eat breakfast. What can be concluded?',
+            options: ['There is an association between breakfast and grades, but not that breakfast causes higher grades', 'Eating breakfast causes higher grades', 'Higher grades cause students to eat breakfast', 'There is no relationship between breakfast and grades'],
+            correctAnswer: 0,
+            explanation: 'With no random assignment, other factors may explain the difference, so only an association can be claimed.'
+          },
+          {
+            question: 'A news site posts a poll that any visitor may answer, and 12,000 people respond. Why might the result not represent all adults?',
+            options: ['The people who responded chose themselves, so they may differ from adults in general', 'The sample is too small to represent all adults', 'The poll was conducted online instead of on paper', 'Polls can never estimate what a population thinks'],
+            correctAnswer: 0,
+            explanation: 'A voluntary-response sample is biased no matter how large it is: people with strong opinions are more likely to answer.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'ds6-text4',
+      type: 'text' as const,
+      content: `### Reading a Margin of Error
+
+An estimate of $46\\%$ with a margin of error of $4$ percentage points means the true population percent is plausibly anywhere from $42\\%$ to $50\\%$.
+
+| Claim | Supported? |
+|-------|-----------|
+| "Between $42\\%$ and $50\\%$ of the population agree" | Yes: it is the plausible range |
+| "Exactly $46\\%$ of the population agree" | No: $46\\%$ is an estimate |
+| "A majority of the population agree" | No: the range includes values below $50\\%$ |
+| "$4\\%$ of the people surveyed answered incorrectly" | No: the margin is about sampling, not mistakes |
+
+### Worked Example 5 — From a Percent to a Count
+
+**In a random sample of employees at a company with $1{,}000$ employees, $60\\%$ favor a new schedule, with a margin of error of $5$ percentage points. What is a plausible number of all employees who favor it?**
+
+The plausible percent runs from $55\\%$ to $65\\%$, so the count runs from $550$ to $650$. Any value in that range is plausible; $700$ is not.
+
+### What Changes the Margin of Error
+
+| Change | Margin of error |
+|--------|-----------------|
+| Larger random sample | Smaller |
+| Smaller random sample | Larger |
+| More variable population | Larger |
+
+Two polls of the same population, one of $100$ people and one of $1{,}600$: the larger poll has the smaller margin of error, so its estimate is more precise.
+
+### Worked Example 6 — Do Two Estimates Really Differ?
+
+**Poll A estimates $48\\% \\pm 3\\%$ and Poll B estimates $52\\% \\pm 3\\%$ for the same question. Can you conclude that support is higher in B's population?**
+
+Poll A's range is $45\\%$ to $51\\%$ and Poll B's is $49\\%$ to $55\\%$. The ranges overlap, so the data do not show a real difference.`
+    },
+    {
+      id: 'ds6-quiz4',
+      type: 'multiple-choice' as const,
+      content: '**Margin of Error** 🎯',
+      exercise: {
+        questions: [
+          {
+            question: 'A random-sample poll estimates that 37% of voters support a measure, with a margin of error of 4 percentage points. Which is a plausible value for the percent of all voters who support it?',
+            options: ['$40\\%$', '$32\\%$', '$42\\%$', '$50\\%$'],
+            correctAnswer: 0,
+            explanation: 'The plausible range is $33\\%$ to $41\\%$. Only $40\\%$ falls inside it.'
+          },
+          {
+            question: 'A polling firm wants a smaller margin of error for its estimate. Which change would do that?',
+            options: ['Survey a larger random sample', 'Survey a smaller random sample', 'Ask the question in a more persuasive way', 'Survey only people who are interested in the topic'],
+            correctAnswer: 0,
+            explanation: 'A larger random sample gives a more precise estimate. Changing the wording or choosing interested people adds bias; it does not reduce the margin.'
+          },
+          {
+            question: 'In a random sample from a town of 20,000 residents, 30% recycle, with a margin of error of 2 percentage points. Which is a plausible number of residents who recycle?',
+            options: ['$6{,}200$', '$5{,}200$', '$6{,}800$', '$600$'],
+            correctAnswer: 0,
+            explanation: 'The plausible range is $28\\%$ to $32\\%$ of $20{,}000$, which is $5{,}600$ to $6{,}400$. Only $6{,}200$ is inside it.'
+          }
+        ]
+      }
+    },
+    {
       id: 'ds6-dropdown',
       type: 'dropdown-select' as const,
       content: '**Identify the Study Type** 🔍\n\nClassify each scenario.',

@@ -171,6 +171,19 @@ export const LEGACY_TOPIC_REDIRECTS: Record<string, string> = {
       'sat-exponents-radicals': 'sat-exponent-rules-scientific-notation',
       'sat-exponential-functions': 'sat-exponential-growth-decay',
       'sat-nonlinear-equations-functions': 'sat-functions-notation-composition',
+      // Algebra, Data Analysis and Geometry, the same day.
+      'sat-linear-equations-inequalities': 'sat-linear-equations-solving',
+      'sat-systems-linear-equations': 'sat-systems-of-equations',
+      'sat-linear-inequalities-graphs': 'sat-linear-inequalities',
+      'sat-functions': 'sat-functions-notation-composition',
+      'sat-ratios-proportions-percents': 'sat-ratios-rates-conversions',
+      'sat-statistics-data-interpretation': 'sat-center-spread',
+      'sat-data-statistics': 'sat-center-spread',
+      'sat-probability-two-way-tables': 'sat-tables-probability',
+      'sat-scatterplots-line-fit': 'sat-scatterplots-best-fit',
+      'sat-geometry-basics': 'sat-angles-triangles',
+      'sat-geometry-trigonometry': 'sat-circles-coordinate-geometry',
+      'sat-circles': 'sat-circles-coordinate-geometry',
 }
 
 export function isLegacyTopicSlug(slug: string): boolean {

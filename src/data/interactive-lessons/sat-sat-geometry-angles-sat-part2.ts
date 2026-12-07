@@ -2,13 +2,86 @@ export const satGeometryPart2Data = {
   topicSlug: 'sat-geometry-angles-sat',
   sections: [
     {
-      id: 'geo2-intro',
+      id: 'geo2-pythag',
       type: 'text' as const,
       content: `# Triangle Properties & Theorems
 
 **Part 2 of 7 — Special Triangles, Similarity, Congruence**
 
-### Special Right Triangles
+### The Pythagorean Theorem
+
+In a right triangle with legs $a$ and $b$ and hypotenuse $c$:
+
+$$a^2 + b^2 = c^2$$
+
+The hypotenuse is the side across from the right angle, and it is always the longest side. Name it first: in triangle $PQR$ with the right angle at $R$, the hypotenuse is $PQ$, so $PR^2 + QR^2 = PQ^2$.
+
+### Worked Example 1 — Find the Hypotenuse
+
+| Step | Work |
+|---|---|
+| **Problem** | A right triangle has legs $7$ and $9$. Find the hypotenuse. |
+| **Set up** | $c^2 = 7^2 + 9^2 = 49 + 81 = 130$ |
+| **Answer** | $c = \\sqrt{130} \\approx 11.4$ |
+
+### Worked Example 2 — Find a Leg
+
+| Step | Work |
+|---|---|
+| **Problem** | A right triangle has hypotenuse $26$ and one leg $10$. Find the other leg. |
+| **Set up** | $b^2 = 26^2 - 10^2 = 676 - 100 = 576$ |
+| **Answer** | $b = 24$ |
+
+> **SAT Trap:** To find a LEG you subtract. Adding gives $\\sqrt{776} \\approx 27.9$, which is longer than the hypotenuse and is always one of the choices.
+
+### Worked Example 3 — Is It a Right Triangle?
+
+Square the two shorter sides and add. The triangle is a right triangle only if the total equals the square of the longest side.
+
+| Sides | Check | Right triangle? |
+|---|---|---|
+| $20, 21, 29$ | $400 + 441 = 841 = 29^2$ | Yes |
+| $9, 12, 16$ | $81 + 144 = 225 \\neq 256$ | No |
+
+### Worked Example 4 — Hidden Right Triangles
+
+| Situation | Right triangle | Answer |
+|---|---|---|
+| A $13$-foot ladder with its base $5$ feet from a wall | Legs $5$ and height, hypotenuse $13$ | Reaches $12$ feet |
+| Diagonal of a $9$ by $40$ rectangle | Legs $9$ and $40$ | $41$ |
+| Diagonal of a square with side $5$ | Legs $5$ and $5$ | $5\\sqrt{2} \\approx 7.1$ |`
+    },
+    {
+      id: 'geo2-quiz0',
+      type: 'multiple-choice' as const,
+      content: '**Pythagorean Theorem** 🎯',
+      exercise: {
+        questions: [
+          {
+            question: 'A right triangle has legs of length $10$ and $24$. What is the length of the hypotenuse?',
+            options: ['$26$', '$34$', '$14$', '$28$'],
+            correctAnswer: 0,
+            explanation: '$c^2 = 10^2 + 24^2 = 100 + 576 = 676$, so $c = 26$. Getting $34$ adds the legs; $14$ subtracts them.'
+          },
+          {
+            question: 'A $25$-foot ladder leans against a wall with its base $7$ feet from the wall. How many feet up the wall does the ladder reach?',
+            options: ['$24$', '$18$', '$26$', '$32$'],
+            correctAnswer: 0,
+            explanation: 'The ladder is the hypotenuse: $h^2 = 25^2 - 7^2 = 625 - 49 = 576$, so $h = 24$. Adding instead of subtracting gives about $26$.'
+          },
+          {
+            question: 'Which of the following could be the side lengths of a right triangle?',
+            options: ['$12, 35, 37$', '$10, 20, 30$', '$6, 7, 8$', '$9, 15, 17$'],
+            correctAnswer: 0,
+            explanation: '$12^2 + 35^2 = 144 + 1225 = 1369 = 37^2$. The others fail: $81 + 225 = 306 \\neq 289$, $36 + 49 = 85 \\neq 64$, and $10, 20, 30$ is not even a triangle.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'geo2-intro',
+      type: 'text' as const,
+      content: `### Special Right Triangles
 
 The SAT provides these in the reference sheet, but memorizing them saves time:
 
@@ -145,6 +218,68 @@ $$6 < x < 16$$`
       }
     },
     {
+      id: 'geo2-text3',
+      type: 'text' as const,
+      content: `## Similar Triangles and Right Triangles in Context
+
+### The Acute Angles of a Right Triangle
+
+One angle is $90°$, so the other two add to $90°$.
+
+**Example:** The acute angles of a right triangle measure $(3x + 5)°$ and $(2x + 10)°$. Then $5x + 15 = 90$, so $x = 15$ and the angles are $50°$ and $40°$.
+
+### Worked Example 3: Shadows
+
+Sunlight (or a lamp) makes similar triangles: height over shadow is the same ratio for every object.
+
+| Step | Work |
+|---|---|
+| **Problem** | A person $5$ feet tall stands $12$ feet from the base of a streetlight and casts a $4$-foot shadow. How tall is the streetlight? |
+| **Small triangle** | Height $5$, base $4$ (the shadow) |
+| **Large triangle** | Height $h$, base $12 + 4 = 16$ (light to the tip of the shadow) |
+| **Proportion** | $\\frac{h}{16} = \\frac{5}{4}$ → $h = 20$ feet |
+
+> **SAT Trap:** The large triangle's base runs to the TIP of the shadow. Using $12$ instead of $16$ gives $15$.
+
+### Worked Example 4: The Altitude to the Hypotenuse
+
+| Step | Work |
+|---|---|
+| **Problem** | A right triangle has legs $15$ and $20$. The altitude to the hypotenuse cuts it into two segments. Find the altitude and the two segments. |
+| **Hypotenuse** | $\\sqrt{225 + 400} = 25$ |
+| **Altitude (area two ways)** | $\\frac{1}{2}(15)(20) = \\frac{1}{2}(25)h$ → $h = 12$ |
+| **Segments (similar triangles)** | $\\frac{15^2}{25} = 9$ and $\\frac{20^2}{25} = 16$ |
+
+The altitude makes two smaller triangles similar to the original, so each leg squared equals the hypotenuse times the segment next to that leg.`
+    },
+    {
+      id: 'geo2-quiz3',
+      type: 'multiple-choice' as const,
+      content: '**Triangles in Context** 🎯',
+      exercise: {
+        questions: [
+          {
+            question: 'A $4$-foot stick casts a $6$-foot shadow at the same time a flagpole casts a $30$-foot shadow. How tall is the flagpole, in feet?',
+            options: ['$20$', '$45$', '$28$', '$24$'],
+            correctAnswer: 0,
+            explanation: 'Height over shadow is the same: $\\frac{h}{30} = \\frac{4}{6}$, so $h = 20$. Getting $45$ flips the ratio.'
+          },
+          {
+            question: 'The acute angles of a right triangle measure $(x + 20)°$ and $(3x - 10)°$. What is the measure of the smaller acute angle?',
+            options: ['$40°$', '$50°$', '$20°$', '$45°$'],
+            correctAnswer: 0,
+            explanation: 'The acute angles add to $90°$: $4x + 10 = 90$, so $x = 20$. The angles are $40°$ and $50°$; the smaller is $40°$. $20$ is $x$, not an angle.'
+          },
+          {
+            question: 'A right triangle has legs $6$ and $8$. What is the length of the altitude drawn to the hypotenuse?',
+            options: ['$4.8$', '$5$', '$7$', '$2.4$'],
+            correctAnswer: 0,
+            explanation: 'The hypotenuse is $10$. Area two ways: $\\frac{1}{2}(6)(8) = \\frac{1}{2}(10)h$, so $h = 4.8$. $5$ is half the hypotenuse, the median, not the altitude.'
+          }
+        ]
+      }
+    },
+    {
       id: 'geo2-dropdown',
       type: 'dropdown-select' as const,
       content: '**Match the Triangle Property** — Select the correct value for each scenario.',
@@ -165,7 +300,7 @@ $$6 < x < 16$$`
     {
       id: 'geo2-summary',
       type: 'text' as const,
-      content: `## Part 2 Summary: Triangle Properties
+      content: `### Key Takeaways — Triangle Properties
 
 | Property | Key Facts |
 |---|---|
@@ -176,12 +311,10 @@ $$6 < x < 16$$`
 | Similar triangles | Equal angles → proportional sides |
 | Area ratio (similar) | $= $ (side ratio)$^2$ |
 
-### SAT Strategy
+**SAT Strategy**
 - **Spot Pythagorean triples** (3-4-5, 5-12-13) before computing.
 - For special right triangles, identify which angle or side you're given first, then find $x$.
-- In similar triangle problems, **match corresponding sides** carefully — order matters.
-
-*Next: Area, perimeter, and quadrilateral properties →*`
+- In similar triangle problems, **match corresponding sides** carefully — order matters.`
     }
   ]
 };

@@ -1,0 +1,277 @@
+[
+ {
+  "topicSlug": "sat-angles-triangles",
+  "front": "Vertical, supplementary and complementary angles: what does each pair add to or equal?",
+  "back": "Vertical angles (across an X) are EQUAL. Supplementary angles add to $180^{\\circ}$ (a straight line). Complementary angles add to $90^{\\circ}$ (a right angle). Angles all the way around a point add to $360^{\\circ}$."
+ },
+ {
+  "topicSlug": "sat-angles-triangles",
+  "front": "Parallel lines are cut by a transversal. Which angles are equal?",
+  "back": "Corresponding angles and alternate interior angles are equal. Same-side interior angles are supplementary: they add to $180^{\\circ}$. Every angle in the figure is either equal to a given angle or $180^{\\circ}$ minus it."
+ },
+ {
+  "topicSlug": "sat-angles-triangles",
+  "front": "What do the three angles of a triangle add to, and what do the two acute angles of a right triangle add to?",
+  "back": "The three angles add to $180^{\\circ}$. In a right triangle one angle is $90^{\\circ}$, so the two acute angles add to $90^{\\circ}$. With acute angles $(3x + 5)^{\\circ}$ and $(2x + 10)^{\\circ}$: $5x + 15 = 90$, so $x = 15$."
+ },
+ {
+  "topicSlug": "sat-angles-triangles",
+  "front": "What does the exterior angle theorem say?",
+  "back": "An exterior angle of a triangle equals the sum of the two interior angles that are NOT next to it. It also makes a straight line with the interior angle beside it, so those two add to $180^{\\circ}$."
+ },
+ {
+  "topicSlug": "sat-angles-triangles",
+  "front": "Pythagorean theorem?",
+  "back": "$a^2 + b^2 = c^2$\n\nwhere $c$ is the hypotenuse (longest side)."
+ },
+ {
+  "topicSlug": "sat-angles-triangles",
+  "front": "How do you test whether three side lengths make a right triangle?",
+  "back": "Square the two shorter sides and add. It is a right triangle only if the total equals the square of the longest side. $20, 21, 29$: $400 + 441 = 841 = 29^{2}$, yes. $9, 12, 16$: $225 \\neq 256$, no."
+ },
+ {
+  "topicSlug": "sat-angles-triangles",
+  "front": "What are the most common Pythagorean triples?",
+  "back": "3-4-5, 5-12-13, 8-15-17, 7-24-25. Also their multiples: 6-8-10, 9-12-15, 10-24-26, etc. Recognizing these saves time on the SAT!"
+ },
+ {
+  "topicSlug": "sat-angles-triangles",
+  "front": "Special right triangles?",
+  "back": "**30-60-90**: sides are $x$, $x\\sqrt{3}$, $2x$\n**45-45-90**: sides are $x$, $x$, $x\\sqrt{2}$"
+ },
+ {
+  "topicSlug": "sat-angles-triangles",
+  "front": "What are the side ratios in a 30-60-90 triangle?",
+  "back": "$1 : \\sqrt{3} : 2$. Short leg (opposite 30°) : Long leg (opposite 60°) : Hypotenuse. If the short leg is $a$, the long leg is $a\\sqrt{3}$ and the hypotenuse is $2a$."
+ },
+ {
+  "topicSlug": "sat-angles-triangles",
+  "front": "What are the side ratios in a 45-45-90 triangle?",
+  "back": "$1 : 1 : \\sqrt{2}$. Both legs are equal, and the hypotenuse is $\\text{leg} \\times \\sqrt{2}$."
+ },
+ {
+  "topicSlug": "sat-angles-triangles",
+  "front": "What is the Triangle Inequality Theorem?",
+  "back": "The sum of any two sides of a triangle must be GREATER than the third side. For sides $a$, $b$, $c$: $a + b > c$, $a + c > b$, and $b + c > a$."
+ },
+ {
+  "topicSlug": "sat-angles-triangles",
+  "front": "Similar triangles: what is true about their angles and sides?",
+  "back": "Corresponding angles are equal and corresponding sides are proportional: if one side is 3 times its partner, every side is. Match sides by their position relative to the equal angles, not by which looks longest. A line parallel to one side of a triangle cuts off a smaller similar triangle."
+ },
+ {
+  "topicSlug": "sat-angles-triangles",
+  "front": "A person's shadow and a lamp post: which two triangles are similar, and what is the trap?",
+  "back": "The small triangle is the person and the shadow. The large triangle is the lamp post and the ground from its base to the TIP of the shadow (distance to the person plus the shadow). Height over base is equal in both. Using only the distance to the person is the planted mistake."
+ },
+ {
+  "topicSlug": "sat-angles-triangles",
+  "front": "In a right triangle, how do you find the altitude drawn to the hypotenuse?",
+  "back": "Use the area two ways: $\\frac{1}{2}(\\text{leg})(\\text{leg}) = \\frac{1}{2}(\\text{hypotenuse})(h)$. Legs $15$ and $20$ give hypotenuse $25$ and $h = \\frac{300}{25} = 12$. The altitude splits the hypotenuse into $\\frac{15^{2}}{25} = 9$ and $\\frac{20^{2}}{25} = 16$."
+ },
+ {
+  "topicSlug": "sat-area-volume",
+  "front": "Area of a triangle?",
+  "back": "$A = \\frac{1}{2}bh$\n\nb = base, h = height (perpendicular to base)"
+ },
+ {
+  "topicSlug": "sat-area-volume",
+  "front": "Area formulas: rectangle, parallelogram and trapezoid?",
+  "back": "Rectangle: $A = lw$. Parallelogram: $A = bh$. Trapezoid: $A = \\frac{1}{2}(b_1 + b_2)h$. In each, $h$ is the PERPENDICULAR height, never a slanted side."
+ },
+ {
+  "topicSlug": "sat-area-volume",
+  "front": "What is the sum of the interior angles of a polygon with $n$ sides?",
+  "back": "$(n - 2) \\times 180^{\\circ}$. A hexagon: $4 \\times 180^{\\circ} = 720^{\\circ}$. In a regular polygon every angle is that total divided by $n$: a regular octagon has angles of $\\frac{1080^{\\circ}}{8} = 135^{\\circ}$."
+ },
+ {
+  "topicSlug": "sat-area-volume",
+  "front": "How do you find the area of a shaded region?",
+  "back": "Subtract: area of the whole shape minus the area of the part that is not shaded. A circle of radius $5$ inside a square of side $10$ leaves $100 - 25\\pi$ shaded in the corners. A ring is $\\pi R^{2} - \\pi r^{2}$."
+ },
+ {
+  "topicSlug": "sat-area-volume",
+  "front": "How do you find the area of a slanted polygon on the coordinate plane?",
+  "back": "Box it: draw the rectangle around it and subtract the right triangles in the corners. If two of its sides are vertical or horizontal, it is a trapezoid (or a triangle with an easy base): use that side as the base and count the perpendicular distance."
+ },
+ {
+  "topicSlug": "sat-area-volume",
+  "front": "How do you find an altitude of a triangle when you know a different base and height?",
+  "back": "Use the area twice. Sides $13, 13, 10$: the altitude to the side $10$ is $12$, so the area is $60$. Then $\\frac{1}{2}(13)(h) = 60$ gives the altitude to a side of $13$: $h = \\frac{120}{13}$."
+ },
+ {
+  "topicSlug": "sat-area-volume",
+  "front": "Volume of a cylinder?",
+  "back": "$V = \\pi r^2 h$"
+ },
+ {
+  "topicSlug": "sat-area-volume",
+  "front": "Volume of a cone, a pyramid and a sphere?",
+  "back": "Cone: $V = \\frac{1}{3}\\pi r^{2}h$. Pyramid: $V = \\frac{1}{3}Bh$, with $B$ the base area. Sphere: $V = \\frac{4}{3}\\pi r^{3}$. A cone is one third of the cylinder with the same radius and height."
+ },
+ {
+  "topicSlug": "sat-area-volume",
+  "front": "Surface area of a rectangular box, a cylinder and a sphere?",
+  "back": "Box: $2(lw + lh + wh)$. Closed cylinder: $2\\pi r^{2} + 2\\pi rh$ (two circles plus the side). Sphere: $4\\pi r^{2}$. A cube with edge $s$: $6s^{2}$."
+ },
+ {
+  "topicSlug": "sat-area-volume",
+  "front": "What is the volume of any prism, whatever the shape of its end?",
+  "back": "Area of the cross-section times the length. A trough $12$ ft long with a triangular end $4$ ft wide and $3$ ft deep: $\\frac{1}{2}(4)(3) \\times 12 = 72$ cubic feet."
+ },
+ {
+  "topicSlug": "sat-area-volume",
+  "front": "All lengths of a figure are multiplied by $k$. What happens to its area and its volume?",
+  "back": "Areas (and surface areas) are multiplied by $k^{2}$, volumes by $k^{3}$. Double every length: area $\\times 4$, volume $\\times 8$. Going backward: areas in ratio $4 : 9$ mean lengths in ratio $2 : 3$ and volumes in ratio $8 : 27$."
+ },
+ {
+  "topicSlug": "sat-area-volume",
+  "front": "A cylinder's radius and height change by different percents. How do you get the percent change in volume?",
+  "back": "Multiply the factors, with the radius factor SQUARED. Radius up $20\\%$ and height down $25\\%$: $(1.2)^{2}(0.75) = 1.08$, so the volume rises $8\\%$. Adding the percents is the planted mistake."
+ },
+ {
+  "topicSlug": "sat-area-volume",
+  "front": "How long is the longest rod that fits in a box, and how do you get a cone's height from its slant height?",
+  "back": "Box (space diagonal): $d = \\sqrt{l^{2} + w^{2} + h^{2}}$; a $2 \\times 3 \\times 6$ box holds a rod of $7$. Cone: radius, height and slant height form a right triangle, so $h = \\sqrt{\\text{slant}^{2} - r^{2}}$."
+ },
+ {
+  "topicSlug": "sat-area-volume",
+  "front": "Mass from density, time to fill a tank, pouring from one solid into another: what is the extra step?",
+  "back": "Do the geometry first to get a volume. Then mass $=$ density $\\times$ volume, time $=$ volume $\\div$ rate, and for pouring or recasting set the two volumes equal. Things sold in whole units (cans, bags) round UP."
+ },
+ {
+  "topicSlug": "sat-circles-coordinate-geometry",
+  "front": "What are the formulas for circumference and area of a circle?",
+  "back": "Circumference: $C = 2\\pi r = \\pi d$. Area: $A = \\pi r^{2}$. Both use the radius, so halve a given diameter first."
+ },
+ {
+  "topicSlug": "sat-circles-coordinate-geometry",
+  "front": "If a circle has area $36\\pi$, what is its circumference?",
+  "back": "$A = \\pi r^2 = 36\\pi \\implies r = 6$. Then $C = 2\\pi r = 12\\pi$."
+ },
+ {
+  "topicSlug": "sat-circles-coordinate-geometry",
+  "front": "How do you find the arc length?",
+  "back": "$L = \\frac{\\theta}{360} \\times 2\\pi r$ (degrees) or $L = r\\theta$ (radians). The arc length is a fraction of the total circumference."
+ },
+ {
+  "topicSlug": "sat-circles-coordinate-geometry",
+  "front": "How do you find the area of a sector with central angle $\\theta$?",
+  "back": "$A = \\frac{\\theta}{360} \\times \\pi r^2$ in degrees, or $A = \\frac{1}{2}r^2\\theta$ in radians — the sector is that fraction of the whole circle's area."
+ },
+ {
+  "topicSlug": "sat-circles-coordinate-geometry",
+  "front": "What is the relationship between an inscribed angle and a central angle?",
+  "back": "An inscribed angle is HALF the central angle that subtends the same arc. If the central angle is 80°, the inscribed angle on the same arc is 40°."
+ },
+ {
+  "topicSlug": "sat-circles-coordinate-geometry",
+  "front": "An inscribed angle subtends a semicircle (diameter). What is the angle?",
+  "back": "Always 90°. This is Thales' theorem: any angle inscribed in a semicircle is a right angle."
+ },
+ {
+  "topicSlug": "sat-circles-coordinate-geometry",
+  "front": "A chord of a circle: how are the radius, the chord and its distance from the center related?",
+  "back": "A radius perpendicular to a chord cuts it in half, making a right triangle: $r^{2} = d^{2} + \\left(\\frac{\\text{chord}}{2}\\right)^{2}$. Radius $13$, chord $24$: $d = \\sqrt{169 - 144} = 5$. Do not forget to halve (or double) the chord."
+ },
+ {
+  "topicSlug": "sat-circles-coordinate-geometry",
+  "front": "Distance formula?",
+  "back": "$d = \\sqrt{(x_2-x_1)^2 + (y_2-y_1)^2}$"
+ },
+ {
+  "topicSlug": "sat-circles-coordinate-geometry",
+  "front": "Midpoint formula, and how do you find an endpoint from the midpoint?",
+  "back": "$M = \\left(\\frac{x_1 + x_2}{2}, \\frac{y_1 + y_2}{2}\\right)$: average the coordinates. Working backward, $B = 2M - A$: with $M = (4, 1)$ and $A = (1, 5)$, $B = (7, -3)$."
+ },
+ {
+  "topicSlug": "sat-circles-coordinate-geometry",
+  "front": "What is the standard form of a circle's equation?",
+  "back": "$(x - h)^2 + (y - k)^2 = r^2$ where $(h, k)$ is the center and $r$ is the radius. Remember: $r^2$, not $r$!"
+ },
+ {
+  "topicSlug": "sat-circles-coordinate-geometry",
+  "front": "How do you complete the square to find a circle's center and radius?",
+  "back": "Group x and y terms. For each: take half the linear coefficient, square it, add to both sides. Example: $x^2 + 6x$ → half of 6 = 3, $3^2 = 9$ → $(x+3)^2$."
+ },
+ {
+  "topicSlug": "sat-circles-coordinate-geometry",
+  "front": "What is special about a tangent line to a circle?",
+  "back": "A tangent line touches the circle at exactly ONE point and is PERPENDICULAR to the radius at the point of tangency (forms a 90° angle)."
+ },
+ {
+  "topicSlug": "sat-circles-coordinate-geometry",
+  "front": "How do you find the slope of the line tangent to a circle at a given point?",
+  "back": "Find the slope of the radius from the center to that point, then take the negative reciprocal. Center $(1, 1)$, point $(4, 5)$: the radius has slope $\\frac{4}{3}$, so the tangent has slope $-\\frac{3}{4}$."
+ },
+ {
+  "topicSlug": "sat-circles-coordinate-geometry",
+  "front": "What is the distance from a point $(x_0, y_0)$ to the line $Ax + By + C = 0$?",
+  "back": "$\\frac{|Ax_0 + By_0 + C|}{\\sqrt{A^{2} + B^{2}}}$. From $(5, 6)$ to $3x + 4y - 12 = 0$: $\\frac{27}{5} = 5.4$. It is the length of an altitude, the shortest distance to a road, and it equals the radius when the line is tangent to a circle."
+ },
+ {
+  "topicSlug": "sat-circles-coordinate-geometry",
+  "front": "Is a point inside, on or outside a circle, and how far is it from the circle?",
+  "back": "Compare its distance $d$ from the center with the radius $r$: inside if $d < r$, on if $d = r$, outside if $d > r$. The shortest distance from the point to the circle is $|d - r|$."
+ },
+ {
+  "topicSlug": "sat-trigonometry",
+  "front": "What is a radian, and how many radians are in a full circle?",
+  "back": "An angle of $1$ radian cuts off an arc as long as the radius, so $\\theta = \\frac{\\text{arc}}{\\text{radius}}$. A full circle is $2\\pi$ radians, a half circle is $\\pi$, and $1$ radian is about $57^{\\circ}$."
+ },
+ {
+  "topicSlug": "sat-trigonometry",
+  "front": "How do you convert degrees to radians?",
+  "back": "Multiply by $\\frac{\\pi}{180}$. For example: $90° \\times \\frac{\\pi}{180} = \\frac{\\pi}{2}$ radians. To go from radians to degrees, multiply by $\\frac{180}{\\pi}$."
+ },
+ {
+  "topicSlug": "sat-trigonometry",
+  "front": "What is SOH CAH TOA?",
+  "back": "**S**in = **O**pposite / **H**ypotenuse, **C**os = **A**djacent / **H**ypotenuse, **T**an = **O**pposite / **A**djacent. These are the three basic trig ratios for right triangles."
+ },
+ {
+  "topicSlug": "sat-trigonometry",
+  "front": "Sine, cosine and tangent of $30^{\\circ}$, $45^{\\circ}$ and $60^{\\circ}$?",
+  "back": "$30^{\\circ}$: $\\sin = \\frac{1}{2}$, $\\cos = \\frac{\\sqrt{3}}{2}$, $\\tan = \\frac{1}{\\sqrt{3}}$. $45^{\\circ}$: $\\sin = \\cos = \\frac{\\sqrt{2}}{2}$, $\\tan = 1$. $60^{\\circ}$: $\\sin = \\frac{\\sqrt{3}}{2}$, $\\cos = \\frac{1}{2}$, $\\tan = \\sqrt{3}$."
+ },
+ {
+  "topicSlug": "sat-trigonometry",
+  "front": "A question gives one trig ratio and one side of a right triangle. How do you find the other sides?",
+  "back": "The ratio gives the shape: write the sides as multiples of $k$, then use the known side to find $k$. $\\tan A = \\frac{5}{12}$ with hypotenuse $39$: sides $5k$, $12k$, $13k$, so $k = 3$ and the sides are $15$, $36$, $39$."
+ },
+ {
+  "topicSlug": "sat-trigonometry",
+  "front": "Angle of elevation and angle of depression: what are they measured from?",
+  "back": "Both are measured from the HORIZONTAL: elevation looks up, depression looks down. The angle of depression from a cliff top to a boat equals the angle of elevation from the boat to the cliff top. Height and ground distance go with tangent."
+ },
+ {
+  "topicSlug": "sat-trigonometry",
+  "front": "What are the coordinates of the point at angle $\\theta$ on the unit circle?",
+  "back": "$(\\cos\\theta, \\sin\\theta)$: cosine is the $x$-coordinate and sine is the $y$-coordinate. On a circle of radius $r$ the point is $(r\\cos\\theta, r\\sin\\theta)$."
+ },
+ {
+  "topicSlug": "sat-trigonometry",
+  "front": "Sine, cosine and tangent at $0^{\\circ}$, $90^{\\circ}$ and $180^{\\circ}$?",
+  "back": "$0^{\\circ}$: $\\sin = 0$, $\\cos = 1$, $\\tan = 0$. $90^{\\circ}$: $\\sin = 1$, $\\cos = 0$, $\\tan$ undefined. $180^{\\circ}$: $\\sin = 0$, $\\cos = -1$, $\\tan = 0$. Tangent is undefined wherever cosine is $0$."
+ },
+ {
+  "topicSlug": "sat-trigonometry",
+  "front": "How do you find sine or cosine of an angle past $90^{\\circ}$, such as $150^{\\circ}$?",
+  "back": "Use the reference angle (the acute angle to the $x$-axis) and the sign for the quadrant: sine is positive in Quadrants I and II, cosine in I and IV. $150^{\\circ}$ has reference angle $30^{\\circ}$ in Quadrant II: $\\sin 150^{\\circ} = \\frac{1}{2}$ and $\\cos 150^{\\circ} = -\\frac{\\sqrt{3}}{2}$."
+ },
+ {
+  "topicSlug": "sat-trigonometry",
+  "front": "What is the relationship between $\\sin(x)$ and $\\cos(90° - x)$?",
+  "back": "They are EQUAL: $\\sin(x) = \\cos(90° - x)$. This is the complementary angle relationship. For example, $\\sin(30°) = \\cos(60°) = \\frac{1}{2}$."
+ },
+ {
+  "topicSlug": "sat-trigonometry",
+  "front": "What is the Pythagorean identity, and how do you use it?",
+  "back": "$\\sin^{2}\\theta + \\cos^{2}\\theta = 1$ for every angle. If $\\sin^{2}\\theta = 0.36$ then $\\cos^{2}\\theta = 0.64$. If $\\cos\\theta = \\frac{3}{5}$ and $\\theta$ is acute, $\\sin\\theta = \\sqrt{1 - \\frac{9}{25}} = \\frac{4}{5}$."
+ },
+ {
+  "topicSlug": "sat-trigonometry",
+  "front": "How is tangent related to sine and cosine, and how are the ratios of the two acute angles of a right triangle related?",
+  "back": "$\\tan\\theta = \\frac{\\sin\\theta}{\\cos\\theta}$. For the acute angles $A$ and $B$ of a right triangle: $\\sin A = \\cos B$, $\\cos A = \\sin B$, and $\\tan B = \\frac{1}{\\tan A}$."
+ }
+]

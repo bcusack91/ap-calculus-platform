@@ -8,33 +8,44 @@ export const satProbSolvDataPart4Data = {
 
 **Part 4 of 7 — Mean, Median, Standard Deviation**
 
-### Measures of Center
-- **Mean** = sum of all values / count. Sensitive to outliers.
-- **Median** = middle value when sorted. Resistant to outliers.
+### Mean or Median? The Shape Decides
 
-### When to Use Mean vs. Median
-- **Symmetric data** → mean ≈ median, use either
-- **Skewed data or outliers** → median is more representative
+| Shape of the data | Mean vs. median | Better center |
+|-------------------|-----------------|---------------|
+| Symmetric | About equal | Either |
+| Right-skewed (long tail of high values) | Mean $>$ median | Median |
+| Left-skewed (long tail of low values) | Mean $<$ median | Median |
+| One extreme value (outlier) | Mean pulled toward it | Median |
 
-### Standard Deviation
-Measures how spread out data is from the mean.
-- **Low SD** → data points close to mean (consistent)
-- **High SD** → data points far from mean (variable)
+### When One Value Changes
 
-You **won't** calculate SD on the SAT, but you must **compare** SDs:
-- {10, 10, 10, 10, 10} → SD = 0 (no spread)
-- {8, 9, 10, 11, 12} → small SD
-- {1, 3, 10, 17, 19} → large SD
+| Change | Mean | Median | Range |
+|--------|------|--------|-------|
+| The largest value is made larger | Goes up | Stays the same | Goes up |
+| A value above the mean is added | Goes up | Same or up | Same or up |
+| An entry is corrected by $d$ | Changes by $\\frac{d}{n}$ | May not change | May not change |
 
-### Effect of Adding/Removing Values
-- Adding a value **equal to the mean** → mean unchanged, SD decreases
-- Adding an **outlier** → mean shifts toward outlier, SD increases
-- Removing an **outlier** → mean moves away from outlier, SD decreases
+### Worked Example 1 — Correcting an Entry
 
-### Shape of Distributions
-- **Right-skewed** (tail to right): mean > median
-- **Left-skewed** (tail to left): mean < median
-- **Symmetric**: mean ≈ median`
+**The mean of $20$ scores is $74$. Then a score entered as $86$ turns out to be $68$. What is the corrected mean?**
+
+| Step | Work |
+|------|------|
+| Change in the total | $68 - 86 = -18$ |
+| Change in the mean | $\\frac{-18}{20} = -0.9$ |
+| Corrected mean | $74 - 0.9 = 73.1$ |
+
+### Worked Example 2 — Replacing the Largest Value
+
+**In the data set $4, 7, 9, 12, 18$, the value $18$ is replaced by $30$. What happens to the mean, the median and the range?**
+
+| Measure | Before | After |
+|---------|--------|-------|
+| Mean | $\\frac{50}{5} = 10$ | $\\frac{62}{5} = 12.4$ |
+| Median | $9$ | $9$ |
+| Range | $18 - 4 = 14$ | $30 - 4 = 26$ |
+
+> **SAT Tip:** Changing an end value never moves the median as long as the middle value stays in the middle.`
     },
     {
       id: 'psd4-q1',
@@ -52,42 +63,72 @@ You **won't** calculate SD on the SAT, but you must **compare** SDs:
     {
       id: 'psd4-text2',
       type: 'text' as const,
-      content: `## Deep Dive: Statistics in Action
+      content: `### Combining Groups: Weight Each Mean by Its Size
 
-### Worked Example 1: Finding a Missing Value
+The mean of two groups together is NOT the average of the two means unless the groups are the same size. Add the totals, then divide by the total count.
 
-| Step | Work |
-|---|---|
-| **Problem** | "Five test scores have mean 82. The first four are 78, 85, 92, 71. What is the fifth score?" |
-| **Total needed** | $82 \\times 5 = 410$ |
-| **Sum of four** | $78 + 85 + 92 + 71 = 326$ |
-| **Fifth score** | $410 - 326 = 84$ |
+### Worked Example 3 — Two Sections, One Mean
 
-### Worked Example 2: Effect of Removing a Value
+**Section A has $20$ students with a mean of $80$. Section B has $30$ students with a mean of $70$. What is the mean of all $50$ students?**
 
 | Step | Work |
-|---|---|
-| **Problem** | "Data: {10, 12, 14, 15, 100}. How do mean and median change if 100 is removed?" |
-| **With 100** | Mean $= 151/5 = 30.2$, Median $= 14$ |
-| **Without 100** | Mean $= 51/4 = 12.75$, Median $= 13$ |
-| **Effect** | Mean drops significantly ($30.2 → 12.75$), median barely changes ($14 → 13$) |
+|------|------|
+| Total for A | $20 \\times 80 = 1600$ |
+| Total for B | $30 \\times 70 = 2100$ |
+| Combined mean | $\\frac{3700}{50} = 74$ |
 
-### Adding a Constant vs. Multiplying
+The planted answer is $75$, the plain average of $80$ and $70$.
 
-| Operation | Effect on Mean | Effect on Median | Effect on SD |
-|---|---|---|---|
-| Add $k$ to all values | Mean $+ k$ | Median $+ k$ | SD unchanged |
-| Multiply all by $k$ | Mean $\\times k$ | Median $\\times k$ | SD $\\times |k|$ |
+### Worked Example 4 — Working Backward From the Whole
 
-> **SAT favorite:** "If every student's score increases by 5 points, what happens to the standard deviation?" → **Nothing** — adding a constant shifts all values equally.
+**Over $12$ games a player averages $15$ points. Over the first $8$ games the average was $18$. What was the average over the last $4$ games?**
 
-### Skewness Quick Reference
+| Step | Work |
+|------|------|
+| Total for all $12$ | $12 \\times 15 = 180$ |
+| Total for the first $8$ | $8 \\times 18 = 144$ |
+| Last $4$ games | $\\frac{180 - 144}{4} = 9$ |
 
-| Shape | Tail Direction | Relationship | Example |
-|---|---|---|---|
-| Right-skewed | Long tail right | Mean $>$ median | Income distribution |
-| Left-skewed | Long tail left | Mean $<$ median | Easy test scores |
-| Symmetric | Equal tails | Mean $\\approx$ median | Heights in a population |`
+> **SAT Tip:** If two groups have means $26$ and $34$ and the combined mean is $29$, the combined mean sits $3$ from one and $5$ from the other, so the group sizes are in the ratio $5 : 3$. The bigger group is the one the combined mean is closer to.
+
+### Worked Example 5 — Mean and Median From a Frequency Table
+
+| Number of pets | $0$ | $1$ | $2$ | $3$ |
+|----------------|-----|-----|-----|-----|
+| Students | $5$ | $8$ | $4$ | $3$ |
+
+| Step | Work |
+|------|------|
+| Count | $5 + 8 + 4 + 3 = 20$ students |
+| Mean | $\\frac{0(5) + 1(8) + 2(4) + 3(3)}{20} = \\frac{25}{20} = 1.25$ |
+| Median | The 10th and 11th values are both $1$, so the median is $1$ |
+
+### Worked Example 6 — "At Least" With Whole-Number Scores
+
+**After $5$ quizzes a student's mean is $82$. Scores are whole numbers. What is the least score on quiz $6$ that makes the mean at least $84$?**
+
+| Step | Work |
+|------|------|
+| Total so far | $5 \\times 82 = 410$ |
+| Total needed | $6 \\times 84 = 504$ |
+| Least score | $504 - 410 = 94$ |
+
+If the needed score is not a whole number, round UP for "at least" and DOWN for "at most."
+
+### Worked Example 7 — The Greatest Possible Value
+
+**Five positive integers have a mean of $12$ and a median of $10$. The smallest is $6$. What is the greatest possible value of the largest?**
+
+| Step | Work |
+|------|------|
+| Total | $5 \\times 12 = 60$ |
+| Make the other four as small as allowed | $6, 6, 10, 10$ |
+| Largest | $60 - 32 = 28$ |
+
+### Box Plots and Histograms
+
+- **Box plot:** the box runs from $Q_1$ to $Q_3$ (the middle half of the data), the line inside is the median, and the whiskers reach the least and greatest values. A longer box or longer whiskers means more spread.
+- **Histogram:** each bar counts the values in an interval. You cannot read exact values, but you can find the interval that holds the median by counting. With bars of $4, 9, 5, 2$ for $0$–$9$, $10$–$19$, $20$–$29$, $30$–$39$, the 10th and 11th of the $20$ values are both in $10$–$19$.`
     },
     {
       id: 'psd4-quiz2',
@@ -96,16 +137,16 @@ You **won't** calculate SD on the SAT, but you must **compare** SDs:
       exercise: {
         questions: [
           {
-            question: 'Dataset A: {20, 20, 20, 20, 20}. Dataset B: {10, 15, 20, 25, 30}. Both have the same mean. Which has a larger standard deviation?',
-            options: ['Dataset B', 'Dataset A', 'They\'re equal', 'Cannot determine'],
+            question: 'Section A has 10 students with a mean score of 90. Section B has 30 students with a mean score of 70. What is the mean score of all 40 students?',
+            options: ['$75$', '$80$', '$78$', '$72.5$'],
             correctAnswer: 0,
-            explanation: 'Both have mean $= 20$. Dataset A has SD $= 0$ (all identical). Dataset B has values spread from 10 to 30, so its SD is larger.'
+            explanation: 'Totals: $10 \\times 90 = 900$ and $30 \\times 70 = 2100$. Combined mean $= \\frac{3000}{40} = 75$. $80$ is the plain average of the two means, which ignores the group sizes.'
           },
           {
-            question: 'Every value in a dataset is multiplied by 3. The new standard deviation is:',
-            options: ['$3$ times the original SD', 'The same as the original SD', '$9$ times the original SD', '$\\sqrt{3}$ times the original SD'],
+            question: 'The mean of 25 scores is 80. A score that was entered as 95 should have been 70. What is the corrected mean?',
+            options: ['$79$', '$81$', '$55$', '$78$'],
             correctAnswer: 0,
-            explanation: 'Multiplying by a constant $k$ multiplies SD by $|k|$. So SD becomes $3 \\times$ original. (Adding a constant wouldn\'t change SD.)'
+            explanation: 'The total drops by $25$, so the mean drops by $\\frac{25}{25} = 1$, from $80$ to $79$. Getting $81$ moves the mean the wrong way.'
           },
           {
             question: 'A distribution is right-skewed. Which must be true?',
@@ -137,22 +178,15 @@ You **won't** calculate SD on the SAT, but you must **compare** SDs:
     {
       id: 'psd4-summary',
       type: 'text' as const,
-      content: `## Part 4 Summary: Statistics
+      content: `## Key Takeaways — Choosing a Measure
 
-| Measure | What It Tells You | Sensitive to Outliers? |
-|---|---|---|
-| Mean | Average value | YES |
-| Median | Middle value | NO |
-| SD | Spread from mean | YES |
-| Range | Max − Min | YES |
-
-### Key Rules
-- Add constant $k$: mean & median shift by $k$, SD unchanged
-- Multiply by $k$: mean, median, & SD all multiply by $|k|$
-- Right-skewed → mean $>$ median
-- Outlier → use median as the better center
-
-*Next: Scatterplots and line of best fit →*`
+| Situation | What to do |
+|---|---|
+| Skewed data or an outlier | Use the median; the mean is pulled toward the tail |
+| One value changed or corrected | The total changes by $d$, the mean by $\\frac{d}{n}$ |
+| Two groups combined | Add the totals, divide by the total count |
+| "At least" or "at most" a mean | Find the needed total, then round the right way |
+| Frequency table | Multiply each value by its count; find the median by position |`
     }
   ]
 };

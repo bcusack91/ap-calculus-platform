@@ -97,6 +97,31 @@ The SAT might try to distract you — don't compute; just recognize the identity
       }
     },
     {
+      id: 'sat-ct5-mixing',
+      type: 'text' as const,
+      content: `## Every Ratio in One Triangle
+
+In a right triangle with the right angle at $C$, legs $a$ (opposite $A$) and $b$ (opposite $B$), and hypotenuse $c$:
+
+| | Angle $A$ | Angle $B$ |
+|---|---|---|
+| $\\sin$ | $\\frac{a}{c}$ | $\\frac{b}{c}$ |
+| $\\cos$ | $\\frac{b}{c}$ | $\\frac{a}{c}$ |
+| $\\tan$ | $\\frac{a}{b}$ | $\\frac{b}{a}$ |
+
+So $\\sin A = \\cos B$, $\\cos A = \\sin B$, and $\\tan B = \\frac{1}{\\tan A}$. To simplify an expression that mixes the two angles, write every piece with $a$, $b$ and $c$.
+
+### Worked Examples
+
+| Question | Work | Answer |
+|---|---|---|
+| $\\sin A = \\frac{3}{5}$. Find $\\frac{\\cos B}{\\tan A}$. | Sides $3, 4, 5$: $\\cos B = \\frac{3}{5}$, $\\tan A = \\frac{3}{4}$ | $\\frac{3}{5} \\div \\frac{3}{4} = \\frac{4}{5}$ |
+| $\\tan\\theta = \\frac{3}{4}$, $\\theta$ acute. Find $\\sin\\theta + \\cos\\theta$. | Sides $3, 4, 5$: $\\frac{3}{5} + \\frac{4}{5}$ | $\\frac{7}{5} = 1.4$ |
+| $\\sin(a + 10)° = \\cos(2a + 20)°$, both angles acute. Find $\\sin(a + 10)°$. | Complementary: $3a + 30 = 90$, so $a = 20$ | $\\sin 30° = \\frac{1}{2}$ |
+
+**SAT Tip:** When the question gives one ratio, draw the triangle, label two sides from the ratio, and get the third from the Pythagorean theorem. Every other ratio is then on the page.`
+    },
+    {
       id: 'sat-ct5-input',
       type: 'input-boxes' as const,
       content: `

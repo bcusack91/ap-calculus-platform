@@ -41,6 +41,8 @@ An exterior angle of a triangle equals the sum of the two non-adjacent interior 
 
 $$\\text{Exterior angle} = \\text{Remote interior}_1 + \\text{Remote interior}_2$$
 
+An exterior angle and the interior angle next to it lie on a straight line, so those two add to $180°$.
+
 ### SAT Trap ⚠️
 
 When the SAT shows a figure with parallel lines, check if they actually SAY the lines are parallel. "Looks parallel" ≠ IS parallel. Look for arrows or explicit statements.`
@@ -155,7 +157,7 @@ When the SAT shows a figure with parallel lines, check if they actually SAY the 
     {
       id: 'geo1-summary',
       type: 'text' as const,
-      content: `## Part 1 Summary: Angle Relationships
+      content: `### Key Takeaways — Angle Relationships
 
 | Rule | Formula/Fact | When to Use |
 |---|---|---|
@@ -166,12 +168,10 @@ When the SAT shows a figure with parallel lines, check if they actually SAY the 
 | Exterior angle | $= \\text{remote}_1 + \\text{remote}_2$ | Angle outside triangle vertex |
 | Parallel + transversal | Corresponding & alternate = equal; co-interior sum to $180°$ | Arrows on lines or stated parallel |
 
-### SAT Strategy
+**SAT Strategy**
 - If angles involve variables, **set up an equation** using the appropriate rule.
 - Always check: do the angles sum correctly?
-- **Angles at a point** sum to $360°$ — don't confuse with straight line ($180°$).
-
-*Next: Triangle properties, special right triangles, and similarity →*`
+- **Angles at a point** sum to $360°$ — don't confuse with straight line ($180°$).`
     }
   ]
 };

@@ -7,7 +7,8 @@
  * a copy.
  */
 import { describe, it, expect } from 'vitest'
-import { unlockTargetContexts, courseSlugOfContext } from '@/lib/study-context'
+import { classDecksForTopic,
+  unlockTargetContexts, courseSlugOfContext } from '@/lib/study-context'
 
 const SAT = 'course:sat-prep'
 const MCAT = 'course:mcat-prep'
@@ -51,13 +52,33 @@ describe('unlockTargetContexts', () => {
     expect(targets).toContain(SAT)
   })
 
-  it('skips a course mode the student has not started', () => {
+  it('always files a topic in its own subject deck (owner, 2026-12-07)', () => {
     const targets = unlockTargetContexts({
       activeContext: 'personal',
       topicCourseSlug: 'sat-prep',
       hasTopicCourseMode: false,
     })
-    expect(targets).toEqual(['personal'])
+    expect(targets).toEqual(['personal', 'course:sat-prep'])
+  })
+
+  it('files a topic in every class deck it belongs to, whatever deck is active', () => {
+    const targets = unlockTargetContexts({
+      activeContext: 'course:mcat-prep',
+      topicCourseSlug: 'sat-prep',
+      classContexts: ['class:abigail-sat'],
+    })
+    expect(targets).toEqual(['personal', 'course:sat-prep', 'class:abigail-sat'])
+  })
+
+  it('a class holds a topic when it teaches the course or presented the topic to the student', () => {
+    const classes = [
+      { classroomId: 'sat', courses: new Set(['sat-prep']), presented: new Set<string>() },
+      { classroomId: 'mixed', courses: new Set<string>(), presented: new Set(['sat-exponents-radicals']) },
+      { classroomId: 'chem', courses: new Set(['ap-chemistry']), presented: new Set<string>() },
+    ]
+    expect(classDecksForTopic(classes, 'sat-prep', ['sat-quadratics-solving'])).toEqual(['class:sat'])
+    // A deck presented under a retired slug still counts for the topic that replaced it.
+    expect(classDecksForTopic(classes, null, ['sat-exponent-rules-scientific-notation', 'sat-exponents-radicals'])).toEqual(['class:mixed'])
   })
 
   it('keeps class decks, which may legitimately span courses', () => {

@@ -121,7 +121,39 @@ These are all "percent increase" problems.
 | 10% discount | $0.90$ |
 | Net | $1.40  \\times  0.90 = 1.26$ |
 
-The net markup is **26%**, not 30%.`
+The net markup is **26%**, not 30%.
+
+### Worked Example 5 — Backward Through Two Changes
+
+**A coat was marked down $20\\%$, and then $10\\%$ more was taken off the reduced price. The final price is $108$ dollars. What was the original price?**
+
+| Step | Work |
+|------|------|
+| Combined multiplier | $0.80 \\times 0.90 = 0.72$ |
+| Equation | $0.72P = 108$ |
+| Original | $P = 150$ dollars |
+
+Not $30\\%$ off: the second discount is taken from a smaller price. The same method handles a discount followed by tax: multiply the multipliers, then divide.
+
+### Worked Example 6 — A Percent of a Percent
+
+**At a school, $40\\%$ of students play a sport, and $25\\%$ of those play soccer. There are $120$ soccer players. How many students attend the school?**
+
+| Step | Work |
+|------|------|
+| Soccer players as a share of everyone | $0.40 \\times 0.25 = 0.10$ |
+| Equation | $0.10N = 120$ |
+| Students | $N = 1200$ |
+
+### Worked Example 7 — Profit as a Percent of Cost
+
+**A store marks an item up $50\\%$ from its cost of $80$ dollars, then sells it at $20\\%$ off the marked price. The profit is what percent of the cost?**
+
+| Step | Work |
+|------|------|
+| Marked price | $80 \\times 1.50 = 120$ |
+| Sale price | $120 \\times 0.80 = 96$ |
+| Profit | $96 - 80 = 16$, which is $\\frac{16}{80} = 20\\%$ of the cost |`
     },
     {
       id: 'rp2-quiz2',

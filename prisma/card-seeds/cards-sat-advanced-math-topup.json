@@ -1,0 +1,197 @@
+[
+ {
+  "topicSlug": "sat-polynomial-operations-factoring",
+  "front": "What is the degree of the product of two polynomials, and what is its leading term?",
+  "back": "The degrees ADD and the leading coefficients MULTIPLY. $(2x^{2} + 1)(3x^{3} - x)$ has degree $2 + 3 = 5$ and leading term $6x^{5}$. You can read both without multiplying everything out."
+ },
+ {
+  "topicSlug": "sat-polynomial-operations-factoring",
+  "front": "How do you factor a four-term polynomial such as $x^{3} + 2x^{2} + 3x + 6$?",
+  "back": "By grouping. Factor each pair, then pull out the binomial they share: $x^{2}(x + 2) + 3(x + 2) = (x^{2} + 3)(x + 2)$. If the two binomials do not match, regroup or factor out a negative."
+ },
+ {
+  "topicSlug": "sat-polynomial-operations-factoring",
+  "front": "How do you factor a disguised quadratic such as $x^{4} - 5x^{2} + 4$?",
+  "back": "Treat $x^{2}$ as one unit: with $u = x^{2}$ it is $u^{2} - 5u + 4 = (u - 1)(u - 4)$. Put $x^{2}$ back and keep factoring: $(x^{2} - 1)(x^{2} - 4) = (x - 1)(x + 1)(x - 2)(x + 2)$. Stopping one step early is the common slip."
+ },
+ {
+  "topicSlug": "sat-polynomial-division-zeros-graphs",
+  "front": "When you set up polynomial long division or synthetic division, what do you do with a missing term, such as the $x^{2}$ term in $x^{3} + 4x - 1$?",
+  "back": "Write a placeholder with coefficient $0$: $x^{3} + 0x^{2} + 4x - 1$. In synthetic division the row is $1,\\ 0,\\ 4,\\ -1$. Skipping the $0$ shifts every later coefficient and gives a wrong quotient."
+ },
+ {
+  "topicSlug": "sat-polynomial-division-zeros-graphs",
+  "front": "How do you write the result of dividing $p(x)$ by $d(x)$ when there is a remainder?",
+  "back": "$\\frac{p(x)}{d(x)} = q(x) + \\frac{r}{d(x)}$: quotient plus remainder over the divisor. For $\\frac{x^{2} + 3x + 5}{x + 1}$: the quotient is $x + 2$ and the remainder is $3$, so the result is $x + 2 + \\frac{3}{x + 1}$."
+ },
+ {
+  "topicSlug": "sat-polynomial-division-zeros-graphs",
+  "front": "How are the zeros, the $x$-intercepts and the factors of a polynomial related?",
+  "back": "They are the same information. If $p(r) = 0$, then $r$ is a zero, $(r, 0)$ is an $x$-intercept, and $(x - r)$ is a factor. A graph crossing the $x$-axis at $-2$ and $5$ means the factors $(x + 2)$ and $(x - 5)$. The sign flips between the zero and the factor."
+ },
+ {
+  "topicSlug": "sat-polynomial-division-zeros-graphs",
+  "front": "What does the multiplicity of a zero tell you about the graph there?",
+  "back": "Odd multiplicity: the graph CROSSES the $x$-axis. Even multiplicity: it TOUCHES the axis and turns back. For $y = (x - 1)^{2}(x + 3)$, the graph touches at $x = 1$ and crosses at $x = -3$."
+ },
+ {
+  "topicSlug": "sat-polynomial-division-zeros-graphs",
+  "front": "How do the degree and the leading coefficient set a polynomial's end behavior?",
+  "back": "Even degree: both ends go the same way (up if the leading coefficient is positive, down if negative). Odd degree: the ends go opposite ways (down on the left and up on the right if positive; the reverse if negative)."
+ },
+ {
+  "topicSlug": "sat-polynomial-division-zeros-graphs",
+  "front": "Must a polynomial of odd degree have a real zero?",
+  "back": "Yes, at least one: its ends go opposite ways, so the graph has to cross the $x$-axis. A polynomial of even degree may have none, like $x^{2} + 4$."
+ },
+ {
+  "topicSlug": "sat-polynomial-division-zeros-graphs",
+  "front": "How do you write a polynomial from its zeros and one other point?",
+  "back": "Write $y = a(x - r_1)(x - r_2)\\cdots$, substitute the point, and solve for $a$. Zeros $-1$, $2$, $3$ through $(0, 12)$: $12 = a(1)(-2)(-3) = 6a$, so $a = 2$ and $y = 2(x + 1)(x - 2)(x - 3)$. Do not assume $a = 1$."
+ },
+ {
+  "topicSlug": "sat-polynomial-division-zeros-graphs",
+  "front": "How do you find a polynomial's $y$-intercept, and why is it the fastest check when matching an equation to a graph?",
+  "back": "Substitute $x = 0$. In standard form it is the constant term; in factored form multiply the constants: $y = 2(x + 1)(x - 2)(x - 3)$ gives $2(1)(-2)(-3) = 12$. One quick value usually eliminates two or three answer choices."
+ },
+ {
+  "topicSlug": "sat-polynomial-division-zeros-graphs",
+  "front": "A polynomial's graph has $3$ turning points and crosses the $x$-axis $4$ times. What is the least possible degree?",
+  "back": "$4$. The degree is at least the number of turning points plus one, and at least the number of real zeros. Both rules give $4$ here. A degree-$n$ polynomial has at most $n - 1$ turning points and at most $n$ real zeros."
+ },
+ {
+  "topicSlug": "sat-quadratics-solving",
+  "front": "Before you factor to solve $x^{2} - 3x = 10$, what must you do first?",
+  "back": "Get $0$ on one side: $x^{2} - 3x - 10 = 0$, so $(x - 5)(x + 2) = 0$ and $x = 5$ or $x = -2$. The zero product property only works with a $0$. Writing $x(x - 3) = 10$ and then $x = 10$ is the classic mistake."
+ },
+ {
+  "topicSlug": "sat-quadratics-solving",
+  "front": "How do you solve an equation of the form $ax^{2} - k = 0$, such as $4x^{2} - 25 = 0$?",
+  "back": "Isolate $x^{2}$ and take square roots, keeping BOTH signs: $x^{2} = \\frac{25}{4}$, so $x = \\pm\\frac{5}{2}$. A choice listing only the positive root is always there."
+ },
+ {
+  "topicSlug": "sat-quadratics-solving",
+  "front": "What are $a$, $b$ and $c$ for the quadratic formula when the equation is $3x^{2} = 5x - 1$?",
+  "back": "Write it in standard form first: $3x^{2} - 5x + 1 = 0$, so $a = 3$, $b = -5$, $c = 1$. Then $x = \\frac{5 \\pm \\sqrt{25 - 12}}{6} = \\frac{5 \\pm \\sqrt{13}}{6}$. Reading $b = 5$ and $c = -1$ straight off the original equation gives the wrong signs."
+ },
+ {
+  "topicSlug": "sat-exponential-growth-decay",
+  "front": "A substance has a half-life of $10$ years. How do you find how much of $400$ grams remains after $30$ years?",
+  "back": "Count the half-lives first: $30 \\div 10 = 3$. Then halve that many times: $400 \\to 200 \\to 100 \\to 50$ grams, or $400\\left(\\frac{1}{2}\\right)^{3}$. Halving once per YEAR instead of once per half-life is the planted error."
+ },
+ {
+  "topicSlug": "sat-exponential-growth-decay",
+  "front": "A model is $V = 500(1.12)^{t}$ with $t$ in years. How do you write it with $m$ in months?",
+  "back": "Replace $t$ with $\\frac{m}{12}$: $V = 500(1.12)^{m/12}$. The monthly growth factor is $1.12^{1/12}$, which is about $1.0095$. It is NOT $1.01$: dividing the yearly percent by $12$ is the planted mistake."
+ },
+ {
+  "topicSlug": "sat-exponential-growth-decay",
+  "front": "What is the difference between simple interest and compound interest?",
+  "back": "Simple interest adds the same AMOUNT each period, so it is linear: $A = P(1 + rt)$. Compound interest multiplies by the same FACTOR each period, so it is exponential: $A = P(1 + r)^{t}$. At 5 percent, 1,000 dollars becomes 1,100 after 2 years with simple interest and 1,102.50 with compound."
+ },
+ {
+  "topicSlug": "sat-exponential-graphs-models",
+  "front": "What is the $y$-intercept of $y = a \\cdot b^{x}$?",
+  "back": "$(0, a)$, because $b^{0} = 1$. For $y = 3 \\cdot 2^{x}$ the graph starts at $(0, 3)$. In a model, $a$ is the starting amount."
+ },
+ {
+  "topicSlug": "sat-exponential-graphs-models",
+  "front": "For $y = a \\cdot b^{x}$ with $a > 0$, how does the base tell you whether the graph rises or falls?",
+  "back": "$b > 1$: growth, the graph rises faster and faster. $0 < b < 1$: decay, the graph falls and levels off toward $0$. The base can never be negative or equal to $1$."
+ },
+ {
+  "topicSlug": "sat-exponential-graphs-models",
+  "front": "What are the horizontal asymptote and the $y$-intercept of $y = a \\cdot b^{x} + k$?",
+  "back": "The asymptote is $y = k$: the whole graph is shifted up $k$ units. The $y$-intercept is $a + k$, not $a$. For $y = 4(0.5)^{x} + 3$: the asymptote is $y = 3$ and the $y$-intercept is $7$."
+ },
+ {
+  "topicSlug": "sat-exponential-graphs-models",
+  "front": "How do you find $y = a \\cdot b^{x}$ from the points $(0, 3)$ and $(2, 12)$?",
+  "back": "The point at $x = 0$ gives $a = 3$. Then $3b^{2} = 12$, so $b^{2} = 4$ and $b = 2$ (the base is positive). Equation: $y = 3 \\cdot 2^{x}$."
+ },
+ {
+  "topicSlug": "sat-exponential-graphs-models",
+  "front": "How do you find the base $b$ of $y = a \\cdot b^{x}$ when neither point is at $x = 0$, such as $(1, 6)$ and $(3, 54)$?",
+  "back": "Divide the outputs: $\\frac{54}{6} = b^{3 - 1}$, so $b^{2} = 9$ and $b = 3$. Then use one point to find $a$: $a \\cdot 3 = 6$, so $a = 2$."
+ },
+ {
+  "topicSlug": "sat-exponential-graphs-models",
+  "front": "In the model $P(t) = 500(1.04)^{t}$, what do $500$ and $1.04$ mean?",
+  "back": "$500$ is the initial value (at $t = 0$). $1.04$ is the growth factor: each period the quantity is multiplied by $1.04$, an increase of 4 percent. The $4$ percent is $1.04 - 1$, and it applies to the current amount, not to the original $500$."
+ },
+ {
+  "topicSlug": "sat-exponential-graphs-models",
+  "front": "Which wording signals a linear model and which signals an exponential model?",
+  "back": "Linear: changes by the same AMOUNT each period (\"increases by 50 each year\"). Exponential: changes by the same PERCENT or FACTOR each period (\"increases by 5 percent each year\", \"doubles every 3 hours\")."
+ },
+ {
+  "topicSlug": "sat-exponential-graphs-models",
+  "front": "A quantity grows linearly and another grows exponentially. Which is larger in the long run?",
+  "back": "The exponential one, always. It may start smaller and stay smaller for a while, but multiplying by a factor greater than $1$ eventually passes any constant rate of increase. Before the graphs cross, the linear one can be ahead."
+ },
+ {
+  "topicSlug": "sat-functions-notation-composition",
+  "front": "How do you find $(f + g)(3)$ or $(f \\cdot g)(3)$?",
+  "back": "Evaluate each function at $3$, then combine the OUTPUTS: $(f + g)(3) = f(3) + g(3)$ and $(f \\cdot g)(3) = f(3) \\cdot g(3)$. This is not composition: nothing is plugged into anything else."
+ },
+ {
+  "topicSlug": "sat-functions-notation-composition",
+  "front": "How do you find $f(g(2))$ when $f$ and $g$ are given as tables?",
+  "back": "Work from the inside out. Find $g(2)$ in the table for $g$; use that OUTPUT as the input in the table for $f$. If $g(2) = 3$ and $f(3) = 1$, then $f(g(2)) = 1$. Looking up $f(2)$ first is the planted mistake."
+ },
+ {
+  "topicSlug": "sat-functions-notation-composition",
+  "front": "$g(x) = f(x - 4) + 2$ and you have a table of values for $f$. How do you solve $g(k) = 9$?",
+  "back": "Undo the outside first: $f(k - 4) = 7$. Find the input that $f$ sends to $7$ in the table, say $f(3) = 7$, so $k - 4 = 3$ and $k = 7$. The input of $f$ ($3$) is planted; the question asks for the input of $g$."
+ },
+ {
+  "topicSlug": "sat-functions-notation-composition",
+  "front": "A linear function has $f(2) = 7$ and $f(5) = 16$. How do you find its equation?",
+  "back": "The two values are the points $(2, 7)$ and $(5, 16)$. Slope: $\\frac{16 - 7}{5 - 2} = 3$. Then $7 = 3(2) + b$ gives $b = 1$, so $f(x) = 3x + 1$."
+ },
+ {
+  "topicSlug": "sat-function-transformations-graphs",
+  "front": "What do $-f(x)$ and $f(-x)$ do to the graph of $f$?",
+  "back": "$-f(x)$ reflects it across the $x$-axis (every $y$-value changes sign). $f(-x)$ reflects it across the $y$-axis (every $x$-value changes sign). The negative outside flips up and down; the negative inside flips left and right."
+ },
+ {
+  "topicSlug": "sat-function-transformations-graphs",
+  "front": "What does $a \\cdot f(x)$ do to a graph, and what does $f(bx)$ do?",
+  "back": "$a \\cdot f(x)$ multiplies every $y$-value by $a$: a vertical stretch if $a > 1$. $f(bx)$ divides every $x$-value by $b$: the graph gets NARROWER if $b > 1$. The point $(2, 9)$ on $f$ becomes $(2, 27)$ on $3f(x)$ and $(1, 9)$ on $f(2x)$."
+ },
+ {
+  "topicSlug": "sat-function-transformations-graphs",
+  "front": "The point $(2, 5)$ is on $y = f(x)$. Where is it on $y = 3f(x - 4) + 1$?",
+  "back": "At $(6, 16)$. Inside changes move $x$ the opposite way: $x - 4$ shifts right $4$, so $x = 6$. Outside changes act on $y$ in order: $3 \\times 5 = 15$, then $+1$ gives $16$."
+ },
+ {
+  "topicSlug": "sat-function-transformations-graphs",
+  "front": "Where is the vertex of $y = a|x - h| + k$, and which way does the V open?",
+  "back": "The vertex is $(h, k)$. The V opens up if $a > 0$ (so $k$ is the minimum) and down if $a < 0$ (so $k$ is the maximum). For $y = -|x + 1| + 5$ the vertex is $(-1, 5)$ and it opens down."
+ },
+ {
+  "topicSlug": "sat-function-transformations-graphs",
+  "front": "How do you evaluate a piecewise function, especially at the boundary value?",
+  "back": "Use the rule whose CONDITION the input satisfies. Check $<$ against $\\leq$ at the boundary: if the rules are $2x - 1$ for $x \\leq 3$ and $x^{2}$ for $x > 3$, then $f(3) = 2(3) - 1 = 5$, not $9$. Never evaluate both rules and add."
+ },
+ {
+  "topicSlug": "sat-function-transformations-graphs",
+  "front": "A price is a base amount up to a cutoff, then a rate for each unit after it. How do you write the cost past the cutoff, and how do you work backward from a bill?",
+  "back": "Cost $=$ base $+$ rate $\\times$ (amount $-$ cutoff). 30 dollars for the first 5 GB and 4 dollars per GB after: $C = 30 + 4(g - 5)$. Backward from a 54 dollar bill: subtract the base, $24 \\div 4 = 6$ extra GB, so $11$ GB. The rate applies only PAST the cutoff."
+ },
+ {
+  "topicSlug": "sat-function-transformations-graphs",
+  "front": "A charge is \"for each hour or part of an hour.\" How do you count the hours?",
+  "back": "Round UP: 4 hours 10 minutes is charged as $5$ hours. \"For each FULL hour\" rounds DOWN instead. If there is a daily maximum, compare the computed charge with it and take the smaller."
+ },
+ {
+  "topicSlug": "sat-function-transformations-graphs",
+  "front": "How do you find the average rate of change of $f$ from $x = a$ to $x = b$?",
+  "back": "$\\frac{f(b) - f(a)}{b - a}$: the slope between the two endpoints. Only the endpoints matter, whatever the function does in between. If $f(2) = 5$ and $f(6) = 13$, it is $\\frac{8}{4} = 2$."
+ },
+ {
+  "topicSlug": "sat-function-transformations-graphs",
+  "front": "From a graph, how do you tell where a function is increasing or decreasing, and where it is positive or negative?",
+  "back": "Increasing: the graph rises as you move right. Decreasing: it falls. Both are described with $x$-values. Positive: the graph is ABOVE the $x$-axis. Negative: below it. A function can be positive and decreasing at the same time."
+ }
+]

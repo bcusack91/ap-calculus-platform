@@ -136,6 +136,62 @@ Some SAT questions use radians instead of degrees:
       }
     },
     {
+      id: 'geo4-text3',
+      type: 'text' as const,
+      content: `## Chords, Sector Perimeters and Mixed Units
+
+### The Chord Rule
+
+A radius drawn perpendicular to a chord cuts the chord in half. That makes a right triangle: radius (hypotenuse), distance from the center, and HALF the chord.
+
+| Step | Work |
+|---|---|
+| **Problem** | A circle has radius $13$. Two parallel chords on the same side of the center have lengths $24$ and $10$. How far apart are they? |
+| **Chord of $24$** | Half is $12$: distance from center $= \\sqrt{13^2 - 12^2} = 5$ |
+| **Chord of $10$** | Half is $5$: distance from center $= \\sqrt{13^2 - 5^2} = 12$ |
+| **Answer** | Same side: $12 - 5 = 7$ (opposite sides would give $12 + 5 = 17$) |
+
+### Worked Example 3: Sector Perimeter and Working Backward
+
+| Question | Work | Answer |
+|---|---|---|
+| Perimeter of a sector with radius $6$ and angle $\\frac{2\\pi}{3}$ | Arc $= 6 \\cdot \\frac{2\\pi}{3} = 4\\pi$, plus TWO radii | $4\\pi + 12 \\approx 24.6$ |
+| Arc of a sector with area $12\\pi$ and angle $120°$ | $\\frac{1}{3}\\pi r^2 = 12\\pi$ → $r = 6$; arc $= \\frac{1}{3}(12\\pi)$ | $4\\pi$ |
+
+### Degrees, Radians and Revolutions
+
+Put every angle in the same unit before you combine or compare: $30° = \\frac{\\pi}{6}$, and one revolution $= 2\\pi$ radians $=$ one full circumference.
+
+**Example:** A wheel of radius $0.5$ m turns $4$ times. A point on the rim travels $4 \\times 2\\pi(0.5) = 4\\pi \\approx 12.6$ m, and a wheel rolling without slipping moves forward the same distance: $r\\theta$.`
+    },
+    {
+      id: 'geo4-quiz3',
+      type: 'multiple-choice' as const,
+      content: '**Chords & Sectors** 🎯',
+      exercise: {
+        questions: [
+          {
+            question: 'A circle has radius $10$. A chord is $6$ units from the center of the circle. What is the length of the chord?',
+            options: ['$16$', '$8$', '$12$', '$20$'],
+            correctAnswer: 0,
+            explanation: 'Half the chord is $\\sqrt{10^2 - 6^2} = 8$, so the chord is $16$. $8$ is only half of it.'
+          },
+          {
+            question: 'A sector of a circle has radius $9$ and a central angle of $\\frac{2\\pi}{3}$ radians. What is the perimeter of the sector?',
+            options: ['$6\\pi + 18$', '$6\\pi$', '$6\\pi + 9$', '$27\\pi$'],
+            correctAnswer: 0,
+            explanation: 'The arc is $9 \\cdot \\frac{2\\pi}{3} = 6\\pi$, and the perimeter also includes two radii: $6\\pi + 18$. $27\\pi$ is the sector\'s area.'
+          },
+          {
+            question: 'A wheel of radius $0.4$ meters makes $5$ full turns. How far, in meters, does a point on its rim travel?',
+            options: ['$4\\pi$', '$2\\pi$', '$0.8\\pi$', '$5\\pi$'],
+            correctAnswer: 0,
+            explanation: 'One turn is one circumference, $2\\pi(0.4) = 0.8\\pi$. Five turns: $4\\pi$. $0.8\\pi$ is a single turn.'
+          }
+        ]
+      }
+    },
+    {
       id: 'geo4-dropdown',
       type: 'dropdown-select' as const,
       content: '**Circle Calculations** — Select the correct result.',
@@ -156,7 +212,7 @@ Some SAT questions use radians instead of degrees:
     {
       id: 'geo4-summary',
       type: 'text' as const,
-      content: `## Part 4 Summary: Circle Geometry
+      content: `### Key Takeaways — Circle Geometry
 
 | Property | Formula | Key Relationship |
 |---|---|---|
@@ -168,12 +224,10 @@ Some SAT questions use radians instead of degrees:
 | Inscribed angle | $= \\frac{1}{2} \\times$ central angle | Inscribed in semicircle $= 90°$ |
 | Tangent line | $\\perp$ to radius | Creates right angle at tangent point |
 
-### SAT Strategy
+**SAT Strategy**
 - The **fraction** $\\frac{\\theta}{360}$ is the same for both arc length and sector area.
 - If the SAT gives you arc length, work backward to find radius or angle.
-- Watch for radian vs. degree — the formulas change.
-
-*Next: Volume and surface area of 3D figures →*`
+- Watch for radian vs. degree — the formulas change.`
     }
   ]
 };

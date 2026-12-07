@@ -8,34 +8,39 @@ export const satProbSolvDataPart6Data = {
 
 **Part 6 of 7 — SAT Probability Essentials**
 
-The digital SAT keeps probability concrete: counts, tables, and proportions,
-always in plain words. You will never see formal notation like P(A|B) or
-union/intersection symbols on the test.
+### Predicting a Count ("How Many Would You Expect?")
 
-### Basic Probability
-$$\\text{Probability} = \\frac{\\text{favorable outcomes}}{\\text{total outcomes}}$$
-
-### "NOT" Questions
-The probability something does NOT happen is 1 minus the probability it does —
-or just count the non-favorable outcomes directly.
-
-**Example:** 4 red, 6 blue, 5 green marbles. The probability of NOT drawing red — count the 11
-non-red marbles: $\\frac{11}{15}$.
-
-### The Three SAT Probability Setups
-1. **From a table**: "If a student is selected at random from those who…"
-2. **From counts**: "A bag holds 3 red and 5 blue marbles…"
-3. **From a survey**: "Based on the results, what proportion…"
-
-### Predicting a Count ("how many would you expect")
-$$\\text{Expected count} = \\text{Total} \\times \\text{proportion}$$
-
-Example: 200 people surveyed, 35% prefer A → expect $200 \\times 0.35 = 70$
-of the next 200 to prefer A.
+Expected count $=$ (fraction from the sample or table) $\\times$ (size of the new group).
 
 ### Relative Frequency
-Just another word for proportion:
-$$\\text{Relative frequency of A} = \\frac{\\text{count of A}}{\\text{total count}}$$`
+
+A probability estimated from data is a relative frequency: $\\frac{\\text{times it happened}}{\\text{number of trials}}$. A coin that lands heads $28$ times in $50$ flips has a relative frequency of heads of $\\frac{28}{50} = 0.56$.
+
+### Worked Example 1 — From a Sample to the Whole School
+
+**In a random sample of $80$ students, $28$ prefer the later start time. The school has $1{,}200$ students. About how many would be expected to prefer it?**
+
+| Step | Work |
+|------|------|
+| Fraction in the sample | $\\frac{28}{80} = 0.35$ |
+| Expected count | $0.35 \\times 1200 = 420$ |
+
+### Worked Example 2 — Fill the Missing Entry First
+
+| | Yes | No | Total |
+|---|---|---|---|
+| Juniors | ? | $88$ | $160$ |
+| Seniors | $90$ | $50$ | $140$ |
+
+**What fraction of the students who said Yes are juniors?**
+
+| Step | Work |
+|------|------|
+| Missing entry | $160 - 88 = 72$ |
+| All who said Yes | $72 + 90 = 162$ |
+| Fraction | $\\frac{72}{162} = \\frac{4}{9}$ |
+
+> **SAT Tip:** "Of the students who said Yes" names the denominator. The planted answer $\\frac{72}{160}$ uses the junior total instead.`
     },
     {
       id: 'psd6-q1',
@@ -53,43 +58,50 @@ $$\\text{Relative frequency of A} = \\frac{\\text{count of A}}{\\text{total coun
     {
       id: 'psd6-text2',
       type: 'text' as const,
-      content: `## Deep Dive: Table Probability — the SAT's Favorite Question
+      content: `### "Or" Questions: Add, Then Subtract the Overlap
 
-### Worked Example 1: One Cell Over the Grand Total
+**In a club of $40$ students, $18$ play soccer, $15$ are in band, and $6$ do both. What is the probability that a randomly chosen student plays soccer or is in band?**
 
-| | Passed | Did Not Pass | Total |
-|---|---|---|---|
-| Attended review | 32 | 8 | 40 |
-| Skipped review | 18 | 22 | 40 |
-| Total | 50 | 30 | 80 |
+$\\frac{18 + 15 - 6}{40} = \\frac{27}{40}$. The $6$ students who do both were counted twice, so they are subtracted once.
 
-**"If a student is selected at random from all 80, what is the probability
-the student attended the review AND passed?"**
+### Two Draws Without Replacement
 
-One cell over the grand total: $\\frac{32}{80} = \\frac{2}{5}$.
+**A bag has $5$ red and $7$ blue marbles. Two are drawn without replacement. What is the probability that both are red?**
 
-### Worked Example 2: The "From" Rule (conditional, in words)
+| Step | Work |
+|------|------|
+| First draw is red | $\\frac{5}{12}$ |
+| Second draw is red, one red gone | $\\frac{4}{11}$ |
+| Both | $\\frac{5}{12} \\times \\frac{4}{11} = \\frac{5}{33}$ |
 
-**"If a student is selected at random from those who SKIPPED the review,
-what is the probability the student passed?"**
+### Two Stages: Choose a Box, Then Draw
 
-"From those who skipped" restricts you to that row: $\\frac{18}{40} = \\frac{9}{20}$.
+**Box 1 has $3$ red marbles out of $10$. Box 2 has $6$ red marbles out of $8$. A box is chosen at random, then one marble is drawn from it. What is the probability that it is red?**
 
-**The word after "from" names your denominator.** This is exactly how the
-SAT asks conditional probability — no notation, just words.
+| Step | Work |
+|------|------|
+| Through Box 1 | $\\frac{1}{2} \\times \\frac{3}{10} = \\frac{3}{20}$ |
+| Through Box 2 | $\\frac{1}{2} \\times \\frac{6}{8} = \\frac{3}{8}$ |
+| Total | $\\frac{3}{20} + \\frac{3}{8} = \\frac{21}{40}$ |
 
-### Worked Example 3: Predicting a Count
+The planted answer pools the marbles: $\\frac{3 + 6}{10 + 8} = \\frac{1}{2}$. That is wrong because the boxes are equally likely, not the marbles.
 
-**"In a random sample, 42% prefer Brand A. If 500 people are surveyed from
-the same population, how many would you expect to prefer Brand A?"**
+### Hitting a Target Probability
 
-$500 \\times 0.42 = 210$ people.
+**A bag has $6$ red and $9$ blue marbles. How many red marbles must be added so that the probability of drawing red is $\\frac{1}{2}$?**
 
-### SAT Probability from Tables — the Full Playbook
-1. **No restriction** ("from all participants"): cell  \\div  grand total
-2. **Restricted group** ("from the seniors" / "from those who said yes"):
-   cell  \\div  that row or column total
-3. **"NOT"**: count the other cells, or use 1 minus`
+$\\frac{6 + x}{15 + x} = \\frac{1}{2}$ gives $12 + 2x = 15 + x$, so $x = 3$. Adding red marbles changes the top AND the bottom.
+
+### Comparing Two Groups in a Larger Table
+
+| | Bus | Car | Walk | Total |
+|---|---|---|---|---|
+| Grade 9 | $60$ | $30$ | $30$ | $120$ |
+| Grade 10 | $40$ | $60$ | $60$ | $160$ |
+
+**How many times as likely is a Grade 9 student to take the bus as a Grade 10 student?**
+
+Grade 9: $\\frac{60}{120} = 0.5$. Grade 10: $\\frac{40}{160} = 0.25$. So $0.5 \\div 0.25 = 2$ times as likely. Each fraction uses its own ROW total.`
     },
     {
       id: 'psd6-quiz2',
@@ -139,21 +151,15 @@ $500 \\times 0.42 = 210$ people.
     {
       id: 'psd6-summary',
       type: 'text' as const,
-      content: `## Part 6 Summary: Probability
+      content: `## Key Takeaways — Counts and Two-Step Probability
 
-| Question type | Setup | Key words |
-|---|---|---|
-| Basic | Favorable ÷ total | "probability of" |
-| NOT | Count the other outcomes (or 1 minus) | "not", "does not" |
-| Table, unrestricted | Cell ÷ grand total | "from all…" |
-| Table, restricted | Cell ÷ row or column total | "from those who…" |
-| Compare groups | Compute each group's rate | "more likely" |
-| Predict a count | Total × proportion | "how many would you expect" |
-
-- The word **"from"** names your denominator — that's the whole skill
-- The SAT never uses P(A|B) or ∪/∩ symbols — everything is words and tables
-
-*Next: Comprehensive review and mixed practice →*`
+| Question | Move |
+|---|---|
+| "How many would you expect?" | Fraction from the sample $\\times$ size of the new group |
+| A missing table entry | Fill it from a row or column total first |
+| "A or B" | Add, then subtract the overlap |
+| Two draws without replacement | Multiply; the second fraction has one fewer on top and bottom |
+| Choose a box, then draw | Multiply along each path, then add the paths |`
     }
   ]
 };

@@ -168,10 +168,11 @@ describe('study course (BC student on an AB topic)', () => {
 
   it('an AB card unlock lands in the BC deck when the student has BC mode', () => {
     const targets = unlockTargetContexts({ activeContext: 'personal', topicCourseSlug: AB, hasTopicCourseMode: false, containingCourseModes: [BC] })
-    expect(targets).toEqual(['personal', `course:${BC}`])
+    // The topic's own subject deck is always a target (owner, 2026-12-07), plus the BC deck that includes it.
+    expect(targets).toEqual(['personal', `course:${AB}`, `course:${BC}`])
     expect(unlockTargetContexts({ activeContext: `course:${BC}`, topicCourseSlug: AB })).toContain(`course:${BC}`)
     // Never the other way: a BC topic does not land in an AB deck.
-    expect(unlockTargetContexts({ activeContext: `course:${AB}`, topicCourseSlug: BC })).toEqual(['personal'])
+    expect(unlockTargetContexts({ activeContext: `course:${AB}`, topicCourseSlug: BC })).toEqual(['personal', `course:${BC}`])
   })
 })
 

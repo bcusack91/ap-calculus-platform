@@ -1,9 +1,9 @@
 /**
- * SAT Advanced Math, cut into one topic per one-hour lesson
+ * SAT math, cut into one topic per one-hour lesson
  * (src/lib/sat-topic-split.ts). Idempotent; a dry run unless APPLY=1.
  *
- *  1. Creates the new Topic rows in the Advanced Math category and sets every
- *     Advanced Math topic's title, description and order.
+ *  1. Creates the new Topic rows in their categories and sets every one-hour
+ *     topic's title, description and order.
  *  2. Moves each old topic's flashcards to the topic that now teaches them
  *     (prisma/sat-split/cards-map.json; rows are re-pointed, so students'
  *     review progress stays with the card).
@@ -12,16 +12,16 @@
  * The retired Topic rows stay (their pools, attempts and history are still
  * used); they are hidden and redirected by src/lib/legacy-topic-redirects.ts.
  *
- *   npx tsx prisma/split-sat-advanced-math.ts                      # local, dry run
- *   APPLY=1 npx tsx prisma/split-sat-advanced-math.ts              # local
- *   PROD=1 CREATE_ONLY=1 APPLY=1 npx tsx prisma/split-sat-advanced-math.ts   # prod, step 1 only (before the deploy)
- *   PROD=1 APPLY=1 npx tsx prisma/split-sat-advanced-math.ts       # prod, all steps (after the deploy)
+ *   npx tsx prisma/split-sat-math.ts                      # local, dry run
+ *   APPLY=1 npx tsx prisma/split-sat-math.ts              # local
+ *   PROD=1 CREATE_ONLY=1 APPLY=1 npx tsx prisma/split-sat-math.ts   # prod, step 1 only (before the deploy)
+ *   PROD=1 APPLY=1 npx tsx prisma/split-sat-math.ts       # prod, all steps (after the deploy)
  */
 import { config } from 'dotenv'
 config({ path: process.env.PROD ? '.env' : '.env.local', override: true })
 import fs from 'fs'
 import { PrismaClient } from '@prisma/client'
-import { SAT_ADVANCED_MATH_TOPICS, SAT_SPLIT_TOPICS } from '../src/lib/sat-topic-split'
+import { SAT_SPLIT_SECTIONS, SAT_SPLIT_TOPICS, SAT_SPLIT_TOPIC_LIST } from '../src/lib/sat-topic-split'
 
 const APPLY = process.env.APPLY === '1'
 const CREATE_ONLY = process.env.CREATE_ONLY === '1'
@@ -29,29 +29,30 @@ const prisma = new PrismaClient()
 
 async function main() {
   console.log(`${process.env.PROD ? 'PRODUCTION' : 'local'} database, ${APPLY ? 'APPLYING' : 'dry run'}${CREATE_ONLY ? ' (create only)' : ''}`)
-  const category = await prisma.category.findUnique({ where: { slug: 'sat-passport-advanced-math' }, select: { id: true } })
-  if (!category) throw new Error('no Advanced Math category')
-
-  // 1. Topic rows.
-  for (const [i, t] of SAT_ADVANCED_MATH_TOPICS.entries()) {
-    const order = i + 1
-    const existing = await prisma.topic.findUnique({ where: { slug: t.slug }, select: { id: true, title: true, description: true, order: true } })
-    if (!existing) {
-      console.log(`create  ${t.slug} (${order}) ${t.title}`)
-      if (APPLY) await prisma.topic.create({ data: { slug: t.slug, title: t.title, description: t.description, order, categoryId: category.id, textContent: `# ${t.title}\n\n${t.description}` } })
-    } else if (existing.title !== t.title || existing.description !== t.description || existing.order !== order) {
-      console.log(`update  ${t.slug} (${existing.order} → ${order}) "${existing.title}" → "${t.title}"`)
-      if (APPLY) await prisma.topic.update({ where: { id: existing.id }, data: { title: t.title, description: t.description, order } })
+  // 1. Topic rows, section by section.
+  for (const section of SAT_SPLIT_SECTIONS) {
+    const category = await prisma.category.findUnique({ where: { slug: section.category }, select: { id: true } })
+    if (!category) throw new Error(`no category ${section.category}`)
+    for (const [i, t] of section.topics.entries()) {
+      const order = i + 1
+      const existing = await prisma.topic.findUnique({ where: { slug: t.slug }, select: { id: true, title: true, description: true, order: true } })
+      if (!existing) {
+        console.log(`create  ${t.slug} (${order}) ${t.title}`)
+        if (APPLY) await prisma.topic.create({ data: { slug: t.slug, title: t.title, description: t.description, order, categoryId: category.id, textContent: `# ${t.title}\n\n${t.description}` } })
+      } else if (existing.title !== t.title || existing.description !== t.description || existing.order !== order) {
+        console.log(`update  ${t.slug} (${existing.order} → ${order}) "${existing.title}" → "${t.title}"`)
+        if (APPLY) await prisma.topic.update({ where: { id: existing.id }, data: { title: t.title, description: t.description, order } })
+      }
     }
   }
   if (CREATE_ONLY) return
 
   // 2. Cards.
   const cardsMap = JSON.parse(fs.readFileSync('prisma/sat-split/cards-map.json', 'utf8')) as Record<string, Record<string, string>>
-  const topicId = new Map((await prisma.topic.findMany({ where: { slug: { in: SAT_ADVANCED_MATH_TOPICS.map((t) => t.slug) } }, select: { id: true, slug: true } })).map((t) => [t.slug, t.id]))
+  const topicId = new Map((await prisma.topic.findMany({ where: { slug: { in: SAT_SPLIT_TOPIC_LIST.map((t) => t.slug) } }, select: { id: true, slug: true } })).map((t) => [t.slug, t.id]))
   for (const [base, fronts] of Object.entries(cardsMap)) {
     // Cards still on the old topic, and cards already moved (so a changed map re-homes them).
-    const here = [base, ...SAT_ADVANCED_MATH_TOPICS.map((t) => t.slug)]
+    const here = [base, ...SAT_SPLIT_TOPIC_LIST.map((t) => t.slug)]
     const cards = (await prisma.flashcard.findMany({ where: { topic: { slug: { in: here } }, videoDeck: null }, select: { id: true, front: true, topicId: true, topic: { select: { slug: true } } } }))
       .filter((c) => c.topic.slug === base || fronts[c.front] !== undefined)
     const moved = new Map<string, number>()

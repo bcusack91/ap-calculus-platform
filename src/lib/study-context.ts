@@ -77,53 +77,96 @@ export function courseSlugOfContext(key: string): string | null {
 /**
  * Which decks a topic's cards belong in.
  *
- * A `course:<slug>` deck holds ONLY that course's cards: studying SAT while
- * "MCAT Prep" was the active mode used to file SAT cards into the MCAT deck
- * (and vice versa), because the unlock wrote into whatever mode was active.
- * The rules now:
- *   - `personal` ALWAYS — it is the "everything" deck (owner decision).
- *   - the topic's OWN course mode, when the student has that mode.
- *   - the active deck when it is a class deck (a classroom may legitimately
- *     span courses) — never a different course's mode.
- *   - the mode of a course that INCLUDES the topic's course (src/lib/course-includes.ts:
- *     AP Calculus BC for an AB topic), when the student has that mode or it is
- *     active: AB lessons are BC lessons too, so a BC student's AB cards belong
- *     in the BC deck. `containingCourseModes` lists those the student has.
+ * Owner, 2026-12-07 (students who take several classes with one teacher):
+ * a card earned anywhere is filed in THREE places, so a student can review
+ * one class, one subject, or everything:
+ *   - `personal` ALWAYS — the "everything" deck.
+ *   - the topic's OWN `course:<slug>` deck ALWAYS (the subject deck, e.g.
+ *     "SAT Prep"). Never another course's deck: studying SAT while "MCAT
+ *     Prep" was active used to file SAT cards into the MCAT deck.
+ *   - every CLASS deck the topic belongs to (`classContexts`, see
+ *     classDecksForTopic): a class that presented the topic to the student or
+ *     that teaches the topic's course, plus the active deck when it is a
+ *     class deck (a classroom may span courses).
+ *   - the deck of a course that INCLUDES the topic's course
+ *     (src/lib/course-includes.ts: AP Calculus BC for an AB topic), when the
+ *     student has that deck or it is active.
+ * `hasTopicCourseMode` is kept for callers and no longer changes the result.
  */
 export function unlockTargetContexts(opts: {
   activeContext: string
   topicCourseSlug?: string | null
   hasTopicCourseMode?: boolean
   containingCourseModes?: string[]
+  classContexts?: string[]
 }): string[] {
-  const { activeContext, topicCourseSlug, hasTopicCourseMode, containingCourseModes = [] } = opts
+  const { activeContext, topicCourseSlug, containingCourseModes = [], classContexts = [] } = opts
   const targets = new Set<string>([PERSONAL_CONTEXT])
-  const topicCourseKey = topicCourseSlug ? `course:${topicCourseSlug}` : null
-  if (topicCourseKey && (hasTopicCourseMode || activeContext === topicCourseKey)) {
-    targets.add(topicCourseKey)
-  }
   if (topicCourseSlug) {
+    targets.add(`course:${topicCourseSlug}`)
     for (const container of coursesContaining(topicCourseSlug).slice(1)) {
       const key = `course:${container}`
       if (containingCourseModes.includes(container) || activeContext === key) targets.add(key)
     }
   }
+  for (const key of classContexts) if (isClassContext(key)) targets.add(key)
   if (isClassContext(activeContext)) targets.add(activeContext)
   return [...targets]
 }
 
+/** What decides whether a class deck holds a topic's cards (one row per active class of the student). */
+export interface StudentClassDeck {
+  classroomId: string
+  /** Course slugs assigned to the class. */
+  courses: ReadonlySet<string>
+  /** Topic slugs whose slide deck the class presented in a session this student attended. */
+  presented: ReadonlySet<string>
+}
+
+/** The student's active classes, with what each one teaches and has presented to them. */
+export async function studentClassDecks(userId: string): Promise<StudentClassDeck[]> {
+  const memberships = await prisma.classroomMember.findMany({
+    where: { userId, isActive: true, classroom: { isActive: true } },
+    select: { classroomId: true, classroom: { select: { courses: { select: { courseSlug: true } } } } },
+  })
+  if (memberships.length === 0) return []
+  const decks = await prisma.slideDeck.findMany({
+    where: { session: { classroomId: { in: memberships.map((m) => m.classroomId) }, attendance: { some: { userId } } } },
+    select: { topicSlug: true, session: { select: { classroomId: true } } },
+  })
+  return memberships.map((m) => ({
+    classroomId: m.classroomId,
+    courses: new Set(m.classroom.courses.map((c) => c.courseSlug)),
+    presented: new Set(decks.filter((d) => d.session.classroomId === m.classroomId).map((d) => d.topicSlug)),
+  }))
+}
+
 /**
- * `unlockTargetContexts` with the two DB lookups it needs: the student's
- * active mode, and whether they already have the topic's course mode (stored
- * as their mode, or holding cards already).
+ * The class decks a topic's cards belong in: a class that teaches the topic's
+ * course, or that presented the topic (under this slug or a retired slug it
+ * replaced, `topicSlugs`) in a session the student attended.
+ */
+export function classDecksForTopic(classes: readonly StudentClassDeck[], topicCourseSlug: string | null | undefined, topicSlugs: readonly string[]): string[] {
+  return classes
+    .filter((c) => (topicCourseSlug && c.courses.has(topicCourseSlug)) || topicSlugs.some((s) => c.presented.has(s)))
+    .map((c) => `class:${c.classroomId}`)
+}
+
+/**
+ * `unlockTargetContexts` with the lookups it needs: the student's active
+ * deck, the containing-course decks they have, and their classes. Pass the
+ * topic's slug(s) (`topicSlugs`: the slug and any retired slug it replaced)
+ * so a class that presented the topic gets its cards.
  */
 export async function resolveUnlockContexts(
   userId: string,
   topicCourseSlug: string | null | undefined,
+  topicSlugs: readonly string[] = [],
 ): Promise<{ contexts: string[]; activeContext: string }> {
-  const [activeContext, user] = await Promise.all([
+  const [activeContext, user, classes] = await Promise.all([
     getActiveStudyContext(userId),
     prisma.user.findUnique({ where: { id: userId }, select: { studyContext: true } }),
+    studentClassDecks(userId),
   ])
   const hasMode = async (course: string) => {
     const key = `course:${course}`
@@ -132,16 +175,19 @@ export async function resolveUnlockContexts(
       (await prisma.flashcardProgress.findFirst({ where: { userId, context: key }, select: { id: true } })) !== null
     )
   }
-  let hasTopicCourseMode = false
   const containingCourseModes: string[] = []
   if (topicCourseSlug) {
-    hasTopicCourseMode = await hasMode(topicCourseSlug)
     for (const container of coursesContaining(topicCourseSlug).slice(1)) {
       if (await hasMode(container)) containingCourseModes.push(container)
     }
   }
   return {
-    contexts: unlockTargetContexts({ activeContext, topicCourseSlug, hasTopicCourseMode, containingCourseModes }),
+    contexts: unlockTargetContexts({
+      activeContext,
+      topicCourseSlug,
+      containingCourseModes,
+      classContexts: classDecksForTopic(classes, topicCourseSlug, topicSlugs),
+    }),
     activeContext,
   }
 }

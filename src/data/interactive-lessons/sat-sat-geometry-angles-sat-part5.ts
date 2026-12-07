@@ -137,6 +137,77 @@ If dimensions are scaled by factor $k$:
       }
     },
     {
+      id: 'geo5-text3',
+      type: 'text' as const,
+      content: `## Hard 3D Set-Ups
+
+### Prisms: Cross-Section Times Length
+
+Any prism has volume $V = (\\text{area of the cross-section}) \\times \\text{length}$, whatever the shape of the cross-section.
+
+| Solid | Cross-section | Volume |
+|---|---|---|
+| Trough $12$ ft long, triangular end $4$ ft wide and $3$ ft deep | $\\frac{1}{2}(4)(3) = 6$ | $6 \\times 12 = 72$ ft³ |
+| Bar $10$ long, trapezoid end with parallel sides $2$ and $4$, height $3$ | $\\frac{1}{2}(2 + 4)(3) = 9$ | $9 \\times 10 = 90$ |
+
+### Worked Example 3: Build It, Cut It, Recast It
+
+| Situation | Set-up | Result |
+|---|---|---|
+| A cone of height $4$ sits on a cylinder of height $10$; both have radius $3$ | Add the volumes: $90\\pi + \\frac{1}{3}\\pi(9)(4)$ | $102\\pi$ |
+| A hole of radius $1$ is drilled through the $4$-cm side of a $10 \\times 6 \\times 4$ block | Subtract: $240 - \\pi(1)^2(4)$ | $240 - 4\\pi \\approx 227.4$ cm³ |
+| A sphere of radius $6$ is melted into a cylinder of radius $4$ | Volumes equal: $288\\pi = 16\\pi h$ | $h = 18$ |
+
+**Mass** $=$ density $\\times$ volume, and **time to fill** $=$ volume $\\div$ rate. Do the geometry first, then that one extra step. When something is sold in whole units (cans of paint, bags of soil), round UP.
+
+**Hollow and ring shapes:** subtract the inside from the outside. A planter with outer radius $30$ cm and walls $5$ cm thick has inner radius $25$ cm; a $2$-m path around a circular garden of radius $8$ m covers $\\pi(10^2 - 8^2) = 36\\pi$ m². **Surface of a built solid:** count only the faces you can touch (a face glued to another solid is gone), and use the SLANT height for the sloping faces of a cone or pyramid.
+
+### Worked Example 4: Slant Heights and Space Diagonals
+
+| Step | Work |
+|---|---|
+| **Cone with radius $6$ and slant height $10$** | The height is a leg: $h = \\sqrt{10^2 - 6^2} = 8$, so $V = \\frac{1}{3}\\pi(36)(8) = 96\\pi$ |
+| **Longest rod in a $2 \\times 3 \\times 6$ box** | $d = \\sqrt{2^2 + 3^2 + 6^2} = \\sqrt{49} = 7$ |
+| **Diagonal of a cube with edge $s$** | $d = s\\sqrt{3}$ |
+
+### Worked Example 5: Scaling Without Recomputing
+
+| Change | Multiply the volume by | Result |
+|---|---|---|
+| Radius of a cylinder up $20\\%$, height down $25\\%$ | $(1.2)^2(0.75) = 1.08$ | Up $8\\%$ |
+| Two similar solids with surface areas in ratio $4 : 9$ | Lengths $2 : 3$, so volumes $8 : 27$ | Larger is $\\frac{27}{8}$ times |
+| A cone filled to $\\frac{2}{3}$ of its height | $\\left(\\frac{2}{3}\\right)^3 = \\frac{8}{27}$ | Holds $\\frac{8}{27}$ of its capacity |
+
+Two similar flat figures work the same way one step down: sides in ratio $2 : 5$ means areas in ratio $4 : 25$.`
+    },
+    {
+      id: 'geo5-quiz3',
+      type: 'multiple-choice' as const,
+      content: '**Hard 3D Set-Ups** 🎯',
+      exercise: {
+        questions: [
+          {
+            question: 'A solid is made of a cylinder with radius $2$ and height $5$ and a hemisphere of radius $2$ on top. What is its volume?',
+            options: ['$\\frac{76\\pi}{3}$', '$\\frac{92\\pi}{3}$', '$28\\pi$', '$20\\pi$'],
+            correctAnswer: 0,
+            explanation: 'Cylinder: $\\pi(4)(5) = 20\\pi$. Hemisphere: $\\frac{2}{3}\\pi(8) = \\frac{16\\pi}{3}$. Total $\\frac{76\\pi}{3}$. $\\frac{92\\pi}{3}$ adds a whole sphere.'
+          },
+          {
+            question: 'A cone-shaped cup is held point down and filled with water to half of its height. What fraction of the cup\'s capacity is filled?',
+            options: ['$\\frac{1}{8}$', '$\\frac{1}{2}$', '$\\frac{1}{4}$', '$\\frac{1}{3}$'],
+            correctAnswer: 0,
+            explanation: 'The water is a smaller cone similar to the cup, with every length halved, so its volume is $\\left(\\frac{1}{2}\\right)^3 = \\frac{1}{8}$ of the cup\'s.'
+          },
+          {
+            question: 'What is the length of the longest straight rod that fits inside a box measuring $3$ by $4$ by $12$?',
+            options: ['$13$', '$19$', '$12$', '$15$'],
+            correctAnswer: 0,
+            explanation: '$d = \\sqrt{3^2 + 4^2 + 12^2} = \\sqrt{169} = 13$. $19$ adds the three edges.'
+          }
+        ]
+      }
+    },
+    {
       id: 'geo5-dropdown',
       type: 'dropdown-select' as const,
       content: '**3D Figure Identification** — Match the description to the correct formula or value.',
@@ -157,7 +228,7 @@ If dimensions are scaled by factor $k$:
     {
       id: 'geo5-summary',
       type: 'text' as const,
-      content: `## Part 5 Summary: Volume & Surface Area
+      content: `### Key Takeaways — Volume & Surface Area
 
 | Shape | Volume | Surface Area |
 |---|---|---|
@@ -167,15 +238,13 @@ If dimensions are scaled by factor $k$:
 | Cone | $\\frac{1}{3}\\pi r^2 h$ | $\\pi r^2 + \\pi r l$ ($l$ = slant) |
 | Sphere | $\\frac{4}{3}\\pi r^3$ | $4\\pi r^2$ |
 
-### Scaling Rules
+**Scaling Rules**
 - Lengths $\\times k$, Areas $\\times k^2$, Volumes $\\times k^3$
 
-### SAT Strategy
+**SAT Strategy**
 - **"Pour from shape A to shape B"** → Set volumes equal and solve.
 - **Watch units** — if radius is in cm and height in m, convert first.
-- Cone = $\\frac{1}{3}$ cylinder; hemisphere = $\\frac{1}{2} \\times \\frac{4}{3}\\pi r^3 = \\frac{2}{3}\\pi r^3$.
-
-*Next: Coordinate geometry — distance, midpoint, and circle equations →*`
+- Cone = $\\frac{1}{3}$ cylinder; hemisphere = $\\frac{1}{2} \\times \\frac{4}{3}\\pi r^3 = \\frac{2}{3}\\pi r^3$.`
     }
   ]
 };

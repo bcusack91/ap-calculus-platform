@@ -140,6 +140,68 @@ A **perpendicular bisector** of a segment passes through its midpoint at a right
       }
     },
     {
+      id: 'le4-text3',
+      type: 'text' as const,
+      content: `### Parallel, Perpendicular, the Same Line, or None of These?
+
+Put both lines in slope-intercept form and compare.
+
+| Slopes | $y$-intercepts | The lines are |
+|--------|----------------|---------------|
+| Equal | Different | Parallel |
+| Equal | Equal | The same line |
+| Product is $-1$ | Any | Perpendicular |
+| Anything else | Any | Neither: they cross once, not at a right angle |
+
+### Worked Example 5 — Compare Two Lines in Standard Form
+
+**How are $2x + 3y = 6$ and $3x - 2y = 8$ related?**
+
+| Step | Work |
+|------|------|
+| First line | $y = -\\frac{2}{3}x + 2$ |
+| Second line | $y = \\frac{3}{2}x - 4$ |
+| Multiply the slopes | $-\\frac{2}{3} \\cdot \\frac{3}{2} = -1$ |
+| Conclusion | Perpendicular |
+
+### Worked Example 6 — A Line Through a Point, Parallel to Another
+
+**Which line passes through $(-1, -1)$ and is parallel to $y = -3x + 5$?**
+
+| Step | Work |
+|------|------|
+| Same slope | $m = -3$ |
+| Point-slope form | $y + 1 = -3(x + 1)$ |
+| Simplify | $y = -3x - 4$ |`
+    },
+    {
+      id: 'le4-quiz3',
+      type: 'multiple-choice' as const,
+      content: '**Comparing Lines** 🎯',
+      exercise: {
+        questions: [
+          {
+            question: 'How are the lines $y = \\frac{1}{2}x + 3$ and $x - 2y = 8$ related?',
+            options: ['They are parallel', 'They are perpendicular', 'They are the same line', 'They cross at exactly one point, not at a right angle'],
+            correctAnswer: 0,
+            explanation: 'The second line is $y = \\frac{1}{2}x - 4$. The slopes are equal and the $y$-intercepts differ, so the lines are parallel.'
+          },
+          {
+            question: 'Which line is perpendicular to $4x + y = 7$?',
+            options: ['$y = \\frac{1}{4}x - 2$', '$y = -4x + 1$', '$y = 4x + 7$', '$y = -\\frac{1}{4}x + 3$'],
+            correctAnswer: 0,
+            explanation: 'The line $4x + y = 7$ has slope $-4$, so a perpendicular line has slope $\\frac{1}{4}$ (the negative reciprocal). $y = -4x + 1$ is parallel to it.'
+          },
+          {
+            question: 'Which equation is a line through $(2, 1)$ that is parallel to $y = 5x - 3$?',
+            options: ['$y = 5x - 9$', '$y = 5x + 1$', '$y = -\\frac{1}{5}x + 1$', '$y = 5x - 3$'],
+            correctAnswer: 0,
+            explanation: 'The slope is $5$: $y - 1 = 5(x - 2)$ gives $y = 5x - 9$. $y = 5x + 1$ has the right slope but does not pass through $(2, 1)$.'
+          }
+        ]
+      }
+    },
+    {
       id: 'le4-dropdown',
       type: 'dropdown-select' as const,
       content: '**Classify Line Relationships** 🔍\n\nFor each pair of lines, determine their relationship.',

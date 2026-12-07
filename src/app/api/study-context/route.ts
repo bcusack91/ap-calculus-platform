@@ -4,6 +4,7 @@ import { prisma } from '@/lib/prisma'
 import { courseTopicWhere } from '@/lib/course-includes'
 import { getActiveStudyContext, isCourseContext, listStudyContexts, validateContext } from '@/lib/study-context'
 import { maybeUnlockFlashcards } from '@/lib/flashcard-unlock'
+import { syncStudentDecks } from '@/lib/flashcard-deck-sync'
 
 /**
  * GET  /api/study-context — the user's active study mode + every mode they can
@@ -87,6 +88,14 @@ export async function PUT(req: NextRequest) {
     } catch (backfillError) {
       console.error('course-mode unlock backfill failed (non-fatal):', backfillError)
     }
+  }
+
+  // Every card the student already holds belongs in its class and subject
+  // decks too (owner, 2026-12-07): a deck entered for the first time is not empty.
+  try {
+    await syncStudentDecks(userId)
+  } catch (syncError) {
+    console.error('deck sync failed (non-fatal):', syncError)
   }
 
   return NextResponse.json({ active: context })

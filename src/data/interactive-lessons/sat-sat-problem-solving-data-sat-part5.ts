@@ -8,31 +8,47 @@ export const satProbSolvDataPart5Data = {
 
 **Part 5 of 7 — Interpreting Trends and Making Predictions**
 
-### Reading Scatterplots
-- **Positive association**: as x increases, y increases (upward trend)
-- **Negative association**: as x increases, y decreases (downward trend)
-- **No association**: no visible pattern
-
-### Line/Curve of Best Fit
-The line that follows the overall trend of the points as closely as possible. Key interpretations:
-- **Slope** = rate of change (For each 1-unit increase in x, y changes by [slope])
-- **y-intercept** = predicted y-value when x = 0
-
 ### Making Predictions
-Use the equation to predict values:
-- If y = 2.3x + 15 models study hours vs. test score:
-- 10 hours → predicted score: 2.3(10) + 15 = **38**
+
+Substitute into the line of best fit. To go the other way, set the equation equal to the value you want and solve for $x$.
 
 ### Interpolation vs. Extrapolation
-- **Interpolation** (within data range): reliable predictions
-- **Extrapolation** (beyond data range): unreliable — the trend may not continue
 
-### Residuals
-Residual = actual – predicted
-- **Positive residual**: actual is above the line
-- **Negative residual**: actual is below the line
-- Random residuals → good model
-- Patterned residuals (curved) → wrong model type`
+- **Interpolation:** predicting INSIDE the range of the data. Usually reliable.
+- **Extrapolation:** predicting OUTSIDE the range of the data. Risky: the pattern may not continue.
+
+### Worked Example 1 — Predict, Then Solve Backward
+
+**A line of best fit is $y = 2.5x + 12$.**
+
+| Question | Work | Answer |
+|----------|------|--------|
+| Predicted $y$ when $x = 8$ | $2.5(8) + 12$ | $32$ |
+| The $x$ for which the line predicts $47$ | $2.5x + 12 = 47$ | $x = 14$ |
+
+### Worked Example 2 — A Change, and the Slope in Other Units
+
+**A machine's water use is modeled by $v = 12.5h + 3$, with $v$ in liters and $h$ in hours.**
+
+| Question | Work | Answer |
+|----------|------|--------|
+| Change in predicted $v$ when $h$ goes up by $4$ | $12.5 \\times 4$ | $50$ liters |
+| The slope in milliliters per hour | $12.5 \\times 1000$ | $12{,}500$ |
+| Difference between predictions at $h = 10$ and $h = 6$ | $12.5 \\times (10 - 6)$ | $50$ liters |
+
+> **SAT Tip:** The difference between two predictions is the slope times the difference in $x$. The intercept cancels, so you never need it.
+
+### Worked Example 3 — "Years Since" Models
+
+**The number of registered electric vehicles in a city is modeled by $E = 600t + 400$, where $t$ is the number of years since $2010$. In what year does the model first predict more than $4{,}000$ vehicles?**
+
+| Step | Work |
+|------|------|
+| Set up | $600t + 400 > 4000$ |
+| Solve | $t > 6$ |
+| First whole year past $6$ | $t = 7$, the year $2017$ |
+
+> **SAT Tip:** $t$ is years SINCE the start year, so add it to that year. The intercept, $400$, is the predicted value in $2010$ itself.`
     },
     {
       id: 'psd5-q1',
@@ -48,41 +64,75 @@ Residual = actual – predicted
       explanation: 'Predicted score = 5.2(8) + 42 = 41.6 + 42 = 83.6. Actual score = 90. Residual = actual − predicted = 90 − 83.6 = 6.4. Positive residual means the student scored above the predicted value.'
     },
     {
+      id: 'psd5-quiz1b',
+      type: 'multiple-choice' as const,
+      content: '**Using the Model** 🎯',
+      exercise: {
+        questions: [
+          {
+            question: 'A line of best fit is $y = 3.5x + 20$. For what value of $x$ does the line predict $y = 62$?',
+            options: ['$12$', '$237$', '$23.4$', '$42$'],
+            correctAnswer: 0,
+            explanation: 'Set $3.5x + 20 = 62$, so $3.5x = 42$ and $x = 12$. $237$ substitutes $62$ for $x$ instead of $y$; $42$ stops one step early.'
+          },
+          {
+            question: 'A model built from data with $x$ between 10 and 40 is used to predict $y$ at $x = 95$. This prediction is best described as:',
+            options: ['An extrapolation, so it may be unreliable', 'An interpolation, so it is reliable', 'A residual, so it measures error', 'An outlier, so it should be removed'],
+            correctAnswer: 0,
+            explanation: '$95$ is far outside the range of the data, so the prediction is an extrapolation: the pattern may not continue there.'
+          }
+        ]
+      }
+    },
+    {
       id: 'psd5-text2',
       type: 'text' as const,
-      content: `## Deep Dive: Scatterplot Analysis
+      content: `### Outliers
 
-### Worked Example 1: Interpreting Slope in Context
+An **outlier** is a point that falls far from the general pattern of the scatterplot.
+
+| Where the outlier is | Effect on the line of best fit | Effect on the association |
+|----------------------|--------------------------------|---------------------------|
+| At a far-left or far-right $x$, off the pattern | Pulls that end of the line toward itself, so the SLOPE changes | Weaker |
+| Near the middle $x$-values, far above or below | Slides the whole line up or down a little; slope barely changes | Weaker |
+| Removed from the data | The line returns to the pattern of the rest | Stronger |
+
+### Worked Example 3 — An Outlier at the End
+
+**A scatterplot of $20$ points shows a positive linear association. A new point is added at the largest $x$-value, far BELOW the pattern. What happens to the slope of the line of best fit?**
+
+The right end of the line is pulled down, so the slope decreases (the line is less steep), and the association is weaker.
+
+### Worked Example 4 — A Line Through Two Points
+
+**A line of best fit passes through $(2, 30)$ and $(10, 54)$. Find the residual of the data point $(6, 45)$.**
 
 | Step | Work |
-|---|---|
-| **Model** | $y = 3.5x + 120$ where $x$ = years of experience, $y$ = weekly earnings (\\$) |
-| **Slope meaning** | For each additional year of experience, weekly earnings increase by \\$3.50. |
-| **y-intercept** | A worker with 0 years of experience earns \\$120/week. |
-| **SAT phrasing** | "The estimated increase in weekly earnings for each additional year of experience" |
+|------|------|
+| Slope | $\\frac{54 - 30}{10 - 2} = 3$ |
+| Equation | $y - 30 = 3(x - 2)$ → $y = 3x + 24$ |
+| Predicted at $x = 6$ | $3(6) + 24 = 42$ |
+| Residual | actual $-$ predicted $= 45 - 42 = 3$ |
 
-### Worked Example 2: Choosing the Best Model
+### Worked Example 5 — Two Points at the Same $x$
 
-| Data Pattern | Best Model | How to Tell |
-|---|---|---|
-| Straight upward trend | Linear ($y = mx + b$) | Residuals are random |
-| Curve (increasing rate) | Exponential ($y = ab^x$) | Residuals show U-pattern for linear |
-| Curve (decreasing rate) | Growth that slows, such as $y = a\\sqrt{x}$ | Curve levels off |
-| Ups and downs | Quadratic ($y = ax^2 + bx + c$) | Parabolic residual pattern |
+**The line of best fit is $y = 4x + 10$. One data point with $x = 5$ has a residual of $3$. A second data point with $x = 5$ has $y = 26$. What is its residual?**
 
-### Worked Example 3: Describing an Association in Words
+| Step | Work |
+|------|------|
+| Predicted at $x = 5$ | $4(5) + 10 = 30$ |
+| First point | $30 + 3 = 33$ (not needed for the answer) |
+| Second point's residual | $26 - 30 = -4$ |
 
-The SAT describes an association in words: direction, form, and strength.
+### Worked Example 6 — Which Model Fits Better?
 
-| What the scatterplot looks like | How to describe it |
-|---|---|
-| Points lie close to a rising line | Strong positive linear association |
-| Points loosely follow a rising line, widely scattered | Weak positive linear association |
-| Points lie close to a falling line | Strong negative linear association |
-| Points follow a curve | Nonlinear association |
-| Points form a cloud with no upward or downward trend | No clear association |
+**Model A has residuals $3, -2, 4, -3$. Model B has residuals $1, -1, 0.5, -1.5$.**
 
-> **SAT key fact:** strength is how closely the points follow the trend, not how steep the trend is. A steep line with widely scattered points is a weak association; a gentle line that the points hug is a strong one.`
+Model B fits better: its residuals are smaller in SIZE, so its predictions are closer to the data. Do not add the residuals: positives and negatives cancel, and a sum near zero says nothing about fit.
+
+### When Two Lines of Best Fit Predict the Same Value
+
+Set the two equations equal. For $c = 100 - 8h$ and $c = 90 - 6h$: $100 - 8h = 90 - 6h$, so $h = 5$.`
     },
     {
       id: 'psd5-quiz2',
@@ -132,21 +182,15 @@ The SAT describes an association in words: direction, form, and strength.
     {
       id: 'psd5-summary',
       type: 'text' as const,
-      content: `## Part 5 Summary: Scatterplots & Best Fit
+      content: `## Key Takeaways — Predictions and Outliers
 
-| Concept | Key Fact |
+| Idea | What to remember |
 |---|---|
-| Slope | Rate of change in context |
-| y-intercept | Predicted value when $x = 0$ |
-| Residual | Actual − predicted |
-| Direction | Positive (rising) or negative (falling) trend |
-| Strength | How closely the points follow the trend |
-| Random residuals | Good model fit |
-| Patterned residuals | Try different model type |
-| Interpolation | Reliable (within data range) |
-| Extrapolation | Unreliable (beyond data range) |
-
-*Next: Probability →*`
+| Prediction | Substitute; to go backward, set equal and solve |
+| Extrapolation | Outside the data range: risky |
+| Residual | actual $-$ predicted; positive means the point is above the line |
+| Outlier at the end | Changes the slope |
+| Better model | Smaller residuals in size; no pattern in the residual plot |`
     }
   ]
 };

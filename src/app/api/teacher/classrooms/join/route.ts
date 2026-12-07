@@ -1,4 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server'
+import { syncStudentDecks } from '@/lib/flashcard-deck-sync'
 import { auth } from '@/lib/auth'
 import { prisma } from '@/lib/prisma'
 
@@ -56,6 +57,7 @@ export async function POST(req: NextRequest) {
       where: { id: user.id, studyContext: 'personal' },
       data: { studyContext: `class:${classroom.id}` },
     })
+    await syncStudentDecks(user.id).catch((e) => console.error('deck sync failed (non-fatal):', e))
     return NextResponse.json({
       success: true,
       classroom: { name: classroom.name, teacher: classroom.teacher?.name },
@@ -76,6 +78,8 @@ export async function POST(req: NextRequest) {
     where: { id: user.id, studyContext: 'personal' },
     data: { studyContext: `class:${classroom.id}` },
   })
+  // Cards already earned on what this class teaches join its deck.
+  await syncStudentDecks(user.id).catch((e) => console.error('deck sync failed (non-fatal):', e))
 
   return NextResponse.json({
     success: true,

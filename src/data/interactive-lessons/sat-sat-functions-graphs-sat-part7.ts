@@ -65,10 +65,10 @@ export const satFunctionsPart7Data = {
             explanation: '$f(3) = 7$. Then $g(3) = f(f(3)) = f(7) = 2(7) + 1 = 15$.'
           },
           {
-            question: 'What is the minimum value of the function $h(x) = 3|x - 2| - 6$?',
-            options: ['$-6$', '$2$', '$0$', '$-2$'],
+            question: 'The function $f$ is linear, with $f(1) = 5$ and $f(4) = 14$. What is the value of $f(6)$?',
+            options: ['$20$', '$18$', '$23$', '$17$'],
             correctAnswer: 0,
-            explanation: 'The vertex of $y = a|x-h| + k$ is at $(h, k)$. Here, vertex is $(2, -6)$. Since $a = 3 > 0$, the function opens up and the minimum value is $-6$ (reached at $x = 2$, which is where the minimum occurs, not its value).'
+            explanation: 'The slope is $\\frac{14 - 5}{4 - 1} = 3$, so $f(x) = 3x + 2$ and $f(6) = 20$. Getting $18$ uses the slope but forgets the $+2$; $23$ adds $9$ again as if $6$ were three more than $4$.'
           },
           {
             question: 'If $f(x) = \\frac{2x + 3}{x - 1}$, which value is NOT in the domain of $f$?',
@@ -116,7 +116,42 @@ $f(2) = 3$, then $f(3) = 8$. Answer: $8$.
 | Expand $f(2x)$ | $3(2x) - 5 = 6x - 5$ |
 | Expand $f(x) + 10$ | $(3x - 5) + 10 = 3x + 5$ |
 | Set equal | $6x - 5 = 3x + 5$ |
-| Solve | $3x = 10$ → $x = 10/3$ |`
+| Solve | $3x = 10$ → $x = 10/3$ |
+
+### Worked Example 5 — Two Functions in a Chain, Solved Backward
+
+**A tank drains so that $V(t) = 6{,}000 - 400t$ gallons remain after $t$ hours. The depth of the water, in feet, is $d(V) = \\frac{V}{1{,}200}$. How many MINUTES after draining starts is the depth $3$ feet?**
+
+| Step | Work |
+|------|------|
+| Start from the output | $d = 3$ → $V = 3 \\times 1{,}200 = 3{,}600$ gallons |
+| Undo the inner function | $6{,}000 - 400t = 3{,}600$ → $t = 6$ hours |
+| Answer in the unit asked | $6 \\times 60 = 360$ minutes |
+
+> **SAT Tip:** In a chain, the output of one function is the input of the next. Going backward, undo the OUTER function first. Here $6$ (hours) and $3{,}600$ (gallons) are both steps on the way.
+
+### Worked Example 6 — A Change Through a Chain
+
+**Making $n$ shirts costs $C(n) = 4n + 150$ dollars, and the price charged for an order that costs $C$ dollars is $P(C) = 1.5C$. An order grows from $20$ shirts to $50$ shirts. By how much does the price rise?**
+
+| Step | Work |
+|------|------|
+| Change in cost | $C(50) - C(20) = 350 - 230 = 120$ dollars |
+| Change in price | $1.5 \\times 120 = 180$ dollars |
+
+In symbols this is $P(C(50)) - P(C(20))$: the ADDITIONAL price of a 50-shirt order rather than a 20-shirt order. The fixed 150 dollars cancels, so only the change matters.
+
+### Worked Example 7 — A Table Inside a Transformation
+
+**The function $f$ has the values $f(1) = 4$, $f(2) = 9$, $f(3) = 7$, $f(4) = 2$ and $f(5) = 6$. The function $g$ is defined by $g(x) = f(x - 4) + 2$. If $g(k) = 9$, what is $k$?**
+
+| Step | Work |
+|------|------|
+| Undo the outside | $f(k - 4) + 2 = 9$ → $f(k - 4) = 7$ |
+| Read the table backward | $f(3) = 7$, so $k - 4 = 3$ |
+| Solve | $k = 7$ |
+
+The same move works for $g(x) = f(2x) + 2$: then $2x = 3$ and $x = 1.5$. The planted choice is $3$, the INPUT of $f$, not the input of $g$.`
     },
     {
       id: 'fn7-quiz2',
@@ -143,10 +178,10 @@ $f(2) = 3$, then $f(3) = 8$. Answer: $8$.
             explanation: '$g(5) = f(5 - 3) + 1 = f(2) + 1 = 4 + 1 = 5$. Forgetting the $+1$ gives 4, subtracting 3 outside the function gives $2^5 - 3 + 1 = 30$, and using $x + 3$ inside gives $2^8 + 1 = 257$.'
           },
           {
-            question: 'If $f(x) = 2|x - 1| - 3$, how many solutions does $f(x) = 5$ have?',
-            options: ['$2$', '$1$', '$0$', '$3$'],
+            question: 'The function $f$ has the values $f(1) = 8$, $f(2) = 3$, $f(3) = 5$ and $f(4) = 10$. If $g(x) = f(x - 2) + 4$ and $g(k) = 9$, what is the value of $k$?',
+            options: ['$5$', '$3$', '$1$', '$7$'],
             correctAnswer: 0,
-            explanation: '$2|x-1| - 3 = 5$ → $2|x-1| = 8$ → $|x-1| = 4$ → $x = 5$ or $x = -3$. Two solutions.'
+            explanation: '$f(k - 2) + 4 = 9$ gives $f(k - 2) = 5$. The table has $f(3) = 5$, so $k - 2 = 3$ and $k = 5$. The value $3$ is the input of $f$, not of $g$; $1$ subtracts the $2$ when it should be added back.'
           }
         ]
       }
