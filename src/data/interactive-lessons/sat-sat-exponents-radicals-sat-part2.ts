@@ -108,7 +108,65 @@ The SAT often asks you to rewrite an expression. Know these equivalences:
 | Step | Work |
 |------|------|
 | Apply $\\sqrt{}$ to each | $\\sqrt{x^4} \\cdot \\sqrt{y^6}$ |
-| Simplify | $x^2 \\cdot |y^3| = x^2 y^3$ (assuming $y \\geq 0$) |`
+| Simplify | $x^2 \\cdot |y^3| = x^2 y^3$ (assuming $y \\geq 0$) |
+
+### Worked Example 5 — A Negative Fractional Exponent on a Fraction
+
+**For positive $x$ and $y$, simplify $\\left(\\frac{32x^{10}}{y^{-5}}\\right)^{-2/5}$.**
+
+| Step | Work |
+|------|------|
+| The negative exponent flips the fraction | $\\left(\\frac{y^{-5}}{32x^{10}}\\right)^{2/5}$ |
+| Apply $\\frac{2}{5}$ to the number | $32^{2/5} = (\\sqrt[5]{32})^{2} = 4$ |
+| Apply it to each variable | $(x^{10})^{2/5} = x^{4}$ and $(y^{-5})^{2/5} = y^{-2}$ |
+| Result | $\\frac{y^{-2}}{4x^{4}} = \\frac{1}{4x^{4}y^{2}}$ |
+
+### Worked Example 6 — A Cube Root With Variables
+
+**For positive $a$ and $b$, write $\\sqrt[3]{40a^{5}b^{9}}$ in simplest radical form.**
+
+| Step | Work |
+|------|------|
+| Split off perfect cubes | $40 = 8 \\cdot 5$, $a^{5} = a^{3} \\cdot a^{2}$, $b^{9} = (b^{3})^{3}$ |
+| Take the cube roots | $\\sqrt[3]{8a^{3}b^{9}} = 2ab^{3}$ |
+| What stays inside | $\\sqrt[3]{5a^{2}}$ |
+| Result | $2ab^{3}\\sqrt[3]{5a^{2}}$ |
+
+> **SAT Tip:** The index is $3$, so exponents come out in groups of THREE. Taking $a^{2}$ out of $a^{5}$ treats it as a square root.
+
+### Worked Example 7 — A Radical Inside a Radical
+
+**If $\\sqrt{3\\sqrt[3]{3}} = 3^{k}$, what is $k$?**
+
+| Step | Work |
+|------|------|
+| Innermost radical | $\\sqrt[3]{3} = 3^{1/3}$ |
+| Multiply by the $3$ beside it | $3 \\cdot 3^{1/3} = 3^{4/3}$ |
+| Outer square root halves the exponent | $\\left(3^{4/3}\\right)^{1/2} = 3^{2/3}$ |
+| Answer | $k = \\frac{2}{3}$ |
+
+### Worked Example 8 — Two Conjugate Fractions
+
+**What is the value of $\\frac{1}{\\sqrt{3} - 1} - \\frac{1}{\\sqrt{3} + 1}$?**
+
+| Step | Work |
+|------|------|
+| Rationalize the first | $\\frac{\\sqrt{3} + 1}{3 - 1} = \\frac{\\sqrt{3} + 1}{2}$ |
+| Rationalize the second | $\\frac{\\sqrt{3} - 1}{3 - 1} = \\frac{\\sqrt{3} - 1}{2}$ |
+| Subtract | $\\frac{(\\sqrt{3} + 1) - (\\sqrt{3} - 1)}{2} = \\frac{2}{2} = 1$ |
+
+### Worked Example 9 — Solving With a Negative Fractional Exponent
+
+**For positive $x$ and $y$, $x^{1/3}y^{-1/2} = 12$ and $x = 64$. What is $y$?**
+
+| Step | Work |
+|------|------|
+| Substitute | $64^{1/3} = 4$, so $4y^{-1/2} = 12$ |
+| Isolate the power | $y^{-1/2} = 3$ |
+| The negative exponent is a reciprocal | $y^{1/2} = \\frac{1}{3}$ |
+| Square | $y = \\frac{1}{9}$ |
+
+> **SAT Tip:** Ignoring the negative sign gives $y = 9$, which will be a choice. So will $3$ and $\\frac{1}{3}$, the values on the way.`
     },
     {
       id: 'er2-quiz2',

@@ -1,0 +1,303 @@
+[
+ {
+  "topicSlug": "sat-quadratic-equations",
+  "front": "To factor $x^{2} + bx + c$, what two numbers are you looking for?",
+  "back": "Two numbers that multiply to $c$ and add to $b$. For $x^{2} + 7x + 12$ they are $3$ and $4$, so it factors as $(x + 3)(x + 4)$ and the solutions are $x = -3$ and $x = -4$. The signs flip when you set each factor equal to zero."
+ },
+ {
+  "topicSlug": "sat-quadratic-equations",
+  "front": "How do you factor $ax^{2} + bx + c$ when $a$ is not $1$?",
+  "back": "Multiply $a \\cdot c$. Find two numbers that multiply to $ac$ and add to $b$, split the middle term with them, then factor by grouping. For $2x^{2} + 7x + 3$: $ac = 6$, the numbers are $1$ and $6$, so $2x^{2} + x + 6x + 3 = x(2x + 1) + 3(2x + 1) = (x + 3)(2x + 1)$."
+ },
+ {
+  "topicSlug": "sat-quadratic-equations",
+  "front": "What is the zero product property, and why does it let you solve a factored quadratic?",
+  "back": "If a product equals zero, at least one factor equals zero. So $(x + 3)(x - 5) = 0$ means $x + 3 = 0$ or $x - 5 = 0$, giving $x = -3$ or $x = 5$. It only works when the other side is $0$: move everything to one side first."
+ },
+ {
+  "topicSlug": "sat-quadratic-equations",
+  "front": "How does a difference of squares, $a^{2} - b^{2}$, factor?",
+  "back": "$a^{2} - b^{2} = (a + b)(a - b)$. For example $x^{2} - 9 = (x + 3)(x - 3)$ and $4x^{2} - 25 = (2x + 5)(2x - 5)$. A SUM of squares such as $x^{2} + 9$ does not factor over the real numbers."
+ },
+ {
+  "topicSlug": "sat-quadratic-equations",
+  "front": "How do you recognize and factor a perfect square trinomial?",
+  "back": "The first and last terms are squares and the middle term is twice the product of their roots: $a^{2} \\pm 2ab + b^{2} = (a \\pm b)^{2}$. For $x^{2} + bx + c$, check that $c = \\left(\\frac{b}{2}\\right)^{2}$. Example: $x^{2} - 10x + 25 = (x - 5)^{2}$, with one repeated solution $x = 5$."
+ },
+ {
+  "topicSlug": "sat-quadratic-equations",
+  "front": "How do you solve a quadratic with no constant term, such as $3x^{2} = 12x$?",
+  "back": "Move everything to one side and factor out the common factor: $3x^{2} - 12x = 0$ becomes $3x(x - 4) = 0$, so $x = 0$ or $x = 4$. Never divide both sides by $x$: that throws away the solution $x = 0$."
+ },
+ {
+  "topicSlug": "sat-quadratic-equations",
+  "front": "How do you solve an equation of the form $(x - h)^{2} = k$ without expanding?",
+  "back": "Take the square root of both sides and keep both signs: $x - h = \\pm\\sqrt{k}$, so $x = h \\pm \\sqrt{k}$. For $(x - 3)^{2} = 4$, that gives $x = 5$ or $x = 1$. Dropping the negative root loses a solution, and a planted choice lists only one of them."
+ },
+ {
+  "topicSlug": "sat-quadratic-equations",
+  "front": "Quadratic formula?",
+  "back": "$x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$\n\nSolves $ax^2 + bx + c = 0$."
+ },
+ {
+  "topicSlug": "sat-quadratic-equations",
+  "front": "What does the discriminant ($b^2 - 4ac$) tell you?",
+  "back": "- **Positive**: Two distinct real solutions (the graph crosses the $x$-axis twice)\n- **Zero**: One repeated real solution (the vertex sits on the $x$-axis)\n- **Negative**: No real solutions (the graph never reaches the $x$-axis)"
+ },
+ {
+  "topicSlug": "sat-quadratic-equations",
+  "front": "When should you use the quadratic formula (or Desmos) instead of factoring?",
+  "back": "When the discriminant $b^{2} - 4ac$ is not a perfect square, the quadratic will not factor over the integers. For $2x^{2} - 5x - 3$ it is $49$, so it factors: $(2x + 1)(x - 3)$. For $x^{2} + 4x - 1$ it is $20$, so go straight to the formula or Desmos."
+ },
+ {
+  "topicSlug": "sat-quadratic-equations",
+  "front": "An equation with an unknown constant has \"exactly one real solution.\" What do you do, and what is that solution?",
+  "back": "Write it in standard form and set the discriminant to zero: $b^{2} - 4ac = 0$. For $x^{2} + kx + 9 = 0$: $k^{2} - 36 = 0$, so $k = \\pm 6$. The repeated solution itself is $x = -\\frac{b}{2a}$. Check which one the question asks for: the constant or the solution."
+ },
+ {
+  "topicSlug": "sat-quadratic-equations",
+  "front": "An equation with an unknown constant has \"no real solutions.\" How do you find the least integer value of the constant?",
+  "back": "Set the discriminant NEGATIVE: $b^{2} - 4ac < 0$, and solve the inequality. For $3x^{2} - 6x + c = 0$: $36 - 12c < 0$, so $c > 3$ and the least integer is $4$. The boundary value $3$ gives a zero discriminant, which is one real solution, not none."
+ },
+ {
+  "topicSlug": "sat-quadratic-equations",
+  "front": "Vertex form of a quadratic?",
+  "back": "$y = a(x - h)^2 + k$\n\nVertex is at $(h, k)$.\n$a > 0$: opens up. $a < 0$: opens down."
+ },
+ {
+  "topicSlug": "sat-quadratic-equations",
+  "front": "What number completes the square for $x^{2} + bx$?",
+  "back": "Half of $b$, squared: $\\left(\\frac{b}{2}\\right)^{2}$. For $x^{2} + 8x$, add $16$ to get $(x + 4)^{2}$. For $x^{2} - 6x$, add $9$ to get $(x - 3)^{2}$. In an equation, whatever you add must also be subtracted (or added to the other side)."
+ },
+ {
+  "topicSlug": "sat-quadratic-equations",
+  "front": "How do you write $y = x^{2} + bx + c$ in vertex form?",
+  "back": "Complete the square: add and subtract $\\left(\\frac{b}{2}\\right)^{2}$. For $y = x^{2} - 8x + 10$: $y = (x^{2} - 8x + 16) - 16 + 10 = (x - 4)^{2} - 6$, so the vertex is $(4, -6)$. If the leading coefficient is not $1$, factor it out of the $x$ terms first."
+ },
+ {
+  "topicSlug": "sat-quadratic-equations",
+  "front": "How do you find the minimum or maximum VALUE of a quadratic function, and its range?",
+  "back": "It is the $y$-coordinate of the vertex. If $a > 0$ the parabola opens up, so $k$ is the minimum and the range is $y \\geq k$. If $a < 0$ it opens down, so $k$ is the maximum and the range is $y \\leq k$. For $f(x) = (x - 2)^{2} + 3$, the minimum is $3$ (at $x = 2$)."
+ },
+ {
+  "topicSlug": "sat-quadratic-equations",
+  "front": "Standard form, factored form, vertex form: what can you read directly from each?",
+  "back": "Standard $ax^{2} + bx + c$: the $y$-intercept is $c$. Factored $a(x - r)(x - s)$: the $x$-intercepts are $r$ and $s$. Vertex $a(x - h)^{2} + k$: the vertex is $(h, k)$, so $k$ is the maximum or minimum. In all three, the sign of $a$ gives the direction."
+ },
+ {
+  "topicSlug": "sat-quadratic-equations",
+  "front": "Where is the vertex of $y = ax^{2} + bx + c$?",
+  "back": "At $x = -\\frac{b}{2a}$. Substitute that $x$ back in to get the $y$-coordinate. For $y = 2x^{2} - 8x + 5$: $x = \\frac{8}{4} = 2$ and $y = 8 - 16 + 5 = -3$, so the vertex is $(2, -3)$. The line $x = -\\frac{b}{2a}$ is also the axis of symmetry."
+ },
+ {
+  "topicSlug": "sat-quadratic-equations",
+  "front": "How do you find a parabola's axis of symmetry from its two $x$-intercepts?",
+  "back": "Average them: intercepts at $x = 1$ and $x = 5$ give the axis $x = 3$, and the vertex lies on that line. In standard form $y = ax^{2} + bx + c$, the same line is $x = -\\frac{b}{2a}$."
+ },
+ {
+  "topicSlug": "sat-quadratic-equations",
+  "front": "How do you find the $y$-intercept of a quadratic given in vertex form or factored form?",
+  "back": "Substitute $x = 0$. For $y = 3(x - 2)^{2} + 5$: $y = 3(4) + 5 = 17$. For $y = 2(x - 3)(x + 5)$: $y = 2(-3)(5) = -30$. The constant you can see ($5$, or the $k$ of vertex form) is NOT the $y$-intercept unless the form is standard."
+ },
+ {
+  "topicSlug": "sat-quadratic-equations",
+  "front": "How do you decide where a quadratic function is positive and where it is negative?",
+  "back": "Find the zeros, then use the direction. A parabola that opens up is negative BETWEEN its zeros and positive outside them; one that opens down is the reverse. For $f(x) = x^{2} - 4$ (zeros $\\pm 2$, opens up): $f(x) < 0$ for $-2 < x < 2$ and $f(x) > 0$ for $x < -2$ or $x > 2$."
+ },
+ {
+  "topicSlug": "sat-quadratic-equations",
+  "front": "How do you count the whole numbers that satisfy a quadratic inequality?",
+  "back": "Find the zeros and the interval, then count: the whole numbers from $m$ to $n$ number $n - m + 1$. With $<$ or $>$ the zeros are left out; with $\\leq$ or $\\geq$ they count if they are whole. For $(x - 4)(x - 10) < 0$: $5$ through $9$, which is $5$ numbers."
+ },
+ {
+  "topicSlug": "sat-quadratic-equations",
+  "front": "How do you find a parabola's equation from its vertex and one other point?",
+  "back": "Start from vertex form $y = a(x - h)^{2} + k$, substitute the other point, and solve for $a$. Vertex $(2, 6)$ through $(0, 2)$: $2 = a(0 - 2)^{2} + 6$, so $4a = -4$ and $a = -1$. Equation: $y = -(x - 2)^{2} + 6$."
+ },
+ {
+  "topicSlug": "sat-quadratic-equations",
+  "front": "In the model $h(t) = -16t^{2} + v_0 t + h_0$, what do $h_0$ and $v_0$ represent?",
+  "back": "$h_0$ is the starting height (the value at $t = 0$, the $y$-intercept) and $v_0$ is the starting upward speed. The $-16$ comes from gravity when height is in feet; with meters it is $-4.9$. None of the three is the maximum height."
+ },
+ {
+  "topicSlug": "sat-quadratic-equations",
+  "front": "For a height model $h(t)$, how do you find the maximum height and the time the object lands?",
+  "back": "Maximum height: find the vertex time $t = -\\frac{b}{2a}$, then SUBSTITUTE it back to get the height. Landing: set $h(t) = 0$ and keep the positive solution. For $h = -16t^{2} + 48t + 4$: peak at $t = 1.5$, height $40$ feet; it lands at about $3.08$ seconds."
+ },
+ {
+  "topicSlug": "sat-quadratic-equations",
+  "front": "Each price increase loses some customers. How do you set up the revenue and find its maximum?",
+  "back": "Let $n$ be the number of increases. Revenue $=$ (price)(quantity) $= (p + \\text{step} \\cdot n)(q - \\text{loss} \\cdot n)$. Expand, find the vertex $n = -\\frac{b}{2a}$, then convert $n$ into what is asked. Start at 20 dollars and 200 tickets, 2 dollars more loses 10: $(20 + 2n)(200 - 10n)$ peaks at $n = 5$, a 30 dollar ticket."
+ },
+ {
+  "topicSlug": "sat-quadratic-equations",
+  "front": "Two numbers have a fixed sum $S$. When is their product greatest? (Same question: a rectangle with a fixed perimeter and the greatest area.)",
+  "back": "When the two numbers are equal. $P = x(S - x) = -x^{2} + Sx$ has its vertex at $x = \\frac{S}{2}$, so the greatest product is $\\left(\\frac{S}{2}\\right)^{2}$. Sum $20$ gives $100$. A rectangle with perimeter $40$ has sides adding to $20$, so the greatest area is the $10$ by $10$ square."
+ },
+ {
+  "topicSlug": "sat-quadratic-equations",
+  "front": "A border of uniform width $x$ surrounds an $L$ by $W$ rectangle. What are the outer dimensions?",
+  "back": "$(L + 2x)$ by $(W + 2x)$: the border adds $x$ at BOTH ends of each dimension. A $6$ by $9$ photo with total area $130$: $(6 + 2x)(9 + 2x) = 130$ gives $x = 2$, an outer rectangle of $10$ by $13$. Adding $x$ only once is the planted mistake."
+ },
+ {
+  "topicSlug": "sat-quadratic-equations",
+  "front": "A rectangle is fenced on three sides with $F$ feet of fencing; a wall is the fourth side. How do you write its area?",
+  "back": "Let $w$ be each side that meets the wall. The side along the wall is $F - 2w$, so the area is $w(F - 2w)$. With $F = 80$ and area $750$: $w(80 - 2w) = 750$ gives $w = 15$ or $w = 25$. Both are real rectangles ($15$ by $50$, $25$ by $30$); the wording picks one."
+ },
+ {
+  "topicSlug": "sat-quadratic-equations",
+  "front": "The vertex of a model lands between two whole numbers, but the input must be a whole number. What do you do?",
+  "back": "Evaluate the model at the whole number on EACH side of the vertex and take the better value. For $R(n) = -3n^{2} + 20n + 500$ the vertex is at $n \\approx 3.33$: $R(3) = 533$ and $R(4) = 532$, so the answer is $533$. The exact vertex value is planted but cannot happen."
+ },
+ {
+  "topicSlug": "sat-quadratic-equations",
+  "front": "How do you find the points where a line and a parabola intersect?",
+  "back": "Set the two expressions for $y$ equal, move everything to one side, and solve the quadratic for $x$. Then substitute each $x$ into the LINE to get $y$. For $y = x^{2} - 3x + 2$ and $y = x - 1$: $x^{2} - 4x + 3 = 0$, so $x = 1$ or $3$, and the points are $(1, 0)$ and $(3, 2)$."
+ },
+ {
+  "topicSlug": "sat-quadratic-equations",
+  "front": "How do you tell how many times a line and a parabola intersect without solving?",
+  "back": "Set them equal, write the result in standard form, and look at its discriminant. Positive: two points. Zero: one point (the line is tangent). Negative: none. \"Tangent\" or \"exactly one point\" with an unknown constant means set that discriminant to zero."
+ },
+ {
+  "topicSlug": "sat-quadratic-equations",
+  "front": "When does a horizontal line $y = c$ meet a parabola at exactly one point?",
+  "back": "Only when it passes through the vertex: $c$ equals the vertex's $y$-coordinate. For $y = x^{2} - 4$ that is $c = -4$. On the side the parabola opens toward there are two intersection points; on the other side there are none."
+ },
+ {
+  "topicSlug": "sat-quadratic-equations",
+  "front": "What are the sum and the product of the solutions of $ax^{2} + bx + c = 0$?",
+  "back": "Sum $= -\\frac{b}{a}$ and product $= \\frac{c}{a}$. For $2x^{2} - 5x - 3 = 0$, the sum is $\\frac{5}{2}$ and the product is $-\\frac{3}{2}$ with no solving needed (the solutions are $3$ and $-\\frac{1}{2}$). The planted error drops the negative sign on the sum."
+ },
+ {
+  "topicSlug": "sat-quadratic-equations",
+  "front": "How do you get $r^{2} + s^{2}$ or $\\frac{1}{r} + \\frac{1}{s}$ from a quadratic without finding its roots $r$ and $s$?",
+  "back": "Use the sum and product. $r^{2} + s^{2} = (r + s)^{2} - 2rs$ and $\\frac{1}{r} + \\frac{1}{s} = \\frac{r + s}{rs}$. For $2x^{2} - 10x + 7 = 0$: sum $5$, product $\\frac{7}{2}$, so $r^{2} + s^{2} = 25 - 7 = 18$ and $\\frac{1}{r} + \\frac{1}{s} = \\frac{10}{7}$."
+ },
+ {
+  "topicSlug": "sat-quadratic-equations",
+  "front": "You are told $x^{2} + 3x = 7$ and asked for $x^{2} + 3x + 5$. What is the fast move?",
+  "back": "Do not solve for $x$. Substitute the whole expression: $7 + 5 = 12$. When the expression asked for contains the expression given (or a multiple of it), replace it as a block. Asked for $2x^{2} + 6x$ instead? That is $2(7) = 14$."
+ },
+ {
+  "topicSlug": "sat-quadratic-equations",
+  "front": "How do you write a quadratic from its two zeros and one other point?",
+  "back": "Start from factored form $y = a(x - r)(x - s)$, substitute the other point, and solve for $a$. Zeros $3$ and $-5$ through $(1, -24)$: $-24 = a(-2)(6)$, so $a = 2$ and $y = 2(x - 3)(x + 5)$. Do not assume $a = 1$."
+ },
+ {
+  "topicSlug": "sat-quadratic-equations-advanced",
+  "front": "Line tangent to a parabola, unknown constant in the equation",
+  "back": "Set the two expressions equal, move everything to one side, and set the discriminant $b^{2} - 4ac$ equal to zero. Exactly one intersection means a zero discriminant; two means positive; none means negative. Keep the parameter inside the discriminant and solve for it."
+ },
+ {
+  "topicSlug": "sat-quadratic-equations-advanced",
+  "front": "Equation with an unknown constant has exactly one real solution, and the question asks for THAT SOLUTION",
+  "back": "Write it in standard form first. The repeated solution is $x = -\\frac{b}{2a}$, which often does not involve the unknown constant at all. If you solved for the constant with a zero discriminant, that value is the planted intermediate: substitute back and report $x$."
+ },
+ {
+  "topicSlug": "sat-quadratic-equations-advanced",
+  "front": "Equation has NO real solutions: least (or greatest) integer value of the constant",
+  "back": "Solve $b^{2} - 4ac < 0$ as a strict inequality. The boundary value makes the discriminant zero, which is one real solution, so step to the next integer past it. Keep the leading coefficient in $4ac$: the boundary found without it is planted too."
+ },
+ {
+  "topicSlug": "sat-quadratic-equations-advanced",
+  "front": "Counting integer parameter values for which a quadratic has no real solutions",
+  "back": "Solve $b^{2} - 4ac < 0$ as a strict inequality on the parameter, then count integers STRICTLY inside the interval. Endpoints give discriminant zero (one real solution) and must be excluded; forgetting negatives or endpoints gives the planted counts."
+ },
+ {
+  "topicSlug": "sat-quadratic-equations-advanced",
+  "front": "A horizontal line (constant height) meets a parabola at exactly one point",
+  "back": "That point is the vertex. If the question asks WHEN or WHERE, the answer is $-\\frac{b}{2a}$ with no discriminant work. The height of the line, which is the vertex's $y$-value, is the planted intermediate."
+ },
+ {
+  "topicSlug": "sat-quadratic-equations-advanced",
+  "front": "Question asks for max height but the time of the max is among the choices",
+  "back": "The vertex $t$-value is the classic intermediate-value plant. Compute $t = -\\frac{b}{2a}$, then SUBSTITUTE BACK to get the height. Sanity-check: does your number make sense as a height, not a time?"
+ },
+ {
+  "topicSlug": "sat-quadratic-equations-advanced",
+  "front": "Revenue model given in words: each price increase loses customers",
+  "back": "Let $n$ be the number of increases. Revenue $= (\\text{price} + \\text{step} \\cdot n)(\\text{customers} - \\text{loss} \\cdot n)$. Expand to a quadratic in $n$, find the vertex, then convert $n$ back into the quantity asked for (price, customers, or dollars)."
+ },
+ {
+  "topicSlug": "sat-quadratic-equations-advanced",
+  "front": "Vertex lands at a non-integer but the input must be a whole number",
+  "back": "Test BOTH neighboring integers and take the larger output. The exact vertex value is planted as a choice but is unattainable. The output at the neighbor on the wrong side of the vertex is planted too, so compute both instead of guessing which is closer."
+ },
+ {
+  "topicSlug": "sat-quadratic-equations-advanced",
+  "front": "Quadratic given in factored form like $-3(x - 1)(x - 9)$, asked to maximize",
+  "back": "Do not expand. The vertex sits midway between the zeros: $x = \\frac{1 + 9}{2} = 5$. Then evaluate once. Factored form is a gift — expanding it throws the gift away.",
+  "renameFrom": "Quadratic given in factored form like $-2(x - 3)(x - 11)$, asked to maximize"
+ },
+ {
+  "topicSlug": "sat-quadratic-equations-advanced",
+  "front": "Model uses x in hundreds of units (or output in thousands of dollars)",
+  "back": "Finish the algebra, then do the unit conversion as a deliberate final step. The unconverted number (5 instead of 500) is always among the choices. Circle the unit phrase in the stem before you start."
+ },
+ {
+  "topicSlug": "sat-quadratic-equations-advanced",
+  "front": "Maximum height is given but the launch speed $v$ in $h = -16t^{2} + vt + h_0$ is unknown",
+  "back": "The peak is at $t = \\frac{v}{32}$, where the height is $h_0 + \\frac{v^{2}}{64}$. Set that equal to the given maximum and solve for $v$. Only then set $h = 0$ for the landing time. Twice the peak time is the landing time only when $h_0 = 0$; it is planted otherwise."
+ },
+ {
+  "topicSlug": "sat-quadratic-equations-advanced",
+  "front": "Model gives a cost PER unit (per mile, per item); the question asks for the least cost of a whole job",
+  "back": "Find the vertex input, substitute to get the least cost per unit, then multiply by the number of units. Both the optimal input and the per-unit cost are planted. Using the model's constant term as the per-unit cost is the third plant."
+ },
+ {
+  "topicSlug": "sat-quadratic-equations-advanced",
+  "front": "Asked for $\\frac{1}{r} + \\frac{1}{s}$ where $r$ and $s$ are roots of a quadratic",
+  "back": "Rewrite as $\\frac{r + s}{rs}$ and use Vieta: sum $= -\\frac{b}{a}$, product $= \\frac{c}{a}$, so the answer is $-\\frac{b}{c}$. Never find the roots. If your scratch work contains a square root, you took the slow road."
+ },
+ {
+  "topicSlug": "sat-quadratic-equations-advanced",
+  "front": "You need the sum of the SQUARES of a quadratic's two solutions, or the square of their difference, without ever finding them.",
+  "back": "$r^{2} + s^{2} = (r + s)^{2} - 2rs$ and $(r - s)^{2} = (r + s)^{2} - 4rs$. Get sum and product from Vieta, then plug in. The planted wrong answers drop the $-2rs$ term or flip one sign."
+ },
+ {
+  "topicSlug": "sat-quadratic-equations-advanced",
+  "front": "Asked for the DIFFERENCE of a quadratic's two solutions, $p - q$",
+  "back": "$p - q = \\frac{\\sqrt{b^{2} - 4ac}}{a}$ (larger minus smaller, with $a > 0$). Vieta's sum $-\\frac{b}{a}$ is a planted choice, and so is $\\frac{\\sqrt{b^{2} - 4ac}}{2a}$, which is only half the gap: the distance from one root to the axis of symmetry."
+ },
+ {
+  "topicSlug": "sat-quadratic-equations-advanced",
+  "front": "A projectile is at the same height at two different times; the question asks for the SUM of those times",
+  "back": "Set the model equal to that height, move everything to one side, and use Vieta: the sum is $-\\frac{b}{a}$. It equals twice the peak time, and it does not depend on the height chosen. The peak time itself (the average) and the product $\\frac{c}{a}$ are planted."
+ },
+ {
+  "topicSlug": "sat-quadratic-equations-advanced",
+  "front": "Two positive integer roots with a given product and difference",
+  "back": "Scan factor pairs of the product until one pair has the required difference; the sum is then Vieta's k. A 20-second factor scan beats the quadratic formula. Wrong-pair sums are planted as distractors."
+ },
+ {
+  "topicSlug": "sat-quadratic-equations-advanced",
+  "front": "The two solutions of a quadratic are the legs of a right triangle; find the hypotenuse",
+  "back": "Hypotenuse squared $= r^{2} + s^{2} = (r + s)^{2} - 2rs$, straight from Vieta's sum and product. Then take the square root. The value before the square root and the sum of the legs are both planted."
+ },
+ {
+  "topicSlug": "sat-quadratic-equations-advanced",
+  "front": "Fence on three sides, a wall on the fourth, and the area is given",
+  "back": "Let $w$ be each side meeting the wall; the side along the wall is $F - 2w$ and $w(F - 2w)$ equals the area. The quadratic has two positive solutions, so two different pens fit. Read which pen, and which side of it, the last sentence asks for."
+ },
+ {
+  "topicSlug": "sat-quadratic-equations-advanced",
+  "front": "A frame, deck or path of uniform width $x$ surrounds a rectangle, and the total area is given",
+  "back": "Outer dimensions are $(L + 2x)$ by $(W + 2x)$: the width is added at both ends. Set the product equal to the total area, solve, reject the negative root. Then finish the question: it usually asks for an outer dimension or perimeter, not $x$."
+ },
+ {
+  "topicSlug": "sat-quadratic-equations-advanced",
+  "front": "A rectangle's perimeter AND area are both given",
+  "back": "Half the perimeter is the sum of the sides; the area is their product. So the sides are the two roots of $x^{2} - \\left(\\frac{P}{2}\\right)x + A = 0$. Solve once and read off longer or shorter. The half-perimeter and the square-root term are planted."
+ },
+ {
+  "topicSlug": "sat-quadratic-equations-advanced",
+  "front": "Right triangle: the hypotenuse is a fixed amount longer than one leg, and the other leg is known",
+  "back": "Call the unknown leg $a$ and the hypotenuse $a + d$. In the Pythagorean theorem the $a^{2}$ terms cancel, leaving a linear equation. Expand $(a + d)^{2}$ fully, with its middle term $2ad$. The leg and the hypotenuse are planted when the question asks for perimeter or area."
+ },
+ {
+  "topicSlug": "sat-quadratic-equations-advanced",
+  "front": "For how many whole numbers is a quadratic model above (or below) a threshold?",
+  "back": "Move everything to one side, find the zeros, and use the parabola's direction to pick between or outside them. Count with $n - m + 1$. Strict inequality: leave out zeros. \"At least\" or \"at most\": include a zero only if it is whole. Round non-whole endpoints INWARD."
+ }
+]

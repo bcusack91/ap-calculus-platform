@@ -1,0 +1,304 @@
+[
+ {
+  "topicSlug": "sat-polynomial-rational-expressions",
+  "front": "What is a rational expression, and what is the first step in simplifying one?",
+  "back": "A fraction whose top and bottom are polynomials. First FACTOR the numerator and the denominator completely, then cancel factors they share. $\\frac{x^{2} - 9}{x^{2} + 5x + 6} = \\frac{(x + 3)(x - 3)}{(x + 2)(x + 3)} = \\frac{x - 3}{x + 2}$."
+ },
+ {
+  "topicSlug": "sat-polynomial-rational-expressions",
+  "front": "Can you cancel terms (things being added) in a rational expression?",
+  "back": "NO! You can only cancel FACTORS (things being multiplied). $\\frac{x+3}{x+5}$ cannot be simplified. But $\\frac{(x+3)(x-1)}{(x+3)(x+2)} = \\frac{x-1}{x+2}$ because $(x+3)$ is a common FACTOR."
+ },
+ {
+  "topicSlug": "sat-polynomial-rational-expressions",
+  "front": "How do you simplify a fraction of monomials such as $\\frac{6x^{3}}{15x}$?",
+  "back": "Cancel the common number factor and the common power of $x$. $\\frac{6x^{3}}{15x} = \\frac{2x^{2}}{5}$: divide $6$ and $15$ by $3$, and $x^{3}$ by $x$. Subtract exponents when you divide powers of the same base."
+ },
+ {
+  "topicSlug": "sat-polynomial-rational-expressions",
+  "front": "What does $\\frac{a - b}{b - a}$ simplify to?",
+  "back": "$-1$. The two are opposites: $a - b = -(b - a)$. So $\\frac{7 - x}{x - 7} = -1$, not $1$. Write the minus sign out before canceling: in $\\frac{3 - x}{2(x - 3)}$ the result is $-\\frac{1}{2}$."
+ },
+ {
+  "topicSlug": "sat-polynomial-rational-expressions",
+  "front": "A numerator has a common factor, as in $\\frac{3x + 12}{x + 4}$. How do you simplify?",
+  "back": "Factor out the common factor first, then cancel: $\\frac{3(x + 4)}{x + 4} = 3$. Likewise $\\frac{x^{2} + 5x}{2x + 10} = \\frac{x(x + 5)}{2(x + 5)} = \\frac{x}{2}$. Never cancel the $x$ terms before factoring."
+ },
+ {
+  "topicSlug": "sat-polynomial-rational-expressions",
+  "front": "For what values is a rational expression undefined?",
+  "back": "Wherever the DENOMINATOR equals zero. Set the denominator equal to $0$ and solve. $\\frac{2x}{(x - 5)(x + 1)}$ is undefined at $x = 5$ and $x = -1$. For $\\frac{5}{x^{2} - 4}$, factor first: $x = 2$ and $x = -2$. The zeros of the numerator do not matter here."
+ },
+ {
+  "topicSlug": "sat-polynomial-rational-expressions",
+  "front": "When is a rational expression equal to zero?",
+  "back": "When the NUMERATOR equals zero (and the denominator does NOT equal zero at that point). $\\frac{P(x)}{Q(x)} = 0$ when $P(x) = 0$ and $Q(x) \\neq 0$."
+ },
+ {
+  "topicSlug": "sat-polynomial-rational-expressions",
+  "front": "After simplifying $\\frac{(x-3)(x+2)}{(x-3)(x+5)}$ to $\\frac{x+2}{x+5}$, is $x = 3$ in the domain?",
+  "back": "No! Even though $(x-3)$ was canceled, $x = 3$ still makes the ORIGINAL expression undefined. Domain restrictions from the original expression always apply."
+ },
+ {
+  "topicSlug": "sat-polynomial-rational-expressions",
+  "front": "Substituting $x = c$ into a rational expression gives $\\frac{0}{0}$. What does that tell you?",
+  "back": "$x = c$ is not in the domain, and $(x - c)$ is a factor of both the top and the bottom. After that factor cancels, the graph has a HOLE at $x = c$ instead of a vertical asymptote."
+ },
+ {
+  "topicSlug": "sat-polynomial-rational-expressions",
+  "front": "On the graph of a rational function, what is the difference between a hole and a vertical asymptote?",
+  "back": "Factor first. A zero of the denominator whose factor CANCELS with the numerator is a hole (one missing point). A zero whose factor STAYS in the denominator is a vertical asymptote. In $\\frac{(x - 5)(x + 2)}{(x - 5)(x + 5)}$: hole at $x = 5$, vertical asymptote at $x = -5$."
+ },
+ {
+  "topicSlug": "sat-polynomial-rational-expressions",
+  "front": "How do you find the coordinates of a hole?",
+  "back": "The $x$-coordinate is the zero of the canceled factor. For the $y$-coordinate, substitute that $x$ into the SIMPLIFIED expression. $\\frac{(x - 5)(x + 2)}{(x - 5)(x + 5)}$ simplifies to $\\frac{x + 2}{x + 5}$, so the hole is at $\\left(5, \\frac{7}{10}\\right)$."
+ },
+ {
+  "topicSlug": "sat-polynomial-rational-expressions",
+  "front": "A rational function simplifies to a line, such as $\\frac{2x^{2} + 3x - 2}{x + 2} = 2x - 1$. What does its graph look like?",
+  "back": "The line $y = 2x - 1$ with one point removed: the point where the canceled factor is zero. Here that is $x = -2$, the point $(-2, -5)$. The line's slope and $y$-intercept ($-1$) come from the simplified form."
+ },
+ {
+  "topicSlug": "sat-polynomial-rational-expressions",
+  "front": "How do you find the horizontal asymptote of a rational function?",
+  "back": "Compare the degrees of the numerator and denominator. Top lower: $y = 0$. Equal: $y$ = the ratio of the leading coefficients, so $\\frac{3x^{2} - 1}{4x^{2} + 7}$ has $y = \\frac{3}{4}$. Top higher: there is no horizontal asymptote."
+ },
+ {
+  "topicSlug": "sat-polynomial-rational-expressions",
+  "front": "What does a horizontal asymptote tell you about a function?",
+  "back": "The $y$-value the function gets closer and closer to as $x$ becomes very large in either direction. In a model such as average cost $\\frac{2400 + 6x}{x}$, it is the long-run value: here $6$ dollars per unit."
+ },
+ {
+  "topicSlug": "sat-polynomial-rational-expressions",
+  "front": "How do you find the $x$-intercept and the $y$-intercept of $f(x) = \\frac{x - 4}{x + 6}$?",
+  "back": "$x$-intercept: set the NUMERATOR to zero, so $x = 4$ (check the denominator is not zero there). $y$-intercept: substitute $x = 0$, so $f(0) = \\frac{-4}{6} = -\\frac{2}{3}$. The zero of the denominator, $x = -6$, is a vertical asymptote, not an intercept."
+ },
+ {
+  "topicSlug": "sat-polynomial-rational-expressions",
+  "front": "How do you multiply rational expressions?",
+  "back": "Factor everything, cancel any factor on a top with the same factor on a bottom, then multiply what is left. $\\frac{x^{2} - 4}{x + 1} \\cdot \\frac{x + 1}{x - 2} = \\frac{(x + 2)(x - 2)}{x + 1} \\cdot \\frac{x + 1}{x - 2} = x + 2$."
+ },
+ {
+  "topicSlug": "sat-polynomial-rational-expressions",
+  "front": "How do you divide rational expressions?",
+  "back": "Multiply by the reciprocal (flip the second fraction): $\\frac{a}{b} \\div \\frac{c}{d} = \\frac{a}{b} \\times \\frac{d}{c}$. Then factor and cancel."
+ },
+ {
+  "topicSlug": "sat-polynomial-rational-expressions",
+  "front": "How do you add or subtract rational expressions that already have the same denominator?",
+  "back": "Add or subtract the numerators and keep the denominator: $\\frac{2}{x} + \\frac{3}{x} = \\frac{5}{x}$. Do not add the denominators. When subtracting, the minus applies to the whole second numerator: $\\frac{5x}{x + 1} - \\frac{x - 2}{x + 1} = \\frac{4x + 2}{x + 1}$."
+ },
+ {
+  "topicSlug": "sat-polynomial-rational-expressions",
+  "front": "How do you add two fractions with different denominators?",
+  "back": "Find the LCD, convert each fraction to have the LCD as its denominator, then add the numerators. $\\frac{a}{b} + \\frac{c}{d} = \\frac{ad + bc}{bd}$"
+ },
+ {
+  "topicSlug": "sat-polynomial-rational-expressions",
+  "front": "How do you find the LCD of two rational expressions?",
+  "back": "Factor each denominator and take every different factor once (to its highest power). For $\\frac{1}{4}$ and $\\frac{2}{x}$ it is $4x$. For denominators $x + 3$ and $x - 3$ it is $(x + 3)(x - 3) = x^{2} - 9$. If one denominator is $x^{2} - 9$ and the other is $x - 3$, the LCD is just $x^{2} - 9$."
+ },
+ {
+  "topicSlug": "sat-polynomial-rational-expressions",
+  "front": "When you combine $\\frac{4}{x + 3} + \\frac{1}{x - 3}$ over one denominator, what does each numerator get multiplied by?",
+  "back": "By the factor its own denominator is MISSING: $\\frac{4(x - 3) + 1(x + 3)}{(x + 3)(x - 3)} = \\frac{5x - 9}{x^{2} - 9}$. Multiplying each numerator by its own denominator's factor is the planted mistake. With a subtraction, distribute the minus to both terms."
+ },
+ {
+  "topicSlug": "sat-polynomial-rational-expressions",
+  "front": "What is a complex fraction, and what is the fastest way to simplify one?",
+  "back": "A fraction with fractions inside it. Multiply the top and the bottom by the LCD of all the small fractions. $\\frac{\\frac{1}{x} - \\frac{1}{3}}{\\frac{1}{x} + \\frac{1}{3}}$: multiply both by $3x$ to get $\\frac{3 - x}{3 + x}$."
+ },
+ {
+  "topicSlug": "sat-polynomial-rational-expressions",
+  "front": "How do you simplify $\\frac{1}{2 + \\frac{1}{x}}$ or $\\frac{\\frac{1}{x}}{x + 3}$?",
+  "back": "Make each level a single fraction, then divide by multiplying by the reciprocal. $2 + \\frac{1}{x} = \\frac{2x + 1}{x}$, so $\\frac{1}{2 + \\frac{1}{x}} = \\frac{x}{2x + 1}$. And $\\frac{\\frac{1}{x}}{x + 3} = \\frac{1}{x} \\cdot \\frac{1}{x + 3} = \\frac{1}{x(x + 3)}$."
+ },
+ {
+  "topicSlug": "sat-polynomial-rational-expressions",
+  "front": "How do you rewrite $x^{-1} + y^{-1}$ as a single fraction?",
+  "back": "A negative exponent is a reciprocal: $x^{-1} = \\frac{1}{x}$ and $x^{-2} = \\frac{1}{x^{2}}$. So $x^{-1} + y^{-1} = \\frac{1}{x} + \\frac{1}{y} = \\frac{x + y}{xy}$. It is NOT $\\frac{1}{x + y}$."
+ },
+ {
+  "topicSlug": "sat-polynomial-rational-expressions",
+  "front": "How do you solve a rational equation?",
+  "back": "1. Factor all denominators. 2. Find the LCD. 3. Multiply every term by the LCD. 4. Solve the resulting polynomial equation. 5. Check for extraneous solutions."
+ },
+ {
+  "topicSlug": "sat-polynomial-rational-expressions",
+  "front": "What is an extraneous solution?",
+  "back": "A solution obtained algebraically that does not satisfy the original equation — usually because it makes a denominator zero. Always check your solutions in rational equations!"
+ },
+ {
+  "topicSlug": "sat-polynomial-rational-expressions",
+  "front": "After clearing denominators, your only answer is an excluded value. What is the solution of the equation?",
+  "back": "There is no solution. $\\frac{4x}{x - 5} = 3 + \\frac{20}{x - 5}$ gives $4x = 3(x - 5) + 20$, so $x = 5$, but $x = 5$ makes the denominators zero. If another, allowed answer exists, keep that one and discard only the excluded value. $x = 0$ is allowed unless a bare $x$ is in a denominator."
+ },
+ {
+  "topicSlug": "sat-polynomial-rational-expressions",
+  "front": "$\\frac{x^{2} + kx - 10}{x - 2}$ simplifies to a polynomial with no remainder. How do you find $k$?",
+  "back": "No remainder means $(x - 2)$ is a factor of the top, so the top equals $0$ at $x = 2$: $4 + 2k - 10 = 0$, so $k = 3$. Then $x^{2} + 3x - 10 = (x - 2)(x + 5)$ and the polynomial is $x + 5$."
+ },
+ {
+  "topicSlug": "sat-polynomial-rational-expressions",
+  "front": "How do you write the time for a trip, and the rate at which a job gets done, as rational expressions?",
+  "back": "Time $= \\frac{\\text{distance}}{\\text{rate}}$: $90$ miles at $x$ miles per hour takes $\\frac{90}{x}$ hours. A job that takes $t$ hours is done at a rate of $\\frac{1}{t}$ of the job per hour."
+ },
+ {
+  "topicSlug": "sat-polynomial-rational-expressions",
+  "front": "Two workers (or pipes) do a job together. What equation gives the time together?",
+  "back": "Rates add: $\\frac{1}{a} + \\frac{1}{b} = \\frac{1}{t}$, where $a$ and $b$ are the times alone and $t$ is the time together. Alone in $4$ and $12$ hours: $\\frac{1}{4} + \\frac{1}{12} = \\frac{1}{3}$, so $3$ hours together. Never add or average the times."
+ },
+ {
+  "topicSlug": "sat-polynomial-rational-expressions",
+  "front": "You travel the same distance at two different speeds. How do you find the average speed for the whole trip?",
+  "back": "Average speed $= \\frac{\\text{total distance}}{\\text{total time}}$, never the average of the two speeds. $60$ miles at $20$ miles per hour and $60$ back at $30$: $3 + 2 = 5$ hours, so $\\frac{120}{5} = 24$ miles per hour, not $25$."
+ },
+ {
+  "topicSlug": "sat-polynomial-rational-expressions",
+  "front": "Average cost is $A(x) = \\frac{F + vx}{x}$. How do you find the number of units for a target average cost?",
+  "back": "Set $A(x)$ equal to the target and multiply both sides by $x$: the equation becomes linear. $\\frac{2400 + 6x}{x} = 14$ gives $2400 = 8x$, so $x = 300$. For \"how many ADDITIONAL units,\" solve for the current level too and subtract."
+ },
+ {
+  "topicSlug": "sat-polynomial-rational-expressions",
+  "front": "Pure acid is added to a solution. How do you write the new concentration?",
+  "back": "$\\frac{\\text{acid at the start} + x}{\\text{volume at the start} + x}$: the amount added goes in BOTH the top and the bottom. $20$ liters at $30$ percent has $6$ liters of acid, so adding $x$ liters gives $\\frac{6 + x}{20 + x}$. Then check whether the question wants $x$ or the new total volume."
+ },
+ {
+  "topicSlug": "sat-polynomial-rational-expressions",
+  "front": "A fixed cost is shared equally. If more people join, each pays less. What equation do you write?",
+  "back": "$\\frac{\\text{cost}}{n} - \\frac{\\text{cost}}{n + \\text{extra}} = \\text{drop}$. For $360$ dollars, $3$ more people and $6$ dollars less: $\\frac{360}{n} - \\frac{360}{n + 3} = 6$, which gives $n = 12$. The new cost per person is then $\\frac{360}{15} = 24$ dollars."
+ },
+ {
+  "topicSlug": "sat-polynomial-rational-expressions",
+  "front": "The top of a ratio rises by one percent and the bottom by another. How does the ratio change?",
+  "back": "Divide the two growth factors. Distance up $50$ percent and fuel up $25$ percent: miles per gallon is multiplied by $\\frac{1.50}{1.25} = 1.2$, a $20$ percent increase. Do not subtract the percents."
+ },
+ {
+  "topicSlug": "sat-polynomial-rational-expressions-advanced",
+  "front": "A rational function is undefined at two values but the graph shows only one vertical asymptote",
+  "back": "The factor that CANCELS makes a hole; the factor that SURVIVES in the denominator makes the asymptote. Find the hole's height by plugging its x into the SIMPLIFIED expression. The asymptote's location is always planted as an answer to a hole question, and vice versa."
+ },
+ {
+  "topicSlug": "sat-polynomial-rational-expressions-advanced",
+  "front": "Question asks for the SUM of the coordinates of a hole",
+  "back": "Compute both coordinates and add. The x-coordinate alone and the y-coordinate alone are both options, since each is a legitimate stopping point. If one coordinate is negative, the subtracted version is also planted — write the addition out rather than doing it in your head."
+ },
+ {
+  "topicSlug": "sat-polynomial-rational-expressions-advanced",
+  "front": "A rational function simplifies to a line, and the question asks for the line's y-intercept (or slope)",
+  "back": "Factor, cancel, and read the intercept from the SIMPLIFIED line. The height of the hole is the number most students compute on the way and then report; its x-value and the constant term of the original numerator are the other plants."
+ },
+ {
+  "topicSlug": "sat-polynomial-rational-expressions-advanced",
+  "front": "One rational function, and the choices list its hole, vertical asymptote, horizontal asymptote and intercepts",
+  "back": "Factor once and label every feature as you find it: hole (canceled factor), vertical asymptote (factor that stays), horizontal asymptote (ratio of leading coefficients when degrees match), x-intercept (numerator zero), y-intercept (plug in 0). Then match the label to the ask."
+ },
+ {
+  "topicSlug": "sat-polynomial-rational-expressions-advanced",
+  "front": "Asked for the sum of the x-intercept and the y-intercept of a rational function",
+  "back": "x-intercept: numerator equals zero. y-intercept: substitute $x = 0$, which is often negative. Add them with the sign. The two separate values are planted, and so is the result of subtracting instead of adding."
+ },
+ {
+  "topicSlug": "sat-polynomial-rational-expressions-advanced",
+  "front": "You clear denominators and the only candidate root equals an excluded value",
+  "back": "That root is extraneous and the equation has NO solution. Write $x \\neq$ (excluded values) BEFORE solving. The extraneous root itself is always an option, and so is the over-correction of discarding a legal root like $x = 0$, which is fine unless a bare $x$ sits in a denominator."
+ },
+ {
+  "topicSlug": "sat-polynomial-rational-expressions-advanced",
+  "front": "Clearing denominators gives a quadratic with two roots, and one of them is an excluded value",
+  "back": "Keep the allowed root and discard only the excluded one. The three plants are: both roots listed together, the extraneous root alone, and \"no solution\" (throwing out the good root too). Check each root against the excluded values you wrote first."
+ },
+ {
+  "topicSlug": "sat-polynomial-rational-expressions-advanced",
+  "front": "A rational equation has a lone constant term (such as + 1 or = 3) beside the fractions",
+  "back": "When you multiply through by the LCD, the constant gets multiplied too. Leaving it alone is the most common clearing error and has its own wrong answer. Write the LCD next to EVERY term before simplifying."
+ },
+ {
+  "topicSlug": "sat-polynomial-rational-expressions-advanced",
+  "front": "After clearing denominators the x terms cancel and only $x^{2}$ = a number is left; asked for the product of the solutions",
+  "back": "The solutions are $\\pm\\sqrt{\\text{number}}$ (check neither is excluded), so their product is the NEGATIVE of that number and their sum is $0$. The positive number, which is $x^{2}$, is the planted choice."
+ },
+ {
+  "topicSlug": "sat-polynomial-rational-expressions-advanced",
+  "front": "An equation of the form $\\frac{1}{x} - \\frac{1}{x + 1} = \\frac{1}{N}$ with $x$ a positive integer",
+  "back": "The left side collapses: $\\frac{1}{x} - \\frac{1}{x + 1} = \\frac{1}{x(x + 1)}$. So $x(x + 1) = N$: find two consecutive integers with that product. Then read the ask: $x$ and $x + 1$ are both choices, and so is $N$."
+ },
+ {
+  "topicSlug": "sat-polynomial-rational-expressions-advanced",
+  "front": "Asked where a difference of two rational expressions equals zero",
+  "back": "Combine into one fraction; it is zero only where the NUMERATOR is zero. Distribute the minus sign over the whole second numerator. Confirm the answer is not an excluded value. Sign-distribution slips and the excluded values themselves are the plants."
+ },
+ {
+  "topicSlug": "sat-polynomial-rational-expressions-advanced",
+  "front": "Average cost $A(x) = \\frac{F + vx}{x}$ set equal to a target, and the ask says ADDITIONAL units",
+  "back": "Solve twice — once at the current average, once at the target — then SUBTRACT. Clearing the denominator gives a linear equation each time, no quadratic. The new production level, the current level, and their sum are the three distractors."
+ },
+ {
+  "topicSlug": "sat-polynomial-rational-expressions-advanced",
+  "front": "An average (cost per unit, time per page) must be AT MOST a target; asked for the least number of units",
+  "back": "In context the count is positive, so multiply both sides by it without flipping the inequality. The result is linear: solve for the boundary and take the least whole number that satisfies it. Dividing the fixed part by the target, ignoring the per-unit part, is the planted shortcut."
+ },
+ {
+  "topicSlug": "sat-polynomial-rational-expressions-advanced",
+  "front": "A rational model falls over time; asked how long AFTER it reaches one level it reaches another",
+  "back": "Set the model equal to each level and solve (each is linear after clearing). Subtract the two times. Each time alone is planted, and so is the model's horizontal asymptote, which is a rate, not a time."
+ },
+ {
+  "topicSlug": "sat-polynomial-rational-expressions-advanced",
+  "front": "Two pumps/crews: one takes $x$ hours, the other $x + 4$, together they take $T$ hours",
+  "back": "Rates add: $\\frac{1}{x} + \\frac{1}{x + 4} = \\frac{1}{T}$. Solve the quadratic, reject the negative root, then check WHICH worker the question names. The first worker's time is the intermediate; the rejected negative root and the given combined time $T$ are the other two options."
+ },
+ {
+  "topicSlug": "sat-polynomial-rational-expressions-advanced",
+  "front": "Equal distances traveled at two different speeds; asked for average speed",
+  "back": "Average speed = total distance / total time. For 20 and 30 mph over equal distances it is 24, not 25 — more time is spent at the slower rate, so the answer always falls BELOW the arithmetic mean. The mean of the two speeds is the item's designed trap."
+ },
+ {
+  "topicSlug": "sat-polynomial-rational-expressions-advanced",
+  "front": "A fixed fee is split evenly; when more people join, the cost per person drops by a given amount",
+  "back": "$\\frac{\\text{fee}}{n} - \\frac{\\text{fee}}{n + k} = \\text{drop}$. Clear denominators, solve the quadratic, reject the negative root. Then answer the ask, usually the NEW cost per person. The original cost per person and both headcounts are planted."
+ },
+ {
+  "topicSlug": "sat-polynomial-rational-expressions-advanced",
+  "front": "Pure substance is added to a mixture: $C(x) = \\frac{a + x}{b + x}$ set equal to a target concentration",
+  "back": "Cross-multiply and solve for $x$, the amount added. Then check the ask: $x$, the final amount of the substance $a + x$, or the final total volume $b + x$. All three appear among the choices, along with the original volume."
+ },
+ {
+  "topicSlug": "sat-polynomial-rational-expressions-advanced",
+  "front": "A rational model rises to a single maximum then falls, and the max value is requested",
+  "back": "Set the expression equal to $k$, clear denominators into $kt^{2} - bt + ck = 0$, and require the discriminant to be nonnegative; the largest allowed $k$ is the maximum. The TIME at which it occurs is the classic wrong-coordinate distractor, and dropping the $t^{2}$ term from the denominator gives another."
+ },
+ {
+  "topicSlug": "sat-polynomial-rational-expressions-advanced",
+  "front": "The top of a ratio grows by one percent and the bottom by a larger percent; how does the ratio change?",
+  "back": "A ratio scales by the ratio of the scale factors. Top up 10 percent, bottom up 25 percent: $\\frac{1.10}{1.25} = 0.88$, a 12 percent DECREASE. The reciprocal points the wrong direction, and subtracting the percents (25 - 10 = 15) is not how ratios behave.",
+  "renameFrom": "Total distance rises 20% while fuel used rises 25%; how does fuel economy change?"
+ },
+ {
+  "topicSlug": "sat-polynomial-rational-expressions-advanced",
+  "front": "A complex fraction with $(a - x)$ on top and $(x - a)$ on the bottom",
+  "back": "Write $a - x = -(x - a)$ explicitly before cancelling; the result carries a negative sign. That single sign is usually the only difference between the correct answer and the top distractor. Over-cancelling into $\\frac{1}{x^{2}}$ instead of $\\frac{1}{x}$ is the second-most-planted error.",
+  "renameFrom": "A complex fraction with $(3 - x)$ on top and $(x - 3)$ on the bottom"
+ },
+ {
+  "topicSlug": "sat-polynomial-rational-expressions-advanced",
+  "front": "Combining $\\frac{a}{x + 1} + \\frac{b}{x - 1}$ into a single fraction over $x^{2} - 1$, then asked for a sum of constants",
+  "back": "Each numerator pairs with the OPPOSITE factor, and a subtraction must distribute over both terms. Failing to distribute the minus sign, and pairing each numerator with its own factor, each produce a clean wrong sum. The individual constants $a$ and $b$ are also options."
+ },
+ {
+  "topicSlug": "sat-polynomial-rational-expressions-advanced",
+  "front": "An expression full of negative exponents must be simplified or evaluated",
+  "back": "Rewrite every negative exponent as a fraction first: $x^{-1} = \\frac{1}{x}$, $x^{-2} = \\frac{1}{x^{2}}$. Combine the top and the bottom into single fractions, factor any difference of squares, then divide by multiplying by the reciprocal. Sign errors in the difference of squares and inverting the wrong fraction are the plants."
+ },
+ {
+  "topicSlug": "sat-polynomial-rational-expressions-advanced",
+  "front": "A rational expression \"has no remainder,\" with an unknown constant in the numerator",
+  "back": "The denominator's zero must also be a zero of the numerator: substitute it, set the numerator to zero, solve for the constant. Then factor, cancel, and answer what is asked about the quotient. The constant itself is a planted choice."
+ },
+ {
+  "topicSlug": "sat-polynomial-rational-expressions-advanced",
+  "front": "Counting integer inputs that satisfy a condition on a rational expression that simplifies",
+  "back": "Simplify, solve the condition, count inclusively with $n - m + 1$, then REMOVE any excluded value that falls inside the range. Dropping the $+1$ and forgetting the excluded value are the two planted counts."
+ }
+]

@@ -12,9 +12,9 @@ export const lessonData = {
 
 Rational-graph items generate a small family of numbers — hole $x$, hole $y$, vertical asymptote, horizontal asymptote, $y$-intercept, $x$-intercept — and then ask for a *combination* of two of them. The options are simply the family members plus the wrong combination.
 
-For $f(x) = \\frac{3x^{2}-12}{x^{2}+x-6} = \\frac{3(x-2)(x+2)}{(x+3)(x-2)}$: the hole is at $x = 2$ with height $\\frac{3(4)}{5} = \\frac{12}{5}$, the vertical asymptote is $x = -3$, and the horizontal asymptote is $y = 3$. A question asking for the hole's $y$-coordinate has $2$, $-3$, and $3$ waiting for you. **Label every feature you compute** — "hole $x$," "VA" — so you can match the label to the ask.
+For $f(x) = \\frac{4x^{2}-4}{x^{2}+3x-4} = \\frac{4(x-1)(x+1)}{(x+4)(x-1)}$: the hole is at $x = 1$ with height $\\frac{4(2)}{5} = \\frac{8}{5}$, the vertical asymptote is $x = -4$, and the horizontal asymptote is $y = 4$. A question asking for the hole's $y$-coordinate has $1$, $-4$, and $4$ waiting for you. **Label every feature you compute** — "hole $x$," "VA" — so you can match the label to the ask.
 
-The combination trap is its own species: when the ask is a **sum** and one value is negative, subtracting instead of adding produces a clean-looking option. $5 + \\left(-\\frac{5}{2}\\right) = \\frac{5}{2}$, but $\\frac{15}{2}$ is on the list.
+The combination trap is its own species: when the ask is a **sum** and one value is negative, subtracting instead of adding produces a clean-looking option.
 
 ### Species 2: The Extraneous Root Kept (or the Valid Root Thrown Away)
 
@@ -24,19 +24,19 @@ Both directions are planted on every equation item. The fix is mechanical: **the
 
 Work-rate and per-person-cost items are two-stage: solve a quadratic for $x$, then convert $x$ into the requested quantity. Both stages produce numbers, and the stage-one number is always a choice.
 
-- Pumps: you solve for pump A's time; the question wants pump B's, $x + 3$.
-- Bus charter: you solve for the original headcount $n$; the question wants the **new cost per person**, $\\frac{600}{n+5}$.
-- Defect model: you solve for both training times; the question wants the **elapsed weeks between them**.
+- Two workers: you solve for the faster one's time; the question wants the slower one's.
+- A shared fee: you solve for the original headcount $n$; the question wants the **new cost per person**.
+- A falling rate: you solve for two times; the question wants the **elapsed time between them**.
 
 The rejected negative root is also planted, as is the value handed to you in the stem (the combined time, the flat fee).
 
 ### Species 4: Averaging What Cannot Be Averaged
 
-Two equal-distance legs at $10$ and $15$ mph do **not** average $12.5$ mph. Average speed is $\\frac{\\text{total distance}}{\\text{total time}} = \\frac{60}{5} = 12$. Similarly, when total distance rises $20\\%$ and fuel rises $25\\%$, fuel economy scales by $\\frac{1.20}{1.25} = 0.96$ — a $4\\%$ **decrease**. The three planted errors are the reciprocal ratio ($+4\\%$), the subtracted percents ($5\\%$), and both at once.
+Two equal-distance legs at $20$ and $30$ mph do **not** average $25$ mph. Over $60$ miles each way the legs take $3$ and $2$ hours, so the average speed is $\\frac{120}{5} = 24$. Similarly, when a ratio's top rises $10\\%$ and its bottom rises $25\\%$, the ratio scales by $\\frac{1.10}{1.25} = 0.88$ — a $12\\%$ **decrease**, not $15\\%$.
 
 ### Species 5: The Sign Flip in a Difference
 
-$3 - x = -(x - 3)$, $y^{2} - x^{2} = -(x^{2} - y^{2})$. In a complex fraction, that single negative is usually the only thing separating the right answer from the top distractor. Whenever a numerator and a denominator contain the same two terms in opposite order, **write the negative sign out explicitly** rather than cancelling in your head.`
+$4 - x = -(x - 4)$, $y^{2} - x^{2} = -(x^{2} - y^{2})$. In a complex fraction, that single negative is usually the only thing separating the right answer from the top distractor. Whenever a numerator and a denominator contain the same two terms in opposite order, **write the negative sign out explicitly** rather than cancelling in your head.`
     },
     {
       id: 'prex2-speed',
@@ -47,13 +47,13 @@ $3 - x = -(x - 3)$, $y^{2} - x^{2} = -(x^{2} - y^{2})$. In a complex fraction, t
 
 **2. Clear denominators in one multiplication.** Identify the LCD (usually the difference of squares already sitting in the problem: $x^{2} - 1 = (x-1)(x+1)$, $x^{2} - 4 = (x-2)(x+2)$) and multiply **every term**, including the lone constant on the right. Skipping the constant is the single most common clearing error and always has a dedicated wrong answer.
 
-**3. When a fraction equals zero, only the numerator matters.** $\\frac{-2x+7}{(x-2)(x+1)} = 0$ needs $-2x + 7 = 0$, so $x = \\frac{7}{2}$ — after confirming it is not an excluded value. Do not solve the denominator.
+**3. When a fraction equals zero, only the numerator matters.** $\\frac{-3x+11}{(x-1)(x+3)} = 0$ needs $-3x + 11 = 0$, so $x = \\frac{11}{3}$ — after confirming it is not an excluded value. Do not solve the denominator.
 
-**4. Inequalities with a guaranteed-positive denominator are safe.** In context, $p > 0$ or $x \\ge 1$, so you may multiply through by $p$ without flipping the sign. $\\frac{45 + 4p}{p} \\le 4.5$ becomes $45 \\le 0.5p$, so $p \\ge 90$. Outside of context, do not multiply by a variable of unknown sign.
+**4. Inequalities with a guaranteed-positive denominator are safe.** In context, $p > 0$ or $x \\ge 1$, so you may multiply through by $p$ without flipping the sign. $\\frac{60 + 5p}{p} \\le 5.4$ becomes $60 \\le 0.4p$, so $p \\ge 150$. Outside of context, do not multiply by a variable of unknown sign.
 
-**5. Counting integer solutions: simplify, solve, count inclusively, then remove excluded values.** From $\\frac{n^{2}-100}{n-10} = n + 10$, the condition $30 \\le n + 10 \\le 40$ gives $20 \\le n \\le 30$, and the count from $20$ to $30$ is $30 - 20 + 1 = 11$ (the excluded value $n = 10$ lies outside this range, so nothing is removed). Two errors are planted: dropping the $+1$, and forgetting to remove the excluded value when it falls inside the range.
+**5. Counting integer solutions: simplify, solve, count inclusively, then remove excluded values.** From $\\frac{n^{2}-64}{n-8} = n + 8$, the condition $n + 8 \\le 20$ with $1 \\le n \\le 20$ gives $n = 1$ through $12$: that is $12$ values, minus the excluded $n = 8$, so $11$. Two errors are planted: dropping the $+1$ in an inclusive count, and forgetting to remove the excluded value when it falls inside the range.
 
-**6. Verify a messy root by substitution, not by re-deriving.** If you get $x = \\frac{13}{2}$, plugging it back into the original equation on your calculator takes fifteen seconds and catches every distribution error at once.
+**6. Verify a messy root by substitution, not by re-deriving.** Plugging a candidate back into the original equation on your calculator takes fifteen seconds and catches every distribution error at once.
 
 **Pacing:** a factor-and-read item (hole, asymptote, intercept) should take $45$ seconds. An equation with extraneous-root checking, about $75$. A two-stage context model — quadratic, then convert — is a full $2$ minutes, and it is worth it, because that is precisely where the intermediate-value trap lives.`
     },

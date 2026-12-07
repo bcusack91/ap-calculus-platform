@@ -54,6 +54,27 @@ const MAX_POLLS = 8
  */
 const MAX_DECK_POLLS = 16
 /**
+ * Owner, 2026-12-07: polls must not be exit-quiz questions (the class would
+ * see the quiz and its answers before sitting it). A lesson with at least this
+ * many multiple-choice practice questions of its own that are not in the
+ * topic's exit-quiz pool takes ALL its polls from them. A lesson with fewer
+ * (its exit quiz is built from the lesson's own questions, or it has none)
+ * still polls from the pool until it is given practice questions.
+ */
+export const MIN_OWN_POLLS = 6
+
+/** The lesson practice questions that are not also exit-quiz items (compared by question text). */
+export function ownPolls<T extends { question: string }>(lessonQuestions: readonly T[], exitQuizStems: ReadonlySet<string>): T[] {
+  const norm = (q: string) => q.replace(/\s+/g, ' ').trim().toLowerCase()
+  const seen = new Set<string>()
+  return lessonQuestions.filter((q) => {
+    const stem = norm(q.question)
+    if (exitQuizStems.has(stem) || seen.has(stem)) return false
+    seen.add(stem)
+    return true
+  })
+}
+/**
  * Worked problems per lesson part shown on the slides, in lesson order (owner,
  * 2026-11-04). Each lettered problem takes 3–5 slides; lessons with 3–4 per
  * part spent half the class on them. The interactive lesson keeps them all
@@ -742,7 +763,8 @@ export async function generateSlideDeck(topicSlug: string): Promise<{ title: str
     }
   } catch { polls = [] }
 
-  const lessonPolls: Slide[] = []
+  const lessonPolls: PollSlide[] = []
+  const lessonPollPart = new Map<PollSlide, number>()
   // Lesson text is gathered first and chunked once the whole lesson is known:
   // the slide budget depends on whether the lesson is prose or math and on
   // how many parts it has (deckLimits). A registered lesson is ALWAYS mined
@@ -774,8 +796,10 @@ export async function generateSlideDeck(topicSlug: string): Promise<{ title: str
             lessonMdTitle.push(cfg?.parts[part - 1]?.title || topic.title)
           }
           const exercise = (sec as { exercise?: { questions?: unknown[] } }).exercise
-          for (const q of exercise?.questions ?? []) {
-            if (lessonPolls.length >= MAX_POLLS) break
+          // A 'quiz' section carries one question on the section itself.
+          const sectionQuestions = secType === 'quiz' ? [sec] : (exercise?.questions ?? [])
+          for (const q of sectionQuestions) {
+            if (lessonPolls.length >= MAX_POLL_CANDIDATES) break
             const qq = q as { question?: unknown; options?: unknown; correctAnswer?: unknown; explanation?: unknown }
             if (
               typeof qq.question === 'string' &&
@@ -783,13 +807,15 @@ export async function generateSlideDeck(topicSlug: string): Promise<{ title: str
               typeof qq.correctAnswer === 'number' && qq.correctAnswer >= 0 && qq.correctAnswer < qq.options.length
             ) {
               const shuffled = shuffleOptions(qq.options as string[], qq.correctAnswer, qq.question)
-              lessonPolls.push({
+              const lessonPoll: PollSlide = {
                 kind: 'poll',
                 question: qq.question,
                 options: shuffled.options,
                 correctIndex: shuffled.correctIndex,
                 explanation: typeof qq.explanation === 'string' ? qq.explanation : '',
-              })
+              }
+              lessonPolls.push(lessonPoll)
+              lessonPollPart.set(lessonPoll, part)
             }
           }
         }
@@ -798,6 +824,24 @@ export async function generateSlideDeck(topicSlug: string): Promise<{ title: str
       // A registered lesson that fails to load is a broken deck, not a missing
       // one: say so instead of silently teaching from the topic summary.
       console.warn(`[slide-deck] ${topicSlug}: lesson mining failed, deck falls back to the topic summary:`, e instanceof Error ? e.message : e)
+    }
+  }
+  // Polls come from the lesson's own practice questions when it has enough
+  // that are not exit-quiz items (MIN_OWN_POLLS); each is placed in its part.
+  {
+    const stems = new Set<string>()
+    try {
+      // The whole pool: every static item (templated items differ per draw).
+      for (const q of await generateExitQuiz(topicSlug, 1000)) stems.add(q.question.replace(/\s+/g, ' ').trim().toLowerCase())
+    } catch { /* no pool: every lesson question is the lesson's own */ }
+    const own = ownPolls(lessonPolls, stems)
+    if (own.length >= MIN_OWN_POLLS) {
+      polls = own
+      pollPart.clear()
+      for (const p of own) pollPart.set(p, lessonPollPart.get(p)!)
+      if (process.env.DECK_DEBUG) console.error(`[deck] ${topicSlug}: polls from ${own.length} lesson practice questions (no exit-quiz items)`)
+    } else if (process.env.DECK_DEBUG) {
+      console.error(`[deck] ${topicSlug}: only ${own.length} lesson practice questions of its own; polls still come from the exit-quiz pool`)
     }
   }
   // Figures and the topic's legacy reveal examples are added after mining;

@@ -113,7 +113,20 @@ Memorize these — they save significant time on the SAT.
 | Check last term | $b^2 = 16$ ✓ |
 | Factor | $(x + 4)^2$ |
 
-> **SAT Tip:** When you see $x^2 + bx + c$ and $c = (b/2)^2$, it's a perfect square trinomial.`
+> **SAT Tip:** When you see $x^2 + bx + c$ and $c = (b/2)^2$, it's a perfect square trinomial.
+
+### Worked Example 5 — A Common Factor of $x$
+
+**Solve $3x^2 = 12x$.**
+
+| Step | Work |
+|------|------|
+| Move everything to one side | $3x^2 - 12x = 0$ |
+| Factor out the common factor | $3x(x - 4) = 0$ |
+| Zero product property | $3x = 0$ or $x - 4 = 0$ |
+| Solve | $x = 0$ or $x = 4$ |
+
+> **SAT Tip:** Never divide both sides by $x$: that throws away the solution $x = 0$. A constant in front changes nothing: $5(x + 2)(x - 4) = 0$ still has the solutions $x = -2$ and $x = 4$.`
     },
     {
       id: 'qe1-quiz2',

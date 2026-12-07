@@ -104,7 +104,39 @@ $$\\frac{x^{-2}}{y^{-3}} = \\frac{y^3}{x^2}$$
 | 16 | $2^4$ | — |
 | 9 | — | $3^2$ |
 | 27 | — | $3^3$ |
-| 81 | — | $3^4$ |`
+| 81 | — | $3^4$ |
+
+### Worked Example 4 — A Negative Exponent on a Fraction
+
+**Evaluate $\\left(\\frac{2}{5}\\right)^{-3}$.**
+
+| Step | Work |
+|------|------|
+| A negative exponent flips the fraction | $\\left(\\frac{5}{2}\\right)^{3}$ |
+| Cube top and bottom | $\\frac{125}{8}$ |
+
+### Worked Example 5 — Powers That Are Added: Factor
+
+**If $2^{x+2} + 2^{x} = 40$, what is the value of $2^{x+1}$?**
+
+| Step | Work |
+|------|------|
+| Rewrite $2^{x+2}$ | $2^{x} \\cdot 2^{2} = 4 \\cdot 2^{x}$ |
+| Factor out $2^{x}$ | $2^{x}(4 + 1) = 5 \\cdot 2^{x} = 40$ |
+| Solve for the power | $2^{x} = 8$ |
+| Answer the question | $2^{x+1} = 2 \\cdot 2^{x} = 16$ |
+
+> **SAT Tip:** You can add exponents only when powers are MULTIPLIED. When powers are added or subtracted, factor out the smaller power. Then check what is asked: $8$ is $2^{x}$ and $3$ is $x$, and both will be choices.
+
+### Worked Example 6 — The Variable Cancels
+
+**For any integer $n$, what is the value of $\\frac{5^{n+1} - 5^{n}}{5^{n-1}}$?**
+
+| Step | Work |
+|------|------|
+| Factor the top | $5^{n}(5 - 1) = 4 \\cdot 5^{n}$ |
+| Rewrite the bottom | $5^{n-1} = \\frac{5^{n}}{5}$ |
+| Divide | $4 \\cdot 5^{n} \\cdot \\frac{5}{5^{n}} = 20$ |`
     },
     {
       id: 'er1-quiz2',

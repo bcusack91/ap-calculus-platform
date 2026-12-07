@@ -51,6 +51,21 @@ import { variants as v48 } from './mcat-physics-mechanics-fluid-dynamics-mcat.p1
 import { variants as v49 } from './mcat-physics-mechanics-fluids-mcat.p1'
 import { variants as v50 } from './mcat-physics-mechanics-fluids-mcat.p2'
 import { variants as v51 } from './mcat-physics-mechanics-viscosity-mcat.p1'
+import { variants as v52 } from './sat-exponents-radicals.p1'
+import { variants as v53 } from './sat-exponents-radicals.p2'
+import { variants as v54 } from './sat-exponents-radicals.p3'
+import { variants as v55 } from './sat-exponents-radicals-advanced.p1'
+import { variants as v56 } from './sat-exponents-radicals-advanced.p2'
+import { variants as v57 } from './sat-polynomial-rational-expressions.p1'
+import { variants as v58 } from './sat-polynomial-rational-expressions.p2'
+import { variants as v59 } from './sat-polynomial-rational-expressions.p3'
+import { variants as v60 } from './sat-polynomial-rational-expressions-advanced.p1'
+import { variants as v61 } from './sat-polynomial-rational-expressions-advanced.p2'
+import { variants as v62 } from './sat-quadratic-equations.p1'
+import { variants as v63 } from './sat-quadratic-equations.p2'
+import { variants as v64 } from './sat-quadratic-equations.p3'
+import { variants as v65 } from './sat-quadratic-equations-advanced.p1'
+import { variants as v66 } from './sat-quadratic-equations-advanced.p2'
 
 /**
  * Further check questions per card, by set (a topic slug or a video deck key).
@@ -76,4 +91,10 @@ export const VARIANTS: Record<string, Record<string, CardCheckVariants>> = {
   'mcat-physics-mechanics-fluid-dynamics-mcat': { ...v48 },
   'mcat-physics-mechanics-fluids-mcat': { ...v49, ...v50 },
   'mcat-physics-mechanics-viscosity-mcat': { ...v51 },
+  'sat-exponents-radicals': { ...v52, ...v53, ...v54 },
+  'sat-exponents-radicals-advanced': { ...v55, ...v56 },
+  'sat-polynomial-rational-expressions': { ...v57, ...v58, ...v59 },
+  'sat-polynomial-rational-expressions-advanced': { ...v60, ...v61 },
+  'sat-quadratic-equations': { ...v62, ...v63, ...v64 },
+  'sat-quadratic-equations-advanced': { ...v65, ...v66 },
 }

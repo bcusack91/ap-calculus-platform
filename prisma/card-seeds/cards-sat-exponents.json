@@ -1,0 +1,335 @@
+[
+ {
+  "topicSlug": "sat-exponents-radicals",
+  "front": "What are the five key exponent rules?",
+  "back": "1. $x^a \\cdot x^b = x^{a+b}$ (product)\n2. $\\frac{x^a}{x^b} = x^{a-b}$ (quotient)\n3. $(x^a)^b = x^{ab}$ (power)\n4. $x^0 = 1$ (zero exponent)\n5. $x^{-a} = \\frac{1}{x^a}$ (negative exponent)"
+ },
+ {
+  "topicSlug": "sat-exponents-radicals",
+  "front": "Simplify $(x^2y^3)^4$.",
+  "back": "$x^8y^{12}$. The outside exponent multiplies each inside exponent: $(x^m)^n = x^{mn}$ and $(xy)^n = x^n y^n$."
+ },
+ {
+  "topicSlug": "sat-exponents-radicals",
+  "front": "What does $x^{-3}$ equal?",
+  "back": "$x^{-3} = \\frac{1}{x^3}$. A negative exponent means \"take the reciprocal.\" It does NOT make the answer negative."
+ },
+ {
+  "topicSlug": "sat-exponents-radicals",
+  "front": "How do you evaluate a fraction raised to a negative exponent, such as $\\left(\\frac{2}{5}\\right)^{-3}$?",
+  "back": "Flip the fraction and make the exponent positive: $\\left(\\frac{2}{5}\\right)^{-3} = \\left(\\frac{5}{2}\\right)^{3} = \\frac{125}{8}$. In the same way $\\frac{1}{x^{-3}} = x^{3}$: a negative exponent moves a factor across the fraction bar."
+ },
+ {
+  "topicSlug": "sat-exponents-radicals",
+  "front": "Does an exponent distribute over a sum? What is $(x + y)^{2}$?",
+  "back": "No. $(x + y)^{2} = x^{2} + 2xy + y^{2}$, not $x^{2} + y^{2}$. An exponent distributes over a PRODUCT or quotient only: $(xy)^{2} = x^{2}y^{2}$ and $(2x)^{3} = 8x^{3}$."
+ },
+ {
+  "topicSlug": "sat-exponents-radicals",
+  "front": "What is the difference between $(-3)^{2}$ and $-3^{2}$?",
+  "back": "$(-3)^{2} = 9$: the negative is inside the base. $-3^{2} = -9$: the exponent applies to $3$ only, then the negative is attached. An even power of a negative base is positive; an odd power stays negative, so $(-3)^{3} = -27$."
+ },
+ {
+  "topicSlug": "sat-exponents-radicals",
+  "front": "Powers of the same base are ADDED, as in $2^{x+2} + 2^{x}$. How do you combine them?",
+  "back": "Factor out the smaller power: $2^{x+2} + 2^{x} = 2^{x}(2^{2} + 1) = 5 \\cdot 2^{x}$. Exponents add only when powers are multiplied. So $2^{x+2} + 2^{x} = 40$ gives $2^{x} = 8$. Then check what is asked: $x$, $2^{x}$, or another power."
+ },
+ {
+  "topicSlug": "sat-exponents-radicals",
+  "front": "How do you simplify a quotient such as $\\frac{5^{n+1} - 5^{n}}{5^{n-1}}$ that should not depend on $n$?",
+  "back": "Factor the top and rewrite the bottom with the same power: $5^{n+1} - 5^{n} = 4 \\cdot 5^{n}$ and $5^{n-1} = \\frac{5^{n}}{5}$. The $5^{n}$ cancels: $4 \\cdot 5 = 20$. Forgetting the $5$ that comes from the bottom gives $4$."
+ },
+ {
+  "topicSlug": "sat-exponents-radicals",
+  "front": "How do you convert between radical and exponential notation?",
+  "back": "$\\sqrt[n]{x^m} = x^{m/n}$. The index of the radical becomes the denominator of the fraction exponent. Example: $\\sqrt{x} = x^{1/2}$ and $\\sqrt[3]{x^2} = x^{2/3}$."
+ },
+ {
+  "topicSlug": "sat-exponents-radicals",
+  "front": "What is $8^{2/3}$?",
+  "back": "$8^{2/3} = \\left(\\sqrt[3]{8}\\right)^2 = 2^2 = 4$. The denominator is the root, the numerator is the power."
+ },
+ {
+  "topicSlug": "sat-exponents-radicals",
+  "front": "How do you simplify $\\sqrt{50}$?",
+  "back": "$\\sqrt{50} = \\sqrt{25 \\cdot 2} = 5\\sqrt{2}$. Pull out the largest perfect-square factor and take its root."
+ },
+ {
+  "topicSlug": "sat-exponents-radicals",
+  "front": "How do you rationalize the denominator of $\\frac{5}{\\sqrt{3}}$?",
+  "back": "Multiply numerator and denominator by $\\sqrt{3}$: $\\frac{5}{\\sqrt{3}} \\cdot \\frac{\\sqrt{3}}{\\sqrt{3}} = \\frac{5\\sqrt{3}}{3}$."
+ },
+ {
+  "topicSlug": "sat-exponents-radicals",
+  "front": "How do you rationalize a denominator with two terms, such as $\\frac{2}{3 + \\sqrt{2}}$?",
+  "back": "Multiply top and bottom by the conjugate, $3 - \\sqrt{2}$. The bottom becomes $3^{2} - (\\sqrt{2})^{2} = 7$, with no radical left: $\\frac{2(3 - \\sqrt{2})}{7} = \\frac{6 - 2\\sqrt{2}}{7}$. If the new denominator divides the top, divide EVERY term of the top by it."
+ },
+ {
+  "topicSlug": "sat-exponents-radicals",
+  "front": "How do you write $\\frac{1}{\\sqrt{x}}$ and $x\\sqrt{x}$ as single powers of $x$?",
+  "back": "$\\frac{1}{\\sqrt{x}} = x^{-1/2}$ and $x\\sqrt{x} = x^{1} \\cdot x^{1/2} = x^{3/2}$. Change every radical to a fractional exponent first, then add exponents when multiplying and subtract when dividing: $\\frac{x^{2}}{\\sqrt[3]{x}} = x^{2 - 1/3} = x^{5/3}$."
+ },
+ {
+  "topicSlug": "sat-exponents-radicals",
+  "front": "How do you apply a fractional exponent to a term with a coefficient, such as $(32x^{10})^{2/5}$?",
+  "back": "Apply it to the number AND to each variable: $32^{2/5} = (\\sqrt[5]{32})^{2} = 4$ and $(x^{10})^{2/5} = x^{4}$, giving $4x^{4}$. If the outer exponent is negative, flip the fraction first. Leaving the coefficient as $32$ is the planted mistake."
+ },
+ {
+  "topicSlug": "sat-exponents-radicals",
+  "front": "How do you simplify a cube root with variables, such as $\\sqrt[3]{40a^{5}}$?",
+  "back": "Pull out perfect CUBES: $40 = 8 \\cdot 5$ and $a^{5} = a^{3} \\cdot a^{2}$, so $\\sqrt[3]{40a^{5}} = 2a\\sqrt[3]{5a^{2}}$. With index $3$, exponents come out in groups of three. Taking out $a^{2}$ treats it as a square root."
+ },
+ {
+  "topicSlug": "sat-exponents-radicals",
+  "front": "How do you simplify a radical inside a radical, such as $\\sqrt{3\\sqrt[3]{3}}$?",
+  "back": "Work from the inside out with exponents. $\\sqrt[3]{3} = 3^{1/3}$; times $3$ gives $3^{4/3}$; the outer square root halves the exponent: $3^{2/3}$. Each layer: multiply by the base (add $1$), then apply the root (divide by its index)."
+ },
+ {
+  "topicSlug": "sat-exponents-radicals",
+  "front": "You reach $y^{-1/2} = 3$ while solving. What is $y$?",
+  "back": "The negative exponent is a reciprocal: $y^{1/2} = \\frac{1}{3}$. Then square: $y = \\frac{1}{9}$. Ignoring the negative sign gives $9$, which will be among the choices, along with $3$ and $\\frac{1}{3}$."
+ },
+ {
+  "topicSlug": "sat-exponents-radicals",
+  "front": "What are the two requirements for a number written in scientific notation, $a \\times 10^{n}$?",
+  "back": "$1 \\leq a < 10$ and $n$ is an integer. Large numbers have a positive $n$: $4{,}500{,}000 = 4.5 \\times 10^{6}$. Small numbers have a negative $n$: $0.00032 = 3.2 \\times 10^{-4}$."
+ },
+ {
+  "topicSlug": "sat-exponents-radicals",
+  "front": "How do you multiply or divide two numbers in scientific notation?",
+  "back": "Multiply (or divide) the front numbers and add (or subtract) the exponents, then put the front number back between $1$ and $10$. $(4.2 \\times 10^{5})(3 \\times 10^{-2}) = 12.6 \\times 10^{3} = 1.26 \\times 10^{4}$. Moving the decimal one place left raises the exponent by one."
+ },
+ {
+  "topicSlug": "sat-exponents-radicals",
+  "front": "How do you add or subtract numbers in scientific notation?",
+  "back": "Make the exponents match first, then add the front numbers. $3.5 \\times 10^{4} + 2.1 \\times 10^{3} = 3.5 \\times 10^{4} + 0.21 \\times 10^{4} = 3.71 \\times 10^{4}$. Adding $3.5 + 2.1$ directly is the mistake."
+ },
+ {
+  "topicSlug": "sat-exponents-radicals",
+  "front": "A scientific-notation question gives a rate per hour and asks for the rate per second (or gives grams and asks about kilograms). What comes first?",
+  "back": "The unit conversion, on its own line: $1$ hour $= 3.6 \\times 10^{3}$ seconds, $1$ day $= 8.64 \\times 10^{4}$ seconds, $1$ kilogram $= 10^{3}$ grams. Then divide or multiply. The answer in the other unit (per minute, or with no conversion) is always one of the choices."
+ },
+ {
+  "topicSlug": "sat-exponents-radicals",
+  "front": "How do you solve $4^x = 8$ using same-base method?",
+  "back": "Rewrite both as powers of 2: $4^x = (2^2)^x = 2^{2x}$ and $8 = 2^3$. Then $2^{2x} = 2^3$, so $2x = 3$, giving $x = \\frac{3}{2}$."
+ },
+ {
+  "topicSlug": "sat-exponents-radicals",
+  "front": "How do you solve an exponential equation whose base is a fraction, such as $\\left(\\frac{1}{2}\\right)^{x} = 4^{x-3}$?",
+  "back": "Write the fraction with a negative exponent: $\\frac{1}{2} = 2^{-1}$, so $2^{-x} = 2^{2x-6}$. Then $-x = 2x - 6$ and $x = 2$. Likewise $5^{x} = \\frac{1}{125}$ means $5^{x} = 5^{-3}$, so $x = -3$."
+ },
+ {
+  "topicSlug": "sat-exponents-radicals",
+  "front": "If $2^{a} = 5$, how do you find $2^{3a}$ or $2^{a+3}$ without finding $a$?",
+  "back": "Use the exponent rules backward. $2^{3a} = (2^{a})^{3} = 5^{3} = 125$. $2^{a+3} = 2^{a} \\cdot 2^{3} = 5 \\cdot 8 = 40$. A product in the exponent is a power of a power; a sum in the exponent is a product of powers."
+ },
+ {
+  "topicSlug": "sat-exponents-radicals",
+  "front": "Both sides of an equation are powers of the same base, but an exponent contains $x^{2}$, as in $3^{x^{2}} \\cdot 3^{5} = (3^{x})^{6}$. What do you do?",
+  "back": "Combine each side into one power, then set the exponents equal: $x^{2} + 5 = 6x$. That is a quadratic: $x^{2} - 6x + 5 = 0$, so $x = 1$ or $x = 5$. Then read what is asked: one solution, their sum, or their difference."
+ },
+ {
+  "topicSlug": "sat-exponents-radicals",
+  "front": "What are the growth factor and the decay factor for a percent change each period?",
+  "back": "Growth of $r$ per period: multiply by $(1 + r)$ each period, so $A = A_0(1 + r)^{t}$. Decay of $r$: multiply by $(1 - r)$. A $10\\%$ raise is a factor of $1.10$; a $20\\%$ loss is a factor of $0.80$. A base above $1$ is growth; a base between $0$ and $1$ is decay."
+ },
+ {
+  "topicSlug": "sat-exponents-radicals",
+  "front": "A quantity doubles every $k$ hours, or has a half-life of $k$ years. How do you find the amount after time $t$?",
+  "back": "Count the periods first: $t \\div k$. Doubling: $A_0 \\cdot 2^{t/k}$. Half-life: $A_0\\left(\\frac{1}{2}\\right)^{t/k}$. $500$ bacteria doubling every $3$ hours for $12$ hours: $4$ doublings, $500 \\cdot 16 = 8{,}000$."
+ },
+ {
+  "topicSlug": "sat-exponents-radicals",
+  "front": "What are the four steps for solving a radical equation such as $\\sqrt{x + 3} = x - 3$?",
+  "back": "1. Isolate the radical. 2. Square both sides. 3. Solve the equation you get. 4. CHECK each answer in the original equation. Here squaring gives $x = 1$ or $x = 6$; $x = 1$ fails, because $\\sqrt{4} = 2$ but $1 - 3 = -2$. Only $x = 6$ is a solution."
+ },
+ {
+  "topicSlug": "sat-exponents-radicals",
+  "front": "Why can squaring both sides of an equation create an extraneous solution?",
+  "back": "Squaring erases the sign: $(-2)^{2}$ and $2^{2}$ are both $4$. So a value that makes the two sides OPPOSITES passes the squared equation but fails the original. A square root is never negative, so any candidate that makes the other side negative is extraneous."
+ },
+ {
+  "topicSlug": "sat-exponents-radicals",
+  "front": "How do you solve an equation with two square roots, such as $\\sqrt{x + 7} - \\sqrt{x} = 1$?",
+  "back": "Move one radical to the other side, then square: $x + 7 = 1 + 2\\sqrt{x} + x$. The $x$ terms cancel, leaving $\\sqrt{x} = 3$, so $x = 9$. Squaring $1 + \\sqrt{x}$ must include the middle term $2\\sqrt{x}$."
+ },
+ {
+  "topicSlug": "sat-exponents-radicals",
+  "front": "Do you need to check for extraneous solutions after cubing both sides of a cube-root equation?",
+  "back": "No. Cubing keeps the sign, so it cannot create a false solution: $\\sqrt[3]{2x - 1} = 3$ gives $2x - 1 = 27$ and $x = 14$. Only even roots (square roots, fourth roots) need the check."
+ },
+ {
+  "topicSlug": "sat-exponents-radicals",
+  "front": "In a square-root model such as $t = \\frac{1}{4}\\sqrt{d}$, what happens to $d$ when $t$ is doubled?",
+  "back": "It is multiplied by $4$, not $2$: solving for $d$ gives $d = 16t^{2}$, so $d$ grows with the SQUARE of $t$. When the question asks how many MORE, find both values of $d$ and subtract. The new value itself will be a choice."
+ },
+ {
+  "topicSlug": "sat-exponents-radicals",
+  "front": "What is $\\sqrt{a} \\cdot \\sqrt{b}$ equal to?",
+  "back": "$\\sqrt{a} \\cdot \\sqrt{b} = \\sqrt{ab}$. You can multiply under the same radical. Similarly, $\\frac{\\sqrt{a}}{\\sqrt{b}} = \\sqrt{\\frac{a}{b}}$."
+ },
+ {
+  "topicSlug": "sat-exponents-radicals",
+  "front": "Can you add $\\sqrt{2} + \\sqrt{8}$ by adding under one radical?",
+  "back": "No: $\\sqrt{a} + \\sqrt{b} \\neq \\sqrt{a + b}$. Simplify each radical, then combine like radicals the way you combine like terms: $\\sqrt{8} = 2\\sqrt{2}$, so $\\sqrt{2} + \\sqrt{8} = 3\\sqrt{2}$. The planted wrong answer is $\\sqrt{10}$."
+ },
+ {
+  "topicSlug": "sat-exponents-radicals",
+  "front": "What happens when you multiply conjugates, such as $(3 + \\sqrt{5})(3 - \\sqrt{5})$?",
+  "back": "The radical disappears: $(a + \\sqrt{b})(a - \\sqrt{b}) = a^{2} - b$. Here $9 - 5 = 4$. This is the difference of squares pattern, and it is why multiplying by the conjugate clears a radical from a denominator."
+ },
+ {
+  "topicSlug": "sat-exponents-radicals",
+  "front": "How do you square a binomial that contains a radical, such as $(2\\sqrt{3} + 1)^{2}$?",
+  "back": "Use $(a + b)^{2} = a^{2} + 2ab + b^{2}$: $(2\\sqrt{3})^{2} + 2(2\\sqrt{3})(1) + 1 = 12 + 4\\sqrt{3} + 1 = 13 + 4\\sqrt{3}$. Squaring each term alone (getting $13$) drops the middle term."
+ },
+ {
+  "topicSlug": "sat-exponents-radicals",
+  "front": "A quantity follows a power model $E = ks^{3/2}$. You know one pair of values. How do you find $E$ for a new $s$?",
+  "back": "Use the known pair to find $k$, then substitute the new input. If $E = 40$ when $s = 4$: $4^{3/2} = 8$, so $k = 5$. At $s = 16$: $16^{3/2} = 64$, so $E = 320$. The constant $k$ and the answer from simple proportion ($160$) are both planted."
+ },
+ {
+  "topicSlug": "sat-exponents-radicals",
+  "front": "$A$ is proportional to $m^{2/3}$. If $m$ is multiplied by $8$, what happens to $A$?",
+  "back": "$A$ is multiplied by $8^{2/3} = 4$. The exponent goes on the FACTOR: replacing $m$ with $8m$ gives $(8m)^{2/3} = 8^{2/3} \\cdot m^{2/3}$. If $m$ is multiplied by $5$, $A$ is multiplied by $5^{2/3}$; the trap choice inverts the exponent to $5^{3/2}$."
+ },
+ {
+  "topicSlug": "sat-exponents-radicals",
+  "front": "What is the length of the diagonal of a square with side $s$?",
+  "back": "$s\\sqrt{2}$, from the Pythagorean theorem: $s^{2} + s^{2} = 2s^{2}$. A diagonal of $7\\sqrt{2}$ means a side of $7$, a perimeter of $28$ and an area of $49$. A diagonal of $10$ means a side of $\\frac{10}{\\sqrt{2}} = 5\\sqrt{2}$."
+ },
+ {
+  "topicSlug": "sat-exponents-radicals",
+  "front": "What is $\\sqrt{x^{2}}$?",
+  "back": "$|x|$, not just $x$. So $\\sqrt{(x + 3)^{2}} = 7$ means $|x + 3| = 7$, which has two solutions: $x = 4$ or $x = -10$. For a variable known to be positive, $\\sqrt{x^{2}} = x$."
+ },
+ {
+  "topicSlug": "sat-exponents-radicals",
+  "front": "Several different bases appear in one expression, such as $\\frac{9^{n+1}}{3^{2n-1}}$. What is the first move?",
+  "back": "Rewrite every base as a power of one small prime: $9 = 3^{2}$, so the top is $3^{2n+2}$. Then use the exponent rules: $3^{(2n+2)-(2n-1)} = 3^{3} = 27$. Handy: $4 = 2^{2}$, $8 = 2^{3}$, $16 = 2^{4}$, $32 = 2^{5}$, $27 = 3^{3}$, $81 = 3^{4}$, $125 = 5^{3}$."
+ },
+ {
+  "topicSlug": "sat-exponents-radicals-advanced",
+  "front": "An exponential equation has unequal bases, such as $4$ and $8$, or $9$ and $27$ and $81$. What is the first move, and what two errors are planted?",
+  "back": "Rewrite both sides as powers of the smallest common base, then set the exponents equal. The two planted errors are converting NEITHER side (just equating the original exponents) and converting only ONE side. Both produce clean-looking integers that appear in the choices.",
+  "renameFrom": "An exponential equation has unequal bases — $9$ and $27$, or $4$ and $8$ and $32$. What is the first move, and what two errors are planted?"
+ },
+ {
+  "topicSlug": "sat-exponents-radicals-advanced",
+  "front": "A stem has a reciprocal base, such as $\\left(\\frac{1}{2}\\right)^{3x} = 4^{x-5}$.",
+  "back": "A reciprocal is a negative exponent: $\\left(\\frac{1}{2}\\right)^{3x} = 2^{-3x}$. Dropping that minus sign lands you exactly on a distractor, because the sign-flipped answer is always offered. Then check what is asked: often the value of one side, not $x$.",
+  "renameFrom": "A stem gives $\\left(\\frac{1}{3}\\right)^{2x} = 9^{x+1}$ or similar reciprocal base."
+ },
+ {
+  "topicSlug": "sat-exponents-radicals-advanced",
+  "front": "An equation of powers of one base has $x^{2}$ in an exponent, and the question asks about its TWO solutions",
+  "back": "Combine each side into a single power and set the exponents equal: you get a quadratic. Solve it, then answer the exact question (sum, product, or positive difference). The individual solutions and the wrong combination of them are the planted choices."
+ },
+ {
+  "topicSlug": "sat-exponents-radicals-advanced",
+  "front": "Powers of the same base are ADDED or SUBTRACTED, as in $5^{x+1} - 5^{x} = 100$.",
+  "back": "You cannot combine exponents across addition or subtraction: factor. $5^{x}(5 - 1) = 4 \\cdot 5^{x} = 100$, so $5^{x} = 25$ in one line. Then read the question: it usually wants another power, such as $5^{x+2}$, and $x$ and $5^{x}$ are both planted.",
+  "renameFrom": "Powers of the same base are ADDED or SUBTRACTED, as in $3^{x+1} + 3^{x} = 108$."
+ },
+ {
+  "topicSlug": "sat-exponents-radicals-advanced",
+  "front": "An expression with powers of one base in the top and bottom is said to have the same value \"for any integer $n$\"",
+  "back": "Factor the common power out of the top, write the bottom as that same power times or divided by a number, and cancel. The variable disappears. The planted choices forget the number left over from the bottom, or divide the leading powers alone."
+ },
+ {
+  "topicSlug": "sat-exponents-radicals-advanced",
+  "front": "A quantity is proportional to a rational power of another, and the input is multiplied by some factor",
+  "back": "Put the exponent on the FACTOR: if $R$ is proportional to $M^{3/4}$ and $M$ is multiplied by $16$, then $R$ is multiplied by $16^{3/4} = 8$. Root first (the denominator), then power (the numerator). The inverted exponent is always a choice."
+ },
+ {
+  "topicSlug": "sat-exponents-radicals-advanced",
+  "front": "A power model $P = kw^{3/2}$ with one known pair of values; asked for $P$ at a new $w$",
+  "back": "Evaluate the power at the known input, solve for $k$, then evaluate at the new input and multiply. Three plants: $k$ itself, the answer from treating $P$ as directly proportional to $w$, and the answer from using a plain square root."
+ },
+ {
+  "topicSlug": "sat-exponents-radicals-advanced",
+  "front": "Solving leaves a NEGATIVE fractional exponent, such as $b^{-1/2} = \\frac{4}{3}$",
+  "back": "Take the reciprocal first: $b^{1/2} = \\frac{3}{4}$. Then undo the root: $b = \\frac{9}{16}$. The answer with the negative sign ignored ($\\frac{16}{9}$) and both intermediate values are planted."
+ },
+ {
+  "topicSlug": "sat-exponents-radicals-advanced",
+  "front": "A system of two equations with powers, such as $x^{3} = 5y$ and $y = 20x$, with $x$ and $y$ positive",
+  "back": "Substitute to get one variable: $x^{3} = 100x$. Because $x$ is positive you may divide by $x$: $x^{2} = 100$, so $x = 10$. Then go back for the variable that was asked for. The other variable and its square are planted."
+ },
+ {
+  "topicSlug": "sat-exponents-radicals-advanced",
+  "front": "You solved a radical equation by squaring both sides and got two solutions. Why is checking not optional here?",
+  "back": "Squaring is not reversible and can create solutions the original equation never had. A principal square root is never negative, so a root making one side negative is extraneous. These items ask for the SUM of solutions so that 'never checked' and 'checked' give two different available answers."
+ },
+ {
+  "topicSlug": "sat-exponents-radicals-advanced",
+  "front": "An equation with two square roots, where the question asks for the value of one of the RADICALS",
+  "back": "Isolate one radical, square (keeping the cross term), and solve for the remaining radical, then for $x$. Finally compute the radical that was asked for. You pass through $\\sqrt{x}$, $x$, and the radicand on the way, and all three are choices."
+ },
+ {
+  "topicSlug": "sat-exponents-radicals-advanced",
+  "front": "A square-root model links two quantities; one is multiplied (doubled, tripled) and the question asks how many MORE of the other",
+  "back": "Find the original value, apply the multiplier, and solve the model again for the new value. The quantity under the root grows by the SQUARE of the multiplier. Then subtract to get \"how many more\". The new value itself is the main plant."
+ },
+ {
+  "topicSlug": "sat-exponents-radicals-advanced",
+  "front": "An expression like $\\left(\\frac{125a^{-9}}{64b^{6}}\\right)^{-2/3}$: what are the four steps, each with its own distractor?",
+  "back": "1. The negative outer exponent flips the whole fraction first. 2. Move negative exponents across the bar as you flip. 3. Apply the exponent to the COEFFICIENT too ($64^{2/3} = 16$, not $64$): the denominator of the exponent is the root, the numerator is the power. 4. Dividing by a negative power ADDS: $\\frac{x^{4}}{x^{-1}} = x^{5}$.",
+  "renameFrom": "An expression like $\\left(\\frac{27a^{-6}}{8b^{9}}\\right)^{-2/3}$ — what are the four steps, each with its own distractor?"
+ },
+ {
+  "topicSlug": "sat-exponents-radicals-advanced",
+  "front": "You see a product and quotient of different roots of $x$, set equal to $x^{k}$.",
+  "back": "Convert every radical to a rational exponent immediately. Multiplying adds the exponents and dividing subtracts, so the problem becomes one sum of fractions with a common denominator. Never manipulate radical signs when exponents will do the work. Adding the exponent you should subtract is the planted error.",
+  "renameFrom": "You see a messy radical expression such as $\\frac{\\sqrt{x} \\cdot \\sqrt[3]{x^{2}}}{\\sqrt[6]{x}}$."
+ },
+ {
+  "topicSlug": "sat-exponents-radicals-advanced",
+  "front": "A nested radical, such as $\\sqrt{5\\sqrt[3]{5\\sqrt{5}}}$, set equal to a single power.",
+  "back": "Work from the inside out, one layer at a time: multiply by the base (add $1$ to the exponent), then apply the root (divide the exponent by its index). The exponents from the MIDDLE layers are all planted as answers, so count your layers and finish the outermost one.",
+  "renameFrom": "A nested radical like $\\sqrt{6\\sqrt{6\\sqrt{6}}}$."
+ },
+ {
+  "topicSlug": "sat-exponents-radicals-advanced",
+  "front": "A cube root (or higher root) of a product of a number and variables, to be written in simplest radical form",
+  "back": "Split each factor into a perfect power of the index times what is left: for a cube root, $250 = 125 \\cdot 2$ and $x^{8} = x^{6} \\cdot x^{2}$. Exponents leave the radical in groups equal to the INDEX. The planted forms treat the index as $2$ or split the number wrongly."
+ },
+ {
+  "topicSlug": "sat-exponents-radicals-advanced",
+  "front": "After rationalizing with a conjugate, what is the most-missed step?",
+  "back": "Dividing the WHOLE numerator by the resulting integer: the un-divided numerator is a standing distractor. The denominator is a DIFFERENCE, $a - b^{2}$; adding instead is planted too."
+ },
+ {
+  "topicSlug": "sat-exponents-radicals-advanced",
+  "front": "A difference (or sum) of two fractions whose denominators are conjugates, such as $\\frac{1}{\\sqrt{10} - 3}$ and $\\frac{1}{\\sqrt{10} + 3}$",
+  "back": "Rationalize each one separately, then combine. These items are built so the radicals cancel and an integer is left. If a \"what is the value\" answer still has a radical in it, re-check. Plants: $0$ (assuming the fractions are equal) and the result of adding instead of subtracting."
+ },
+ {
+  "topicSlug": "sat-exponents-radicals-advanced",
+  "front": "A sum of radicals with different radicands, sometimes divided by another radical",
+  "back": "Simplify each radical to a common radicand first, then combine like radicals, then divide. Radicals never add under one sign. The answer built on that illegal move, and the same answer with the radical dropped, are both among the choices."
+ },
+ {
+  "topicSlug": "sat-exponents-radicals-advanced",
+  "front": "The most common wrong answer in this entire topic: what is it, and what is the countermeasure?",
+  "back": "The intermediate value: a number that is genuinely correct but not the one asked for. You find $x$ when $y$ was requested, or the value of $5x$ when $x$ was requested, and both are choices. Countermeasure: write the requested SYMBOL at the top of your scratch work before computing, then match your last line to it.",
+  "renameFrom": "The most common wrong answer in this entire topic — what is it, and what is the countermeasure?"
+ },
+ {
+  "topicSlug": "sat-exponents-radicals-advanced",
+  "front": "A scientific-notation item converts a rate per day to a rate per second, or meters to kilometers.",
+  "back": "The other unit is always planted as an answer: the per-minute and per-hour values, or the un-converted count. Do the unit conversion first, on its own line ($1$ day $= 8.64 \\times 10^{4}$ seconds), then divide, and check the final unit against the question.",
+  "renameFrom": "A scientific-notation item converts bytes per day to bytes per second, or meters to kilometers."
+ },
+ {
+  "topicSlug": "sat-exponents-radicals-advanced",
+  "front": "How many tiny objects make up a larger mass, when the two masses are given in DIFFERENT units",
+  "back": "Convert the larger mass to the unit of the small one first (a kilogram is $10^{3}$ grams; a milligram is $10^{-3}$ grams), then divide. Dividing by a negative power of ten ADDS to the exponent. The count with no conversion, and the one converted in the wrong direction, are planted."
+ },
+ {
+  "topicSlug": "sat-exponents-radicals-advanced",
+  "front": "A square is described by its DIAGONAL and the question asks for its perimeter or area",
+  "back": "Side $= \\frac{\\text{diagonal}}{\\sqrt{2}}$, because the diagonal is $s\\sqrt{2}$. A diagonal of $10$ gives $s = 5\\sqrt{2}$, perimeter $20\\sqrt{2}$, area $50$. The side, the other measure (area when perimeter is asked), and the answer that treats the diagonal as the side are planted."
+ }
+]

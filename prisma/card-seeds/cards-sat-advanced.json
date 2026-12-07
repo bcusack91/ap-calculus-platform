@@ -706,6 +706,26 @@
  },
  {
   "topicSlug": "sat-quadratic-equations-advanced",
+  "front": "Equation with an unknown constant has exactly one real solution, and the question asks for THAT SOLUTION",
+  "back": "Write it in standard form first. The repeated solution is $x = -\\frac{b}{2a}$, which often does not involve the unknown constant at all. If you solved for the constant with a zero discriminant, that value is the planted intermediate: substitute back and report $x$."
+ },
+ {
+  "topicSlug": "sat-quadratic-equations-advanced",
+  "front": "Equation has NO real solutions: least (or greatest) integer value of the constant",
+  "back": "Solve $b^{2} - 4ac < 0$ as a strict inequality. The boundary value makes the discriminant zero, which is one real solution, so step to the next integer past it. Keep the leading coefficient in $4ac$: the boundary found without it is planted too."
+ },
+ {
+  "topicSlug": "sat-quadratic-equations-advanced",
+  "front": "Counting integer parameter values for which a quadratic has no real solutions",
+  "back": "Solve $b^{2} - 4ac < 0$ as a strict inequality on the parameter, then count integers STRICTLY inside the interval. Endpoints give discriminant zero (one real solution) and must be excluded; forgetting negatives or endpoints gives the planted counts."
+ },
+ {
+  "topicSlug": "sat-quadratic-equations-advanced",
+  "front": "A horizontal line (constant height) meets a parabola at exactly one point",
+  "back": "That point is the vertex. If the question asks WHEN or WHERE, the answer is $-\\frac{b}{2a}$ with no discriminant work. The height of the line, which is the vertex's $y$-value, is the planted intermediate."
+ },
+ {
+  "topicSlug": "sat-quadratic-equations-advanced",
   "front": "Question asks for max height but the time of the max is among the choices",
   "back": "The vertex $t$-value is the classic intermediate-value plant. Compute $t = -\\frac{b}{2a}$, then SUBSTITUTE BACK to get the height. Sanity-check: does your number make sense as a height, not a time?"
  },
@@ -717,7 +737,27 @@
  {
   "topicSlug": "sat-quadratic-equations-advanced",
   "front": "Vertex lands at a non-integer but the input must be a whole number",
-  "back": "Test BOTH neighboring integers and take the larger output. The exact vertex value is planted as a choice but is unattainable. Rounding the vertex to the nearest integer without testing both sides also fails on skewed cases."
+  "back": "Test BOTH neighboring integers and take the larger output. The exact vertex value is planted as a choice but is unattainable. The output at the neighbor on the wrong side of the vertex is planted too, so compute both instead of guessing which is closer."
+ },
+ {
+  "topicSlug": "sat-quadratic-equations-advanced",
+  "front": "Quadratic given in factored form like $-3(x - 1)(x - 9)$, asked to maximize",
+  "back": "Do not expand. The vertex sits midway between the zeros: $x = \\frac{1 + 9}{2} = 5$. Then evaluate once. Factored form is a gift — expanding it throws the gift away."
+ },
+ {
+  "topicSlug": "sat-quadratic-equations-advanced",
+  "front": "Model uses x in hundreds of units (or output in thousands of dollars)",
+  "back": "Finish the algebra, then do the unit conversion as a deliberate final step. The unconverted number (5 instead of 500) is always among the choices. Circle the unit phrase in the stem before you start."
+ },
+ {
+  "topicSlug": "sat-quadratic-equations-advanced",
+  "front": "Maximum height is given but the launch speed $v$ in $h = -16t^{2} + vt + h_0$ is unknown",
+  "back": "The peak is at $t = \\frac{v}{32}$, where the height is $h_0 + \\frac{v^{2}}{64}$. Set that equal to the given maximum and solve for $v$. Only then set $h = 0$ for the landing time. Twice the peak time is the landing time only when $h_0 = 0$; it is planted otherwise."
+ },
+ {
+  "topicSlug": "sat-quadratic-equations-advanced",
+  "front": "Model gives a cost PER unit (per mile, per item); the question asks for the least cost of a whole job",
+  "back": "Find the vertex input, substitute to get the least cost per unit, then multiply by the number of units. Both the optimal input and the per-unit cost are planted. Using the model's constant term as the per-unit cost is the third plant."
  },
  {
   "topicSlug": "sat-quadratic-equations-advanced",
@@ -731,13 +771,13 @@
  },
  {
   "topicSlug": "sat-quadratic-equations-advanced",
-  "front": "Quadratic given in factored form like $-2(x - 3)(x - 11)$, asked to maximize",
-  "back": "Do not expand. The vertex sits midway between the zeros: $x = \\frac{3 + 11}{2} = 7$. Then evaluate once. Factored form is a gift — expanding it throws the gift away."
+  "front": "Asked for the DIFFERENCE of a quadratic's two solutions, $p - q$",
+  "back": "$p - q = \\frac{\\sqrt{b^{2} - 4ac}}{a}$ (larger minus smaller, with $a > 0$). Vieta's sum $-\\frac{b}{a}$ is a planted choice, and so is $\\frac{\\sqrt{b^{2} - 4ac}}{2a}$, which is only half the gap: the distance from one root to the axis of symmetry."
  },
  {
   "topicSlug": "sat-quadratic-equations-advanced",
-  "front": "Model uses x in hundreds of units (or output in thousands of dollars)",
-  "back": "Finish the algebra, then do the unit conversion as a deliberate final step. The unconverted number (7 instead of 700) is always among the choices. Circle the unit phrase in the stem before you start."
+  "front": "A projectile is at the same height at two different times; the question asks for the SUM of those times",
+  "back": "Set the model equal to that height, move everything to one side, and use Vieta: the sum is $-\\frac{b}{a}$. It equals twice the peak time, and it does not depend on the height chosen. The peak time itself (the average) and the product $\\frac{c}{a}$ are planted."
  },
  {
   "topicSlug": "sat-quadratic-equations-advanced",
@@ -746,8 +786,33 @@
  },
  {
   "topicSlug": "sat-quadratic-equations-advanced",
-  "front": "Counting integer parameter values for which a quadratic has no real solutions",
-  "back": "Solve $b^{2} - 4ac < 0$ as a strict inequality on the parameter, then count integers STRICTLY inside the interval. Endpoints give discriminant zero (one real solution) and must be excluded; forgetting negatives or endpoints gives the planted counts."
+  "front": "The two solutions of a quadratic are the legs of a right triangle; find the hypotenuse",
+  "back": "Hypotenuse squared $= r^{2} + s^{2} = (r + s)^{2} - 2rs$, straight from Vieta's sum and product. Then take the square root. The value before the square root and the sum of the legs are both planted."
+ },
+ {
+  "topicSlug": "sat-quadratic-equations-advanced",
+  "front": "Fence on three sides, a wall on the fourth, and the area is given",
+  "back": "Let $w$ be each side meeting the wall; the side along the wall is $F - 2w$ and $w(F - 2w)$ equals the area. The quadratic has two positive solutions, so two different pens fit. Read which pen, and which side of it, the last sentence asks for."
+ },
+ {
+  "topicSlug": "sat-quadratic-equations-advanced",
+  "front": "A frame, deck or path of uniform width $x$ surrounds a rectangle, and the total area is given",
+  "back": "Outer dimensions are $(L + 2x)$ by $(W + 2x)$: the width is added at both ends. Set the product equal to the total area, solve, reject the negative root. Then finish the question: it usually asks for an outer dimension or perimeter, not $x$."
+ },
+ {
+  "topicSlug": "sat-quadratic-equations-advanced",
+  "front": "A rectangle's perimeter AND area are both given",
+  "back": "Half the perimeter is the sum of the sides; the area is their product. So the sides are the two roots of $x^{2} - \\left(\\frac{P}{2}\\right)x + A = 0$. Solve once and read off longer or shorter. The half-perimeter and the square-root term are planted."
+ },
+ {
+  "topicSlug": "sat-quadratic-equations-advanced",
+  "front": "Right triangle: the hypotenuse is a fixed amount longer than one leg, and the other leg is known",
+  "back": "Call the unknown leg $a$ and the hypotenuse $a + d$. In the Pythagorean theorem the $a^{2}$ terms cancel, leaving a linear equation. Expand $(a + d)^{2}$ fully, with its middle term $2ad$. The leg and the hypotenuse are planted when the question asks for perimeter or area."
+ },
+ {
+  "topicSlug": "sat-quadratic-equations-advanced",
+  "front": "For how many whole numbers is a quadratic model above (or below) a threshold?",
+  "back": "Move everything to one side, find the zeros, and use the parabola's direction to pick between or outside them. Count with $n - m + 1$. Strict inequality: leave out zeros. \"At least\" or \"at most\": include a zero only if it is whole. Round non-whole endpoints INWARD."
  },
  {
   "topicSlug": "sat-exponential-functions-advanced",
@@ -861,8 +926,63 @@
  },
  {
   "topicSlug": "sat-polynomial-rational-expressions-advanced",
+  "front": "A rational function simplifies to a line, and the question asks for the line's y-intercept (or slope)",
+  "back": "Factor, cancel, and read the intercept from the SIMPLIFIED line. The height of the hole is the number most students compute on the way and then report; its x-value and the constant term of the original numerator are the other plants."
+ },
+ {
+  "topicSlug": "sat-polynomial-rational-expressions-advanced",
+  "front": "One rational function, and the choices list its hole, vertical asymptote, horizontal asymptote and intercepts",
+  "back": "Factor once and label every feature as you find it: hole (canceled factor), vertical asymptote (factor that stays), horizontal asymptote (ratio of leading coefficients when degrees match), x-intercept (numerator zero), y-intercept (plug in 0). Then match the label to the ask."
+ },
+ {
+  "topicSlug": "sat-polynomial-rational-expressions-advanced",
+  "front": "Asked for the sum of the x-intercept and the y-intercept of a rational function",
+  "back": "x-intercept: numerator equals zero. y-intercept: substitute $x = 0$, which is often negative. Add them with the sign. The two separate values are planted, and so is the result of subtracting instead of adding."
+ },
+ {
+  "topicSlug": "sat-polynomial-rational-expressions-advanced",
   "front": "You clear denominators and the only candidate root equals an excluded value",
   "back": "That root is extraneous and the equation has NO solution. Write $x \\neq$ (excluded values) BEFORE solving. The extraneous root itself is always an option, and so is the over-correction of discarding a legal root like $x = 0$, which is fine unless a bare $x$ sits in a denominator."
+ },
+ {
+  "topicSlug": "sat-polynomial-rational-expressions-advanced",
+  "front": "Clearing denominators gives a quadratic with two roots, and one of them is an excluded value",
+  "back": "Keep the allowed root and discard only the excluded one. The three plants are: both roots listed together, the extraneous root alone, and \"no solution\" (throwing out the good root too). Check each root against the excluded values you wrote first."
+ },
+ {
+  "topicSlug": "sat-polynomial-rational-expressions-advanced",
+  "front": "A rational equation has a lone constant term (such as + 1 or = 3) beside the fractions",
+  "back": "When you multiply through by the LCD, the constant gets multiplied too. Leaving it alone is the most common clearing error and has its own wrong answer. Write the LCD next to EVERY term before simplifying."
+ },
+ {
+  "topicSlug": "sat-polynomial-rational-expressions-advanced",
+  "front": "After clearing denominators the x terms cancel and only $x^{2}$ = a number is left; asked for the product of the solutions",
+  "back": "The solutions are $\\pm\\sqrt{\\text{number}}$ (check neither is excluded), so their product is the NEGATIVE of that number and their sum is $0$. The positive number, which is $x^{2}$, is the planted choice."
+ },
+ {
+  "topicSlug": "sat-polynomial-rational-expressions-advanced",
+  "front": "An equation of the form $\\frac{1}{x} - \\frac{1}{x + 1} = \\frac{1}{N}$ with $x$ a positive integer",
+  "back": "The left side collapses: $\\frac{1}{x} - \\frac{1}{x + 1} = \\frac{1}{x(x + 1)}$. So $x(x + 1) = N$: find two consecutive integers with that product. Then read the ask: $x$ and $x + 1$ are both choices, and so is $N$."
+ },
+ {
+  "topicSlug": "sat-polynomial-rational-expressions-advanced",
+  "front": "Asked where a difference of two rational expressions equals zero",
+  "back": "Combine into one fraction; it is zero only where the NUMERATOR is zero. Distribute the minus sign over the whole second numerator. Confirm the answer is not an excluded value. Sign-distribution slips and the excluded values themselves are the plants."
+ },
+ {
+  "topicSlug": "sat-polynomial-rational-expressions-advanced",
+  "front": "Average cost $A(x) = \\frac{F + vx}{x}$ set equal to a target, and the ask says ADDITIONAL units",
+  "back": "Solve twice — once at the current average, once at the target — then SUBTRACT. Clearing the denominator gives a linear equation each time, no quadratic. The new production level, the current level, and their sum are the three distractors."
+ },
+ {
+  "topicSlug": "sat-polynomial-rational-expressions-advanced",
+  "front": "An average (cost per unit, time per page) must be AT MOST a target; asked for the least number of units",
+  "back": "In context the count is positive, so multiply both sides by it without flipping the inequality. The result is linear: solve for the boundary and take the least whole number that satisfies it. Dividing the fixed part by the target, ignoring the per-unit part, is the planted shortcut."
+ },
+ {
+  "topicSlug": "sat-polynomial-rational-expressions-advanced",
+  "front": "A rational model falls over time; asked how long AFTER it reaches one level it reaches another",
+  "back": "Set the model equal to each level and solve (each is linear after clearing). Subtract the two times. Each time alone is planted, and so is the model's horizontal asymptote, which is a rate, not a time."
  },
  {
   "topicSlug": "sat-polynomial-rational-expressions-advanced",
@@ -872,17 +992,32 @@
  {
   "topicSlug": "sat-polynomial-rational-expressions-advanced",
   "front": "Equal distances traveled at two different speeds; asked for average speed",
-  "back": "Average speed = total distance / total time. For 10 and 15 mph over equal distances it is 12, not 12.5 — more time is spent at the slower rate, so the answer always falls BELOW the arithmetic mean. The mean of the two speeds is the item's designed trap."
+  "back": "Average speed = total distance / total time. For 20 and 30 mph over equal distances it is 24, not 25 — more time is spent at the slower rate, so the answer always falls BELOW the arithmetic mean. The mean of the two speeds is the item's designed trap."
  },
  {
   "topicSlug": "sat-polynomial-rational-expressions-advanced",
-  "front": "Average cost $A(x) = \\frac{F + vx}{x}$ set equal to a target, and the ask says ADDITIONAL units",
-  "back": "Solve twice — once at the current average, once at the target — then SUBTRACT. Clearing the denominator gives a linear equation each time, no quadratic. The new production level, the current level, and their sum are the three distractors."
+  "front": "A fixed fee is split evenly; when more people join, the cost per person drops by a given amount",
+  "back": "$\\frac{\\text{fee}}{n} - \\frac{\\text{fee}}{n + k} = \\text{drop}$. Clear denominators, solve the quadratic, reject the negative root. Then answer the ask, usually the NEW cost per person. The original cost per person and both headcounts are planted."
  },
  {
   "topicSlug": "sat-polynomial-rational-expressions-advanced",
-  "front": "A complex fraction with $(3 - x)$ on top and $(x - 3)$ on the bottom",
-  "back": "Write $3 - x = -(x - 3)$ explicitly before cancelling; the result carries a negative sign. That single sign is usually the only difference between the correct answer and the top distractor. Over-cancelling into $\\frac{1}{x^{2}}$ instead of $\\frac{1}{x}$ is the second-most-planted error."
+  "front": "Pure substance is added to a mixture: $C(x) = \\frac{a + x}{b + x}$ set equal to a target concentration",
+  "back": "Cross-multiply and solve for $x$, the amount added. Then check the ask: $x$, the final amount of the substance $a + x$, or the final total volume $b + x$. All three appear among the choices, along with the original volume."
+ },
+ {
+  "topicSlug": "sat-polynomial-rational-expressions-advanced",
+  "front": "A rational model rises to a single maximum then falls, and the max value is requested",
+  "back": "Set the expression equal to $k$, clear denominators into $kt^{2} - bt + ck = 0$, and require the discriminant to be nonnegative; the largest allowed $k$ is the maximum. The TIME at which it occurs is the classic wrong-coordinate distractor, and dropping the $t^{2}$ term from the denominator gives another."
+ },
+ {
+  "topicSlug": "sat-polynomial-rational-expressions-advanced",
+  "front": "The top of a ratio grows by one percent and the bottom by a larger percent; how does the ratio change?",
+  "back": "A ratio scales by the ratio of the scale factors. Top up 10 percent, bottom up 25 percent: $\\frac{1.10}{1.25} = 0.88$, a 12 percent DECREASE. The reciprocal points the wrong direction, and subtracting the percents (25 - 10 = 15) is not how ratios behave."
+ },
+ {
+  "topicSlug": "sat-polynomial-rational-expressions-advanced",
+  "front": "A complex fraction with $(a - x)$ on top and $(x - a)$ on the bottom",
+  "back": "Write $a - x = -(x - a)$ explicitly before cancelling; the result carries a negative sign. That single sign is usually the only difference between the correct answer and the top distractor. Over-cancelling into $\\frac{1}{x^{2}}$ instead of $\\frac{1}{x}$ is the second-most-planted error."
  },
  {
   "topicSlug": "sat-polynomial-rational-expressions-advanced",
@@ -891,28 +1026,63 @@
  },
  {
   "topicSlug": "sat-polynomial-rational-expressions-advanced",
-  "front": "Total distance rises 20% while fuel used rises 25%; how does fuel economy change?",
-  "back": "A ratio scales by the ratio of the scale factors: $\\frac{1.20}{1.25} = 0.96$, a 4% DECREASE. The reciprocal $\\frac{1.25}{1.20} \\approx 1.04$ points the wrong direction, and subtracting the percents (25 - 20 = 5) is not how ratios of scale factors behave."
+  "front": "An expression full of negative exponents must be simplified or evaluated",
+  "back": "Rewrite every negative exponent as a fraction first: $x^{-1} = \\frac{1}{x}$, $x^{-2} = \\frac{1}{x^{2}}$. Combine the top and the bottom into single fractions, factor any difference of squares, then divide by multiplying by the reciprocal. Sign errors in the difference of squares and inverting the wrong fraction are the plants."
  },
  {
   "topicSlug": "sat-polynomial-rational-expressions-advanced",
-  "front": "A rational model rises to a single maximum then falls, and the max value is requested",
-  "back": "Set the expression equal to $k$, clear denominators into $kt^{2} - bt + ck = 0$, and require the discriminant to be nonnegative; the largest allowed $k$ is the maximum. The TIME at which it occurs is the classic wrong-coordinate distractor, and dropping the $t^{2}$ term from the denominator gives another."
+  "front": "A rational expression \"has no remainder,\" with an unknown constant in the numerator",
+  "back": "The denominator's zero must also be a zero of the numerator: substitute it, set the numerator to zero, solve for the constant. Then factor, cancel, and answer what is asked about the quotient. The constant itself is a planted choice."
+ },
+ {
+  "topicSlug": "sat-polynomial-rational-expressions-advanced",
+  "front": "Counting integer inputs that satisfy a condition on a rational expression that simplifies",
+  "back": "Simplify, solve the condition, count inclusively with $n - m + 1$, then REMOVE any excluded value that falls inside the range. Dropping the $+1$ and forgetting the excluded value are the two planted counts."
  },
  {
   "topicSlug": "sat-exponents-radicals-advanced",
-  "front": "An exponential equation has unequal bases — $9$ and $27$, or $4$ and $8$ and $32$. What is the first move, and what two errors are planted?",
+  "front": "An exponential equation has unequal bases, such as $4$ and $8$, or $9$ and $27$ and $81$. What is the first move, and what two errors are planted?",
   "back": "Rewrite both sides as powers of the smallest common base, then set the exponents equal. The two planted errors are converting NEITHER side (just equating the original exponents) and converting only ONE side. Both produce clean-looking integers that appear in the choices."
  },
  {
   "topicSlug": "sat-exponents-radicals-advanced",
-  "front": "A stem gives $\\left(\\frac{1}{3}\\right)^{2x} = 9^{x+1}$ or similar reciprocal base.",
-  "back": "A reciprocal is a negative exponent: $\\left(\\frac{1}{3}\\right)^{2x} = 3^{-2x}$. Dropping that minus sign lands you exactly on a distractor, because the sign-flipped answer is always offered."
+  "front": "A stem has a reciprocal base, such as $\\left(\\frac{1}{2}\\right)^{3x} = 4^{x-5}$.",
+  "back": "A reciprocal is a negative exponent: $\\left(\\frac{1}{2}\\right)^{3x} = 2^{-3x}$. Dropping that minus sign lands you exactly on a distractor, because the sign-flipped answer is always offered. Then check what is asked: often the value of one side, not $x$."
  },
  {
   "topicSlug": "sat-exponents-radicals-advanced",
-  "front": "Powers of the same base are ADDED or SUBTRACTED, as in $3^{x+1} + 3^{x} = 108$.",
-  "back": "You cannot combine exponents across addition — you factor. $3^{x}(3 + 1) = 4 \\cdot 3^{x} = 108$, so $3^{x} = 27$ in one line. Trying to merge the exponents is the trap this archetype exists to punish."
+  "front": "An equation of powers of one base has $x^{2}$ in an exponent, and the question asks about its TWO solutions",
+  "back": "Combine each side into a single power and set the exponents equal: you get a quadratic. Solve it, then answer the exact question (sum, product, or positive difference). The individual solutions and the wrong combination of them are the planted choices."
+ },
+ {
+  "topicSlug": "sat-exponents-radicals-advanced",
+  "front": "Powers of the same base are ADDED or SUBTRACTED, as in $5^{x+1} - 5^{x} = 100$.",
+  "back": "You cannot combine exponents across addition or subtraction: factor. $5^{x}(5 - 1) = 4 \\cdot 5^{x} = 100$, so $5^{x} = 25$ in one line. Then read the question: it usually wants another power, such as $5^{x+2}$, and $x$ and $5^{x}$ are both planted."
+ },
+ {
+  "topicSlug": "sat-exponents-radicals-advanced",
+  "front": "An expression with powers of one base in the top and bottom is said to have the same value \"for any integer $n$\"",
+  "back": "Factor the common power out of the top, write the bottom as that same power times or divided by a number, and cancel. The variable disappears. The planted choices forget the number left over from the bottom, or divide the leading powers alone."
+ },
+ {
+  "topicSlug": "sat-exponents-radicals-advanced",
+  "front": "A quantity is proportional to a rational power of another, and the input is multiplied by some factor",
+  "back": "Put the exponent on the FACTOR: if $R$ is proportional to $M^{3/4}$ and $M$ is multiplied by $16$, then $R$ is multiplied by $16^{3/4} = 8$. Root first (the denominator), then power (the numerator). The inverted exponent is always a choice."
+ },
+ {
+  "topicSlug": "sat-exponents-radicals-advanced",
+  "front": "A power model $P = kw^{3/2}$ with one known pair of values; asked for $P$ at a new $w$",
+  "back": "Evaluate the power at the known input, solve for $k$, then evaluate at the new input and multiply. Three plants: $k$ itself, the answer from treating $P$ as directly proportional to $w$, and the answer from using a plain square root."
+ },
+ {
+  "topicSlug": "sat-exponents-radicals-advanced",
+  "front": "Solving leaves a NEGATIVE fractional exponent, such as $b^{-1/2} = \\frac{4}{3}$",
+  "back": "Take the reciprocal first: $b^{1/2} = \\frac{3}{4}$. Then undo the root: $b = \\frac{9}{16}$. The answer with the negative sign ignored ($\\frac{16}{9}$) and both intermediate values are planted."
+ },
+ {
+  "topicSlug": "sat-exponents-radicals-advanced",
+  "front": "A system of two equations with powers, such as $x^{3} = 5y$ and $y = 20x$, with $x$ and $y$ positive",
+  "back": "Substitute to get one variable: $x^{3} = 100x$. Because $x$ is positive you may divide by $x$: $x^{2} = 100$, so $x = 10$. Then go back for the variable that was asked for. The other variable and its square are planted."
  },
  {
   "topicSlug": "sat-exponents-radicals-advanced",
@@ -921,33 +1091,68 @@
  },
  {
   "topicSlug": "sat-exponents-radicals-advanced",
-  "front": "An expression like $\\left(\\frac{27a^{-6}}{8b^{9}}\\right)^{-2/3}$ — what are the four steps, each with its own distractor?",
-  "back": "1. The negative outer exponent flips the whole fraction first. 2. Move negative exponents across the bar as you flip. 3. Apply the exponent to the COEFFICIENT too ($8^{2/3} = 4$, not $8$) — denominator of the exponent is the root, numerator is the power. 4. Dividing by a negative power ADDS: $\\frac{x^{4}}{x^{-1}} = x^{5}$."
+  "front": "An equation with two square roots, where the question asks for the value of one of the RADICALS",
+  "back": "Isolate one radical, square (keeping the cross term), and solve for the remaining radical, then for $x$. Finally compute the radical that was asked for. You pass through $\\sqrt{x}$, $x$, and the radicand on the way, and all three are choices."
  },
  {
   "topicSlug": "sat-exponents-radicals-advanced",
-  "front": "The most common wrong answer in this entire topic — what is it, and what is the countermeasure?",
-  "back": "The intermediate value: a number that is genuinely correct but not the one asked for. You find $x = 4$ when $y$ was requested, or $5x = 13$ when $x$ was requested — and both $13$ and $\\frac{13}{5}$ are choices. Countermeasure: write the requested SYMBOL at the top of your scratch work before computing, then match your last line to it."
+  "front": "A square-root model links two quantities; one is multiplied (doubled, tripled) and the question asks how many MORE of the other",
+  "back": "Find the original value, apply the multiplier, and solve the model again for the new value. The quantity under the root grows by the SQUARE of the multiplier. Then subtract to get \"how many more\". The new value itself is the main plant."
  },
  {
   "topicSlug": "sat-exponents-radicals-advanced",
-  "front": "A scientific-notation item converts bytes per day to bytes per second, or meters to kilometers.",
-  "back": "The other unit is always planted as an answer — the per-minute and per-hour values, or the un-converted meter count. Finish the conversion chain and check the final unit against the question's last few words before bubbling."
+  "front": "An expression like $\\left(\\frac{125a^{-9}}{64b^{6}}\\right)^{-2/3}$: what are the four steps, each with its own distractor?",
+  "back": "1. The negative outer exponent flips the whole fraction first. 2. Move negative exponents across the bar as you flip. 3. Apply the exponent to the COEFFICIENT too ($64^{2/3} = 16$, not $64$): the denominator of the exponent is the root, the numerator is the power. 4. Dividing by a negative power ADDS: $\\frac{x^{4}}{x^{-1}} = x^{5}$."
  },
  {
   "topicSlug": "sat-exponents-radicals-advanced",
-  "front": "You see a messy radical expression such as $\\frac{\\sqrt{x} \\cdot \\sqrt[3]{x^{2}}}{\\sqrt[6]{x}}$.",
-  "back": "Convert every radical to a rational exponent immediately — the problem becomes $\\frac{1}{2} + \\frac{2}{3} - \\frac{1}{6}$, one common denominator and done. Never manipulate radical signs when exponents will do the work."
+  "front": "You see a product and quotient of different roots of $x$, set equal to $x^{k}$.",
+  "back": "Convert every radical to a rational exponent immediately. Multiplying adds the exponents and dividing subtracts, so the problem becomes one sum of fractions with a common denominator. Never manipulate radical signs when exponents will do the work. Adding the exponent you should subtract is the planted error."
  },
  {
   "topicSlug": "sat-exponents-radicals-advanced",
-  "front": "A nested radical like $\\sqrt{6\\sqrt{6\\sqrt{6}}}$.",
-  "back": "Work from the inside out, one layer at a time: each layer is 'add $1$, then halve' the exponent. The exponents from the MIDDLE layers are all planted as answers, so count your layers and make sure you finished the outermost one."
+  "front": "A nested radical, such as $\\sqrt{5\\sqrt[3]{5\\sqrt{5}}}$, set equal to a single power.",
+  "back": "Work from the inside out, one layer at a time: multiply by the base (add $1$ to the exponent), then apply the root (divide the exponent by its index). The exponents from the MIDDLE layers are all planted as answers, so count your layers and finish the outermost one."
+ },
+ {
+  "topicSlug": "sat-exponents-radicals-advanced",
+  "front": "A cube root (or higher root) of a product of a number and variables, to be written in simplest radical form",
+  "back": "Split each factor into a perfect power of the index times what is left: for a cube root, $250 = 125 \\cdot 2$ and $x^{8} = x^{6} \\cdot x^{2}$. Exponents leave the radical in groups equal to the INDEX. The planted forms treat the index as $2$ or split the number wrongly."
  },
  {
   "topicSlug": "sat-exponents-radicals-advanced",
   "front": "After rationalizing with a conjugate, what is the most-missed step?",
-  "back": "Dividing the WHOLE numerator by the resulting integer — the un-divided numerator is a standing distractor. Also useful: expressions like $\\frac{1}{\\sqrt{5}-2} - \\frac{1}{\\sqrt{5}+2}$ are built so the radicals cancel, so if a 'what is the value' answer still contains a radical, re-check."
+  "back": "Dividing the WHOLE numerator by the resulting integer: the un-divided numerator is a standing distractor. The denominator is a DIFFERENCE, $a - b^{2}$; adding instead is planted too."
+ },
+ {
+  "topicSlug": "sat-exponents-radicals-advanced",
+  "front": "A difference (or sum) of two fractions whose denominators are conjugates, such as $\\frac{1}{\\sqrt{10} - 3}$ and $\\frac{1}{\\sqrt{10} + 3}$",
+  "back": "Rationalize each one separately, then combine. These items are built so the radicals cancel and an integer is left. If a \"what is the value\" answer still has a radical in it, re-check. Plants: $0$ (assuming the fractions are equal) and the result of adding instead of subtracting."
+ },
+ {
+  "topicSlug": "sat-exponents-radicals-advanced",
+  "front": "A sum of radicals with different radicands, sometimes divided by another radical",
+  "back": "Simplify each radical to a common radicand first, then combine like radicals, then divide. Radicals never add under one sign. The answer built on that illegal move, and the same answer with the radical dropped, are both among the choices."
+ },
+ {
+  "topicSlug": "sat-exponents-radicals-advanced",
+  "front": "The most common wrong answer in this entire topic: what is it, and what is the countermeasure?",
+  "back": "The intermediate value: a number that is genuinely correct but not the one asked for. You find $x$ when $y$ was requested, or the value of $5x$ when $x$ was requested, and both are choices. Countermeasure: write the requested SYMBOL at the top of your scratch work before computing, then match your last line to it."
+ },
+ {
+  "topicSlug": "sat-exponents-radicals-advanced",
+  "front": "A scientific-notation item converts a rate per day to a rate per second, or meters to kilometers.",
+  "back": "The other unit is always planted as an answer: the per-minute and per-hour values, or the un-converted count. Do the unit conversion first, on its own line ($1$ day $= 8.64 \\times 10^{4}$ seconds), then divide, and check the final unit against the question."
+ },
+ {
+  "topicSlug": "sat-exponents-radicals-advanced",
+  "front": "How many tiny objects make up a larger mass, when the two masses are given in DIFFERENT units",
+  "back": "Convert the larger mass to the unit of the small one first (a kilogram is $10^{3}$ grams; a milligram is $10^{-3}$ grams), then divide. Dividing by a negative power of ten ADDS to the exponent. The count with no conversion, and the one converted in the wrong direction, are planted."
+ },
+ {
+  "topicSlug": "sat-exponents-radicals-advanced",
+  "front": "A square is described by its DIAGONAL and the question asks for its perimeter or area",
+  "back": "Side $= \\frac{\\text{diagonal}}{\\sqrt{2}}$, because the diagonal is $s\\sqrt{2}$. A diagonal of $10$ gives $s = 5\\sqrt{2}$, perimeter $20\\sqrt{2}$, area $50$. The side, the other measure (area when perimeter is asked), and the answer that treats the diagonal as the side are planted."
  },
  {
   "topicSlug": "sat-geometry-basics-advanced",

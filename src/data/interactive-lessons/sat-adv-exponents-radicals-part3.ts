@@ -11,7 +11,7 @@ export const lessonData = {
 Pace yourself at about **90 seconds per question**. Run the same three-step loop on each one:
 
 1. **Name the archetype in 10 seconds.** Common base? Factor the common power? Rational-exponent scaling? Radical equation? Unit conversion?
-2. **Write the requested quantity at the top of your scratch work** — the literal symbol, not a description. $3^{x+2}$, not "the answer."
+2. **Write the requested quantity at the top of your scratch work** — the literal symbol, not a description. $5^{x+2}$, not "the answer."
 3. **Spend the last 10 seconds matching your final line to that symbol.** If your last line reads $x = 4$ and the top of your page reads $y$, you are one step from a planted wrong answer.
 
 For any radical equation, the check is not optional — it is part of the solution.`

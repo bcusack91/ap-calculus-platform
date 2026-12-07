@@ -120,6 +120,12 @@ import { checks as t117 } from './mcat-test-day-strategy-mcat'
 import { checks as t118 } from './mcat-test-day-strategy-section-specific-mcat'
 import { checks as t119 } from './mcat-test-day-strategy-study-planning-mcat'
 import { checks as t120 } from './mcat-test-day-strategy-test-day-logistics-mcat'
+import { checks as t121 } from './sat-exponents-radicals'
+import { checks as t122 } from './sat-exponents-radicals-advanced'
+import { checks as t123 } from './sat-polynomial-rational-expressions'
+import { checks as t124 } from './sat-polynomial-rational-expressions-advanced'
+import { checks as t125 } from './sat-quadratic-equations'
+import { checks as t126 } from './sat-quadratic-equations-advanced'
 
 /**
  * Card-check questions for each topic's own cards, by topic slug.
@@ -247,4 +253,10 @@ export const TOPIC_CHECKS: Record<string, Record<string, CardCheck>> = {
   'mcat-test-day-strategy-section-specific-mcat': t118,
   'mcat-test-day-strategy-study-planning-mcat': t119,
   'mcat-test-day-strategy-test-day-logistics-mcat': t120,
+  'sat-exponents-radicals': t121,
+  'sat-exponents-radicals-advanced': t122,
+  'sat-polynomial-rational-expressions': t123,
+  'sat-polynomial-rational-expressions-advanced': t124,
+  'sat-quadratic-equations': t125,
+  'sat-quadratic-equations-advanced': t126,
 }

@@ -21,6 +21,8 @@ $$h(t) = -16t^2 + v_0 t + h_0$$
 **"When does it hit the ground?"** → Set $h(t) = 0$
 **"What is the maximum height?"** → Find the vertex
 
+**No starting height?** Factor instead: $h(t) = 80t - 16t^2 = 16t(5 - t)$, so the ball lands at $t = 5$ and peaks halfway, at $t = 2.5$.
+
 ---
 
 ### Worked Example 1
@@ -99,7 +101,44 @@ This is a common SAT word problem pattern that combines quadratics with real-wor
 | Vertex | $x = -20/(2(-1)) = 10$ |
 | Maximum product | $P = 10(10) = 100$ |
 
-> **SAT Tip:** Optimization problems always lead to finding the vertex. Set up the quadratic, then use $x = -b/(2a)$.`
+> **SAT Tip:** Optimization problems always lead to finding the vertex. Set up the quadratic, then use $x = -b/(2a)$.
+
+### Worked Example 4 — Maximum Area for a Fixed Perimeter
+
+**A rectangle has perimeter $40$. What is the greatest possible area?**
+
+| Step | Work |
+|------|------|
+| Half the perimeter | The sides are $x$ and $20 - x$ |
+| Area | $A = x(20 - x) = -x^2 + 20x$ |
+| Vertex | $x = -20/(2(-1)) = 10$ |
+| Greatest area | $10 \\times 10 = 100$ (a square) |
+
+### Worked Example 5 — Whole-Number Inputs
+
+**After $n$ price increases, revenue in dollars is $R(n) = -3n^2 + 20n + 500$, and $n$ must be a whole number. What is the greatest possible revenue?**
+
+| Step | Work |
+|------|------|
+| Vertex | $n = \\frac{20}{6} \\approx 3.33$, not a whole number |
+| Test both neighbors | $R(3) = -27 + 60 + 500 = 533$ and $R(4) = -48 + 80 + 500 = 532$ |
+| Greatest revenue | $533$ dollars, at $n = 3$ |
+
+> **SAT Tip:** The exact vertex value, about $533.33$, cannot happen and will be one of the choices. Test the whole number on each side of the vertex.
+
+### Worked Example 6 — Working Backward From the Maximum Height
+
+**A ball's height in feet is $h = -16t^2 + vt + 5$. Its maximum height is $69$ feet. When does it land?**
+
+| Step | Work |
+|------|------|
+| Time of the peak | $t = \\frac{v}{32}$ |
+| Height at the peak | $5 + \\frac{v^2}{64} = 69$ |
+| Solve for $v$ | $v^2 = 4096$ → $v = 64$ |
+| Landing | $-16t^2 + 64t + 5 = 0$ |
+| Quadratic formula | $t = \\frac{64 + \\sqrt{4416}}{32} \\approx 4.08$ seconds |
+
+> **SAT Tip:** Doubling the peak time gives $4.00$, which is only right for a ball that starts at ground level. This one starts $5$ feet up, so it falls a little longer.`
     },
     {
       id: 'qe5-quiz2',
@@ -147,6 +186,77 @@ This is a common SAT word problem pattern that combines quadratics with real-wor
       }
     },
     {
+      id: 'qe5-text3',
+      type: 'text' as const,
+      content: `### Geometry Set-Ups
+
+Name one unknown, write an area equation or the Pythagorean theorem, solve the quadratic, then turn the solution into what the question asks for.
+
+### Worked Example 7 — Fencing Against a Wall
+
+**A garden uses $80$ feet of fencing for three sides. A wall is the fourth side. The area is $750$ square feet. Find the possible dimensions.**
+
+| Step | Work |
+|------|------|
+| Let $w$ = each side that meets the wall | Side along the wall: $80 - 2w$ |
+| Area equation | $w(80 - 2w) = 750$ |
+| Standard form | $2w^2 - 80w + 750 = 0$ → $w^2 - 40w + 375 = 0$ |
+| Factor | $(w - 15)(w - 25) = 0$ |
+| Two gardens | $w = 15$: $15$ by $50$. $w = 25$: $25$ by $30$ |
+
+> **SAT Tip:** Both solutions are real gardens. Read which one the question wants, and which side of it.
+
+### Worked Example 8 — A Border of Uniform Width
+
+**A $6$-inch by $9$-inch photo has a frame of uniform width $x$ on all four sides. Photo and frame together cover $130$ square inches. Find the perimeter of the outer edge.**
+
+| Step | Work |
+|------|------|
+| Outer dimensions | $(6 + 2x)$ by $(9 + 2x)$: the frame adds $x$ on BOTH ends |
+| Area equation | $(6 + 2x)(9 + 2x) = 130$ |
+| Standard form | $4x^2 + 30x + 54 = 130$ → $2x^2 + 15x - 38 = 0$ |
+| Factor | $(2x + 19)(x - 2) = 0$ → $x = 2$ (reject $-9.5$) |
+| Outer rectangle | $10$ by $13$ |
+| Perimeter | $2(10 + 13) = 46$ inches |
+
+### Worked Example 9 — Perimeter and Area Together
+
+**A rectangle has perimeter $34$ and area $60$. How long is the longer side?**
+
+| Step | Work |
+|------|------|
+| Half the perimeter | $\\ell + w = 17$, so $w = 17 - \\ell$ |
+| Area | $\\ell(17 - \\ell) = 60$ |
+| Standard form | $\\ell^2 - 17\\ell + 60 = 0$ |
+| Factor | $(\\ell - 5)(\\ell - 12) = 0$ |
+| Longer side | $12$ (the other side is $5$) |
+
+### Worked Example 10 — A Right Triangle
+
+**The hypotenuse of a right triangle is $1$ cm longer than the longer leg. The shorter leg is $9$ cm. Find the perimeter.**
+
+| Step | Work |
+|------|------|
+| Name the sides | Longer leg $a$, hypotenuse $a + 1$ |
+| Pythagorean theorem | $9^2 + a^2 = (a + 1)^2$ |
+| Expand | $81 + a^2 = a^2 + 2a + 1$ |
+| The $a^2$ terms cancel | $80 = 2a$ → $a = 40$ |
+| Perimeter | $9 + 40 + 41 = 90$ cm |
+
+> **SAT Tip:** $(a + 1)^2 = a^2 + 2a + 1$, never $a^2 + 1$. The longer leg ($40$) and the hypotenuse ($41$) will both be among the choices.
+
+### The Last Step the Question Hides
+
+| Your work gives you | The question may want |
+|---------------------|-----------------------|
+| The time of the peak | The height at the peak |
+| The number of price increases | The new price, or the revenue |
+| $x$ in hundreds of units | The number of units: multiply by $100$ |
+| The lowest cost per mile | The cost of the whole trip: multiply by the miles |
+
+**Example:** Profit is $P(x) = -3(x - 2)(x - 10)$, where $x$ is in hundreds of units. The vertex is midway between the zeros, at $x = 6$, so profit is greatest at $600$ units.`
+    },
+    {
       id: 'qe5-summary',
       type: 'text' as const,
       content: `### Key Takeaways — Part 5
@@ -157,6 +267,8 @@ This is a common SAT word problem pattern that combines quadratics with real-wor
 | Area | Length × Width = Area | Set up quadratic, reject negatives |
 | Revenue | Price × Quantity | Both depend on same variable; vertex = max |
 | Max product | $P = x(S - x)$ where $S$ = sum | Vertex gives equal values |
+| Fence, border, right triangle | Name one unknown; area or Pythagorean equation | Keep both solutions until the wording picks one |
+| Whole-number inputs | Find the vertex | Test the whole number on each side |
 
 - Always re-read the question: "When?" ≠ "What height?"
 - Reject negative solutions for time, length, width

@@ -123,7 +123,53 @@ Don't solve for $x$! Just substitute: $7 + 5 = 12$.
 |------|------|
 | Rewrite | $\\frac{1}{r} + \\frac{1}{s} = \\frac{r + s}{rs}$ |
 | Vieta's | $r + s = 5/2$, $rs = 1/2$ |
-| Substitute | $= \\frac{5/2}{1/2} = 5$ |`
+| Substitute | $= \\frac{5/2}{1/2} = 5$ |
+
+### Worked Example 6 — Two Times at the Same Height
+
+**A ball's height in feet is $h = -16t^2 + 80t + 6$. It is $70$ feet high at two different times. What is the sum of those times?**
+
+| Step | Work |
+|------|------|
+| Set equal | $-16t^2 + 80t + 6 = 70$ |
+| Standard form | $-16t^2 + 80t - 64 = 0$ |
+| Sum of the roots | $-\\frac{b}{a} = -\\frac{80}{-16} = 5$ seconds |
+
+> **SAT Tip:** Move the $70$ over before using Vieta's. The peak time, $2.5$, is the AVERAGE of the two times, not their sum.
+
+### Worked Example 7 — The Difference of the Roots
+
+**The solutions of $2x^2 - 7x + 3 = 0$ are $p$ and $q$, with $p > q$. What is $p - q$?**
+
+| Step | Work |
+|------|------|
+| Quadratic formula | $x = \\frac{7 \\pm \\sqrt{49 - 24}}{4} = \\frac{7 \\pm 5}{4}$ |
+| Roots | $p = 3$ and $q = \\frac{1}{2}$ |
+| Difference | $p - q = \\frac{5}{2}$ |
+
+> **SAT Tip:** Vieta's gives the sum ($\\frac{7}{2}$) and the product ($\\frac{3}{2}$), not the difference. Shortcut: $p - q = \\frac{\\sqrt{b^2 - 4ac}}{a}$.
+
+### Worked Example 8 — Integer Roots From Factor Pairs
+
+**The equation $x^2 + bx + 12 = 0$ has two different positive integer solutions. What is the greatest possible value of $b$?**
+
+| Step | Work |
+|------|------|
+| Vieta's | The roots multiply to $12$ and add to $-b$ |
+| Positive integer pairs | $(1, 12)$, $(2, 6)$, $(3, 4)$ |
+| Values of $b$ | $-13$, $-8$, $-7$ |
+| Greatest | $b = -7$ |
+
+### Worked Example 9 — Roots as Side Lengths
+
+**The solutions of $x^2 - 10x + 21 = 0$ are the lengths of the legs of a right triangle. What is the length of the hypotenuse?**
+
+| Step | Work |
+|------|------|
+| Vieta's | $r + s = 10$ and $rs = 21$ |
+| Pythagorean theorem | $c^2 = r^2 + s^2 = (r + s)^2 - 2rs$ |
+| Substitute | $c^2 = 100 - 42 = 58$ |
+| Hypotenuse | $c = \\sqrt{58} \\approx 7.6$ |`
     },
     {
       id: 'qe7-quiz2',

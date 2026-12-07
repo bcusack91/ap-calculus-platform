@@ -105,7 +105,42 @@ $1000 \\cdot 2^{t/5} = 8000$ → $2^{t/5} = 8 = 2^3$ → $t/5 = 3$ → $t = 15$ 
 | Convert to base 2 | $2^x \\cdot 2^{2(x+1)} = 2^9$ |
 | Simplify left side | $2^{x + 2x + 2} = 2^9$ |
 | Set exponents equal | $3x + 2 = 9$ |
-| Solve | $x = 7/3$ |`
+| Solve | $x = 7/3$ |
+
+### Worked Example 5 — A Fraction as the Base
+
+**If $\\left(\\frac{1}{2}\\right)^{x} = 4^{x-3}$, what is the value of $4^{x-3}$?**
+
+| Step | Work |
+|------|------|
+| Write both sides in base $2$ | $2^{-x} = 2^{2(x-3)} = 2^{2x-6}$ |
+| Set exponents equal | $-x = 2x - 6$ → $x = 2$ |
+| Answer the question | $4^{x-3} = 4^{-1} = \\frac{1}{4}$ |
+
+> **SAT Tip:** A reciprocal is a negative exponent: $\\frac{1}{2} = 2^{-1}$ and $\\frac{1}{32} = 2^{-5}$, so $2^{x} = \\frac{1}{32}$ gives $x = -5$. Here $x = 2$ is a step on the way, not the answer.
+
+### Worked Example 6 — A Quadratic in the Exponent
+
+**The equation $3^{x^{2}} \\cdot 3^{5} = \\left(3^{x}\\right)^{6}$ has two solutions. What is the positive difference between them?**
+
+| Step | Work |
+|------|------|
+| Left side: add exponents | $3^{x^{2}+5}$ |
+| Right side: multiply exponents | $3^{6x}$ |
+| Set exponents equal | $x^{2} + 5 = 6x$ → $x^{2} - 6x + 5 = 0$ |
+| Factor | $(x - 1)(x - 5) = 0$ → $x = 1$ or $x = 5$ |
+| Positive difference | $5 - 1 = 4$ |
+
+### Worked Example 7 — Growth and Decay Forward in Time
+
+| Situation | Model | Value |
+|-----------|-------|-------|
+| $2{,}000$ grows $10\\%$ a year for $2$ years | $2000(1.10)^{2}$ | $2{,}420$ |
+| $5{,}000$ loses $20\\%$ a year for $3$ years | $5000(0.80)^{3}$ | $2{,}560$ |
+| $240$ grams, half-life $6$ years, after $18$ years | $240\\left(\\frac{1}{2}\\right)^{18/6}$ | $30$ grams |
+| $500$ bacteria double every $3$ hours, after $12$ hours | $500 \\cdot 2^{12/3}$ | $8{,}000$ |
+
+> **SAT Tip:** Count the PERIODS first ($18 \\div 6 = 3$ half-lives, $12 \\div 3 = 4$ doublings). A base above $1$ is growth; a base between $0$ and $1$ is decay.`
     },
     {
       id: 'er4-quiz2',

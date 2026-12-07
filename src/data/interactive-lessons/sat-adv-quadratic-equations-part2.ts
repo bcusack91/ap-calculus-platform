@@ -8,20 +8,24 @@ export const lessonData = {
 
 **Part 2 of 3 — Distractor Autopsy and Faster Routes**
 
-Every hard-tier quadratic item plants its wrong answers deliberately. Learn the four plants and you can often eliminate two choices before doing any algebra.
+Every hard-tier quadratic item plants its wrong answers deliberately. Learn the six plants and you can often eliminate two choices before doing any algebra.
 
-### The Four Standard Distractors
+### The Six Standard Distractors
 
-1. **The intermediate value.** The time when the max occurs (asked: max height). The optimal fee (asked: max revenue). The value of $a$ (asked: $b$). Whatever value your work naturally produces FIRST is sitting in the choices.
-2. **The unit trap.** "$x$ hundred units" — the raw vertex value $7$ appears next to $700$. "Thousands of dollars" appears next to dollars.
+1. **The intermediate value.** The time when the max occurs (asked: max height). The optimal fee (asked: max revenue). The value of $c$ (asked: the solution). Whatever value your work naturally produces FIRST is sitting in the choices.
+2. **The unit trap.** "$x$ hundred units" — the raw vertex value $5$ appears next to $500$. "Thousands of dollars" appears next to dollars. A cost per mile appears next to the cost of the trip.
 3. **The sign flip.** In Vieta problems, the answer with one negative dropped is always a choice.
-4. **The unattainable vertex.** When the input must be a whole number and the vertex is not, the exact vertex value $R(3.75)$ is planted. Test both neighboring integers instead.
+4. **The unattainable vertex.** When the input must be a whole number and the vertex is not, the exact vertex value is planted. Test both neighboring integers instead.
+5. **The other root.** Two pens fit the fence, two sides solve the rectangle. The answer for the shape or side the question did NOT ask about is always a choice.
+6. **The off-by-one count.** $n - m$ instead of $n - m + 1$, or counting a boundary value that a strict inequality leaves out.
 
 ### Speed Techniques
 
-- **Factored form is a gift:** $P(x) = -2(x - 3)(x - 11)$ has its vertex midway between the zeros, at $x = 7$. Never expand.
+- **Factored form is a gift:** $P(x) = -3(x - 1)(x - 9)$ has its vertex midway between the zeros, at $x = 5$. Never expand.
 - **Vieta before formula:** any question about $r + s$, $rs$, $\\frac{1}{r} + \\frac{1}{s}$, or $r^{2} + s^{2}$ is a 10-second Vieta computation. If your scratch work has a $\\sqrt{\\phantom{x}}$ in it, you took the slow road.
-- **Desmos exploit:** for tangency problems, type the parabola and $y = mx + 4$ with a slider for $m$ — slide until the intersection points merge. For max-revenue models, type the revenue expression in one variable and click the vertex. Desmos gives exact coordinates.
+- **A repeated solution is $x = -\\frac{b}{2a}$.** When an equation has exactly one real solution, you can often report it without finding the unknown constant.
+- **Symmetry of times:** the two times at the same height add up to twice the peak time.
+- **Desmos exploit:** for tangency problems, type the parabola and $y = mx + 4$ with a slider for $m$ — slide until the intersection points merge. For max-revenue models, type the revenue expression in one variable and click the vertex. For counting items, graph the model and the threshold line and read the two crossing points.
 - **Answer-choice arithmetic:** on "greatest revenue" items, the current (unoptimized) revenue is always a choice — compute it first and eliminate everything at or below it.`
     },
     {

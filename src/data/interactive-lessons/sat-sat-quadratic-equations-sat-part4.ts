@@ -113,7 +113,32 @@ The SAT often shows you a graph and asks questions without giving the equation. 
 | Opens up | $a = 1 > 0$ |
 | Above x-axis | $f(x) > 0$ when $x < -2$ or $x > 2$ |
 
-> **SAT Tip:** To determine where a parabola is positive/negative, find the roots and use the direction ($a > 0$ or $a < 0$) to decide.`
+> **SAT Tip:** To determine where a parabola is positive/negative, find the roots and use the direction ($a > 0$ or $a < 0$) to decide.
+
+### Worked Example 5 — Counting Whole-Number Solutions
+
+**A shop's weekly profit is $P(x) = x^2 - 14x + 40$, where $x$ is the number of weeks since opening. For how many whole numbers $x$ is the profit negative?**
+
+| Step | Work |
+|------|------|
+| Factor | $(x - 4)(x - 10)$, zeros at $4$ and $10$ |
+| Opens up | Negative strictly between the zeros: $4 < x < 10$ |
+| List them | $5, 6, 7, 8, 9$ |
+| Count | $5$ whole numbers |
+
+### Worked Example 6 — "At Least" With Endpoints That Are Not Whole
+
+**For how many whole numbers $x$ is $-x^2 + 12x - 20 \\geq 9$?**
+
+| Step | Work |
+|------|------|
+| Everything to one side | $-x^2 + 12x - 29 \\geq 0$ |
+| Multiply by $-1$ (flip the sign) | $x^2 - 12x + 29 \\leq 0$ |
+| Zeros (quadratic formula) | $x = 6 \\pm \\sqrt{7} \\approx 3.35$ and $8.65$ |
+| Whole numbers between | $4, 5, 6, 7, 8$ |
+| Count | $5$ whole numbers |
+
+> **SAT Tip:** The whole numbers from $m$ to $n$ number $n - m + 1$, not $n - m$. With $<$ or $>$ the zeros are left out. With $\\leq$ or $\\geq$ a zero counts when it is a whole number.`
     },
     {
       id: 'qe4-quiz2',

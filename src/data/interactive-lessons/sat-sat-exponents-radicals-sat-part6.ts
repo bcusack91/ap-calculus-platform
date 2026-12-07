@@ -105,7 +105,56 @@ This is the **conjugate pattern** — the radical disappears!
 | Step | Work |
 |------|------|
 | Add exponents in numerator | $x^{2/3 + (-1/6)} = x^{4/6 - 1/6} = x^{3/6} = x^{1/2}$ |
-| Subtract denominator | $x^{1/2 - 1/2} = x^0 = 1$ |`
+| Subtract denominator | $x^{1/2 - 1/2} = x^0 = 1$ |
+
+### Worked Example 6 — Simplify Each Radical, Then Divide
+
+**What is the value of $\\frac{\\sqrt{98} - \\sqrt{32}}{\\sqrt{2}}$?**
+
+| Step | Work |
+|------|------|
+| Simplify each radical | $\\sqrt{98} = 7\\sqrt{2}$ and $\\sqrt{32} = 4\\sqrt{2}$ |
+| Combine the top | $7\\sqrt{2} - 4\\sqrt{2} = 3\\sqrt{2}$ |
+| Divide | $\\frac{3\\sqrt{2}}{\\sqrt{2}} = 3$ |
+
+> **SAT Tip:** $\\sqrt{98} - \\sqrt{32}$ is NOT $\\sqrt{66}$. Radicals combine only after they share the same radicand.
+
+### Worked Example 7 — A Power Model: Find $k$ First
+
+**A quantity $E$ depends on a speed $s$ by $E = ks^{3/2}$ for a constant $k$. When $s = 4$, $E = 40$. What is $E$ when $s = 16$?**
+
+| Step | Work |
+|------|------|
+| Evaluate the power | $4^{3/2} = (\\sqrt{4})^{3} = 8$ |
+| Find $k$ | $8k = 40$ → $k = 5$ |
+| New input | $16^{3/2} = (\\sqrt{16})^{3} = 64$ |
+| Answer | $E = 5(64) = 320$ |
+
+> **SAT Tip:** $5$ is $k$, not the answer. Multiplying $40$ by $4$ (as if $E$ grew in step with $s$) gives $160$, also a choice.
+
+### Worked Example 8 — What Happens When the Input Is Multiplied
+
+**An animal's skin area $A$ is proportional to $m^{2/3}$, where $m$ is its mass. If the mass is multiplied by $8$, by what factor is the skin area multiplied?**
+
+| Step | Work |
+|------|------|
+| Write the rule | $A = km^{2/3}$ |
+| Replace $m$ with $8m$ | $k(8m)^{2/3} = 8^{2/3} \\cdot km^{2/3}$ |
+| Evaluate the factor | $8^{2/3} = (\\sqrt[3]{8})^{2} = 4$ |
+
+The exponent goes on the FACTOR. If the mass were multiplied by $5$, the area would be multiplied by $5^{2/3}$, and the trap choice would be $5^{3/2}$.
+
+### Worked Example 9 — A Square and Its Diagonal
+
+**The diagonal of a square is $7\\sqrt{2}$ inches. What is the area of the square?**
+
+| Step | Work |
+|------|------|
+| A square with side $s$ has diagonal | $s\\sqrt{2}$ (Pythagorean theorem: $s^{2} + s^{2} = 2s^{2}$) |
+| Match | $s\\sqrt{2} = 7\\sqrt{2}$ → $s = 7$ |
+| Area | $s^{2} = 49$ square inches |
+
+> **SAT Tip:** $7$ is the side and $28$ is the perimeter. If the diagonal is a plain number such as $10$, then $s = \\frac{10}{\\sqrt{2}} = 5\\sqrt{2}$.`
     },
     {
       id: 'er6-quiz2',

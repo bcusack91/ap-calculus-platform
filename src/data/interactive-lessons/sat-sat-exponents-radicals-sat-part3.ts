@@ -102,7 +102,31 @@ To add or subtract, the exponents **must match** first.
 | Simplify | $\\frac{1}{8.3} \\times 10^{12} \\approx 0.12 \\times 10^{12}$ |
 | Proper form | $\\approx 1.2 \\times 10^{11}$ |
 
-> **SAT Tip:** When comparing very large or very small numbers, look at the exponent first — bigger exponent = bigger number (for positive coefficients).`
+> **SAT Tip:** When comparing very large or very small numbers, look at the exponent first — bigger exponent = bigger number (for positive coefficients).
+
+### Worked Example 5 — Convert the Units First
+
+**A pump moves $5.4 \\times 10^{8}$ liters per hour at a constant rate. What is that rate in liters per SECOND?**
+
+| Step | Work |
+|------|------|
+| Units first | $1$ hour $= 3600 = 3.6 \\times 10^{3}$ seconds |
+| Divide | $\\frac{5.4 \\times 10^{8}}{3.6 \\times 10^{3}}$ |
+| Coefficients, then powers | $1.5 \\times 10^{8-3} = 1.5 \\times 10^{5}$ |
+
+> **SAT Tip:** Dividing by $60$ gives the rate per MINUTE, $9 \\times 10^{6}$, and it will be a choice. Useful: $1$ day $= 8.64 \\times 10^{4}$ seconds.
+
+### Worked Example 6 — How Many Fit, With Mixed Units
+
+**One grain of sand has a mass of $5 \\times 10^{-4}$ grams. About how many grains have a combined mass of $2$ kilograms?**
+
+| Step | Work |
+|------|------|
+| Same units | $2$ kilograms $= 2 \\times 10^{3}$ grams |
+| Divide | $\\frac{2 \\times 10^{3}}{5 \\times 10^{-4}} = 0.4 \\times 10^{3-(-4)} = 0.4 \\times 10^{7}$ |
+| Proper form | $4 \\times 10^{6}$ grains |
+
+> **SAT Tip:** Skipping the kilogram step gives $4 \\times 10^{3}$. Moving the decimal right makes the exponent go DOWN by one: $0.4 \\times 10^{7} = 4 \\times 10^{6}$.`
     },
     {
       id: 'er3-quiz2',

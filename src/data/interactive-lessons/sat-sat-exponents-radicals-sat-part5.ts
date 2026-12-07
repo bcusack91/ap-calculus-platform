@@ -80,15 +80,17 @@ When there are two radicals, isolate one, square, then isolate the other and squ
 
 ### Worked Example 2
 
-**Solve $\\sqrt{x + 5} - \\sqrt{x} = 1$.**
+**Solve $\\sqrt{x + 7} - \\sqrt{x} = 1$.**
 
 | Step | Work |
 |------|------|
-| Isolate one radical | $\\sqrt{x + 5} = 1 + \\sqrt{x}$ |
-| Square both sides | $x + 5 = 1 + 2\\sqrt{x} + x$ |
-| Simplify | $4 = 2\\sqrt{x}$ → $\\sqrt{x} = 2$ |
-| Solve | $x = 4$ |
-| Check | $\\sqrt{9} - \\sqrt{4} = 3 - 2 = 1$ ✓ |
+| Isolate one radical | $\\sqrt{x + 7} = 1 + \\sqrt{x}$ |
+| Square both sides | $x + 7 = 1 + 2\\sqrt{x} + x$ |
+| Simplify | $6 = 2\\sqrt{x}$ → $\\sqrt{x} = 3$ |
+| Solve | $x = 9$ |
+| Check | $\\sqrt{16} - \\sqrt{9} = 4 - 3 = 1$ ✓ |
+
+> **SAT Tip:** Read what is asked. Here $\\sqrt{x} = 3$, $x = 9$, $x + 7 = 16$ and $\\sqrt{x + 7} = 4$ are four different numbers, and a question can ask for any of them.
 
 ### Cube Root Equations
 
@@ -104,7 +106,30 @@ No extraneous solutions with cube roots (cubing preserves sign).
 | Solve | $2x = 28$ → $x = 14$ |
 | No check needed | Cubing doesn't introduce extraneous solutions |
 
-> **SAT Tip:** The SAT will specifically design problems to test whether you check for extraneous solutions. Always substitute back into the **original** equation.`
+> **SAT Tip:** The SAT will specifically design problems to test whether you check for extraneous solutions. Always substitute back into the **original** equation.
+
+### Worked Example 4 — A System With Powers
+
+**For positive numbers $x$ and $y$, $x^{3} = 3y$ and $y = 12x$. What is the value of $y$?**
+
+| Step | Work |
+|------|------|
+| Substitute $y = 12x$ | $x^{3} = 3(12x) = 36x$ |
+| Divide by $x$ (allowed: $x > 0$) | $x^{2} = 36$ |
+| Positive root | $x = 6$ |
+| Answer the question | $y = 12(6) = 72$ |
+
+### Worked Example 5 — A Square-Root Model
+
+**The time $t$, in seconds, for an object to fall $d$ feet is $t = \\frac{1}{4}\\sqrt{d}$. An object dropped from one height takes $2$ seconds to land. How many feet HIGHER must it be dropped from to take $3$ seconds?**
+
+| Step | Work |
+|------|------|
+| First height | $2 = \\frac{1}{4}\\sqrt{d}$ → $\\sqrt{d} = 8$ → $d = 64$ |
+| Second height | $3 = \\frac{1}{4}\\sqrt{d}$ → $\\sqrt{d} = 12$ → $d = 144$ |
+| How many MORE feet | $144 - 64 = 80$ |
+
+> **SAT Tip:** $144$ is the new height, not the answer. And the height does not grow in step with the time: $1.5$ times the time needs $2.25$ times the height.`
     },
     {
       id: 'er5-quiz2',

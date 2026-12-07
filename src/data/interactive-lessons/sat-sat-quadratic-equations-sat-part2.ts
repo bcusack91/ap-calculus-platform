@@ -102,7 +102,33 @@ Set discriminant = 0: $k^2 - 4(1)(9) = 0$ → $k^2 = 36$ → $k = \\pm 6$`
 | Solve | $144 - 16k = 0$ → $k = 9$ |
 | Verify | $9x^2 + 12x + 4 = (3x + 2)^2 = 0$ → $x = -2/3$ ✓ |
 
-> **SAT Tip:** Whenever the SAT says "exactly one solution," "one repeated root," or "tangent to the x-axis," set the discriminant to zero.`
+> **SAT Tip:** Whenever the SAT says "exactly one solution," "one repeated root," or "tangent to the x-axis," set the discriminant to zero.
+
+### Worked Example 4 — "No Real Solutions" With an Unknown Constant
+
+**The equation $3x^2 - 6x + c = 0$ has no real solutions. What is the least integer value of $c$?**
+
+| Step | Work |
+|------|------|
+| Need $\\Delta < 0$ | $(-6)^2 - 4(3)(c) < 0$ |
+| Simplify | $36 - 12c < 0$ |
+| Solve | $c > 3$ |
+| Least integer | $c = 4$ |
+
+> **SAT Tip:** $c = 3$ is the boundary. There $\\Delta = 0$, which means one real solution, not none. Keep the $a$ in $4ac$: dropping it gives $c > 9$, and that wrong boundary will be among the choices.
+
+### Worked Example 5 — Rearrange First, Then Answer What Is Asked
+
+**The equation $x^2 + 9x + c = 3x - 4$ has exactly one real solution. What is that solution?**
+
+| Step | Work |
+|------|------|
+| Standard form | $x^2 + 6x + (c + 4) = 0$ |
+| Set $\\Delta = 0$ | $36 - 4(c + 4) = 0$ → $c = 5$ |
+| Substitute back | $x^2 + 6x + 9 = 0$ |
+| Solve | $(x + 3)^2 = 0$ → $x = -3$ |
+
+> **SAT Tip:** $c = 5$ is a step on the way and will be one of the choices. The question asks for the solution, $x = -3$. A repeated solution is always $x = -\\frac{b}{2a}$.`
     },
     {
       id: 'qe2-quiz2',
