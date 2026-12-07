@@ -37,6 +37,9 @@ model User {
   // = the site's own schedule (default), 'fsrs' = FSRS with a target retention.
   flashcardScheduler          String                        @default("standard")
   flashcardDesiredRetention   Float? // FSRS target retention, 0.70-0.97 (null = 0.90)
+  // The student's own FSRS parameters, fitted to their review history
+  // (src/lib/fsrs-optimizer.ts): { w: number[21], at, reviews, lossBefore, lossAfter }. NULL = the defaults.
+  flashcardFsrsParams         Json?
   // Interactive lessons: show low-yield passages and questions (hidden by default).
   lessonIncludeLowYield       Boolean                       @default(false)
   // How study-plan links open a topic: 'TEXT' (interactive lesson) or 'VIDEO'
@@ -1384,21 +1387,26 @@ model SixSigmaMetrics {
 // ==========================================================================
 
 model Classroom {
-  id                    String   @id @default(cuid())
-  name                  String
-  description           String?
-  joinCode              String   @unique // 6-char code students use to join
-  teacherId             String
-  schoolId              String?
-  subject               String? // e.g., "AP Calculus", "Algebra 1"
-  grade                 String? // e.g., "9th", "10th"
-  section               String? // e.g., "Period 3", "Section A" — free-text label for teachers with multiple sections
-  isActive              Boolean  @default(true)
+  id                     String   @id @default(cuid())
+  name                   String
+  description            String?
+  joinCode               String   @unique // 6-char code students use to join
+  teacherId              String
+  schoolId               String?
+  subject                String? // e.g., "AP Calculus", "Algebra 1"
+  grade                  String? // e.g., "9th", "10th"
+  section                String? // e.g., "Period 3", "Section A" — free-text label for teachers with multiple sections
+  isActive               Boolean  @default(true)
   /// Reviews in a day (repeats count) after which a student with a backlog may
   /// take the daily card check. NULL = the site default (flashcard-check-core).
-  cardCheckAfterReviews Int?
-  createdAt             DateTime @default(now())
-  updatedAt             DateTime @updatedAt
+  cardCheckAfterReviews  Int?
+  /// Flashcard scheduler set for the whole class: 'standard' | 'fsrs'. NULL =
+  /// each student chooses (src/lib/flashcard-scheduler.ts).
+  flashcardSchedulerLock String?
+  /// The class's FSRS target retention when the lock is 'fsrs' (NULL = 0.90).
+  flashcardLockRetention Float?
+  createdAt              DateTime @default(now())
+  updatedAt              DateTime @updatedAt
 
   teacher           User                   @relation("ClassroomTeacher", fields: [teacherId], references: [id], onDelete: Cascade)
   school            School?                @relation(fields: [schoolId], references: [id])

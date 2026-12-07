@@ -19,6 +19,8 @@ import {
   DEFAULT_NEW_PER_DAY,
   DEFAULT_MAX_REVIEWS_PER_DAY,
 } from '@/lib/flashcard-daily-limits'
+import { DEFAULT_DESIRED_RETENTION, DESIRED_RETENTION_MAX, DESIRED_RETENTION_MIN } from '@/lib/fsrs'
+import { FSRS_OPTIMIZE_MIN_REVIEWS } from '@/lib/fsrs-optimizer'
 import { MAX_ROSTER_ROWS } from '@/lib/roster-parse'
 import { FREE_DIAGNOSTIC_PLANS } from '@/lib/premium'
 import { AP_CYCLES_REQUIRED, FULL_LENGTH_COURSES, READINESS_LEVELS } from '@/lib/full-length-progress'
@@ -66,6 +68,7 @@ export const TEACHER_UI = {
 
 const PASS = `${TOPIC_CLEAR_PERCENT}%`
 const REDO = `${Math.round(EXIT_QUIZ_REDO_FRACTION * 100)}%`
+const RETENTION = { min: Math.round(DESIRED_RETENTION_MIN * 100), max: Math.round(DESIRED_RETENTION_MAX * 100), default: Math.round(DEFAULT_DESIRED_RETENTION * 100) }
 const A = HELP_ARTICLES
 
 export const HELP_ARTICLE_LIST: HelpArticle[] = [
@@ -274,7 +277,7 @@ export const HELP_ARTICLE_LIST: HelpArticle[] = [
           '**Easy**: you knew it instantly.',
         ],
       },
-      { type: 'p', text: 'Each button shows when you will see the card next.' },
+      { type: 'p', text: 'Each button shows when you will see the card next. To change how those gaps are chosen, see [Flashcard scheduling](/help/flashcard-scheduling).' },
       { type: 'h2', id: 'daily-limits', text: 'Daily limits' },
       { type: 'p', text: `Two limits keep each day manageable. You can change both on the flashcard review page.` },
       {
@@ -298,6 +301,96 @@ export const HELP_ARTICLE_LIST: HelpArticle[] = [
       { type: 'p', text: 'The switches are on the flashcard review page, under your daily limits. Your review history is kept either way.' },
     ],
     related: [A.flashcardsLocked, A.studyModesAndDecks, A.gettingStartedStudents],
+  },
+  {
+    slug: A.flashcardScheduling,
+    title: 'Flashcard scheduling: Standard and FSRS',
+    description:
+      'The two ways StudyMondo can space your flashcard reviews, how to choose FSRS and a target retention, how to fit it to your own reviews, and what a class setting does.',
+    audience: 'everyone',
+    blocks: [
+      { type: 'p', text: 'Each time you rate a card, StudyMondo decides how long to wait before showing it again. There are two ways it can decide. **Standard** is the default. **FSRS** is an option for students who want more control.' },
+      { type: 'note', tone: 'tip', text: 'You do not have to change anything. Standard works well for most students.' },
+      { type: 'h2', id: 'standard', text: 'Standard' },
+      { type: 'p', text: 'Standard uses a fixed ladder. Rate a card Good each time and the gaps are 1, 2, 3, 5, 8, 13, 21 and 34 days. After that they grow slowly. Hard moves a card forward more slowly than Good. Easy skips ahead. Again sends it back to the start.' },
+      { type: 'h2', id: 'fsrs', text: 'FSRS' },
+      { type: 'p', text: 'FSRS is the scheduler the Anki flashcard app offers. It keeps an estimate of how well you remember each card. It shows the card again when your chance of recalling it falls to a target you choose.' },
+      {
+        type: 'list',
+        items: [
+          'The short steps for new and missed cards are the same as Standard: Again 1 minute, Hard 3 minutes, Good 5 minutes.',
+          'Only the day-long gaps change.',
+          'No gap is longer than one year.',
+          'Your daily limits, the daily card check and offline review all work the same way.',
+        ],
+      },
+      { type: 'h2', id: 'target-retention', text: 'Target retention' },
+      { type: 'p', text: `Target retention is the share of cards you want to still remember when they come up. You can set it from ${RETENTION.min}% to ${RETENTION.max}%. The default is ${RETENTION.default}%.` },
+      { type: 'p', text: 'A higher target means shorter gaps and more reviews each day. A lower target means longer gaps, fewer reviews and more forgotten cards. Here are the gaps for a card you rate Good every time:' },
+      {
+        type: 'list',
+        items: [
+          '**Standard**: 1, 2, 3, 5, 8, 13, 21, 34 days.',
+          '**FSRS at 95%**: 1, 3, 8, 19, 43, 89 days.',
+          '**FSRS at 90%**: 2, 11, 46, 163 days.',
+          '**FSRS at 85%**: 4, 31, 174 days.',
+        ],
+      },
+      { type: 'note', tone: 'warning', text: 'FSRS at 90% spaces cards much further apart than Standard. If your exam is a few months away, choose 95% to stay close to the schedule you have now.' },
+      { type: 'h2', id: 'switching', text: 'How to switch' },
+      {
+        type: 'steps',
+        items: [
+          'Open **Flashcards**.',
+          'Under **Daily limits**, select **Advanced**.',
+          'Choose **FSRS**.',
+          'Type your target retention.',
+        ],
+      },
+      { type: 'p', text: 'You can switch back at any time. Your cards and your review history are kept both ways. Switching changes how your next ratings are scheduled. It does not move the dates your cards are already due.' },
+      { type: 'h2', id: 'fit', text: 'Fit FSRS to my reviews' },
+      { type: 'p', text: 'FSRS starts with settings that suit the average learner. A fit reads your own review history and adjusts them to how you remember. Cards you hold on to come back later. Cards you tend to lose come back sooner.' },
+      {
+        type: 'steps',
+        items: [
+          'Choose **FSRS** under **Advanced**.',
+          'Select **Fit to my reviews**. It takes a few seconds.',
+          'Keep reviewing as usual. Your next ratings use the fit.',
+        ],
+      },
+      {
+        type: 'list',
+        items: [
+          `A fit needs ${FSRS_OPTIMIZE_MIN_REVIEWS} reviews that came a day or more after the card’s last review. Reviews a few minutes apart do not count.`,
+          'If the default settings already describe you as well as a fit would, you stay on them. That is a normal result.',
+          'Run the fit again every month or so as your history grows.',
+          '**Use the default parameters** undoes a fit.',
+        ],
+      },
+      { type: 'h2', id: 'class-setting', text: 'If your teacher set it for your class' },
+      { type: 'p', text: 'A teacher can set one schedule for a whole class. If yours has, **Advanced** shows the class setting and you cannot change it. Your own choice is saved. It comes back if your teacher turns the class setting off.' },
+      { type: 'h2', id: 'for-teachers', text: 'For teachers' },
+      { type: 'p', text: `By default each student chooses. To set one schedule for a class, open the class and go to **${TEACHER_UI.flashcardLimits}**. Find **Flashcard schedule**.` },
+      {
+        type: 'list',
+        items: [
+          '**Students choose**: each student stays on Standard unless they switch.',
+          '**Standard for everyone**: no student in the class can switch to FSRS.',
+          '**FSRS for everyone**: every student uses FSRS at the target you set.',
+        ],
+      },
+      { type: 'p', text: 'The class setting applies to all of a student’s flashcards while they are an active member of the class. A student in two classes with a set schedule gets Standard if either class sets it. Otherwise they get the higher FSRS target.' },
+      {
+        type: 'faq',
+        items: [
+          { q: 'Will switching erase my progress?', a: 'No. Your cards, due dates and review history are kept. Only future ratings are scheduled differently.' },
+          { q: 'Why did my card jump to a gap of several months?', a: 'That is FSRS at a lower target. Raise your target retention to see cards more often.' },
+          { q: 'Is this the same FSRS as in Anki?', a: 'Yes. It is the same model (FSRS-6) with the same default settings. StudyMondo keeps its own short learning steps and a one-year cap.' },
+          { q: 'Does a fit change my due dates?', a: 'No. It changes how your next ratings are scheduled. Cards keep the dates they already have.' },
+        ],
+      },
+    ],
+    related: [A.reviewingFlashcards, A.studyModesAndDecks, A.flashcardsLocked],
   },
   {
     slug: A.studyModesAndDecks,

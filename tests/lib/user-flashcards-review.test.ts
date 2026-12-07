@@ -46,6 +46,8 @@ let ownRows: ReturnType<typeof ownRow>[] = []
 const own = new Map<string, Record<string, unknown>>()
 
 const db = {
+  // No class has set the flashcard scheduler (flashcard-scheduler-server.ts).
+  classroomMember: { findMany: async () => [] },
   user: {
     findUnique: vi.fn(async () => ({
       flashcardIncludeMediumYield: true,

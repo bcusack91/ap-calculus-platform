@@ -23,6 +23,8 @@ vi.mock('@/lib/auth', () => ({ auth: async () => ({ user: { id: 'student-1' } })
 vi.mock('@/lib/study-context', () => ({ getActiveStudyContext: async () => 'personal' }))
 vi.mock('@/lib/prisma', () => ({
   prisma: {
+    // No class has set the flashcard scheduler (flashcard-scheduler-server.ts).
+    classroomMember: { findMany: async () => [] },
     user: {
       findUnique: vi.fn(async (args: Record<string, unknown>) => {
         calls.push({ model: 'user', op: 'findUnique', args })

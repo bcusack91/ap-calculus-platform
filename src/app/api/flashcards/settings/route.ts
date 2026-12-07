@@ -10,7 +10,8 @@ import {
   NEW_PER_DAY_MIN,
   effectiveDailyLimits,
 } from '@/lib/flashcard-daily-limits'
-import { schedulerPrefsFor } from '@/lib/flashcard-scheduler'
+import { classSchedulerLockFor, schedulerStateForUser, type SchedulerState } from '@/lib/flashcard-scheduler-server'
+import { FSRS_OPTIMIZE_MIN_REVIEWS } from '@/lib/fsrs-optimizer'
 import { DEFAULT_DESIRED_RETENTION, DESIRED_RETENTION_MAX, DESIRED_RETENTION_MIN } from '@/lib/fsrs'
 
 /**
@@ -25,7 +26,13 @@ import { DEFAULT_DESIRED_RETENTION, DESIRED_RETENTION_MAX, DESIRED_RETENTION_MIN
  *      to null resets it to the code default; an omitted field is unchanged.
  *      Bounds: newPerDay 1-500, maxReviewsPerDay 10-1000.
  *      Advanced: `scheduler` ('standard' | 'fsrs') and `desiredRetention`
- *      (0.70-0.97, null = 0.90), the FSRS target retention.
+ *      (0.70-0.97, null = 0.90), the FSRS target retention. Refused (409)
+ *      while the student's class has set the scheduler for them.
+ *
+ * The payload's `scheduler` / `desiredRetention` are what the student's cards
+ * are scheduled with; `classLock` says when a class decided them, and
+ * `fsrsParams` describes the student's own fitted parameters
+ * (POST /api/flashcards/settings/optimize).
  */
 
 const SETTINGS_SELECT = {
@@ -33,8 +40,6 @@ const SETTINGS_SELECT = {
   flashcardMaxReviewsPerDay: true,
   flashcardIncludeMediumYield: true,
   flashcardIncludeLowYield: true,
-  flashcardScheduler: true,
-  flashcardDesiredRetention: true,
 } as const
 
 function settingsPayload(user: {
@@ -42,10 +47,8 @@ function settingsPayload(user: {
   flashcardMaxReviewsPerDay: number | null
   flashcardIncludeMediumYield: boolean
   flashcardIncludeLowYield: boolean
-  flashcardScheduler: string
-  flashcardDesiredRetention: number | null
-}) {
-  const scheduler = schedulerPrefsFor(user)
+}, state: SchedulerState) {
+  const scheduler = state.prefs
   return {
     newPerDay: user.flashcardNewPerDay,
     maxReviewsPerDay: user.flashcardMaxReviewsPerDay,
@@ -55,6 +58,14 @@ function settingsPayload(user: {
     // Advanced: 'standard' (the site's schedule) or 'fsrs' with a target retention.
     scheduler: scheduler.mode,
     desiredRetention: scheduler.desiredRetention,
+    // Set when the student's class decided the two values above.
+    classLock: state.lock,
+    // The student's own choice (what returns when a lock is lifted).
+    ownScheduler: state.own.mode,
+    ownDesiredRetention: state.own.desiredRetention,
+    // Their own fitted FSRS parameters (null = the default parameters).
+    fsrsParams: state.params ? { fittedAt: state.params.at, reviews: state.params.reviews } : null,
+    fsrsFitMinReviews: FSRS_OPTIMIZE_MIN_REVIEWS,
     effective: effectiveDailyLimits(user),
     defaults: { newPerDay: DEFAULT_NEW_PER_DAY, maxReviewsPerDay: DEFAULT_MAX_REVIEWS_PER_DAY },
     bounds: {
@@ -84,7 +95,8 @@ export async function GET() {
       select: { id: true },
     })
     .catch(() => null)
-  return NextResponse.json({ ...settingsPayload(user), hasYieldCards: yieldCard !== null })
+  const state = await schedulerStateForUser(session.user.id)
+  return NextResponse.json({ ...settingsPayload(user, state), hasYieldCards: yieldCard !== null })
 }
 
 /** null → reset to default; integer → clamp-checked; anything else → error. */
@@ -176,11 +188,20 @@ export async function PATCH(request: Request) {
   if (Object.keys(data).length === 0) {
     return NextResponse.json({ error: 'Nothing to update' }, { status: 400 })
   }
+  if ('flashcardScheduler' in data || 'flashcardDesiredRetention' in data) {
+    const lock = await classSchedulerLockFor(session.user.id)
+    if (lock) {
+      return NextResponse.json(
+        { error: `Your teacher set the flashcard schedule for ${lock.className}. You can change it when they turn that off.` },
+        { status: 409 },
+      )
+    }
+  }
 
   const user = await prisma.user.update({
     where: { id: session.user.id },
     data,
     select: SETTINGS_SELECT,
   })
-  return NextResponse.json(settingsPayload(user))
+  return NextResponse.json(settingsPayload(user, await schedulerStateForUser(session.user.id)))
 }

@@ -9,6 +9,8 @@ import { buttonToQuality, calculateNextReview, previewIntervals } from '@/lib/sp
 import {
   STANDARD_SCHEDULER,
   parseSchedulerPrefs,
+  parseStoredFsrsParams,
+  resolveClassLock,
   previewSchedule,
   scheduleReview,
   schedulerPrefsFor,
@@ -219,5 +221,77 @@ describe('offline review uses the same scheduler', () => {
     const local = applyLocalRating(card, 'good', now.getTime(), TZ)
     expect(local.interval).toBe(13)
     expect(local.card.fsrsStability).toBeNull()
+  })
+})
+
+describe('a student’s own FSRS parameters and a class lock', () => {
+  // A learner who holds cards far longer than average: larger first stabilities, faster growth.
+  const OWN = [1.2, 4.0, 9.5, 30, 6.4133, 0.8334, 3.0194, 0.001, 2.4, 0.1666, 0.796, 1.4835, 0.0614, 0.2629, 1.6483, 0.6014, 1.8729, 0.5425, 0.0912, 0.0658, 0.1542]
+  const now = at('2026-12-04T15:00:00Z')
+  const due: SchedulableCard = { easeFactor: 2.5, interval: 10, repetitions: 5, isMinuteInterval: false, fsrsStability: 10, fsrsDifficulty: 5, lastReviewed: at('2026-11-24T15:00:00Z') }
+
+  it('own parameters change the FSRS schedule; the standard schedule ignores them', () => {
+    const plain = scheduleReview('good', due, { prefs: fsrs(), tzOffsetMinutes: TZ, now })
+    const fitted = scheduleReview('good', due, { prefs: { ...fsrs(), weights: OWN }, tzOffsetMinutes: TZ, now })
+    expect(fitted.interval).toBeGreaterThan(plain.interval)
+    expect(fitted.fsrsStability).toBeGreaterThan(plain.fsrsStability!)
+    // Graduating a new card uses the fitted first stability.
+    const graduate = (prefs: SchedulerPrefs) => {
+      const learning = rate(NEW, 'good', now, prefs)
+      expect(learning.isMinuteInterval).toBe(true)
+      return rate(learning, 'good', new Date(now.getTime() + 5 * 60_000), prefs)
+    }
+    const a = graduate(fsrs())
+    const b = graduate({ ...fsrs(), weights: OWN })
+    expect(a.isMinuteInterval).toBe(false)
+    expect(b.interval).toBeGreaterThan(a.interval)
+    // Standard: identical with or without stored parameters.
+    expect(scheduleReview('good', due, { prefs: { ...STANDARD_SCHEDULER, weights: OWN }, tzOffsetMinutes: TZ, now })).toEqual(
+      scheduleReview('good', due, { prefs: STANDARD_SCHEDULER, tzOffsetMinutes: TZ, now }),
+    )
+  })
+
+  it('the offline queue and the button previews use the same parameters as the server', () => {
+    const prefs = parseSchedulerPrefs(JSON.parse(JSON.stringify({ ...fsrs(0.9), weights: OWN })))
+    expect(prefs.weights).toEqual(OWN)
+    const server = scheduleReview('good', due, { prefs, tzOffsetMinutes: TZ, now })
+    const preview = previewSchedule(due, { prefs, tzOffsetMinutes: TZ, now })
+    expect(preview.good).not.toBe(previewSchedule(due, { prefs: fsrs(0.9), tzOffsetMinutes: TZ, now }).good)
+    const card: OfflineCard = { easeFactor: 2.5, interval: 10, repetitions: 5, isMinuteInterval: false, fsrsStability: 10, fsrsDifficulty: 5, id: 'p1', nextReview: '2026-12-04T09:00:00.000Z', reviewCount: 5, lastReviewed: '2026-11-24T15:00:00.000Z', flashcard: { id: 'c1', front: 'f', back: 'b', topic: { title: 'T', slug: 't' } } }
+    expect(applyLocalRating(card, 'good', now.getTime(), TZ, prefs).interval).toBe(server.interval)
+  })
+
+  it('malformed parameters from storage or the network fall back to the defaults', () => {
+    expect(parseSchedulerPrefs({ mode: 'fsrs', desiredRetention: 0.9, weights: [1, 2] }).weights).toBeUndefined()
+    expect(schedulerPrefsFor({ flashcardScheduler: 'fsrs', flashcardFsrsParams: { w: 'nope' } }).weights).toBeUndefined()
+    expect(parseStoredFsrsParams(null)).toBeNull()
+    expect(schedulerPrefsFor({ flashcardScheduler: 'fsrs', flashcardFsrsParams: { w: OWN, at: '2026-12-05T00:00:00.000Z', reviews: 600 } }).weights).toEqual(OWN)
+  })
+
+  it('a class lock decides the mode and target; the student’s parameters still apply under an FSRS lock', () => {
+    const student = { flashcardScheduler: 'fsrs', flashcardDesiredRetention: 0.8, flashcardFsrsParams: { w: OWN } }
+    expect(schedulerPrefsFor(student, { mode: 'standard', desiredRetention: 0.9, className: 'P3' })).toEqual({ mode: 'standard', desiredRetention: 0.8, weights: OWN, locked: true })
+    expect(schedulerPrefsFor({ flashcardScheduler: 'standard' }, { mode: 'fsrs', desiredRetention: 0.95, className: 'P3' })).toEqual({ mode: 'fsrs', desiredRetention: 0.95, locked: true })
+    expect(schedulerPrefsFor(student, { mode: 'fsrs', desiredRetention: 0.95, className: 'P3' })).toMatchObject({ mode: 'fsrs', desiredRetention: 0.95, weights: OWN })
+    expect(schedulerPrefsFor(student).locked).toBeUndefined()
+  })
+
+  it('resolveClassLock: none, one, and the more cautious of several', () => {
+    expect(resolveClassLock([])).toBeNull()
+    expect(resolveClassLock([{ name: 'A', flashcardSchedulerLock: null }, { name: 'B', flashcardSchedulerLock: 'other' }])).toBeNull()
+    expect(resolveClassLock([{ name: 'A', flashcardSchedulerLock: 'fsrs', flashcardLockRetention: null }])).toEqual({ mode: 'fsrs', desiredRetention: 0.9, className: 'A' })
+    expect(
+      resolveClassLock([
+        { name: 'A', flashcardSchedulerLock: 'fsrs', flashcardLockRetention: 0.95 },
+        { name: 'B', flashcardSchedulerLock: 'standard' },
+        { name: 'C', flashcardSchedulerLock: 'fsrs', flashcardLockRetention: 0.85 },
+      ]),
+    ).toMatchObject({ mode: 'standard', className: 'B' })
+    expect(
+      resolveClassLock([
+        { name: 'A', flashcardSchedulerLock: 'fsrs', flashcardLockRetention: 0.85 },
+        { name: 'C', flashcardSchedulerLock: 'fsrs', flashcardLockRetention: 0.95 },
+      ]),
+    ).toEqual({ mode: 'fsrs', desiredRetention: 0.95, className: 'C' })
   })
 })

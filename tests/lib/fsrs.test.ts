@@ -46,6 +46,28 @@ describe('FSRS maths matches the reference implementation', () => {
     expect(checked).toBe(980)
   })
 
+  it('a student’s own parameters: every function follows the reference with the same set', () => {
+    const own = [0.6, 2.1, 5.4, 19.7, 5.9, 1.1, 2.4, 0.02, 1.5, 0.22, 1.0, 1.9, 0.09, 0.31, 2.1, 0.4, 2.6, 0.7, 0.2, 0.1, 0.25]
+    const theirs = new FSRS6Algorithm(own, true, FSRS6_MODEL_BOUNDS)
+    for (const g of GRADES) expect(nextMemory(null, 0, g, own)).toEqual(theirs.next_state(null, 0, g))
+    for (const stability of [0.4, 3, 40, 500]) {
+      for (const difficulty of [1.5, 5, 9.5]) {
+        for (const elapsed of [0, 1, 9, 200]) {
+          for (const g of GRADES) {
+            const got = nextMemory({ stability, difficulty }, elapsed, g, own)
+            const want = theirs.next_state({ stability, difficulty }, elapsed, g)
+            expect(got.stability).toBeCloseTo(want.stability, 6)
+            expect(got.difficulty).toBeCloseTo(want.difficulty, 6)
+          }
+          expect(retrievability(elapsed, stability, own)).toBeCloseTo(theirs.forgetting_curve(elapsed, stability), 7)
+        }
+      }
+      for (const r of [0.7, 0.9, 0.97]) expect(intervalFor(stability, r, own)).toBe(theirs.next_interval(stability, r))
+    }
+    // And they really differ from the defaults.
+    expect(nextMemory(null, 0, 3, own)).not.toEqual(nextMemory(null, 0, 3))
+  })
+
   it('a long random review history stays in step', () => {
     let seed = 7
     const rand = () => (seed = (seed * 16807) % 2147483647) / 2147483647

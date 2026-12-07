@@ -13,6 +13,13 @@
  * queue, the offline sync and the button previews, so they always agree.
  * Pure and client-safe (no Prisma, no React).
  *
+ * Two things can change what a student gets:
+ *   their own parameters  FSRS fitted to their review history
+ *                         (src/lib/fsrs-optimizer.ts), stored on the User row.
+ *   a class lock          a teacher can set the scheduler for a class
+ *                         (Classroom.flashcardSchedulerLock); the student's
+ *                         own choice is kept and returns when it is lifted.
+ *
  * Switching is safe in both directions: FSRS keeps writing the interval
  * columns the standard scheduler reads, and a card with no FSRS memory yet
  * gets one from its current interval the first time it is rated.
@@ -32,8 +39,10 @@ import {
   memoryFromInterval,
   nextMemory,
   normalizeRetention,
+  sanitizeWeights,
   type FsrsGrade,
   type FsrsMemory,
+  type FsrsWeights,
 } from '@/lib/fsrs'
 
 export type SchedulerMode = 'standard' | 'fsrs'
@@ -43,6 +52,64 @@ export interface SchedulerPrefs {
   mode: SchedulerMode
   /** FSRS target retention, 0.70–0.97. Ignored by the standard scheduler. */
   desiredRetention: number
+  /** The student's own fitted FSRS parameters; absent = the defaults. */
+  weights?: number[] | null
+  /** Set by the student's class: they cannot change mode or target. */
+  locked?: boolean
+}
+
+/** A class's scheduler lock, as it applies to one student. */
+export interface ClassSchedulerLock {
+  mode: SchedulerMode
+  /** The class's FSRS target (meaningful when mode is 'fsrs'). */
+  desiredRetention: number
+  className: string
+}
+
+/** What is stored in User.flashcardFsrsParams after a fit. */
+export interface StoredFsrsParams {
+  w: number[]
+  /** When they were fitted (ISO). */
+  at: string
+  /** Reviews the fit was scored on. */
+  reviews: number
+  lossBefore: number
+  lossAfter: number
+}
+
+/** A stored parameter record, or null when missing or malformed. */
+export function parseStoredFsrsParams(value: unknown): StoredFsrsParams | null {
+  const v = value as Partial<StoredFsrsParams> | null | undefined
+  if (!v || typeof v !== 'object') return null
+  const w = sanitizeWeights(v.w)
+  if (!w) return null
+  return {
+    w,
+    at: typeof v.at === 'string' ? v.at : '',
+    reviews: typeof v.reviews === 'number' ? v.reviews : 0,
+    lossBefore: typeof v.lossBefore === 'number' ? v.lossBefore : 0,
+    lossAfter: typeof v.lossAfter === 'number' ? v.lossAfter : 0,
+  }
+}
+
+/**
+ * The lock a student is under, from their active classes. A student in more
+ * than one locked class gets the more cautious setting: Standard beats FSRS,
+ * and between FSRS classes the higher target (more reviews) wins.
+ */
+export function resolveClassLock(
+  classes: readonly { name: string; flashcardSchedulerLock?: string | null; flashcardLockRetention?: number | null }[],
+): ClassSchedulerLock | null {
+  let lock: ClassSchedulerLock | null = null
+  for (const c of classes) {
+    if (c.flashcardSchedulerLock === 'standard') {
+      if (lock?.mode !== 'standard') lock = { mode: 'standard', desiredRetention: DEFAULT_DESIRED_RETENTION, className: c.name }
+    } else if (c.flashcardSchedulerLock === 'fsrs') {
+      const desiredRetention = normalizeRetention(c.flashcardLockRetention)
+      if (!lock || (lock.mode === 'fsrs' && desiredRetention > lock.desiredRetention)) lock = { mode: 'fsrs', desiredRetention, className: c.name }
+    }
+  }
+  return lock
 }
 
 export const STANDARD_SCHEDULER: SchedulerPrefs = { mode: 'standard', desiredRetention: DEFAULT_DESIRED_RETENTION }
@@ -55,21 +122,33 @@ const DAY_MS = 86_400_000
 
 const GRADE: Record<SchedulerRating, FsrsGrade> = { again: 1, hard: 2, good: 3, easy: 4 }
 
-/** Prefs from a User row (server) — anything unexpected is the standard scheduler. */
+/**
+ * Prefs from a User row (server) — anything unexpected is the standard
+ * scheduler. A class lock, when there is one, decides the mode and target.
+ */
 export function schedulerPrefsFor(
-  user: { flashcardScheduler?: string | null; flashcardDesiredRetention?: number | null } | null | undefined,
+  user: { flashcardScheduler?: string | null; flashcardDesiredRetention?: number | null; flashcardFsrsParams?: unknown } | null | undefined,
+  lock?: ClassSchedulerLock | null,
 ): SchedulerPrefs {
-  return {
-    mode: user?.flashcardScheduler === 'fsrs' ? 'fsrs' : 'standard',
-    desiredRetention: normalizeRetention(user?.flashcardDesiredRetention),
+  const prefs: SchedulerPrefs = {
+    mode: lock ? lock.mode : user?.flashcardScheduler === 'fsrs' ? 'fsrs' : 'standard',
+    desiredRetention: lock?.mode === 'fsrs' ? lock.desiredRetention : normalizeRetention(user?.flashcardDesiredRetention),
   }
+  const weights = parseStoredFsrsParams(user?.flashcardFsrsParams)?.w
+  if (weights) prefs.weights = weights
+  if (lock) prefs.locked = true
+  return prefs
 }
 
 /** Prefs from an API response (client) — a missing or malformed value is the standard scheduler. */
 export function parseSchedulerPrefs(value: unknown): SchedulerPrefs {
-  const v = value as { mode?: unknown; desiredRetention?: unknown } | null | undefined
+  const v = value as { mode?: unknown; desiredRetention?: unknown; weights?: unknown; locked?: unknown } | null | undefined
   if (!v || typeof v !== 'object') return STANDARD_SCHEDULER
-  return { mode: v.mode === 'fsrs' ? 'fsrs' : 'standard', desiredRetention: normalizeRetention(v.desiredRetention) }
+  const prefs: SchedulerPrefs = { mode: v.mode === 'fsrs' ? 'fsrs' : 'standard', desiredRetention: normalizeRetention(v.desiredRetention) }
+  const weights = sanitizeWeights(v.weights)
+  if (weights) prefs.weights = weights
+  if (v.locked === true) prefs.locked = true
+  return prefs
 }
 
 /** The scheduling columns of a card (FlashcardProgress, UserFlashcard, or a cached copy). */
@@ -103,11 +182,11 @@ function inDayPhase(card: SchedulableCard): boolean {
 }
 
 /** The card's FSRS memory: stored, or (a card the standard scheduler graduated) built from its interval. */
-function memoryOf(card: SchedulableCard): FsrsMemory | null {
+function memoryOf(card: SchedulableCard, weights?: FsrsWeights | null): FsrsMemory | null {
   const s = card.fsrsStability
   const d = card.fsrsDifficulty
   if (typeof s === 'number' && typeof d === 'number' && s > 0 && d >= 1) return { stability: s, difficulty: d }
-  return inDayPhase(card) ? memoryFromInterval(card.interval, card.easeFactor) : null
+  return inDayPhase(card) ? memoryFromInterval(card.interval, card.easeFactor, weights) : null
 }
 
 function studyDay(at: number, tzOffsetMinutes: number): number {
@@ -143,9 +222,11 @@ export function scheduleReview(rating: SchedulerRating, card: SchedulableCard, o
   if (opts.prefs?.mode !== 'fsrs') return { ...base, fsrsStability: null, fsrsDifficulty: null }
 
   const retention = normalizeRetention(opts.prefs.desiredRetention)
-  const before = memoryOf(card)
+  // The student's own fitted parameters, when they have them.
+  const weights = opts.prefs.weights ?? null
+  const before = memoryOf(card, weights)
   const elapsed = elapsedStudyDays(card, now, opts.tzOffsetMinutes)
-  const after = nextMemory(before, elapsed, GRADE[rating])
+  const after = nextMemory(before, elapsed, GRADE[rating], weights)
   const memory = { fsrsStability: after.stability, fsrsDifficulty: after.difficulty }
 
   // Learning and relearning steps stay in minutes, exactly as in the standard scheduler.
@@ -154,14 +235,14 @@ export function scheduleReview(rating: SchedulerRating, card: SchedulableCard, o
   let interval: number
   if (inDayPhase(card)) {
     // A review: Hard < Good < Easy, as in Anki.
-    const days = (g: FsrsGrade) => intervalFor(nextMemory(before, elapsed, g).stability, retention)
+    const days = (g: FsrsGrade) => intervalFor(nextMemory(before, elapsed, g, weights).stability, retention, weights)
     const hard = days(2)
     const good = Math.max(days(3), hard + 1)
     const easy = Math.max(days(4), good + 1)
     interval = rating === 'hard' ? hard : rating === 'easy' ? easy : good
   } else {
     // Graduating from a learning step.
-    interval = intervalFor(after.stability, retention)
+    interval = intervalFor(after.stability, retention, weights)
   }
   interval = Math.min(Math.max(1, interval), MAX_INTERVAL_DAYS)
   return {

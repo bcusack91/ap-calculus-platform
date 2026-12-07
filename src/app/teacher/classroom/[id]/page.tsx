@@ -19,6 +19,7 @@ import ConfirmDialog, { type ConfirmRequest } from '@/components/teacher/Confirm
 import GroupsPanel from '@/components/teacher/GroupsPanel'
 import ClassFlashcardLimits, { ClassFlashcardLimitsSummary } from '@/components/teacher/ClassFlashcardLimits'
 import ClassCardCheckSetting from '@/components/teacher/ClassCardCheckSetting'
+import ClassFlashcardSchedulerSetting from '@/components/teacher/ClassFlashcardSchedulerSetting'
 import ClassGameOptions, {
   DEFAULT_CLASS_GAME,
   classGameRequestBody,
@@ -2157,6 +2158,7 @@ export default function ClassroomDetailPage() {
               it changes what students get, so it is a setting). */}
           <ClassFlashcardLimits classroomId={classroomId} />
           <ClassCardCheckSetting classroomId={classroomId} />
+          <ClassFlashcardSchedulerSetting classroomId={classroomId} />
           </div>
         )}
       </div>

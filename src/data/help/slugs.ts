@@ -13,6 +13,7 @@ export const HELP_ARTICLES = {
   whatClearedMeans: 'what-does-cleared-mean',
   flashcardsLocked: 'why-are-my-flashcards-locked',
   reviewingFlashcards: 'reviewing-flashcards',
+  flashcardScheduling: 'flashcard-scheduling',
   studyModesAndDecks: 'study-modes-and-decks',
   joiningAClass: 'joining-a-class',
   competitiveMode: 'competitive-mode',

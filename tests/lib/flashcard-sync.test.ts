@@ -25,6 +25,8 @@ const key = (w: { userId: string; flashcardId: string; context: string }) => `${
 let schedulerSetting: { flashcardScheduler: string; flashcardDesiredRetention: number | null } = { flashcardScheduler: 'standard', flashcardDesiredRetention: null }
 
 const db = {
+  // No class has set the flashcard scheduler (flashcard-scheduler-server.ts).
+  classroomMember: { findMany: async () => [] },
   user: { findUnique: vi.fn(async () => schedulerSetting) },
   flashcard: {
     findUnique: vi.fn(async ({ where }: { where: { id: string } }) =>

@@ -27,6 +27,8 @@ vi.mock('@/lib/assignment-autocomplete', () => ({
 }))
 vi.mock('@/lib/prisma', () => ({
   prisma: {
+    // No class has set the flashcard scheduler (flashcard-scheduler-server.ts).
+    classroomMember: { findMany: async () => [] },
     flashcardProgress: {
       findUnique: (...a: unknown[]) => mockProgressFind(...a),
       upsert: (...a: unknown[]) => mockProgressUpsert(...a),

@@ -1,7 +1,8 @@
 'use client'
 
 import { useEffect, useRef, useState } from 'react'
-import { ChevronDown, SlidersHorizontal } from 'lucide-react'
+import Link from 'next/link'
+import { ChevronDown, Lock, SlidersHorizontal } from 'lucide-react'
 import {
   DEFAULT_MAX_REVIEWS_PER_DAY,
   DEFAULT_NEW_PER_DAY,
@@ -11,6 +12,7 @@ import {
   NEW_PER_DAY_MIN,
 } from '@/lib/flashcard-daily-limits'
 import { DEFAULT_DESIRED_RETENTION, DESIRED_RETENTION_MAX, DESIRED_RETENTION_MIN } from '@/lib/fsrs'
+import { HELP_ARTICLES, helpHref } from '@/data/help/slugs'
 
 /**
  * "Daily limits" control for the flashcard review dashboard.
@@ -25,8 +27,30 @@ import { DEFAULT_DESIRED_RETENTION, DESIRED_RETENTION_MAX, DESIRED_RETENTION_MIN
  *
  * "Advanced" (closed by default) holds the scheduler choice: the site's
  * standard schedule, or FSRS with a target retention, as in Anki (owner,
- * 2026-12-04). See src/lib/flashcard-scheduler.ts.
+ * 2026-12-04). See src/lib/flashcard-scheduler.ts. Under FSRS a student can
+ * fit the parameters to their own reviews (Anki's "Optimize"). When their
+ * class has set the scheduler, the choice shows as set by the teacher and
+ * cannot be changed here.
  */
+
+/** "Dec 5, 2026" for a stored ISO time; '' when it is missing or unreadable. */
+export function fitDateLabel(iso: string | null | undefined): string {
+  const t = iso ? Date.parse(iso) : NaN
+  if (!Number.isFinite(t)) return ''
+  return new Date(t).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })
+}
+
+/** What a fit attempt tells the student. */
+export function fitResultMessage(result: { status?: unknown; reviews?: unknown; needed?: unknown } | null | undefined): string {
+  const reviews = typeof result?.reviews === 'number' ? result.reviews : 0
+  if (result?.status === 'fitted') return `Done. FSRS is now fitted to ${reviews.toLocaleString('en-US')} of your reviews. Your next ratings use it.`
+  if (result?.status === 'no_gain') return 'The default parameters already describe your reviews as well as a fit would, so you are staying on them.'
+  if (result?.status === 'too_few') {
+    const needed = typeof result.needed === 'number' ? result.needed : 0
+    return `Not enough reviews yet. A fit needs ${needed.toLocaleString('en-US')} reviews that came a day or more after the card’s last one. You have ${reviews.toLocaleString('en-US')}.`
+  }
+  return 'The fit did not finish. Please try again.'
+}
 
 const RETENTION_MIN_PCT = Math.round(DESIRED_RETENTION_MIN * 100)
 const RETENTION_MAX_PCT = Math.round(DESIRED_RETENTION_MAX * 100)
@@ -98,9 +122,18 @@ export default function FlashcardDailyLimits({ onChanged }: FlashcardDailyLimits
   const [scheduler, setScheduler] = useState<'standard' | 'fsrs'>('standard')
   const [retention, setRetention] = useState(String(RETENTION_DEFAULT_PCT))
   const confirmedRetention = useRef(String(RETENTION_DEFAULT_PCT))
+  // Set by the student's class: shown, not editable.
+  const [classLock, setClassLock] = useState<{ mode: 'standard' | 'fsrs'; desiredRetention: number; className: string } | null>(null)
+  // The student's own fitted FSRS parameters (null = the defaults).
+  const [fsrsParams, setFsrsParams] = useState<{ fittedAt: string; reviews: number } | null>(null)
+  const [fitting, setFitting] = useState(false)
+  const [fitMessage, setFitMessage] = useState<string | null>(null)
   // Last server-confirmed values, for reverting a failed optimistic save.
   const confirmed = useRef<Record<FieldKey, string>>({ newPerDay: '', maxReviewsPerDay: '' })
   const savedTimer = useRef<ReturnType<typeof setTimeout> | null>(null)
+  // The student changed an advanced setting before the first load returned:
+  // that (older) answer must not overwrite what they just chose.
+  const advancedTouched = useRef(false)
 
   useEffect(() => {
     let cancelled = false
@@ -117,6 +150,7 @@ export default function FlashcardDailyLimits({ onChanged }: FlashcardDailyLimits
         setIncludeMediumYield(data.includeMediumYield !== false)
         setIncludeLowYield(!!data.includeLowYield)
         setShowYield(shouldShowYieldToggles(data))
+        if (advancedTouched.current) return
         const fsrs = data.scheduler === 'fsrs'
         setScheduler(fsrs ? 'fsrs' : 'standard')
         // A student already on FSRS sees their setting without having to open the section.
@@ -124,6 +158,15 @@ export default function FlashcardDailyLimits({ onChanged }: FlashcardDailyLimits
         const pct = typeof data.desiredRetention === 'number' ? String(Math.round(data.desiredRetention * 100)) : String(RETENTION_DEFAULT_PCT)
         confirmedRetention.current = pct
         setRetention(pct)
+        const lock = data.classLock
+        if (lock && (lock.mode === 'standard' || lock.mode === 'fsrs')) {
+          setClassLock({ mode: lock.mode, desiredRetention: Number(lock.desiredRetention) || DEFAULT_DESIRED_RETENTION, className: String(lock.className ?? 'your class') })
+          // A student whose class decided this should see that without hunting for it.
+          setAdvancedOpen(true)
+        }
+        if (data.fsrsParams && typeof data.fsrsParams === 'object') {
+          setFsrsParams({ fittedAt: String(data.fsrsParams.fittedAt ?? ''), reviews: Number(data.fsrsParams.reviews) || 0 })
+        }
       })
       .catch(() => {})
     return () => {
@@ -183,6 +226,7 @@ export default function FlashcardDailyLimits({ onChanged }: FlashcardDailyLimits
 
   async function chooseScheduler(next: 'standard' | 'fsrs') {
     if (next === scheduler) return
+    advancedTouched.current = true
     const previous = scheduler
     setScheduler(next)
     if (!(await saveAdvanced({ scheduler: next }))) setScheduler(previous)
@@ -190,6 +234,7 @@ export default function FlashcardDailyLimits({ onChanged }: FlashcardDailyLimits
 
   async function commitRetention() {
     if (retention.trim() === confirmedRetention.current) return
+    advancedTouched.current = true
     const pct = parseRetentionPercent(retention)
     if (pct === null) {
       setError(`Target retention must be a whole number between ${RETENTION_MIN_PCT} and ${RETENTION_MAX_PCT}.`)
@@ -203,6 +248,50 @@ export default function FlashcardDailyLimits({ onChanged }: FlashcardDailyLimits
       setRetention(confirmedRetention.current)
     }
   }
+
+  /** Fit FSRS to the student's own review history (a second or two on the server). */
+  async function fitToMyReviews() {
+    advancedTouched.current = true
+    setFitting(true)
+    setFitMessage(null)
+    setError(null)
+    try {
+      const res = await fetch('/api/flashcards/settings/optimize', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ tzOffset: new Date().getTimezoneOffset() }),
+      })
+      const data = await res.json().catch(() => null)
+      if (!res.ok) throw new Error(data?.error || 'The fit did not finish. Please try again.')
+      if (data?.status === 'fitted') setFsrsParams({ fittedAt: String(data.fittedAt ?? ''), reviews: Number(data.reviews) || 0 })
+      if (data?.status === 'no_gain') setFsrsParams(null)
+      setFitMessage(fitResultMessage(data))
+      if (data?.status !== 'too_few') onChanged?.()
+    } catch (e) {
+      setError(e instanceof Error ? e.message : 'The fit did not finish. Please try again.')
+    } finally {
+      setFitting(false)
+    }
+  }
+
+  async function useDefaultParameters() {
+    setFitting(true)
+    setFitMessage(null)
+    setError(null)
+    try {
+      const res = await fetch('/api/flashcards/settings/optimize', { method: 'DELETE' })
+      if (!res.ok) throw new Error('Could not switch back. Please try again.')
+      setFsrsParams(null)
+      setFitMessage('You are back on the default parameters.')
+      onChanged?.()
+    } catch (e) {
+      setError(e instanceof Error ? e.message : 'Could not switch back. Please try again.')
+    } finally {
+      setFitting(false)
+    }
+  }
+
+  const locked = classLock !== null
 
   async function commit(field: FieldKey) {
     const spec = FIELDS.find((f) => f.key === field)!
@@ -342,13 +431,27 @@ export default function FlashcardDailyLimits({ onChanged }: FlashcardDailyLimits
               <legend className="text-sm font-semibold text-gray-900 dark:text-white">Scheduling</legend>
               <p className="mt-1 text-xs text-gray-500 dark:text-gray-400">
                 How the gap before a card&apos;s next review is chosen. You can switch at any time; your cards and
-                review history are kept.
+                review history are kept.{' '}
+                <Link href={helpHref(HELP_ARTICLES.flashcardScheduling)} className="font-semibold text-accent hover:underline dark:text-accent-muted">
+                  How the two schedules work
+                </Link>
               </p>
+              {classLock && (
+                <p id="flashcard-class-lock" className="mt-3 flex items-start gap-2 rounded-lg border border-gray-200 bg-gray-50 px-3 py-2 text-sm text-gray-800 dark:border-gray-600 dark:bg-gray-700/50 dark:text-gray-100">
+                  <Lock className="mt-0.5 h-4 w-4 shrink-0 text-accent" aria-hidden />
+                  <span>
+                    Your teacher set this for <span className="font-semibold">{classLock.className}</span>:{' '}
+                    {classLock.mode === 'fsrs' ? `FSRS with a target of ${Math.round(classLock.desiredRetention * 100)}%` : 'the Standard schedule'}. Your own
+                    choice comes back if they turn this off.
+                  </span>
+                </p>
+              )}
               <label className="mt-3 flex items-start gap-3 text-sm text-gray-900 dark:text-white">
                 <input
                   type="radio"
                   name="flashcard-scheduler"
                   checked={scheduler === 'standard'}
+                  disabled={locked}
                   onChange={() => chooseScheduler('standard')}
                   className="mt-0.5 h-4 w-4 border-gray-300 dark:border-gray-600 text-accent focus:ring-accent"
                 />
@@ -364,6 +467,7 @@ export default function FlashcardDailyLimits({ onChanged }: FlashcardDailyLimits
                   type="radio"
                   name="flashcard-scheduler"
                   checked={scheduler === 'fsrs'}
+                  disabled={locked}
                   onChange={() => chooseScheduler('fsrs')}
                   className="mt-0.5 h-4 w-4 border-gray-300 dark:border-gray-600 text-accent focus:ring-accent"
                 />
@@ -389,6 +493,7 @@ export default function FlashcardDailyLimits({ onChanged }: FlashcardDailyLimits
                   max={RETENTION_MAX_PCT}
                   step={1}
                   value={retention}
+                  disabled={locked}
                   onChange={(e) => setRetention(e.target.value)}
                   onBlur={commitRetention}
                   onKeyDown={(e) => {
@@ -401,6 +506,46 @@ export default function FlashcardDailyLimits({ onChanged }: FlashcardDailyLimits
                   The share of cards you want to still remember when they come up ({RETENTION_MIN_PCT} to {RETENTION_MAX_PCT},
                   default {RETENTION_DEFAULT_PCT}). Higher means more reviews each day; lower means fewer reviews and more forgotten cards.
                 </p>
+              </div>
+            )}
+            {scheduler === 'fsrs' && (
+              <div id="flashcard-fsrs-fit" className="mt-5">
+                <h3 className="text-sm font-semibold text-gray-900 dark:text-white">Fit FSRS to my reviews</h3>
+                <p className="mt-1 text-xs text-gray-500 dark:text-gray-400">
+                  FSRS starts with parameters that suit the average learner. A fit reads your review history and adjusts them to how
+                  you remember, so cards you hold longer come back later and cards you lose come back sooner. It changes your next
+                  ratings, not the dates your cards are already due. Run it again every month or so.
+                </p>
+                <p className="mt-2 text-xs text-gray-700 dark:text-gray-300" id="flashcard-fsrs-fit-status">
+                  {fsrsParams
+                    ? `Using your own parameters, fitted${fitDateLabel(fsrsParams.fittedAt) ? ` on ${fitDateLabel(fsrsParams.fittedAt)}` : ''} from ${fsrsParams.reviews.toLocaleString('en-US')} reviews.`
+                    : 'Using the default parameters.'}
+                </p>
+                <div className="mt-2 flex flex-wrap items-center gap-3">
+                  <button
+                    type="button"
+                    onClick={fitToMyReviews}
+                    disabled={fitting}
+                    className="rounded-lg bg-accent px-3 py-1.5 text-sm font-semibold text-white hover:bg-accent-hover disabled:opacity-50"
+                  >
+                    {fitting ? 'Working…' : fsrsParams ? 'Fit again' : 'Fit to my reviews'}
+                  </button>
+                  {fsrsParams && (
+                    <button
+                      type="button"
+                      onClick={useDefaultParameters}
+                      disabled={fitting}
+                      className="rounded-lg border border-gray-300 px-3 py-1.5 text-sm font-semibold text-gray-700 hover:bg-gray-50 disabled:opacity-50 dark:border-gray-600 dark:text-gray-200 dark:hover:bg-gray-700"
+                    >
+                      Use the default parameters
+                    </button>
+                  )}
+                </div>
+                {fitMessage && (
+                  <p role="status" className="mt-2 text-sm text-gray-800 dark:text-gray-100">
+                    {fitMessage}
+                  </p>
+                )}
               </div>
             )}
           </div>
