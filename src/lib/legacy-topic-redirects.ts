@@ -88,7 +88,9 @@ export const LEGACY_TOPIC_REDIRECTS: Record<string, string> = {
       'common-taylor-series': 'taylor-maclaurin-series-calcbc',
       // SAT topics retired 2026-09-28 because the digital SAT does not test
       // them: send old links to the tested skill of the same domain.
-      'sat-conciseness-redundancy': 'sat-effective-language-use',
+      // Conciseness is not on the digital SAT; its old page lands on Rhetorical Synthesis, the
+      // one-hour lesson of the topic it used to forward to (no chained redirect).
+      'sat-conciseness-redundancy': 'sat-rhetorical-synthesis',
       'sat-complex-numbers': 'sat-quadratics-solving',
       // Phase 1 (Oct 2026): topics retired because the May 2027 exam does not test them.
       // List and CED reasons: src/data/retired-ap-topics.ts. Each target is an on-exam topic.
@@ -184,6 +186,23 @@ export const LEGACY_TOPIC_REDIRECTS: Record<string, string> = {
       'sat-geometry-basics': 'sat-angles-triangles',
       'sat-geometry-trigonometry': 'sat-circles-coordinate-geometry',
       'sat-circles': 'sat-circles-coordinate-geometry',
+      // Reading and Writing, the same day: sixteen base slugs retired as pages.
+      'sat-central-ideas-details': 'sat-central-ideas',
+      'sat-finding-textual-evidence': 'sat-evidence-textual',
+      'sat-command-evidence': 'sat-evidence-textual',
+      'sat-vocabulary-context': 'sat-words-in-context-blanks',
+      'sat-text-structure-purpose': 'sat-text-purpose',
+      'sat-cross-text-connections': 'sat-cross-text-positions',
+      'sat-reading-comprehension': 'sat-text-purpose',
+      'sat-transitions-organization': 'sat-transitions',
+      'sat-effective-language-use': 'sat-rhetorical-synthesis',
+      'sat-punctuation': 'sat-boundaries-clauses',
+      'sat-punctuation-commas-semicolons': 'sat-boundaries-clauses',
+      'sat-subject-verb-agreement': 'sat-agreement',
+      'sat-pronoun-agreement': 'sat-agreement',
+      'sat-grammar-usage': 'sat-agreement',
+      'sat-sentence-structure': 'sat-boundaries-clauses',
+      'sat-grammar-conventions': 'sat-boundaries-clauses',
 }
 
 export function isLegacyTopicSlug(slug: string): boolean {

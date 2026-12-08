@@ -442,8 +442,9 @@ model FlashcardProgress {
   flashcardId      String
   /// Study context this progress belongs to: 'personal' (default deck),
   /// 'class:<classroomId>' (a class the student joined), or
-  /// 'course:<courseSlug>' (a self-created course study mode). Each context is
-  /// an independent deck — same card, separate SRS state. See src/lib/study-context.ts.
+  /// 'course:<courseSlug>' (the subject deck). A deck is a set of cards; a
+  /// card's schedule is shared: a review in one deck is copied to its rows in
+  /// the others (src/lib/flashcard-rating.ts). See src/lib/study-context.ts.
   context          String    @default("personal")
   easeFactor       Float     @default(2.5)
   interval         Int       @default(0)

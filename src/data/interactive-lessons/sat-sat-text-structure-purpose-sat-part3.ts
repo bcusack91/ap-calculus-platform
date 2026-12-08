@@ -8,36 +8,35 @@ export const satTextStructurePurposePart3Data = {
 
 **Part 3 of 7 — Mapping the Order of Moves**
 
-"Which choice best describes the overall structure of the text?" asks you to match the **sequence** of the author's moves. The answer choices are written as two or three beats:
+"Which choice best describes the overall structure of the text?" asks for the **order of the author's moves**, not the facts. Every sentence *says* something and also *does* a job: it states a view, gives evidence, raises a doubt. Structure is the sequence of those jobs, and the choices describe it in two or three beats.
 
-> *It describes a long-held assumption and then presents findings that complicate it.*
+### The Method
 
-### Common Structures
+1. **Label** each sentence's job in one to three words.
+2. **Compress** the labels into two or three beats.
+3. **Match** a choice beat by beat: every beat must happen, in the same order, with the same relationship.
 
-| Template | Typical signals | Example beats |
-|---|---|---|
-| Claim → support | "for example," data, a study | states a claim, then gives evidence |
-| Common view → challenge | "Many assume... But" | presents a view, then complicates or rejects it |
-| Problem → solution | "To address this," "one option" | identifies a problem, then describes a response |
-| Observation → explanation | "The reason," "because" | describes something, then explains its cause |
-| Puzzle → hypothesis → test | "wondered whether," "To test" | raises a question, proposes an answer, describes a test |
-| General → specific | "One striking case" | states a pattern, then gives an example |
-| Past → present | dates, "today," "now" | describes an earlier situation, then a change |
+**Common patterns:** view → challenge; problem → solution; observation → explanation; question → hypothesis → test; general → specific.
 
-### The Matching Rules
+### Worked Example
 
-1. **Every beat must happen.** If a choice says the text "proposes a solution" and no solution appears, the choice is wrong even if its other beats fit.
-2. **The order must match.** "Presents evidence, then states the view it supports" is wrong for a text that states the view first.
-3. **The relationship must match.** "Then *confirms* it" and "then *complicates* it" describe opposite texts.
+> (1) Books printed in the late 1800s often crumble when their pages are turned. (2) Librarians long blamed rough handling. (3) But chemist Dara Whitlock tested paper from four hundred such books, many never borrowed, and found the same damage in nearly all. (4) The cause, she concluded, was acid left in the paper when it was made.
 
-### Fast Mapping
+Labels: problem, usual explanation, findings against it (the pivot), a different cause.
 
-Give each sentence a label (Part 1), then **compress** the labels into two or three beats. Sentences that do the same job merge into one beat: two sentences of evidence are one "presents evidence" beat.`,
+**Which choice best describes the overall structure of the text?**
+
+| Choice | Verdict |
+|---|---|
+| It describes a problem and its usual explanation, then presents findings that point to a different cause. | **Correct.** Same beats, same order |
+| It describes a problem and its usual explanation, then presents findings that confirm the explanation. | **Wrong relationship.** The findings undercut it |
+| It presents a chemist's findings and then describes the problem that led her to collect them. | **Wrong order.** The problem comes first |
+| It describes a problem, explains its cause, and then argues that libraries should stop lending old books. | **Invented beat.** No such argument appears |`,
     },
     {
       id: 'tsp3-quiz',
       type: 'multiple-choice' as const,
-      content: '**Practice: Overall Structure** 🎯',
+      content: `**Practice: Overall Structure**`,
       exercise: {
         questions: [
           {
@@ -52,19 +51,6 @@ Which choice best describes the overall structure of the text?`,
             ],
             correctAnswer: 3,
             explanation: `Sentence 1 describes the rock-cracking behavior, sentence 2 raises the learned-or-inborn question, and sentence 3 reports a study that bears on it. The text does not say the question cannot be answered (the study "offers a clue"), it discusses only one species, and it calls for no further study.`,
-          },
-          {
-            question: `In the 1950s, many towns in the American Midwest replaced their brick streets with asphalt, which was cheaper to lay and smoother to drive on. Today a few of those towns are tearing the asphalt back up. Brick streets, planners have found, last far longer than asphalt with little upkeep, and their rough surface slows traffic in neighborhoods where children play.
-
-Which choice best describes the overall structure of the text?`,
-            options: [
-              `It describes a past change, notes a recent reversal of that change, and then gives reasons for the reversal.`,
-              `It explains why asphalt is cheaper than brick and then predicts that more towns will choose asphalt in the future.`,
-              `It describes the advantages of brick streets and then explains why towns in the 1950s chose to keep them.`,
-              `It presents a debate between planners and residents and then describes how the debate was finally settled.`,
-            ],
-            correctAnswer: 0,
-            explanation: `The text moves from the 1950s switch to asphalt, to today's reversal ("tearing the asphalt back up"), to the planners' reasons (durability and slower traffic). It predicts nothing about asphalt's future, says the towns replaced brick in the 1950s rather than keeping it, and describes no debate between groups.`,
           },
           {
             question: `Pianist Lena Moravec is often praised for the speed of her playing. That praise, while deserved, misses what is most original in her recordings of Chopin's nocturnes. Again and again, she lets a single note hang for a fraction of a second longer than the score suggests, so that the melody seems to hesitate before going on. It is these pauses, not her speed, that make her performances unlike anyone else's.
@@ -87,40 +73,35 @@ Which choice best describes the overall structure of the text?`,
       type: 'text' as const,
       content: `## Worked Example: Compressing Labels into Beats
 
-> (1) Most maps of medieval trade routes show goods moving along roads and rivers. (2) Such maps leave out one of the busiest routes of all: the frozen surface of rivers in winter. (3) Records from one northern trading town describe sledges carrying furs and grain hundreds of kilometers over river ice each January. (4) Historians who ignore the seasons, the records suggest, may badly underestimate how much trade took place.
+> (1) Histories of medieval trade usually describe goods moving along roads and rivers. (2) Such accounts leave out one of the busiest routes of all: the frozen surface of rivers in winter. (3) Records from one northern town describe sledges carrying furs and grain hundreds of kilometers over river ice each January. (4) Historians who ignore the seasons, the records suggest, may badly underestimate how much trade took place.
 
-| Sentence | Label |
-|---|---|
-| 1 | Common picture |
-| 2 | What the picture leaves out (pivot) |
-| 3 | Evidence for the omission |
-| 4 | Implication |
+Labels: common picture; what it leaves out (the pivot); evidence for the omission; implication. Sentences 2 and 3 do one job together, so the text compresses to three beats.
 
-**Compressed:** *describes a common picture → identifies an omission and supports it with evidence → draws an implication.*
-
-### Why Order Matters
-
-Two choices can contain the same beats in a different order:
+**Which choice best describes the overall structure of the text?**
 
 | Choice | Verdict |
 |---|---|
-| "It describes a common view of trade routes, identifies something that view leaves out, and considers what follows from the omission." | ✅ Same beats, same order |
-| "It presents evidence about winter travel and then describes the common view that the evidence supports." | ❌ Wrong order, and "supports" reverses the relationship |
-| "It describes a common view of trade routes and then explains why historians have abandoned it." | ❌ The text never says historians abandoned the view |
+| It describes a common picture, identifies something it leaves out, and considers what follows from the omission. | **Correct.** Three beats, in order |
+| It presents evidence about winter travel and then describes the common picture that the evidence supports. | **Wrong order.** The picture comes first |
+| It describes a common picture of medieval trade and then explains why historians have abandoned it. | **Too strong.** The picture is incomplete, not abandoned |
+| It describes a common picture, identifies something it leaves out, and proposes a new way to date records. | **Half right.** The third beat never happens |
 
-### Relationship Words to Check
+### The Last Beat
 
-| If the later beat... | The choice should say... |
+Name the final move.
+
+| If the last sentence... | The choice should say... |
 |---|---|
-| agrees with and adds to the earlier one | supports, extends, illustrates |
-| partly disagrees | complicates, qualifies, refines |
-| fully disagrees | rejects, refutes, overturns |
-| answers it | explains, resolves, addresses |`,
+| says what the finding means | draws an implication |
+| says where the finding may not apply | notes a limit, qualifies |
+| grants the other side a point | concedes, acknowledges |
+
+**Relationship words.** *Supports* = agrees. *Complicates* or *qualifies* = partly disagrees. *Rejects* = fully disagrees. Showing that a view is incomplete complicates it.`,
     },
     {
       id: 'tsp3-quiz2',
       type: 'multiple-choice' as const,
-      content: '**Advanced Practice: Every Beat, In Order** 🎯',
+      content: `**Advanced Practice: Every Beat, In Order**`,
       exercise: {
         questions: [
           {
@@ -149,38 +130,30 @@ Which choice best describes the overall structure of the text?`,
             correctAnswer: 2,
             explanation: `Sentence 1 gives the belief that star navigation is lost, sentence 2 ("however") presents Pacific navigators who still practice it, and sentence 3 offers the 1976 voyage as an example. The text says the skill survives rather than explaining how it was lost, makes no accuracy comparison, and presents the voyage last, not first.`,
           },
-          {
-            question: `Tomato growers have long noticed that fruit from some vines tastes blander than fruit from others grown in the same field. Plant geneticist Arturo Pena traced the difference to a single gene that affects how much sugar the fruit stores. Varieties bred for a uniform red color, he found, often carry a version of the gene that lowers sugar storage, which may explain why many supermarket tomatoes taste flat.
-
-Which choice best describes the overall structure of the text?`,
-            options: [
-              `It describes an observation, rejects one explanation for it, and then calls for further research.`,
-              `It describes an observation, identifies its cause, and then connects that cause to a broader pattern.`,
-              `It explains how tomatoes are bred for color and then argues that growers should stop the practice.`,
-              `It compares two tomato varieties grown side by side in one field and then describes how supermarkets sell each.`,
-            ],
-            correctAnswer: 1,
-            explanation: `The text begins with growers' observation (some fruit is blander), identifies the cause (a gene affecting sugar storage), and then links that cause to a wider pattern (bland supermarket tomatoes bred for color). No explanation is rejected and no research is called for, the author never tells growers to stop anything, and supermarket sales are not described.`,
-          },
         ],
       },
     },
     {
       id: 'tsp3-dropdown',
       type: 'dropdown-select' as const,
-      content: '**Structure Check** — Select the correct answer.',
+      content: `**Structure Check** — Select the correct answer.`,
       exercise: {
         dropdowns: [
-          'A structure answer must match the text\'s moves in the [same order|reverse order|order of importance|order of length]',
-          'A choice that includes a step the text never takes is [wrong even if its other steps fit|correct if most steps fit|usually the best choice|partly correct]',
-          '"Many assume X. However, a study found Y." follows the pattern [view, then challenge|problem, then solution|claim, then example|cause, then effect]',
-          'To map structure quickly, give each sentence [a one- to three-word label|a full summary|a vocabulary check|a score from 1 to 10]',
+          `A structure answer must match the text's moves in the [same order|reverse order|order of importance|order of length]`,
+          `A choice that includes a step the text never takes is [wrong even if its other steps fit|correct if most steps fit|usually the best choice|partly correct]`,
+          `"Many assume X. However, a study found Y." follows the pattern [view, then challenge|problem, then solution|claim, then example|cause, then effect]`,
+          `To map structure quickly, give each sentence [a one- to three-word label|a full summary|a vocabulary check|a score from 1 to 10]`,
         ],
-        correctAnswers: ['same order', 'wrong even if its other steps fit', 'view, then challenge', 'a one- to three-word label'],
-        hint1: 'Order is part of structure.',
-        hint2: 'One invented beat makes the whole choice wrong.',
-        hint3: '"However" after a common belief = challenge.',
-        explanation: 'Structure answers must match the moves in order, with no invented beats. "Many assume... However" is the view-then-challenge pattern. Short labels make the map quick to build.',
+        correctAnswers: [
+          `same order`,
+          `wrong even if its other steps fit`,
+          `view, then challenge`,
+          `a one- to three-word label`,
+        ],
+        hint1: `Order is part of structure.`,
+        hint2: `One invented beat makes the whole choice wrong.`,
+        hint3: `"However" after a common belief = challenge.`,
+        explanation: `Structure answers must match the moves in order, with no invented beats. "Many assume... However" is the view-then-challenge pattern. Short labels make the map quick to build.`,
       },
     },
     {
@@ -193,10 +166,7 @@ Which choice best describes the overall structure of the text?`,
 | Every beat | A choice with one invented beat is wrong |
 | Same order | Right beats in the wrong order is still wrong |
 | Same relationship | Supports vs. complicates vs. rejects |
-| Compress | Merge sentences that do the same job into one beat |
-| Templates | View → challenge, problem → solution, observation → explanation, puzzle → hypothesis → test |
-
-*Next: The Function of a Sentence →*`,
+| Last beat | Implication, limit, concession, or example: name it exactly |`,
     },
   ],
 }

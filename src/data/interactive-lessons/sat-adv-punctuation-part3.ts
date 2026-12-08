@@ -8,19 +8,16 @@ export const lessonData = {
 
 **Part 3 of 3 — Full Difficulty, Test Pace**
 
-Four questions at genuine 700-800 difficulty. Target **45-60 seconds each**.
+Four questions at full difficulty. Allow **45 to 60 seconds each**, and settle the structure before you think about meaning.
 
-Run the same three-step check every time:
-1. **Left of the blank** — complete clause, or fragment? (Ignore length; hunt for a subject-verb core.)
-2. **Right of the blank** — complete clause, list, or subjectless phrase?
-3. **Pairs** — did a comma, dash, or parenthesis open earlier that must be closed?
-
-Only after the structure is settled do you think about meaning (colon = specification, semicolon = related or contrasting clause). Start the clock.`
+1. **Left of the blank:** complete clause or not? Ignore length and find the subject and verb.
+2. **Right of the blank:** complete clause, noun phrase, list, or a verb with no subject?
+3. **Pairs:** scan both ways for a comma, dash or semicolon that the blank has to match.`
     },
     {
       id: 'punc-adv-p3-q1',
       type: 'quiz' as const,
-      question: `After months of dead ends, the genealogist finally identified the letter's author ______ ship's cook who had signed on under his brother's name.
+      question: `The genealogist needed three trips to the parish archive to learn who had written the unsigned letter ______ ship's cook who had enlisted under his brother's name.
 
 Which choice completes the text so that it conforms to the conventions of Standard English?`,
       options: [
@@ -30,7 +27,7 @@ Which choice completes the text so that it conforms to the conventions of Standa
         `. A`
       ],
       correctAnswer: 2,
-      explanation: `A complete clause precedes the blank and promises an identification; the noun phrase that follows delivers exactly that answer, which is the defining job of a colon. The semicolon and period both demand an independent clause on the right, but 'a ship's cook who had signed on...' has no main verb. The comma is the tempting near-miss, but the word before the blank is 'author' at the end of a clause announcing a reveal — the colon's emphatic specification is the standard construction, and this is the pattern the hard tier rewards.`
+      explanation: `A complete clause precedes the blank and leaves a question open (who wrote the letter), and the noun phrase that follows supplies the answer, which is the job of a colon. The semicolon and the period both need an independent clause on the right, but 'a ship's cook who had enlisted...' has no main verb. A comma would make the phrase rename the noun in front of it, turning the letter into a ship's cook.`
     },
     {
       id: 'punc-adv-p3-q2',
@@ -45,7 +42,7 @@ Which choice completes the text so that it conforms to the conventions of Standa
         `laboratory: it`
       ],
       correctAnswer: 1,
-      explanation: `Both sides of the blank are independent clauses, so the semicolon is the only offered mark that can join them. The postponed 'however' sits inside the second clause and has no joining power — that placement is the trap, since many students expect 'however' at a boundary. The comma creates a comma splice, and no punctuation fuses the clauses. The colon fails on meaning: the second clause contradicts the first rather than explaining or specifying it.`
+      explanation: `Both sides of the blank are independent clauses, so the semicolon is the only offered mark that can join them. The postponed 'however' sits inside the second clause and joins nothing, so the comma creates a splice and no punctuation fuses the clauses. The colon fails on meaning: the second clause contradicts the first instead of explaining it.`
     },
     {
       id: 'punc-adv-p3-q3',
@@ -54,28 +51,28 @@ Which choice completes the text so that it conforms to the conventions of Standa
 
 Which choice completes the text so that it conforms to the conventions of Standard English?`,
       options: [
-        `were: a`,
-        `were, a`,
-        `were -- a`,
-        `were a`
+        `lay: a`,
+        `lay, a`,
+        `lay -- a`,
+        `lay a`
       ],
       correctAnswer: 3,
-      explanation: `The sentence is inverted: 'were' is the verb and the two listed objects form its subject, so nothing may come between them. A colon or dash may introduce a list only after a complete clause, and 'Tucked into the ledger's final pages were' stops mid-predicate — it is not complete. The comma cuts the verb off from its own subject, the same violation in a different costume. Inversion is the hard tier's favorite way to hide a subject-verb bond.`
+      explanation: `The sentence is inverted: 'lay' is the verb and the two objects named after it form its subject, so nothing may come between them. A colon or a dash may introduce a list only after a complete clause, and 'Tucked into the ledger's final pages lay' stops in the middle of the thought. The comma cuts the verb off from its own subject.`
     },
     {
       id: 'punc-adv-p3-q4',
       type: 'quiz' as const,
-      question: `The three ingredients the recipe treats as non-negotiable ______ all appear in the earliest surviving version of the dish.
+      question: `The spices the recipe treats as essential ______ appear in the earliest surviving version of the dish.
 
 Which choice completes the text so that it conforms to the conventions of Standard English?`,
       options: [
-        ` -- saffron, preserved lemon, and smoked paprika --`,
-        `, saffron, preserved lemon, and smoked paprika,`,
-        `: saffron, preserved lemon, and smoked paprika,`,
-        ` (saffron, preserved lemon, and smoked paprika,`
+        ` -- saffron, sumac, and smoked paprika --`,
+        `, saffron, sumac, and smoked paprika,`,
+        `: saffron, sumac, and smoked paprika,`,
+        ` (saffron, sumac, and smoked paprika,`
       ],
       correctAnswer: 0,
-      explanation: `The supplement is a three-item list with its own internal commas, and the sentence resumes with 'all appear' — so the interruption must be both opened and closed, with marks the internal commas cannot swallow. Matched dashes do exactly that. Commas on both sides would merge with the list's commas, leaving the reader unable to tell where the subject resumes. The colon can open a specification but can never be closed by a comma, and the parenthesis version never closes at all.`
+      explanation: `The interruption is a three-item list with commas of its own, and the sentence resumes with 'appear,' so it must be opened and closed with marks the inner commas cannot be confused with. Matched dashes do that. Commas on both sides would merge with the list's commas, a colon cannot be closed by a comma, and the parenthesis is never closed.`
     }
   ]
 }

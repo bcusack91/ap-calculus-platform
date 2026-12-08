@@ -1,0 +1,72 @@
+[
+ {
+  "topicSlug": "sat-inferences",
+  "front": "What must be true of the right answer to an SAT inference question?",
+  "back": "It has to be true if the sentences in the text are true. It is the smallest step: it adds no new idea and usually just joins two facts the text gives."
+ },
+ {
+  "topicSlug": "sat-inferences",
+  "front": "What are the three steps of the inference method?",
+  "back": "Restate the evidence in your own words, in order. Predict: finish the thought yourself before you read the options. Reject every option that needs a fact the text does not supply."
+ },
+ {
+  "topicSlug": "sat-inferences",
+  "front": "An inference option gives a sensible reason for the result, but the text never states that reason. Keep or reject?",
+  "back": "Reject. It is true but unsupported: it needs an extra assumption. However sensible it sounds, an option is wrong if it needs something the text never said."
+ },
+ {
+  "topicSlug": "sat-inferences",
+  "front": "The text says 'many', 'some', 'may' or 'tends to'. Which option words are then too strong?",
+  "back": "'All', 'every', 'none', 'always', 'never' and 'proves'. An inference can be only as strong as its evidence, so check each option's strongest word against the text."
+ },
+ {
+  "topicSlug": "sat-inferences",
+  "front": "'What does the text most strongly suggest about X?' How do you use the words after 'about'?",
+  "back": "They tell you which facts to restate: the ones about X. The method is otherwise the same as for a blank: restate, predict, reject. An option that is true of a different person or thing in the text is wrong."
+ },
+ {
+  "topicSlug": "sat-inferences",
+  "front": "A study tested only one group (for example, adults aged 65 to 80). What can it not show?",
+  "back": "Whether the result holds for other groups. It also does not show that the result fails for them: no one else was tested. The right option says 'does not show', never 'proves it does not work'."
+ },
+ {
+  "topicSlug": "sat-inferences",
+  "front": "Two things differ between the groups in a study (a new coach and a new stadium). What follows about the cause?",
+  "back": "Either one could be the cause, so the result cannot be credited to one of them alone. But a second possible cause does not cancel the first: 'has no effect' is too strong."
+ },
+ {
+  "topicSlug": "sat-inferences",
+  "front": "The sentence with the blank says a researcher 'cautions', 'warns' or 'objects'. What kind of answer should you expect?",
+  "back": "A limit on what the result shows, not a bold new claim. Look just before the blank for 'however', 'but' or 'only': that fact is the limit the answer must state."
+ },
+ {
+  "topicSlug": "sat-inferences",
+  "front": "A text gives a hypothesis, then 'If so, we should see Y', then a result. How do you decide what the result suggests?",
+  "back": "Compare the result with the expectation before you read the options. If they match, the hypothesis is supported. If they do not match, it is weakened."
+ },
+ {
+  "topicSlug": "sat-inferences",
+  "front": "A result weakens a hypothesis. Which wrong option should you expect to see?",
+  "back": "One that restates the weakened hypothesis as the conclusion. It is reversed: it says the opposite of what the result shows, in words that sound familiar from the text."
+ },
+ {
+  "topicSlug": "sat-inferences",
+  "front": "What are the four wrong-answer families on inference questions?",
+  "back": "Too strong (turns 'some' or 'may' into 'all' or 'proves'). Reversed (the opposite of the text, or the view it rejects). True but unsupported (a sensible fact the text never gives). Outside the text (a subject the text does not discuss)."
+ },
+ {
+  "topicSlug": "sat-inferences",
+  "front": "The sentence with the blank contains 'while not invented', 'though exaggerated' or 'for now'. What does the phrase tell you?",
+  "back": "The answer must keep that limit. 'While not invented' means the claim is partly accepted, so the answer only corrects it. 'For now' means the question is still open, so the answer cannot say 'proves'."
+ },
+ {
+  "topicSlug": "sat-inferences",
+  "front": "In a story excerpt, what is the evidence for an inference?",
+  "back": "What the character does and leaves unsaid. Restate the actions in order, look for a change, and name the plainest feeling or situation they point to, and nothing more."
+ },
+ {
+  "topicSlug": "sat-inferences",
+  "front": "Which three kinds of additions make a story-inference option wrong?",
+  "back": "A motive, a past event, or a future plan that the text never shows. If no line shows the reason, the quarrel or the decision, the option is not supported."
+ }
+]

@@ -12,6 +12,7 @@
  */
 import { describe, it, expect } from 'vitest'
 import { SAT_MATH_TOPIC_SLUGS, isSatMathTopic, isSatMathDomain } from '@/lib/sat-math-topics'
+import { SAT_MATH_SPLIT_TOPIC_LIST, SAT_RW_SPLIT_TOPIC_LIST } from '@/lib/sat-topic-split'
 import fs from 'fs'
 
 describe('SAT math topic list', () => {
@@ -49,6 +50,19 @@ describe('SAT math topic list', () => {
     ]) {
       expect(isSatMathTopic(slug), slug).toBe(false)
     }
+  })
+
+  it('offers it on the one-hour math topics and on none of the one-hour Reading & Writing topics', () => {
+    // Both kinds are "split" topics (src/lib/sat-topic-split.ts); only the math ones are math.
+    expect(SAT_MATH_SPLIT_TOPIC_LIST.length).toBe(28)
+    for (const t of SAT_MATH_SPLIT_TOPIC_LIST) expect(isSatMathTopic(t.slug), t.slug).toBe(true)
+    expect(SAT_RW_SPLIT_TOPIC_LIST.length).toBe(16)
+    for (const t of SAT_RW_SPLIT_TOPIC_LIST) expect(isSatMathTopic(t.slug), t.slug).toBe(false)
+    for (const slug of ['sat-evidence-quantitative', 'sat-words-in-context-blanks', 'sat-boundaries-clauses', 'sat-agreement']) {
+      expect(isSatMathTopic(slug), slug).toBe(false)
+    }
+    expect(isSatMathTopic('sat-quadratics-solving')).toBe(true)
+    expect(isSatMathTopic('sat-tables-probability')).toBe(true)
   })
 
   it('ignores other courses and junk input', () => {

@@ -8,38 +8,40 @@ export const satCrossTextConnectionsPart5Data = {
 
 **Part 5 of 7 — Pinning Down Where the Authors Part Ways**
 
-Two stems ask you to locate disagreement precisely:
-
-- "Which choice best describes a **difference** in how the authors of Text 1 and Text 2 view [X]?"
-- "Based on the texts, [the author of Text 2] would most likely **challenge** which aspect of [the argument in Text 1]?"
+"Which choice best describes a difference in how the authors of Text 1 and Text 2 view [X]?"
 
 ### The Two-Column Method
 
-Before reading the choices, fill in two columns **on the same issue** (the X in the stem):
-
-| Issue: X | Text 1's view | Text 2's view |
-|---|---|---|
-| (from the stem) | one phrase | one phrase |
-
-Difference answers are built as two halves: *"Text 1 [view], while Text 2 [view]."* **Each half must match its own author.**
+Write one phrase for each author **on the issue the stem names**. Choices come in two halves: *"Text 1 [view], while Text 2 [view]."* Each half must match its own author, and both must be about the same issue. A difference need not be a flat contradiction: the authors may stress different things, or read the same evidence in two ways.
 
 ### How Difference Choices Go Wrong
 
-| Trap | Example |
+- **Swapped halves:** each author gets the other's view.
+- **One bad half:** one half is accurate; the other is invented.
+- **Different issues:** both halves are true, but they are not views of one thing.
+- **Exaggerated:** "doubts" becomes "denies"; "some" becomes "all."
+
+### Worked Example
+
+> **Text 1:** Many linguists predict that English, as the dominant language of business and the internet, will gradually crowd out smaller languages, as younger speakers switch to the language that offers the most opportunity.
+>
+> **Text 2:** Linguist Sara Haddad notes that the internet has also given speakers of small languages new ways to connect: online dictionaries, video channels, and messaging groups now help scattered communities keep their languages in daily use.
+
+**Question:** Which choice best describes a difference in how the authors of Text 1 and Text 2 view the internet's effect on smaller languages?
+
+**Two columns:** Text 1, it helps English crowd them out. Text 2, it helps communities keep them in use.
+
+| Choice | Verdict |
 |---|---|
-| **Swapped halves** | Gives Text 1's view to Text 2 and vice versa |
-| **One bad half** | Text 1's half is right; Text 2's half is invented |
-| **Different issues** | The halves describe views on two different things, so they aren't a real "difference" |
-| **Exaggerated** | Turns "doubts" into "denies," or "some" into "all" |
-
-### "Which Aspect Would Text 2 Challenge?"
-
-Text 1's argument usually has several parts (claims, reasons, evidence). Text 2 typically accepts some and disputes one. List Text 1's parts, then ask which one Text 2's point actually hits. The wrong choices name parts of Text 1 that Text 2 leaves alone or even shares.`,
+| Text 1 links the internet to the spread of a dominant language, while Text 2 notes ways it helps preserve smaller ones. | **Correct** |
+| Text 1 sees the internet as a way to preserve small languages, while Text 2 sees it as a threat to their survival. | Swapped halves |
+| Text 1 says English is the main language of business, while Text 2 says online dictionaries are widely used. | Different issues |
+| Text 1 claims all small languages will vanish within a decade, while Text 2 claims that none of them will. | Exaggerated |`,
     },
     {
       id: 'ctc5-quiz',
       type: 'multiple-choice' as const,
-      content: '**Practice: Two Columns** 🎯',
+      content: '**Practice: Two Columns**',
       exercise: {
         questions: [
           {
@@ -49,7 +51,7 @@ Text 2: Scholar Peter Hale argues that reading Shakespeare's plays offers someth
 
 Which choice best describes a difference in how Lucero and Hale view Shakespeare's plays?`,
             options: [
-              `Lucero values them most in performance, while Hale sees special value in reading them closely.`,
+              `Lucero values them most in performance, while Hale sees special value in reading them.`,
               `Lucero prefers reading the plays, while Hale prefers watching them performed on a stage.`,
               `Lucero thinks the plays' verse is hard to follow, while Hale thinks it is easy to follow.`,
               `Lucero believes the plays were never meant to be staged, while Hale believes they were.`,
@@ -72,133 +74,75 @@ Which choice best describes a difference in how the ecologists in Text 1 and Tex
             correctAnswer: 2,
             explanation: `Ripple's group credits the wolves with letting trees recover, while Text 2 says recovery is patchy and elk declined for several reasons, making the wolves' role hard to isolate. Text 1 says the trees recovered, and Text 2 calls the recovery slow. The drought-versus-wolves choice swaps the texts and misdescribes both, and neither text says elk numbers rose or held steady.`,
           },
-          {
-            question: `Text 1: Many companies now use personality tests in hiring, and consultant Rachel Moss defends the practice. The tests, she argues, are cheap, quick, and objective, since every applicant answers the same questions.
-
-Text 2: Psychologist Ian Ford points out that applicants can easily guess which answers employers want and adjust their responses. A test that every applicant takes in the same form, he notes, is not objective if applicants can shape the results.
-
-Based on the texts, Ford would most likely challenge which aspect of Moss's defense in Text 1?`,
-            options: [
-              `Her claim that the tests are objective because the questions are the same`,
-              `Her claim that the tests are cheap for the companies that use them in hiring`,
-              `Her claim that the tests are quick for applicants to finish and for companies to score`,
-              `Her observation that many companies now use personality tests when they hire`,
-            ],
-            correctAnswer: 0,
-            explanation: `Ford's point targets objectivity: identical questions don't make a test objective if applicants can steer their answers. He says nothing about speed or cost, and he does not dispute that many companies use the tests.`,
-          },
         ],
       },
     },
     {
       id: 'ctc5-text2',
       type: 'text' as const,
-      content: `## Worked Example: Same Issue, Two Views
+      content: `## Which Part Would Text 2 Challenge?
 
-> **Text 1:** Many linguists predict that English, as the dominant language of business and the internet, will gradually crowd out smaller languages, as younger speakers switch to the language that offers the most opportunity.
+A second stem locates the disagreement inside Text 1: "Based on the texts, which part of [Text 1's] argument would [the author of Text 2] most likely challenge?"
+
+An argument is a chain: **observation** (what was seen), then **inference** (what it is taken to mean), then **prediction or recommendation** (what should follow). Text 2 usually accepts the early links and breaks a later one. List Text 1's links and ask which one Text 2's evidence hits.
+
+### Worked Example
+
+> **Text 1:** After Dunmore lowered the speed limit on its residential streets, crashes there fell by a quarter. Council member Colm Farrow credits the new limit and argues that it should be extended to main roads, where, he says, it would cut crashes by a similar share.
 >
-> **Text 2:** Linguist Sara Haddad notes that the internet has also given speakers of small languages new ways to connect: online dictionaries, video channels, and messaging groups now help scattered communities keep their languages in daily use.
+> **Text 2:** Traffic engineer Anya Solberg agrees that slower driving has made those streets safer. But most crashes on the main roads, she notes, happen at intersections, where drivers are turning or stopping and already moving slowly. A lower limit would do little there.
 
-**Question:** Which choice best describes a difference in how the authors view the internet's effect on smaller languages?
+**Question:** Based on the texts, which part of Farrow's argument would Solberg most likely challenge?
 
-| Issue: internet's effect on small languages | Text 1 | Text 2 |
-|---|---|---|
-| | A force that helps English crowd them out | A tool that helps communities keep them alive |
+- **Observation:** residential crashes fell by a quarter. She accepts it.
+- **Inference:** the lower limit made those streets safer. She "agrees."
+- **Prediction:** the limit would cut main-road crashes by a similar share. **She challenges this.**
 
 | Choice | Verdict |
 |---|---|
-| Text 1 links the internet to the spread of a dominant language, while Text 2 notes ways it helps preserve smaller ones. | ✅ Each half matches its author |
-| Text 1 sees the internet as a way to preserve small languages, while Text 2 sees it as a threat. | ❌ Swapped |
-| Text 1 says English is the language of business, while Text 2 says online dictionaries are popular. | ❌ Different issues; not a disagreement |
-| Text 1 claims all small languages will vanish within a decade, while Text 2 says none will. | ❌ Exaggerated: neither text says "all," "none," or "within a decade" |
-
-**Tip:** Read each half of a difference choice separately and check it against its own text. Then ask whether the two halves are about the same issue.`,
+| His prediction that a lower limit would cut crashes on main roads by a similar share | **Correct** |
+| His report that crashes on the city's residential streets fell by about a quarter | She never questions it |
+| His view that the lower speed limit has made the city's residential streets safer | She says she agrees |
+| His claim that most main-road crashes involve drivers who are turning or stopping | Swapped: that point is hers |`,
     },
     {
       id: 'ctc5-quiz2',
       type: 'multiple-choice' as const,
-      content: '**Advanced Practice: Precise Disagreements** 🎯',
+      content: '**Practice: Which Part Is Challenged?**',
       exercise: {
         questions: [
           {
-            question: `Text 1: The novelist's first book was rejected by eleven publishers, a fact that critic Laura Chen cites as proof that the publishing industry routinely fails to recognize original work.
+            question: `Text 1: Many companies now use personality tests in hiring, and consultant Rachel Dunn defends the practice. The tests, she argues, are cheap, quick, and objective, since every applicant answers the same questions.
 
-Text 2: Critic Martin Sauer points out that the version eventually published differed sharply from the one first submitted: the novelist cut a third of the pages and rewrote the ending after reading the rejection letters. The rejections, Sauer suggests, may have improved the book.
+Text 2: Psychologist Ian Ford points out that applicants can easily guess which answers employers want and adjust their responses. A test that every applicant takes in the same form, he notes, is not objective if applicants can shape the results.
 
-Which choice best describes a difference in how Chen and Sauer view the rejections of the novelist's first book?`,
+Based on the texts, Ford would most likely challenge which aspect of Dunn's defense in Text 1?`,
             options: [
-              `Chen thinks the rejections were deserved, while Sauer thinks the publishers made a mistake.`,
-              `Chen sees them as publishers' failure, while Sauer suggests they may have helped the book.`,
-              `Chen says the book was rejected eleven times, while Sauer says it was rejected only once.`,
-              `Chen blames the novelist for the rejections, while Sauer blames the publishing industry.`,
+              `Her claim that the tests are cheap for the companies that use them in hiring`,
+              `Her claim that the tests are quick for applicants to finish and for companies to score`,
+              `Her observation that many companies now use personality tests when they hire`,
+              `Her claim that the tests are objective because the questions are the same`,
             ],
-            correctAnswer: 1,
-            explanation: `Chen treats the rejections as evidence that publishers fail to recognize original work, while Sauer suggests the rejections pushed the novelist to improve the book. The "deserved" and "blames the novelist" choices give Chen a view she never takes, and Sauer does not dispute the number of rejections.`,
+            correctAnswer: 3,
+            explanation: `Ford's point targets objectivity: identical questions don't make a test objective if applicants can steer their answers. He says nothing about speed or cost, and he does not dispute that many companies use the tests.`,
           },
           {
-            question: `Text 1: Daylight saving time was adopted partly to save energy, on the theory that later sunsets would reduce the need for electric lighting in the evening.
+            question: `Text 1: Museum director Elise Marchand reports that after her museum dropped its admission fee, attendance doubled. She concludes that the fee had been keeping lower-income residents away, and she urges other museums to drop their fees so that their visitors will better reflect their cities.
 
-Text 2: When Indiana adopted daylight saving time statewide in 2006, economists Matthew Kotchen and Laura Grant found that household electricity use rose slightly. Savings on lighting, they concluded, were outweighed by greater use of air conditioning on warm evenings and heating on cool mornings.
+Text 2: Sociologist Dev Rao surveyed visitors at several museums before and after they stopped charging admission. Attendance rose sharply at each one, but the income and education of the average visitor barely changed. Most of the added visits, Rao found, came from people who already attended and now came more often.
 
-Based on the texts, how would Kotchen and Grant (Text 2) most likely respond to the theory described in Text 1?`,
+Based on the texts, which part of Marchand's argument would Rao most likely challenge?`,
             options: [
-              `By agreeing that daylight saving time lowered the total electricity that households used`,
-              `By arguing that any lighting savings can be offset by increases in other energy uses`,
-              `By claiming that daylight saving time was never intended to save energy in any way`,
-              `By suggesting that Indiana households used less air conditioning after the change`,
+              `Her report that attendance at her museum doubled once the admission fee was dropped`,
+              `Her inference that the fee had mainly been keeping lower-income residents away`,
+              `Her assumption that museums can afford to operate without income from admissions`,
+              `Her belief that a museum's visitors ought to reflect the city that surrounds it`,
             ],
             correctAnswer: 1,
-            explanation: `Kotchen and Grant accept that lighting use fell but found that heating and cooling rose by more, so total use went up. Their finding contradicts the claim that total use fell. Text 1 says the time change was adopted partly to save energy, and Text 2 reports more air conditioning, not less.`,
-          },
-          {
-            question: `Text 1: Historian Grace Liu argues that the 1918 flu pandemic was deadliest in American cities that delayed closing schools and theaters. Cities such as St. Louis, which banned public gatherings quickly, recorded far lower peak death rates than cities such as Philadelphia, which waited.
-
-Text 2: Epidemiologist Ahmed Karim agrees that early closures lowered peak death rates. But he notes that several cities that closed early and then reopened soon after saw a second wave that pushed their total deaths close to those of slower cities. Timing mattered, he argues, but so did how long the measures lasted.
-
-Based on the texts, how would Karim (Text 2) most likely respond to Liu's argument in Text 1?`,
-            options: [
-              `By rejecting the claim that St. Louis recorded lower peak death rates than Philadelphia did`,
-              `By arguing that closing schools and theaters had no effect on death rates in any city`,
-              `By accepting that early action helped but adding that the duration of closures mattered as well`,
-              `By claiming that the cities that waited to close public gatherings suffered no second wave`,
-            ],
-            correctAnswer: 2,
-            explanation: `Karim "agrees that early closures lowered peak death rates" but adds that cities reopening too soon lost much of that benefit, so how long closures lasted also mattered. He accepts the St. Louis comparison, he credits closures with lowering peaks, and nothing in Text 2 says the slower cities avoided a second wave.`,
+            explanation: `Rao found that attendance rose but the income of the average visitor barely changed, because the added visits came mostly from people who already attended. That breaks Marchand's inference about who the fee had kept out. Rao's own survey shows attendance rising sharply, so he accepts her report, and he says nothing against the goal of visitors who reflect their cities. Neither text discusses whether museums can afford to drop fees.`,
           },
         ],
       },
-    },
-    {
-      id: 'ctc5-dropdown',
-      type: 'dropdown-select' as const,
-      content: '**Difference Check** — Select the correct answer.',
-      exercise: {
-        dropdowns: [
-          'In a difference answer, each half must match [its own author|either author|neither author|the question writer]',
-          'A choice that gives Text 1\'s view to Text 2 has [swapped the authors|the right relationship|too narrow a scope|the best answer]',
-          'Both halves of a difference answer should describe views on [the same issue|two unrelated issues|the authors\' careers|the titles]',
-          'If Text 2 accepts part of Text 1 and disputes the rest, Text 2 would challenge [only the part it disputes|all of Text 1|nothing in Text 1|its own claim]',
-        ],
-        correctAnswers: ['its own author', 'swapped the authors', 'the same issue', 'only the part it disputes'],
-        hint1: 'Check each half against its own text.',
-        hint2: 'Swapped halves are the most common trap.',
-        hint3: 'A real difference is two views of one issue.',
-        explanation: 'Each half of a difference answer must match its own author, a swapped choice is wrong, both halves must concern the same issue, and Text 2 challenges only the part of Text 1 it disputes.',
-      },
-    },
-    {
-      id: 'ctc5-summary',
-      type: 'text' as const,
-      content: `## Part 5 Summary
-
-| Rule | Detail |
-|---|---|
-| Two columns | Text 1's view and Text 2's view of the SAME issue |
-| Check each half | Against its own text |
-| Traps | Swapped halves, one bad half, different issues, exaggeration |
-| "Which aspect" stems | List Text 1's parts; pick the one Text 2's point hits |
-
-*Next: Cross-Text Traps →*`,
     },
   ],
 }

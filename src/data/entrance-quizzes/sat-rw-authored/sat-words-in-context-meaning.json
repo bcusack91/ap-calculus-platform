@@ -1,0 +1,74 @@
+[
+  {
+    "part": 1,
+    "question": "The engineer's report was brief, but its tone was grave: unless the dam's spillway was widened before the spring melt, she wrote, the towns downstream could not be considered safe.\n\nAs used in the text, what does the word \"grave\" most nearly mean?",
+    "options": [
+      "burial",
+      "quiet",
+      "serious",
+      "carved"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The report warns that towns will not be safe, so its tone is \"serious\". \"Burial\" comes from the everyday noun meaning of \"grave\", which cannot describe a tone. \"Quiet\" and \"carved\" are words tied to graves and engraving, not meanings the sentence can use."
+  },
+  {
+    "part": 1,
+    "question": "Tomas grew four varieties of wheat on the same plot. The oldest variety resisted disease best, but its yield was poor: each row gave barely half as much grain as a row of any of the others.\n\nAs used in the text, what does the word \"yield\" most nearly mean?",
+    "options": [
+      "output",
+      "surrender",
+      "delay",
+      "profit"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The text explains the poor yield by the amount of grain each row gave, so \"yield\" means \"output\". \"Surrender\" and \"delay\" come from the verb meaning, to give way, which has nothing to do with a crop. \"Profit\" is about money, and the text measures grain, not earnings."
+  },
+  {
+    "part": 2,
+    "question": "My uncle was in no humour for visitors that morning. He had slept badly, the post had brought two bills, and he answered the door with a face that sent the curate straight back down the path.\n\nAs used in the text, what does the word \"humour\" most nearly mean?",
+    "options": [
+      "comedy",
+      "mood",
+      "hurry",
+      "wit"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Bad sleep and two bills have left the uncle unwilling to see anyone, so he is in no \"mood\" for visitors. \"Comedy\" and \"wit\" come from the modern meaning of the word, but the sentence is about his temper, not about jokes. \"Hurry\" is not a meaning of the word and nothing in the text concerns speed."
+  },
+  {
+    "part": 2,
+    "question": "The two towns had traded with each other for years, but it was the shared work of rebuilding the bridge after the flood that cemented their friendship. After that summer, neither town held a fair without inviting the other.\n\nAs used in the text, what does the word \"cemented\" most nearly mean?",
+    "options": [
+      "paved",
+      "covered",
+      "tested",
+      "strengthened"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The word is attached to \"friendship\", an idea, so it is figurative: working together made the friendship firm, or \"strengthened\" it. \"Paved\" and \"covered\" are literal uses of cement that suit a road, not a friendship. \"Tested\" suggests the friendship was put at risk, but the text shows it only growing closer."
+  },
+  {
+    "part": 3,
+    "question": "The reviewer clearly disliked the film's ending, calling it ______: in her view, the last scene instructs the audience to cry without having given them any reason to care about the characters.\n\nWhich choice completes the text with the most logical and precise word or phrase?",
+    "options": [
+      "manipulative",
+      "moving",
+      "subtle",
+      "surprising"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The reviewer \"disliked\" an ending that pushes the audience to cry without earning it, so the word must be critical: \"manipulative\". \"Moving\" and \"subtle\" are praise, which does not match her stance. \"Surprising\" is neutral and says nothing about the forced emotion she objects to."
+  },
+  {
+    "part": 3,
+    "question": "The fossil does not settle the debate over when the species reached the island, but it is not useless either. Because its age can be fixed only to within ten thousand years, the find ______ the range of possible dates without picking out any one of them.\n\nWhich choice completes the text with the most logical and precise word or phrase?",
+    "options": [
+      "determines",
+      "widens",
+      "narrows",
+      "ignores"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The fossil helps without settling the debate, so it \"narrows\" the range of dates. \"Determines\" is too strong, because the text says the find does not pick out one date. \"Widens\" is reversed, and \"ignores\" does not fit a find that is \"not useless\"."
+  }
+]

@@ -8,67 +8,41 @@ export const lessonData = {
 
 **Part 3 of 3 — Four Questions at Full Difficulty**
 
-Pace yourself at about **90 seconds per question**. Hard ratio and percent items are rarely hard *arithmetic*; they are long chains where the finish line is one link past where the work feels done.
+Allow about **90 seconds per question**. For each one: spend the first $15$ seconds writing the chain (the multipliers, or the conversions with units), enter it as one calculator expression, and use the last $20$ seconds on the ask. Is it a cost or a quantity, a percent or a dollar amount, a total or a difference, hours or minutes?
 
-Run the same routine on each:
-
-1. **Fifteen seconds — build the chain.** Write the sequence of conversions with units attached, or the multiplier product ($\\times\\, 1.60$, then $\\times\\, 0.70$), before computing anything.
-2. **Fifty seconds — execute in one calculator expression** rather than in separate steps, so no intermediate ever gets mistaken for the answer.
-3. **Twenty-five seconds — audit the ask.** Does the stem want a cost or a quantity? A percent or a dollar amount? A total or a difference? A per-day figure or a per-month one?
-
-One extra guard, specific to this topic: **squared scale factors.** Whenever a drawing, map, or model is scaled by a linear factor $k$, its **areas** scale by $k^{2}$. That single fact decides one of the four questions below.`
+If a number in the stem is not needed, leave it out. Hard items sometimes include one.`
     },
     {
-      id: 'advrpp3-q1',
+      id: 'advrpp3-q5',
       type: 'quiz' as const,
-      question: 'A freight service charges $1.15$ euros per kilogram. A customer is shipping a pallet that weighs $550$ pounds and will pay in dollars at an exchange rate of $1$ euro $= 1.08$ dollars. Given that $1$ kilogram $= 2.2$ pounds, what is the cost of the shipment, in dollars?',
-      options: [
-        '$\\$266.20$',
-        '$\\$287.50$',
-        '$\\$310.50$',
-        '$\\$632.50$'
-      ],
+      question: `After a $25$ percent markdown, a coat is priced at $\\$240$. A loyalty card takes an additional $5$ percent off that marked-down price, and an $8$ percent sales tax is then applied to the cardholder's price. What does the cardholder pay?`,
+      options: ['$\\$181.44$', '$\\$228.00$', '$\\$246.24$', '$\\$320.00$'],
       correctAnswer: 2,
-      explanation: 'Convert mass first: $550 \\div 2.2 = 250$ kilograms. Charge: $250 \\times 1.15 = 287.50$ euros. Convert currency: $287.50 \\times 1.08 = \\$310.50$. The traps: $\\$287.50$ is the charge in EUROS, the intermediate value left in the wrong currency. $\\$632.50$ applies the per-kilogram rate directly to the weight in pounds, $550 \\times 1.15$, skipping the mass conversion. $\\$266.20$ divides by the exchange rate instead of multiplying; since a euro is worth more than a dollar, the dollar figure must be larger than the euro figure, so this option can be eliminated on size alone.'
+      explanation: `The $\\$240$ price already includes the markdown, so work forward from it: $240 \\times 0.95 = 228$, and $228 \\times 1.08 = 246.24$ dollars. $\\$228.00$ is the cardholder's price before tax. $\\$320.00$ is the coat's original price, $240 \\div 0.75$, which the question does not ask for. $\\$181.44$ takes $30$ percent off the $\\$240$, applying the markdown a second time.`
     },
     {
-      id: 'advrpp3-q2',
+      id: 'advrpp3-q6',
       type: 'quiz' as const,
-      question: 'A retailer sets an item\'s list price by marking up its cost by $60$ percent, then sells the item at $30$ percent off the list price. If the retailer\'s cost for the item is $\\$150$, the retailer\'s profit is what percent of its cost?',
-      options: [
-        '$18$',
-        '$30$',
-        '$112$',
-        '$12$'
-      ],
-      correctAnswer: 3,
-      explanation: 'List price: $150 \\times 1.60 = \\$240$. Selling price: $240 \\times 0.70 = \\$168$. Profit: $168 - 150 = \\$18$, which as a percent of cost is $\\frac{18}{150} = 0.12$, or $12$ percent. The traps: $18$ is the profit in DOLLARS, the intermediate value wearing a percent sign. $30$ subtracts the two percents, $60 - 30$, which ignores that the discount is taken on the larger list price rather than on the cost. $112$ is the selling price as a percent of cost ($168$ is $112$ percent of $150$) — the whole, not the profit.'
-    },
-    {
-      id: 'advrpp3-q3',
-      type: 'quiz' as const,
-      question: 'On a floor plan drawn to a scale of $1$ inch $= 5$ feet, a rectangular hall measures $4.5$ inches by $8$ inches. A sealant for the floor costs $\\$2.75$ per square foot. What is the cost of sealing the hall\'s floor?',
-      options: [
-        '$\\$99$',
-        '$\\$495$',
-        '$\\$900$',
-        '$\\$2{,}475$'
-      ],
-      correctAnswer: 3,
-      explanation: 'Convert each dimension: $4.5 \\times 5 = 22.5$ feet and $8 \\times 5 = 40$ feet. Area: $22.5 \\times 40 = 900$ square feet. Cost: $900 \\times 2.75 = \\$2{,}475$. The traps: $\\$900$ is the AREA in square feet, the intermediate value, not a cost. $\\$495$ scales the drawing\'s area of $36$ square inches by the linear factor $5$ instead of by $5^{2} = 25$, giving $180$ square feet — the squared-scale-factor error this item exists to catch. $\\$99$ prices the drawing\'s area directly, $36 \\times 2.75$, with no scaling at all.'
-    },
-    {
-      id: 'advrpp3-q4',
-      type: 'quiz' as const,
-      question: 'A bottling line fills $3{,}150$ bottles during a $7$-hour shift. After the line is retooled, its hourly output rate increases by $24$ percent. How many bottles will the retooled line fill during a $10$-hour shift?',
-      options: [
-        '$3{,}906$',
-        '$4{,}500$',
-        '$5{,}580$',
-        '$4{,}740$'
-      ],
+      question: `At a college, $30$ percent of the students live on campus. Of the students who live on campus, $40$ percent have a meal plan, and of the students who live off campus, $10$ percent have a meal plan. If $475$ students have a meal plan, how many students attend the college?`,
+      options: ['$950$', '$1{,}900$', '$2{,}500$', '$11{,}875$'],
       correctAnswer: 2,
-      explanation: 'Original rate: $3150 \\div 7 = 450$ bottles per hour. Retooled rate: $450 \\times 1.24 = 558$ bottles per hour. Over $10$ hours: $558 \\times 10 = 5{,}580$ bottles. The traps: $4{,}500$ is the output of a $10$-hour shift at the OLD rate, with the retooling ignored. $3{,}906$ is $3150 \\times 1.24$, which applies the increase but keeps the $7$-hour shift length — the two shift lengths must be reconciled through the hourly rate, not carried over. $4{,}740$ adds $24$ bottles per hour instead of increasing by $24$ percent, computing $(450 + 24) \\times 10$.'
+      explanation: `Meal-plan students are $0.30 \\times 0.40 + 0.70 \\times 0.10 = 0.12 + 0.07 = 0.19$ of the college, so there are $475 \\div 0.19 = 2{,}500$ students. (Check: $750$ on campus give $300$, and $1{,}750$ off campus give $175$.) $950$ adds the two percents to $50$ percent, and $1{,}900$ averages them to $25$ percent; neither weights the percents by group size. $11{,}875$ multiplies them to $4$ percent.`
+    },
+    {
+      id: 'advrpp3-q7',
+      type: 'quiz' as const,
+      question: `On a map, $5$ centimeters represents $12$ kilometers, and a ferry route is $8$ centimeters long on the map. The ferry usually averages $16$ kilometers per hour, but in fog its average speed is reduced by $25$ percent. In fog, how long is the crossing, in minutes?`,
+      options: ['$1.6$', '$57.6$', '$72$', '$96$'],
+      correctAnswer: 3,
+      explanation: `Route: $\\frac{8}{5} \\times 12 = 19.2$ kilometers. Speed in fog: $16 \\times 0.75 = 12$ kilometers per hour. Time: $19.2 \\div 12 = 1.6$ hours $= 96$ minutes. $1.6$ is the time in hours, not minutes. $72$ is the time at the usual speed, and $57.6$ increases the speed by $25$ percent instead of reducing it.`
+    },
+    {
+      id: 'advrpp3-q8',
+      type: 'quiz' as const,
+      question: `A cleaning crew mixes concentrate and water in the ratio $2 : 13$ by volume. The crew mixes $45$ liters of the solution each day for $20$ days. The concentrate costs $\\$8.50$ per liter. What is the total cost of the concentrate?`,
+      options: ['$\\$1{,}020.00$', '$\\$1{,}176.92$', '$\\$6{,}630.00$', '$\\$7{,}650.00$'],
+      correctAnswer: 0,
+      explanation: `The ratio has $15$ parts, so each day uses $\\frac{2}{15} \\times 45 = 6$ liters of concentrate, and $20$ days use $120$ liters. Cost: $120 \\times 8.50 = 1{,}020$ dollars. $\\$1{,}176.92$ takes $\\frac{2}{13}$ of the solution, treating a part-to-part ratio as a share of the total. $\\$7{,}650.00$ prices all $900$ liters, and $\\$6{,}630.00$ prices the water's share.`
     }
   ]
 };

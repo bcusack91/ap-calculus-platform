@@ -6,65 +6,137 @@ export const lessonData = {
       type: 'text' as const,
       content: `# Central Ideas & Details: Traps & Speed
 
-**Part 2 of 3 — The Distractor Taxonomy**
+**Part 2 of 3 — Inference Items and the Wrong Answers They Plant**
 
-Hard main-idea items reuse the same five wrong-answer species. Learn to name them and elimination becomes mechanical.
+"Which choice does the text most strongly suggest?" is not an invitation to speculate. The answer is the smallest statement that must hold if every sentence of the text is true. It is usually modest, and it often joins two details the text leaves side by side.
 
-### The five distractor species
-1. **The Half-Keeper** — states the concession or the limit, never both. Often quotes the passage's own first sentence back at you. It's the appearance the passage exists to complicate.
-2. **The Hedge-Inflator** — turns "may," "suggests," or "in most cases" into "proves," "never," "no effect." Also inflates in reverse: a passage that *questions* a claim gets an answer that *denies* it.
-3. **The Prescriber** — converts description into advice: "should stop funding," "should be adopted everywhere." Hard passages diagnose; they almost never prescribe. If the passage contains no "should," the answer can't either.
-4. **The True-But-Not-It** — a statement the passage genuinely supports, drawn from a supporting detail, background fact, or mechanism. Truth is not the test; *aboutness* is. Ask: "is this what the passage was built to establish, or something it used along the way?"
-5. **The Motive-Inventor** (literary and historical passages) — assigns intent, blame, or emotion the text never states: evasion, resentment, fraud, deliberate avoidance. The passage always plants one explicit phrase that kills it.
+**Archetype 5: inference from evidence.** The text lays out facts and leaves the conclusion to you. List what is established, then take one step.
 
-### Speed protocol (target: 75 seconds)
-- Read the **last sentence first** when the question is "main idea" — hard passages almost always land the thesis there, hedges intact.
-- Then read the whole passage to verify, watching for the pivot word (but, however, yet, though).
-- Eliminate by species, not by re-reading: label each choice Half-Keeper / Inflator / Prescriber / True-But-Not-It / Motive-Inventor. Any label you can attach is a kill.
-- The surviving choice usually sounds *less* impressive than the distractors — correct answers at this level are precise, hedged, and a little boring.`
+### Worked example
+
+> A sixteenth-century map of the Varn estuary bears corrections in a second, darker ink: three sandbars are redrawn and several depths are altered. Because the map later hung in a merchant's house, the corrections have usually been put down to an owner amusing himself. But the darker ink also appears in the compass rose and the scale bar, which were drawn before the coastline was added, and the paper shows no sign of having been remounted.
+
+**Which choice does the text most strongly suggest about the corrections?**
+
+- They make the map more accurate than any other chart of the estuary from the period.
+- They show that the merchant who owned the map never used it to plan voyages.
+- They were added after the map was remounted for display in the merchant's house.
+- They were made by someone who took part in drawing the map, not by a later owner.
+
+### Reasoning
+
+1. **Established**: the same ink is in the compass rose and the scale bar; those were drawn first; nothing was remounted.
+2. **One step**: whoever used the dark ink was present when the map was made. The corrections come from a maker: the last option.
+
+The evidence is about **who** made the corrections. An option about anything else (how good the map is, how it was used) has changed the subject.
+
+### The trap
+
+- "More accurate than any other chart" is the attractive one: corrections sound like improvements. But the text compares no charts.
+- "Never used it" hangs an absolute on nothing.
+- "After the map was remounted" contradicts a stated detail. Hard items often include an option that a careless reading of a "no" sentence produces.
+
+### When the evidence runs out
+
+Some texts list evidence for a thing (letters describing a symphony, two announced premieres) and then its absence (no score, copyists who recall other work).
+
+The inference is the cautious one: **the surviving record does not establish that the thing existed**.
+
+Not "it never existed," not "the composer lied," not "it was destroyed." Each of those tells a story. The text reports only what the record can and cannot show.`
     },
     {
-      id: 'advci2-q1',
+      id: 'advci2-q5',
       type: 'quiz' as const,
-      question: `A passage concedes that a mentoring program "may well have helped some participants" but argues that, because participants volunteered, its evaluation cannot separate the program's effect from the motivation of those who signed up. Which answer choice should a trained test-taker eliminate on sight, and why?`,
+      question: `When a library extended its closing time from 6 p.m. to 10 p.m., total visits rose by 12 percent. Gate records, however, showed no rise in the number of different people who visited in a month, and loan records showed no rise in books borrowed. Nearly all the added visits were made by about two hundred existing members, most of them students, who now stayed or returned in the evening to use the reading room.
+
+Which choice does the text most strongly suggest?`,
       options: [
-        '"The evaluation cannot isolate the program\'s effect" — because it merely repeats a claim the passage already makes itself',
-        '"Participants volunteered for the mentoring program" — because volunteering plays no real role in the author\'s argument',
-        '"The program did not help its participants" — because it turns the author\'s hedged concession into a flat denial',
-        '"The evaluation\'s design has a limitation" — because a concession this cautious is too limited to serve as a main idea'
+        'Longer hours drew in new members, most of them students who came to study.',
+        'Longer hours showed that students have no interest in borrowing books.',
+        'Longer hours increased use of the library without bringing in new users.',
+        'Longer hours should be dropped, since the number of loans did not increase.'
       ],
       correctAnswer: 2,
-      explanation: `"Did not help" is the Hedge-Inflator in its reverse form: the author explicitly holds the door open ("may well have helped") and attacks only the evaluation's ability to *show* the effect. Denying the effect claims more than the author does, in the opposite direction — the most common wrong answer on selection-bias passages. The "merely repeats the passage" choice describes the correct answer's core, not a trap; restating the passage's actual claim is what right answers do. The "volunteering is irrelevant" choice is wrong about the passage: volunteering is the entire mechanism of the argument. The "too cautious" choice mistakes the signature of a hard-tier correct answer — cautious, limited — for a flaw.`
+      explanation: `Visits rose, but the count of different visitors did not, and the added visits came from "existing members." Joined, those facts say more use by the same people. The new-members option contradicts the gate records. The no-interest option turns one flat loan figure into a claim about all students, and the dropped option adds a recommendation.`
     },
     {
-      id: 'advci2-q2',
+      id: 'advci2-q6',
       type: 'quiz' as const,
-      question: `On hard main-idea items, a choice can be fully supported by the passage — every word verifiable — and still be wrong. What makes such a choice wrong?`,
+      question: `In her memoir, the mountaineer Ilse Brandauer describes reaching the summit of Kharat on her 1931 expedition, giving the hour, the wind and the view to the north in detail. Her two companions turned back below the final ridge and next saw her at camp that night. The expedition's photographs end at the ridge; Brandauer wrote that her camera had frozen. The view she describes matches the one from the summit, but it also matches the view from a lower shoulder that later climbers, in cloud, have often mistaken for it.
+
+Which choice does the text most strongly suggest?`,
       options: [
-        'Main-idea questions ask what the passage is built to establish, and a detail used only as evidence does not answer that',
-        'Verifiable choices are decoys, since a correct main-idea answer always requires an inference beyond the text',
-        'A choice that restates the passage word for word is usually too long and too detailed to capture its central claim',
-        'The passage supports such a choice only in its first half, before the pivot that introduces the author\'s actual claim'
+        'Brandauer\'s account fits her having reached the summit but does not establish that she did.',
+        'Brandauer knowingly claimed a summit she had not reached, as her companions later revealed.',
+        'Brandauer stopped at the lower shoulder and not the summit, as the view she describes confirms.',
+        'Brandauer\'s companions doubted her account because the photographs ended at the ridge.'
       ],
       correctAnswer: 0,
-      explanation: `This is the True-But-Not-It species. Hard passages contain several true statements — the mechanism ("pavement releases stored heat slowly"), the background fact, the concession — and any of them can be dressed as a choice. The test is aboutness: the main idea is the claim the whole passage is organized to deliver, usually the two-part turn in the final sentence. The decoy choice overcorrects into a myth — correct main-idea answers are supported, not inferred beyond the text; what distinguishes them is scope, not extra inference. The too-long choice is a folk heuristic with no reliability: length says nothing about scope, and a correct two-part answer and a narrow detail can run the same length. The before-the-pivot choice describes the Half-Keeper, a different species: this question is about choices supported by the *whole* passage that still miss its point.`
+      explanation: `No witness, no photograph, and a described view that fits two places: the evidence is consistent with the summit and cannot confirm it. The knowingly-claimed option invents deceit and a revelation by the companions that the text never reports. The lower-shoulder option makes the opposite error, treating a view that fits both places as proof of one. Nothing says what the companions believed.`
     },
     {
-      id: 'advci2-q3',
+      id: 'advci2-literary',
+      type: 'text' as const,
+      content: `### Archetype 6: The literary inference
+
+*From a short story. Wren is clearing out her late aunt's flat.*
+
+> She had brought boxes and a list, and meant to finish by Sunday. In the kitchen she found the blue teapot she had been told as a child never to touch. She filled it, out of something like defiance, and sat with it at the window. The list stayed in her coat. When the light went she was still there, and it struck her that nobody had told her to hurry, and that she did not mind the dark.
+
+**Which choice does the text most strongly suggest about Wren?**
+
+- She is too upset by her aunt's death to begin the work she came to do.
+- She finds herself content to linger in the flat instead of keeping to her plan.
+- She resents her aunt for having forbidden her to touch the teapot as a child.
+- She has decided to move into the flat herself once it has been cleared.
+
+### Reasoning: find the planted phrase
+
+The narrator rarely names the feeling, but hard items plant a phrase or an action that settles it. Find it before reading the options, which are written to supply the feeling you expected.
+
+1. **Set-up**: boxes, a list, a deadline. That is the plan.
+2. **Planted phrases**: "The list stayed in her coat"; "she did not mind the dark." Stated in negatives, as these items like to do, they add up to ease.
+3. **Match**: content to linger, plan set aside. The second option.
+
+### The trap, and actions as statements
+
+- "Too upset" is the feeling a reader brings to a dead aunt's flat. Nothing shows distress, and "did not mind" points the other way.
+- "Resents" grows from "defiance," which ends in sitting quietly with a teapot. "Move in" turns one evening into a future the text never mentions.
+- **Actions count.** A gardener who finds the shed door ajar, says nothing, and starts counting the tools each evening has become watchful, no more. Infer the state the action requires and stop.`
+    },
+    {
+      id: 'advci2-q7',
       type: 'quiz' as const,
       question: `The following is adapted from a short story.
 
-"After the sale of the house went through, Tomás drove past it exactly once. He slowed at the corner, saw that the new owners had already taken down the fence he had spent a whole summer building, and found, to his surprise, that what he felt was lighter than anything he had braced himself for."
+After the sale of the house went through, Tomás drove past it exactly once. He slowed at the corner, saw that the new owners had already taken down the fence he had spent a whole summer building, and found, to his surprise, that what he felt was lighter than anything he had braced himself for.
 
-A test-taker answers that the text suggests Tomás regrets selling the house. Which detail most directly defeats that answer?`,
+Which choice does the text most strongly suggest about Tomás?`,
       options: [
-        'The detail that he drove past "exactly once," which suggests he could not bear to see the house again',
-        'The detail that he "slowed at the corner," which shows he was still attached to the property',
-        'The detail that the owners "had already taken down the fence," which shows his work was erased',
-        'The detail that he felt "lighter than anything he had braced himself for," which reads as relief'
+        'He regrets the sale now that he has seen what the new owners have done.',
+        'He is less troubled by the changes to the house than he had expected to be.',
+        'He is angry that the fence he spent a summer building has been removed.',
+        'He plans to stop driving past the house so as to avoid further distress.'
+      ],
+      correctAnswer: 1,
+      explanation: `The planted phrase is the last clause: he had "braced himself" and what he felt was "lighter," "to his surprise." That is less distress than expected. Regret and anger are the feelings the vanished fence invites, and the final clause rules both out. "Exactly once" reports what he did, not a plan made to avoid distress.`
+    },
+    {
+      id: 'advci2-q8',
+      type: 'quiz' as const,
+      question: `The following is adapted from a novel. Anselm has taught at the village school for thirty years.
+
+When the new mistress proposed moving the desks into a ring, Anselm told her that rows had served well enough since before she was born, and he said the same to the caretaker, twice. He stayed late that Thursday. On Friday the children came in to find his own classroom arranged in a horseshoe, with his chair at the open end, and when the new mistress passed the door he was looking very intently at the register.
+
+Which choice does the text most strongly suggest about Anselm?`,
+      options: [
+        'He remains convinced that desks in rows are the best arrangement for teaching.',
+        'He has rearranged his classroom in order to mock the new mistress\'s proposal.',
+        'He stayed late on Thursday because he had fallen behind in keeping the register.',
+        'He has taken up an idea he dismissed and would rather not be seen to admit it.'
       ],
       correctAnswer: 3,
-      explanation: `Motive-Inventor autopsy: "regret" is the plausible imported emotion — a sold house, a demolished summer's work — and the passage supplies the fence detail precisely to make it tempting. But literary hard-tier passages always plant one explicit phrase that settles the feeling, and here it is the final clause: he expected weight and felt lightness, and "to his surprise" confirms the expectation-reality gap. The drove-past-once and slowed-at-the-corner choices point to behaviors compatible with either reading, and their glosses lean toward regret rather than against it (a regretful man and a curious one both drive past once and slow down), so neither can defeat anything. The taken-down-fence choice is the bait detail itself — it's what makes regret tempting, not what disproves it. The discipline: never answer a "most strongly suggests" question from setup details when the passage states the character's inner state.`
+      explanation: `What Anselm says and what he does part ways, and the action is the evidence: he stayed late and rebuilt his own room along the lines he had dismissed. His sudden study of the register as she passes shows him avoiding her eye, which fits embarrassment, not mockery, since mockery would want an audience. The still-convinced option takes his earlier words over his Friday classroom, and the register option misreads a detail: staying late is when the desks were moved.`
     }
   ]
 }

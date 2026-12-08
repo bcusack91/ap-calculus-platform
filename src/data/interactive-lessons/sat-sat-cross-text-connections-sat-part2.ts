@@ -8,39 +8,36 @@ export const satCrossTextConnectionsPart2Data = {
 
 **Part 2 of 7 — Claim, Evidence, Scope, and the Hinge**
 
-To answer a cross-text question you need a precise picture of each author's position. "Text 2 disagrees with Text 1" is never precise enough: you need to know **what exactly** Text 2 disagrees with.
+"Text 2 disagrees with Text 1" is never precise enough. To see **what exactly** is in dispute, map each text:
 
-### Four Questions for Each Text
+- **Claim:** what the author, or the person described, says is true
+- **Evidence:** what the claim rests on
+- **Scope:** how far it reaches. "Many" or "all"? "The main cause" or "one cause"? "Probably" or "certainly"?
 
-| Ask | Example answer |
+Scope words are small, and they decide many questions.
+
+### Worked Example: A Position Map
+
+> **Text 1:** Fossils with feathers have convinced most paleontologists that birds descended from dinosaurs. Paleontologist Ines Moreau goes further: because feathers appear in so many dinosaur groups, she argues, the common ancestor of all dinosaurs was probably feathered.
+>
+> **Text 2:** Feathers have been found in several dinosaur groups, but scales are preserved in others. Paleontologist Kofi Boateng cautions that feathers may have evolved more than once, so their wide distribution does not settle what the first dinosaurs looked like.
+
+**Question:** Based on the texts, how would Boateng (Text 2) most likely respond to Moreau's argument in Text 1?
+
+- **Moreau:** the ancestor of all dinosaurs was probably feathered (claim), since feathers appear in many groups (evidence).
+- **Boateng:** accepts the evidence; doubts the step from "widespread" to "the ancestor had them."
+
+| Choice | Verdict |
 |---|---|
-| **Topic:** what is it about? | Why the Maya cities were abandoned |
-| **Claim:** what does the author (or the person described) say? | Drought caused it |
-| **Evidence:** what is the claim based on? | Lake sediments recording dry years |
-| **Scope:** how far does the claim reach? | "Many" cities? "All"? "In this region"? "For most people"? |
-
-### Find the Hinge
-
-The **hinge** is the specific part of Text 1 that Text 2 addresses. It is almost always one of these:
-
-| Text 2 targets Text 1's... | What Text 2 typically says |
-|---|---|
-| **Data** | "The numbers are wrong / incomplete" (rare on the SAT) |
-| **Interpretation** | "The data are fine, but they don't show what Text 1 thinks" |
-| **Scope** | "That's true for X, but not for Y" |
-| **Cause** | "Something else explains the pattern" |
-| **Recommendation** | "That plan won't work / has a cost Text 1 ignores" |
-
-Once you know the hinge, the right answer usually names it. Wrong answers often respond to a part of Text 1 that Text 2 never touches.
-
-### Watch for Named People
-
-Texts often report the views of named researchers ("Archaeologist Ruth Alvarez argues..."). A question may ask about the **person**, not the author. Keep straight whose claim is whose.`,
+| By cautioning that feathers in many groups do not show that the first dinosaurs had them | **Correct**: as narrow as the map |
+| By denying that feathers have been found in more than one or two groups of dinosaurs | He accepts her evidence |
+| By arguing that fossil evidence does not show that birds descended from dinosaurs | Neither scholar disputes this |
+| By agreeing that the common ancestor of all dinosaurs was most likely covered in feathers | Ignores "does not settle" |`,
     },
     {
       id: 'ctc2-quiz',
       type: 'multiple-choice' as const,
-      content: '**Practice: Find the Hinge** 🎯',
+      content: '**Practice: Claim, Evidence, Scope**',
       exercise: {
         questions: [
           {
@@ -53,26 +50,66 @@ Based on the texts, how would Weller (Text 2) most likely respond to Obi's argum
               `He would reject the claim that pesticides have any harmful effect on bees at all.`,
               `He would argue that parasitic mites are the single main cause of the decline in colonies.`,
               `He would agree that neonicotinoids explain nearly all of the colony losses in recent years.`,
-              `He would grant that pesticides harm bees but doubt that they are the main cause of the decline.`,
+              `He would grant that pesticides harm bees but doubt that they are the main cause of decline.`,
             ],
             correctAnswer: 3,
             explanation: `The hinge is Obi's word "main": Weller accepts that pesticides harm bees but treats them as one of several pressures acting together. He says outright that pesticides harm bees, so total rejection is wrong. He does not name mites as the single cause, and agreeing that neonicotinoids explain nearly everything contradicts his view.`,
           },
           {
-            question: `Text 1: Linguist Amara Ndiaye argues that children learn grammar mainly by hearing it used, not by being corrected. Parents, she notes, rarely correct their children's grammar outright, yet nearly all children master it by age five.
+            question: `Text 1: Ornithologists have long assumed that songbirds learn their songs only during a brief period early in life. Once that period closes, the assumption holds, a bird's song stays fixed.
 
-Text 2: In a recent study, toddlers whose parents often repeated their sentences back in correct form, without pointing out any mistake ("Yes, the dog ran away"), learned certain grammatical forms faster than toddlers whose parents rarely did so.
+Text 2: Biologist Yuki Tanaka recorded male canaries over several years and found that they added new syllables each breeding season and dropped others. Tanaka notes, however, that canaries may be unusual, since most of the other species she studied sang the same song year after year.
 
-Based on the texts, how would Ndiaye (Text 1) most likely respond to the study in Text 2?`,
+Based on the texts, how would Tanaka (Text 2) most likely respond to the assumption described in Text 1?`,
             options: [
-              `She would say the study proves that children cannot learn grammar at all unless they are corrected.`,
-              `She would say the repeated sentences let children hear correct grammar, consistent with her view.`,
-              `She would reject the finding because the toddlers in the study were all younger than five years old.`,
-              `She would say that parents should correct their children's grammar more often and more directly.`,
+              `By arguing that it is false for most songbird species, since canaries keep changing their songs`,
+              `By suggesting that it holds for many species but does not apply to all songbirds`,
+              `By agreeing that it applies to canaries as well as to every other species she studied`,
+              `By claiming that birds learn songs only from their parents during their first breeding season`,
             ],
             correctAnswer: 1,
-            explanation: `The parents in Text 2 did not stop to correct their children; they repeated the children's sentences in correct form, which gives the children more correct grammar to hear. Ndiaye could therefore treat the finding as support for learning by hearing. "Cannot learn grammar at all" is far too strong. The children's age is not a reason to reject the study, and urging more direct correction contradicts her view.`,
+            explanation: `Tanaka's canaries break the assumption, but she notes that most other species she studied kept the same song, so she would limit the assumption rather than reject it. Calling it false for most species overgeneralizes from canaries. Canaries are her counterexample, not a case that fits, and learning from parents is never discussed.`,
           },
+        ],
+      },
+    },
+    {
+      id: 'ctc2-text2',
+      type: 'text' as const,
+      content: `## Find the Hinge
+
+The **hinge** is the one part of Text 1 that Text 2 bears on. Text 2 rarely calls Text 1's data false. It usually targets:
+
+- the **interpretation**: "the data do not show what Text 1 thinks"
+- the **cause**: "something else could explain the pattern"
+- the **scope**: "true here, but not shown everywhere"
+- the **recommendation**: "that plan has a cost or limit Text 1 leaves out"
+
+On the hardest questions no author is named, Text 2 never mentions Text 1, and the stem quotes the exact claim to work on. The method is the same.
+
+### Worked Example
+
+> **Text 1:** A tutoring program that pairs ninth graders with college students raised math scores by eight points at the two schools that tried it. Districts everywhere, its sponsors say, could expect similar gains.
+>
+> **Text 2:** Both pilot schools sit within walking distance of a large university, and their tutors were mathematics majors who returned every week for a year. A district with no campus nearby would be recruiting from a different pool. The eight points are real; what produced them may not travel.
+
+**Question:** Based on the texts, how would the author of Text 2 most likely respond to the claim in Text 1 that districts everywhere could expect similar gains?
+
+**Hinge:** scope. Text 2 calls the eight points "real" and doubts the step to "everywhere," because the pilot's tutors were unusual.
+
+| Choice | Verdict |
+|---|---|
+| By accepting the gains but doubting that districts without such tutors would match them | **Correct**: names the hinge |
+| By disputing that math scores at the two pilot schools really rose by eight points | Text 2 accepts the data |
+| By arguing that volunteer tutors end up costing districts more than paid teachers do | In neither text |
+| By proposing that every district recruit its volunteer tutors from a nearby university | A plan Text 2 never proposes |`,
+    },
+    {
+      id: 'ctc2-quiz2',
+      type: 'multiple-choice' as const,
+      content: '**Practice: Find the Hinge**',
+      exercise: {
+        questions: [
           {
             question: `Text 1: A survey of 2,000 office workers found that those who worked from home reported higher job satisfaction than those who worked in an office. The survey's authors conclude that remote work makes employees happier.
 
@@ -88,37 +125,6 @@ Based on the texts, how would the author of Text 2 most likely respond to the co
             correctAnswer: 0,
             explanation: `Text 2 accepts the satisfaction gap but offers another explanation: the people who chose remote work may be those most likely to enjoy it. That targets Text 1's interpretation (cause), not its data. Text 2 never disputes which group was more satisfied, it does not agree with the causal conclusion, and sample size is never raised.`,
           },
-        ],
-      },
-    },
-    {
-      id: 'ctc2-text2',
-      type: 'text' as const,
-      content: `## Worked Example: A Full Position Map
-
-> **Text 1:** Dinosaur fossils with feathers have convinced most paleontologists that birds descended from dinosaurs. Paleontologist Ines Moreau goes further: because feathers appear in so many dinosaur groups, she argues, the common ancestor of all dinosaurs was probably feathered.
->
-> **Text 2:** Feathers and featherlike filaments have been found in several dinosaur groups, but scales are preserved in others, including some close relatives of feathered species. Paleontologist Kofi Asante cautions that feathers may have evolved more than once, or been lost repeatedly, so their wide distribution does not settle what the first dinosaurs looked like.
-
-| | Text 1 (Moreau) | Text 2 (Asante) |
-|---|---|---|
-| Topic | Feathers and the first dinosaurs | Same |
-| Claim | The common ancestor was probably feathered | Feather distribution doesn't settle the question |
-| Evidence | Feathers appear in many groups | Scales in other groups; feathers could have evolved or been lost more than once |
-| Scope | All dinosaurs' common ancestor | Same question |
-
-**Hinge:** Moreau's step from *"feathers are widespread"* to *"the ancestor had feathers."* Asante accepts the first part (feathers really are found in several groups) and challenges the step.
-
-**Prediction for "How would Asante respond to Moreau?":** *He'd say widespread feathers don't prove the ancestor was feathered, since feathers might have evolved more than once.*
-
-**Trap to expect:** a choice saying Asante denies that dinosaurs had feathers, or denies that birds descended from dinosaurs. He does neither. The hinge is narrow, so the right answer is narrow too.`,
-    },
-    {
-      id: 'ctc2-quiz2',
-      type: 'multiple-choice' as const,
-      content: '**Advanced Practice: Precise Positions** 🎯',
-      exercise: {
-        questions: [
           {
             question: `Text 1: In the eighteenth century, the river town of Aldmoor suffered repeated floods. Historian Neil Barrow credits the town's stone embankment, completed in 1795, with ending them, noting that no major flood is recorded in Aldmoor in the forty years after it was built.
 
@@ -134,55 +140,7 @@ Based on the texts, how would the author of Text 2 most likely respond to Barrow
             correctAnswer: 2,
             explanation: `Text 2 offers a rival explanation for the forty flood-free years: the period was unusually dry, and towns without embankments also avoided floods. It does not credit the embankment, and it says the upstream towns escaped flooding rather than suffering it. Text 1 says Aldmoor had repeated floods in the eighteenth century, which Text 2 never disputes.`,
           },
-          {
-            question: `Text 1: Libraries were once places to borrow books and little else. Today many lend laptops, host coding classes, and help patrons apply for jobs, and librarian Rosa Kemp argues that these services are now as central to a library's mission as its shelves.
-
-Text 2: As libraries add services, some patrons worry that books are being pushed aside. Library director Sam Ito disagrees: at his branch, visits rose by a third after the new programs began, and book loans rose along with them.
-
-Based on the texts, both Kemp and Ito would most likely agree with which statement?`,
-            options: [
-              `Libraries should stop lending printed books so they can focus on technology.`,
-              `New library services need not come at the expense of a library's books.`,
-              `Most library patrons worry that books are being pushed aside by new services.`,
-              `Coding classes are the most popular of the services that libraries now offer.`,
-            ],
-            correctAnswer: 1,
-            explanation: `Kemp treats the new services as central alongside the shelves, and Ito's branch saw book loans rise with the new programs, so both would accept that the services need not displace books. Neither wants to stop lending books, Text 2 says only that "some" patrons worry, and no service is ranked as most popular.`,
-          },
-          {
-            question: `Text 1: Many historians describe the printing press as the spark of the Scientific Revolution. By making identical copies of texts, they argue, it let scholars across Europe check and build on one another's work.
-
-Text 2: Printing certainly spread ideas, but early printed books were full of errors, and copies of the same edition often differed. Historian Adrian Johns argues that trust in printed knowledge had to be built slowly, through networks of scholars who vouched for particular printers and editions.
-
-Which choice best describes a difference in how the authors of Text 1 and Text 2 view early printed books?`,
-            options: [
-              `Text 1 says they spread ideas slowly, while Text 2 says they spread ideas faster than any earlier technology did.`,
-              `Text 1 says they were full of errors, while Text 2 says scholars trusted them from the moment they appeared.`,
-              `Text 1 says printing had little to do with science, while Text 2 says printing caused the Scientific Revolution.`,
-              `Text 1 treats them as reliably identical copies, while Text 2 says their reliability had to be established over time.`,
-            ],
-            correctAnswer: 3,
-            explanation: `Text 1 credits printing with producing "identical copies," while Text 2 says copies often differed and trust had to be "built slowly." The speed-of-spread choice misstates both texts. The errors-and-trust choice swaps the authors and contradicts Text 2's "built slowly." Text 1 links printing to science rather than dismissing the connection, and Text 2 never says printing caused the revolution.`,
-          },
         ],
-      },
-    },
-    {
-      id: 'ctc2-dropdown',
-      type: 'dropdown-select' as const,
-      content: '**Mapping Check** — Select the correct answer.',
-      exercise: {
-        dropdowns: [
-          'Text 2 usually responds to [one specific part of Text 1|every sentence of Text 1|the title of Text 1|nothing in Text 1]',
-          'A Text 2 author who accepts Text 1\'s data but explains it differently is offering [an alternative explanation|full agreement|a summary|a definition]',
-          'When mapping a text, separate the author\'s claim from [the evidence offered for it|the font|the length of the text|the number of sentences]',
-          'The "hinge" between two texts is [the specific point both texts address|the longest sentence|the first word of Text 2|the last sentence of Text 1]',
-        ],
-        correctAnswers: ['one specific part of Text 1', 'an alternative explanation', 'the evidence offered for it', 'the specific point both texts address'],
-        hint1: 'Text 2 aims at a target.',
-        hint2: 'Same facts, different cause.',
-        hint3: 'Claim and evidence are different things.',
-        explanation: 'Text 2 targets one part of Text 1. Accepting the data but explaining it differently is an alternative explanation. Separate claims from evidence. The hinge is the specific point both texts address.',
       },
     },
     {
@@ -192,12 +150,9 @@ Which choice best describes a difference in how the authors of Text 1 and Text 2
 
 | Step | Rule |
 |---|---|
-| Map each text | Topic, claim, evidence, scope |
-| Find the hinge | Data, interpretation, scope, cause, or recommendation |
-| Narrow hinge → narrow answer | The right choice names the exact point in dispute |
-| Named people | Track whose claim is whose |
-
-*Next: How Would Text 2 Respond to Text 1? →*`,
+| Map each text | Claim, evidence, scope |
+| Find the hinge | Interpretation, cause, scope, or recommendation |
+| Narrow hinge, narrow answer | The right choice names the exact point in dispute |`,
     },
   ],
 }

@@ -1,0 +1,74 @@
+[
+  {
+    "part": 1,
+    "question": "Researchers hypothesize that earthworms increase the growth of wheat by loosening the soil around its roots.\n\nWhich finding, if true, would most directly support the researchers' hypothesis?",
+    "options": [
+      "Earthworms are more common in wet soil than they are in dry soil.",
+      "Wheat grew taller in plots where earthworms had been added than in matching plots without them.",
+      "Wheat grew taller in plots that received fertilizer than in plots that received none.",
+      "Wheat grew to the same height in plots with earthworms as in matching plots without them."
+    ],
+    "correctAnswer": 1,
+    "explanation": "The hypothesis links earthworms to more wheat growth, so the supporting finding compares wheat with and without earthworms and shows more growth with them. Fertilizer is a different variable, where earthworms live says nothing about wheat, and equal heights would weaken the hypothesis."
+  },
+  {
+    "part": 1,
+    "question": "A public library stopped charging fines for overdue books. The library's director claims that ending fines made patrons more likely to bring overdue books back, because patrons who owed money had been avoiding the library.\n\nWhich finding, if true, would most directly support the director's claim?",
+    "options": [
+      "The library bought more new books in the year after fines ended than in the year before.",
+      "Most patrons surveyed said that they visit the library at least once a month.",
+      "The share of overdue books that were eventually returned fell in the year after fines ended.",
+      "The share of overdue books that were eventually returned rose in the year after fines ended."
+    ],
+    "correctAnswer": 3,
+    "explanation": "The claim is that ending fines raised the return of overdue books, so a rise in the share returned after fines ended supports it. A fall in that share is the opposite direction. New book purchases and how often patrons visit are about other variables."
+  },
+  {
+    "part": 2,
+    "question": "Researchers hypothesize that a species of ground squirrel begins hibernating each autumn in response to falling temperatures.\n\nWhich finding, if true, would most directly weaken the researchers' hypothesis?",
+    "options": [
+      "Squirrels kept in a constantly warm room began hibernating on the same dates as squirrels living outdoors.",
+      "Squirrels living outdoors began hibernating earlier in years when autumn temperatures fell early.",
+      "Squirrels of the species gain a large amount of weight in the weeks before they begin hibernating.",
+      "A species of bat that lives in the same region begins hibernating when insects become scarce."
+    ],
+    "correctAnswer": 0,
+    "explanation": "If squirrels in a constantly warm room still hibernate on schedule, falling temperature cannot be the trigger, so this finding weakens the hypothesis. Earlier hibernation in years with early cold supports it. Weight gain is a different variable, and the bat finding is about a different species."
+  },
+  {
+    "part": 2,
+    "question": "In March, a company's sales staff took a new training course, and their sales that month were higher than in February. A manager claims that the course caused the increase.\n\nWhich finding, if true, would most directly undermine the manager's claim?",
+    "options": [
+      "Staff who took the course said afterward that they had found it useful.",
+      "Staff who scored highest in the course had the largest increases in sales.",
+      "Sales staff at a branch that did not offer the course had the same increase in March.",
+      "The course took less time to complete than the company had planned."
+    ],
+    "correctAnswer": 2,
+    "explanation": "If staff who never took the course had the same increase, something other than the course probably raised sales, which undermines the claim. Larger increases for those who scored highest would support the claim. Opinions of the course and its length do not bear on what caused the sales increase."
+  },
+  {
+    "part": 3,
+    "question": "In the 1905 story \"The Orchard Gate\" by Cora Whitcombe, a boy named Tobias is about to leave his family's farm to attend school in the city. A student claims that Tobias is reluctant to leave the farm.\n\nWhich quotation from \"The Orchard Gate\" most effectively illustrates the claim?",
+    "options": [
+      "'The school stood on a hill above the harbor, and its bell could be heard across the whole of the city.'",
+      "'Tobias had counted the days to the train all summer, and was at the station an hour before it came.'",
+      "'Tobias packed slowly, and twice took his boots from the trunk to set them back beside the kitchen door.'",
+      "'His mother had sewn his name into every collar, and his father had bought the ticket a month before.'"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Packing slowly and twice putting his boots back by the door shows a boy who does not want to go. Counting the days and arriving early shows eagerness, the opposite of the claim. The other two quotations describe the school and his parents' preparations, not how Tobias feels."
+  },
+  {
+    "part": 3,
+    "question": "In the 1899 novel The Glass Merchant by Edmund Sayle, Mr. Avery is a wealthy shop owner with two daughters. A student claims that Mr. Avery is generous to strangers but tight-fisted with his own family.\n\nWhich quotation from The Glass Merchant most effectively illustrates the claim?",
+    "options": [
+      "'Mr. Avery gave freely to every traveler who knocked, and no stranger left his door without bread and a coin.'",
+      "'He pressed a coin on any beggar at the gate, though his daughters turned their gloves twice before he bought new.'",
+      "'His daughters learned early not to ask him for anything that could be mended, patched, or done without.'",
+      "'Mr. Avery kept his accounts in a green ledger, which he locked each night in the desk beside his bed.'"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The claim has two parts, generosity to strangers and stinginess with family, and only the quotation with the beggar and the daughters' gloves shows both. The quotation about travelers shows only the generosity, and the one about mending and patching shows only the stinginess. The ledger shows neither."
+  }
+]

@@ -8,14 +8,11 @@ export const lessonData = {
 
 **Part 3 of 3 — Four Items at Full Difficulty**
 
-Pacing target: **60-75 seconds per question.** Run the protocol:
+Allow **about 70 seconds a question**, under five minutes for the set. The four items mix the archetypes, and one is fiction.
 
-1. Last sentence first — find the thesis and its hedges.
-2. Full read — mark the pivot.
-3. Label distractors by species: **Half-Keeper, Hedge-Inflator, Prescriber, True-But-Not-It, Motive-Inventor.**
-4. The right answer needs both halves of the turn and keeps every hedge.
-
-One literary item is included — for that one, find the planted phrase that states the character's actual inner state before you judge any choice.`
+1. Main idea: read to the turn and say both halves before you look at the options.
+2. Inference or fiction: list what is established, find the planted phrase or action, and take one step.
+3. Reject options that keep half the turn, inflate a hedge, add advice, offer one detail as the point, or invent a motive. If two survive, choose the one that claims less.`
     },
     {
       id: 'advci3-q1',
@@ -30,7 +27,7 @@ Which choice best states the main idea of the text?`,
         'The average benefit hides that the alerts helped least where losses were worst, since remote farms lacked coverage.'
       ],
       correctAnswer: 3,
-      explanation: `The turn is in the final sentence's semicolon: averaged, effective; separated, "effective precisely where the problem was smallest." The concealed-distribution choice carries the concession (losses fell where coverage was reliable), the limit (no change where it wasn't), and the mechanism (delivery depends on coverage). The does-not-reduce choice is the Hedge-Inflator: Danquah confirms the reduction on covered farms; the finding is about distribution, not existence. The losses-increased choice invents an increase — "did not change" is a null, not a harm. The chose-to-ignore choice is the Motive-Inventor: farmers with intermittent coverage often never received the alerts; nothing in the text reports a choice to ignore them.`
+      explanation: `The turn is in the final sentence's semicolon: averaged, effective; separated, "effective precisely where the problem was smallest." The concealed-distribution choice carries the concession (losses fell where coverage was reliable), the limit (no change where it wasn't), and the mechanism (delivery depends on coverage). The does-not-reduce choice inflates the finding: Danquah confirms the reduction on covered farms; the finding is about distribution, not existence. The losses-increased choice invents an increase — "did not change" is a null, not a harm. The chose-to-ignore choice invents a motive: farmers with intermittent coverage often never received the alerts; nothing in the text reports a choice to ignore them.`
     },
     {
       id: 'advci3-q2',
@@ -47,7 +44,7 @@ Which choice does the text most strongly suggest about Odile?`,
         'She is angry that the case was moved without her permission and means to scold the girl.'
       ],
       correctAnswer: 1,
-      explanation: `Every staged detail points one way: the unlatched case, the deliberately absent morning ("where she could not hear"), the withheld question at dinner, and the immediate offer to teach ("bring it to the porch") the moment the quarter-inch turn proves the girl touched it. That's a test of the girl's initiative, arranged so it couldn't be performed for Odile's benefit. The doubted-talent choice invents a motive for the refusals that no detail supports — the passage never evaluates the girl's ability. The forgotten-case choice is refuted by the very precision the plot requires: only someone who knew the case's position to the quarter-inch could read the evidence. The angry choice is the Motive-Inventor killed by the outcome — her response to the moved case is an invitation, not a reproach.`
+      explanation: `Every staged detail points one way: the unlatched case, the deliberately absent morning ("where she could not hear"), the withheld question at dinner, and the immediate offer to teach ("bring it to the porch") the moment the quarter-inch turn proves the girl touched it. That's a test of the girl's initiative, arranged so it couldn't be performed for Odile's benefit. The doubted-talent choice invents a motive for the refusals that no detail supports — the passage never evaluates the girl's ability. The forgotten-case choice is refuted by the very precision the plot requires: only someone who knew the case's position to the quarter-inch could read the evidence. The angry choice invents a feeling that the outcome rules out: her response to the moved case is an invitation, not a reproach.`
     },
     {
       id: 'advci3-q3',
@@ -62,7 +59,7 @@ Which choice best states the main idea of the text?`,
         'Ito argues that musical scores are harder to interpret than digital artworks, because performers lack period instruments.'
       ],
       correctAnswer: 2,
-      explanation: `The thesis is the reclassification — "better understood as part of the work" — plus its consequence, "a problem the museum must solve anew in every future decade," and the part-of-the-artwork choice carries both. The cannot-be-exhibited choice is the Hedge-Inflator: the score analogy points the opposite way — performers without period instruments still perform, so the problem is recurring interpretation, not impossibility. The decline-to-acquire choice is the Prescriber, drawing acquisition advice from a passage that describes how to *understand* documents, and pointing against its spirit besides. The musical-scores choice borrows the analogy and turns it into a difficulty ranking the text never draws; the score appears to illuminate the specification's function, not to be compared for hardness.`
+      explanation: `The thesis is the reclassification — "better understood as part of the work" — plus its consequence, "a problem the museum must solve anew in every future decade," and the part-of-the-artwork choice carries both. The cannot-be-exhibited choice inflates the claim: the score analogy points the opposite way — performers without period instruments still perform, so the problem is recurring interpretation, not impossibility. The decline-to-acquire choice adds advice, drawing acquisition advice from a passage that describes how to *understand* documents, and pointing against its spirit besides. The musical-scores choice borrows the analogy and turns it into a difficulty ranking the text never draws; the score appears to illuminate the specification's function, not to be compared for hardness.`
     },
     {
       id: 'advci3-q4',

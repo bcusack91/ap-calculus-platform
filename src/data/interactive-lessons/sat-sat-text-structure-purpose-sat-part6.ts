@@ -8,52 +8,38 @@ export const satTextStructurePurposePart6Data = {
 
 **Part 6 of 7 — Why Wrong Choices Look Right**
 
-On harder Text Structure and Purpose questions, you will often find two choices that both seem reasonable. The test writers build wrong answers from a small set of patterns. Learn the patterns and you can eliminate with confidence.
+On harder structure and function questions, wrong choices are built from four patterns.
 
-### The Five Trap Families
+| Trap | How it fails |
+|---|---|
+| **Half right** | The first beat fits; a later beat is invented or wrong |
+| **Reversed relationship** | Says *supports* where the text *challenges*, or *confirms* where it *complicates* |
+| **Content, not function** | Repeats what the sentence says without naming its job |
+| **Wrong target** | Names a real job, but one that a different sentence does |
 
-| Trap | How it fails | Example (for a text that reports one study) |
-|---|---|---|
-| **Too strong** | The verb or claim goes further than the author | "To **prove** that..." / "To argue that **all**..." |
-| **Wrong size** | Too narrow (one detail) or too broad (a bigger topic) | "To note that the study lasted two years" |
-| **Content, not function** | Restates what a sentence says instead of naming its job | "It states that bees visit flowers" |
-| **Reversed relationship** | Says *supports* where the text *challenges*, or points at the wrong sentence | "It supports the view in the first sentence" when it undercuts it |
-| **Outside the text** | True or plausible in the real world, but not in the text | A cause, motive, or outcome the text never mentions |
+If **any** part of a choice is wrong, the whole choice is wrong.
 
-### The Half-Right Choice
+### Worked Example
 
-Structure and function choices often have two halves joined by "and then" or by a comma. Test writers make the first half perfect and break the second:
+> (1) A worn stone step looks like plain proof of age: centuries of feet, we assume, hollowed it out. (2) Yet mason Priya Raman notes that soft limestone can wear that deeply in sixty years of heavy use. (3) Hard granite laid beside it may show nothing after six hundred. (4) Wear, she concludes, measures traffic and stone as much as time.
 
-> *It describes a study, notes the belief it challenged, and then explains how doctors quickly embraced it.*
+**Which choice best describes the function of the first sentence in the text as a whole?**
 
-If **any** part is wrong, the whole choice is wrong. Read every choice to the last word.
+| Choice | Verdict |
+|---|---|
+| It presents a natural assumption that the rest of the text shows to be unreliable. | **Correct.** "We assume" sets up the view; "Yet" turns against it |
+| It presents a natural assumption that the rest of the text supports with examples. | **Half right, then reversed.** The examples undercut the assumption |
+| It states that feet have hollowed out a stone step over several centuries. | **Content, not function.** It only repeats the sentence |
+| It introduces the conclusion that a mason draws about wear and time. | **Wrong target.** The conclusion is sentence 4 |
 
-### An Elimination Routine
-
-1. **Predict** (label the sentences, find the pivot).
-2. **Verb check:** cross out choices whose verb is too strong or points the wrong way.
-3. **Object check:** cross out choices that are too narrow, too broad, or about something else.
-4. **Every-word check:** for the survivors, test each half against the text.`,
+**When two choices survive**, compare them word by word. The decider is usually one word: *rejects* or *complicates*, the *first* sentence or the *second*.`,
     },
     {
       id: 'tsp6-quiz',
       type: 'multiple-choice' as const,
-      content: '**Practice: Spot the Trap** 🎯',
+      content: `**Practice: Spot the Trap**`,
       exercise: {
         questions: [
-          {
-            question: `Coffee plants grown in full sun produce more beans per acre than those grown under a canopy of taller trees, which is why many farms have cleared their shade trees. Ecologist Pilar Vega notes that shade-grown farms shelter far more bird species, and that the birds eat insects that would otherwise damage the coffee. Some shade farms, she found, needed almost no pesticide.
-
-Which choice best states the main purpose of the text?`,
-            options: [
-              `To prove that shade-grown coffee is more profitable than coffee grown in full sun`,
-              `To describe how coffee beans are harvested, dried, and shipped from farms in many countries`,
-              `To argue that birds are the most important source of pest control on all farms`,
-              `To point out a benefit of shade-grown coffee that yield figures alone do not show`,
-            ],
-            correctAnswer: 3,
-            explanation: `The text grants that sun-grown coffee yields more, then presents a benefit of shade (birds that control insects) that yield numbers miss. The "prove... more profitable" choice is too strong: profit is never measured. Harvesting and shipping are outside the text, and "all farms" stretches Vega's findings about coffee farms far beyond the text.`,
-          },
           {
             question: `In 1854, physician John Snow mapped cholera deaths in one London neighborhood and found that they clustered around a single water pump. At the time, most doctors believed cholera spread through foul air. Snow's map did not immediately change their minds, but it became one of the first pieces of evidence that the disease traveled through contaminated water.
 
@@ -86,75 +72,74 @@ Which choice best describes the function of the second sentence in the text as a
     {
       id: 'tsp6-text2',
       type: 'text' as const,
-      content: `## Worked Example: Trap Anatomy
+      content: `## Stories and Poems: Find the Turn
 
-> Beavers are often called nature's engineers, and the title is earned. Their dams slow streams, raise water tables, and create ponds that support frogs, fish, and birds. In parts of the western United States, land managers now build simple beaver-like dams of their own, hoping to restore dried-out streams where beavers have disappeared.
+Structure and function questions also use stories and poems, introduced by a line such as *"The following text is from a poem."* The method is the same.
 
-**Which choice best states the main purpose of the text?**
+In a literary text, the structure is almost always built around a **turn**.
 
-| Choice | Trap? | Reasoning |
-|---|---|---|
-| To explain how beavers change streams and how that effect has inspired a restoration practice | ✅ Correct | Covers both halves: what dams do, then the human imitation |
-| To argue that beavers should be reintroduced to every stream in the western United States | Too strong | No one argues for reintroduction, and "every stream" is far beyond the text |
-| To list the kinds of animals that live in beaver ponds | Too narrow | Frogs, fish, and birds are one detail |
-| To explain why beavers disappeared from the western United States | Outside the text | The text says they disappeared, never why |
+| Pattern | Signal |
+|---|---|
+| Routine → break | "Every morning... This morning" |
+| Expectation → reality | "had suggested," "turned out" |
+| One view → changed view | "but," "then," "I thought" |
 
-### When Two Choices Survive
+A function question usually targets the sentence or line that **sets up** the turn, **is** the turn, or **shows its result**.
 
-Compare them **word by word** and ask which one the text supports more completely.
+### Worked Example
 
-| Survivor A | Survivor B | Decider |
-|---|---|---|
-| "...and then **rejects** it" | "...and then **complicates** it" | Did the author throw the view out, or show it was incomplete? |
-| "to **describe** a finding" | "to **explain** a finding" | Does the text give reasons ("because," "the reason"), or only report? |
-| "supports the claim in the **first** sentence" | "supports the claim in the **second** sentence" | Which sentence actually makes the claim? |
+> The following text is from a poem. The speaker is walking home on a winter evening.
+>
+> All day I carried the argument with me, / Rehearsing what I should have said, and how. / Then snow began, so quiet on the road / I could not hear the sentences I'd made. / I let them fall behind me with my tracks.
 
-**A strong habit:** for every eliminated choice, name its trap in a word or two ("too strong," "half-right"). If you can't name the flaw, reread before eliminating.`,
+**Which choice best describes the function of the line "Then snow began, so quiet on the road" in the text as a whole?**
+
+| Choice | Verdict |
+|---|---|
+| It marks the moment when the speaker's attention begins to shift away from the quarrel. | **Correct.** Before it, rehearsing; after it, letting go |
+| It explains what the argument was about and why the speaker lost it. | **Unstated cause.** The poem never says either |
+| It shows that the speaker has decided to end a friendship for good. | **Invented plot.** No friendship or decision appears |
+| It describes the weather on the evening the speaker walked home. | **Content, not function.** True, but it names no job |
+
+Structure of the whole poem: *a speaker dwells on a quarrel, then a change in the scene lets them release it.*
+
+**Stay on the page.** Literary wrong answers over-read: they invent plot, overstate an emotion, or supply a cause the text never gives.`,
     },
     {
       id: 'tsp6-quiz2',
       type: 'multiple-choice' as const,
-      content: '**Advanced Practice: Close Calls** 🎯',
+      content: `**Advanced Practice: Stories and Poems**`,
       exercise: {
         questions: [
           {
-            question: `Urban planners once assumed that adding lanes to a crowded highway would reduce traffic. Decades of data suggest otherwise. When a highway grows, driving becomes easier for a while, so more people drive, and within a few years traffic often returns to its former level. Planners call this effect "induced demand."
+            question: `The following text is from a poem. The speaker addresses an old oak tree.
 
-Which choice best describes the function of the third sentence in the text as a whole?`,
+You have stood here through a hundred winters, / Bare as a hand held open to the snow; / And every spring, without a word of thanks, / You dress yourself again in green, and grow.
+
+Which choice best describes the overall structure of the text?`,
             options: [
-              `It explains the process behind the finding stated in the second sentence.`,
-              `It provides evidence supporting the assumption described in the first sentence.`,
-              `It introduces a term that the text goes on to define in the final sentence.`,
-              `It proposes a solution to the traffic problem described earlier in the text.`,
+              `The speaker praises the tree's beauty and then mourns that it has been cut down.`,
+              `The speaker describes the tree in winter and then describes its renewal in spring.`,
+              `The speaker asks the tree a question and then imagines how the tree would answer.`,
+              `The speaker compares the tree with a person and then rejects that comparison.`,
             ],
-            correctAnswer: 0,
-            explanation: `The second sentence says the data contradict the old assumption, and the third explains how that happens: wider highways make driving easier, more people drive, and traffic returns. It undercuts the first sentence's assumption rather than supporting it, the term "induced demand" is named only in the final sentence (which labels the process rather than defining a new term), and no solution is proposed.`,
+            correctAnswer: 1,
+            explanation: `The first two lines picture the bare tree through winters, and the last two describe it growing green again each spring. The tree is still standing, the speaker asks no question, and although the tree is compared with "a hand," the comparison is never rejected.`,
           },
           {
-            question: `Before refrigerators, many households kept food cold with ice cut from frozen lakes in winter and stored in insulated icehouses. By the mid-1800s, ships carried this "natural ice" from New England to ports as distant as India. The trade collapsed within a few decades, as factories learned to make ice cheaply wherever it was needed.
+            question: `The following text is from a short story. Ana is a violinist preparing for an audition.
 
-Which choice best states the main purpose of the text?`,
+For weeks Ana had practiced the concerto's opening until her fingers moved through it without her. Now, in the waiting room, she tried to run it in her head and found nothing there, only the hum of the radiator and the muffled sound of someone else's scales through the wall. She looked down at her hands. They, at least, seemed calm.
+
+Which choice best describes the function of the last two sentences in the text as a whole?`,
             options: [
-              `To argue that natural ice was safer to use than the ice that factories made`,
-              `To explain how the first electric refrigerators were invented and sold`,
-              `To show how New England's economy came to depend on shipping to India`,
-              `To describe the rise and decline of a trade in ice harvested from lakes`,
+              `They reveal that Ana has decided not to perform the concerto at the audition.`,
+              `They explain why the music from the next room is making it hard to concentrate.`,
+              `They show that Ana feels confident because she has practiced for many weeks.`,
+              `They suggest that Ana's trained hands may still hold what her anxious mind has lost.`,
             ],
             correctAnswer: 3,
-            explanation: `The text traces the ice trade from local icehouses to long-distance shipping and then to its collapse when factory ice became cheap, so it describes the trade's rise and decline. Safety is never compared, refrigerators are mentioned only as a time marker, and India is one destination, not evidence that New England's economy depended on it.`,
-          },
-          {
-            question: `Art historians have long credited painter Clara Voss with inventing the "split view," a technique that shows the inside and outside of a building in a single image. But sketchbooks recently discovered in a Vienna attic show her teacher, Emil Hartung, using the technique fifteen years earlier. Voss may still deserve credit for making the split view famous; she may not deserve credit for inventing it.
-
-Which choice best describes the function of the last sentence in the text as a whole?`,
-            options: [
-              `It rejects the new evidence entirely and restores Voss's place as the technique's sole inventor.`,
-              `It explains why Hartung's sketchbooks remained hidden in an attic for so long.`,
-              `It distinguishes between two kinds of credit in light of the evidence just described.`,
-              `It suggests that Hartung learned the split view from his student, Clara Voss.`,
-            ],
-            correctAnswer: 2,
-            explanation: `After the sketchbook evidence, the last sentence separates credit for popularizing the technique (Voss may keep it) from credit for inventing it (she may lose it). It accepts the new evidence rather than rejecting it, gives no reason the sketchbooks were hidden, and the evidence points the other way: Hartung used the technique before Voss.`,
+            explanation: `Her mind goes blank ("found nothing there"), but her hands, which had learned the piece "without her," seem calm; "at least" sets the hands against her anxious mind. Nothing suggests she will skip the concerto. The scales are part of the scene, not given as the cause of her blankness, and "at least" signals that only her hands are calm, not that she feels confident.`,
           },
         ],
       },
@@ -162,19 +147,24 @@ Which choice best describes the function of the last sentence in the text as a w
     {
       id: 'tsp6-dropdown',
       type: 'dropdown-select' as const,
-      content: '**Trap Check** — Select the correct answer.',
+      content: `**Trap Check** — Select the correct answer.`,
       exercise: {
         dropdowns: [
-          '"To prove that..." for a text that only reports one study is usually [too strong|too narrow|correct|too broad]',
-          'A choice whose first half fits but whose second half does not is [wrong|correct|partly correct and acceptable|the best choice]',
-          'A choice that is true in real life but not stated in the text is [outside the text|the best answer|a strong inference|too narrow]',
-          'A choice saying a sentence "supports" a claim it actually "challenges" has [the relationship reversed|too narrow a scope|too weak a verb|the right idea]',
+          `A choice that names a real job, but one done by a different sentence, has [the wrong target|too weak a verb|the right idea|the relationship reversed]`,
+          `A choice whose first half fits but whose second half does not is [wrong|correct|partly correct and acceptable|the best choice]`,
+          `A choice that is true in real life but not stated in the text is [outside the text|the best answer|a strong inference|too narrow]`,
+          `A choice saying a sentence "supports" a claim it actually "challenges" has [the relationship reversed|too narrow a scope|too weak a verb|the right idea]`,
         ],
-        correctAnswers: ['too strong', 'wrong', 'outside the text', 'the relationship reversed'],
-        hint1: 'One study rarely proves anything.',
-        hint2: 'Every part of a choice must be true.',
-        hint3: 'Answer from the text, not from the world.',
-        explanation: 'Overclaiming verbs are too strong. A half-right choice is wrong. Real-world truths that the text never states are outside the text. Supports-vs-challenges mix-ups reverse the relationship.',
+        correctAnswers: [
+          `the wrong target`,
+          `wrong`,
+          `outside the text`,
+          `the relationship reversed`,
+        ],
+        hint1: `Check which sentence actually does the job.`,
+        hint2: `Every part of a choice must be true.`,
+        hint3: `Answer from the text, not from the world.`,
+        explanation: `A job done by another sentence is the wrong target. A half-right choice is wrong. Real-world truths that the text never states are outside the text. Supports-vs-challenges mix-ups reverse the relationship.`,
       },
     },
     {
@@ -184,14 +174,10 @@ Which choice best describes the function of the last sentence in the text as a w
 
 | Trap | Quick test |
 |---|---|
-| Too strong | Does the author really prove, argue, or reject? |
-| Wrong size | Does the choice cover the whole text, and only the text? |
+| Half right | Test every beat to the last word |
+| Reversed | Supports or challenges? Confirms or complicates? |
 | Content, not function | Does the choice name a job, or just repeat the sentence? |
-| Reversed | Supports or challenges? Which sentence? |
-| Outside the text | Can you point to the words that support it? |
-| Half-right | Test every half to the last word |
-
-*Next: Mixed Practice and Test Strategy →*`,
+| Literary turn | Find the turn; the target sets it up, is it, or shows its result |`,
     },
   ],
 }

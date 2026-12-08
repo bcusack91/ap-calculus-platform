@@ -4,162 +4,146 @@ export const satExpressionPart6Data = {
     {
       id: 'ei6-intro',
       type: 'text' as const,
-      content: `# Rhetorical Synthesis III: Comparisons and Audience
+      content: `# Rhetorical Synthesis
 
-**Part 6 of 7 — Rhetorical Synthesis: Comparisons and Audience**
+**Part 3 of 3 — Comparisons**
 
-Comparison goals are the most common synthesis goals on the SAT, and they have the most precise requirements.
+Comparison goals are the most common synthesis goals, and their requirements are exact.
 
 ### What a Comparison Sentence Must Contain
 
 | Goal | Required |
 |---|---|
 | **Emphasize a similarity** between X and Y | Both X and Y + a feature they share |
-| **Emphasize a difference** between X and Y | Both X and Y + the feature on which they differ |
-| **Contrast** X's A with Y's A | Both, compared on **that** feature |
+| **Emphasize a difference** between X and Y | Both X and Y + a feature on which they differ |
+
+If the goal names the feature ("a difference in *height*"), the sentence must use that feature.
 
 ### Three Ways a Comparison Choice Fails
 
-1. **One-sided:** describes only X (or only Y), however vividly.
-2. **Wrong feature:** compares X and Y, but on a feature the goal did not name (their sizes when the goal asked about their diets).
-3. **Wrong direction:** states a similarity when the goal asked for a difference, or the reverse.
+1. **One-sided:** only X or only Y.
+2. **Wrong feature:** X and Y compared on a feature the goal did not name.
+3. **Wrong direction:** a similarity when the goal asked for a difference, or the reverse.
 
-### Structure Words That Signal Each
+### Worked Example
 
-| Similarity | Difference |
+> While researching a topic, a student has taken the following notes:
+> - Arctic terns migrate about 70,000 kilometers round trip each year.
+> - They stop to feed along the way.
+> - Bar-tailed godwits fly about 12,000 kilometers from Alaska to New Zealand.
+> - They make the whole flight without stopping to eat or rest.
+>
+> The student wants to emphasize a difference in how the two birds make their journeys. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+
+**Checklist:** both birds + how they travel + a difference.
+
+| Choice | Verdict |
 |---|---|
-| both… and…, like X, Y…, similarly | whereas, while, unlike X, Y…, but |
-
-These words help you scan, but check the content: "while" in "Venus is hot, while Mars is cold" is a difference, and the goal may have asked about their atmospheres.
-
-### Audience Cues, Revisited
-
-| Goal mentions… | The sentence should… |
-|---|---|
-| an audience **unfamiliar** with X | identify X ("X, a gene-editing tool, …") |
-| an audience **already familiar** with X | skip the definition and give something new |
-| no audience at all | follow the goal's verb alone |`
+| "Arctic terns stop to feed along their route, but godwits fly the whole way without stopping." | **Correct.** Both birds, one feature (stopping), a difference. |
+| "Arctic terns fly about 70,000 kilometers a year, while godwits fly about 12,000 on their route." | Wrong feature: a difference, but in how *far*, not how. The hardest to reject. |
+| "Godwits fly about 12,000 kilometers from Alaska to New Zealand without stopping to eat." | One-sided. No terns. |
+| "Both Arctic terns and godwits migrate many thousands of kilometers." | Wrong direction. A similarity. |`
     },
     {
       id: 'ei6-quiz',
       type: 'multiple-choice' as const,
-      content: '**Comparison and Audience Practice** 🎯',
+      content: '**Comparison Practice**',
       exercise: {
         questions: [
           {
-            question: `While researching a topic, a student has taken the following notes: • The Nile River flows north through northeastern Africa into the Mediterranean Sea. • It is about 6,650 kilometers long. • The Amazon River flows east through South America into the Atlantic Ocean. • It carries more water than any other river on Earth. The student wants to emphasize a difference in the direction the two rivers flow. Which choice most effectively uses relevant information from the notes to accomplish this goal?`,
-            options: ['The Nile flows north to the Mediterranean, whereas the Amazon flows east to the Atlantic.', 'The Nile is about 6,650 kilometers long, while the Amazon carries the most water of any river.', 'The Nile flows north through northeastern Africa and empties into the Mediterranean Sea.', 'Both the Nile and the Amazon flow across a continent and empty into a sea or an ocean.'],
-            correctAnswer: 0,
+            question: `While researching a topic, a student has taken the following notes:
+- The Nile River flows north through northeastern Africa into the Mediterranean Sea.
+- It is about 6,650 kilometers long.
+- The Amazon River flows east through South America into the Atlantic Ocean.
+- It carries more water than any other river on Earth.
+
+The student wants to emphasize a difference in the direction the two rivers flow. Which choice most effectively uses relevant information from the notes to accomplish this goal?`,
+            options: ['The Nile is about 6,650 kilometers long, while the Amazon carries the most water of any river.', 'The Nile flows north through northeastern Africa and empties into the Mediterranean Sea.', 'Both the Nile and the Amazon flow across a continent and empty into a sea or an ocean.', 'The Nile flows north to the Mediterranean, whereas the Amazon flows east to the Atlantic.'],
+            correctAnswer: 3,
             explanation: `The goal names the feature, direction of flow, and needs both rivers. Only the north-versus-east sentence does both. The length-and-volume sentence is a difference on the wrong features, the Nile sentence is one-sided, and the both-rivers sentence states a similarity.`
           },
           {
-            question: `While researching a topic, a student has taken the following notes: • CRISPR is a gene-editing tool adapted from a bacterial defense system. • It uses a guide molecule to find a specific DNA sequence and an enzyme to cut it. • In 2023, the first CRISPR-based therapy was approved in the United Kingdom and the United States. • The therapy, which treats sickle cell disease, edits a patient's own blood stem cells. The student wants to present a recent development to an audience already familiar with CRISPR. Which choice most effectively uses relevant information from the notes to accomplish this goal?`,
-            options: ['In 2023, a CRISPR therapy that edits blood stem cells was approved for sickle cell disease.', 'CRISPR, a gene-editing tool adapted from a bacterial defense system, can cut DNA.', 'CRISPR uses a guide molecule to find a specific DNA sequence and an enzyme to cut it.', 'Adapted from a bacterial defense system, CRISPR is a tool that scientists use to edit genes.'],
-            correctAnswer: 0,
-            explanation: `Two requirements: the information must be recent, and it must not waste a familiar reader's time on basics. Only the 2023 approval is recent. The other three explain what CRISPR is or how it works, which a familiar audience already knows.`
+            question: `While researching a topic, a student has taken the following notes:
+- Venus has a thick atmosphere made mostly of carbon dioxide.
+- Its surface temperature is about 465°C.
+- Mars has a thin atmosphere that is also made mostly of carbon dioxide.
+- Its average surface temperature is about −60°C.
+
+The student wants to emphasize a similarity between Venus and Mars. Which choice most effectively uses relevant information from the notes to accomplish this goal?`,
+            options: ['Venus has a thick atmosphere, while the atmosphere of Mars is quite thin.', 'Venus and Mars each have an atmosphere made mostly of carbon dioxide.', 'The surface of Venus is about 465°C, but Mars averages about −60°C.', 'Mars has a thin atmosphere that is made mostly of carbon dioxide.'],
+            correctAnswer: 1,
+            explanation: `A similarity needs both planets and a shared feature: both atmospheres are mostly carbon dioxide. The thick-versus-thin and hot-versus-cold sentences are differences, and the Mars sentence describes only one planet.`
           }
         ]
-      }    },
+      }
+    },
     {
       id: 'ei6-text2',
       type: 'text' as const,
-      content: `## Deep Dive: Building and Breaking Comparisons
+      content: `## Comparisons in Disguise
 
-### Worked Example 1: Four Choices, One Goal
+Some goals compare without saying "difference." Ask: **which two things are set side by side?**
 
-**Notes:**
-- Arctic terns migrate about 70,000 kilometers round trip each year.
-- They stop to feed along the way.
-- Bar-tailed godwits fly about 12,000 kilometers from Alaska to New Zealand.
-- They make the whole flight without stopping to eat or rest.
-
-**Goal:** emphasize a difference in how the two birds make their journeys.
-
-| Choice | Verdict | Problem |
+| Goal wording | The two things | Needs |
 |---|---|---|
-| "Arctic terns stop to feed along their route, but godwits fly the whole way without stopping." | ✅ | Both birds, one feature (stopping) |
-| "Arctic terns fly about 70,000 kilometers a year, while godwits fly about 12,000." | ❌ | Both birds, but the feature is distance, not how they fly |
-| "Godwits fly about 12,000 kilometers from Alaska to New Zealand without stopping." | ❌ | One-sided |
-| "Both Arctic terns and godwits make migrations of many thousands of kilometers." | ❌ | Similarity, not difference |
+| emphasize a **change** over time | one thing at two dates | before **and** after |
+| emphasize that X **exceeded** (or fell short of) a plan | the plan and the outcome | both numbers |
+| emphasize an **advantage** of X over Y | X and Y | both, on a feature where X, not Y, wins |
+| emphasize how small X is **for** its effect | two measures of X | both measures |
 
-The distance choice is the hardest to reject: it *is* a difference between the birds. It is not the difference the goal asked for.
+### Worked Example
 
-### Worked Example 2: Same Fact, Two Audiences
+> While researching a topic, a student has taken the following notes:
+> - The California condor is the largest land bird in North America.
+> - In 1982, only 22 condors were alive.
+> - A captive-breeding program for the species began in the 1980s.
+> - By 2022, the population had grown to more than 500.
+> - Lead poisoning remains a threat to wild condors.
+>
+> The student wants to emphasize the change in the condor population over time. Which choice most effectively uses relevant information from the notes to accomplish this goal?
 
-| Audience | Sentence |
+**Checklist:** the number before + the number after.
+
+| Choice | Verdict |
 |---|---|
-| Unfamiliar with tardigrades | "Tardigrades, microscopic animals that live in moss and soil, can survive years without water." |
-| Familiar with tardigrades | "In the tun state, tardigrades can survive years without water." |
-
-The first sentence spends words identifying the animal; the second assumes the reader knows it.
-
-### Comparison Checklist
-
-| Check | Question |
-|---|---|
-| Both? | Are both X and Y in the sentence? |
-| Feature? | Is it the feature the goal names? |
-| Direction? | Similarity or difference, as the goal asks? |`
+| "Only 22 California condors were alive in 1982, but by 2022 the population had grown to more than 500." | **Correct.** Two dates, two numbers. |
+| "By 2022, the population of the California condor had grown to more than 500 birds in all." | One-sided. One number shows no change. |
+| "A captive-breeding program for the California condor began in the 1980s, when only 22 birds were alive." | Wrong. No "after." |
+| "The California condor, North America's largest land bird, still faces lead poisoning." | Wrong. Off-goal. |`
     },
     {
       id: 'ei6-quiz2',
       type: 'multiple-choice' as const,
-      content: '**Comparisons and Audience Challenge** 🎯',
+      content: '**Comparisons Challenge**',
       exercise: {
         questions: [
           {
-            question: `While researching a topic, a student has taken the following notes: • Venus has a thick atmosphere made mostly of carbon dioxide. • Its surface temperature is about 465°C. • Mars has a thin atmosphere that is also made mostly of carbon dioxide. • Its average surface temperature is about −60°C. The student wants to emphasize a similarity between Venus and Mars. Which choice most effectively uses relevant information from the notes to accomplish this goal?`,
-            options: ['Venus and Mars each have an atmosphere made mostly of carbon dioxide.', 'Venus has a thick atmosphere, while the one on Mars is quite thin.', 'The surface of Venus is about 465°C, but Mars averages about −60°C.', 'Mars has a thin atmosphere that is made mostly of carbon dioxide.'],
-            correctAnswer: 0,
-            explanation: `A similarity needs both planets and a shared feature: both atmospheres are mostly carbon dioxide. The thick-versus-thin and hot-versus-cold sentences are differences, and the Mars sentence describes only one planet.`
+            question: `While researching a topic, a student has taken the following notes:
+- Blue whales are the largest animals known to have lived.
+- An adult can be about 30 meters long.
+- Blue whales feed almost entirely on krill, tiny shrimplike animals.
+- An adult can eat several tons of krill a day during feeding season.
+
+The student wants to emphasize the contrast between the size of blue whales and the size of the animals they eat. Which choice most effectively uses relevant information from the notes to accomplish this goal?`,
+            options: ['Blue whales, the largest animals known, can be about 30 meters long as adults.', 'Blue whales, up to 30 meters long, eat several tons of food a day in feeding season.', 'At up to about 30 meters long, blue whales feed almost entirely on tiny krill.', 'Blue whales feed almost entirely on krill, which are small, shrimplike animals.'],
+            correctAnswer: 2,
+            explanation: `A contrast in size needs both sizes: the whale's enormous length and its food's tiny size. Only the 30-meters-and-tiny-krill sentence has both. The largest-animals sentence gives the whale's size alone, the several-tons sentence never says the food is small, and the shrimplike-animals sentence never says the whale is large.`
           },
           {
-            question: `While researching a topic, a student has taken the following notes: • The Great Green Wall is an African-led project launched in 2007. • It aims to restore degraded land across the Sahel, a region just south of the Sahara. • It is planned to stretch about 8,000 kilometers across the continent. • Supporters hope it will create jobs and slow the spread of the desert. The student wants to introduce the Great Green Wall to an audience unfamiliar with it. Which choice most effectively uses relevant information from the notes to accomplish this goal?`,
-            options: ['The Great Green Wall is an African-led project to restore land in the Sahel.', 'Supporters hope the Great Green Wall will create jobs and slow the desert\'s spread.', 'The Sahel, a region just south of the Sahara, is where the Great Green Wall lies.', 'Since 2007, work on the Great Green Wall has continued across much of the continent.'],
-            correctAnswer: 0,
-            explanation: `An unfamiliar reader needs to know what the Great Green Wall is: an African-led land-restoration project. The supporters sentence and the since-2007 sentence assume the reader already knows what the project is, and the Sahel sentence identifies the region, not the project.`
-          },
-          {
-            question: `While researching a topic, a student has taken the following notes: • Emperor penguins breed during the Antarctic winter. • They are the largest penguin species, standing about 1.1 meters tall. • Little penguins breed in southern Australia and New Zealand. • They are the smallest penguin species, standing about 33 centimeters tall. The student wants to contrast the heights of the two species. Which choice most effectively uses relevant information from the notes to accomplish this goal?`,
-            options: ['Emperor penguins stand about 1.1 meters tall, while little penguins stand about 33 centimeters.', 'Emperor penguins breed in Antarctica, while little penguins breed in Australia and New Zealand.', 'The little penguin is the smallest penguin species, standing about 33 centimeters tall.', 'Emperor penguins, the largest penguin species, breed during the Antarctic winter.'],
-            correctAnswer: 0,
-            explanation: `The contrast must cover both species on the named feature, height. Only the 1.1-meters-versus-33-centimeters sentence does. The breeding sentence contrasts the wrong feature, and the other two describe one species each.`
+            question: `While researching a topic, a student has taken the following notes:
+- A dugout canoe is carved from a single log.
+- A birchbark canoe is made by stretching sheets of bark over a light wooden frame.
+- A dugout can last for decades, while birchbark tears easily on rocks and must be patched often.
+- A birchbark canoe is light enough for one person to carry overland between lakes.
+- A dugout of the same length can weigh several times as much.
+
+The student wants to emphasize an advantage of the birchbark canoe over the dugout canoe. Which choice most effectively uses relevant information from the notes to accomplish this goal?`,
+            options: ['A dugout canoe can last for decades, while a birchbark canoe tears easily on rocks and must often be patched up.', 'A birchbark canoe can be carried overland by one person, while a dugout of the same length is several times heavier.', 'A dugout canoe is carved from a single log, while a birchbark canoe is made of bark stretched over a light wooden frame.', 'Both the dugout canoe and the birchbark canoe were built from trees, one from a single log and one from sheets of bark.'],
+            correctAnswer: 1,
+            explanation: `The sentence must compare the two canoes on a feature where birchbark comes out ahead, and weight is the only one: one person can carry it. The lasts-for-decades sentence compares the canoes but shows an advantage of the dugout. The single-log sentence is a difference in construction with no advantage either way, and the built-from-trees sentence is a similarity.`
           }
         ]
       }
-    },
-    {
-      id: 'ei6-dropdown',
-      type: 'dropdown-select' as const,
-      content: '**Comparison Check** — Select the correct answer.',
-      exercise: {
-        dropdowns: [
-          '"Emphasize a similarity" requires [both items and a shared feature|one item described in detail|two unrelated facts|the largest number in the notes]',
-          '"Whereas" signals a [difference|similarity|cause|example]',
-          'For an audience unfamiliar with X, the sentence should [identify what X is|skip any definition|quote an expert|use every note]',
-          'A contrast between two things must compare them on [the feature the goal names|any feature at all|the first note\'s topic|the most surprising fact]'
-        ],
-        correctAnswers: ['both items and a shared feature', 'difference', 'identify what X is', 'the feature the goal names'],
-        hint1: 'A similarity is something two things have in common.',
-        hint2: '"Whereas" sets two things against each other.',
-        hint3: 'An unfamiliar reader does not know what X is yet.',
-        explanation: 'A similarity needs both items and something they share. "Whereas" signals a difference. An unfamiliar audience needs X identified. A contrast must use the feature the goal names.'
-      }
-    },
-    {
-      id: 'ei6-summary',
-      type: 'text' as const,
-      content: `## Part 6 Summary
-
-| Concept | Key Rule |
-|---|---|
-| Similarity | Both items + a shared feature |
-| Difference / contrast | Both items + the feature the goal names |
-| One-sided trap | Describes only one item |
-| Wrong-feature trap | A real difference, but not the one asked for |
-| Unfamiliar audience | Identify X |
-| Familiar audience | Skip the basics; give something new |
-
-*Next: Expression of Ideas — Mixed Timed Practice →*`    }
+    }
   ]
 };

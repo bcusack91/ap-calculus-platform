@@ -1,0 +1,74 @@
+[
+  {
+    "part": 1,
+    "question": "The Inca Empire had no wheeled vehicles and no iron tools, yet it maintained thousands of miles of roads through the Andes. Where the roads met river gorges, Inca engineers hung bridges made of twisted grass rope. Nearby villages rewove the cables every year, so the bridges stayed in use for centuries.\n\nWhich choice best states the main idea of the text?",
+    "options": [
+      "Villages near each Inca bridge rewove its grass cables once every year.",
+      "With grass rope and yearly repairs, the Inca kept bridges in use for centuries.",
+      "Ancient empires depended on roads to move their goods and their armies.",
+      "Inca bridges of grass rope were stronger than the modern bridges made of steel."
+    ],
+    "correctAnswer": 1,
+    "explanation": "The text explains how the Inca carried their roads across gorges: grass-rope bridges, rewoven every year, that lasted for centuries. The yearly reweaving is one supporting detail (too narrow), the choice about ancient empires is far broader than the text, and no comparison with steel bridges is made."
+  },
+  {
+    "part": 1,
+    "question": "It is often said that goldfish have a memory of only a few seconds. Experiments suggest otherwise. In one, goldfish learned to push a lever for food, and when the lever was set to work for only one hour each day, the fish learned to gather near it at that hour. Some still performed the task months later.\n\nWhich choice best states the main idea of the text?",
+    "options": [
+      "Experiments show that goldfish remember far longer than is commonly believed.",
+      "Goldfish have a memory that lasts for no more than a few seconds at a time.",
+      "Goldfish can be trained to push a lever in order to receive their food.",
+      "Goldfish are more intelligent than most of the other fish kept as pets."
+    ],
+    "correctAnswer": 0,
+    "explanation": "The text states a common belief and then turns with \"Experiments suggest otherwise\": the goldfish remembered a task for months. The few-second memory is the belief being corrected, the lever is one piece of evidence (too narrow), and the text never compares goldfish with other fish."
+  },
+  {
+    "part": 2,
+    "question": "The first lighthouse keeper at Point Harlan, Agnes Doyle, kept a daily log from 1871 to 1903. Most entries record only wind and weather. But Doyle also noted every ship that passed, and historians now use her log to trace how steamships gradually replaced sailing vessels along the coast.\n\nAccording to the text, what is true about most of the entries in Doyle's log?",
+    "options": [
+      "They describe the steamships that Doyle watched being built.",
+      "They were added by historians in the years after 1903.",
+      "They follow Doyle's daily routine inside the lighthouse.",
+      "They are limited to notes about wind and weather conditions."
+    ],
+    "correctAnswer": 3,
+    "explanation": "The second sentence says most entries \"record only wind and weather\". Steamships appear in the text as passing ships, not ships being built, and historians use the log; they did not write it. Doyle's routine inside the lighthouse is never mentioned."
+  },
+  {
+    "part": 2,
+    "question": "Leafcutter ants cannot digest the leaves they carry back to the nest. Instead, they chew the leaves into a pulp and use it to grow a fungus in underground chambers. The fungus is what the colony eats.\n\nBased on the text, why do leafcutter ants collect leaves?",
+    "options": [
+      "To eat the leaves once they have been chewed into a pulp",
+      "To line the walls of their underground chambers",
+      "To grow the fungus that the colony uses as food",
+      "To hide the entrance of the nest from predators"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The text says the ants use the leaf pulp \"to grow a fungus\" and that the fungus \"is what the colony eats\". The first sentence rules out eating the leaves themselves. Lining the chambers and hiding the nest are not mentioned anywhere in the text."
+  },
+  {
+    "part": 3,
+    "question": "The following text is from a short story.\n\nSam had begged for the telescope for a year. Now that it stood assembled on the porch, he found he could not make it show him anything but a gray blur, and after an hour he sat down on the steps beside it, wondering how to tell his father it had been worth the money.\n\nWhich choice best states the main idea of the text?",
+    "options": [
+      "Sam is let down by a gift he long wanted and uneasy about saying so.",
+      "Sam's father refuses to help him set up the telescope on the porch.",
+      "Sam spends a happy hour studying the planets through his new telescope.",
+      "Patience is needed by anyone who hopes to master a difficult new skill."
+    ],
+    "correctAnswer": 0,
+    "explanation": "Sam wanted the telescope for a year, sees only a gray blur, and wonders how to tell his father it was worth the money: disappointment plus unease. His father never refuses anything, Sam sees no planets, and the choice about patience is a general moral, not a summary of what happens to Sam."
+  },
+  {
+    "part": 3,
+    "question": "The following text is Christina Rossetti's 1872 poem \"Who Has Seen the Wind?\"\n\nWho has seen the wind? / Neither I nor you: / But when the leaves hang trembling, / The wind is passing through.\n\nWho has seen the wind? / Neither you nor I: / But when the trees bow down their heads, / The wind is passing by.\n\nWhich choice best states the main idea of the text?",
+    "options": [
+      "The speaker fears the harm that a strong wind can do to trees.",
+      "The wind cannot be seen, but its effects show that it is there.",
+      "The trees bow their heads out of respect for people walking by.",
+      "The speaker and the listener disagree about what the wind is."
+    ],
+    "correctAnswer": 1,
+    "explanation": "Each stanza says no one has seen the wind, then turns with \"But\" to trembling leaves and bowing trees that show it passing. The poem expresses no fear. The trees bow because of the wind, not out of respect, and \"Neither I nor you\" shows the speaker and listener in the same position, not in disagreement."
+  }
+]

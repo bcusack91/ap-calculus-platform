@@ -1,0 +1,74 @@
+[
+  {
+    "part": 1,
+    "question": "Ornithologist Carys Bowen hung pairs of feeders in a garden, one red and one blue, each filled with the same sugar solution. She swapped the two feeders' positions every day. Over a month, hummingbirds made about three times as many visits to the red feeders as to the blue ones. Bowen's results suggest that the hummingbirds ______\n\nWhich choice most logically completes the text?",
+    "options": [
+      "preferred the taste of the solution in red feeders.",
+      "were drawn to the feeders partly by their color.",
+      "returned to the same spot in the garden each day.",
+      "are unable to see objects that are colored blue."
+    ],
+    "correctAnswer": 1,
+    "explanation": "The solution was the same and the positions were swapped daily, so color is the difference left to explain the extra visits. Taste is ruled out because both feeders held the same solution, and position is ruled out by the daily swap. Being unable to see blue is too strong: the birds did visit the blue feeders, only less often."
+  },
+  {
+    "part": 1,
+    "question": "A lighthouse keeper's logbook covering 1871 to 1881 survives in a maritime museum. The keeper recorded the weather and the state of the lamp every day without fail. In ten years of entries he mentions a visitor only twice, and both times he underlines the date as though it were a holiday.\n\nBased on the text, what does the text most strongly suggest about the keeper's post?",
+    "options": [
+      "It was a place where he seldom had any company.",
+      "It was closed to the public by a government order.",
+      "It was visited often by the crews of passing ships.",
+      "It left him too busy to keep a regular record."
+    ],
+    "correctAnswer": 0,
+    "explanation": "Two visitors in ten years, each treated as a special occasion, point to an isolated post. Frequent visits by ships' crews is the reverse of what the entries show, and being too busy to keep records contradicts the daily entries. A government order is a reason the text never gives."
+  },
+  {
+    "part": 2,
+    "question": "Education researcher Olu Bankole found that children from homes with more than 100 books scored higher on reading tests than children from homes with few books. Bankole also found, however, that parents in the book-filled homes read aloud to their children far more often. Bankole therefore cautions that the higher scores ______\n\nWhich choice most logically completes the text?",
+    "options": [
+      "prove that owning books has no effect on reading skill.",
+      "show that being read to lowers children's test scores.",
+      "cannot be credited simply to having many books at home.",
+      "depend on which kinds of books a household has bought."
+    ],
+    "correctAnswer": 2,
+    "explanation": "Homes with many books also had more reading aloud, so either one could explain the higher scores. The safe conclusion is that the books alone cannot take the credit. Saying books have no effect is too strong, and the claim that reading aloud lowers scores reverses the pattern in the text."
+  },
+  {
+    "part": 2,
+    "question": "Residents suspected that a paper mill on the north shore was the main source of the phosphorus polluting Lake Senna. If it were, phosphorus levels should be highest near the mill and fall with distance from it. Chemist Ana Petrovic sampled the water at twenty points. The highest levels were along the south shore, where streams drain farm fields, and the lowest were near the mill. Petrovic's samples suggest that ______\n\nWhich choice most logically completes the text?",
+    "options": [
+      "the mill releases more phosphorus than residents had feared.",
+      "the farm fields near the lake are not treated with fertilizer.",
+      "the phosphorus in the lake poses little danger to its fish.",
+      "the mill is probably not the lake's main phosphorus source."
+    ],
+    "correctAnswer": 3,
+    "explanation": "If the mill were the main source, levels would peak near it, but they were lowest there and highest by the farm streams. That weakens the residents' suspicion. The option about the mill releasing more than feared is reversed, and the danger to fish is a subject the text never raises."
+  },
+  {
+    "part": 3,
+    "question": "A reporter interviewed the owners of 40 bakeries in one city about their costs. Twenty-nine said that flour and other ingredients had become their largest expense in the past year, overtaking rent. The other eleven named rent or wages as their largest expense.\n\nBased on the text, what does the text most strongly suggest about the bakeries in the reporter's survey?",
+    "options": [
+      "For most of them, ingredients now cost more than rent does.",
+      "All of them will need to raise their prices within the year.",
+      "For most of them, rent has fallen over the past year.",
+      "Few of them regard the cost of ingredients as a concern."
+    ],
+    "correctAnswer": 0,
+    "explanation": "Twenty-nine of forty owners said ingredients had overtaken rent as their largest expense, which is most of the bakeries surveyed. \"All of them\" raising prices is too strong and predicts something the text does not mention. Rent falling is an unsupported reason: ingredients can overtake rent without rent going down."
+  },
+  {
+    "part": 3,
+    "question": "The following text is from an original short story.\n\nNell read the invitation a third time, as if the date might have changed. She tried on the green dress, then the grey, then the green again. At the mirror she practiced saying \"How lovely to see you\" until it stopped sounding like a question.\n\nBased on the text, what does the text most strongly suggest about Nell?",
+    "options": [
+      "She has decided that she will not attend the event after all.",
+      "She is nervous about the event she has been invited to.",
+      "She is annoyed that the invitation reached her so late.",
+      "She is certain that she will enjoy seeing the other guests."
+    ],
+    "correctAnswer": 1,
+    "explanation": "Rereading the invitation, changing dresses repeatedly, and rehearsing a greeting are the actions of someone uneasy about an event she plans to attend. Deciding not to go contradicts the preparation, and being certain she will enjoy it does not fit a greeting that at first sounds \"like a question.\""
+  }
+]

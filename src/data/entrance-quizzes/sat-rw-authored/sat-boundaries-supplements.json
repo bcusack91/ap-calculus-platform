@@ -1,0 +1,74 @@
+[
+  {
+    "part": 1,
+    "question": "The okapi ______ was unknown to European scientists until 1901.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "okapi, a forest relative of the giraffe",
+      "okapi, a forest relative of the giraffe,",
+      "okapi a forest relative of the giraffe,",
+      "okapi a forest relative of the giraffe"
+    ],
+    "correctAnswer": 1,
+    "explanation": "\"A forest relative of the giraffe\" is extra information: remove it and \"The okapi was unknown to European scientists until 1901\" still stands. Extra information needs a comma on both sides. One comma leaves the pair incomplete, and no commas run the description into the sentence."
+  },
+  {
+    "part": 1,
+    "question": "The ______ wrote her first novel, Frankenstein, before she turned twenty.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "author Mary Shelley",
+      "author, Mary Shelley,",
+      "author Mary Shelley,",
+      "author, Mary Shelley"
+    ],
+    "correctAnswer": 0,
+    "explanation": "\"The author\" alone does not say who, so the name is essential and takes no commas. A pair of commas treats the name as removable, which leaves \"The author wrote her first novel\" with no one identified. A single comma after \"Shelley\" separates the subject from its verb."
+  },
+  {
+    "part": 2,
+    "question": "After the river flooded in ______ rebuilt the bridge on higher ground.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "1936 the town",
+      "1936; the town",
+      "1936, the town",
+      "1936, the town,"
+    ],
+    "correctAnswer": 2,
+    "explanation": "\"After the river flooded in 1936\" is an opener, and one comma marks where it ends and the main statement begins. A semicolon needs a complete sentence before it, and the opener is not one. A comma after \"town\" separates the subject from its verb, \"rebuilt.\""
+  },
+  {
+    "part": 2,
+    "question": "Honeybees collect ______ from the plants they visit.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "nectar, pollen, and, resin",
+      "nectar pollen and resin",
+      "nectar, pollen, and resin,",
+      "nectar, pollen, and resin"
+    ],
+    "correctAnswer": 3,
+    "explanation": "A list of three takes a comma after each of the first two items and nothing more. A comma after \"and\" or after the last item has no job to do, and with no commas the three items run together."
+  },
+  {
+    "part": 3,
+    "question": "The oldest trees in the ______ more than two thousand years old.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "grove are",
+      "grove, are",
+      "grove: are",
+      "grove—are"
+    ],
+    "correctAnswer": 0,
+    "explanation": "\"The oldest trees in the grove\" is the subject and \"are\" is its verb, and no single mark goes between a subject and its verb. The comma, the colon and the dash all split them."
+  },
+  {
+    "part": 3,
+    "question": "The trail climbs through forests ______ before reaching the summit.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "of, pine and cedar",
+      "of pine, and cedar",
+      "of pine and cedar",
+      "of pine and cedar,"
+    ],
+    "correctAnswer": 2,
+    "explanation": "No comma follows a preposition such as \"of,\" and two items joined by \"and\" take no comma between them. A comma after \"cedar\" would be a single mark with nothing to pair with, cutting off \"before reaching the summit\" for no reason."
+  }
+]

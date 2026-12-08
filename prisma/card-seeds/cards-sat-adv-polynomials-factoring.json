@@ -1,0 +1,107 @@
+[
+ {
+  "topicSlug": "sat-polynomials-factoring-advanced",
+  "front": "A polynomial's graph crosses the $x$-axis at $-2$ and $5$ and touches it without crossing at $1$. Which factored form fits?",
+  "back": "Each $x$-intercept $c$ gives a factor $(x - c)$, so $(x + 2)$ and $(x - 5)$. An intercept where the graph touches and turns back needs an even power, so $(x - 1)^{2}$: $f(x) = a(x + 2)(x - 5)(x - 1)^{2}$. Planted: sign-flipped factors such as $(x - 2)(x + 5)$, and $(x - 1)$ to the first power, which would make the graph cross at $1$."
+ },
+ {
+  "topicSlug": "sat-polynomials-factoring-advanced",
+  "front": "For a positive constant $n$, $x - n$ is a factor of a cubic in which $n$ appears in several coefficients. What is the first move, and which value is never the answer?",
+  "back": "Substitute $x = n$ and set the result equal to $0$: the higher powers of $n$ usually cancel and leave a one-line equation. Example: $x^{3} - nx^{2} + 2x - 10$ at $x = n$ is $2n - 10$, so $n = 5$. The value of $n$ is always among the choices, but the question asks for something else, such as a zero of the finished polynomial.",
+  "renameFrom": "\"$x - 2$ is a factor of $x^{3} + kx^{2} - 7x + 2$. Find the sum of the two zeros OTHER than $x = 2$.\""
+ },
+ {
+  "topicSlug": "sat-polynomials-factoring-advanced",
+  "front": "\"When $4x^{3} - 5x^{2} + kx - 6$ is divided by $x - 1$, the remainder is $3$. Find $k$.\"",
+  "back": "Remainder theorem, no division: $P(1) = k - 7$, set equal to $3$, so $k = 10$. Long division here burns two minutes on a fifteen-second item. The trap is setting $P(1) = 0$ out of habit (giving $7$) when the stem stated a NONZERO remainder; $3$ is the remainder echoed back."
+ },
+ {
+  "topicSlug": "sat-polynomials-factoring-advanced",
+  "front": "A table shows $p(-1) = 0$, $p(2) = 5$, and $p(4) = 0$ for a polynomial $p$. What must be true?",
+  "back": "Each zero in the table gives a factor: $p(-1) = 0$ means $(x + 1)$ is a factor, and $p(4) = 0$ means $(x - 4)$ is a factor. A nonzero value is a remainder, not a factor: dividing $p(x)$ by $(x - 2)$ leaves remainder $5$. Planted: $(x - 1)$ and $(x + 4)$ from reading the signs as written, and $(x - 2)$ offered as a factor."
+ },
+ {
+  "topicSlug": "sat-polynomials-factoring-advanced",
+  "front": "A student lists the zeros of $f(x) = x(2x + 5)(x - 4)$ as $0$, $\\frac{5}{2}$, and $-4$",
+  "back": "Sign-read error, the most common factored-form mistake. Set each factor equal to zero: $2x + 5 = 0$ gives $-\\frac{5}{2}$ and $x - 4 = 0$ gives $4$, so the zeros are $0$, $-\\frac{5}{2}$ and $4$. Reading each constant's sign as written produces the fully flipped list, which is a standard planted choice."
+ },
+ {
+  "topicSlug": "sat-polynomials-factoring-advanced",
+  "front": "A model's nonzero zeros are $x = 3$ and $x = 7$, where $x$ is in hundreds of chairs. The question asks for the positive difference between those levels in chairs. What is the answer, and which values are planted?",
+  "back": "The difference is $4$ hundred, so $400$ chairs. Planted: $4$ (the unconverted unit), $700$ (one level, not a difference) and $1{,}000$ (the sum of the levels). Reread the last sentence for which quantity and which unit it wants.",
+  "renameFrom": "\"$C(x) = x(x - 2)(x - 9)$, where $x$ is in HUNDREDS of lamps. What is the positive difference between the nonzero cost-zero levels, in LAMPS?\""
+ },
+ {
+  "topicSlug": "sat-polynomials-factoring-advanced",
+  "front": "Which zeros of $81x^{4} - 1$ are real, and why are there only two?",
+  "back": "Difference of squares twice: $(9x^{2} - 1)(9x^{2} + 1) = (3x - 1)(3x + 1)(9x^{2} + 1)$. The factor $9x^{2} + 1$ is never $0$, so the real zeros are $\\frac{1}{3}$ and $-\\frac{1}{3}$. Planted: $\\frac{1}{9}$, the value of $x^{2}$ with the last square root not taken, and $0$, the sum of the zeros when a difference is asked for.",
+  "renameFrom": "\"What is the sum of the squares of the REAL zeros of $81x^{4} - 16$?\""
+ },
+ {
+  "topicSlug": "sat-polynomials-factoring-advanced",
+  "front": "For $x \\ne 5$, $\\frac{x^{3} - 125}{x - 5}$ equals a quadratic. Which pattern gives that quadratic without dividing, and what is it?",
+  "back": "Difference of cubes: $a^{3} - b^{3} = (a - b)(a^{2} + ab + b^{2})$, so the quotient is $x^{2} + 5x + 25$. For a sum, $a^{3} + b^{3} = (a + b)(a^{2} - ab + b^{2})$. If the item then asks for the minimum value, complete the square and report the value, not the $x$ where it occurs.",
+  "renameFrom": "\"For $x \\ne 3$, $\\frac{x^{3} - 27}{x - 3}$ equals a quadratic $g(x)$. What is the MINIMUM VALUE of $g$?\""
+ },
+ {
+  "topicSlug": "sat-polynomials-factoring-advanced",
+  "front": "After dividing a known zero out of a cubic, you are left with a quadratic and are asked for the sum of the reciprocals of its two zeros. What is the fast route?",
+  "back": "Use $\\frac{1}{r} + \\frac{1}{s} = \\frac{r + s}{rs}$, read from the quotient's coefficients, with no need to find the zeros. Example: $x^{3} - 4x^{2} + x + 6$ with known zero $2$ leaves $x^{2} - 2x - 3$, so the answer is $\\frac{2}{-3} = -\\frac{2}{3}$. Planted: $2$, the sum of the zeros themselves, and $\\frac{2}{3}$, the sign flip.",
+  "renameFrom": "After dividing a known root out of a cubic, you are left with a quadratic — and asked to add together the reciprocals of its two solutions."
+ },
+ {
+  "topicSlug": "sat-polynomials-factoring-advanced",
+  "front": "An item asks for an expression equivalent to $\\frac{x^{2} + 5x + 9}{x + 2}$. How do you get it, and what are the traps?",
+  "back": "Rewrite the numerator around the divisor: $x^{2} + 5x + 9 = (x + 2)(x + 3) + 3$, so the expression equals $x + 3 + \\frac{3}{x + 2}$. Check the remainder with the remainder theorem: the numerator at $x = -2$ is $3$. Planted: $x + 3$ (remainder dropped), $x + 3 + \\frac{3}{x}$ (remainder over the wrong denominator), and a sign-flipped remainder."
+ },
+ {
+  "topicSlug": "sat-polynomials-factoring-advanced",
+  "front": "A polynomial $P(x)$ is divided by $4x - 3$. Which value of $x$ gives the remainder, and which wrong values are planted?",
+  "back": "Evaluate at the divisor's zero, $x = \\frac{3}{4}$: the remainder is $P\\left(\\frac{3}{4}\\right)$. The same value is substituted when $4x - 3$ is a factor. Planted: $P(3)$, which reads the divisor as $x - 3$, and $P\\left(-\\frac{3}{4}\\right)$, the sign of the zero flipped."
+ },
+ {
+  "topicSlug": "sat-polynomials-factoring-advanced",
+  "front": "A cubic has two unknown coefficients, and the item gives one factor and one remainder. How do you find the coefficients?",
+  "back": "Each fact is one linear equation: a factor $x - c$ gives $P(c) = 0$, and a remainder $r$ on division by $x - d$ gives $P(d) = r$. Solve the pair, then evaluate what the question asks; the two coefficients are planted choices. A comparison of two remainders works the same way: write each as a value of $P$ and set up one equation."
+ },
+ {
+  "topicSlug": "sat-polynomials-factoring-advanced",
+  "front": "A cubic is divided by $x^{2} + 5$ and the item asks about the remainder. Why does the remainder theorem not apply, and what do you do?",
+  "back": "The theorem covers linear divisors only. Build the quotient from the leading terms, multiply it by the divisor, and subtract: what is left is the linear remainder. Example: $x^{3} + 2x^{2} + 7x + 1$ divided by $x^{2} + 5$ has quotient $x + 2$ and remainder $(7x + 1) - (5x + 10) = 2x - 9$."
+ },
+ {
+  "topicSlug": "sat-polynomials-factoring-advanced",
+  "front": "For $ax^{3} + bx^{2} + cx + d$, what are the sum and the product of the three zeros, and why can an unknown middle coefficient be a decoy?",
+  "back": "The sum is $-\\frac{b}{a}$ and the product is $-\\frac{d}{a}$. If the unknown sits in a coefficient the formula does not use, no factor-theorem work is needed. Example: the zeros of $2x^{3} + 6x^{2} + kx - 8$ have product $4$ for every $k$."
+ },
+ {
+  "topicSlug": "sat-polynomials-factoring-advanced",
+  "front": "The cubic $x^{3} + ax^{2} + bx + c$ has a known constant term and two known zeros. How do you get $b$?",
+  "back": "The product of the three zeros is $-c$, which gives the third zero. Then $b$ is the sum of the pairwise products, $rs + rt + st$, and $a$ is the opposite of the sum of the zeros. Example: zeros $1$ and $2$ with constant term $-8$ give a third zero of $4$, so $b = 2 + 4 + 8 = 14$."
+ },
+ {
+  "topicSlug": "sat-polynomials-factoring-advanced",
+  "front": "What does $P(1)$ tell you about a polynomial's coefficients, and how does that speed up a sum-of-coefficients item?",
+  "back": "$P(1)$ is the sum of all the coefficients, so evaluate the factored form at $x = 1$ instead of expanding. For a quotient, $Q(1) = \\frac{P(1)}{D(1)}$. Trap: if the item asks only for $a + b + c$ in $x^{3} + ax^{2} + bx + c$, subtract the leading $1$ from $P(1)$."
+ },
+ {
+  "topicSlug": "sat-polynomials-factoring-advanced",
+  "front": "How can you tell that a four-term cubic such as $x^{3} + 2x^{2} - 9x - 18$ factors by grouping, and what does grouping give?",
+  "back": "The coefficients pair off in the same ratio: $1 : 2$ and $-9 : -18$. So $x^{2}(x + 2) - 9(x + 2) = (x + 2)(x - 3)(x + 3)$, with zeros $-2$, $3$ and $-3$. Then answer only for the zeros the question names: the positive ones, the negative ones, or all three."
+ },
+ {
+  "topicSlug": "sat-polynomials-factoring-advanced",
+  "front": "Which structure factors $x^{2} + 10x + 25 - 4y^{2}$, and which wrong forms are planted?",
+  "back": "The first three terms are a perfect square, so the whole expression is a difference of squares: $(x + 5)^{2} - (2y)^{2} = (x + 5 - 2y)(x + 5 + 2y)$. Planted: $(x + 5 - 2y)^{2}$, which would produce $xy$ terms and $+4y^{2}$, and the pair built on $x - 5$, which gives $-10x$."
+ },
+ {
+  "topicSlug": "sat-polynomials-factoring-advanced",
+  "front": "$P(x) = (x - 4)(x^{2} + 8x + k)$, where $k$ is a positive constant, and the graph touches the $x$-axis without crossing it at exactly one point. What condition fixes $k$?",
+  "back": "A touch needs a repeated zero, so the quadratic must be a perfect square: $64 - 4k = 0$ and $k = 16$, with the double zero at $x = -4$. The planted value is $-4$, the repeated zero and not $k$. The quadratic could also share the zero $4$ with the other factor ($k = -48$), so check for the word \"positive\" that rules this out."
+ },
+ {
+  "topicSlug": "sat-polynomials-factoring-advanced",
+  "front": "A profit model is $P(x) = -(x - 1)(x - 9)$, and the item asks for the least integer $x$ with $P(x) \\ge 10$. What is the fast route?",
+  "back": "The vertex is midway between the zeros, at $x = 5$, where $P = 16$, so $P(x) = 16 - (x - 5)^{2}$. The condition is $(x - 5)^{2} \\le 6$, about $2.55 \\le x \\le 7.45$, so the least integer is $3$. Planted: $2$, the boundary rounded the wrong way, and $5$, the $x$ that gives the greatest profit."
+ }
+]

@@ -8,28 +8,27 @@ export const lessonData = {
 
 **Part 3 of 3 — Full Difficulty, Test Pace**
 
-Four questions at genuine 700-800 difficulty. Target **45-60 seconds each**.
+Four questions at full difficulty, with the families mixed. Aim for 45 to 60 seconds each.
 
-The two-pass method under time pressure:
-1. **Read the two sentences flanking the blank and state their relationship in your own words BEFORE looking at the options.** One clause each: "grants the point, then pushes back," "backs up the claim just made," "names what follows under that condition."
-2. **Match your phrase to a transition — then test the winner by reading the sentence with it inserted.** If you go option-first, the near-miss families (Indeed/In fact, Nevertheless/However/Even so, Thus/As a result) will read interchangeably.
+1. Read the sentence with the blank and the one before it. State how they relate in a few words of your own ("grants it, then holds anyway"; "a guess, then its confirmation") before you look at the options.
+2. Match your phrase to an option, then read the sentence with that option in place. If you start from the options, two of them will sound acceptable.
 
 Start the clock.`
     },
     {
       id: 'trans-adv-p3-q1',
       type: 'quiz' as const,
-      question: `Critics who call the restoration too speculative underestimate how much evidence survives. ______ the workshop's own contracts specify the pigments, the gilding, and even the number of apprentice-hours each panel was to receive.
+      question: `Naturalists of the nineteenth century often financed their expeditions by selling specimens rather than by seeking patrons. The practice was not confined to obscure collectors. ______ Alfred Russel Wallace paid for eight years in the Malay Archipelago largely through the sale of the birds and insects he shipped home.
 
 Which choice completes the text with the most logical transition?`,
       options: [
-        `After all,`,
-        `Even so,`,
-        `By contrast,`,
-        `In turn,`
+        `For example,`,
+        `That is,`,
+        `Nevertheless,`,
+        `As a result,`
       ],
       correctAnswer: 0,
-      explanation: `The second sentence supplies the reason to accept the claim just made — the critics underestimate the evidence *because* the contracts are this detailed. 'After all' is the transition that introduces a supporting justification for a preceding assertion. 'Even so' would concede the contracts and then defeat an expectation, but the contracts are the writer's own ammunition. 'By contrast' needs two compared items, and none are offered. 'In turn' asserts a sequence of reciprocal effects the passage does not describe.`
+      explanation: `The second sentence makes a general claim (well-known naturalists did this too) and the last gives one named case of it: "For example." "That is" would mean Wallace's case restates the whole claim, but one naturalist is a single instance. "Nevertheless" is drawn by the "not" in the second sentence, yet Wallace supports that sentence, and "As a result" would make his sales a consequence of the practice being widespread.`
     },
     {
       id: 'trans-adv-p3-q2',
@@ -44,7 +43,7 @@ Which choice completes the text with the most logical transition?`,
         `Nevertheless,`
       ],
       correctAnswer: 3,
-      explanation: `The first sentence stacks two handicaps — light pollution and aging equipment — that would ordinarily predict declining output; the second reports benchmark-quality results anyway. 'Nevertheless' marks precisely that defeated expectation. 'Accordingly' is the reversed arrow: it claims the handicaps produced the excellent measurements. 'For instance' would make the benchmark citations an example of the handicaps. 'In other words' would mark a restatement, but the instrument's success is new information running against what preceded it.`
+      explanation: `The first sentence stacks two handicaps (light pollution and aging equipment) that would ordinarily predict declining output; the second reports benchmark-quality results anyway. "Nevertheless" marks precisely that defeated expectation. "Accordingly" is the reversed arrow: it claims the handicaps produced the excellent measurements. "For instance" would make the benchmark citations an example of the handicaps. "In other words" would mark a restatement, but the instrument's success is new information running against what preceded it.`
     },
     {
       id: 'trans-adv-p3-q3',
@@ -59,7 +58,7 @@ Which choice completes the text with the most logical transition?`,
         `On the other hand,`
       ],
       correctAnswer: 1,
-      explanation: `The third sentence draws the conclusion that follows from combining the two schedules described before it: a ninety-minute overlap means a ninety-minute reproductive window. That synthesis calls for the conclusion-marker 'Consequently.' 'Nevertheless' would claim the narrow window exists despite the overlap, when it is the overlap restated as a consequence. 'For example' would need the third sentence to be one instance of a generalization, but it is an inference. 'On the other hand' signals opposition, and nothing here opposes.`
+      explanation: `The third sentence draws the conclusion that follows from combining the two schedules described before it: a ninety-minute overlap means a ninety-minute reproductive window. That synthesis calls for the conclusion-marker "Consequently." "Nevertheless" would claim the narrow window exists despite the overlap, when it is the overlap restated as a consequence. "For example" would need the third sentence to be one instance of a generalization, but it is an inference. "On the other hand" signals opposition, and nothing here opposes.`
     },
     {
       id: 'trans-adv-p3-q4',
@@ -74,7 +73,7 @@ Which choice completes the text with the most logical transition?`,
         `For example,`
       ],
       correctAnswer: 2,
-      explanation: `The third sentence describes what dendrochronologists do under the specific condition the second names — when the bark edge has been trimmed away — so the transition must mark that conditional trigger: 'In such cases.' 'In addition' would present the date range as a routine further step rather than a fallback forced by a specific failure. 'By contrast' would set the two dating outcomes against each other as rivals without capturing that one applies only when the other is impossible. 'For example' would make the range-giving an instance of sawmill trimming, which it is not.`
+      explanation: `The third sentence describes what dendrochronologists do under the specific condition the second names (when the bark edge has been trimmed away), so the transition must mark that conditional trigger: "In such cases." "In addition" would present the date range as a routine further step rather than a fallback forced by a specific failure. "By contrast" would set the two dating outcomes against each other as rivals without capturing that one applies only when the other is impossible. "For example" would make the range-giving an instance of sawmill trimming, which it is not.`
     }
   ]
 }

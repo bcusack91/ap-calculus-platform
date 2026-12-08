@@ -1,0 +1,236 @@
+[
+  {
+    "id": "sat-evidence-quantitative-new-1",
+    "question": "A beekeeping association tracked how much honey its members harvested from each hive in three valleys in 2023. The association's newsletter reports that hives in one valley produced far more honey than hives in the other two: ______\n\n**Average honey harvested per hive, 2023 (kilograms)**\n\n| Valley | Honey |\n|---|---|\n| Alder | 18 |\n| Birchwood | 21 |\n| Cray | 39 |\n\nWhich choice most effectively uses data from the table to complete the statement?",
+    "options": [
+      "Birchwood hives averaged 21 kilograms, compared with 18 in Alder.",
+      "Cray hives averaged 39 kilograms, compared with 21 in Birchwood and 18 in Alder.",
+      "Alder hives averaged 39 kilograms, compared with 21 in Birchwood and 18 in Cray.",
+      "Cray hives averaged 18 kilograms, the lowest of the three valleys."
+    ],
+    "correctIndex": 1,
+    "explanation": "The statement needs the valley far above the others, which is Cray at 39 kilograms against 21 and 18. The Birchwood option is accurate, but 21 against 18 is a small gap and leaves out the top valley. The other two options give Alder and Cray each other's values.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-evidence-quantitative-new-2",
+    "question": "A media historian studied paid newspaper subscriptions in Tarrow County, where the local paper launched a digital edition in 2009. The historian notes that by 2020 digital subscriptions had overtaken print subscriptions: ______\n\n**Paid newspaper subscriptions in Tarrow County**\n\n| Type | 2010 | 2020 |\n|---|---|---|\n| Print | 48,000 | 19,000 |\n| Digital | 3,000 | 27,000 |\n\nWhich choice most effectively uses data from the table to complete the statement?",
+    "options": [
+      "in 2010 there were 48,000 print subscriptions and 3,000 digital subscriptions.",
+      "in 2020 there were 27,000 print subscriptions and 19,000 digital subscriptions.",
+      "print subscriptions fell from 48,000 in 2010 to 19,000 in 2020.",
+      "in 2020 there were 27,000 digital subscriptions and 19,000 print subscriptions."
+    ],
+    "correctIndex": 3,
+    "explanation": "\"By 2020 digital had overtaken print\" needs the two 2020 values: 27,000 digital against 19,000 print. The 2010 option is accurate but gives the wrong year, when print was far ahead. The option about print falling is accurate but says nothing about digital. The remaining option swaps the two 2020 values.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-evidence-quantitative-new-3",
+    "question": "Zoologist Halima Ferrant filled three feeders with sugar solutions of different strengths and timed how long hummingbirds of one species stayed at each. She claims that these birds spend more time at feeders with sweeter solutions.\n\n**Average time per visit (seconds)**\n\n| Sugar concentration | Time |\n|---|---|\n| 10% | 4 |\n| 20% | 7 |\n| 30% | 11 |\n\nWhich choice best describes data from the table that support Ferrant's claim?",
+    "options": [
+      "Visits averaged 4 seconds at 10% sugar, 7 seconds at 20%, and 11 seconds at 30%.",
+      "Visits averaged 7 seconds at the feeder that held the 20% sugar solution.",
+      "Visits averaged 11 seconds at 10% sugar, 7 seconds at 20%, and 4 seconds at 30%.",
+      "Visits averaged 4 seconds at the feeder that held the 10% sugar solution."
+    ],
+    "correctIndex": 0,
+    "explanation": "The claim is that visits get longer as the solution gets sweeter, so the evidence must show the time rising across the three feeders: 4, then 7, then 11 seconds. The two options that give one feeder each cannot show a pattern. The option that starts with 11 seconds at 10% reverses the table.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-evidence-quantitative-new-4",
+    "question": "A travel writer compared the average daily hours of sunlight in three cities in winter and in summer. The writer notes that in some cities the amount of sunlight changes very little across the year; for example, ______\n\n**Average daily hours of sunlight, by city and month**\n\n| City | January | July |\n|---|---|---|\n| Varn | 2.1 | 9.8 |\n| Selby | 5.6 | 7.0 |\n| Orlo | 8.3 | 8.9 |\n\nWhich choice most effectively uses data from the table to complete the example?",
+    "options": [
+      "Varn averages 2.1 hours in January and 9.8 hours in July.",
+      "Orlo averages 8.9 hours in July, more than Selby does.",
+      "Orlo averages 8.3 hours in January and 8.9 hours in July.",
+      "Varn averages 9.8 hours in July, the most in the table."
+    ],
+    "correctIndex": 2,
+    "explanation": "The example must be a city whose January and July values are close, and Orlo's are: 8.3 and 8.9 hours. The Varn option with both months is accurate but shows the largest change in the table, the opposite of what is needed. The option comparing Orlo with Selby compares two cities in one month, not one city across the year.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-evidence-quantitative-new-5",
+    "question": "The coach of a school running team moved practice from the afternoon to the morning. At the end of the season, the coach claims that every runner on the team ran the 1,500 meters in less time after the switch than before it.\n\n**Time to run 1,500 meters (seconds)**\n\n| Runner | Before the switch | After the switch |\n|---|---|---|\n| Adaeze | 312 | 301 |\n| Bram | 298 | 290 |\n| Chiara | 305 | 311 |\n\nWhich choice best describes data from the table that weaken the coach's claim?",
+    "options": [
+      "Adaeze's time went from 312 seconds before the switch to 301 seconds after it.",
+      "Bram's time of 290 seconds after the switch was the lowest time in the table.",
+      "Chiara's time went from 311 seconds before the switch to 305 seconds after it.",
+      "Chiara's time went from 305 seconds before the switch to 311 seconds after it."
+    ],
+    "correctIndex": 3,
+    "explanation": "The claim says every runner took less time after the switch, so a runner whose time went up weakens it: Chiara, from 305 to 311 seconds. The Adaeze option is accurate, but her time went down, which supports the claim. The option that has Chiara going from 311 to 305 puts her times in the wrong columns.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-evidence-quantitative-new-6",
+    "question": "A guidebook to Kessel Province describes the three bridges that cross the province's main river. The guidebook notes that the longest of the three bridges is not the one that opened most recently: ______\n\n**Three bridges in Kessel Province**\n\n| Bridge | Length (meters) | Year opened |\n|---|---|---|\n| Tolland | 410 | 1932 |\n| Marsh Gate | 1,280 | 1968 |\n| Vane | 760 | 2004 |\n\nWhich choice most effectively uses data from the table to complete the statement?",
+    "options": [
+      "Marsh Gate is 1,280 meters long and opened in 1968, while Vane opened in 2004.",
+      "Vane is 760 meters long and opened in 2004, while Tolland opened in 1932.",
+      "Marsh Gate is 1,280 meters long and opened in 2004, while Vane opened in 1968.",
+      "Tolland is 410 meters long and opened in 1932, making it the oldest bridge."
+    ],
+    "correctIndex": 0,
+    "explanation": "The statement needs the longest bridge (Marsh Gate, 1,280 meters, opened 1968) and a bridge that opened later (Vane, 2004). The option pairing Vane with Tolland is accurate but never mentions the longest bridge. The option that has Marsh Gate opening in 2004 swaps the opening years of Marsh Gate and Vane.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-evidence-quantitative-new-7",
+    "question": "An energy analyst compared the solar power capacity installed in three regions in 2017 and 2023. The analyst notes that the region with the least solar capacity in both years nonetheless added the most capacity over the period: ______\n\n**Installed solar power capacity, by region (megawatts)**\n\n| Region | 2017 | 2023 |\n|---|---|---|\n| Coastal | 640 | 910 |\n| Highland | 120 | 580 |\n| Plains | 450 | 700 |\n\nWhich choice most effectively uses data from the table to complete the statement?",
+    "options": [
+      "Coastal's capacity grew by 270 megawatts, from 640 to 910, the highest total in either year.",
+      "Highland's capacity reached 580 megawatts in 2023, still below the totals of the other two regions.",
+      "Highland's capacity grew by 460 megawatts, from 120 to 580, more than either other region added.",
+      "Highland's capacity grew by 460 megawatts, from 450 to 910, more than either other region added."
+    ],
+    "correctIndex": 2,
+    "explanation": "Highland has the smallest value in both columns, and it added 460 megawatts (120 to 580), more than Coastal's 270 or Plains's 250. The Coastal option is accurate, but Coastal is the region with the most capacity, not the least. The option about Highland reaching 580 gives one year and no increase. The last option has the right increase but takes its two values from the Plains and Coastal rows.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-evidence-quantitative-new-8",
+    "question": "Linguist Odalys Brandt surveyed three age groups in a region where a local dialect is spoken alongside the national language. She claims that use of the dialect at home is lower in each younger generation.\n\n**Use of the dialect at home, by age group**\n\n| Age group | People surveyed | Percent using the dialect at home |\n|---|---|---|\n| 60 and older | 150 | 82% |\n| 40 to 59 | 220 | 57% |\n| 20 to 39 | 310 | 24% |\n\nWhich choice best describes data from the table that support Brandt's claim?",
+    "options": [
+      "The number of people surveyed was 150 for those 60 and older, 220 for those 40 to 59, and 310 for those 20 to 39.",
+      "The share using the dialect at home was 82% for those 60 and older, the highest of the three age groups.",
+      "The share using the dialect at home was 24% for those 60 and older, 57% for those 40 to 59, and 82% for those 20 to 39.",
+      "The share using the dialect at home was 82% for those 60 and older, 57% for those 40 to 59, and 24% for those 20 to 39."
+    ],
+    "correctIndex": 3,
+    "explanation": "The claim is about home use falling from one generation to the next, so the evidence must give the percent column for all three groups in order: 82%, 57%, 24%. The option about the number of people surveyed is accurate, but it uses the wrong column; group size says nothing about dialect use. The option that begins with 24% for the oldest group reverses the percents.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-evidence-quantitative-new-9",
+    "question": "A planning report for the city of Bellhaven compared average commute times in 2014 and 2024 for three ways of traveling to work. The report observes that commutes did not get longer for everyone: while the average car commute grew, ______\n\n**Average commute time in Bellhaven (minutes)**\n\n| Mode | 2014 | 2024 |\n|---|---|---|\n| Car | 31 | 38 |\n| Bus | 44 | 41 |\n| Light rail | 36 | 29 |\n\nWhich choice most effectively uses data from the table to complete the statement?",
+    "options": [
+      "the average light rail commute fell from 36 minutes to 29 minutes.",
+      "the average car commute rose from 31 minutes to 38 minutes.",
+      "the average bus commute rose from 41 minutes to 44 minutes.",
+      "the average bus commute in 2024 was 41 minutes, the longest of the three."
+    ],
+    "correctIndex": 0,
+    "explanation": "After \"while the average car commute grew,\" the statement needs a commute that got shorter, and light rail fell from 36 to 29 minutes. The car option only repeats the first half of the sentence. The option saying the bus commute rose from 41 to 44 reverses the two years. The option about the bus commute in 2024 is accurate but gives a single year, not a change.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-evidence-quantitative-new-10",
+    "question": "Agronomist Sefa Marchetti compared a new wheat variety, Dura-7, with the standard variety on farms with three types of soil. A seed company claims that Dura-7 produces a higher yield than the standard variety in all soil types.\n\n**Average wheat yield (tonnes per hectare)**\n\n| Soil type | Standard variety | Dura-7 |\n|---|---|---|\n| Clay | 5.1 | 6.0 |\n| Loam | 6.2 | 7.1 |\n| Sandy | 4.4 | 3.8 |\n\nWhich choice best describes data from the table that weaken the seed company's claim?",
+    "options": [
+      "In loam soil, Dura-7 yielded 7.1 tonnes per hectare and the standard variety yielded 6.2.",
+      "In sandy soil, Dura-7 yielded 3.8 tonnes per hectare and the standard variety yielded 4.4.",
+      "In sandy soil, Dura-7 yielded 4.4 tonnes per hectare and the standard variety yielded 3.8.",
+      "In clay soil, Dura-7 yielded 6.0 tonnes per hectare, less than it yielded in loam soil."
+    ],
+    "correctIndex": 1,
+    "explanation": "The claim covers all soil types, so one soil in which Dura-7 yielded less weakens it: sandy soil, 3.8 against 4.4. The loam option is accurate, but it supports the claim. The option giving Dura-7 4.4 in sandy soil swaps the two columns. The clay option compares Dura-7 with itself in two soils, not with the standard variety.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-evidence-quantitative-new-11",
+    "question": "Ecologist Colm Adebayo counted frogs at two neighboring ponds in 2018 and again in 2023. Reeds were replanted along the shore of one pond in 2019; the other pond was left as it was. Adebayo claims that the replanting helped the frog population.\n\n**Frogs counted per survey night**\n\n| Pond | 2018 | 2023 |\n|---|---|---|\n| Replanted | 31 | 72 |\n| Unchanged | 33 | 36 |\n\nWhich choice best describes data from the table that support Adebayo's claim?",
+    "options": [
+      "The replanted pond's count was 72 in 2023, the highest count of frogs anywhere in the table.",
+      "The replanted pond's count was 31 in 2018, slightly below the unchanged pond's count of 33.",
+      "The replanted pond's count rose from 31 to 72, while the unchanged pond's rose only from 33 to 36.",
+      "The unchanged pond's count rose from 33 in 2018 to 36 in 2023, a gain of 3 frogs per night."
+    ],
+    "correctIndex": 2,
+    "explanation": "To show that replanting helped, the evidence must compare the change at the replanted pond (31 to 72) with the change at the pond left alone (33 to 36). The option about 72 being the highest count gives one value and no starting point. The option about the unchanged pond alone leaves out the pond that was replanted.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-evidence-quantitative-new-12",
+    "question": "A historian of technology examined how households in the town of Norvale have met their energy needs. The historian notes that between 2005 and 2025 electricity replaced natural gas as the leading source of household energy: ______\n\n**Share of household energy use in Norvale, by source**\n\n| Source | 2005 | 2025 |\n|---|---|---|\n| Natural gas | 52% | 38% |\n| Electricity | 31% | 49% |\n| Heating oil | 14% | 6% |\n| Wood | 3% | 7% |\n\nWhich choice most effectively uses data from the table to complete the statement?",
+    "options": [
+      "heating oil fell from 14% to 6% while wood rose from 3% to 7%.",
+      "natural gas fell from 52% to 38% while electricity rose from 31% to 49%.",
+      "natural gas rose from 38% to 52% while electricity fell from 49% to 31%.",
+      "electricity rose from 31% to 49%, a larger change than any other source showed."
+    ],
+    "correctIndex": 1,
+    "explanation": "To show that electricity replaced natural gas as the leader, the answer needs both rows in both years: gas from 52% down to 38%, and electricity from 31% up to 49%. The heating oil and wood option is accurate but uses the wrong rows. The option that has natural gas rising reverses the years. The option about electricity alone is accurate but never shows it passing natural gas.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-evidence-quantitative-new-13",
+    "question": "Horticulturist Mirela Okonkwo grew strawberry plants with four different amounts of water. She claims that extra water raises the yield only up to a point, beyond which more water makes no real difference.\n\n**Average strawberry yield per plant (grams)**\n\n| Water per week | Yield |\n|---|---|\n| 10 liters | 310 |\n| 20 liters | 520 |\n| 30 liters | 525 |\n| 40 liters | 522 |\n\nWhich choice best describes data from the table that support Okonkwo's claim?",
+    "options": [
+      "Yield rose from 310 grams at 10 liters to 520 grams at 20 liters, the largest gain between any two amounts.",
+      "Yield rose with every increase in water, from 310 grams at 10 liters up to 522 grams at 40 liters.",
+      "Yield was 525 grams at 30 liters, the highest average for any of the four amounts of water tested.",
+      "Yield rose from 310 grams at 10 liters to 520 grams at 20 liters, then stayed near 520 grams at 30 and 40 liters."
+    ],
+    "correctIndex": 3,
+    "explanation": "The claim has two parts: a rise, then no real change. The evidence must show the jump from 310 to 520 grams and then the flat values at 30 and 40 liters. The option about the largest gain supports only the first part. The option saying yield rose with every increase misdescribes the table, since yield slipped from 525 to 522, and a steady rise would contradict the claim in any case.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-evidence-quantitative-new-14",
+    "question": "A city planner compared the public parks of three towns of similar population. The planner cautions that the number of parks in a town says little about how much parkland the town has. For instance, ______\n\n**Public parks in three towns**\n\n| Town | Number of parks | Total park area (hectares) |\n|---|---|---|\n| Elsmore | 24 | 96 |\n| Farrow | 9 | 210 |\n| Glynn | 15 | 120 |\n\nWhich choice most effectively uses data from the table to complete the example?",
+    "options": [
+      "Elsmore has the most parks, 24, and the most park area, 210 hectares.",
+      "Elsmore has the most parks, 24, but the least park area, 96 hectares.",
+      "Glynn has 15 parks covering 120 hectares, more parks than Farrow has.",
+      "Farrow has the most parks, 210, but the least park area, 9 hectares."
+    ],
+    "correctIndex": 1,
+    "explanation": "The example must be a town whose park count and park area point in different directions: Elsmore has the most parks (24) but the least area (96 hectares). The option giving Elsmore 210 hectares takes that value from the Farrow row. The Glynn option is accurate but compares only the number of parks. The Farrow option swaps the two columns, reading hectares as parks.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-evidence-quantitative-new-15",
+    "question": "Nutrition researcher Tavita Elgin compared two lunch schedules at one elementary school. She claims that scheduling recess before lunch leads students to eat more of their vegetables without reducing how much of their milk they drink.\n\n**Average share of each serving consumed**\n\n| Schedule | Vegetables | Milk |\n|---|---|---|\n| Lunch before recess | 41% | 78% |\n| Recess before lunch | 63% | 79% |\n\nWhich choice best describes data from the table that support Elgin's claim?",
+    "options": [
+      "With recess first, students ate 63% of their vegetables, up from 41% when lunch came before recess.",
+      "With recess first, students drank 79% of their milk, more than the 63% of their vegetables that they ate.",
+      "With recess first, students ate 63% of their vegetables rather than 41% and drank 79% of their milk rather than 78%.",
+      "With lunch first, students ate 41% of their vegetables and drank 78% of their milk, the lower figure in each column."
+    ],
+    "correctIndex": 2,
+    "explanation": "The claim has two parts, more vegetables eaten and no loss in milk, so the evidence must compare the two schedules on both foods: 63% against 41%, and 79% against 78%. The option that gives only the vegetable figures is half right; it leaves the milk part unsupported. The option comparing 79% of milk with 63% of vegetables compares two foods under one schedule, which says nothing about the effect of the schedule.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "sat-evidence-quantitative-new-16",
+    "question": "The town of Greywater banned plastic bags in 2021. A council member claims that the ban caused the drop in litter on Greywater's beaches. A student compares Greywater with Sallow Bay, a nearby town of similar size that has no ban.\n\n**Litter items collected per 100 meters of beach**\n\n| Town | 2020 | 2023 |\n|---|---|---|\n| Greywater (ban in 2021) | 184 | 121 |\n| Sallow Bay (no ban) | 190 | 124 |\n\nWhich choice best describes data from the table that weaken the council member's claim?",
+    "options": [
+      "Litter fell from 190 to 124 items in Sallow Bay, which had no ban, about as much as it fell in Greywater.",
+      "Litter fell from 184 to 121 items in Greywater, a drop of 63 items over the years around the ban.",
+      "Litter in 2023 was 121 items in Greywater, slightly lower than the 124 items collected in Sallow Bay.",
+      "Litter in 2020 was 190 items in Sallow Bay, slightly higher than the 184 items collected in Greywater."
+    ],
+    "correctIndex": 0,
+    "explanation": "If the ban caused the drop, a town without a ban should not show the same drop. Sallow Bay fell by 66 items with no ban, about the same as Greywater's 63, which points to some other cause shared by both towns. The option giving only Greywater's drop supports the claim. The options comparing the towns within 2023 or within 2020 show how similar they were in one year, not how each changed.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "sat-evidence-quantitative-new-17",
+    "question": "A student journalist at Wexcombe College examined admissions to two of the college's programs. The journalist notes that the program that admitted more students was in fact the harder of the two to get into: ______\n\n**Applications and admissions, two programs at Wexcombe College**\n\n| Program | Applicants | Admitted |\n|---|---|---|\n| Nursing | 800 | 200 |\n| Design | 150 | 60 |\n\nWhich choice most effectively uses data from the table to complete the statement?",
+    "options": [
+      "nursing admitted 200 applicants, more than three times the 60 applicants that design admitted.",
+      "nursing admitted 200 of 800 applicants, or 40%, while design admitted 60 of 150, or 25%.",
+      "nursing received 800 applications, more than five times the 150 applications that design received.",
+      "nursing admitted 200 of 800 applicants, or 25%, while design admitted 60 of 150, or 40%."
+    ],
+    "correctIndex": 3,
+    "explanation": "\"Harder to get into\" is about the share of applicants admitted, not the number. Nursing admitted more students (200 against 60) but a smaller share: 200 of 800 is 25%, and 60 of 150 is 40%. The option with 40% for nursing and 25% for design swaps the two rates. The options that give only the counts admitted or only the applications are accurate, but neither shows which program was harder to enter.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "sat-evidence-quantitative-new-18",
+    "question": "Economic historian Ottoline Kerr studied towns in a farming region that a railway reached in 1880. She claims that after the railway arrived, towns on the line grew rapidly, while towns off the line, which had been growing until then, stalled.\n\n**Average town population**\n\n| Town group | 1860 | 1880 | 1900 |\n|---|---|---|---|\n| On the railway | 2,100 | 2,600 | 6,400 |\n| Off the railway | 2,000 | 2,700 | 2,800 |\n\nWhich choice best describes data from the table that support Kerr's claim?",
+    "options": [
+      "From 1880 to 1900, towns on the line grew from 2,600 to 6,400 residents, more than doubling in the twenty years after the railway came.",
+      "After 1880, towns on the line grew from 2,600 to 6,400, while towns off the line, which had risen from 2,000 to 2,700, reached only 2,800.",
+      "From 1860 to 1880, towns off the line grew from 2,000 to 2,700 residents, while towns on the line grew from 2,100 to 2,600 residents.",
+      "In 1900, towns on the line averaged 6,400 residents, more than twice the 2,800 residents averaged by the towns that were off the line."
+    ],
+    "correctIndex": 1,
+    "explanation": "The claim has three parts: on-line towns grew fast after 1880, off-line towns had been growing before 1880, and off-line towns then stalled. Only the option that gives the on-line rise (2,600 to 6,400), the earlier off-line rise (2,000 to 2,700) and the off-line figure for 1900 (2,800) covers all three. The option about on-line towns more than doubling leaves out the off-line towns. The option about 1860 to 1880 stops before the railway arrived, and the option about 1900 gives a single year, so neither shows a change after 1880.",
+    "difficulty": "hard"
+  }
+]

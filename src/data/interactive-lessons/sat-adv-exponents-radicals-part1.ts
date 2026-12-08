@@ -170,6 +170,19 @@ The signature trap is the **inverted exponent**: $5^{4/3}$ offered next to $5^{3
       explanation: 'Write $M = kh^{5/2}$. Replacing $h$ with $4h$ gives $k(4h)^{5/2} = 4^{5/2} \\cdot kh^{5/2}$, and $4^{5/2} = (\\sqrt{4})^{5} = 2^{5} = 32$. The distractors: $4^{2/5} \\approx 1.74$ inverts the exponent, the single most common rational-exponent error. $10$ multiplies $4$ by $\\frac{5}{2}$ instead of raising to it. $1024 = 4^{5}$ applies the power but ignores the square root in the denominator of the exponent.'
     },
     {
+      id: 'expr-adv-p1-q3b',
+      type: 'quiz' as const,
+      question: 'The time $T$, in minutes, that a kiln needs to fire a clay block varies with the block’s mass $m$, in kilograms, according to $T = km^{2/3}$ for a constant $k$. A block of mass $8$ kilograms needs $12$ minutes. How many minutes does a block of mass $216$ kilograms need?',
+      options: [
+        '$36$',
+        '$54$',
+        '$108$',
+        '$324$'
+      ],
+      correctAnswer: 2,
+      explanation: 'Since $8^{2/3} = (\\sqrt[3]{8})^{2} = 4$, the first block gives $4k = 12$, so $k = 3$. Then $216^{2/3} = (\\sqrt[3]{216})^{2} = 6^{2} = 36$, and $T = 3(36) = 108$. Stopping at $216^{2/3} = 36$ without multiplying by $k$ gives $36$; finding $k$ as $12 \\div 8$ gives $54$; and treating $T$ as directly proportional to $m$ gives $12 \\cdot 27 = 324$.'
+    },
+    {
       id: 'expr-adv-p1-arch45',
       type: 'text' as const,
       content: `### Archetype 4: Radical Equations Manufacture Fake Solutions
@@ -264,6 +277,32 @@ So $k = \\frac{3}{4}$. Work from the inside out, one layer at a time: multiply b
 **Planted choices:** the form that takes $x^{4}$ or $y^{2}$ outside (treating the index as $2$), and the form that splits $250$ as $25 \\cdot 10$.`
     },
     {
+      id: 'expr-adv-p1-arch45-q1',
+      type: 'quiz' as const,
+      question: 'If $\\sqrt{2x + 15} = -x$, what is the value of $x$?',
+      options: [
+        '$5$',
+        '$-5$',
+        '$3$',
+        '$-3$'
+      ],
+      correctAnswer: 3,
+      explanation: 'Squaring gives $2x + 15 = x^{2}$, so $x^{2} - 2x - 15 = 0$ and $(x - 5)(x + 3) = 0$, with candidates $5$ and $-3$. Check each in the original equation: at $x = -3$, $\\sqrt{9} = 3$ and $-(-3) = 3$, valid; at $x = 5$, $\\sqrt{25} = 5$ but $-x = -5$, so $5$ is extraneous. Throwing out the negative candidate without checking leaves $5$, and factoring with the signs reversed gives $3$ and $-5$, neither of which satisfies the equation.'
+    },
+    {
+      id: 'expr-adv-p1-arch45-q2',
+      type: 'quiz' as const,
+      question: 'For $\\sqrt[3]{7\\sqrt{7\\sqrt[3]{7}}} = 7^{k}$, what is the value of $k$?',
+      options: [
+        '$\\frac{2}{3}$',
+        '$\\frac{5}{9}$',
+        '$\\frac{5}{3}$',
+        '$\\frac{1}{18}$'
+      ],
+      correctAnswer: 1,
+      explanation: 'Work from the inside out. The innermost root is $7^{1/3}$; times $7$ is $7^{4/3}$, and the square root makes it $7^{2/3}$; times $7$ is $7^{5/3}$, and the cube root makes it $7^{5/9}$, so $k = \\frac{5}{9}$. The values $\\frac{2}{3}$ and $\\frac{5}{3}$ are exponents from the layers on the way, and $\\frac{1}{18}$ multiplies $\\frac{1}{3} \\cdot \\frac{1}{2} \\cdot \\frac{1}{3}$ while ignoring the factor of $7$ under each root.'
+    },
+    {
       id: 'expr-adv-p1-arch67',
       type: 'text' as const,
       content: `### Archetype 6: Conjugates and the Clean Collapse
@@ -351,6 +390,32 @@ Every scientific-notation hard item needs a unit conversion, and the answer in t
 ### The Question Behind the Question
 
 Look at what the examples above actually ask for: not $x$, but $4^{x-5}$. Not $x$, but $y$. Not $x$, but $5^{x+2}$. Not the new skid length, but how many **more** feet. In every case the value you naturally produce first is a wrong answer choice. Circle the requested quantity before you start.`
+    },
+    {
+      id: 'expr-adv-p1-arch67-q1',
+      type: 'quiz' as const,
+      question: 'Which expression is equivalent to $\\frac{\\sqrt{6} + \\sqrt{2}}{\\sqrt{6} - \\sqrt{2}}$?',
+      options: [
+        '$2 + \\sqrt{3}$',
+        '$2 - \\sqrt{3}$',
+        '$8 + 4\\sqrt{3}$',
+        '$2 + 4\\sqrt{3}$'
+      ],
+      correctAnswer: 0,
+      explanation: 'Multiply top and bottom by the conjugate $\\sqrt{6} + \\sqrt{2}$. The bottom becomes $6 - 2 = 4$ and the top becomes $(\\sqrt{6} + \\sqrt{2})^{2} = 6 + 2\\sqrt{12} + 2 = 8 + 4\\sqrt{3}$, so the result is $\\frac{8 + 4\\sqrt{3}}{4} = 2 + \\sqrt{3}$. Leaving the top undivided gives $8 + 4\\sqrt{3}$, dividing only the $8$ by $4$ gives $2 + 4\\sqrt{3}$, and a sign error on the middle term of the square gives $2 - \\sqrt{3}$.'
+    },
+    {
+      id: 'expr-adv-p1-arch67-q2',
+      type: 'quiz' as const,
+      question: 'A glacier moves at a constant $2.5 \\times 10^{-6}$ meters per second. How far does it move in one day, in CENTIMETERS?',
+      options: [
+        '$2.16 \\times 10^{-1}$',
+        '$9.0 \\times 10^{-1}$',
+        '$2.16 \\times 10^{1}$',
+        '$2.16 \\times 10^{-3}$'
+      ],
+      correctAnswer: 2,
+      explanation: 'One day is $8.64 \\times 10^{4}$ seconds, so the distance is $2.5 \\times 10^{-6} \\times 8.64 \\times 10^{4} = 21.6 \\times 10^{-2} = 2.16 \\times 10^{-1}$ meters. Each meter is $10^{2}$ centimeters, giving $2.16 \\times 10^{1}$ centimeters. Leaving the answer in meters gives $2.16 \\times 10^{-1}$, dividing by $10^{2}$ instead of multiplying gives $2.16 \\times 10^{-3}$, and using one hour instead of one day gives $9.0 \\times 10^{-1}$.'
     }
   ]
 };

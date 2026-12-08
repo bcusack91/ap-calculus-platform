@@ -1,0 +1,44 @@
+[
+  {
+    "part": 1,
+    "question": "The museum's new wing is ______: it has room for more than four thousand visitors at once and takes most of a day to walk through.\n\nWhich choice completes the text with the most logical and precise word or phrase?",
+    "options": ["cramped", "vast", "ancient", "remote"],
+    "correctAnswer": 1,
+    "explanation": "The words after the colon explain the blank: room for four thousand visitors and a day to walk through. That describes something very large, or \"vast.\" \"Cramped\" is the reverse, and the wing is new, so \"ancient\" is contradicted. Nothing is said about its location, so \"remote\" is not supported."
+  },
+  {
+    "part": 1,
+    "question": "The chef is known for cooking with ______ ingredients, such as tomatoes from her own garden and cheese made on a farm two miles from the restaurant.\n\nWhich choice completes the text with the most logical and precise word or phrase?",
+    "options": ["imported", "artificial", "costly", "local"],
+    "correctAnswer": 3,
+    "explanation": "The examples after \"such as\" share one feature: both come from very close by. Ingredients from nearby are \"local.\" \"Imported\" is the reverse. The text says nothing about price, so \"costly\" is not supported, and garden tomatoes and farm cheese are not \"artificial.\""
+  },
+  {
+    "part": 2,
+    "question": "Although the guidebook described the hike as ______, the students found it exhausting: the trail climbed steeply for three hours without any shade.\n\nWhich choice completes the text with the most logical and precise word or phrase?",
+    "options": ["strenuous", "scenic", "gentle", "crowded"],
+    "correctAnswer": 2,
+    "explanation": "\"Although\" signals that the guidebook's description is the opposite of what the students found. They found the hike exhausting, so the guidebook must have called it easy, or \"gentle.\" \"Strenuous\" matches the students' experience and ignores \"Although.\" \"Scenic\" and \"crowded\" do not contrast with \"exhausting.\""
+  },
+  {
+    "part": 2,
+    "question": "The new phone's battery is far from ______: in tests it lasted less than four hours, about half as long as the battery in the model it replaces.\n\nWhich choice completes the text with the most logical and precise word or phrase?",
+    "options": ["impressive", "disappointing", "expensive", "compact"],
+    "correctAnswer": 0,
+    "explanation": "The evidence is negative: the battery lasts half as long as the old one. \"Far from\" flips the blank, so the blank must be a positive word: the battery is far from \"impressive.\" \"Disappointing\" matches the evidence but ignores \"far from.\" Cost and size are never mentioned, so \"expensive\" and \"compact\" are not supported."
+  },
+  {
+    "part": 3,
+    "question": "The storm did not destroy the orchard, but it did ______ it: about a tenth of the trees lost branches, and the harvest was slightly smaller than usual.\n\nWhich choice completes the text with the most logical and precise word or phrase?",
+    "options": ["devastate", "damage", "improve", "ignore"],
+    "correctAnswer": 1,
+    "explanation": "The text describes limited harm: a tenth of the trees lost branches and the harvest was slightly smaller. \"Damage\" has the right strength. \"Devastate\" is too strong and means nearly the same as \"destroy,\" which the sentence rules out. \"Improve\" is the reverse, and a storm cannot \"ignore\" an orchard it harmed."
+  },
+  {
+    "part": 3,
+    "question": "The reviewer admired how ______ the young pianist was, noting that she played the difficult final passage without any sign of nerves.\n\nWhich choice completes the text with the most logical and precise word or phrase?",
+    "options": ["arrogant", "timid", "poised", "reckless"],
+    "correctAnswer": 2,
+    "explanation": "The reviewer \"admired\" the pianist, so the word must be positive, and \"without any sign of nerves\" means calm and self-controlled: \"poised.\" \"Arrogant\" and \"reckless\" are negative words that a reviewer would not use in praise. \"Timid\" is the reverse of playing without nerves."
+  }
+]

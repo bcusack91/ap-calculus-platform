@@ -8,14 +8,11 @@ export const lessonData = {
 
 **Part 3 of 3 — Full Difficulty, Test Pace**
 
-Four questions at genuine 700-800 difficulty. Target **45-60 seconds each**.
+Four questions that mix the types. Allow 45 to 60 seconds each.
 
-Fast protocol:
-1. **Blank is a whole clause?** → dangling-opener item. Find what the opening phrase describes; that noun must lead the answer. Kill possessives, placeholders, and abstract nouns first.
-2. **Blank is a verb?** → strike the interveners, find the true subject (un-invert if needed), then check the timeline words (*by the time, since, ever since, before*) for tense.
-3. **Blank sits after a correlative or in a series?** → match form to the first element, character for character.
-
-Start the clock.`
+1. **The blank is a whole clause:** find what the opener describes. That noun leads the answer.
+2. **The blank is a verb:** strike what sits in between, find the subject (turn the sentence round if it opens with a place), then find the time marker.
+3. **The blank follows *and*, *but*, *than* or *but also*:** copy the form of the first item.`
     },
     {
       id: 'ss-adv-p3-q1',
@@ -30,7 +27,7 @@ Which choice completes the text so that it conforms to the conventions of Standa
         `employed`
       ],
       correctAnswer: 3,
-      explanation: `With 'neither...nor,' the verb agrees with the nearer subject — the singular 'settlement' — and 'before the ordinance passed' fixes the action in the past, so the singular-compatible past 'employed' is correct. 'Were employing' and 'employ' agree with the plural 'towns,' the farther half of the pair, and 'employ' is also present tense. 'Have employed' is plural and its present perfect cannot sit inside a window closed off by a past event.`
+      explanation: `With "neither…nor" the verb agrees with the nearer subject, the singular "settlement," and "before the ordinance passed" sets the action in a closed past period, so "employed" is correct. "Were employing," "have employed" and "employ" are plural forms that agree with "towns," the farther half of the pair. "Have employed" and "employ" also fail on tense.`
     },
     {
       id: 'ss-adv-p3-q2',
@@ -45,22 +42,22 @@ Which choice completes the text so that it conforms to the conventions of Standa
         `it was phonologists who benefited most from the archive Ramirez produced.`
       ],
       correctAnswer: 1,
-      explanation: `Only a person can have transcribed the interviews, so the main clause must open with 'Ramirez.' The usefulness option leads with 'the archive's usefulness' — an abstract noun that transcribed nothing, with Ramirez demoted to a by-phrase. The archive-subject option leads with 'the archive,' which is the product of the transcription, not the transcriber. The 'it was phonologists' option leads with the placeholder 'it,' leaving the participle unattached. All four clauses are internally grammatical; the item turns entirely on the modified subject.`
+      explanation: `Only a person can have transcribed the interviews, so the main clause must open with "Ramirez." "The archive's usefulness" is an abstract noun that transcribed nothing, and it leaves Ramirez in a by-phrase. "The archive Ramirez produced" has "archive" as its subject, which is the product of the transcription and not the transcriber. The placeholder "it" gives the participle nothing to describe.`
     },
     {
-      id: 'ss-adv-p3-q3',
+      id: 'ss-adv-p3-q5',
       type: 'quiz' as const,
-      question: `Since the quota system was introduced in 2012, the fishery's spawning stock ______ to nearly triple its previous low.
+      question: `The expedition's aim that season was not to reach the summit but ______ the glacier's lower margin before the melt began.
 
 Which choice completes the text so that it conforms to the conventions of Standard English?`,
       options: [
-        `recovered`,
-        `had recovered`,
-        `has recovered`,
-        `recovers`
+        `to survey`,
+        `surveying`,
+        `a survey of`,
+        `it surveyed`
       ],
-      correctAnswer: 2,
-      explanation: `'Since' plus a past starting point marks a span running from 2012 to the present — precisely the territory of the present perfect, 'has recovered.' The simple past 'recovered' seals the change off in the past and leaves 'since 2012' dangling. The past perfect 'had recovered' demands a later past reference point that the sentence never supplies. The present 'recovers' states a habitual action rather than a cumulative change measured across a span.`
+      correctAnswer: 0,
+      explanation: `"Not" is followed by the infinitive "to reach," so "but" must be followed by an infinitive: "to survey." "Surveying" changes the form to an -ing word and "a survey of" to a noun, so neither matches "to reach." "It surveyed" begins a new clause, which leaves "not to reach the summit" without its second half.`
     },
     {
       id: 'ss-adv-p3-q4',
@@ -75,7 +72,7 @@ Which choice completes the text so that it conforms to the conventions of Standa
         `are rising`
       ],
       correctAnswer: 1,
-      explanation: `Two checks stack on one blank. First, 'the number of' takes a singular verb — the plurals 'volunteers,' 'sirens,' 'villages' all sit inside modifying phrases. Second, 'every year since 2018' spans from a past point to now, requiring the present perfect. 'Has risen' passes both. 'Have risen' fails on number; 'rise' and 'are rising' fail on number and on aspect, since neither can reach back to 2018 the way 'since' demands.`
+      explanation: `Two checks apply. "The number of" takes a singular verb, because "volunteers," "sirens" and "villages" all sit inside the phrases that follow it. "Every year since…2018" is a span that reaches the present, which takes the present perfect. "Has risen" passes both; "have risen" fails on number, and "rise" and "are rising" fail on number and cannot reach back to 2018.`
     }
   ]
 }

@@ -120,37 +120,76 @@ import { checks as t117 } from './mcat-test-day-strategy-mcat'
 import { checks as t118 } from './mcat-test-day-strategy-section-specific-mcat'
 import { checks as t119 } from './mcat-test-day-strategy-study-planning-mcat'
 import { checks as t120 } from './mcat-test-day-strategy-test-day-logistics-mcat'
-import { checks as t121 } from './sat-angles-triangles'
-import { checks as t122 } from './sat-area-volume'
-import { checks as t123 } from './sat-center-spread'
-import { checks as t124 } from './sat-circles-coordinate-geometry'
-import { checks as t125 } from './sat-exponent-rules-scientific-notation'
-import { checks as t126 } from './sat-exponential-graphs-models'
-import { checks as t127 } from './sat-exponential-growth-decay'
-import { checks as t128 } from './sat-exponential-radical-equations'
-import { checks as t129 } from './sat-exponents-radicals-advanced'
-import { checks as t130 } from './sat-function-transformations-graphs'
-import { checks as t131 } from './sat-functions-notation-composition'
-import { checks as t132 } from './sat-linear-equations-solving'
-import { checks as t133 } from './sat-linear-inequalities'
-import { checks as t134 } from './sat-linear-models-word-problems'
-import { checks as t135 } from './sat-lines-slope-forms'
-import { checks as t136 } from './sat-percents-variation-mixtures'
-import { checks as t137 } from './sat-polynomial-division-zeros-graphs'
-import { checks as t138 } from './sat-polynomial-operations-factoring'
-import { checks as t139 } from './sat-polynomial-rational-expressions'
-import { checks as t140 } from './sat-polynomial-rational-expressions-advanced'
-import { checks as t141 } from './sat-quadratic-equations-advanced'
-import { checks as t142 } from './sat-quadratics-graphs'
-import { checks as t143 } from './sat-quadratics-solving'
-import { checks as t144 } from './sat-quadratics-word-problems'
-import { checks as t145 } from './sat-radicals-rational-exponents'
-import { checks as t146 } from './sat-ratios-rates-conversions'
-import { checks as t147 } from './sat-sampling-study-design'
-import { checks as t148 } from './sat-scatterplots-best-fit'
-import { checks as t149 } from './sat-systems-of-equations'
-import { checks as t150 } from './sat-tables-probability'
-import { checks as t151 } from './sat-trigonometry'
+import { checks as t121 } from './sat-agreement'
+import { checks as t122 } from './sat-angles-triangles'
+import { checks as t123 } from './sat-area-volume'
+import { checks as t124 } from './sat-boundaries-clauses'
+import { checks as t125 } from './sat-boundaries-supplements'
+import { checks as t126 } from './sat-center-spread'
+import { checks as t127 } from './sat-central-ideas'
+import { checks as t128 } from './sat-central-ideas-details-advanced'
+import { checks as t129 } from './sat-circles-advanced'
+import { checks as t130 } from './sat-circles-coordinate-geometry'
+import { checks as t131 } from './sat-command-evidence-advanced'
+import { checks as t132 } from './sat-cross-text-agreement'
+import { checks as t133 } from './sat-cross-text-positions'
+import { checks as t134 } from './sat-data-statistics-advanced'
+import { checks as t135 } from './sat-effective-language-use-advanced'
+import { checks as t136 } from './sat-evidence-quantitative'
+import { checks as t137 } from './sat-evidence-textual'
+import { checks as t138 } from './sat-exponent-rules-scientific-notation'
+import { checks as t139 } from './sat-exponential-functions-advanced'
+import { checks as t140 } from './sat-exponential-graphs-models'
+import { checks as t141 } from './sat-exponential-growth-decay'
+import { checks as t142 } from './sat-exponential-radical-equations'
+import { checks as t143 } from './sat-exponents-radicals-advanced'
+import { checks as t144 } from './sat-function-transformations-graphs'
+import { checks as t145 } from './sat-functions-advanced'
+import { checks as t146 } from './sat-functions-notation-composition'
+import { checks as t147 } from './sat-geometry-basics-advanced'
+import { checks as t148 } from './sat-geometry-trigonometry-advanced'
+import { checks as t149 } from './sat-inferences'
+import { checks as t150 } from './sat-linear-equations-inequalities-advanced'
+import { checks as t151 } from './sat-linear-equations-solving'
+import { checks as t152 } from './sat-linear-inequalities'
+import { checks as t153 } from './sat-linear-inequalities-graphs-advanced'
+import { checks as t154 } from './sat-linear-models-word-problems'
+import { checks as t155 } from './sat-lines-slope-forms'
+import { checks as t156 } from './sat-nonlinear-equations-functions-advanced'
+import { checks as t157 } from './sat-percents-variation-mixtures'
+import { checks as t158 } from './sat-polynomial-division-zeros-graphs'
+import { checks as t159 } from './sat-polynomial-operations-factoring'
+import { checks as t160 } from './sat-polynomial-rational-expressions'
+import { checks as t161 } from './sat-polynomial-rational-expressions-advanced'
+import { checks as t162 } from './sat-polynomials-factoring-advanced'
+import { checks as t163 } from './sat-probability-two-way-tables-advanced'
+import { checks as t164 } from './sat-punctuation-advanced'
+import { checks as t165 } from './sat-quadratic-equations-advanced'
+import { checks as t166 } from './sat-quadratics-graphs'
+import { checks as t167 } from './sat-quadratics-solving'
+import { checks as t168 } from './sat-quadratics-word-problems'
+import { checks as t169 } from './sat-radicals-rational-exponents'
+import { checks as t170 } from './sat-ratios-proportions-percents-advanced'
+import { checks as t171 } from './sat-ratios-rates-conversions'
+import { checks as t172 } from './sat-reading-comprehension-advanced'
+import { checks as t173 } from './sat-rhetorical-synthesis'
+import { checks as t174 } from './sat-sampling-study-design'
+import { checks as t175 } from './sat-scatterplots-best-fit'
+import { checks as t176 } from './sat-scatterplots-line-fit-advanced'
+import { checks as t177 } from './sat-sentence-structure-advanced'
+import { checks as t178 } from './sat-statistics-data-interpretation-advanced'
+import { checks as t179 } from './sat-systems-linear-equations-advanced'
+import { checks as t180 } from './sat-systems-of-equations'
+import { checks as t181 } from './sat-tables-probability'
+import { checks as t182 } from './sat-text-purpose'
+import { checks as t183 } from './sat-text-structure-function'
+import { checks as t184 } from './sat-transitions'
+import { checks as t185 } from './sat-transitions-organization-advanced'
+import { checks as t186 } from './sat-trigonometry'
+import { checks as t187 } from './sat-verbs-modifiers-parallelism'
+import { checks as t188 } from './sat-vocabulary-context-advanced'
+import { checks as t189 } from './sat-words-in-context-blanks'
+import { checks as t190 } from './sat-words-in-context-meaning'
 
 /**
  * Card-check questions for each topic's own cards, by topic slug.
@@ -278,35 +317,74 @@ export const TOPIC_CHECKS: Record<string, Record<string, CardCheck>> = {
   'mcat-test-day-strategy-section-specific-mcat': t118,
   'mcat-test-day-strategy-study-planning-mcat': t119,
   'mcat-test-day-strategy-test-day-logistics-mcat': t120,
-  'sat-angles-triangles': t121,
-  'sat-area-volume': t122,
-  'sat-center-spread': t123,
-  'sat-circles-coordinate-geometry': t124,
-  'sat-exponent-rules-scientific-notation': t125,
-  'sat-exponential-graphs-models': t126,
-  'sat-exponential-growth-decay': t127,
-  'sat-exponential-radical-equations': t128,
-  'sat-exponents-radicals-advanced': t129,
-  'sat-function-transformations-graphs': t130,
-  'sat-functions-notation-composition': t131,
-  'sat-linear-equations-solving': t132,
-  'sat-linear-inequalities': t133,
-  'sat-linear-models-word-problems': t134,
-  'sat-lines-slope-forms': t135,
-  'sat-percents-variation-mixtures': t136,
-  'sat-polynomial-division-zeros-graphs': t137,
-  'sat-polynomial-operations-factoring': t138,
-  'sat-polynomial-rational-expressions': t139,
-  'sat-polynomial-rational-expressions-advanced': t140,
-  'sat-quadratic-equations-advanced': t141,
-  'sat-quadratics-graphs': t142,
-  'sat-quadratics-solving': t143,
-  'sat-quadratics-word-problems': t144,
-  'sat-radicals-rational-exponents': t145,
-  'sat-ratios-rates-conversions': t146,
-  'sat-sampling-study-design': t147,
-  'sat-scatterplots-best-fit': t148,
-  'sat-systems-of-equations': t149,
-  'sat-tables-probability': t150,
-  'sat-trigonometry': t151,
+  'sat-agreement': t121,
+  'sat-angles-triangles': t122,
+  'sat-area-volume': t123,
+  'sat-boundaries-clauses': t124,
+  'sat-boundaries-supplements': t125,
+  'sat-center-spread': t126,
+  'sat-central-ideas': t127,
+  'sat-central-ideas-details-advanced': t128,
+  'sat-circles-advanced': t129,
+  'sat-circles-coordinate-geometry': t130,
+  'sat-command-evidence-advanced': t131,
+  'sat-cross-text-agreement': t132,
+  'sat-cross-text-positions': t133,
+  'sat-data-statistics-advanced': t134,
+  'sat-effective-language-use-advanced': t135,
+  'sat-evidence-quantitative': t136,
+  'sat-evidence-textual': t137,
+  'sat-exponent-rules-scientific-notation': t138,
+  'sat-exponential-functions-advanced': t139,
+  'sat-exponential-graphs-models': t140,
+  'sat-exponential-growth-decay': t141,
+  'sat-exponential-radical-equations': t142,
+  'sat-exponents-radicals-advanced': t143,
+  'sat-function-transformations-graphs': t144,
+  'sat-functions-advanced': t145,
+  'sat-functions-notation-composition': t146,
+  'sat-geometry-basics-advanced': t147,
+  'sat-geometry-trigonometry-advanced': t148,
+  'sat-inferences': t149,
+  'sat-linear-equations-inequalities-advanced': t150,
+  'sat-linear-equations-solving': t151,
+  'sat-linear-inequalities': t152,
+  'sat-linear-inequalities-graphs-advanced': t153,
+  'sat-linear-models-word-problems': t154,
+  'sat-lines-slope-forms': t155,
+  'sat-nonlinear-equations-functions-advanced': t156,
+  'sat-percents-variation-mixtures': t157,
+  'sat-polynomial-division-zeros-graphs': t158,
+  'sat-polynomial-operations-factoring': t159,
+  'sat-polynomial-rational-expressions': t160,
+  'sat-polynomial-rational-expressions-advanced': t161,
+  'sat-polynomials-factoring-advanced': t162,
+  'sat-probability-two-way-tables-advanced': t163,
+  'sat-punctuation-advanced': t164,
+  'sat-quadratic-equations-advanced': t165,
+  'sat-quadratics-graphs': t166,
+  'sat-quadratics-solving': t167,
+  'sat-quadratics-word-problems': t168,
+  'sat-radicals-rational-exponents': t169,
+  'sat-ratios-proportions-percents-advanced': t170,
+  'sat-ratios-rates-conversions': t171,
+  'sat-reading-comprehension-advanced': t172,
+  'sat-rhetorical-synthesis': t173,
+  'sat-sampling-study-design': t174,
+  'sat-scatterplots-best-fit': t175,
+  'sat-scatterplots-line-fit-advanced': t176,
+  'sat-sentence-structure-advanced': t177,
+  'sat-statistics-data-interpretation-advanced': t178,
+  'sat-systems-linear-equations-advanced': t179,
+  'sat-systems-of-equations': t180,
+  'sat-tables-probability': t181,
+  'sat-text-purpose': t182,
+  'sat-text-structure-function': t183,
+  'sat-transitions': t184,
+  'sat-transitions-organization-advanced': t185,
+  'sat-trigonometry': t186,
+  'sat-verbs-modifiers-parallelism': t187,
+  'sat-vocabulary-context-advanced': t188,
+  'sat-words-in-context-blanks': t189,
+  'sat-words-in-context-meaning': t190,
 }

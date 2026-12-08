@@ -1,0 +1,103 @@
+[
+ {
+  "topicSlug": "sat-effective-language-use-advanced",
+  "front": "Goal says 'emphasize a difference / change / disproportion between X and Y'",
+  "back": "The two-halves rule: both things must appear in one sentence, each with its own figure, date or feature. An option that carries only one half states no comparison, however striking its number is."
+ },
+ {
+  "topicSlug": "sat-effective-language-use-advanced",
+  "front": "Goal says 'explain why...' or 'explain the connection between...'",
+  "back": "Run the chain from cause to outcome and state the link, usually with because, so or which. Each wrong option hands back one piece: a cause with no outcome, the outcome with no cause, or a loose middle link."
+ },
+ {
+  "topicSlug": "sat-effective-language-use-advanced",
+  "front": "Goal says 'introduce X to an audience unfamiliar with it'",
+  "back": "Name X and say what it is: what it is made of or how it works. Its history, its users or a result about it all assume knowledge this audience lacks. Watch for the option that opens like an encyclopedia entry and never defines X."
+ },
+ {
+  "topicSlug": "sat-effective-language-use-advanced",
+  "front": "Goal says 'present the central finding to an audience already familiar with X'",
+  "back": "Report the result: what was measured and what it came to. Leave out the definition, which this audience knows, and strike scope and method, which describe the work without a result. Test each option by asking, \"What did the study find?\""
+ },
+ {
+  "topicSlug": "sat-effective-language-use-advanced",
+  "front": "Goal says 'emphasize the trade-off in choosing/adding X'",
+  "back": "Give the gain and the cost of the same choice in one sentence, joined by but or yet. The benefit alone and the cost alone are each half a trade-off, and background on how X works names neither end."
+ },
+ {
+  "topicSlug": "sat-effective-language-use-advanced",
+  "front": "Goal says 'emphasize the advantage X holds over Y' — and one option has the passage's most vivid number",
+  "back": "Check whose side the number supports before you take it. The striking option often scores for Y or states X's weakness, and a balanced option ranks neither. The answer is the fact that favors X, set against Y."
+ },
+ {
+  "topicSlug": "sat-effective-language-use-advanced",
+  "front": "An option genuinely contrasts the two things, but the goal named a specific dimension (such as lifespan, cost or upkeep)",
+  "back": "Wrong-dimension trap: a real contrast on another axis still fails. Underline the goal's last phrase, which names the dimension, and require both things to be measured on it.",
+  "renameFrom": "An option genuinely contrasts the two things — but the goal named a specific dimension (longevity, heat response, appearance)"
+ },
+ {
+  "topicSlug": "sat-effective-language-use-advanced",
+  "front": "One choice names the program, policy, or installation that produced the shift, and the notes make it look authoritative. When is that choice wrong?",
+  "back": "When the goal is to emphasize the change. A cause of the change is not the change: the answer needs the earlier state and the later state. The intervention says why the change happened, which is a different goal."
+ },
+ {
+  "topicSlug": "sat-effective-language-use-advanced",
+  "front": "Goal says 'emphasize the evidence that complicates/supports explanation E'",
+  "back": "Find the claim, then sort each note: for it, against it, or neither. The answer is a finding that bears on E in the direction the goal names. The mirror trap is real evidence that points the other way; restating the claim and giving background also fail."
+ },
+ {
+  "topicSlug": "sat-effective-language-use-advanced",
+  "front": "The notes describe a benefit that turns out to be partly cancelled by a hidden cost. What must the sentence hold together?",
+  "back": "A \"does not straightforwardly\" goal grants the gain and asks what offsets it, so the answer has the shape X, but Y. The gain alone is the very fact the goal qualifies, the cost alone has no link to it, and a remedy is a response, not the explanation."
+ },
+ {
+  "topicSlug": "sat-effective-language-use-advanced",
+  "front": "Goal says 'emphasize the change in X between two times'. What must the sentence contain?",
+  "back": "The earlier state and the later state, in one sentence: \"rose from 8 percent in 1990 to 31 percent in 2020.\" The later figure alone has no baseline, so nothing changes."
+ },
+ {
+  "topicSlug": "sat-effective-language-use-advanced",
+  "front": "Goal says 'explain the connection between A and B'. One option mentions both A and B. Why can it still be wrong?",
+  "back": "Both ends, no link. A sentence that only reports that A and B go together states the association the goal asks you to explain. The answer starts at A, finishes at B, and says what joins them."
+ },
+ {
+  "topicSlug": "sat-effective-language-use-advanced",
+  "front": "Goal says 'emphasize the tension between X and Y'",
+  "back": "Give two facts that pull against each other, joined by yet or but. One end alone fails. So does the option that joins two facts pointing the same way."
+ },
+ {
+  "topicSlug": "sat-effective-language-use-advanced",
+  "front": "Goal says 'emphasize a cost of X rather than its benefit'. Which option is built to be picked?",
+  "back": "The balanced one: \"X does this good thing but costs that.\" It is right for a trade-off goal and wrong here. \"Rather than\" asks for one side only, so the answer states the cost and stops."
+ },
+ {
+  "topicSlug": "sat-effective-language-use-advanced",
+  "front": "Goal says 'specify a limitation of method X'",
+  "back": "One fact in a named role: the answer says where X stops working and why. The wrong options are notes about X in other roles: how it works, what it has achieved, or which other method covers the gap."
+ },
+ {
+  "topicSlug": "sat-effective-language-use-advanced",
+  "front": "Goal says 'emphasize a practical consequence of practice X'. One option reports the reform that later replaced X. Is that a consequence?",
+  "back": "No. The reform trap feels like a consequence but says only that the practice ended. The answer states what the practice caused while it lasted, often tied to it with because."
+ },
+ {
+  "topicSlug": "sat-effective-language-use-advanced",
+  "front": "Goal states a claim that one thing does not follow from another ('a similar X does not indicate Y')",
+  "back": "The sentence needs the pair of facts that pull apart: the feature, and the fact that defeats the expected conclusion, usually joined by though or yet. Either fact alone fails."
+ },
+ {
+  "topicSlug": "sat-effective-language-use-advanced",
+  "front": "Goal says 'emphasize the effect of action A' or 'the effectiveness of response R'",
+  "back": "Name that action and its outcome, with the measure before and after. Traps: an effect of a different action in the notes, the action with no outcome, and the right action's effect on a measure the goal did not name."
+ },
+ {
+  "topicSlug": "sat-effective-language-use-advanced",
+  "front": "In what order should you read a hard notes-based synthesis item?",
+  "back": "Goal first, turned into a checklist of what the sentence must contain. Then the options, striking any that lacks a required piece or tells the audience what it already knows. Read the notes only to break a tie: all four options are accurate, so accuracy decides nothing."
+ },
+ {
+  "topicSlug": "sat-effective-language-use-advanced",
+  "front": "Goal says 'emphasize how unusual (or how isolated) X is'",
+  "back": "Use the note that says nothing else compares: the only one, the first, the nearest for thousands of kilometers. Notes that merely describe X, even with large numbers, play a different role."
+ }
+]

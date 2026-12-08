@@ -1,0 +1,102 @@
+[
+ {
+  "topicSlug": "sat-exponential-functions-advanced",
+  "front": "Model gives a rate per k time-units, question asks the rate per 1 unit",
+  "back": "Take the $k$-th ROOT of the factor: $b^{t/k} = \\left(b^{1/k}\\right)^{t}$. A shorter time unit means a root, never a power. The conversion run backward, $b^{k}$, and the linear split, the percent divided by $k$, are both planted."
+ },
+ {
+  "topicSlug": "sat-exponential-functions-advanced",
+  "front": "Decay question answered with the percent remaining (e.g. 64% instead of 36%)",
+  "back": "The power of the decay factor is the share that REMAINS. If the question asks for the decrease, subtract it from 100%. The complement of the correct answer is always among the choices, so reread the last sentence."
+ },
+ {
+  "topicSlug": "sat-exponential-functions-advanced",
+  "front": "Monthly percent change stacked linearly to get an annual percent",
+  "back": "Raise the monthly factor to the 12th power, then convert back to a percent; never multiply the rate by 12. Direction check: compound growth gains MORE than the linear figure, and compound decay loses LESS, because each loss comes off a smaller amount."
+ },
+ {
+  "topicSlug": "sat-exponential-functions-advanced",
+  "front": "Nominal annual rate compounded monthly or quarterly",
+  "back": "The balance is multiplied by $1 + \\frac{r}{n}$ once per compounding period, so one year gives $\\left(1 + \\frac{r}{n}\\right)^{n}$, slightly more than $1 + r$. The exponent counts compounding periods, not years. The nominal rate itself is a planted choice."
+ },
+ {
+  "topicSlug": "sat-exponential-functions-advanced",
+  "front": "Doubling problem: 'when was the dish a quarter (or half) full?'",
+  "back": "Work in doublings, not amounts. Half full is one doubling before full, and a quarter full is two doublings before. Half or a quarter of the TIME is the trap: a fraction of the time is not that fraction of the amount."
+ },
+ {
+  "topicSlug": "sat-exponential-functions-advanced",
+  "front": "Half-life back-solving: amount known at a late time, asked about an earlier time",
+  "back": "Count the half-lives in the GAP between the two times, and double once for each half-life you step back from the measurement. Do not go through time 0: the original amount is a planted intermediate. Counting the half-lives that fit before the earlier time, not the gap, is the other trap."
+ },
+ {
+  "topicSlug": "sat-exponential-functions-advanced",
+  "front": "Solving $2^{k} = N$ for a big $N$ such as 1024, 2048, or 4096",
+  "back": "Divide the target by the starting amount first, then read the quotient as a power: $2^{8} = 256$, $2^{9} = 512$, $2^{10} = 1{,}024$, $2^{11} = 2{,}048$, $2^{12} = 4{,}096$; $3^{4} = 81$, $3^{5} = 243$, $3^{6} = 729$. The exponent is a number of periods, so multiply by the period length if a time is asked. Never multiply forward step by step."
+ },
+ {
+  "topicSlug": "sat-exponential-functions-advanced",
+  "front": "'After how many years does it FIRST exceed / drop below...' threshold questions",
+  "back": "Step period by period when the factor is simple, or compare $b^{n}$ with the target ratio and test the whole number on each side of the crossing. The last period before the crossing and the linear estimate are both planted. If one period is several time units, multiply the count by the period length."
+ },
+ {
+  "topicSlug": "sat-exponential-functions-advanced",
+  "front": "Comparing a fixed-dollar plan against a fixed-percent plan over n years",
+  "back": "Write both models, evaluate both at the same time, and label every number: each plan's value, each plan's change, and the difference. The question asks for exactly one of these, and the others are the wrong choices. Do not assume the percent plan is ahead: over a short span the fixed amount often is."
+ },
+ {
+  "topicSlug": "sat-exponential-functions-advanced",
+  "front": "Desmos shortcut for exponential threshold problems",
+  "back": "Graph $y = a \\cdot b^{x}$ (start amount $a$, factor $b$) and the horizontal threshold line, and read the $x$-value where they cross. Round UP to the next whole period, for growth and for decay, and test the whole number on each side. If one period is several time units, convert at the end."
+ },
+ {
+  "topicSlug": "sat-exponential-functions-advanced",
+  "front": "Rebasing to a LONGER unit: the factor is $1.02$ per month. What is the factor per year?",
+  "back": "Take a power: $(1.02)^{12}$, because one year holds $12$ monthly steps. Adding the steps to get $1.24$ is the linear figure, which is too small for growth. The root $(1.02)^{1/12}$ runs the conversion backward."
+ },
+ {
+  "topicSlug": "sat-exponential-functions-advanced",
+  "front": "Write the exponent: a quantity rises $6\\%$ every $5$ years. What is the exponent after $t$ years?",
+  "back": "$\\frac{t}{5}$: the exponent counts periods, and $t$ years hold $\\frac{t}{5}$ five-year periods, so the model is $a(1.06)^{t/5}$. Test it: $t = 5$ must give exactly one factor of $1.06$. The exponent $5t$ inverts the conversion, and $a(1.012)^{t}$ divides the percent, which is a different model."
+ },
+ {
+  "topicSlug": "sat-exponential-functions-advanced",
+  "front": "Exponential data in a table with entries every $2$ weeks: how do you find the percent change per WEEK?",
+  "back": "Divide one entry by the entry before it to get the factor for the table's step, and check it with a second pair. Then take the root: the square root of the two-week factor is the weekly factor. The two-week percent, and half of it, are planted."
+ },
+ {
+  "topicSlug": "sat-exponential-functions-advanced",
+  "front": "The time asked is not a whole number of periods (for example $21$ minutes when the rate is per $14$ minutes)",
+  "back": "Use a fractional exponent: $21$ minutes is $1.5$ periods, so the factor is $b^{1.5} = b\\sqrt{b}$. Do not multiply the percent by $1.5$, drop the extra half period, or take the value halfway between one period and two."
+ },
+ {
+  "topicSlug": "sat-exponential-functions-advanced",
+  "front": "'The value in one year is how many times the value in an earlier year?' for $N(t) = a \\cdot b^{t}$",
+  "back": "Divide the two values: $a$ cancels and the answer is $b^{g}$, where $g$ is the number of periods between the two times. The starting value and the starting year do not matter. The linear figure $1 + g \\times \\text{rate}$ and a gap miscounted by one are planted."
+ },
+ {
+  "topicSlug": "sat-exponential-functions-advanced",
+  "front": "A quantity is $4$ times its starting value after $10$ years. How do you find when it is $64$ times its starting value?",
+  "back": "Work in the exponent: $4 = 2^{2}$, so there are two doublings in $10$ years and one doubling takes $5$ years. $64 = 2^{6}$ needs six doublings, so $30$ years. Time is not proportional to the multiple: $10 \\times 16 = 160$ is planted, and so is the doubling time itself."
+ },
+ {
+  "topicSlug": "sat-exponential-functions-advanced",
+  "front": "Threshold problem where a GAP shrinks by a percent (a temperature difference, or the distance to full charge)",
+  "back": "The exponential quantity is the gap, not the reading. Start from the initial gap, turn the threshold into a gap as well, and step the gap by its factor until it crosses. Applying the percent to the reading itself is a model the problem never described."
+ },
+ {
+  "topicSlug": "sat-exponential-functions-advanced",
+  "front": "Fixed-amount model against percent model: 'in which year does one FIRST exceed the other?'",
+  "back": "Tabulate both models year by year around the crossing and compare exact values, carrying one decimal place. The near miss, the year in which the percent model is just behind, is planted. So is a count that starts at year 1 when the problem calls now year 0."
+ },
+ {
+  "topicSlug": "sat-exponential-functions-advanced",
+  "front": "A model gives the value $V(t)$. How much does the value change during the FOURTH year?",
+  "back": "The fourth year runs from $t = 3$ to $t = 4$, so the change is $V(4) - V(3)$. Shortcut: the rate times the value at the START of that year. Planted: the first year's change, the value $V(4)$ itself, and the total change over all four years."
+ },
+ {
+  "topicSlug": "sat-exponential-functions-advanced",
+  "front": "Total over the first several periods when each period is a fixed percent more or less than the one before",
+  "back": "List the terms and add them. The first period is the term with exponent $0$: the starting amount itself, with no change applied yet. Planted: the last term alone, a total that stops one term early, and a total with every term shifted by one period."
+ }
+]

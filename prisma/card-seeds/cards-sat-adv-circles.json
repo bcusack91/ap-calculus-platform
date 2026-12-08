@@ -1,0 +1,104 @@
+[
+ {
+  "topicSlug": "sat-circles-advanced",
+  "front": "A circle is given as $x^{2} + y^{2} + Dx + Ey + F = 0$. How do you read off the center and radius without completing the square longhand?",
+  "back": "Center is $\\left(-\\frac{D}{2}, -\\frac{E}{2}\\right)$ and $r^{2} = \\frac{D^{2}}{4} + \\frac{E^{2}}{4} - F$. Reading the center straight off the coefficients saves twenty seconds and removes the sign slip entirely."
+ },
+ {
+  "topicSlug": "sat-circles-advanced",
+  "front": "The circle equation opens with $2x^{2} + 2y^{2}$ or $3x^{2} + 3y^{2}$.",
+  "back": "Divide every term by that leading coefficient first. Completing the square on the undivided equation gives a plausible but wrong radius, and that value is planted among the choices."
+ },
+ {
+  "topicSlug": "sat-circles-advanced",
+  "front": "You have just completed the square and the right side reads $25$. What is the single most reliable trap in this topic?",
+  "back": "Using $r^{2}$ where $r$ belongs. The radius is $5$, not $25$. Every hard item then asks for a circumference, chord, or distance built from $r$, and the $r^{2}$-based answer is always offered. Write 'r =' on your scratch paper."
+ },
+ {
+  "topicSlug": "sat-circles-advanced",
+  "front": "$(x + 3)^{2} + (y - 4)^{2} = 36$ — what is the center?",
+  "back": "$(-3, 4)$. The sign inside each square is opposite to the coordinate. A center misread this way still produces a clean answer, so the sign slip survives to the final choice."
+ },
+ {
+  "topicSlug": "sat-circles-advanced",
+  "front": "'What is the shortest distance from point $P$ to the circle?' ($C$ is the center.)",
+  "back": "Find $PC$ and compare it with $r$. Outside the circle the answer is $PC - r$; inside it is $r - PC$. The distance to the center, $PC$, and the distance to the far side, $PC + r$, are both planted.",
+  "renameFrom": "'What is the shortest distance from external point $P$ to the circle?'"
+ },
+ {
+  "topicSlug": "sat-circles-advanced",
+  "front": "A line $y = mx + k$ is tangent to a circle, but no point of contact is given.",
+  "back": "Substitute the line into the circle's equation and collect a quadratic in $x$. Tangent means exactly one solution, so set the discriminant to $0$ and solve for $k$. There are two parallel tangents, so two values: the stem names one and the other is planted."
+ },
+ {
+  "topicSlug": "sat-circles-advanced",
+  "front": "You need the tangent line at a specific point ON the circle.",
+  "back": "The tangent is perpendicular to the radius at that point: find the radius's slope, take the negative reciprocal, then use point-slope through the contact point. Keeping the radius's own slope and forgetting the negative are the two planted errors."
+ },
+ {
+  "topicSlug": "sat-circles-advanced",
+  "front": "One sector angle is given in degrees and another in radians in the same question.",
+  "back": "Convert to one system before touching a formula. Radians: arc $= r\\theta$, sector area $= \\frac{1}{2}r^{2}\\theta$. Degrees: arc $= \\frac{\\theta}{360}(2\\pi r)$, area $= \\frac{\\theta}{360}(\\pi r^{2})$. Mixing them is the whole point of the item."
+ },
+ {
+  "topicSlug": "sat-circles-advanced",
+  "front": "Two parallel chords in a circle — when do you add their distances from the center, and when do you subtract?",
+  "back": "Each chord's distance from the center is $\\sqrt{r^{2} - (\\text{half-chord})^{2}}$. Subtract the two distances if the chords are on the same side of the center, add them if on opposite sides. One clause in the stem says which, and the other result is always a choice."
+ },
+ {
+  "topicSlug": "sat-circles-advanced",
+  "front": "A ring of uniform width $w$ surrounds a circle of radius $r$, then a depth and a price per cubic meter are given.",
+  "back": "Ring area is $\\pi[(r+w)^{2} - r^{2}]$, never $\\pi w^{2}$ and never the whole outer circle. Then go from area to volume to cost, and stop at the layer the question's last noun names. Each layer's value is a choice.",
+  "renameFrom": "A path of uniform width $w$ surrounds a circular garden of radius $r$, then a depth and a price are given."
+ },
+ {
+  "topicSlug": "sat-circles-advanced",
+  "front": "A circle with center $(h, k)$ and radius $r$ is cut by the $x$-axis or a line $y = c$. What is the fastest route to the chord's length, and to the triangle the chord makes with the center?",
+  "back": "The line is $d = |c - k|$ from the center, and $(\\text{half-chord})^{2} + d^{2} = r^{2}$. Double the half-chord: the half is planted. In the triangle with the center, the other two sides are radii and the height is $d$."
+ },
+ {
+  "topicSlug": "sat-circles-advanced",
+  "front": "How do you tell whether a point is inside, on, or outside the circle $x^{2} + y^{2} + Dx + Ey + F = 0$ without completing the square?",
+  "back": "Substitute the point into the left side. The result equals $d^{2} - r^{2}$: negative means inside, zero means on the circle, positive means outside. A point on the circle is not in its interior, so test every choice."
+ },
+ {
+  "topicSlug": "sat-circles-advanced",
+  "front": "A line $y = c$ meets a circle with center $(h, k)$ and radius $r$ at exactly one point. What is $c$?",
+  "back": "$c = k + r$ or $c = k - r$: the line touches the very top or the very bottom. Vertical tangents are $x = h \\pm r$. Read the stem for above, below, greater or lesser; the line $y = k$ through the center cuts the circle twice."
+ },
+ {
+  "topicSlug": "sat-circles-advanced",
+  "front": "Two circles are tangent externally, with centers $A$ and $B$ and radii $r_A$ and $r_B$. Where is the point of contact?",
+  "back": "On segment $AB$, a distance $r_A$ from $A$: go $\\frac{r_A}{r_A + r_B}$ of the way from $A$ to $B$. The midpoint is right only for equal radii. Check first that the centers are $r_A + r_B$ apart."
+ },
+ {
+  "topicSlug": "sat-circles-advanced",
+  "front": "The line $y = mx$ is tangent to a circle whose center $C$ is on the $x$-axis. What right triangle answers every version of this question?",
+  "back": "Origin $O$, contact point $T$, center $C$, with the right angle at $T$: $OT = \\sqrt{OC^{2} - r^{2}}$. The slope is $\\pm\\frac{r}{OT}$, and $T$ has $x = OT \\cdot \\frac{OT}{OC}$ and $y = \\pm OT \\cdot \\frac{r}{OC}$. The tangent's length, the slope and the other coordinate are all planted."
+ },
+ {
+  "topicSlug": "sat-circles-advanced",
+  "front": "What is the perimeter of a sector with radius $r$ and arc length $s$?",
+  "back": "$s + 2r$: the arc plus two radii. The arc alone and the arc plus one radius are planted, and so is the sector's area."
+ },
+ {
+  "topicSlug": "sat-circles-advanced",
+  "front": "A sector's area and central angle are given, and the question asks for the length of its arc.",
+  "back": "Find what fraction of the circle the sector is: $\\frac{\\theta}{360}$ in degrees or $\\frac{\\theta}{2\\pi}$ in radians. Use it once on $\\pi r^{2}$ to get $r$, then again on $2\\pi r$ to get the arc. The radius, found on the way, is planted."
+ },
+ {
+  "topicSlug": "sat-circles-advanced",
+  "front": "A point is $r$ from the center of something turning at a given number of revolutions per minute. How far does the point travel in a time given in seconds?",
+  "back": "Convert the time to minutes, multiply by the rate to get revolutions, then multiply by $2\\pi r$: one circumference per revolution. The number of revolutions, the distance in a full minute, and $\\pi r$ per revolution are planted."
+ },
+ {
+  "topicSlug": "sat-circles-advanced",
+  "front": "A wheel of radius $r$ turns at a rate given in radians per second. How far does a point on the rim move (or how far does the wheel roll without slipping)?",
+  "back": "Use $s = r\\theta$ directly: distance $= r \\times$ (radians per second) $\\times$ (seconds). Do not convert to degrees first. To count revolutions instead, divide the total radians by $2\\pi$."
+ },
+ {
+  "topicSlug": "sat-circles-advanced",
+  "front": "A point on the rim of a vertical wheel of radius $r$ starts at the lowest point, and the wheel turns through an angle $\\theta$. How high is the point above where it started?",
+  "back": "$r - r\\cos\\theta$: the center is $r$ above the start, and the point is $r\\cos\\theta$ below the center. Past a quarter turn the cosine is negative, so the point is above the center. A turn of less than $90$ degrees must give a height less than $r$."
+ }
+]

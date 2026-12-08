@@ -1,0 +1,105 @@
+[
+ {
+  "topicSlug": "sat-punctuation-advanced",
+  "front": "Both sides of the blank are complete clauses, and the second contains 'however' or 'for example' mid-clause",
+  "back": "A semicolon (or a period). A transition inside the second clause is an adverb between its own commas and joins nothing, so a comma is still a splice and no mark is a run-on."
+ },
+ {
+  "topicSlug": "sat-punctuation-advanced",
+  "front": "Two complete clauses with no joining word, and the second contradicts the first. Why does a colon fail?",
+  "back": "Between two clauses a colon says the second explains or spells out the first. A clause that contradicts the first does neither, so the join is a semicolon."
+ },
+ {
+  "topicSlug": "sat-punctuation-advanced",
+  "front": "'The paint dried overnight ___ yet the crew waited a second day.' A new subject follows 'yet'. Which mark?",
+  "back": "A comma before the conjunction: 'overnight, yet'. The conjunction does the joining, so a semicolon or colon in front of it is one mark too many. The comma is dropped only when the second verb shares the first subject."
+ },
+ {
+  "topicSlug": "sat-punctuation-advanced",
+  "front": "A long 'Because...' or 'Although...' opener stretched by participial phrases, then a blank before the main clause",
+  "back": "A comma. The opener is dependent however long it runs, because its first word governs everything up to the blank. A semicolon, a colon and a period each need a full sentence on the left."
+ },
+ {
+  "topicSlug": "sat-punctuation-advanced",
+  "front": "Complete clause, then a noun phrase that answers or renames what the clause promised",
+  "back": "Comma if the phrase relabels what was already said ('The fair moved to May, a change that doubled attendance'). Colon if it supplies what the clause held back ('She learned who had sent the roses: her landlord'). A semicolon or period fails either way, because a noun phrase is not a clause."
+ },
+ {
+  "topicSlug": "sat-punctuation-advanced",
+  "front": "'...; a ruling that judges still cite.' The phrase contains the verb 'cite'. Why is it not a sentence?",
+  "back": "'Cite' sits inside the 'that' clause, so 'a ruling' has no verb of its own. The phrase is a noun plus a modifier, so a semicolon or period cannot stand in front of it. Attach it with a comma."
+ },
+ {
+  "topicSlug": "sat-punctuation-advanced",
+  "front": "A clause ends '...discovered why the well had gone dry' and a noun phrase follows. Why is a comma wrong?",
+  "back": "A comma would make the phrase rename the word in front of it, here 'dry'. The clause left a question open (why), and the phrase answers it. Delivering what a clause promised is the colon's job."
+ },
+ {
+  "topicSlug": "sat-punctuation-advanced",
+  "front": "Complete clause announcing a set, followed by a list whose items are separated by semicolons",
+  "back": "A colon introduces the list. The semicolons inside the list only separate items that carry commas. One more at the blank would need a sentence on its right, and a comma cannot launch a list after a complete clause."
+ },
+ {
+  "topicSlug": "sat-punctuation-advanced",
+  "front": "The words before a list end in a verb or a preposition ('included', 'such as'). Colon or no mark?",
+  "back": "No mark. A colon needs a complete clause on its left, and 'The kit included' or 'crops such as' stops before the thought is finished. A list alone does not earn a colon."
+ },
+ {
+  "topicSlug": "sat-punctuation-advanced",
+  "front": "Each item in a series is a name, a comma and a description. Which mark separates the items?",
+  "back": "Semicolons, every one of them. With commas, 'Ana Ruiz, a pilot, Ben Cho, a medic' could be two people or four. Look ahead for '; and' before the last item and match it."
+ },
+ {
+  "topicSlug": "sat-punctuation-advanced",
+  "front": "Reflex trap: a semicolon option with no complete sentence on either side. When is it still correct?",
+  "back": "When it separates the items of a series whose items contain commas. That is the one place a semicolon divides things that are not clauses. Before striking it, scan the sentence for another semicolon doing the same work."
+ },
+ {
+  "topicSlug": "sat-punctuation-advanced",
+  "front": "An earlier sentence says 'The firm has six partners'; the tested sentence names one: 'its partner ___ Delacroix'",
+  "back": "No commas. With six partners, the name is needed to say which one is meant. Commas would mark the name as extra and imply the firm has only one partner.",
+  "renameFrom": "Prior sentence says 'She has four sisters'; tested sentence names one: 'her sister ___ Mireille'"
+ },
+ {
+  "topicSlug": "sat-punctuation-advanced",
+  "front": "An earlier sentence says 'The village has a single bakery'; the tested sentence adds a description of that bakery mid-sentence",
+  "back": "Two matching marks around the description, usually commas. With one bakery, 'its bakery' already identifies it, so the description is extra. One comma alone, or a comma with a dash, leaves the pair unfinished.",
+  "renameFrom": "Prior sentence says 'He has only one sibling'; tested sentence adds a description of that sibling"
+ },
+ {
+  "topicSlug": "sat-punctuation-advanced",
+  "front": "Blank sits between a subject and its verb, with 15+ words of modifier in between",
+  "back": "Scan back for an opening comma or dash. If the modifier runs on from the subject with no mark, the answer is no punctuation: no single comma, dash or colon may separate a subject from its verb. A pause is not a rule."
+ },
+ {
+  "topicSlug": "sat-punctuation-advanced",
+  "front": "'Neither the ferry schedule nor the notice taped to the ticket window ___ mentions the strike.' Which mark goes before the verb?",
+  "back": "None. A paired subject ('neither... nor', 'both... and') is still one subject, and no single mark may stand between a subject and its verb."
+ },
+ {
+  "topicSlug": "sat-punctuation-advanced",
+  "front": "The subject is followed by a comma and a long 'which' clause; the blank comes just before the verb",
+  "back": "A comma. The comma after the subject opened an interruption, and it must be closed before the verb. The subject-verb rule bans a single mark, not a pair."
+ },
+ {
+  "topicSlug": "sat-punctuation-advanced",
+  "front": "Supplement opens with a comma but an answer choice closes it with a dash (or vice versa)",
+  "back": "Eliminate it. An interruption takes two marks of the same kind: two commas, two dashes or two parentheses. Scan both ways from the blank for the other half before you read the options."
+ },
+ {
+  "topicSlug": "sat-punctuation-advanced",
+  "front": "An interruption in mid-sentence is itself a list with commas. Which pair of marks encloses it?",
+  "back": "Two dashes. Outer commas would blend with the list's own commas and hide where it starts and stops. A colon cannot be closed by a comma, and an opened parenthesis must be closed."
+ },
+ {
+  "topicSlug": "sat-punctuation-advanced",
+  "front": "Inverted sentence: 'Stacked beside the kiln ___ two wheels, a sieve, and a crate of glaze jars'",
+  "back": "'were' with no mark. The verb comes before its subject, and the list is the subject, so nothing goes between them. A colon or dash needs a complete clause on its left, and 'Stacked beside the kiln were' stops mid-thought.",
+  "renameFrom": "Inverted sentence: 'Among the objects recovered ___ a sextant, two crates, and a letter'"
+ },
+ {
+  "topicSlug": "sat-punctuation-advanced",
+  "front": "Second verb after 'and' — do you need a comma or semicolon before it?",
+  "back": "Look for a second subject, not a second verb. Two verbs sharing one subject are one clause, so no mark goes before 'and'. A semicolon or period would leave a verb with no subject."
+ }
+]

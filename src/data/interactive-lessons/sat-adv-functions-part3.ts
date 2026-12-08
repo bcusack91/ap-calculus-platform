@@ -8,65 +8,65 @@ export const lessonData = {
 
 **Part 3 of 3 — Four Questions at Full Difficulty**
 
-Work at about **90 seconds per question** — the realistic budget for a hard Module 2 function item. For each one, run the same three-beat routine:
+Work at about **90 seconds per question**, the realistic budget for a hard Module 2 function item. Use the same routine each time:
 
-1. **Ten seconds:** name the archetype (rate chain, table reversal, transformation, composition order) and write the chain with units.
-2. **Sixty seconds:** compute, keeping every intermediate labeled with its units.
-3. **Twenty seconds:** re-read the final sentence and confirm your number wears the units it asks for. If your value appears among the choices in the *wrong* units, that is confirmation you built the right chain — and a warning that the trap is one step behind you.
+1. **Ten seconds:** write the chain with units, or the transformed rule.
+2. **Sixty seconds:** compute, labeling every value you find with its units.
+3. **Twenty seconds:** reread the final sentence and confirm your number has the units it asks for.
 
-Do not look at the answer choices before step 2. On these items the choices are engineered to make each intermediate feel like a destination.`
+If your value is among the choices in the wrong units, the chain is right and one link is left.`
     },
     {
-      id: 'fn-adv-p3-q1',
+      id: 'fn-adv-p3-q5',
       type: 'quiz' as const,
-      question: 'A reservoir is drained so that the volume of water remaining, in gallons, $t$ hours after draining begins is $V(t) = 12{,}000 - 800t$. The depth of the water, in feet, when the volume is $V$ gallons is $d(V) = \\frac{V}{2{,}400}$. How many MINUTES after draining begins does the depth reach $2.5$ feet?',
+      question: 'The graph of $y = f(x)$ passes through the point $(12, -4)$. The graph of $y = g(x)$ is produced by compressing the graph of $f$ horizontally toward the $y$-axis by a factor of $3$, then translating the result $5$ units down, and then reflecting that result across the $x$-axis. Which point must lie on the graph of $g$?',
       options: [
-        '$7.5$',
-        '$450$',
-        '$828$',
-        '$6{,}000$'
-      ],
-      correctAnswer: 1,
-      explanation: 'A depth of $2.5$ feet means $\\frac{V}{2400} = 2.5$, so $V = 6{,}000$ gallons. Then $12000 - 800t = 6000$ gives $800t = 6000$ and $t = 7.5$ hours, which is $7.5 \\times 60 = 450$ minutes. The traps: $7.5$ is the time in HOURS — the natural end of the algebra, one conversion short of the ask. $6{,}000$ is the volume in gallons, an earlier intermediate. $828$ comes from reciprocating the depth relationship, computing $V = 2400 \\div 2.5 = 960$ instead of $2400 \\times 2.5$, which gives $t = 13.8$ hours.'
-    },
-    {
-      id: 'fn-adv-p3-q2',
-      type: 'quiz' as const,
-      question: 'A fabrication shop\'s laser cutter uses coolant at a rate of $22$ milliliters per hour of cutting. Coolant is sold only in sealed $1.5$-liter bottles at $\\$34$ each, and an opened bottle cannot be carried over to the next month. The shop has $190$ hours of cutting scheduled for next month. What is the shop\'s coolant cost, in dollars, for next month?',
-      options: [
-        '$68$',
-        '$94.75$',
-        '$102$',
-        '$4{,}180$'
-      ],
-      correctAnswer: 2,
-      explanation: 'Coolant needed: $190 \\times 22 = 4{,}180$ milliliters, or $4.18$ liters. Bottles needed: $4.18 \\div 1.5 \\approx 2.79$, and since bottles are sealed and cannot be carried over, the shop must buy $3$. Cost: $3 \\times 34 = \\$102$. The traps: $4{,}180$ is the milliliters of coolant, an intermediate in the wrong units. $68$ rounds $2.79$ DOWN to $2$ bottles, which would leave the month\'s cutting unfinished. $94.75$ pays for a fractional bottle, $\\frac{4.18}{1.5} \\times 34 \\approx 94.75$, ignoring that bottles are sold whole.'
-    },
-    {
-      id: 'fn-adv-p3-q3',
-      type: 'quiz' as const,
-      question: 'The function $f$ has $f(1) = 4$, $f(2) = 9$, $f(3) = 15$, $f(4) = 21$, and $f(5) = 30$, and no two inputs of $f$ give the same output. For each value of $x$, $g(x)$ is defined as the value of $t$ for which $f(t) = x - 6$. What is the value of $g(21)$?',
-      options: [
-        '$-2$',
-        '$4$',
-        '$15$',
-        '$3$'
+        '$(4, -9)$',
+        '$(4, -1)$',
+        '$(36, 9)$',
+        '$(4, 9)$'
       ],
       correctAnswer: 3,
-      explanation: 'Evaluate the inside first: $21 - 6 = 15$. So $g(21)$ is the value of $t$ for which $f(t) = 15$. Reading the table backward, $f(3) = 15$, so the answer is $3$. The traps: $15$ is the value of the inner expression $x - 6$, the intermediate you look up in the table, not the answer. $4$ ignores the $-6$ and solves $f(t) = 21$ instead, which gives $t = 4$ — dangerously plausible because $21$ is a table value. $-2$ applies the shift on the outside instead of the inside: it solves $f(t) = 21$ to get $4$ and then subtracts $6$.'
+      explanation: 'The compression and shift give $y = f(3x) - 5$, and the reflection negates all of it: $g(x) = -f(3x) + 5$. Using $f(12) = -4$ needs $3x = 12$, so $x = 4$ and $g(4) = 4 + 5 = 9$. $(4, -9)$ forgets the reflection, $(4, -1)$ reflects only the $f$ term and leaves the shift as $-5$, and $(36, 9)$ stretches when it should compress.'
     },
     {
-      id: 'fn-adv-p3-q4',
+      id: 'fn-adv-p3-q8',
       type: 'quiz' as const,
-      question: 'The function $h(t)$ gives the height, in centimeters, of a tomato seedling $t$ weeks after it was sown. A seedling of a second variety was sown $3$ weeks later than the first. At every corresponding age, the second variety is $15$ percent shorter than the first. Which function gives the height of the SECOND seedling $t$ weeks after the FIRST one was sown?',
+      question: 'A lab that runs $n$ samples in a week uses $r(n) = 8n + 40$ milliliters of reagent, where the $40$ milliliters are for calibration. The reagent comes only in sealed $250$-milliliter vials that cost $\\$65$ each, and an opened vial is discarded at the end of the week. What is the cost of the reagent, in dollars, for a week in which the lab runs $75$ samples?',
       options: [
-        '$0.85h(t - 3)$',
-        '$0.85h(t + 3)$',
-        '$h(0.85t - 3)$',
-        '$0.85h(t) - 3$'
+        '$130$',
+        '$166.40$',
+        '$195$',
+        '$640$'
+      ],
+      correctAnswer: 2,
+      explanation: 'The week needs $r(75) = 8(75) + 40 = 640$ milliliters, which is $640 \\div 250 = 2.56$ vials, so the lab must open $3$ vials and the cost is $3 \\times 65 = 195$ dollars. $130$ rounds down to $2$ vials, which hold only $500$ milliliters. $166.40$ pays for $2.56$ vials, which cannot be bought, and $640$ is the milliliters of reagent, not a cost.'
+    },
+    {
+      id: 'fn-adv-p3-q6',
+      type: 'quiz' as const,
+      question: 'A utility estimates that a household of $p$ people uses $g(p) = 55p + 30$ gallons of water per day, and that a day on which $w$ gallons are used costs $c(w) = 0.004w + 1.10$ dollars. A household grows from $3$ people to $5$ people. By how many dollars does its estimated water cost for a $30$-day month increase?',
+      options: [
+        '$0.44$',
+        '$13.20$',
+        '$69.60$',
+        '$110$'
+      ],
+      correctAnswer: 1,
+      explanation: 'Two more people add $55 \\times 2 = 110$ gallons per day, which adds $0.004 \\times 110 = 0.44$ dollars per day, and over $30$ days that is $0.44 \\times 30 = 13.20$ dollars. The constants $30$ and $1.10$ cancel in a change. $0.44$ is the daily increase, one step short, $110$ is the increase in gallons, and $69.60$ is the whole monthly cost for $5$ people, not the increase.'
+    },
+    {
+      id: 'fn-adv-p3-q7',
+      type: 'quiz' as const,
+      question: 'A square mural is painted outward from its center so that its side length, in feet, after $d$ days is $s(d) = 1.5d$. The area of a square with side $s$ is $A(s) = s^{2}$ square feet, and painting $A$ square feet uses $P(A) = 0.08A$ liters of paint. The total paint used reaches $18$ liters on one day and $72$ liters on a later day. How many days apart are these two days?',
+      options: [
+        '$10$',
+        '$15$',
+        '$20$',
+        '$30$'
       ],
       correctAnswer: 0,
-      explanation: 'At time $t$ measured from the first sowing, the second seedling has been growing for $t - 3$ weeks, so a plant of the first variety at that age would be $h(t - 3)$ tall. Being $15$ percent shorter scales the OUTPUT by $0.85$, giving $0.85h(t - 3)$. The traps: $0.85h(t + 3)$ shifts the wrong way, treating the later-sown plant as older rather than younger. $h(0.85t - 3)$ applies the $15$ percent to the input (time) instead of the output (height) — an inside-versus-outside error. $0.85h(t) - 3$ turns the $3$-week delay into a $3$-centimeter height reduction, confusing a horizontal shift with a vertical one.'
+      explanation: 'For $18$ liters: $0.08A = 18$ gives $A = 225$, so $s = 15$ and $d = 10$. For $72$ liters: $A = 900$, so $s = 30$ and $d = 20$, and the days are $20 - 10 = 10$ apart. $20$ is the later day itself, not the gap, and $15$ is the difference of the two side lengths in feet. $30$ assumes paint grows in proportion to time, so that four times the paint takes $40$ days, but paint grows with the square of the time.'
     }
   ]
 };

@@ -1,0 +1,112 @@
+[
+ {
+  "topicSlug": "sat-transitions-organization-advanced",
+  "front": "A writer grants a point (\"it is true that the bridge is old\") and the next sentence says the main claim holds anyway. Which transitions fit the blank, and which one is planted?",
+  "back": "Concession: Nevertheless, Even so, or Still. The planted answer is Consequently, the right two facts with the arrow reversed. Read it aloud: \"the bridge is old; consequently, it is safe\" is false on its face.",
+  "renameFrom": "Writer grants the critics' point ('and that estimate is accurate'), then the blank, then the claim survives anyway"
+ },
+ {
+  "topicSlug": "sat-transitions-organization-advanced",
+  "front": "Sentence 1 praises a plan. Sentence 2 turns sour (\"the planners had not considered parking\"). Sentence 3 reports the trouble that followed. Why is Nevertheless wrong in the blank before sentence 3?",
+  "back": "The turn has been spent: it lies between sentences 1 and 2. The blank joins its own sentence to the one just before it, and those two agree. The answer is a result word such as As a result."
+ },
+ {
+  "topicSlug": "sat-transitions-organization-advanced",
+  "front": "Two facts are given (same seed and same watering, but unequal growth). The last sentence says the gap \"seems to reflect\" the one thing left. Which transition, and which trap?",
+  "back": "Therefore or Thus: the last sentence infers something from both facts taken together. The trap is However, carried over from the contrast between the first two sentences. The last sentence explains the gap and does not oppose it.",
+  "renameFrom": "Sentence 3 draws a conclusion by COMBINING sentence 1's benefit with sentence 2's hazard"
+ },
+ {
+  "topicSlug": "sat-transitions-organization-advanced",
+  "front": "The last sentence adds no new fact. It says what the two sentences before it amount to (\"the patch hides the crack rather than repairing it\"). Which transition, and what is the test?",
+  "back": "In other words or That is. The test: an equals sign could stand between the last sentence and what came before. The trap is In addition, which promises a further point when there is none."
+ },
+ {
+  "topicSlug": "sat-transitions-organization-advanced",
+  "front": "Indeed, In fact, or Sure enough: how do you pick within this family?",
+  "back": "Look at the sentence before the blank. A fact followed by a stronger fact takes Indeed, and a supposition (\"might seem\", \"was long assumed\") followed by the reality takes In fact. A prediction or suspicion followed by its fulfilment takes Sure enough.",
+  "renameFrom": "Indeed vs. In fact vs. Sure enough — how to pick within the family"
+ },
+ {
+  "topicSlug": "sat-transitions-organization-advanced",
+  "front": "\"Several of the valley's bridges are older than the roads that cross them. ______ the stone bridge at Carrow stood for two centuries before its road was paved.\" Why For example, and not In other words or That is?",
+  "back": "The first sentence is a general claim and the second is one named case of it, which is For example. In other words and That is mark a restatement, and one bridge is not the whole claim."
+ },
+ {
+  "topicSlug": "sat-transitions-organization-advanced",
+  "front": "The sentence before the blank reports a fact (the trail was crowded on opening day). The sentence with the blank reports a stronger fact in the same direction (within a month the park had to issue timed permits). Which transition, and which traps?",
+  "back": "Indeed: same direction, stronger. Every contrast word (Still, By contrast) is out when the two sentences agree, even if an earlier sentence set up a surprise. Meanwhile also fails, because it reduces the stronger fact to something that merely happened at the same time.",
+  "renameFrom": "Sentence 3 pushes sentence 2's point further in the same direction (dam in 11 days... channel widened in one summer)"
+ },
+ {
+  "topicSlug": "sat-transitions-organization-advanced",
+  "front": "The sentence before the blank is a supposition: \"Finding the lost map might seem hopeless.\" The next sentence reports that a copy turned up. Which transition, and which trap?",
+  "back": "In fact: after \"might seem\" or \"was long assumed\" it brings in the reality, doing the work of a \"however\" that the options often leave out. The trap is As a result or Therefore, which keeps the supposition's reasoning running. A hopeless search does not cause a find."
+ },
+ {
+  "topicSlug": "sat-transitions-organization-advanced",
+  "front": "\"The gardener suspected that the soil was too acidic. ______ the roses recovered once lime was dug in.\" Which transition, and why does Even so fail?",
+  "back": "Sure enough: a suspicion or prediction, then the result that confirms it. Even so needs an outcome that runs against the sentence before, and nothing here ran against the guess."
+ },
+ {
+  "topicSlug": "sat-transitions-organization-advanced",
+  "front": "Two sentences have the same build (method, speed, effect) but report different effects, and an earlier sentence says the two things differ. Likewise or By contrast?",
+  "back": "By contrast. Matching builds feel like agreement, but they are how a writer sets up a comparison. Judge by the point at issue, which the passage says is the difference; Likewise and Similarly are the trap.",
+  "renameFrom": "Two groups both 'reasoning' / two systems both 'delivering water' — but from opposite bases or with opposite effects"
+ },
+ {
+  "topicSlug": "sat-transitions-organization-advanced",
+  "front": "The sentences open on dates (\"In 1960...\", \"By the 1980s...\"), or they list one failed attempt after another. What goes in the blank before the last sentence, and which trap waits there?",
+  "back": "Ask what the whole passage is doing. A run of dates ends at the present (Today, Now), and a run of failed attempts ends with the final outcome (Ultimately, Eventually). Nevertheless is the trap: the first and last sentences contrast, but the blank joins the last sentence to the one just before it.",
+  "renameFrom": "Paragraph skeleton signals: a date sequence, a two-system tour, a chain of failed attempts"
+ },
+ {
+  "topicSlug": "sat-transitions-organization-advanced",
+  "front": "The sentence before the blank is a denial: \"The delay was not an oversight.\" What does the sentence with the blank almost always do, and which transition marks it?",
+  "back": "It supplies the true explanation in place of the rejected one: Rather or Instead. Even so and Nevertheless are the trap. They treat the denial as an obstacle, and nothing is overcome.",
+  "renameFrom": "Sentence 2 is a denial: 'Their reasoning was not sentimental.' What does the blank almost always introduce?"
+ },
+ {
+  "topicSlug": "sat-transitions-organization-advanced",
+  "front": "\"An expensive tool is not always a better one. ______ a costly chisel with a dull edge cuts worse than a cheap sharp one.\" Which transition, and what is the last sentence doing?",
+  "back": "After all: the last sentence gives the reason to accept the claim just made. In addition and Moreover would promise a separate further point. By contrast fails because the evidence agrees with the claim.",
+  "renameFrom": "Sentence 3 gives the REASON to believe the claim just made ('...underestimate the evidence. ___ the contracts specify every pigment.')"
+ },
+ {
+  "topicSlug": "sat-transitions-organization-advanced",
+  "front": "There is a \"not\" in the sentence just before the blank. Does that settle the answer as Rather?",
+  "back": "No. Rather needs the next sentence to say what is true in place of the thing denied. If the next sentence shows why the \"not\" claim holds, the answer is After all, and if it gives one named case of the claim, the answer is For example."
+ },
+ {
+  "topicSlug": "sat-transitions-organization-advanced",
+  "front": "\"The shop calls its bread 'baked on site.' The loaves arrive frozen and are only reheated. ______ the claim is a stretch.\" Which transition, and what does it mark?",
+  "back": "At best: the kindest verdict the damaging evidence still allows, a ceiling on the claim. Even so tempts a reader who senses conflict, but the verdict follows from the evidence. It does not hold in spite of it."
+ },
+ {
+  "topicSlug": "sat-transitions-organization-advanced",
+  "front": "Sentence 1 gives the usual method. Sentence 2 names a condition under which it fails (\"in heavy rain the sensors cannot read the plates\"). The last sentence gives the fallback. Which transition, and which trap?",
+  "back": "In those cases or In such cases. Furthermore and In addition are the trap: they present the fallback as one more routine step, when it is used only if the condition holds. By contrast fails because the condition and the fallback are not two parallel things being compared.",
+  "renameFrom": "Sentence 2 names a specific failure condition ('when the bone is burned, shape is unreliable'); sentence 3 gives the fallback method"
+ },
+ {
+  "topicSlug": "sat-transitions-organization-advanced",
+  "front": "A company's report gives a flattering figure. The next sentence opens with the blank and cites \"the same report\" for a detail that weakens the figure. Moreover or However?",
+  "back": "However. Moreover is the skim trap, because \"the same report\" makes the detail look like one more fact. Do not sort a fact by its source; ask whose side it helps.",
+  "renameFrom": "New fact drawn from THE SAME study/filings as sentence 2's celebrated figure — but it undercuts the celebrants"
+ },
+ {
+  "topicSlug": "sat-transitions-organization-advanced",
+  "front": "The sentence before the blank offers a possibility (\"a new study suggests...\"). The sentence with the blank says what \"may\" follow from it. Which transition, and which trap?",
+  "back": "If so: the last sentence says what follows if the possibility is right. Even so is the trap, because the last sentence disagrees with an older view stated earlier. The blank joins it to the sentence just before, which it builds on."
+ },
+ {
+  "topicSlug": "sat-transitions-organization-advanced",
+  "front": "\"The used van is cheap to buy and costly to keep running. ______ it is no bargain.\" Which transition marks a hedged verdict after evidence on two sides?",
+  "back": "On balance: the writer weighs a point for and a point against, then gives an overall verdict. It differs from If so, which follows one possibility and says what may follow from it. In addition fails because a verdict is not one more fact."
+ },
+ {
+  "topicSlug": "sat-transitions-organization-advanced",
+  "front": "Two of the four options mean the same thing, such as Likewise and Similarly, or Furthermore and Moreover. What does that tell you?",
+  "back": "Both are wrong. Only one option can be correct, and if one twin fit, the other would fit too. Cross out both, then read your choice into the sentence and check the claim it makes."
+ }
+]

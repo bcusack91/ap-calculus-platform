@@ -1,0 +1,62 @@
+[
+ {
+  "topicSlug": "sat-cross-text-positions",
+  "front": "Cross-text: after you read each text, what one line should you say to yourself?",
+  "back": "Who claims what, based on what. Then ask what Text 2 does with Text 1's claim. Those two lines are what you check every choice against."
+ },
+ {
+  "topicSlug": "sat-cross-text-positions",
+  "front": "What five things can Text 2 do with Text 1's claim?",
+  "back": "Extend it, qualify it, offer another explanation, question the evidence, or reject it. Flat rejection is the rarest. Name the relationship before you read the choices."
+ },
+ {
+  "topicSlug": "sat-cross-text-positions",
+  "front": "Extends or qualifies: what is the difference?",
+  "back": "Extends: Text 2 accepts Text 1's claim and adds to it. Qualifies: Text 2 accepts part of the claim but limits where or when it holds."
+ },
+ {
+  "topicSlug": "sat-cross-text-positions",
+  "front": "In most pairs, what does Text 2 accept from Text 1, and what does it challenge?",
+  "back": "It accepts Text 1's facts and challenges the step from those facts to the conclusion. So a choice that has Text 2 deny Text 1's data is usually wrong."
+ },
+ {
+  "topicSlug": "sat-cross-text-positions",
+  "front": "Position map: which three things do you note for each text?",
+  "back": "Claim: what the author, or the person described, says is true. Evidence: what the claim rests on. Scope: how far the claim reaches (\"many\" or \"all,\" \"probably\" or \"certainly\")."
+ },
+ {
+  "topicSlug": "sat-cross-text-positions",
+  "front": "Scope words: Text 1 says X is \"the main cause.\" Text 2 says X is \"one cause among several.\" What exactly is in dispute?",
+  "back": "Only the scope word \"main.\" Text 2 agrees that X matters and doubts that it matters most. The right choice grants X a role and limits its size."
+ },
+ {
+  "topicSlug": "sat-cross-text-positions",
+  "front": "What is the hinge, and which four parts of Text 1 does it usually fall on?",
+  "back": "The hinge is the one part of Text 1 that Text 2 bears on. It usually falls on the interpretation, the cause, the scope, or the recommendation. It rarely falls on Text 1's data."
+ },
+ {
+  "topicSlug": "sat-cross-text-positions",
+  "front": "Narrow hinge, narrow answer: Text 2 calls Text 1's result \"real\" but doubts it would hold everywhere. What must the right choice say?",
+  "back": "It accepts the result and doubts only its reach. The hinge is scope, so the right choice names that exact point. A choice that disputes the result, or doubts more than Text 2 does, is wrong."
+ },
+ {
+  "topicSlug": "sat-cross-text-positions",
+  "front": "Response question (\"how would the author of Text 2 most likely respond to...\"): what are the four steps?",
+  "back": "1. Pin down the target the stem names and reread just that. 2. Find what Text 2 says that bears on it. 3. Predict the response before you read the choices. 4. Match your prediction to a choice. The steps are the same when no author is named and the stem quotes the claim."
+ },
+ {
+  "topicSlug": "sat-cross-text-positions",
+  "front": "What three pieces make up your prediction for a response question?",
+  "back": "[Agree, disagree or qualify] + [with what] + [because of what in Text 2]. Say it before you read the choices. The right choice is your prediction in other words."
+ },
+ {
+  "topicSlug": "sat-cross-text-positions",
+  "front": "The stem asks how the person in Text 1 would respond to the reasoning in Text 2. What changes, and what do you check first?",
+  "back": "The direction is reversed: Text 1's view is applied to Text 2. Before anything else, check who is responding and to what. Then answer from the responder's side."
+ },
+ {
+  "topicSlug": "sat-cross-text-positions",
+  "front": "Reverse-direction question: where do you find the responder's answer?",
+  "back": "Only in the responder's own text. Look there for a sentence that already answers the other text's point. It is often a side remark that starts with \"although\" or uses a word like \"few.\""
+ }
+]

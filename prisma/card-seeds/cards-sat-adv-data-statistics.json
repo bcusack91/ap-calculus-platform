@@ -1,0 +1,105 @@
+[
+ {
+  "topicSlug": "sat-data-statistics-advanced",
+  "front": "One Cell, Three Percentages: the same cell of a two-way table can be divided by three different totals. How do you choose the denominator?",
+  "back": "The group named right after \"of\" is the group you are restricted to, and its total is the denominator. \"Of all\" means the grand total, \"of\" a row group means that row total, and \"of those who\" chose a column means that column total. Name the group before you divide."
+ },
+ {
+  "topicSlug": "sat-data-statistics-advanced",
+  "front": "Comparing Rates Across Rows: a claim says group X was \"more likely\" than group Y, and X has the larger count. What do you compute before agreeing?",
+  "back": "Each group's rate from its own row total, then compare the two rates. A larger count from a larger group can be the lower rate. Dividing both counts by the grand total, or by the column total, only repeats the comparison of counts."
+ },
+ {
+  "topicSlug": "sat-data-statistics-advanced",
+  "front": "Two rates are 20 percent and 25 percent. What is the gap in percentage points, by what percent is the second greater than the first, and how many times the first is it?",
+  "back": "$5$ percentage points (subtract the rates), $25$ percent greater ($5 \\div 20$), and $1.25$ times (divide the rates). These are three operations on the same two numbers, so check which one the stem names."
+ },
+ {
+  "topicSlug": "sat-data-statistics-advanced",
+  "front": "Missing Cells: a two-way table has one blank cell. How do you recover it, and how do you check it?",
+  "back": "Use a margin that has only one unknown: that row (or column) total minus the other entries in it. Then check that the perpendicular margin adds to its printed total. Recover only a blank that your numerator or denominator needs."
+ },
+ {
+  "topicSlug": "sat-data-statistics-advanced",
+  "front": "One row of a two-way table is missing both a cell and its row total. Where do you start?",
+  "back": "With the column: the cell is the column total minus the other entries in that column. Then add across for the row total and check that the row totals sum to the grand total. Dividing by another row's printed total is the planted wrong answer."
+ },
+ {
+  "topicSlug": "sat-data-statistics-advanced",
+  "front": "A sample is \"representative of\" a whole population (say, 500 people sampled from 20,000 members). Which rate do you scale to estimate how many members fall in one cell of the table?",
+  "back": "The whole-sample rate: $\\frac{\\text{cell}}{\\text{grand total}} \\times 20{,}000$. The rate's denominator must match the population you multiply by. A within-row rate applied to the whole population overestimates wildly.",
+  "renameFrom": "'The $800$ people surveyed are representative of $12{,}000$ customers. Estimate the number of customers ages 35+ who prefer the website.'"
+ },
+ {
+  "topicSlug": "sat-data-statistics-advanced",
+  "front": "The sample in ONE row was drawn from that subgroup's own population (say, \"the 80 seniors sampled were selected at random from 2,400 seniors\"). Which rate do you scale?",
+  "back": "The rate inside that row: $\\frac{\\text{cell}}{\\text{row total}} \\times 2{,}400$. The population is a subgroup, so the denominator is that subgroup's sample total. The whole-sample rate comes out far too small, and the column rate blends in the other groups.",
+  "renameFrom": "'The $450$ parents surveyed were drawn from $6{,}300$ parents in the district. Estimate how many prefer option A.'"
+ },
+ {
+  "topicSlug": "sat-data-statistics-advanced",
+  "front": "\"Group X's rate is how many times group Y's rate?\" What do you divide?",
+  "back": "The two rates, each built from its own row total: $\\frac{\\text{X count} / \\text{X total}}{\\text{Y count} / \\text{Y total}}$. Dividing the raw counts ignores the group sizes, and flipping the order gives the reciprocal. Percentage points subtract; \"how many times\" divides."
+ },
+ {
+  "topicSlug": "sat-data-statistics-advanced",
+  "front": "A rate is defined among a narrower group (\"among finishers\") or counts two columns together (\"approved in either form\"). What do you build before dividing?",
+  "back": "Build the group first. For an excluded category, subtract that column from each row total to get the denominator; for a combined category, add the two columns to get the numerator. The full row total, or one column alone, gives the planted answers and can change the ranking."
+ },
+ {
+  "topicSlug": "sat-data-statistics-advanced",
+  "front": "A question asks for \"the ratio of wins to losses\" inside one row of a two-way table. What do you divide, and what are the planted answers?",
+  "back": "Part to part: wins divided by losses, in the order the words are named. No total is involved. The reciprocal (losses over wins) and the proportion (wins over the row total) are both planted."
+ },
+ {
+  "topicSlug": "sat-data-statistics-advanced",
+  "front": "One group in a table is merged into another, and the combined group continues \"at the same rate as the current\" group it joins. Which rate do you use?",
+  "back": "The rate of the group being joined, computed inside its own row, times the new combined total. Adding the two current counts lets the moved group keep its own rate. The moved group's rate and the overall rate are the other planted answers.",
+  "renameFrom": "'All $300$ Premium subscribers move to the Plus plan; if the resulting $750$ renew at the current Plus rate...'"
+ },
+ {
+  "topicSlug": "sat-data-statistics-advanced",
+  "front": "Same Rates, New Size: a group will have a new total \"with the same rates as in the table.\" How do you find the expected count in one category?",
+  "back": "Take the category's rate inside that group's row, $\\frac{\\text{cell}}{\\text{row total}}$, and multiply by the new total. A rate computed among only part of the row (say, among those who showed up) may multiply only that part of the new total."
+ },
+ {
+  "topicSlug": "sat-data-statistics-advanced",
+  "front": "A cell's share of a population stays the same while the population grows from 40,000 to 43,000. What is the fast way to find how many MORE fall in that cell?",
+  "back": "Multiply the cell's rate (cell over grand total) by the growth alone: rate $\\times\\ 3{,}000$. This equals the difference between the two yearly counts. The two yearly counts and the bare growth of 3,000 are the planted intermediate values."
+ },
+ {
+  "topicSlug": "sat-data-statistics-advanced",
+  "front": "A frequency table lists each score and how many students earned it. How do you find the mean score?",
+  "back": "Multiply each score by its frequency, add those products, then divide by the total frequency (the number of students, not the number of rows). Averaging the listed scores directly ignores how often each occurs and is the planted wrong answer."
+ },
+ {
+  "topicSlug": "sat-data-statistics-advanced",
+  "front": "Two data sets have the same mean. How do you tell which has the larger standard deviation without computing it?",
+  "back": "Look at how far the values sit from the mean: the set with more values far from the center has the larger standard deviation. Equal ranges do not mean equal spread: 1, 5, 5, 5, 9 has a smaller standard deviation than 1, 1, 5, 9, 9. The SAT asks only for the comparison, never the computation."
+ },
+ {
+  "topicSlug": "sat-data-statistics-advanced",
+  "front": "An outlier far above the other values is removed from a data set. What happens to the mean, median, range, and standard deviation?",
+  "back": "The mean, range, and standard deviation all decrease. The median changes little or not at all, because it depends only on the middle position. Items often ask which statistic changes the LEAST: the median."
+ },
+ {
+  "topicSlug": "sat-data-statistics-advanced",
+  "front": "A histogram is strongly skewed right (a long tail of large values). How do the mean and median compare, and which describes a typical value?",
+  "back": "The mean is pulled toward the tail, so the mean is greater than the median, and the median better describes a typical value. A left skew reverses it. Find the tail, not the tallest bar: the peak tells you the mode, not the direction of the pull."
+ },
+ {
+  "topicSlug": "sat-data-statistics-advanced",
+  "front": "A random-sample survey estimates 62% with a margin of error of 3%. Which conclusion is justified?",
+  "back": "It is plausible that the population percentage is between 59% and 65%. Reject 'exactly 62%,' 'every sample will land within 3%,' and any claim about a population the sample was not drawn from. A larger random sample would shrink the margin; a non-random sample stays biased whatever the margin."
+ },
+ {
+  "topicSlug": "sat-data-statistics-advanced",
+  "front": "A random sample of 300 students at one high school found that most prefer a later start time. To whom does the conclusion apply?",
+  "back": "Only to students at that high school, the population the sample was randomly drawn from. Choices extending it to 'all high school students in the state,' or to teachers or parents, overreach. Random selection supports generalizing to the sampled population and no further."
+ },
+ {
+  "topicSlug": "sat-data-statistics-advanced",
+  "front": "Students chose whether to join a tutoring program, and those who joined scored higher. What can you conclude?",
+  "back": "Only an association. Participants were not randomly assigned, so no cause-and-effect claim, and not randomly selected, so no generalizing beyond these students. 'The program caused higher scores' is the planted overreach; only random assignment supports a causal claim."
+ }
+]

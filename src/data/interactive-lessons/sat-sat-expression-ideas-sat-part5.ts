@@ -4,153 +4,145 @@ export const satExpressionPart5Data = {
     {
       id: 'ei5-intro',
       type: 'text' as const,
-      content: `# Rhetorical Synthesis II: Choosing the Right Notes
+      content: `# Rhetorical Synthesis
 
-**Part 5 of 7 — Rhetorical Synthesis: Choosing the Right Notes**
+**Part 2 of 3 — Choosing the Right Notes**
 
-A synthesis question usually gives four to six notes, and the correct choice usually needs only **one to three** of them. The rest are true but irrelevant to the goal, and the wrong choices are built from exactly those notes.
+The correct choice usually needs only **one or two** of the notes. The wrong choices are built from the rest.
 
 ### Tick Before You Read the Choices
 
-After turning the goal into a checklist (Part 4), go down the notes and tick only the ones that serve the goal. Then look for the choice built from your ticked notes.
+Turn the goal into a checklist, then tick only the notes that serve it.
 
 ### The Four Trap Choices
 
-| Trap | What it looks like | Why it fails |
-|---|---|---|
-| **True but off-goal** | An accurate note about a different aspect of the topic | Does a different job |
-| **Half the goal** | One side of a comparison, a benefit without its cost, a cause without its effect | The goal needs both halves |
-| **Background instead of the point** | The topic's definition when the goal asks for a finding or a reason | Sets the scene but never delivers |
-| **Note-stuffer** | Packs in three or four notes, none of which serve the goal | More notes is not more relevant |
+| Trap | What it looks like |
+|---|---|
+| **True but off-goal** | An accurate note about another side of the topic |
+| **Half the goal** | A feature without the reason it matters, or one side of a pair |
+| **Background only** | What the topic is, when the goal asks why or how |
+| **Note-stuffer** | Several notes in one long sentence, none serving the goal |
 
-### Using More Notes Is Not a Virtue
+### Worked Example
 
-The note-stuffer trap works because a long, fact-packed sentence *looks* thorough. The SAT does not reward coverage. A short sentence built from the one note the goal needs beats a long sentence built from three notes it does not.`
+> While researching a topic, a student has taken the following notes:
+> 1. Prairie grasses such as big bluestem are native to the central United States.
+> 2. Their roots can reach more than three meters into the soil.
+> 3. Water stays deep in the ground long after the surface has dried out.
+> 4. Prairie grasses give nesting cover to birds such as meadowlarks.
+> 5. Less than 5 percent of the original tallgrass prairie remains.
+>
+> The student wants to explain why prairie grasses can survive long droughts. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+
+**Checklist:** a reason. **Ticks:** notes 2 and 3 together.
+
+| Choice | Verdict |
+|---|---|
+| "Prairie grasses survive droughts because their deep roots reach water that remains after the surface dries." | **Correct.** Notes 2 and 3, joined by "because." |
+| "The roots of prairie grasses such as big bluestem can reach more than three meters into the soil." | Wrong. Half the goal: the feature, without the reason it helps. |
+| "Prairie grasses such as big bluestem give nesting cover to meadowlarks." | Wrong. True but off-goal. |
+| "Prairie grasses, native to the central United States and home to meadowlarks, cover under 5 percent of their old range." | Wrong. A note-stuffer: three notes, none about drought. It *looks* thorough, but the test does not reward coverage. |`
     },
     {
       id: 'ei5-quiz',
       type: 'multiple-choice' as const,
-      content: '**Note-Selection Practice** 🎯',
+      content: '**Note-Selection Practice**',
       exercise: {
         questions: [
           {
-            question: `While researching a topic, a student has taken the following notes: • The axolotl is a salamander native to lakes near Mexico City. • Unlike most salamanders, it keeps its gills and lives in water its whole life. • It can regrow lost limbs and even parts of its heart and brain. • Wild axolotls are critically endangered because of pollution and habitat loss. The student wants to explain why scientists who study healing are interested in the axolotl. Which choice most effectively uses relevant information from the notes to accomplish this goal?`,
-            options: ['An axolotl can regrow lost limbs and even parts of its heart and its brain.', 'The axolotl, a salamander native to lakes near Mexico City, is endangered.', 'Unlike most salamanders, the axolotl keeps its gills its whole life.', 'Pollution and habitat loss have made wild axolotls critically endangered.'],
-            correctAnswer: 0,
+            question: `While researching a topic, a student has taken the following notes:
+- The axolotl is a salamander native to lakes near Mexico City.
+- Unlike most salamanders, it keeps its gills and lives in water its whole life.
+- It can regrow lost limbs and even parts of its heart and brain.
+- Wild axolotls are critically endangered because of pollution and habitat loss.
+
+The student wants to explain why scientists who study healing are interested in the axolotl. Which choice most effectively uses relevant information from the notes to accomplish this goal?`,
+            options: ['The axolotl, a salamander native to lakes near Mexico City, is endangered.', 'Unlike most salamanders, the axolotl keeps its gills its whole life.', 'An axolotl can regrow lost limbs and even parts of its heart and brain.', 'Pollution and habitat loss have made wild axolotls critically endangered.'],
+            correctAnswer: 2,
             explanation: `Only one note connects to healing: the axolotl regrows limbs and parts of its heart and brain. The other choices are accurate but describe where it lives, its gills, and its endangered status, none of which explains an interest in healing.`
           },
           {
-            question: `A synthesis question gives five notes. How many of them does the correct choice need to use?`,
-            options: ['Only the notes that serve the goal', 'All five, combined into one sentence', 'At least four of the five notes', 'Whichever notes contain numbers'],
-            correctAnswer: 0,
-            explanation: `The correct choice uses the notes the goal calls for, often just one or two. A choice that combines all or most of the notes is usually a trap, and numbers matter only when the goal is about the quantity they measure.`
+            question: `While researching a topic, a student has taken the following notes:
+- A lichen is made of a fungus and an alga living together.
+- The fungus provides structure and absorbs water and minerals.
+- The alga makes food through photosynthesis.
+- Lichens can grow on bare rock, where few other organisms survive.
+
+The student wants to explain how the partners in a lichen depend on each other. Which choice most effectively uses relevant information from the notes to accomplish this goal?`,
+            options: ['Lichens, which can grow even on bare rock, are made of a fungus and an alga.', 'In a lichen, the fungus supplies water and minerals, and the alga makes food.', 'Lichens can survive on bare rock, where few other kinds of organisms can live.', 'Inside a lichen, the alga makes food through the process of photosynthesis.'],
+            correctAnswer: 1,
+            explanation: `Depending on each other means each partner supplies something, so the sentence needs both roles, and only the water-and-minerals-and-food sentence gives both. The photosynthesis sentence is half the goal: the alga's role alone. The two bare-rock sentences describe where lichens live and what they are made of.`
           }
         ]
-      }    },
+      }
+    },
     {
       id: 'ei5-text2',
       type: 'text' as const,
-      content: `## Deep Dive: Ticking the Notes
+      content: `## Two-Part Goals and Narrow Goals
 
-### Worked Example 1: One Goal, Five Notes
+| Goal wording | The sentence needs… |
+|---|---|
+| emphasize a **trade-off** | a benefit **and** its cost |
+| give a **balanced** view | a strength **and** a limit |
+| emphasize a **tension** between two results | both results |
 
-**Notes:**
-1. Mangroves are trees that grow in salty coastal water in the tropics.
-2. Their tangled roots slow waves and reduce erosion during storms.
-3. The roots also shelter young fish, crabs, and shrimp.
-4. Mangrove forests store large amounts of carbon in their soil.
-5. Many mangrove forests have been cleared to make room for shrimp farms.
+These sentences turn on "but" or "yet." One half alone fails; so do two facts from the *same* side.
 
-**Goal:** emphasize how mangroves protect coastlines.
+Other goals name one angle: a **limitation** or **challenge**, a **cost** rather than a benefit, evidence that **supports** a claim. A wrong choice is built from the opposite angle.
 
-| Note | Tick? | Reason |
-|---|---|---|
-| 1 | ➖ | Identifies mangroves; optional context |
-| 2 | ✅ | Slowing waves and reducing erosion **is** coastal protection |
-| 3 | ❌ | About wildlife habitat |
-| 4 | ❌ | About carbon storage |
-| 5 | ❌ | About a threat to mangroves |
+### Worked Example
+
+> While researching a topic, a student has taken the following notes:
+> - A heat pump warms a building by moving heat indoors from outside air, not by burning fuel.
+> - It can deliver about three units of heat for each unit of electricity it uses.
+> - Installing one costs thousands of dollars more than installing a gas furnace.
+> - Its output drops in very cold weather.
+>
+> The student wants to emphasize a trade-off in choosing a heat pump. Which choice most effectively uses relevant information from the notes to accomplish this goal?
+
+**Checklist:** one benefit + one cost. (For "emphasize the drawbacks rather than the benefits," it would be two costs and no benefit.)
 
 | Choice | Verdict |
 |---|---|
-| "The tangled roots of mangroves slow waves and reduce erosion during storms." | ✅ Built from note 2 |
-| "Mangrove roots shelter young fish, and mangrove soil stores large amounts of carbon." | ❌ Two true, off-goal notes |
-| "Mangroves, tropical trees that shelter fish and store carbon, are often cleared for shrimp farms." | ❌ Note-stuffer: notes 1, 3, 4, and 5, but not 2 |
-| "Mangroves are trees that grow in salty coastal water in the tropics." | ❌ Background only |
-
-### Worked Example 2: The Half-the-Goal Trap
-
-**Goal:** emphasize a trade-off of a new battery design (a benefit *and* its cost).
-
-| Choice | Verdict |
-|---|---|
-| "The new battery charges in ten minutes but wears out twice as fast." | ✅ Benefit + cost |
-| "The new battery charges in just ten minutes." | ❌ Benefit only |
-| "The new battery wears out twice as fast as older designs." | ❌ Cost only |
-
-### The Relevance Question
-
-For every note, ask one question: **"Would the goal be accomplished without this?"** If yes, the note is optional. If the correct choice cannot do its job without it, it is required.`
+| "A heat pump delivers about three units of heat per unit of electricity but costs thousands of dollars more to install." | **Correct.** Benefit, "but," cost. |
+| "A heat pump can deliver about three units of heat for every unit of electricity that it uses." | Wrong. The benefit alone. |
+| "A heat pump costs more to install than a gas furnace, and its output drops in very cold weather." | Wrong. Two costs and no benefit, so nothing is traded. |
+| "A heat pump warms a building by moving heat indoors from outside air, not by burning fuel." | Wrong. Background only. |`
     },
     {
       id: 'ei5-quiz2',
       type: 'multiple-choice' as const,
-      content: '**Note-Selection Challenge** 🎯',
+      content: '**Note-Selection Challenge**',
       exercise: {
         questions: [
           {
-            question: `While researching a topic, a student has taken the following notes: • Tardigrades are microscopic animals, usually less than a millimeter long. • They live in moss, soil, and ocean sediments around the world. • When their surroundings dry out, they can enter a state called a tun, in which their metabolism nearly stops. • In the tun state, some tardigrades have survived years without water. The student wants to explain how tardigrades survive drought. Which choice most effectively uses relevant information from the notes to accomplish this goal?`,
-            options: ['In dry conditions, tardigrades enter a tun state, in which their metabolism nearly stops.', 'In the tun state, some tardigrades have survived for years without any water.', 'Tardigrades, which are microscopic animals, live in moss, soil, and ocean sediments.', 'Tardigrades are found living in moss, soil, and ocean sediments in many parts of the world.'],
-            correctAnswer: 0,
-            explanation: `"How" asks for the mechanism: when conditions turn dry, tardigrades enter a tun state and their metabolism nearly stops. The years-without-water sentence says how long they can last in that state, not what the state is or what triggers it. The other two describe their size and habitat.`
+            question: `While researching a topic, a student has taken the following notes:
+- Perovskite solar cells are a newer type of solar cell.
+- In the lab, they convert sunlight to electricity about as efficiently as standard silicon cells.
+- They can be made at lower temperatures, which could reduce manufacturing costs.
+- They tend to break down when exposed to moisture and heat.
+
+The student wants to emphasize a challenge facing perovskite solar cells. Which choice most effectively uses relevant information from the notes to accomplish this goal?`,
+            options: ['Perovskite cells can be made at low temperatures, which could reduce costs.', 'In the lab, perovskite cells convert sunlight about as well as silicon cells.', 'Perovskite cells are a newer kind of solar cell that could lower costs.', 'Perovskite solar cells tend to break down under moisture and heat.'],
+            correctAnswer: 3,
+            explanation: `A challenge is a problem to overcome, and breaking down under moisture and heat is the only drawback in the notes. Lower manufacturing costs and silicon-level efficiency are advantages, the opposite angle from the one the goal names. The newer-kind sentence mixes background with an advantage.`
           },
           {
-            question: `While researching a topic, a student has taken the following notes: • Perovskite solar cells are a newer type of solar cell. • In the lab, they convert sunlight to electricity about as efficiently as standard silicon cells. • They can be made at lower temperatures, which could reduce manufacturing costs. • They tend to break down when exposed to moisture and heat. The student wants to emphasize a challenge facing perovskite solar cells. Which choice most effectively uses relevant information from the notes to accomplish this goal?`,
-            options: ['Perovskite solar cells tend to break down under moisture and heat.', 'Perovskite cells can be made at low temperatures, which could reduce costs.', 'In the lab, perovskite cells convert sunlight about as well as silicon cells.', 'Perovskite cells are a newer kind of solar cell that could lower costs.'],
+            question: `While researching a topic, a student has taken the following notes:
+- Geologist Ines Baptista proposed that a 40-ton boulder on a hilltop was carried there by a glacier, not moved by people.
+- The boulder is granite, but the hilltop's bedrock is limestone.
+- The nearest granite outcrop lies 60 kilometers to the north.
+- Scratches in the hilltop's bedrock run from north to south, the direction in which glaciers once crossed the area.
+- A local legend holds that giants placed the boulder on the hill.
+
+The student wants to emphasize evidence that supports Baptista's proposal. Which choice most effectively uses relevant information from the notes to accomplish this goal?`,
+            options: ['The nearest granite lies 60 kilometers north, and scratches in the bedrock show that glaciers crossed the hilltop from the north.', 'Baptista proposed that the 40-ton granite boulder on the hilltop was carried there by a glacier and was not moved there by people.', 'The boulder is made of granite, whereas the bedrock of the hilltop on which it rests is limestone, a different kind of rock.', 'Although a local legend holds that giants placed it there, the 40-ton boulder sits on a hilltop whose bedrock is limestone.'],
             correctAnswer: 0,
-            explanation: `A challenge is a problem to overcome, and breaking down under moisture and heat is the only drawback in the notes. Lower manufacturing costs and silicon-level efficiency are advantages, and the last sentence mixes background with an advantage.`
-          },
-          {
-            question: `While researching a topic, a student has taken the following notes: • Blue whales are the largest animals known to have lived. • An adult can be about 30 meters long. • Blue whales feed almost entirely on krill, tiny shrimplike animals. • An adult can eat several tons of krill a day during feeding season. The student wants to emphasize the contrast between the size of blue whales and the size of the animals they eat. Which choice most effectively uses relevant information from the notes to accomplish this goal?`,
-            options: ['At up to about 30 meters long, blue whales feed almost entirely on tiny krill.', 'Blue whales, the largest animals known, can be about 30 meters long as adults.', 'Blue whales, up to 30 meters long, eat several tons of food a day in feeding season.', 'Blue whales feed almost entirely on krill, which are small, shrimplike animals.'],
-            correctAnswer: 0,
-            explanation: `A contrast in size needs both sizes: the whale's enormous length and its food's tiny size. Only the 30-meters-and-tiny-krill sentence has both. The largest-animals sentence gives the whale's size alone, the several-tons sentence never says the food is small, and the krill sentence never says the whale is large.`
+            explanation: `Evidence for the proposal must point to a glacier in particular: granite lies to the north, and the scratches show that ice moved from the north across this hilltop. The granite-versus-limestone sentence shows only that the boulder came from somewhere else, which fits people moving it just as well. The Baptista sentence states the proposal without any evidence for it, and the legend sentence is off-goal.`
           }
         ]
       }
-    },
-    {
-      id: 'ei5-dropdown',
-      type: 'dropdown-select' as const,
-      content: '**Note-Selection Check** — Select the correct answer.',
-      exercise: {
-        dropdowns: [
-          'A note that is true but does not serve the goal should be [left out|included anyway|placed first|paraphrased]',
-          'Goal: "emphasize how mangroves protect coastlines." The relevant note is about [roots slowing waves|carbon in the soil|young fish|shrimp farms]',
-          'The choice that packs in the most notes is [often a trap|always correct|usually the shortest|never accurate]',
-          'Before reading the choices, [tick the notes that serve the goal|reread every note twice|count the notes|find the longest choice]'
-        ],
-        correctAnswers: ['left out', 'roots slowing waves', 'often a trap', 'tick the notes that serve the goal'],
-        hint1: 'Accuracy is not the test; relevance to the goal is.',
-        hint2: 'Which note describes protecting a coast?',
-        hint3: 'Coverage looks thorough but is not what the goal asks for.',
-        explanation: 'True but off-goal notes stay out. Slowing waves protects coastlines. A note-stuffer is often a trap. Tick the relevant notes before reading the choices.'
-      }
-    },
-    {
-      id: 'ei5-summary',
-      type: 'text' as const,
-      content: `## Part 5 Summary
-
-| Concept | Key Rule |
-|---|---|
-| Notes needed | Usually one to three, not all of them |
-| Tick first | Mark the notes that serve the goal before reading the choices |
-| True but off-goal | Accurate, wrong job |
-| Half the goal | Comparisons and trade-offs need both halves |
-| Note-stuffer | Coverage is not relevance |
-| Relevance test | Could the goal be met without this note? |
-
-*Next: Rhetorical Synthesis — Comparisons and Audience →*`    }
+    }
   ]
 };

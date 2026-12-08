@@ -1,0 +1,72 @@
+[
+ {
+  "topicSlug": "sat-text-structure-function",
+  "front": "What are the three steps for an overall structure question?",
+  "back": "Label each sentence's job in one to three words. Compress the labels into two or three beats. Match a choice beat by beat: every beat must happen, in the same order, with the same relationship."
+ },
+ {
+  "topicSlug": "sat-text-structure-function",
+  "front": "\"Many assume X. However, a study found Y.\" Which structure pattern is this?",
+  "back": "View, then challenge. Other common patterns: problem, then solution; observation, then explanation; question, then hypothesis, then test; general, then specific."
+ },
+ {
+  "topicSlug": "sat-text-structure-function",
+  "front": "The last beat of a structure choice: which words fit a final sentence that (a) says what a finding means, (b) says where it may not apply, (c) grants the other side a point?",
+  "back": "(a) Draws an implication. (b) Notes a limit, or qualifies. (c) Concedes, or acknowledges. Name the final move exactly: a choice with the wrong last beat is wrong."
+ },
+ {
+  "topicSlug": "sat-text-structure-function",
+  "front": "Supports, complicates (or qualifies), rejects: how do these relationship words differ?",
+  "back": "Supports = agrees. Complicates or qualifies = partly disagrees. Rejects = fully disagrees. Showing that a view is incomplete complicates it. A choice that says \"supports\" where the text challenges is reversed, and when two choices survive, one such word usually decides."
+ },
+ {
+  "topicSlug": "sat-text-structure-function",
+  "front": "Two tests for the function of a sentence: what are the deletion test and the receipt test?",
+  "back": "Deletion test: imagine the sentence gone and ask what the text would lose. Receipt test: read the next sentence, which shows what the target was for. A sentence's function is always relative to the sentences around it."
+ },
+ {
+  "topicSlug": "sat-text-structure-function",
+  "front": "\"Admittedly,\" \"to be sure,\" \"that may be true\": what job do these cues signal, and what does that job NOT do?",
+  "back": "A concession: the author grants the other side a point. A concession does not give up the argument. The author usually turns back to their own claim right after it, often with \"but\" or \"still.\""
+ },
+ {
+  "topicSlug": "sat-text-structure-function",
+  "front": "A sentence says a finding holds \"only\" for one group, or \"at least in\" one setting. What is its function?",
+  "back": "Qualification: it narrows the claim before it, setting a limit on where the claim applies. It does not reject the claim, and it does not add evidence for it."
+ },
+ {
+  "topicSlug": "sat-text-structure-function",
+  "front": "\"This is not to say that...\" or \"One might think that...\": what function do these cues signal?",
+  "back": "Heading off an objection: the author names a point a reader might raise and answers it before it can weaken the argument. Compare \"thus,\" \"in other words\" and \"this suggests,\" which signal an implication."
+ },
+ {
+  "topicSlug": "sat-text-structure-function",
+  "front": "Evidence or example: what cues mark each function?",
+  "back": "Evidence: data, a study, \"researchers found.\" It backs a claim. Example: \"for instance\" or a named case. It gives a specific instance of a general statement. Delete an example and the general statement has no instance."
+ },
+ {
+  "topicSlug": "sat-text-structure-function",
+  "front": "Function by position: what does a first sentence, a last sentence, and a very short sentence usually do?",
+  "back": "A first sentence usually sets up: background, a common view, or the claim to be supported. A last sentence usually closes: an implication, a limit or a verdict. A very short sentence (\"That view is mistaken.\") is usually a pivot or a verdict."
+ },
+ {
+  "topicSlug": "sat-text-structure-function",
+  "front": "A function choice says: \"It states that the town's bridge was built in 1910.\" The sentence does say that. Why is the choice still wrong?",
+  "back": "It is content, not function: it repeats what the sentence says without naming its job. A function answer names a job, such as gives an example, raises a doubt or draws an implication."
+ },
+ {
+  "topicSlug": "sat-text-structure-function",
+  "front": "A function choice names a real job done in the text, but a different sentence does it. What is this trap, and how do you catch it?",
+  "back": "Wrong target. Check which sentence actually does the job the choice names. If the question asks about sentence 2 and the choice describes what sentence 3 does, the choice is wrong."
+ },
+ {
+  "topicSlug": "sat-text-structure-function",
+  "front": "A structure choice's first beat fits the text, but its last beat never happens. Is it right, wrong or partly right?",
+  "back": "Wrong. This is the half-right trap: a later beat is invented or does not match. If any part of a choice is wrong, the whole choice is wrong, so test every beat to the last word."
+ },
+ {
+  "topicSlug": "sat-text-structure-function",
+  "front": "In a story or poem, structure is built around a turn. What are the common turns, and what does a function question target?",
+  "back": "Routine, then break (\"Every morning... This morning\"); expectation, then reality (\"turned out\"); one view, then a changed view (\"but,\" \"then\"). The target sentence sets up the turn, is the turn, or shows its result."
+ }
+]

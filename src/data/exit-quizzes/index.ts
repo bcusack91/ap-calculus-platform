@@ -17,7 +17,11 @@ export { isTrackMix, type ExitQuizTrackMix } from './track-mix'
 /** Per-student generation options. `includeLowYield`: also serve questions
  *  tagged LOW (src/lib/lesson-yield.ts) — the student turned on "Include
  *  low-yield details". Pools that ignore the argument behave as before. */
-export interface ExitQuizOptions { includeLowYield?: boolean }
+export interface ExitQuizOptions {
+  includeLowYield?: boolean
+  /** The frozen SAT forms: hard-tier items keep the text the forms were built with (hardTierForForms). */
+  frozenForms?: boolean
+}
 
 // Method syntax on purpose (bivariant parameters): pools declare `difficulty`
 // as a tier, a string, or not at all. `supportsTrackMix`: the pool honours the
@@ -72,6 +76,23 @@ const quizLoaders: Record<string, QuizLoader> = {
   'sat-exponential-graphs-models': () => import('./sat-split'),
   'sat-functions-notation-composition': () => import('./sat-split'),
   'sat-function-transformations-graphs': () => import('./sat-split'),
+  // Reading and Writing cut to one-hour lessons: official-format items of the old pools plus items written for the topic (sat-split-rw.ts).
+  'sat-central-ideas': () => import('./sat-split-rw'),
+  'sat-inferences': () => import('./sat-split-rw'),
+  'sat-evidence-textual': () => import('./sat-split-rw'),
+  'sat-evidence-quantitative': () => import('./sat-split-rw'),
+  'sat-words-in-context-blanks': () => import('./sat-split-rw'),
+  'sat-words-in-context-meaning': () => import('./sat-split-rw'),
+  'sat-text-purpose': () => import('./sat-split-rw'),
+  'sat-text-structure-function': () => import('./sat-split-rw'),
+  'sat-cross-text-positions': () => import('./sat-split-rw'),
+  'sat-cross-text-agreement': () => import('./sat-split-rw'),
+  'sat-transitions': () => import('./sat-split-rw'),
+  'sat-rhetorical-synthesis': () => import('./sat-split-rw'),
+  'sat-boundaries-clauses': () => import('./sat-split-rw'),
+  'sat-boundaries-supplements': () => import('./sat-split-rw'),
+  'sat-agreement': () => import('./sat-split-rw'),
+  'sat-verbs-modifiers-parallelism': () => import('./sat-split-rw'),
   'sat-nonlinear-equations-functions': () => import('./sat-nonlinear-equations-functions'),
   'sat-geometry-trigonometry': () => import('./sat-geometry-trigonometry'),
   'sat-geometry-basics': () => import('./sat-geometry-basics'),
@@ -1407,7 +1428,7 @@ export async function generateExitQuiz(topicSlug: string, count: number = 10, di
   } else {
     questions = mod.generateExitQuiz(count, topicSlug, difficulty, opts)
   }
-  questions = await blendHardTier(topicSlug, questions, count, difficulty, seed)
+  questions = await blendHardTier(topicSlug, questions, count, difficulty, seed, opts?.frozenForms === true)
 
   return questions.map((q) => ({
     ...q,
@@ -1445,6 +1466,7 @@ async function blendHardTier(
   count: number,
   difficulty: ExitQuizDifficulty | ExitQuizTrackMix | undefined,
   seed?: number,
+  frozenForms = false,
 ): Promise<ExitQuizQuestion[]> {
   // A track mix only ever reaches here for an AP pool, which has no 700-800 tier.
   if (difficulty === 'easy' || difficulty === 'medium' || isTrackMix(difficulty)) return generated
@@ -1453,7 +1475,7 @@ async function blendHardTier(
   let tier: ExitQuizQuestion[]
   try {
     const mod = await import('./sat-hard-tier')
-    tier = mod.hardTierFor(topicSlug)
+    tier = frozenForms ? mod.hardTierForForms(topicSlug) : mod.hardTierFor(topicSlug)
   } catch {
     return generated
   }

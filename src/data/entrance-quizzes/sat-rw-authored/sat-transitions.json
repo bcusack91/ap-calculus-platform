@@ -1,0 +1,16 @@
+[
+  {
+    "part": 3,
+    "question": "On cold nights, hummingbirds enter a state called torpor. ______ they let their body temperature fall and their heartbeat slow, which saves energy until morning.\n\nWhich choice completes the text with the most logical transition?",
+    "options": ["However,", "In other words,", "Similarly,", "In addition,"],
+    "correctAnswer": 1,
+    "explanation": "The second sentence explains what torpor is, so it restates the first sentence in plainer words: \"In other words\" fits. Nothing contrasts with the first sentence, \"Similarly\" needs a second subject, and \"In addition\" promises a separate point when the second sentence is the same point made clear."
+  },
+  {
+    "part": 3,
+    "question": "Before approving the plan for the new park, the city council asked for one change. ______ it wanted the playground moved from the edge of the road to the center of the park.\n\nWhich choice completes the text with the most logical transition?",
+    "options": ["Nevertheless,", "Likewise,", "Consequently,", "Specifically,"],
+    "correctAnswer": 3,
+    "explanation": "The first sentence mentions \"one change\" without saying what it was, and the second sentence names it, so \"Specifically\" fits. The second sentence does not push against the first (\"Nevertheless\"), does not describe a parallel case (\"Likewise\"), and is not a result of the request (\"Consequently\"); it is the request itself."
+  }
+]

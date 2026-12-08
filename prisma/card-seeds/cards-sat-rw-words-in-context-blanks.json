@@ -1,0 +1,67 @@
+[
+ {
+  "topicSlug": "sat-words-in-context-blanks",
+  "front": "What are the four steps for a 'Which choice completes the text' question with a blank?",
+  "back": "Cover the options, find the clue, predict your own plain word, then match and reread the sentence with your choice in place. Wrong options are written to sound right, so predict before you look."
+ },
+ {
+  "topicSlug": "sat-words-in-context-blanks",
+  "front": "An option matches the topic of the text, but no words in the text say it (for example, 'obsolete' for an old lighthouse that the text never says was replaced). Keep it or cut it?",
+  "back": "Cut it. The option is \"not supported\". The clue decides, never the topic."
+ },
+ {
+  "topicSlug": "sat-words-in-context-blanks",
+  "front": "A blank is followed by a colon, a dash, 'that is' or 'in other words'. Where is the clue?",
+  "back": "Right after the signal. A colon explains the words before it, and a dash, \"that is\" and \"in other words\" restate them more plainly. Predict the blank from those words."
+ },
+ {
+  "topicSlug": "sat-words-in-context-blanks",
+  "front": "A blank is followed by 'such as', 'for example' or 'including' and a list. How do you predict the word?",
+  "back": "Ask what the examples have in common. The blank names the thing they share: \"______ supplies, such as dried beans, hard biscuit and salted fish\" calls for a word like \"long-lasting\"."
+ },
+ {
+  "topicSlug": "sat-words-in-context-blanks",
+  "front": "Which words tell you the blank means the OPPOSITE of the clue?",
+  "back": "Contrast words: but, however, although, though, despite, while, whereas, unlike, instead, rather than. Find the clue, flip it, then predict."
+ },
+ {
+  "topicSlug": "sat-words-in-context-blanks",
+  "front": "'The new data served to ______ the theory rather than to overturn it.' What does 'rather than' tell you about the blank?",
+  "back": "\"Overturn\" is ruled out, so the blank is a milder action. The rest of the text says which one: limits added to the theory call for qualify, refine or temper, and something added beside it calls for supplement."
+ },
+ {
+  "topicSlug": "sat-words-in-context-blanks",
+  "front": "Which words tie a blank to a cause or a result, and what do you ask yourself?",
+  "back": "Because, since, so, therefore, thus, as a result, led to, consequently. Ask what would naturally cause this, or what would naturally follow from it, and predict that."
+ },
+ {
+  "topicSlug": "sat-words-in-context-blanks",
+  "front": "'The effect was anything but ______.' The evidence shows the effect was good. What must the blank mean?",
+  "back": "Harmful. A negative word (not, never, hardly, scarcely, far from, anything but, without, fails to) flips the blank. The option that matches the evidence directly is the reverse trap."
+ },
+ {
+  "topicSlug": "sat-words-in-context-blanks",
+  "front": "What do 'not uncommon' and 'no one doubted' mean?",
+  "back": "\"Not uncommon\" means fairly common, and \"no one doubted\" means everyone believed. Two negatives cancel: cross out both and read what is left."
+ },
+ {
+  "topicSlug": "sat-words-in-context-blanks",
+  "front": "Two options mean nearly the same thing, but one is positive and one is negative (thrifty, stingy). How do you choose?",
+  "back": "Run the connotation check: match the attitude of the text. If the text praises, choose the positive word; if it criticises, choose the negative one. Words like \"admired\" and \"complained\" show the attitude."
+ },
+ {
+  "topicSlug": "sat-words-in-context-blanks",
+  "front": "Strength check: the trial was small and the data 'do not establish' the claim. Do the data suggest it, show it or prove it?",
+  "back": "Suggest. Pick the strength the text supports: suggest is weaker than show, which is weaker than prove; reduce is weaker than eliminate. Watch for \"somewhat\", \"partly\", \"entirely\" and \"only\"."
+ },
+ {
+  "topicSlug": "sat-words-in-context-blanks",
+  "front": "Fit check: why can data not 'presume' anything or be 'reluctant'?",
+  "back": "The word must work with its subject and the words around it. People presume and are reluctant; data, forecasts and objects cannot. When the options are phrases, also check that the phrase connects to the words after the blank."
+ },
+ {
+  "topicSlug": "sat-words-in-context-blanks",
+  "front": "One or two of the options are words you do not know. What do you do?",
+  "back": "Test the words you do know against the clue. If a known word fits exactly, choose it; if every known word fails, the unknown word is the answer. Never pick a word because it sounds impressive or reject one because it is unfamiliar."
+ }
+]

@@ -304,7 +304,8 @@ export async function submitCardCheck(
   for (const it of missedConfident) {
     try {
       await prisma.flashcardProgress.updateMany({
-        where: { userId, flashcardId: it.flashcardId, context: it.context },
+        // Every deck's copy: a card has one memory across the student's decks (flashcard-rating.ts).
+        where: { userId, flashcardId: it.flashcardId },
         // The FSRS memory is cleared with the ladder: a missed check restarts the card under either scheduler.
         data: { nextReview: due, interval: 1, isMinuteInterval: false, repetitions: 0, fsrsStability: null, fsrsDifficulty: null },
       })

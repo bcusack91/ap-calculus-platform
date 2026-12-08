@@ -6,71 +6,129 @@ export const lessonData = {
       type: 'text' as const,
       content: `# Circles: Traps & Speed
 
-**Part 2 of 3 — Distractor Autopsy**
+**Part 2 of 3 — Distractor Autopsy and Faster Routes**
 
-### Distractor Species 1: $r^{2}$ Wearing $r$'s Clothes
+Word problems about circles hide two things: an arc length dressed as motion, and a chain of steps with a wrong answer waiting at every link.
 
-Completing the square leaves you holding $r^{2}$. Every question then wants something built from $r$ — a circumference, a distance, a chord. The option computed from $r^{2}$ is present in almost every item in this bank. **Write "$r =$" on your scratch paper, not "$r^{2} =$."**
+### Trap Family 1: Revolutions Are Arc Length
 
-### Distractor Species 2: Distance to the Center vs. Distance to the Circle
+One revolution moves a point on the rim through one circumference, $2\\pi r$.
 
-"How far is $P$ from the circle?" is not "how far is $P$ from the center." For an external point:
+**A carousel horse is $4$ m from the center of a carousel that turns at a constant $2.5$ revolutions per minute. How far does the horse travel in $36$ seconds?**
 
-$$\\text{shortest distance to the circle} = PC - r$$
+| Step | Work |
+|------|------|
+| Time in minutes | $36$ s $= 0.6$ min |
+| Revolutions | $2.5 \\times 0.6 = 1.5$ |
+| Distance | $1.5 \\times 2\\pi(4) = 12\\pi \\approx 37.7$ m |
 
-and the distance to the far side is $PC + r$. Both $PC$ and $PC + r$ are always offered.
+**Planted choices:** $1.5$ (revolutions, not meters), $62.8$ (a full minute) and $18.85$ (using $\\pi r$ for one revolution).
 
-### Distractor Species 3: The Sign Slip Reading the Center
+### Rotation Units
 
-$(x + 3)^{2}$ means the center's $x$-coordinate is $-3$, not $3$. A center misread this way still produces a perfectly clean answer, which is why it survives all the way to the bubble.
+One revolution is $2\\pi$ radians, or $360$ degrees. Rates come per second or per minute, and hard items give the rate in one unit of time and the duration in the other, so convert the time before multiplying.
 
-### Distractor Species 4: Same Side vs. Opposite Sides
+**A turntable turns through $\\frac{3\\pi}{2}$ radians each second. How many revolutions does it make in one minute?**
 
-For two parallel chords, compute each chord's distance from the center. If the chords are on the **same side**, subtract those distances; on **opposite sides**, add them. The unwanted one is always an option, and the question states which case you are in — usually in a single clause you are moving too fast to read.
+In $60$ seconds it turns through $90\\pi$ radians, and $90\\pi \\div 2\\pi = 45$ revolutions. The planted choices are $0.75$ (revolutions in one second) and $90$ (dividing by $\\pi$ instead of $2\\pi$).
 
-### Distractor Species 5: Degrees Where Radians Belong
+### Rolling and Radians per Second
 
-$\\frac{5\\pi}{6}$ is an angle in radians ($150^{\\circ}$). Dropping it into a degree formula, or dropping $135^{\\circ}$ into $\\frac{1}{2}r^{2}\\theta$, both produce wrong answers that look reasonable. Convert everything to one system before touching a formula.
+When the rate is in radians, use $s = r\\theta$ directly. Rolling without slipping means the distance moved along the ground equals the arc turned.
 
-### Distractor Species 6: Stopping at the Wrong Layer
+**A conveyor roller of radius $0.25$ m turns through $6$ radians each second. How far does the belt move in $20$ seconds?**
 
-Sprinkler, gravel, and tile items run **area $\\rightarrow$ volume $\\rightarrow$ cost**. Each layer is an option. The question's final noun tells you where to stop: square meters, cubic meters, liters, or dollars.
+Each second the belt moves $0.25 \\times 6 = 1.5$ m, so in $20$ seconds it moves $30$ m.
 
----
+**Planted choices:** $1.5$ (one second only), $60$ (the diameter used as $r$) and any answer that first converts the radians to degrees. $s = r\\theta$ takes radians only.
 
-## Speed Techniques
+### Height on a Vertical Wheel
 
-**Complete the square in one pass.** For $x^{2} + y^{2} + Dx + Ey + F = 0$, the center is $\\left(-\\frac{D}{2}, -\\frac{E}{2}\\right)$ and $r^{2} = \\frac{D^{2}}{4} + \\frac{E^{2}}{4} - F$. Reading the center straight off the coefficients saves twenty seconds and removes the sign slip entirely.
+**A paint mark on the rim of a vertical flywheel of radius $4$ m starts at the lowest point. The wheel turns through $\\frac{2\\pi}{3}$ radians. How high is the mark above where it started?**
 
-**Chord on a horizontal line, instantly.** For center $(h, k)$ and radius $r$, the line $y = c$ cuts a chord of length $2\\sqrt{r^{2} - (c - k)^{2}}$. Tangency is exactly the case where that radicand is zero.
+Measure from the center. The center is $r$ above the lowest point, and after a turn of $\\theta$ from the bottom the mark is $r\\cos\\theta$ **below** the center. So
 
-**Tangency, fastest route first.** For a horizontal or vertical line, compare the center's coordinate with $r$: $y = c$ is tangent when $|c - k| = r$. For a slanted line, substitute and set the discriminant to $0$. When the contact point is given, use the fact that the radius is perpendicular to the tangent.
+$$\\text{height} = r - r\\cos\\theta = 4 - 4\\cos 120^{\\circ} = 4 + 2 = 6 \\text{ m}$$
 
-**Sector shortcut.** In radians, the sector area is $\\frac{1}{2}r^{2}\\theta$ and the arc is $r\\theta$ — so $\\text{area} = \\frac{1}{2} \\cdot r \\cdot \\text{arc}$. If a question gives you the sector area and asks for the arc, that relationship gets there in one step.`
+**Planted choices:** $2$ (the height above the center only), $4$ (the radius) and $7.5$ (from $4 + 4\\sin 120^{\\circ}$, the wrong ratio).
+
+### Height: Which Side of the Center
+
+Past a quarter turn the cosine is negative, so subtracting it adds to the height and the mark is above the center. Before a quarter turn the mark is still below the center.
+
+**The same flywheel turns through only $\\frac{\\pi}{3}$ radians from the lowest point. How high is the mark above its start?**
+
+$4 - 4\\cos 60^{\\circ} = 4 - 2 = 2$ m. The planted choice is $6$, which adds the $2$ instead of subtracting it. Sketch the wheel and mark the position before you calculate: a turn of less than $90$ degrees cannot lift the mark above the center, so the answer must be less than $r$.`
     },
     {
       id: 'circ-adv-p2-q1',
       type: 'quiz' as const,
-      question: `A circle has radius $10$ cm. Sector $A$ has a central angle of $50$ degrees, and sector $B$ has a central angle of $\\dfrac{\\pi}{5}$ radians. To the nearest hundredth of a square centimeter, how much greater is the area of sector $A$ than the area of sector $B$?`,
-      options: ['$12.22$', '$31.42$', '$43.63$', '$75.05$'],
-      correctAnswer: 0,
-      explanation: `Sector $A$ is in degrees: $\\frac{50}{360}\\pi(10)^{2} \\approx 43.63$ square cm. Sector $B$ is in radians: $\\frac{1}{2}(10)^{2}\\left(\\frac{\\pi}{5}\\right) = 10\\pi \\approx 31.42$ square cm. (Equivalently $\\frac{\\pi}{5}$ radians is $36^{\\circ}$, and $\\frac{36}{360}\\pi(100) = 10\\pi$ — same number, which confirms the conversion.) The difference is $43.63 - 31.42 = 12.22$. The traps: $43.63$ and $31.42$ are the two individual sector areas, each a complete-looking answer to a question that asked for a comparison; $75.05$ adds the sectors instead of subtracting.`
+      question: `The tip of a ceiling fan blade is $0.6$ m from the center of the fan, which turns at a constant $90$ revolutions per minute. To the nearest tenth of a meter, how far does the tip of the blade travel in $10$ seconds?`,
+      options: ['$15.0$', '$28.3$', '$339.3$', '$56.5$'],
+      correctAnswer: 3,
+      explanation: `In $10$ seconds the fan makes $90 \\times \\frac{10}{60} = 15$ revolutions, and each one moves the tip $2\\pi(0.6) = 1.2\\pi$ m, so the distance is $18\\pi \\approx 56.5$ m. $15.0$ is the number of revolutions, not a distance; $28.3$ uses $\\pi r$ for one revolution; $339.3$ is the distance in a full minute.`
     },
     {
       id: 'circ-adv-p2-q2',
       type: 'quiz' as const,
-      question: `In the $xy$-plane, a circle is given by $x^{2} + y^{2} + 6x - 8y - 11 = 0$, and $P$ is the point $(4, 9)$. What is the shortest distance from $P$ to the circle itself, to the nearest hundredth?`,
-      options: ['$2.60$', '$5.10$', '$8.60$', '$14.60$'],
+      question: `A bucket on the rim of a vertical water wheel of diameter $9$ m is at the lowest point of the wheel. The wheel then turns through $\\dfrac{3\\pi}{4}$ radians. To the nearest tenth of a meter, how high above its starting point is the bucket?`,
+      options: ['$7.7$', '$1.3$', '$3.2$', '$15.4$'],
       correctAnswer: 0,
-      explanation: `Completing the square: $(x + 3)^{2} + (y - 4)^{2} = 11 + 9 + 16 = 36$, so the center is $(-3, 4)$ and $r = 6$. Then $PC = \\sqrt{(4 + 3)^{2} + (9 - 4)^{2}} = \\sqrt{74} \\approx 8.60$, and the shortest distance to the circle is $8.60 - 6 = 2.60$. The traps: $8.60$ is the distance to the CENTER, stopping before the circle; $14.60$ is $PC + r$, the distance to the far side; $5.10$ reads the center as $(3, 4)$ — the sign slip on $(x + 3)^{2}$ — giving $\\sqrt{26}$.`
+      explanation: `The radius is $4.5$ m, and the height above the lowest point is $r - r\\cos\\theta = 4.5 - 4.5\\cos 135^{\\circ} = 4.5 + 3.18 \\approx 7.7$ m. $3.2$ is the height above the center only. $1.3$ subtracts the $3.18$, treating the turn as $45$ degrees; $15.4$ uses the diameter $9$ as the radius.`
+    },
+    {
+      id: 'circ-adv-p2-layers',
+      type: 'text' as const,
+      content: `### Trap Family 2: Stopping at the Wrong Layer
+
+Applied items run **area, then volume, then cost or capacity**, and each layer's value is an answer choice. The last noun in the question tells you where to stop.
+
+**A circular fountain of radius $7$ m is ringed by a walkway of uniform width $1$ m. The walkway is to be paved with stone $0.15$ m thick, and stone costs $90$ dollars per cubic meter. What does the stone cost?**
+
+| Step | Work |
+|------|------|
+| Outer radius | $7 + 1 = 8$ m |
+| Area of the ring | $\\pi(8^{2} - 7^{2}) = 15\\pi \\approx 47.12$ square meters |
+| Volume | $47.12 \\times 0.15 \\approx 7.07$ cubic meters |
+| Cost | $7.07 \\times 90 \\approx 636$ dollars |
+
+**Planted choices:** $47$ (the area), $42$ (from $\\pi(1)^{2}$, treating the width as a radius) and $2714$ (paving the whole outer circle, fountain included). A ring's area is always outer circle minus inner circle.
+
+### A Sector With a Depth and a Time
+
+**Rain falls at $1.5$ cm per hour on a patio shaped like a sector of radius $10$ m with a central angle of $108$ degrees. How many liters fall on the patio in $20$ minutes? ($1$ cubic meter $= 1000$ liters.)**
+
+| Step | Work |
+|------|------|
+| Sector area | $\\frac{108}{360}(100\\pi) = 30\\pi \\approx 94.25$ square meters |
+| Depth in $20$ minutes | $\\frac{1}{3}(1.5) = 0.5$ cm $= 0.005$ m |
+| Volume | $94.25 \\times 0.005 \\approx 0.471$ cubic meters |
+| Liters | $471$ |
+
+**Planted choices:** $1414$ (a full hour), $1571$ (the whole circle) and $94$ (the area). Convert centimeters to meters before multiplying, or the answer is off by a factor of $100$.
+
+### Speed: Four Checks Before You Answer
+
+- **Is it $r$ or $r^{2}$?** The right side of the completed square is $r^{2}$.
+- **Center signs.** $(x + 3)^{2}$ means $h = -3$. For $x^{2} + y^{2} + Dx + Ey + F = 0$ the center is $\\left(-\\frac{D}{2}, -\\frac{E}{2}\\right)$.
+- **Degrees or radians?** $r\\theta$ and $\\frac{1}{2}r^{2}\\theta$ take radians only.
+- **Which quantity?** Half-chord or chord, arc or perimeter, area or volume or cost, the greater value or the lesser.`
     },
     {
       id: 'circ-adv-p2-q3',
       type: 'quiz' as const,
-      question: `In the $xy$-plane, the line $y = x + k$ is tangent to the circle $x^{2} + y^{2} - 2x - 4y - 3 = 0$. What is the positive value of $k$?`,
-      options: ['$1$', '$3$', '$5$', '$6$'],
-      correctAnswer: 2,
-      explanation: `Complete the square: $(x - 1)^{2} + (y - 2)^{2} = 3 + 1 + 4 = 8$, so the center is $(1, 2)$ and $r^{2} = 8$. Substitute $y = x + k$: $(x - 1)^{2} + (x + k - 2)^{2} = 8$, which collects to $2x^{2} + (2k - 6)x + (k - 2)^{2} - 7 = 0$. Tangent means exactly one intersection, so the discriminant is $0$: $(2k - 6)^{2} - 8\\left[(k - 2)^{2} - 7\\right] = 0$ simplifies to $-4k^{2} + 8k + 60 = 0$, or $k^{2} - 2k - 15 = (k - 5)(k + 3) = 0$. The positive value is $k = 5$. (Check: with $k = 5$ the quadratic is $2x^{2} + 4x + 2 = 0$, a double root at $x = -1$, so the line touches the circle only at $(-1, 4)$.) The traps: $3$ reads the center as $(-1, -2)$, the sign slip in completing the square, which leads to $k^{2} + 2k - 15 = 0$; $6$ drops the leading $2$ when the two $x^{2}$ terms combine; $1$ is the $k$ that sends the line through the center, which cuts the circle twice instead of touching it once.`
+      question: `A circular pool of radius $6$ m is surrounded by a deck of uniform width $1.5$ m. The deck is a concrete slab $0.2$ m thick, and concrete costs $120$ dollars per cubic meter. To the nearest dollar, what does the concrete for the deck cost?`,
+      options: ['$64$', '$170$', '$4241$', '$1527$'],
+      correctAnswer: 3,
+      explanation: `The outer radius is $7.5$ m, so the deck's area is $\\pi(7.5^{2} - 6^{2}) = 20.25\\pi \\approx 63.62$ square meters. The volume is $63.62 \\times 0.2 \\approx 12.72$ cubic meters, which costs $12.72 \\times 120 \\approx 1527$ dollars. $64$ is the deck's area, not a cost; $170$ uses $\\pi(1.5)^{2}$, treating the width as a radius; $4241$ pours concrete over the whole outer circle, pool included.`
+    },
+    {
+      id: 'circ-adv-p2-q4',
+      type: 'quiz' as const,
+      question: `A snow machine covers a sector of a slope with radius $30$ m and a central angle of $48$ degrees, building up snow at a uniform depth of $4.5$ cm per hour over that sector. To the nearest tenth of a cubic meter, how much snow does it make in $20$ minutes?`,
+      options: ['$5.7$', '$17.0$', '$42.4$', '$377.0$'],
+      correctAnswer: 0,
+      explanation: `The sector's area is $\\frac{48}{360}\\pi(30)^{2} = 120\\pi \\approx 377.0$ square meters. In $20$ minutes the depth is $\\frac{1}{3}(4.5) = 1.5$ cm $= 0.015$ m, so the volume is $377.0 \\times 0.015 \\approx 5.7$ cubic meters. $17.0$ uses a full hour of snow; $42.4$ covers the whole circle instead of the sector; $377.0$ is the area, not a volume.`
     }
   ]
 }

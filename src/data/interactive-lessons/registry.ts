@@ -49,7 +49,7 @@ const interactiveLessonRegistry: Record<string, InteractiveTopicConfig> = {
   // SAT Core Skills track: short `<slug>-core-skills` lessons for students
   // placed under 950 (see scripts/build-sat-core-skills.ts).
   ...registrySatCoreSkills,
-  // SAT Advanced Math, one topic per one-hour lesson (src/lib/sat-topic-split.ts).
+  // SAT math and Reading & Writing, one topic per one-hour lesson (src/lib/sat-topic-split.ts).
   ...registrySatSplit,
 }
 

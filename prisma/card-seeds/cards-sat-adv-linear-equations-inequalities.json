@@ -1,0 +1,103 @@
+[
+ {
+  "topicSlug": "sat-linear-equations-inequalities-advanced",
+  "front": "Equation with constant a has NO solution — what two conditions?",
+  "back": "Simplify each side to $mx + b$. The $x$-coefficients must MATCH while the constants DIFFER. Solve the coefficient equation for $a$, then check that the constants really are unequal: if they also match, there are infinitely many solutions."
+ },
+ {
+  "topicSlug": "sat-linear-equations-inequalities-advanced",
+  "front": "Equation 'true for all values of x' — what does it demand?",
+  "back": "The $x$-coefficients match AND the constants match: one equation from each. For $2(4x - 7) = ax + b$, that gives $a = 8$ and $b = -14$. Then reread the question: it usually asks for $a + b$ or $b - a$, and the single values are planted."
+ },
+ {
+  "topicSlug": "sat-linear-equations-inequalities-advanced",
+  "front": "Word problem: you solved for $x$ and $x$ is an answer choice",
+  "back": "Reread the final sentence before answering. Hard items ask for the total, the difference, the other quantity or an expression, and an inequality may bound one quantity while the question asks about another. The value you solved for is planted among the options."
+ },
+ {
+  "topicSlug": "sat-linear-equations-inequalities-advanced",
+  "front": "'Costs LESS than' break-even trap",
+  "back": "A strict inequality leaves out the break-even point, where the two costs are equal. If $m < 25$, the greatest whole number that works is $24$, not $25$. The break-even value itself is planted among the options."
+ },
+ {
+  "topicSlug": "sat-linear-equations-inequalities-advanced",
+  "front": "Budget problem division gives 21.94 — which way to round?",
+  "back": "Round DOWN to $21$: buying $22$ breaks the budget. Check the cost at $21$ and at $22$ to confirm the cutoff. A minimum rounds UP: needing at least $8.6$ hours means $9$ whole hours."
+ },
+ {
+  "topicSlug": "sat-linear-equations-inequalities-advanced",
+  "front": "Conditional surcharge (fee only past a threshold)",
+  "back": "Past the threshold, add the one-time surcharge to the flat fee, then divide what is left of the budget by the per-unit rate and round down. The threshold itself and the answer without the surcharge are planted. If not even one unit past the threshold is affordable, the answer is the threshold."
+ },
+ {
+  "topicSlug": "sat-linear-equations-inequalities-advanced",
+  "front": "Dividing an inequality by a negative",
+  "back": "The inequality sign flips: $-3x < 12$ gives $x > -4$. Safer: move the $x$-terms to the side where the coefficient is positive, so no flip is needed. Test one value to check the direction."
+ },
+ {
+  "topicSlug": "sat-linear-equations-inequalities-advanced",
+  "front": "Exact division on a limit problem ($\\frac{840}{56} = 15$ exactly)",
+  "back": "Check whether the limit is inclusive. 'At most' and 'a maximum of' allow hitting the limit exactly, so $15$ is right: do not step an exact answer down to $14$. With 'less than' or 'fewer than', equality fails and the answer is $14$.",
+  "renameFrom": "Exact division on a capacity problem ($\\frac{930}{62} = 15$ exactly)"
+ },
+ {
+  "topicSlug": "sat-linear-equations-inequalities-advanced",
+  "front": "Asked for an expression like $2x - 5$, not $x$",
+  "back": "Solve for $x$, then compute the expression: if $x = 6$, the answer is $7$. Expect $x$ itself and half-finished values such as $2x = 12$ among the options. The solution of the equation is the most tempting wrong choice."
+ },
+ {
+  "topicSlug": "sat-linear-equations-inequalities-advanced",
+  "front": "Desmos speed move for one-variable equations",
+  "back": "Graph each side as its own line ($y$ = left side, $y$ = right side): the $x$-value where the lines cross is the solution. For an unknown constant, add a slider. Parallel lines mean no solution, and lines that coincide mean infinitely many."
+ },
+ {
+  "topicSlug": "sat-linear-equations-inequalities-advanced",
+  "front": "Find the constant when both sides are fractions: what is the first move?",
+  "back": "Clear the denominators first: multiply both sides by a common multiple. For $\\frac{5x + k}{2} = \\frac{15x - 18}{6}$, multiplying by $6$ gives $15x + 3k = 15x - 18$, so $k = -6$. The trap is $-18$, from matching $k$ to the other numerator directly."
+ },
+ {
+  "topicSlug": "sat-linear-equations-inequalities-advanced",
+  "front": "While solving, $x$ cancels from both sides. How many solutions are there?",
+  "back": "Look at the statement that is left. A false one such as $-7 = 3$ means no solution, and a true one such as $5 = 5$ means every value of $x$ works. The trap is choosing 'infinitely many' just because $x$ vanished."
+ },
+ {
+  "topicSlug": "sat-linear-equations-inequalities-advanced",
+  "front": "'Exactly three times as many': which quantity gets the multiplier?",
+  "back": "The SMALLER one: if A has three times as many as B, then $A = 3B$. Write each amount after $t$ steps, set the larger equal to $3$ times the smaller, solve for $t$, then substitute to get the amount asked for. The time $t$ and the other amount are planted."
+ },
+ {
+  "topicSlug": "sat-linear-equations-inequalities-advanced",
+  "front": "A job goes from $\\frac{1}{5}$ done to $\\frac{1}{2}$ done after $90$ more units: how do you find the whole?",
+  "back": "The $90$ units are the difference of the fractions: $\\frac{1}{2} - \\frac{1}{5} = \\frac{3}{10}$ of the whole, so the whole is $90 \\div \\frac{3}{10} = 300$. Then answer what is asked, often the part still left ($150$). The whole and the finished part are planted."
+ },
+ {
+  "topicSlug": "sat-linear-equations-inequalities-advanced",
+  "front": "A flat fee plus a rate, and you know two bills: how do you price a third?",
+  "back": "Rate = change in cost divided by change in usage. Then add the rate times the CHANGE in usage to either bill (or find the fee and build the cost from it). Never scale a bill in proportion: the fee is paid only once."
+ },
+ {
+  "topicSlug": "sat-linear-equations-inequalities-advanced",
+  "front": "The first hour costs more than each additional hour: greatest number of hours on a budget?",
+  "back": "Subtract the first hour's price from the budget, divide what is left by the additional-hour rate and round down. Then ADD THE FIRST HOUR BACK. Leaving it out gives the planted answer that is one too small, and dividing the whole budget by the lower rate gives one that is too large."
+ },
+ {
+  "topicSlug": "sat-linear-equations-inequalities-advanced",
+  "front": "Two rates with a switch point: what are the steps from the total bill to the amount used?",
+  "back": "Price the whole first tier, subtract it and any flat fee from the total, divide what is left by the second rate, then add the first-tier amount back. An included allowance is a first tier that costs nothing extra. The second-tier amount on its own is planted."
+ },
+ {
+  "topicSlug": "sat-linear-equations-inequalities-advanced",
+  "front": "The inequality is solved, but the question asks for the SUM or the NUMBER of possible integer values",
+  "back": "The bound is not the answer. List the values and add them, or count them: the integers from $8$ to $20$ number $20 - 8 + 1 = 13$. Check whether the endpoint is included: 'less than' leaves it out."
+ },
+ {
+  "topicSlug": "sat-linear-equations-inequalities-advanced",
+  "front": "Only some integers count: the value must be a multiple of $5$, or odd, or even",
+  "back": "Solve the inequality for the range first: $|w - 40| \\le 8$ means $32 \\le w \\le 48$. Then list only the values of the required kind: $35$, $40$, $45$. Counting every integer in the range is the trap, and with consecutive integers so is naming the wrong one of the three."
+ },
+ {
+  "topicSlug": "sat-linear-equations-inequalities-advanced",
+  "front": "A fee is waived once the order reaches a threshold (free delivery at a set amount)",
+  "back": "Solve with the fee first, then test the next whole number: one more item may push the order past the threshold, remove the fee and still fit the spending limit. Check both cases against the limit. The answer from the with-fee case alone is planted."
+ }
+]

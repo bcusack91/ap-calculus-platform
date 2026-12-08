@@ -524,6 +524,31 @@ export interface PollOptionState {
   pct?: number
 }
 
+const TABLE_LINE = /^\s*\|.*\|\s*$/
+
+/**
+ * A poll question that carries ONE pipe table (SAT tables-and-graphs items):
+ * the table, with the bold caption line above it if there is one, and the rest
+ * of the question. The poll slide sets them side by side, because stacked they
+ * overflow the frame once the explanation is revealed. Null when the question
+ * has no table or more than one.
+ */
+export function splitPollTable(question: string): { text: string; table: string } | null {
+  const lines = question.split('\n')
+  const first = lines.findIndex(l => TABLE_LINE.test(l))
+  if (first < 0) return null
+  let last = first
+  while (last + 1 < lines.length && TABLE_LINE.test(lines[last + 1])) last++
+  if (lines.slice(last + 1).some(l => TABLE_LINE.test(l))) return null
+  let start = first
+  let above = first - 1
+  while (above >= 0 && !lines[above].trim()) above--
+  if (above >= 0 && /^\*\*[^*]+\*\*$/.test(lines[above].trim())) start = above
+  const table = lines.slice(start, last + 1).join('\n')
+  const text = [...lines.slice(0, start), '', ...lines.slice(last + 1)].join('\n').replace(/\n{3,}/g, '\n\n').trim()
+  return text ? { text, table } : null
+}
+
 /**
  * The poll slide, identical for everyone so pen strokes line up: the teacher's
  * tallies and the student's "your answer" marker are overlaid without taking
@@ -557,12 +582,23 @@ export function PollSlideView({
   onPick?: (i: number) => void
   disabled?: boolean
 }) {
+  const withTable = splitPollTable(question)
   return (
     <div style={SLIDE_IN} className="flex min-h-full flex-col px-14 py-10">
       <p className={`mb-2 inline-block self-start rounded-full px-3 py-1 text-[0.75em] font-bold uppercase tracking-wide ${palette.chip}`}>
         {chipText}
       </p>
-      <MathText text={question} className="mb-5 text-[1.75em] font-semibold leading-snug text-gray-900 dark:text-white" />
+      {withTable ? (
+        <div className="mb-5 grid grid-cols-[minmax(0,1fr)_auto] items-start gap-8" data-poll-table>
+          <MathText text={withTable.text} className="text-[1.75em] font-semibold leading-snug text-gray-900 dark:text-white" />
+          <MathText
+            text={withTable.table}
+            className="max-w-[600px] text-[1.3em] text-gray-900 dark:text-white [&_p]:mb-2 [&_p]:mt-0 [&_table]:my-0 [&_table]:border-collapse [&_td]:border [&_td]:border-gray-200 [&_td]:px-3 [&_td]:py-1.5 [&_th]:border [&_th]:border-gray-200 [&_th]:bg-gray-50 [&_th]:px-3 [&_th]:py-1.5 [&_th]:font-semibold dark:[&_td]:border-gray-600 dark:[&_th]:border-gray-600 dark:[&_th]:bg-gray-700/50"
+          />
+        </div>
+      ) : (
+        <MathText text={question} className="mb-5 text-[1.75em] font-semibold leading-snug text-gray-900 dark:text-white" />
+      )}
       <div className="space-y-2.5">
         {options.map((opt, i) => {
           const st = states[i] ?? {}

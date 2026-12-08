@@ -1,0 +1,67 @@
+[
+ {
+  "topicSlug": "sat-boundaries-supplements",
+  "front": "What is the lift-out test for a supplement, and what does passing it mean for punctuation?",
+  "back": "Lift the extra information out. If the sentence still stands and means the same thing, the supplement is nonessential and must be fenced off on both sides: \"The axolotl, a salamander native to Mexico, can regrow a lost limb.\""
+ },
+ {
+  "topicSlug": "sat-boundaries-supplements",
+  "front": "A supplement can be fenced with commas, dashes or parentheses. What is the rule about pairs, and what if the supplement ends the sentence?",
+  "back": "The two fences must match: comma with comma, dash with dash, parenthesis with parenthesis. Never mix them or leave one side open. A supplement that ends the sentence needs only the opening mark; the period closes it."
+ },
+ {
+  "topicSlug": "sat-boundaries-supplements",
+  "front": "Commas or not? \"Medicines that must be kept cold are shipped in insulated boxes.\"",
+  "back": "No commas. Lift out \"that must be kept cold\" and the sentence claims all medicines are shipped that way, so the description is essential. A description starting with \"that\" is essential; one starting with \"which\" is normally extra."
+ },
+ {
+  "topicSlug": "sat-boundaries-supplements",
+  "front": "A name follows a description, as in \"the city's first mayor Ada Lim served two terms.\" What one question decides whether the name takes commas?",
+  "back": "Do the words before the name already point to exactly one person or thing? Yes: the name is extra and takes a pair of commas (\"The city's first mayor, Ada Lim, served two terms\"). No: the name is essential and takes nothing (\"Her brother Tomas\", when she has several)."
+ },
+ {
+  "topicSlug": "sat-boundaries-supplements",
+  "front": "Comma or not? \"The painter__ Frida Kahlo__ worked in Mexico City.\"",
+  "back": "No commas. A job or label in front of a name does not say who, so the name is essential. Reverse the order and the description becomes extra: \"Frida Kahlo, a painter, worked in Mexico City.\""
+ },
+ {
+  "topicSlug": "sat-boundaries-supplements",
+  "front": "Where does the comma go after an opener such as \"Hoping to save fuel\" or \"In the spring of 1858\"?",
+  "back": "One comma where the opener ends, right before the subject of the main statement: \"Hoping to save fuel, the captain chose a shorter route.\" No comma after the opener's first word, and never a period or semicolon, because an opener is not a sentence."
+ },
+ {
+  "topicSlug": "sat-boundaries-supplements",
+  "front": "Where do commas go in a list of three or more simple items, and where do they never go?",
+  "back": "After each item, including one before \"and\" or \"or\": \"a compass, a whistle, and a folding map.\" Never before the first item, after \"and\", or after the last item."
+ },
+ {
+  "topicSlug": "sat-boundaries-supplements",
+  "front": "When do semicolons replace commas between the items of a list?",
+  "back": "When any item has a comma inside it, such as a place with its country or a name with a job. Then every boundary between items takes a semicolon, including the one before \"and\": \"May 3, 1924; June 9, 1931; and July 1, 1946.\""
+ },
+ {
+  "topicSlug": "sat-boundaries-supplements",
+  "front": "When does a comma go between two adjectives in front of a noun?",
+  "back": "Only when \"and\" would fit between them: \"a long, cold winter\" (long and cold). No comma in \"a bright red scarf\", and never a comma between the last adjective and its noun."
+ },
+ {
+  "topicSlug": "sat-boundaries-supplements",
+  "front": "A long subject finally reaches its verb, and you feel a pause. What mark goes between them?",
+  "back": "None. A subject and its verb are never split by a single comma, dash or colon, however long the subject is. Only a matching pair around a supplement may stand between them."
+ },
+ {
+  "topicSlug": "sat-boundaries-supplements",
+  "front": "Comma or not? \"She found__ that the ice had thinned\" and \"tools such as__ saws and drills.\"",
+  "back": "No mark in either. Nothing separates a verb from its object or from \"that\", and nothing follows \"of\", \"in\", \"such as\" or \"including\" before the words they introduce."
+ },
+ {
+  "topicSlug": "sat-boundaries-supplements",
+  "front": "In a long sentence, how do you find a supplement whose opening mark is far from the blank?",
+  "back": "Scan the words outside the blank for an unmatched comma, dash or parenthesis. One open fence means the blank must close it with the same mark. Commas of a list inside the supplement do not close it."
+ },
+ {
+  "topicSlug": "sat-boundaries-supplements",
+  "front": "Comma or not? \"On the top shelf__ sat__ three clay jars.\"",
+  "back": "No marks. The subject, \"three clay jars\", comes after the verb, but they are still verb and subject, so nothing goes between them and no comma goes in front of the verb."
+ }
+]

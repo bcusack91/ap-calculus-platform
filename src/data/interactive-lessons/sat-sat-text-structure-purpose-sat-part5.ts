@@ -8,33 +8,57 @@ export const satTextStructurePurposePart5Data = {
 
 **Part 5 of 7 — Stories and Poems**
 
-Some Text Structure and Purpose questions use an excerpt from a novel, a short story, a play, or a poem. The College Board introduces these with a line such as *"The following text is from a short story..."* — read that line; it often tells you who the character is and what situation they are in.
+Some main purpose questions use an excerpt from a novel, a short story, or a poem. These begin with a line such as *"The following text is from a short story..."* Read that line: it names the character and the situation.
 
-The question stems are the same (main purpose, overall structure, function), but the answer choices use a different set of verbs.
+The stem is the same; the verbs in the choices change.
 
 | Literary verb | Means the passage... |
 |---|---|
 | portray / depict | shows a person, place, or scene |
-| convey | communicates a feeling or attitude |
+| convey / express | communicates a feeling or attitude |
 | reveal / suggest | lets the reader infer something about a character |
 | establish | sets up a setting, mood, or situation |
-| contrast | sets two moments, places, or attitudes against each other |
-| reflect on | shows a character or speaker thinking back on something |
 
-### What to Track While You Read
+### Details Add Up
 
-1. **Who and where.** Name the character and the setting in a few words.
-2. **Shifts.** Mark any turn in time (past → present), in mood (calm → anxious), or in action (routine → break from routine). Literary structure questions are usually about shifts.
-3. **What details reveal.** A character who moves an unopened letter around the kitchen for three days is *avoiding* it. Purpose answers are about what the details add up to, not the details themselves.
+Stories rarely name a feeling. They show actions, and the purpose is what the actions **add up to**.
+
+> The following text is from a short story. Idris is starting his first job, at a bakery.
+>
+> Idris arrived twenty minutes early and stood outside the dark bakery, reading the hours painted on the door as if they might change. When the owner finally unlocked it, he said good morning twice. He was handed an apron and tied it, untied it, and tied it again.
+
+**Which choice best states the main purpose of the text?**
+
+| Choice | Verdict |
+|---|---|
+| To convey a character's nervousness at the start of a new job | **Correct.** Arriving early, greeting twice, and retying the apron all show nerves |
+| To portray a character's despair at being forced to take a job | **Too strong.** Nothing shows despair or force |
+| To describe the morning routine at a neighborhood bakery | **Wrong object.** Every detail is about Idris |
+| To show a character proving his skill to a doubtful employer | **Invented plot.** He has not yet done any work |
 
 ### Stay on the Page
 
-The biggest literary trap is **over-reading**: choices that invent plot ("she decides to leave"), name an emotion that is too strong ("despair" for mild disappointment), or explain causes the text never gives. Every word of the right answer should be supported by something you can point to.`,
+The biggest literary trap is **over-reading**: choices that invent plot, name an emotion that is too strong, or give a cause the text never states.
+
+### Worked Example: How Strong Is the Feeling?
+
+> The following text is from a novel. Mirela has just read a letter from her sister.
+>
+> Mirela folded the letter along its old creases and set it under the lamp. She wound the clock, though it was not yet evening, and a minute later wound it again.
+
+**Which choice best states the main purpose of the text?**
+
+| Choice | Verdict |
+|---|---|
+| To suggest that a character is unsettled by something she has read | **Correct.** A needless task, done twice, shows a mind that is elsewhere |
+| To reveal that a character is furious with her sister | **Too strong.** Nothing on the page shows anger |
+| To explain why a character's sister has written to her | **Invented.** The letter's contents are never given |
+| To establish the evening routine of a quiet household | **Wrong object.** Winding the clock early, and twice, is a break in routine |`,
     },
     {
       id: 'tsp5-quiz',
       type: 'multiple-choice' as const,
-      content: '**Practice: Literary Purpose and Function** 🎯',
+      content: `**Practice: Literary Purpose**`,
       exercise: {
         questions: [
           {
@@ -53,34 +77,19 @@ Which choice best states the main purpose of the text?`,
             explanation: `The apartment disappoints (smaller than the photographs, a view of a wall), but Mira finds a glimpse of the glittering river, a small hopeful turn. No city history is given, the text never says why she chose the apartment, and she leans out of the window rather than deciding to leave.`,
           },
           {
-            question: `The following text is from a short story. Elias has worked on his family's farm all his life.
+            question: `The following text is from a short story. Odalys is closing the tailor shop she has run for thirty years.
 
-Every morning for forty years, Elias had walked the fence line before breakfast. He knew which posts leaned and which wires sagged, and he could tell from the tracks in the frost which animals had passed in the night. This morning he stopped at the gate, looked out over the field, and went back inside without taking a single step along the fence.
+Odalys folded the last bolt of cloth and set it in the box with the others. The shelves looked wider without their colors. She found a single brass thimble behind the register, dented on one side, and turned it over twice before slipping it into her coat pocket instead of the box.
 
-Which choice best describes the function of the last sentence in the text as a whole?`,
+Which choice best states the main purpose of the text?`,
             options: [
-              `It marks a break from a long-established routine described earlier.`,
-              `It explains how Elias learned to identify animals from their tracks.`,
-              `It provides an example of the care Elias takes with the farm's fences.`,
-              `It describes the weather conditions Elias faces on most mornings.`,
+              `To explain why a tailor has decided to close her shop after thirty years`,
+              `To describe the kinds of cloth and tools that a tailor keeps in her shop`,
+              `To portray a tailor's bitter anger at the customers who stopped coming`,
+              `To show a tailor's quiet attachment to a place she is preparing to leave`,
             ],
-            correctAnswer: 0,
-            explanation: `The first two sentences establish a forty-year habit, and the last sentence ("This morning... without taking a single step") breaks it. The sentence does not explain how he learned tracking, it shows him skipping the fence rather than caring for it, and it says nothing about the weather.`,
-          },
-          {
-            question: `The following text is from a poem. The speaker addresses an old oak tree.
-
-You have stood here through a hundred winters, / Bare as a hand held open to the snow; / And every spring, without a word of thanks, / You dress yourself again in green, and grow.
-
-Which choice best describes the overall structure of the text?`,
-            options: [
-              `The speaker praises the tree's beauty and then mourns that it has been cut down.`,
-              `The speaker describes the tree in winter and then describes its renewal in spring.`,
-              `The speaker asks the tree a question and then imagines how the tree would answer.`,
-              `The speaker compares the tree with a person and then rejects that comparison.`,
-            ],
-            correctAnswer: 1,
-            explanation: `The first two lines picture the bare tree through winters, and the last two describe it growing green again each spring. The tree is still standing, the speaker asks no question, and although the tree is compared with "a hand," the comparison is never rejected.`,
+            correctAnswer: 3,
+            explanation: `Odalys packs the last cloth, notices the emptied shelves, and keeps a dented thimble for herself instead of boxing it, details that add up to a quiet attachment to the shop. The text never says why she is closing, so the choice about her decision goes beyond the page. No anger and no customers appear, and the cloth and thimble are details, not the point of the text.`,
           },
         ],
       },
@@ -94,48 +103,35 @@ Which choice best describes the overall structure of the text?`,
 >
 > The letter had been on the kitchen table for three days. Nora had moved it twice, once to wipe the table and once to make room for the fruit bowl, but she had not opened it. Her brother's handwriting on the envelope was the same as it had been when they were children: large, slanting, impatient.
 
-**Function of the second sentence:** It shows Nora handling the letter without opening it, which reveals that she is **avoiding** it. (It does not tell us why; a choice that says "because she is angry at her brother" over-reads.)
+**Which choice best states the main purpose of the text?**
 
-**Purpose of the text:** *to convey a character's reluctance to face a message connected to her past.*
+Nora handles the letter but does not open it: she is **avoiding** it. The text does not say why.
 
 | Choice | Verdict |
 |---|---|
-| To convey a character's hesitation about a letter from someone she knows well | ✅ Supported by every sentence |
-| To explain why Nora and her brother stopped speaking | ❌ The text never says they stopped speaking |
-| To describe how Nora keeps her kitchen clean and organized | ❌ Too narrow: wiping the table is a detail |
-| To show Nora reading her brother's letter with growing joy | ❌ She never opens it |
+| To convey a character's hesitation about a letter from someone she knows well | **Correct.** Supported by every sentence |
+| To explain why Nora and her brother stopped speaking | **Unstated cause.** The text never says they stopped speaking |
+| To describe how Nora keeps her kitchen clean and organized | **Too narrow.** Wiping the table is a detail |
+| To show Nora reading her brother's letter with growing joy | **Invented plot.** She never opens it |
 
-### Literary Structure: Look for the Turn
+### A Change, or Two Feelings at Once
 
-| Pattern | Signal |
-|---|---|
-| Routine → break | "Every morning... This morning" |
-| Expectation → reality | "had suggested," "turned out" |
-| Memory → present | past perfect ("had been") giving way to simple past or present |
-| Outer scene → inner feeling | description of a place, then a character's reaction |
-| Busy → still (or the reverse) | a scene that empties, fills, quiets, or erupts |`,
+Harder literary texts show a **shift** (then and now, expectation and reality) or **mixed feelings**. Watch for small signal words: "mostly," "almost," "at least," "to her surprise."
+
+> Wen told everyone the recital had gone badly, and smiled the whole way home.
+
+The purpose is to suggest that Wen is more pleased than she admits. A choice such as "To show a character's disappointment in her performance" covers only what she *says*: **half right**, so wrong. The right answer holds both sides ("mixed," "reluctant," "despite").
+
+### Poems
+
+Choices call a poem's voice "the speaker." Ask what the speaker is doing (praising, mourning, remembering), then check each choice's **tone** against the poem's words.`,
     },
     {
       id: 'tsp5-quiz2',
       type: 'multiple-choice' as const,
-      content: '**Advanced Practice: Stories and Poems** 🎯',
+      content: `**Advanced Practice: Stories and Poems**`,
       exercise: {
         questions: [
-          {
-            question: `The following text is from a short story. Ana is a violinist preparing for an audition.
-
-For weeks Ana had practiced the concerto's opening until her fingers moved through it without her. Now, in the waiting room, she tried to run it in her head and found nothing there, only the hum of the radiator and the muffled sound of someone else's scales through the wall. She looked down at her hands. They, at least, seemed calm.
-
-Which choice best describes the function of the last two sentences in the text as a whole?`,
-            options: [
-              `They reveal that Ana has decided not to perform the concerto at the audition.`,
-              `They explain why the music from the next room is making it hard to concentrate.`,
-              `They show that Ana feels confident because she has practiced for many weeks.`,
-              `They suggest that Ana's trained hands may still hold what her anxious mind has lost.`,
-            ],
-            correctAnswer: 3,
-            explanation: `Her mind goes blank ("found nothing there"), but her hands, which had learned the piece "without her," seem calm; "at least" sets the hands against her anxious mind. Nothing suggests she will skip the concerto. The scales are part of the scene, not given as the cause of her blankness, and "at least" signals that only her hands are calm, not that she feels confident.`,
-          },
           {
             question: `The following text is from a short story. Theo, a boy of nine, is visiting his grandmother's house.
 
@@ -152,19 +148,19 @@ Which choice best states the main purpose of the text?`,
             explanation: `The text builds to the "But" moment when Theo sees a boy from an old photograph who shares his ears, smile, and stance. The smell of the house is a single detail and no furniture is described, the grandmother's reasons are never given, and Theo studies the photographs with interest rather than boredom.`,
           },
           {
-            question: `The following text is from a poem.
+            question: `The following text is from a poem. The speaker has returned to a childhood home.
 
-At noon the market roars with voices, carts, / The clang of pans, the bargaining, the bells; / By dusk the square is swept, the stalls are folded, / And only pigeons cross the empty stones.
+They cut the orchard down the year I left, / And laid a parking lot, lined neat and white. / I walk its rows and cannot find the tree / Whose lowest branch once taught me how to climb.
 
-Which choice best describes the overall structure of the text?`,
+Which choice best states the main purpose of the text?`,
             options: [
-              `It describes a market at noon and then explains why the market's sellers left early.`,
-              `It lists the sounds of a market and then argues that the market should be quieter.`,
-              `It contrasts a scene of busy activity with the same scene emptied later in the day.`,
-              `It describes a peaceful square and then imagines it filled with crowds in the future.`,
+              `To praise the builders whose work made an overgrown orchard useful to a town`,
+              `To describe the steps by which an old orchard was cleared and then paved over`,
+              `To express a speaker's sense of loss at a change to a place they once knew well`,
+              `To recall a speaker's happiest afternoon and their plan to relive it someday`,
             ],
             correctAnswer: 2,
-            explanation: `The first two lines fill the market with noise at noon, and the last two show the same square empty at dusk. The poem gives no reason for the change (the sellers simply pack up at day's end), makes no argument about noise, and moves from busy to quiet, not the reverse.`,
+            explanation: `The speaker sets what was done to the orchard against a tree they can no longer find, so the poem expresses loss at a changed place. Nothing praises the builders, and the cutting and paving are named only to show what is gone. The memory of climbing is real, but no single afternoon and no plan to relive it appear, so that choice is only half supported.`,
           },
         ],
       },
@@ -172,19 +168,24 @@ Which choice best describes the overall structure of the text?`,
     {
       id: 'tsp5-dropdown',
       type: 'dropdown-select' as const,
-      content: '**Literary Check** — Select the correct answer.',
+      content: `**Literary Check** — Select the correct answer.`,
       exercise: {
         dropdowns: [
-          'Purpose answers for literary texts often begin with verbs like [portray|prove|calculate|refute]',
-          'A sentence that interrupts a long habit usually [marks a shift|gives background|restates the habit|ends the story]',
-          'A character avoiding an unopened letter reveals [her feelings or attitude|the setting\'s history|the author\'s biography|the time period]',
-          'Choose the answer that stays [within what the text shows|closest to your guess about the plot|furthest from the details|most dramatic]',
+          `Purpose answers for literary texts often begin with verbs like [portray|prove|calculate|refute]`,
+          `A sentence that interrupts a long habit usually [marks a shift|gives background|restates the habit|ends the story]`,
+          `A character avoiding an unopened letter reveals [her feelings or attitude|the setting's history|the author's biography|the time period]`,
+          `Choose the answer that stays [within what the text shows|closest to your guess about the plot|furthest from the details|most dramatic]`,
         ],
-        correctAnswers: ['portray', 'marks a shift', 'her feelings or attitude', 'within what the text shows'],
-        hint1: 'Stories show; they rarely prove.',
-        hint2: 'Routine, then a break = a shift.',
-        hint3: 'Actions reveal attitudes; stay on the page.',
-        explanation: 'Literary purpose answers use verbs like portray and convey. A break in routine marks a shift. Actions such as avoiding a letter reveal a character\'s attitude. The right answer never goes beyond what the text shows.',
+        correctAnswers: [
+          `portray`,
+          `marks a shift`,
+          `her feelings or attitude`,
+          `within what the text shows`,
+        ],
+        hint1: `Stories show; they rarely prove.`,
+        hint2: `Routine, then a break = a shift.`,
+        hint3: `Actions reveal attitudes; stay on the page.`,
+        explanation: `Literary purpose answers use verbs like portray and convey. A break in routine marks a shift. Actions such as avoiding a letter reveal a character's attitude. The right answer never goes beyond what the text shows.`,
       },
     },
     {
@@ -195,12 +196,10 @@ Which choice best describes the overall structure of the text?`,
 | Concept | Rule |
 |---|---|
 | Read the intro line | It names the character and situation |
-| Literary verbs | portray, convey, reveal, establish, contrast, reflect on |
-| Track shifts | Time, mood, routine vs. break, busy vs. still |
-| Details → meaning | Ask what the details reveal, then match the choice |
-| Over-reading trap | Invented plot, emotions that are too strong, unstated causes |
-
-*Next: Trap Answers and Elimination →*`,
+| Literary verbs | portray, convey, reveal, establish |
+| Details → meaning | Ask what the actions add up to, then match the choice |
+| Shifts and mixed feelings | The right answer keeps both sides |
+| Over-reading trap | Invented plot, emotions that are too strong, unstated causes |`,
     },
   ],
 }

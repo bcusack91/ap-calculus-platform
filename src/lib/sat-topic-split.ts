@@ -1,20 +1,30 @@
 /**
- * SAT math, cut into one topic per one-hour lesson (owner, 2026-12-07: decks
- * of about 40 slides, no topic repeating another).
+ * The SAT course, cut into one topic per one-hour lesson (owner, 2026-12-07:
+ * decks of about 40 slides, no topic repeating another).
  *
- * Advanced Math went first (six topics became thirteen), then Algebra,
- * Problem-Solving and Data Analysis, and Geometry. The old base slugs are RETIRED as topic pages
- * (they 308 to their first successor, src/lib/legacy-topic-redirects.ts) but
- * stay everything else they were: the question-bank and diagnostic taxonomy,
- * the exit-quiz pools the practice tests draw from, and the base of the
- * `-core-skills` and `-advanced` (700-800) track lessons, which are unchanged.
+ * Math: Advanced Math went first (six topics became thirteen), then Algebra,
+ * Problem-Solving and Data Analysis, and Geometry (28 topics). Reading and
+ * Writing followed the same day: 16 topics in the four official domains
+ * (Information and Ideas, Craft and Structure, Expression of Ideas, Standard
+ * English Conventions).
+ *
+ * The old base slugs are RETIRED as topic pages (they 308 to their first
+ * successor, src/lib/legacy-topic-redirects.ts) but stay everything else they
+ * were: the question-bank and diagnostic taxonomy, the exit-quiz pools the
+ * practice tests draw from, and the base of the `-core-skills` and `-advanced`
+ * (700-800) track lessons, which are unchanged.
  * `sat-polynomial-rational-expressions` keeps its slug and its own pool; only
  * its lesson changed (it used to borrow the whole polynomials lesson).
  *
- * A successor's lesson is a pick of the old lesson's parts
+ * A math successor's lesson is a pick of the old lesson's parts
  * (src/data/interactive-lessons/registry-sat-split.ts), its exit quiz a pick
  * of the old pools' items (src/data/exit-quizzes/sat-split.ts), and its cards
- * are the old topics' cards, moved (prisma/split-sat-math.ts).
+ * are the old topics' cards, moved (prisma/split-sat-math.ts). A Reading and
+ * Writing successor is either the same kind of pick or a lesson written for
+ * it (the `sat-rw-*` part files); its exit quiz is the official-format items
+ * of the old pools plus items written for it
+ * (src/data/exit-quizzes/sat-split-rw.ts), and its rows and cards are handled
+ * by prisma/split-sat-rw.ts.
  *
  * Pure data and helpers: imported by client components.
  */
@@ -67,22 +77,69 @@ export const SAT_GEOMETRY_TOPICS: readonly SatSplitTopic[] = [
   { slug: 'sat-trigonometry', title: 'Right-Triangle Trigonometry & Radians', description: 'Sine, cosine and tangent in right triangles, radians, the unit circle, and the identities the test uses.' },
 ]
 
-/** Every section cut into one-hour topics: the category each list belongs to, in course order. */
-export const SAT_SPLIT_SECTIONS: readonly { category: string; topics: readonly SatSplitTopic[] }[] = [
+/** Reading and Writing, cut the same way (owner, 2026-12-07): the four official domains, in course order. */
+export const SAT_INFORMATION_IDEAS_TOPICS: readonly SatSplitTopic[] = [
+  { slug: 'sat-central-ideas', title: 'Central Ideas & Details', description: 'Find the main idea of an informational text, answer detail questions from what the text states, and read stories and poems for what they say about a character or a speaker.' },
+  { slug: 'sat-inferences', title: 'Inferences', description: 'Complete a text with the smallest step it forces, judge what a result shows and what it does not, and recognize the wrong-answer families.' },
+  { slug: 'sat-evidence-textual', title: 'Command of Evidence: Textual', description: 'Pin down a claim and pick the finding that supports or weakens it, rule out rival explanations, and choose the quotation that illustrates a claim about a literary text.' },
+  { slug: 'sat-evidence-quantitative', title: 'Command of Evidence: Tables & Graphs', description: 'Read a table or graph before the options, complete a statement with the right row and the right comparison, and support or weaken a claim with two pieces of data.' },
+]
+
+export const SAT_CRAFT_STRUCTURE_TOPICS: readonly SatSplitTopic[] = [
+  { slug: 'sat-words-in-context-blanks', title: 'Words in Context: Completing the Text', description: 'Fill a blank with the most logical and precise word: find the definition, contrast, cause or negation clue, predict, and choose among close options.' },
+  { slug: 'sat-words-in-context-meaning', title: 'Words in Context: Meaning, Tone & Secondary Senses', description: 'Answer "most nearly means" questions by substituting and testing, read common words in a secondary or older sense, and judge tone, connotation and register.' },
+  { slug: 'sat-text-purpose', title: 'Text Structure & Purpose: Main Purpose', description: 'Read for what a text does, answer main purpose questions, and find the purpose of stories and poems.' },
+  { slug: 'sat-text-structure-function', title: 'Text Structure & Purpose: Structure & Sentence Function', description: 'Map the order of moves in a text, say what job a sentence does in the whole, and see why wrong choices look right.' },
+  { slug: 'sat-cross-text-positions', title: 'Cross-Text: Mapping Positions & Predicting the Response', description: 'Read paired texts, map each author\'s claim, evidence and scope, and predict how one author would respond to the other.' },
+  { slug: 'sat-cross-text-agreement', title: 'Cross-Text: Agreement, Disagreement & Traps', description: 'Find what both authors would accept, pin down exactly where they part ways, and avoid the cross-text traps.' },
+]
+
+export const SAT_EXPRESSION_IDEAS_TOPICS: readonly SatSplitTopic[] = [
+  { slug: 'sat-transitions', title: 'Transitions', description: 'Choose the most logical transition: contrast, concession and replacement; cause, addition, example, similarity and sequence; restatement, emphasis and the less common ones.' },
+  { slug: 'sat-rhetorical-synthesis', title: 'Rhetorical Synthesis', description: 'Read the goal of a notes question, choose the notes that accomplish it, and handle comparison goals.' },
+]
+
+export const SAT_CONVENTIONS_TOPICS: readonly SatSplitTopic[] = [
+  { slug: 'sat-boundaries-clauses', title: 'Boundaries: Linking Clauses', description: 'Mark the complete clauses, then link them correctly with periods, semicolons, colons, dashes, conjunctions and subordinate clauses.' },
+  { slug: 'sat-boundaries-supplements', title: 'Boundaries: Commas, Supplements & Unnecessary Punctuation', description: 'Punctuate supplements, names and titles, openers and lists, and recognize where no punctuation belongs.' },
+  { slug: 'sat-agreement', title: 'Agreement: Subjects & Verbs, Pronouns & Antecedents', description: 'Find the true subject and match its verb, handle subjects that hide their number, and match each pronoun to its noun.' },
+  { slug: 'sat-verbs-modifiers-parallelism', title: 'Verb Forms, Modifiers, Parallel Structure & Possessives', description: 'Verb tense and complete sentences, opening and later modifiers, parallel structure and pairs, comparisons, possessives and look-alike words.' },
+]
+
+/** The math sections cut into one-hour topics: the category each list belongs to, in course order. */
+export const SAT_MATH_SPLIT_SECTIONS: readonly { category: string; topics: readonly SatSplitTopic[] }[] = [
   { category: 'sat-heart-of-algebra', topics: SAT_ALGEBRA_TOPICS },
   { category: 'sat-passport-advanced-math', topics: SAT_ADVANCED_MATH_TOPICS },
   { category: 'sat-problem-solving-data', topics: SAT_DATA_TOPICS },
   { category: 'sat-additional-topics', topics: SAT_GEOMETRY_TOPICS },
 ]
 
+/** The Reading and Writing domains cut the same way (category slugs as in production). */
+export const SAT_RW_SPLIT_SECTIONS: readonly { category: string; topics: readonly SatSplitTopic[] }[] = [
+  { category: 'sat-reading-info-ideas', topics: SAT_INFORMATION_IDEAS_TOPICS },
+  { category: 'sat-craft-structure', topics: SAT_CRAFT_STRUCTURE_TOPICS },
+  { category: 'sat-expression-ideas', topics: SAT_EXPRESSION_IDEAS_TOPICS },
+  { category: 'sat-english-conventions', topics: SAT_CONVENTIONS_TOPICS },
+]
+
+/** Every section cut into one-hour topics: math, then Reading and Writing. */
+export const SAT_SPLIT_SECTIONS: readonly { category: string; topics: readonly SatSplitTopic[] }[] = [
+  ...SAT_MATH_SPLIT_SECTIONS,
+  ...SAT_RW_SPLIT_SECTIONS,
+]
+
 /** Every one-hour topic, all sections. */
 export const SAT_SPLIT_TOPIC_LIST: readonly SatSplitTopic[] = SAT_SPLIT_SECTIONS.flatMap((s) => s.topics)
+/** The one-hour math topics only. */
+export const SAT_MATH_SPLIT_TOPIC_LIST: readonly SatSplitTopic[] = SAT_MATH_SPLIT_SECTIONS.flatMap((s) => s.topics)
+/** The one-hour Reading and Writing topics only. */
+export const SAT_RW_SPLIT_TOPIC_LIST: readonly SatSplitTopic[] = SAT_RW_SPLIT_SECTIONS.flatMap((s) => s.topics)
 
 /**
- * Retired base slug → the topics that replace it, in course order. A topic
+ * Retired math base slug → the topics that replace it, in course order. A topic
  * can replace more than one base (two old topics taught the same thing).
  */
-export const SAT_SPLIT_TOPICS: Record<string, readonly string[]> = {
+export const SAT_MATH_SPLIT_TOPICS: Record<string, readonly string[]> = {
   'sat-polynomials-factoring': ['sat-polynomial-operations-factoring', 'sat-polynomial-division-zeros-graphs'],
   'sat-quadratic-equations': ['sat-quadratics-solving', 'sat-quadratics-graphs', 'sat-quadratics-word-problems'],
   'sat-exponents-radicals': ['sat-exponent-rules-scientific-notation', 'sat-radicals-rational-exponents', 'sat-exponential-radical-equations'],
@@ -105,6 +162,39 @@ export const SAT_SPLIT_TOPICS: Record<string, readonly string[]> = {
   'sat-geometry-trigonometry': ['sat-circles-coordinate-geometry', 'sat-trigonometry'],
   'sat-circles': ['sat-circles-coordinate-geometry', 'sat-trigonometry'],
 }
+
+/**
+ * Retired Reading and Writing base slug → the topics that replace it. The
+ * order of the keys matters: a topic's FIRST base (satSplitBase) is the one
+ * listed first here, so each topic's own skill comes before the broad slugs
+ * (`sat-reading-comprehension`, `sat-grammar-conventions`) that several share.
+ */
+export const SAT_RW_SPLIT_TOPICS: Record<string, readonly string[]> = {
+  // Information and Ideas
+  'sat-central-ideas-details': ['sat-central-ideas', 'sat-inferences'],
+  'sat-finding-textual-evidence': ['sat-evidence-textual'],
+  'sat-command-evidence': ['sat-evidence-textual', 'sat-evidence-quantitative'],
+  // Craft and Structure
+  'sat-vocabulary-context': ['sat-words-in-context-blanks', 'sat-words-in-context-meaning'],
+  'sat-text-structure-purpose': ['sat-text-purpose', 'sat-text-structure-function'],
+  'sat-cross-text-connections': ['sat-cross-text-positions', 'sat-cross-text-agreement'],
+  // The general reading topic taught (and its 700-800 tier tests) structure, function and paired texts.
+  'sat-reading-comprehension': ['sat-text-purpose', 'sat-text-structure-function', 'sat-cross-text-positions', 'sat-cross-text-agreement'],
+  // Expression of Ideas
+  'sat-transitions-organization': ['sat-transitions'],
+  'sat-effective-language-use': ['sat-rhetorical-synthesis'],
+  // Standard English Conventions
+  'sat-punctuation': ['sat-boundaries-clauses', 'sat-boundaries-supplements'],
+  'sat-punctuation-commas-semicolons': ['sat-boundaries-clauses', 'sat-boundaries-supplements'],
+  'sat-subject-verb-agreement': ['sat-agreement'],
+  'sat-pronoun-agreement': ['sat-agreement'],
+  'sat-grammar-usage': ['sat-agreement', 'sat-verbs-modifiers-parallelism'],
+  'sat-sentence-structure': ['sat-boundaries-clauses', 'sat-verbs-modifiers-parallelism'],
+  'sat-grammar-conventions': ['sat-boundaries-clauses', 'sat-boundaries-supplements', 'sat-agreement', 'sat-verbs-modifiers-parallelism'],
+}
+
+/** Retired base slug → the topics that replace it, every section. */
+export const SAT_SPLIT_TOPICS: Record<string, readonly string[]> = { ...SAT_MATH_SPLIT_TOPICS, ...SAT_RW_SPLIT_TOPICS }
 
 const TITLES = new Map(SAT_SPLIT_TOPIC_LIST.map((t) => [t.slug, t.title]))
 const BASES_OF = new Map<string, string[]>()
@@ -135,7 +225,14 @@ export function satSplitTitle(slug: string): string | null {
   return TITLES.get(slug) ?? null
 }
 
-/** True for one of the one-hour math topics. */
+/** True for one of the one-hour topics, math or Reading and Writing. */
 export function isSatSplitTopic(slug: string): boolean {
   return TITLES.has(slug)
+}
+
+const MATH_SLUGS = new Set(SAT_MATH_SPLIT_TOPIC_LIST.map((t) => t.slug))
+
+/** True for one of the one-hour MATH topics (the ones that get the calculator). */
+export function isSatMathSplitTopic(slug: string): boolean {
+  return MATH_SLUGS.has(slug)
 }

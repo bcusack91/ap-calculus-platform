@@ -1,0 +1,106 @@
+[
+  {
+    "id": "sat-evidence-textual-new-1",
+    "question": "A desert lizard is darker in color in the early morning than it is at midday. Researchers hypothesize that the dark morning color helps the lizard warm up faster after a cold night.\n\nWhich finding, if true, would most directly support the researchers' hypothesis?",
+    "options": [
+      "Lizards of the species are more often seen on rocks than on sand in the early morning.",
+      "Lizards in their dark phase warmed up under a lamp at the same rate as lizards in their pale phase.",
+      "Lizards in their dark phase warmed up under a lamp faster than lizards in their pale phase.",
+      "Lizards of the species eat more insects in the summer months than in the winter months."
+    ],
+    "correctIndex": 2,
+    "explanation": "The hypothesis says dark color means faster warming, so dark-phase lizards warming faster than pale-phase lizards supports it directly. Warming at the same rate would weaken the hypothesis. Where the lizards sit and what they eat are different variables that say nothing about color and warming.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-evidence-textual-new-2",
+    "question": "A species of fruit bat feeds at night on ripe figs. Researchers hypothesize that the bats locate ripe figs by smell and not by sight.\n\nWhich finding, if true, would most directly weaken the researchers' hypothesis?",
+    "options": [
+      "Bats whose sense of smell was temporarily blocked found ripe figs as quickly as other bats did.",
+      "Bats found ripe figs hidden inside cloth bags as quickly as they found ripe figs in plain view.",
+      "Ripe figs give off a much stronger odor than unripe figs of the same species do.",
+      "The bats leave their roosts later on nights with a full moon than on dark nights."
+    ],
+    "correctIndex": 0,
+    "explanation": "If bats that cannot smell find figs just as quickly, smell is not what guides them, so this finding weakens the hypothesis. Finding figs hidden in bags, where sight cannot help, supports the hypothesis, and so does a strong odor from ripe figs. When the bats leave their roosts is not about how they find figs.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-evidence-textual-new-3",
+    "question": "In the 1909 novel Wintergreen by Thomas Ardley, the narrator recalls childhood visits to his grandmother. A student claims that the narrator found his grandmother's kitchen a place of comfort.\n\nWhich quotation from Wintergreen most effectively illustrates the claim?",
+    "options": [
+      "'Her kitchen was at the back of the house, with one window toward the barn and another toward the road.'",
+      "'I was sent to my grandmother each August, when my parents went north to see about the mill.'",
+      "'In her kitchen I sat stiff on the tall stool and watched the clock, wishing the afternoon would end.'",
+      "'Whatever had gone wrong that day grew small in her kitchen, where the stove ticked and the kettle sang.'"
+    ],
+    "correctIndex": 3,
+    "explanation": "The claim is about comfort, and the quotation in which troubles \"grew small\" in the kitchen shows the narrator being comforted there. Sitting stiff and wishing the afternoon would end shows the opposite feeling. The other two quotations give the kitchen's location and the reason for the visits without showing how the narrator felt.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-evidence-textual-new-4",
+    "question": "When a large store opens on a shopping street, owners of small shops nearby often fear losing customers. Economist Dara Whitfield claims that the small shops usually benefit instead, because the large store draws new shoppers to the street who then visit the small shops as well.\n\nWhich finding, if true, would most directly support Whitfield's claim?",
+    "options": [
+      "The large store on one street sold many of its goods at lower prices than the small shops near it charged for them.",
+      "Small shops gained customers after a large store opened, and most new customers said they had come for the large store.",
+      "After a large store opened, the rents rose for all of the small shops that were located on the same street.",
+      "After a large store opened on a street in another town, several of the small shops near it closed within a year."
+    ],
+    "correctIndex": 1,
+    "explanation": "Whitfield's claim has a result (small shops benefit) and a reason (the large store brings shoppers who also visit them). The finding that small shops gained customers who had come for the large store shows both. Lower prices at the large store and higher rents are different variables that suggest harm, and small shops closing is the opposite of the result Whitfield predicts.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-evidence-textual-new-5",
+    "question": "Archaeologists found dozens of large stone basins at an ancient hilltop settlement. Archaeologist Nasrin Daneshvar hypothesizes that the residents used the basins to store grain from the fields below the hill.\n\nWhich finding, if true, would most directly weaken Daneshvar's hypothesis?",
+    "options": [
+      "Together the basins are large enough to have held a full year's harvest from the fields below the hill.",
+      "Stone basins at a settlement in a different region are known to have been used for storing grain.",
+      "Charred grains of wheat and barley were recovered from the soil around several of the basins.",
+      "Tests of the basins' inner surfaces found heavy traces of plant dyes and no trace of any grain."
+    ],
+    "correctIndex": 3,
+    "explanation": "Basins that held grain should carry some trace of it, so finding dye residue and no grain points to a different use and weakens the hypothesis. The basins' capacity and the charred grains nearby both fit grain storage, so they support it. Basins in a different region are about a different site, and if anything they also favor the hypothesis.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-evidence-textual-new-6",
+    "question": "In the 1913 novel The Surveyor's Wife by Cora Whitcombe, Lydia remains in her village while her sister travels abroad. A student claims that Lydia envies her sister's travels while insisting to the people around her that she is content at home.\n\nWhich quotation from The Surveyor's Wife most effectively illustrates the claim?",
+    "options": [
+      "'\"I want nothing beyond this garden,\" Lydia told the minister, though she would have traded it all for one day in Cairo.'",
+      "'Lydia told every caller that she had never wished to see more of the world than the view from her own front gate.'",
+      "'Lydia said openly at the minister's table that she would give anything to stand, just once, where her sister stood.'",
+      "'Her sister wrote from Cairo, from Athens, and from a town whose name Lydia could not find on any map in the house.'"
+    ],
+    "correctIndex": 0,
+    "explanation": "The claim has two parts: Lydia tells others she is content, and she privately envies her sister. Only the quotation in which she tells the minister she wants nothing, yet would trade it all for a day in Cairo, shows both. The quotation about every caller shows only the insistence, and the one at the minister's table shows envy stated openly, which contradicts the insistence on being content.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-evidence-textual-new-7",
+    "question": "The songs of humpback whales in a population change from one season to the next. Marine biologist Tane Rangi hypothesizes that the songs change because whales copy new phrases from one another, and not because each whale alters its own song independently as it ages.\n\nWhich finding, if true, would most directly support Rangi's hypothesis?",
+    "options": [
+      "Older whales in the population sang longer songs, on average, than younger whales in the population did.",
+      "A phrase first recorded in one group was sung a season later by whales of all ages in a group that had fed beside it.",
+      "A whale that spent a season far from all others changed its song in the same ways as the rest of its population.",
+      "The songs of the population changed more between some pairs of seasons than between other pairs of seasons."
+    ],
+    "correctIndex": 1,
+    "explanation": "Copying predicts that a new phrase spreads between whales that have been in contact, whatever their ages, and that is what the finding about neighboring groups shows. A whale that changes its song the same way while far from all others could not have been copying, so that finding favors the explanation Rangi rejects, as does a difference between older and younger whales. Uneven change from season to season fits either explanation.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "sat-evidence-textual-new-8",
+    "question": "In Christina Rossetti's 1862 sonnet \"Remember,\" the speaker addresses a loved one about the time after the speaker's death. A student claims that, in the end, the speaker values the loved one's happiness above being remembered.\n\nWhich quotation from \"Remember\" most effectively illustrates the claim?",
+    "options": [
+      "'Remember me when I am gone away, / Gone far away into the silent land;'",
+      "'Only remember me; you understand / It will be late to counsel then or pray.'",
+      "'Better by far you should forget and smile / Than that you should remember and be sad.'",
+      "'When you can no more hold me by the hand, / Nor I half turn to go yet turning stay.'"
+    ],
+    "correctIndex": 2,
+    "explanation": "The claim ranks two things: the loved one's happiness comes above being remembered. Only the lines beginning \"Better by far\" make that comparison, preferring that the loved one forget and smile over remembering and being sad. The lines beginning \"Remember me\" and \"Only remember me\" ask to be remembered, which is the wish the claim says the speaker finally sets aside, and the lines about holding hands describe the parting itself.",
+    "difficulty": "hard"
+  }
+]

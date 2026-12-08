@@ -44,7 +44,7 @@ export async function POST(req: NextRequest) {
     const { flashcardId, rating, tzOffset, durationMs } = parsed.data
 
     // Reviews accrue to the user's ACTIVE study mode (personal / class /
-    // course) — resolved server-side so each mode is an independent deck.
+    // course) — resolved server-side so the review is logged against the deck it was made in.
     const context = await getActiveStudyContext(session.user.id)
 
     const outcome = await applyFlashcardRating({

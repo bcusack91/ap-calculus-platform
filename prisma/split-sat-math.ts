@@ -21,7 +21,8 @@ import { config } from 'dotenv'
 config({ path: process.env.PROD ? '.env' : '.env.local', override: true })
 import fs from 'fs'
 import { PrismaClient } from '@prisma/client'
-import { SAT_SPLIT_SECTIONS, SAT_SPLIT_TOPICS, SAT_SPLIT_TOPIC_LIST } from '../src/lib/sat-topic-split'
+// Math only: the Reading and Writing topics have their own script (prisma/split-sat-rw.ts).
+import { SAT_MATH_SPLIT_SECTIONS as SAT_SPLIT_SECTIONS, SAT_MATH_SPLIT_TOPICS as SAT_SPLIT_TOPICS, SAT_MATH_SPLIT_TOPIC_LIST as SAT_SPLIT_TOPIC_LIST } from '../src/lib/sat-topic-split'
 
 const APPLY = process.env.APPLY === '1'
 const CREATE_ONLY = process.env.CREATE_ONLY === '1'

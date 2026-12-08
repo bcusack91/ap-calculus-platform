@@ -1,0 +1,67 @@
+[
+ {
+  "topicSlug": "sat-boundaries-clauses",
+  "front": "Two complete clauses meet at the blank. Which joins are legal, and which two are always wrong?",
+  "back": "Legal: a period, a semicolon, or a comma plus for, and, nor, but, or, yet, so. Always wrong: a comma alone (a comma splice) and no mark at all (a run-on)."
+ },
+ {
+  "topicSlug": "sat-boundaries-clauses",
+  "front": "How do you test whether the words on one side of the blank are a complete clause?",
+  "back": "Cover the blank and ask whether that side could stand alone as a sentence. It needs a subject and a verb, and it must not open with a word such as because, although or which."
+ },
+ {
+  "topicSlug": "sat-boundaries-clauses",
+  "front": "Comma before \"and\" or not? \"The council met on Monday__ and approved the budget.\"",
+  "back": "No comma. After \"and\" comes a verb with no subject of its own, so one subject does two things and it is one clause. A comma goes before the conjunction only when a second subject and verb follow it."
+ },
+ {
+  "topicSlug": "sat-boundaries-clauses",
+  "front": "Which three marks never go with a joining word such as \"but\" or \"so\" between two complete clauses?",
+  "back": "A semicolon or colon in front of it (\"; but\", \": so\"), a comma after it (\"but, the\"), and no mark at all. The legal join is a comma before the conjunction."
+ },
+ {
+  "topicSlug": "sat-boundaries-clauses",
+  "front": "What must stand on the left of a colon, and what may follow it on the right?",
+  "back": "Left: a complete clause. Right: whatever spells out or explains the left side, whether a list, a single phrase or a whole clause. So when the right side is a list or phrase, the period and semicolon are out."
+ },
+ {
+  "topicSlug": "sat-boundaries-clauses",
+  "front": "Colon or nothing? \"The three finalists were__ Ortiz, Bell and Nakamura.\"",
+  "back": "Nothing. \"The three finalists were\" stops in the middle of its thought, so it is not a complete clause, and a colon or single dash needs a complete clause on its left even when a list follows."
+ },
+ {
+  "topicSlug": "sat-boundaries-clauses",
+  "front": "A single dash appears among the options at a clause boundary. Which rules does it follow?",
+  "back": "The colon's rules. It needs a complete clause on its left, and what follows must spell out or explain the left side. Treat a single dash as a colon."
+ },
+ {
+  "topicSlug": "sat-boundaries-clauses",
+  "front": "\"The first trial failed, however, the second succeeded.\" What is wrong, and how is it fixed?",
+  "back": "It is a comma splice. Linking words such as however, therefore and for example cannot join two clauses. Put a semicolon or a period before the linking word and a comma after it."
+ },
+ {
+  "topicSlug": "sat-boundaries-clauses",
+  "front": "A linking word such as \"however\" sits at the blank. Taking it out leaves just one clause. How is it punctuated?",
+  "back": "A comma before it and a comma after it: \"The second trial, however, succeeded.\" A semicolon or period is wrong because the words on each side are not complete clauses."
+ },
+ {
+  "topicSlug": "sat-boundaries-clauses",
+  "front": "The linking word comes late, between commas: \"The oldest bell is cracked__ the newer bells, however, still ring.\" What goes at the blank?",
+  "back": "A semicolon (or a period). \"However\" sits inside the second clause and joins nothing. Cross it out and two complete clauses remain, so a comma alone is still a comma splice."
+ },
+ {
+  "topicSlug": "sat-boundaries-clauses",
+  "front": "A clause opens with because, although, when or if. How is it punctuated when it comes first, and when it comes last?",
+  "back": "First: a comma after it (\"Because the rains came late, the crops failed\"). Last: usually no mark (\"The crops failed because the rains came late\"). Never a period, semicolon or colon between it and its main clause."
+ },
+ {
+  "topicSlug": "sat-boundaries-clauses",
+  "front": "A subordinate clause runs thirty words and holds commas of its own. Where does its comma go, and can a semicolon replace it?",
+  "back": "Find the word that opens it, then the subject of the main clause; the comma goes just before that subject. Length never makes the clause complete, so a period or semicolon is still wrong."
+ },
+ {
+  "topicSlug": "sat-boundaries-clauses",
+  "front": "Two complete clauses, and both a semicolon and a colon are offered. How do you choose?",
+  "back": "Ask what the second clause does. If it explains, answers or spells out the first, use the colon (or dash). If it adds, contrasts or moves on, use the semicolon."
+ }
+]

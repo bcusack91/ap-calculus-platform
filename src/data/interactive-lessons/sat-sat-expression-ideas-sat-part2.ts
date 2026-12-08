@@ -4,152 +4,132 @@ export const satExpressionPart2Data = {
     {
       id: 'ei2-intro',
       type: 'text' as const,
-      content: `# Transitions I: Contrast and Concession
+      content: `# Transitions
 
-**Part 2 of 7 — Transitions: Contrast and Concession**
+**Part 1 of 3 — Contrast, Concession, and Replacement**
 
-"However" is the transition students pick most often, right or wrong. The SAT exploits that by offering several words that all *feel* like "but." To choose among them, you need to know which kind of "but" the text needs.
+A transition question gives a short text with a blank and asks, "Which choice completes the text with the most logical transition?" The method never changes: read the sentences on both sides of the blank, say in your own words how the second relates to the first, and only then look at the choices.
 
 ### Three Kinds of "But"
 
 | Relationship | What the second sentence does | Transitions |
 |---|---|---|
-| **Contrast** | Puts a *second thing* beside the first and shows how it differs | by contrast, in contrast, on the other hand, conversely, however |
-| **Concession** | Says something is true *despite* the first sentence | nevertheless, nonetheless, even so, still, however |
-| **Replacement** | Says what happened *instead of* something the first sentence expected or denied | instead, rather |
+| **Contrast** | Puts a *second thing* beside the first and shows how it differs | by contrast, in contrast, on the other hand, however |
+| **Concession** | Reports something that is true *despite* the first sentence | nevertheless, nonetheless, even so, still, however |
+| **Replacement** | Says what is true *in place of* something just denied | instead, rather |
 
-### How to Tell Them Apart
+### Worked Example: Contrast
 
-- **Contrast:** two subjects, one feature. "Emperor penguins breed in winter. Adélie penguins, *by contrast*, breed in summer."
-- **Concession:** one situation, an obstacle, and a result that holds anyway. "The sample was small. *Nevertheless*, the findings have been confirmed three times."
-- **Replacement:** a prediction or a rejected option, then what actually happened. "The committee did not reject the plan. *Instead*, it asked for a cost estimate."
+> A violin's strings are set vibrating by a bow drawn across them, so a note can be held for as long as the bow keeps moving. A piano's strings, ______ are struck once by a felt hammer, and each note begins to fade the moment it sounds.
+>
+> Which choice completes the text with the most logical transition?
+>
+> by contrast, · nevertheless, · instead, · therefore,
 
-### Why "However" Is Rarely the Deciding Choice
+**In your own words:** two instruments, one feature (how the strings are sounded), and they differ. That is a contrast.
 
-"However" can express contrast or concession, so when it appears among the choices, the other options usually belong to entirely different families. When two "but" words appear together, ask which specific kind of "but" the text needs.`
+- **by contrast,** is correct: it sets the piano beside the violin.
+- **nevertheless,** (concession) needs an obstacle, and nothing about a violin makes a piano's hammers surprising.
+- **instead,** (replacement) needs something denied first, and the text never says the piano is not bowed.
+- **therefore,** (cause) fails: bowing a violin does not cause a piano's strings to be struck.
+
+"However" fits both contrast and concession. When two "but" words appear among the choices, name the exact kind of "but."
+
+### Worked Example: Which "But"?
+
+> Critics dismissed the film when it was released in 1968. ______ it has since become one of the most closely studied works of its decade.
+>
+> Nevertheless, · By contrast, · Instead, · Therefore,
+
+One film, and its later standing is true *despite* its poor reception: a concession, so **Nevertheless,** is correct. **By contrast,** needs a second subject set beside the first, and both sentences are about the same film. **Instead,** needs something denied first.`
     },
     {
       id: 'ei2-quiz',
       type: 'multiple-choice' as const,
-      content: '**Contrast and Concession Practice** 🎯',
+      content: '**Contrast and Concession Practice**',
       exercise: {
         questions: [
           {
-            question: `Engineers expected the lighter bridge design to sway more in strong winds than the heavier original. ______ in wind-tunnel tests, the lighter design proved the steadier of the two. Which choice completes the text with the most logical transition?`,
-            options: ['However,', 'For instance,', 'Thus,', 'Likewise,'],
-            correctAnswer: 0,
-            explanation: `The engineers predicted more sway, and the tests showed the opposite, so the second sentence contradicts the first: "However" fits. The test result is not an example of the prediction, it is not caused by the prediction, and it is not a parallel case.`
+            question: `Engineers expected the lighter bridge design to sway more in strong winds than the heavier original. ______ in wind-tunnel tests, the lighter design proved the steadier of the two.
+
+Which choice completes the text with the most logical transition?`,
+            options: ['For instance,', 'Thus,', 'However,', 'Likewise,'],
+            correctAnswer: 2,
+            explanation: `The engineers predicted more sway, and the tests showed the opposite, so the second sentence pushes against the first: "However" fits. The test result is not an example of the prediction ("For instance"), it is not caused by the prediction ("Thus"), and it is not a parallel case ("Likewise").`
           },
           {
-            question: `The first trial of the new malaria vaccine enrolled only 200 volunteers, a small number for a medical study. ______ the results were strong enough that regulators approved a much larger trial within months. Which choice completes the text with the most logical transition?`,
-            options: ['Nonetheless,', 'Conversely,', 'Therefore,', 'In fact,'],
-            correctAnswer: 0,
-            explanation: `A small trial is a reason to doubt the results, yet regulators approved a larger trial anyway: a concession, so "Nonetheless" fits. "Conversely" needs a second thing to set against the first, and there is only one trial. A small sample does not cause approval ("Therefore"), and the approval does not intensify the point about the small sample ("In fact").`
+            question: `The first trial of the new malaria vaccine enrolled only 200 volunteers, a small number for a medical study. ______ the results were strong enough that regulators approved a much larger trial within months.
+
+Which choice completes the text with the most logical transition?`,
+            options: ['Conversely,', 'Nonetheless,', 'Therefore,', 'For example,'],
+            correctAnswer: 1,
+            explanation: `A small trial is a reason to doubt the results, yet regulators approved a larger trial anyway: a concession, so "Nonetheless" fits. "Conversely" needs a second thing set against the first, and there is only one trial. A small sample does not cause approval ("Therefore"), and the approval is not an example of a small sample ("For example").`
           }
         ]
-      }    },
+      }
+    },
     {
       id: 'ei2-text2',
       type: 'text' as const,
-      content: `## Deep Dive: Choosing the Right Kind of "But"
+      content: `## Choosing the Right Kind of "But"
 
-### Worked Example 1: Contrast
+### Worked Example: Concession
 
-"Most spiders live and hunt alone. *Anelosimus eximius*, a spider of South American rainforests, ______ lives in colonies that can hold thousands of spiders."
+> The earliest known recording of a human voice, made in 1860, lasts only ten seconds and is so faint that no one could play it back for almost 150 years. ______ historians of sound treat it as a landmark, since it shows that voices were being captured years before the phonograph was invented.
+>
+> Which choice completes the text with the most logical transition?
+>
+> By contrast, · Nevertheless, · Instead, · Consequently,
 
-| Test | Answer |
+**In your own words:** one recording; first its weaknesses, then a judgment that holds anyway.
+
+- **Nevertheless,** is correct: the recording matters *despite* its weaknesses.
+- **By contrast,** needs a second subject, and there is only one recording.
+- **Instead,** needs something denied and then replaced. Nothing is denied.
+- **Consequently,** would make the faintness the *reason* it is a landmark.
+
+### Worked Example: Replacement
+
+> The museum did not put the fragile map on display. ______ it hung a full-size photograph in the gallery and kept the original in a dark, climate-controlled drawer.
+>
+> Which choice completes the text with the most logical transition?
+>
+> Similarly, · As a result, · Nevertheless, · Instead,
+
+The first sentence says what did **not** happen; the second says what happened in its place. That is replacement, so **Instead,** is correct ("Rather," works the same way). "Nevertheless," fails: hanging a photograph is no surprise after a decision not to show the map. "As a result," fails: sentence two is the other half of one decision, not its effect. "Similarly," needs a parallel case.
+
+### Three Quick Tests
+
+| Ask | If yes |
 |---|---|
-| Two subjects? | Yes: most spiders and *A. eximius* |
-| Same feature? | Yes: living alone or in groups |
-| Obstacle overcome? | No: nothing about other spiders makes colony life harder for this one |
-| **Choice** | "by contrast," ✅ — "nevertheless," ❌ (no obstacle), "for example," ❌ (this spider breaks the pattern) |
-
-### Worked Example 2: Concession
-
-"Early reviewers called the novel too long to hold readers' attention. ______ it has stayed in print for more than a century."
-
-| Test | Answer |
-|---|---|
-| Two subjects? | No: one novel |
-| Obstacle overcome? | Yes: bad reviews, yet it lasted |
-| **Choice** | "Nevertheless," ✅ — "In contrast," ❌ (no second subject), "Therefore," ❌ (bad reviews did not cause its success) |
-
-### Worked Example 3: Replacement
-
-"The city council did not vote the proposal down. ______ it sent the plan back to its authors with a request for a cost estimate."
-
-| Test | Answer |
-|---|---|
-| Is something denied or predicted? | Yes: the council did not vote it down |
-| Does sentence 2 say what happened in its place? | Yes: it sent the plan back |
-| **Choice** | "Instead," ✅ — "Similarly," ❌, "As a result," ❌ |
-
-### Quick Reference
-
-| If the text… | Choose… |
-|---|---|
-| Sets two things side by side on one feature | by contrast / in contrast / on the other hand |
-| Reports an outcome that holds despite an obstacle | nevertheless / even so / still |
-| Reports what happened in place of what was expected or denied | instead / rather |`
+| Two subjects compared on one feature? | by contrast / on the other hand |
+| An obstacle, and a result that holds anyway? | nevertheless / even so / still |
+| A "not," then what is true in its place? | instead / rather |`
     },
     {
       id: 'ei2-quiz2',
       type: 'multiple-choice' as const,
-      content: '**Contrast and Concession Challenge** 🎯',
+      content: '**Contrast, Concession, and Replacement Challenge**',
       exercise: {
         questions: [
           {
-            question: `Most frogs lay their eggs in water, and their young hatch as swimming tadpoles. The coquí frog of Puerto Rico, ______ lays its eggs on land, and its young hatch as tiny frogs. Which choice completes the text with the most logical transition?`,
-            options: ['by contrast,', 'nevertheless,', 'as a result,', 'for example,'],
-            correctAnswer: 0,
-            explanation: `The text sets two subjects side by side, most frogs and the coquí, on the same feature: where eggs are laid and how the young hatch. That is a contrast. "Nevertheless" would need an obstacle the coquí overcomes, "as a result" would make the coquí's habits a consequence of other frogs' habits, and the coquí is an exception, not an example.`
+            question: `Most frogs lay their eggs in water, and their young hatch as swimming tadpoles. The coquí frog of Puerto Rico, ______ lays its eggs on land, and its young hatch as tiny frogs.
+
+Which choice completes the text with the most logical transition?`,
+            options: ['nevertheless,', 'as a result,', 'for example,', 'by contrast,'],
+            correctAnswer: 3,
+            explanation: `The text sets two subjects side by side, most frogs and the coquí, on the same feature: where eggs are laid and how the young hatch. That is a contrast. "Nevertheless" would need an obstacle the coquí overcomes, "as a result" would make the coquí's habits a consequence of other frogs' habits, and the coquí is an exception to the first sentence, not an example of it.`
           },
           {
-            question: `Critics predicted that the novel, at more than 900 pages, would find few readers. ______ it sold more than a million copies in its first year. Which choice completes the text with the most logical transition?`,
-            options: ['Instead,', 'Likewise,', 'For instance,', 'Thus,'],
+            question: `Visitors to the chapel long assumed that the dull browns of its ceiling paintings were the work of time, the pigments having faded over four centuries. The pigments had not faded. ______ they lay under a film of candle soot, and when restorers cleaned it away, the colors proved nearly as bright as on the day they were applied.
+
+Which choice completes the text with the most logical transition?`,
+            options: ['Rather,', 'Even so,', 'For example,', 'As a result,'],
             correctAnswer: 0,
-            explanation: `The first sentence makes a prediction, and the second reports what happened in its place, so "Instead" fits. The sales figure is not a parallel case, not an instance of the prediction, and not a result of it.`
-          },
-          {
-            question: `The city's new protected bike lanes carry fewer than 300 riders a day. ______ planners argue that the lanes are worth keeping, since ridership on similar lanes in other cities took about five years to peak. Which choice completes the text with the most logical transition?`,
-            options: ['Even so,', 'Thus,', 'Likewise,', 'In other words,'],
-            correctAnswer: 0,
-            explanation: `Low ridership is a reason to remove the lanes, yet planners want to keep them: a concession, so "Even so" fits. "Thus" would make low ridership the reason to keep them, "Likewise" signals a parallel case, and "In other words" would restate the first sentence rather than push against it.`
+            explanation: `The sentence before the blank denies something (the pigments had not faded), and the sentence after it gives the true account in its place, so "Rather" fits. "Even so" would need the soot to be surprising in light of the unfaded pigments, when it is in fact the explanation. The soot is not an example of unfaded pigment, and it was not caused by the pigments' failure to fade.`
           }
         ]
       }
-    },
-    {
-      id: 'ei2-dropdown',
-      type: 'dropdown-select' as const,
-      content: '**Contrast vs. Concession Check** — Select the correct answer.',
-      exercise: {
-        dropdowns: [
-          '"Emperor penguins breed in winter. Adélie penguins, ___, breed in summer." [by contrast|nevertheless|therefore|for instance]',
-          '"The study\'s sample was small. ___, its findings have been confirmed three times." [Even so|In contrast|Thus|Similarly]',
-          '"The panel did not reject the plan. ___, it asked for a cost estimate." [Instead|Similarly|Therefore|For example]',
-          '"In contrast" needs [two things compared on one feature|a cause followed by its result|a claim followed by an example|a list of steps in order]'
-        ],
-        correctAnswers: ['by contrast', 'Even so', 'Instead', 'two things compared on one feature'],
-        hint1: 'Two kinds of penguin, one feature (breeding season).',
-        hint2: 'A small sample is an obstacle; the findings held up anyway.',
-        hint3: 'The panel did something in place of rejecting the plan.',
-        explanation: 'Two subjects on one feature = contrast ("by contrast"). A result that holds despite an obstacle = concession ("Even so"). An action in place of a denied one = replacement ("Instead"). "In contrast" requires two things compared on the same feature.'
-      }
-    },
-    {
-      id: 'ei2-summary',
-      type: 'text' as const,
-      content: `## Part 2 Summary
-
-| Relationship | Signal in the text | Transitions |
-|---|---|---|
-| Contrast | Two subjects, one feature | by contrast, in contrast, on the other hand |
-| Concession | An obstacle, and a result that holds anyway | nevertheless, even so, still |
-| Replacement | A prediction or denial, then what happened instead | instead, rather |
-| "However" | Works for contrast or concession | Rarely the only "but" among the choices |
-| Strategy | Name the kind of "but" before reading the choices | Eliminate other families first |
-
-*Next: Transitions — Cause, Addition, Example, and Sequence →*`    }
+    }
   ]
 };

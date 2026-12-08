@@ -1,5 +1,6 @@
 import { prisma } from '@/lib/prisma'
 import { SAT_ONLY_ATTEMPTS } from '@/lib/sat-attempt-format'
+import { satSplitBase } from '@/lib/sat-topic-split'
 import { satSectionScaled, projectionRange, satPercentile, type EvidenceLevel } from '@/lib/sat-scoring'
 
 /**
@@ -124,8 +125,10 @@ export async function computeSatPrediction(userId: string) {
     'sat-geometry-basics': 'math',
   }
 
-  const rwQuizzes = satExitQuizzes.filter(a => SAT_TOPIC_SECTION[a.topicSlug] === 'reading-writing')
-  const mathQuizzes = satExitQuizzes.filter(a => SAT_TOPIC_SECTION[a.topicSlug] === 'math')
+  // A topic cut to a one-hour lesson (src/lib/sat-topic-split.ts) belongs to the section of the topic it was cut from.
+  const sectionOf = (slug: string) => SAT_TOPIC_SECTION[slug] ?? SAT_TOPIC_SECTION[satSplitBase(slug) ?? '']
+  const rwQuizzes = satExitQuizzes.filter(a => sectionOf(a.topicSlug) === 'reading-writing')
+  const mathQuizzes = satExitQuizzes.filter(a => sectionOf(a.topicSlug) === 'math')
 
   const rwAvgPct = rwQuizzes.length > 0
     ? rwQuizzes.reduce((s, a) => s + a.score / a.totalQuestions, 0) / rwQuizzes.length

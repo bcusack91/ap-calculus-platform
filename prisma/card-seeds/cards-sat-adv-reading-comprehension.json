@@ -1,0 +1,109 @@
+[
+ {
+  "topicSlug": "sat-reading-comprehension-advanced",
+  "front": "A text reports what people commonly say, then gives a very short sentence of the author's own, such as \"The legend is convenient.\" What is that sentence's function?",
+  "back": "The turn. It adds no fact; it withdraws the author's support from the reported view, and the rest of the text is the case against that view. Look for an option like \"marks a shift from reporting a view to disputing its basis.\"",
+  "renameFrom": "A function question singles out a three-to-six-word sentence: \"The ridicule is easy.\" \"The counting is preliminary.\""
+ },
+ {
+  "topicSlug": "sat-reading-comprehension-advanced",
+  "front": "A text says biographers have long mocked a painter's first critics, then adds \"The mockery is unearned.\" An option reads \"It criticizes the first critics for misjudging the painter.\" What is wrong with it?",
+  "back": "Wrong target. The option joins a criticism to a group the text does mention, but the sentence is aimed at the biographers' mockery, and what follows will defend the first critics. Name the sentence's target before you read the options.",
+  "renameFrom": "The passage mocks commentators for ridiculing a 1962 forecaster, and a choice says the pivot sentence \"criticizes the forecaster's failure of vision\""
+ },
+ {
+  "topicSlug": "sat-reading-comprehension-advanced",
+  "front": "A text opens \"Every gardener knows that tomatoes ripen faster on a sunny sill,\" gives the usual reason (the light), then shows that warmth, not light, does the work. What is the first sentence's function, and which option is the trap?",
+  "back": "The setup: it presents a familiar observation whose usual explanation the text then replaces. The trap says it \"states a misconception that the text refutes.\" The observation survives; only its explanation is revised."
+ },
+ {
+  "topicSlug": "sat-reading-comprehension-advanced",
+  "front": "Mid-argument, the author grants the other side a point: \"The savings are real.\" \"The figure is not in dispute.\" What is the sentence's function, and what does the next sentence do?",
+  "back": "The concession. The author accepts one part of a view (usually the data) so that the objection lands on a narrower target, such as what the figure measures or what produced it. The next sentence says what remains wrong. Options saying the author \"endorses the conclusion\" or \"withdraws the criticism\" misread it.",
+  "renameFrom": "The singled-out sentence grants a point: \"The doubling may be real.\" \"The objection is arithmetically correct.\""
+ },
+ {
+  "topicSlug": "sat-reading-comprehension-advanced",
+  "front": "A text describes an odd choice by a designer, then says \"The omission is not carelessness\" and gives the designer's reason. No one in the text called it careless. What is the sentence's function?",
+  "back": "The objection headed off: it rules out a reading the reader may adopt in order to introduce the real purpose. The trap option says it \"concedes a flaw,\" which reverses a sentence that denies one."
+ },
+ {
+  "topicSlug": "sat-reading-comprehension-advanced",
+  "front": "Options offer three roles for one short sentence: it rejects a stated view, it grants part of a view, or it rules out a misreading. How do you tell the turn, the concession and the headed-off objection apart?",
+  "back": "Turn: rejects a view someone in the text holds; the author's case against it follows. Concession: accepts part of someone's view; an attack on the rest follows. Headed-off objection: rejects a view no one in the text has stated; the author's own reading follows. The next sentence decides."
+ },
+ {
+  "topicSlug": "sat-reading-comprehension-advanced",
+  "front": "A text reports a puzzling result (a fix was made and the numbers did not move), gives two facts, and ends with a sentence that adds no fact but joins the two into a cause. What is the last sentence's function?",
+  "back": "The explanation that resolves a puzzle: it accounts for the result. The trap says it \"restates the critics' complaint,\" because the sentence sounds negative. Critics say the effort failed; the author says why the numbers came out as they did. Explaining a failure is not siding with the critics."
+ },
+ {
+  "topicSlug": "sat-reading-comprehension-advanced",
+  "front": "A text describes a travel book famous for its maps, then says bluntly \"The maps are a pretext,\" and the next sentence names what the book is really about. What is the short sentence's function?",
+  "back": "The relabel: it signals that the feature everyone notices serves the work's actual subject. Traps read it as admitting a defect (\"concedes the maps are unreliable\") or as a complaint about the book's author. If the next sentence names the real subject, the short sentence was a signpost."
+ },
+ {
+  "topicSlug": "sat-reading-comprehension-advanced",
+  "front": "A text ends: \"The cottage may rest on a medieval foundation. Its walls are Victorian.\" What do these final sentences do, and which two kinds of option overshoot?",
+  "back": "The measured conclusion: they state what the evidence establishes while leaving a possibility open. Overstated options turn \"may\" into \"proves\" or \"never\"; policy options add advice the text never gives. When two options survive, pick the one that claims less."
+ },
+ {
+  "topicSlug": "sat-reading-comprehension-advanced",
+  "front": "A text gives the received account (\"the factory's closing in 1970 emptied the village\"), then a fact flagged by \"though\": \"The school's enrollment, though, kept rising until 1985.\" What is that sentence's function?",
+  "back": "It is the turn, delivered as a fact: it supplies the evidence that unsettles the received account. Reject options that make the fact a causal claim (\"the closing helped the village grow\") or that say it corrects a date the text never disputes.",
+  "renameFrom": "A fact arrives flagged by \"though\" or \"but\" and cuts against the received account — \"The town's population, though, peaked in 1948\""
+ },
+ {
+  "topicSlug": "sat-reading-comprehension-advanced",
+  "front": "You need to predict Text 2's response fast on a paired-passage item",
+  "back": "Read Text 2's last sentence first; it usually states the limit outright. Then say what Text 2 grants (Text 1's numbers) and what it questions (the step from the numbers to the conclusion). The usual shape: true as measured, but the measure is not the thing Text 1 claims. The right option has both halves."
+ },
+ {
+  "topicSlug": "sat-reading-comprehension-advanced",
+  "front": "A cross-text choice begins \"By denying that...\", \"By disputing the reported...\", or \"By arguing that no...\"",
+  "back": "The denial shape. At this level Text 2 almost never says Text 1's numbers are false; it accepts them and attacks the step from the numbers to the conclusion. Find the sentence where Text 2 grants the result (\"The gain is real\") and strike the denial."
+ },
+ {
+  "topicSlug": "sat-reading-comprehension-advanced",
+  "front": "Text 2 criticizes what Text 1's figure measures, and an option has Text 2 recommend ending, banning or postponing the program",
+  "back": "The policy leap. A point about measurement is not a verdict on the policy: Text 2 says the figure does not show what Text 1 claims, and it recommends nothing. An author who objects to an over-strong conclusion does not answer with a stronger one.",
+  "renameFrom": "Text 2 criticizes a measurement, and a choice has it call for repeal, a laptop ban, or a moratorium"
+ },
+ {
+  "topicSlug": "sat-reading-comprehension-advanced",
+  "front": "Text 1: a tutoring program raised scores by 6 points on average, so it helps students. Text 2: nearly all of the gain came from students who began in the lowest quarter. What is Text 2's response, and what is the trap?",
+  "back": "The average hides a split: the program has value, but not the evenly spread effect the average suggests. The trap says Text 2 thinks the program \"has no effect.\" A gain that sits in one subgroup is still a gain."
+ },
+ {
+  "topicSlug": "sat-reading-comprehension-advanced",
+  "front": "Text 1 dates a mural to 1520 because it lies under plaster applied in 1520. Text 2 points out that the plaster shows only that the mural came first. What is Text 2's response, and what is the trap?",
+  "back": "Order is not date: the evidence fixes a sequence (mural, then plaster), so it establishes less than Text 1 needs. The trap gives Text 2 a rival date (\"the mural was painted a century earlier\"). Text 2 says the date is not fixed, not that it knows a better one."
+ },
+ {
+  "topicSlug": "sat-reading-comprehension-advanced",
+  "front": "Text 2 grants that the result happened, names two other changes made in the same year, and says the record \"cannot separate\" them. An option has Text 2 argue that one of those other changes was the real cause. Why is it wrong?",
+  "back": "Several things changed at once. The option picks a winner (overcommitment), and it tempts because that change really is in Text 2. But naming a candidate is not choosing it: Text 2 says the record cannot show which change did it. The right option says the result cannot be credited to one change alone.",
+  "renameFrom": "Text 2 lists three simultaneous changes and says the record \"cannot say which mattered, or in what mixture\" — a choice has Text 2 name one as the true cause"
+ },
+ {
+  "topicSlug": "sat-reading-comprehension-advanced",
+  "front": "Text 1 reports that a reading scheme worked in a ten-week trial and says every district should adopt it. Text 2 notes that the trial's teachers volunteered and each had a full-time aide. What is Text 2's response, and which two options are traps?",
+  "back": "The design does not reach the claim: the result holds under the trial's conditions and says nothing about the wider setting. Traps: an attack on sample size (\"too few teachers\") that Text 2 never makes, and a prediction that the opposite will \"certainly\" happen elsewhere."
+ },
+ {
+  "topicSlug": "sat-reading-comprehension-advanced",
+  "front": "Text 1: a free online library has opened university lectures to everyone. Text 2: the lectures reached people who already had fast internet and free evenings. What response fits Text 2, and what are the two planted options?",
+  "back": "The party left out: Text 2 agrees that the lectures spread while adding that only people with the means to use them could benefit. Both halves are required. The planted options are \"agrees fully\" and \"nothing spread.\""
+ },
+ {
+  "topicSlug": "sat-reading-comprehension-advanced",
+  "front": "Text 2 opens by granting Text 1's data, and an option has Text 2 agree with Text 1's conclusion or recommendation \"because the results are so consistent\"",
+  "back": "It mistakes a concession about the data for agreement about the conclusion. Text 2 grants the numbers in order to question the step beyond them, which is where Text 1 outran its evidence. Also reject any option that commits Text 2 to a claim it never makes.",
+  "renameFrom": "Text 2 opened by conceding Text 1's data, and a choice has Text 2 AGREE with Text 1's recommendation \"since the replications are so consistent\""
+ },
+ {
+  "topicSlug": "sat-reading-comprehension-advanced",
+  "front": "An overall-structure question, with choices whose verbs are advocates, urges, proves, predicts",
+  "back": "Map the moves in order first, one verb and one noun each, then test each option's verbs. \"Reports\" and \"describes\" need only content; \"defends,\" \"recommends\" and \"predicts\" need the author to do that on the page. Also reject an option that promotes a trailing clause into a main move."
+ }
+]

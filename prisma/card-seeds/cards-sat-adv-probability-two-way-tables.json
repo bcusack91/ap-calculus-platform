@@ -1,0 +1,108 @@
+[
+ {
+  "topicSlug": "sat-probability-two-way-tables-advanced",
+  "front": "A cell shows $45$ red sedans. The sedan row totals $150$, the red column totals $180$, and the table totals $600$. What three probabilities does this one cell support?",
+  "back": "Selected from all $600$ cars, a red sedan: $\\frac{45}{600}$. Selected from the sedans, it is red: $\\frac{45}{150}$. Selected from the red cars, it is a sedan: $\\frac{45}{180}$. The words after \"one of the\" name the pool, and all three values are usually among the choices.",
+  "renameFrom": "A cell shows $35$ dogs that have stayed over 3 years. The dog row totals $240$, the over-3-years column totals $83$, and the table totals $500$. What three probabilities does this one cell support?"
+ },
+ {
+  "topicSlug": "sat-probability-two-way-tables-advanced",
+  "front": "What single phrase in the stem tells you the denominator?",
+  "back": "The words that say who the selection is made from: \"one of the rock songs\", \"a song from the 1990s\", or \"is found to be\". That group is the pool, and its total is the denominator. Write \"out of ___\" for it before touching a cell."
+ },
+ {
+  "topicSlug": "sat-probability-two-way-tables-advanced",
+  "front": "Why do \"one of the nurses is selected: probability that the nurse works nights\" and \"one of the night workers is selected: probability that the worker is a nurse\" give different answers?",
+  "back": "Same numerator (the cell of nurses who work nights), different pools: the nurse row total versus the night column total. Ask which trait is known (the pool) and which is uncertain (the numerator). The reversed value is always among the choices.",
+  "renameFrom": "Why do 'Of the dogs that have stayed over 3 years, what fraction are cats?' and 'Of the cats, what fraction have stayed over 3 years?' give different answers?"
+ },
+ {
+  "topicSlug": "sat-probability-two-way-tables-advanced",
+  "front": "When IS the grand total the correct denominator?",
+  "back": "Only when one selection is made from everyone, nothing restricts it, and nothing is learned about the result. If the question names a group or says \"is found to be\", a value over the grand total is the planted one."
+ },
+ {
+  "topicSlug": "sat-probability-two-way-tables-advanced",
+  "front": "A two-way table has one blank cell.",
+  "back": "Find it from its row: the row total minus the other entries, then check it against its column total. The pool is still the group the question names. The row that found the cell is the denominator only if the selection is made from that row."
+ },
+ {
+  "topicSlug": "sat-probability-two-way-tables-advanced",
+  "front": "\"Which group is most likely to prefer a window seat?\" versus \"which group has the most people who prefer a window seat?\"",
+  "back": "These differ whenever the groups differ in size. Divide each count by its OWN group total, then compare. The largest group usually has the largest count, and dividing every count by one shared total (the column total or the grand total) only ranks the counts.",
+  "renameFrom": "'Which group has the greatest proportion who prefer tea?' versus 'which group has the most tea drinkers?'"
+ },
+ {
+  "topicSlug": "sat-probability-two-way-tables-advanced",
+  "front": "The selection is from \"those who did NOT choose the morning session\", a group printed nowhere in the table.",
+  "back": "Build the pool: grand total minus the morning column total. A row's count inside that pool is its row total minus its morning entry. Dividing by the printed row total, or leaving the grand total as the pool, answers a different question.",
+  "renameFrom": "The question restricts to 'those who do NOT prefer coffee', a group printed nowhere in the table."
+ },
+ {
+  "topicSlug": "sat-probability-two-way-tables-advanced",
+  "front": "One person is selected from everyone in a two-way table. What is the probability that the person is a sophomore OR chose art?",
+  "back": "Add the sophomore row total and the art column total, subtract the one cell they share (sophomores who chose art), then divide by the grand total. Without the subtraction that cell is counted twice, and that inflated fraction is a choice.",
+  "renameFrom": "A question asks for the probability that a randomly chosen person is a junior OR prefers tea, using a two-way table."
+ },
+ {
+  "topicSlug": "sat-probability-two-way-tables-advanced",
+  "front": "A choice claims that two groups have the SAME probability, for example because their counts match or their totals match.",
+  "back": "Test it by dividing each count by its own group total. Equal counts give equal probabilities only when the group totals are equal too, and equal totals only when the counts are. When a choice states two values, check BOTH: one correct value paired with one wrong value is the most dangerous choice.",
+  "renameFrom": "Two groups in a table happen to have the same total, such as $150$ staff and $150$ graduate students."
+ },
+ {
+  "topicSlug": "sat-probability-two-way-tables-advanced",
+  "front": "\"One parcel is selected at random from all $500$ parcels and is found to be fragile.\" What is the pool for the probability that follows?",
+  "back": "The fragile parcels only. \"Is found to be\" is a hidden condition: the known fact removes every parcel that is not fragile, so the denominator is the fragile total. Dividing by $500$ is the planted answer."
+ },
+ {
+  "topicSlug": "sat-probability-two-way-tables-advanced",
+  "front": "The choices are unreduced fractions such as $\\frac{42}{120}$, $\\frac{42}{150}$, $\\frac{42}{600}$ and $\\frac{150}{600}$. What is the fast route?",
+  "back": "Read the denominators first and do not compute. Each denominator states the pool that choice assumes: a row total, a column total, or everyone. Choose the one whose denominator is the pool named in the selection sentence."
+ },
+ {
+  "topicSlug": "sat-probability-two-way-tables-advanced",
+  "front": "\"One of the evening shoppers is selected. What is the probability that the shopper did NOT pay by card?\" Where does the \"not\" act?",
+  "back": "In the numerator only. The pool is still all evening shoppers, and the numerator is the evening total minus the evening card cell. Dividing by everyone who did not pay by card moves the \"not\" into the pool; using the card cell drops it."
+ },
+ {
+  "topicSlug": "sat-probability-two-way-tables-advanced",
+  "front": "\"One of the orders placed by phone OR online is selected.\" How do you build the pool and the numerator?",
+  "back": "Add the two row totals for the pool, and add the same two rows' cells for the numerator. Dividing the joined cells by the column total or by the grand total is planted."
+ },
+ {
+  "topicSlug": "sat-probability-two-way-tables-advanced",
+  "front": "\"Not\" on both sides: one of the people NOT in group X is selected, and the question asks the probability that the person is NOT type Y. What is the fast count?",
+  "back": "Pool: grand total minus the X total. Inside that pool count the small group (type Y), subtract it from the pool, and divide by the pool. Counting the few and subtracting beats adding four cells, and it avoids dividing by everyone who is not type Y."
+ },
+ {
+  "topicSlug": "sat-probability-two-way-tables-advanced",
+  "front": "\"The probability for the first group is how many times the probability for the second group?\"",
+  "back": "Find each probability with its own group total, then divide, first-named on top: $\\frac{0.30}{0.12} = 2.5$. The ratio of the raw counts ignores the group sizes. The upside-down ratio and the difference are planted too."
+ },
+ {
+  "topicSlug": "sat-probability-two-way-tables-advanced",
+  "front": "A sample table is representative of a whole population. The question asks how many in the population have BOTH a row trait and a column trait.",
+  "back": "One cell over the grand total, times the population: a cell of $36$ in a sample of $400$ with a population of $10{,}000$ gives $\\frac{36}{400}(10{,}000) = 900$. Scaling the whole row total or the whole column total is planted."
+ },
+ {
+  "topicSlug": "sat-probability-two-way-tables-advanced",
+  "front": "Only ONE row of a sample is representative of a larger group: \"the $150$ East customers surveyed represent the $9{,}000$ customers in East.\" Which rate do you scale?",
+  "back": "That row's own rate, its cell over its row total: $\\frac{30}{150}(9{,}000) = 1{,}800$. The column total over the grand total blends in the other groups, and the cell over the grand total is far too small."
+ },
+ {
+  "topicSlug": "sat-probability-two-way-tables-advanced",
+  "front": "\"About how many MORE from group B than from group A?\" when each group gains the same number of new members and each keeps its own rate from the table.",
+  "back": "Find each rate from its own row, scale each one, then subtract: rates $0.40$ and $0.45$ on $2{,}000$ each give $900 - 800 = 100$. Subtracting the raw counts and scaling by the grand total is planted, and so is either single expected count."
+ },
+ {
+  "topicSlug": "sat-probability-two-way-tables-advanced",
+  "front": "One container is selected at random, and then one item is selected at random from that container. How do you find the probability that the item is a given type?",
+  "back": "Average the within-container rates, because each container is equally likely whatever its size. Pooling the table (column total over grand total) is right only when one item is drawn from everything. The two agree only when the containers hold the same number of items."
+ },
+ {
+  "topicSlug": "sat-probability-two-way-tables-advanced",
+  "front": "Two items are selected from the same container, the second \"from the remaining\" items. What is the probability that both are the same named type?",
+  "back": "Multiply, lowering the numerator AND the denominator by one for the second draw: with $6$ of $15$, it is $\\frac{6}{15} \\cdot \\frac{5}{14}$. Squaring the first fraction puts the item back. Use that container's counts, not the whole table's."
+ }
+]

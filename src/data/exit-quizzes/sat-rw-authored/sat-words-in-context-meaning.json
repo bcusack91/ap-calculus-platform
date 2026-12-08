@@ -1,0 +1,132 @@
+[
+  {
+    "id": "sat-words-in-context-meaning-new-1",
+    "question": "Before the old library could reopen, inspectors spent a week examining its roof beams. Most were still sound after a hundred and forty years, and only three near the chimney, where rain had seeped in, needed to be replaced.\n\nAs used in the text, what does the word \"sound\" most nearly mean?",
+    "options": [
+      "solid",
+      "noisy",
+      "quiet",
+      "deep"
+    ],
+    "correctIndex": 0,
+    "explanation": "Only the beams damaged by rain had to be replaced, so the others were still in good condition: \"solid\". \"Noisy\" and \"quiet\" both come from the everyday meaning of \"sound\" as something heard, which says nothing about whether a beam can stay in a roof. \"Deep\" belongs to phrases such as \"sound sleep\" and does not describe timber.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-words-in-context-meaning-new-2",
+    "question": "The council's first plan did nothing to address the shortage of parking near the clinic. A revised plan, released in March, adds sixty spaces and a shuttle from the train station.\n\nAs used in the text, what does the word \"address\" most nearly mean?",
+    "options": [
+      "greet",
+      "label",
+      "tackle",
+      "locate"
+    ],
+    "correctIndex": 2,
+    "explanation": "The revised plan adds spaces and a shuttle, which is action on the shortage, so to \"address\" it is to \"tackle\" it. \"Greet\" and \"label\" come from everyday meanings (to address a person, to address an envelope) that cannot apply to a shortage. \"Locate\" echoes the noun \"address\" as a place, but the council already knows where the shortage is.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-words-in-context-meaning-new-3",
+    "question": "The price of the cooperative's honey held steady all year. What changed was the volume: the beekeepers sold nine thousand jars, three times as many as the year before.\n\nAs used in the text, what does the word \"volume\" most nearly mean?",
+    "options": [
+      "loudness",
+      "amount",
+      "book",
+      "speed"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text explains the change by counting jars sold, so \"volume\" means \"amount\". \"Loudness\" and \"book\" are other real meanings of the word that have nothing to do with sales of honey. \"Speed\" is not a meaning of the word, and the text gives a quantity, not a rate.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-words-in-context-meaning-new-4",
+    "question": "Judges in the regional court have wide freedom in setting fines, but most exercise that freedom sparingly; nine fines in ten fall within the narrow band that the court's own guidelines recommend.\n\nAs used in the text, what does the word \"exercise\" most nearly mean?",
+    "options": [
+      "strengthen",
+      "rehearse",
+      "worry",
+      "use"
+    ],
+    "correctIndex": 3,
+    "explanation": "Judges have a freedom and seldom make much of it, so to \"exercise\" the freedom is to \"use\" it. \"Strengthen\" and \"rehearse\" come from the everyday meaning of physical training and practice, which does not apply to a legal power. \"Worry\" is an older meaning (to be exercised about something) that makes no sense with \"sparingly\".",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-words-in-context-meaning-new-5",
+    "question": "Ansel answered every question about the missing ledger in the same even voice. Only his hands betrayed him: they would not keep still, and twice he had to set down his cup.\n\nAs used in the text, what does the word \"betrayed\" most nearly mean?",
+    "options": [
+      "abandoned",
+      "exposed",
+      "deceived",
+      "defended"
+    ],
+    "correctIndex": 1,
+    "explanation": "His voice hid his nerves but his restless hands showed them, so they \"exposed\" him. \"Abandoned\" and \"deceived\" come from the everyday meaning of betraying a friend, but hands do not desert or lie to their owner. \"Defended\" is reversed: the hands worked against the calm he was trying to show.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-words-in-context-meaning-new-6",
+    "question": "The young clerk had no connections and little schooling, but his industry was remarked upon by everyone in the counting-house: he was first at his desk each morning, and the lamps were often lit before he left it.\n\nAs used in the text, what does the word \"industry\" most nearly mean?",
+    "options": [
+      "diligence",
+      "business",
+      "honesty",
+      "ambition"
+    ],
+    "correctIndex": 0,
+    "explanation": "The evidence after the colon is long hours at his desk, so his \"industry\" is his hard work: \"diligence\". \"Business\" is the modern meaning, which a clerk cannot possess as a personal quality. \"Honesty\" and \"ambition\" are other virtues a clerk might have, but the text describes how much he works, not his truthfulness or his goals.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-words-in-context-meaning-new-7",
+    "question": "For the first twenty miles the walkers kept a steady pace. By afternoon, however, their energy had begun to flag, and the guide called a halt at the river so that the slowest could rest.\n\nAs used in the text, what does the word \"flag\" most nearly mean?",
+    "options": [
+      "signal",
+      "mark",
+      "fade",
+      "rise"
+    ],
+    "correctIndex": 2,
+    "explanation": "\"However\" sets the afternoon against the steady morning, and the walkers need rest, so their energy has begun to \"fade\". \"Signal\" and \"mark\" come from the everyday meanings of waving a flag or flagging an item, which energy cannot do. \"Rise\" is reversed.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-words-in-context-meaning-new-8",
+    "question": "The pale blue glaze is peculiar to the potters of the upper valley. It depends on a clay found in no other district, and attempts to copy it elsewhere have always produced a duller, greener color.\n\nAs used in the text, what does the word \"peculiar\" most nearly mean?",
+    "options": [
+      "odd",
+      "unknown",
+      "harmful",
+      "unique"
+    ],
+    "correctIndex": 3,
+    "explanation": "The glaze needs a clay found nowhere else and cannot be copied, so it belongs to these potters alone: it is \"unique\" to them. \"Odd\" is the everyday meaning, but the sentence does not say the potters find the glaze strange. \"Unknown\" is reversed, since they are the ones who make it, and \"harmful\" has no support in the text.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-words-in-context-meaning-new-9",
+    "question": "Read alone, the diary seems ordinary, a record of weather and prices. Set beside the official dispatches of the same months, it has a different effect: its plain entries throw the generals' confident language into sharp relief, and the reader begins to see how little the dispatches admit.\n\nAs used in the text, what does the word \"relief\" most nearly mean?",
+    "options": [
+      "comfort",
+      "contrast",
+      "assistance",
+      "release"
+    ],
+    "correctIndex": 1,
+    "explanation": "Setting the plain diary beside the dispatches makes the generals' language stand out against it, so \"relief\" here means \"contrast\". \"Comfort\" and \"release\" come from the everyday meaning of relief from pain or worry, and nothing in the text is soothed. \"Assistance\" is another real meaning (disaster relief), but the diary undercuts the dispatches and does not help them.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "sat-words-in-context-meaning-new-10",
+    "question": "The expedition had planned for forty days on the ice and was now in its fifty-second. Lindqvist ordered the party to husband what fuel remained: the stove would be lit once a day, for melting water only, and no one was to read by lamplight.\n\nAs used in the text, what does the word \"husband\" most nearly mean?",
+    "options": [
+      "marry",
+      "burn",
+      "conserve",
+      "share"
+    ],
+    "correctIndex": 2,
+    "explanation": "The orders after the colon all cut the use of fuel, so to \"husband\" it is to \"conserve\" it. \"Marry\" comes from the everyday noun and cannot take \"fuel\" as its object. \"Burn\" is reversed, and \"share\" is a context word: the party does share the stove, but the orders limit how much is used, not who uses it.",
+    "difficulty": "hard"
+  }
+]

@@ -1,0 +1,108 @@
+[
+ {
+  "topicSlug": "sat-ratios-proportions-percents-advanced",
+  "front": "Something rises 60% then falls 37.5%. What is the net change?",
+  "renameFrom": "Something rises 25% then falls 20% (or falls 20% then rises 25%)",
+  "back": "None: $1.60 \\times 0.625 = 1$, so the value is back where it started. Successive percent changes multiply as multipliers and never add, so the answer is not a rise of 22.5%. The order of the two changes does not matter, because multiplication commutes."
+ },
+ {
+  "topicSlug": "sat-ratios-proportions-percents-advanced",
+  "front": "A price is cut 30%, then cut another 20%, and you are given the FINAL price",
+  "renameFrom": "A price is cut 15%, then cut another 8%, and you are given the FINAL price",
+  "back": "Working backward: divide by the whole chain of multipliers, $\\text{original} = \\frac{\\text{final}}{0.70 \\times 0.80}$. Undoing only one cut, and adding the cuts to a single 50% cut, are both planted. Check by running the chain forward from your answer."
+ },
+ {
+  "topicSlug": "sat-ratios-proportions-percents-advanced",
+  "front": "The amount PAID includes a 10% discount and then a 5% sales tax. How do you find the price before the discount?",
+  "back": "Tax after a discount: the tax is one more multiplier, above 1. Paid $= P \\times 0.90 \\times 1.05 = 0.945P$, so $P = \\text{paid} \\div 0.945$. Removing only the tax gives the discounted price, and removing only the discount leaves the tax in; both are planted."
+ },
+ {
+  "topicSlug": "sat-ratios-proportions-percents-advanced",
+  "front": "An item is priced at 200 dollars AFTER a 40% discount, and a coupon takes a further 5% off that price. What is the coupon price?",
+  "back": "A price that is already discounted: work forward from it, $200 \\times 0.95 = 190$ dollars. The 200 already includes the first discount, so the original price ($200 \\div 0.60$) is not needed. It is planted for the student who reverses every discount by reflex."
+ },
+ {
+  "topicSlug": "sat-ratios-proportions-percents-advanced",
+  "front": "50% of a club's members rent gear and 30% of those rent a helmet; you are given the helmet count and asked for ALL members",
+  "renameFrom": "60% of students take a language and 35% of those take Spanish; you are given the Spanish count",
+  "back": "A percent of a percent: \"of those\" means multiply, so helmet renters are $0.50 \\times 0.30 = 0.15$ of the whole, and you divide the count by 0.15 once. Dividing by 0.30 alone gives the middle group (the gear renters), and dividing by 0.50 alone gives a number that belongs to no group."
+ },
+ {
+  "topicSlug": "sat-ratios-proportions-percents-advanced",
+  "front": "Two groups, two percents: 30% of the adults and 20% of the children said yes. Why is it wrong to say 50% (or 10%) of everyone?",
+  "back": "Each percent belongs to its own group. Find each group's size first, take each percent of its own group, then add or subtract the COUNTS. Percents of different groups cannot be added or subtracted, and a smaller percent of a bigger group can give the larger count."
+ },
+ {
+  "topicSlug": "sat-ratios-proportions-percents-advanced",
+  "front": "A markup of 60% followed by a discount of 30%, asked for profit as a percent of cost",
+  "back": "Chain the multipliers on the cost: $1.60 \\times 0.70 = 1.12$, so profit is 12% of cost. The profit in DOLLARS is planted as if it were the percent, 112 (selling price as a percent of cost) is the whole rather than the gain, and subtracting 30 from 60 ignores that the discount applies to the larger list price."
+ },
+ {
+  "topicSlug": "sat-ratios-proportions-percents-advanced",
+  "front": "A choice matches your number, but your number is in kilograms (or liters, or square feet) and the question asks for a COST",
+  "renameFrom": "An answer choice is a raw quantity — kilograms, gallons, square feet — but the question asked for a COST",
+  "back": "That is the value one step short: the right number with the wrong unit, and it is the most common planted answer in this topic. Finish the chain by pricing the quantity. Before choosing, compare the unit of your number with the unit in the last sentence of the question."
+ },
+ {
+  "topicSlug": "sat-ratios-proportions-percents-advanced",
+  "front": "A mg-per-kg dose given in divided doses, with the patient's weight in pounds",
+  "back": "Three links: convert pounds to kilograms, multiply by the mg/kg rate for the DAILY total, then divide by the number of doses. The daily total and the mass in kilograms are both options, as is the version that skips the pound-to-kilogram conversion entirely."
+ },
+ {
+  "topicSlug": "sat-ratios-proportions-percents-advanced",
+  "front": "A price is quoted per 1,000 liters (or a rate per 100 square meters). What do you do with the quantity before applying the rate?",
+  "back": "Divide the quantity by the size of the rate's unit first: 36,000 liters is 36 thousands, so at 2 dollars per 1,000 liters the cost is $36 \\times 2 = 72$ dollars. Reading the rate as per single liter gives an answer 1,000 times too large."
+ },
+ {
+  "topicSlug": "sat-ratios-proportions-percents-advanced",
+  "front": "A route is 20 miles EACH WAY, 4 days a week, for 3 weeks. How many miles is that?",
+  "back": "$2 \\times 20 \\times 4 \\times 3 = 480$ miles: count the round trip, every day and every week. The dropped factor is planted: one direction only gives 240. For a fuel cost, divide the miles by miles per gallon, then multiply the gallons by the price per gallon."
+ },
+ {
+  "topicSlug": "sat-ratios-proportions-percents-advanced",
+  "front": "Density is given in grams per cubic centimeter, but the price is per KILOGRAM. What is the chain?",
+  "back": "Mass in grams $=$ density $\\times$ volume, then divide by 1,000 for kilograms, then multiply by the price. A rate applies only to its own unit: the per-kilogram price applied to grams gives a cost 1,000 times too large, and pricing the volume skips the density."
+ },
+ {
+  "topicSlug": "sat-ratios-proportions-percents-advanced",
+  "front": "A shift or period changes length AND the rate changes by a percent",
+  "back": "Go through the unit rate: find the old per-hour rate, apply the percent to that rate, then multiply by the new time. Applying the percent to the old total keeps the old length. Adding the percent as a number (15 more pages per hour instead of 15 percent more) is also planted."
+ },
+ {
+  "topicSlug": "sat-ratios-proportions-percents-advanced",
+  "front": "Converting a charge from euros to dollars when 1 euro = 1.08 dollars",
+  "back": "Multiply: each euro is 1.08 dollars, so the dollar figure must be LARGER than the euro figure. Dividing is the planted wrong-direction answer. Going the other way, from dollars to euros, you divide. Check the size before doing the arithmetic."
+ },
+ {
+  "topicSlug": "sat-ratios-proportions-percents-advanced",
+  "front": "Three ingredients are mixed in the ratio 1 : 4 : 3 and you know the TOTAL amount. You need the cost of one ingredient",
+  "renameFrom": "A ratio like 2 : 5 : 3 with a given total mass, then a price per unit for one part",
+  "back": "Add the parts to get the whole (8), take the named ingredient's share of the total (for the last one, $\\frac{3}{8}$), THEN multiply by its price. The quantity itself and the whole mixture priced at that rate are planted. Do not read \"3 parts\" as 3 units."
+ },
+ {
+  "topicSlug": "sat-ratios-proportions-percents-advanced",
+  "front": "Sand and cement are mixed in the ratio 7 : 2, and you are told there are 6 kilograms of CEMENT (not 6 kilograms in total). How much sand?",
+  "back": "Scale by the part-to-part ratio: $\\frac{7}{2} \\times 6 = 21$ kilograms of sand. Taking $\\frac{7}{9}$ of 6 is the trap, because the 6 is one part and not the total. For a total cost, price each ingredient at its own rate and add."
+ },
+ {
+  "topicSlug": "sat-ratios-proportions-percents-advanced",
+  "front": "A plan is drawn so that 1 centimeter represents 6 meters, and the question asks about a real AREA",
+  "renameFrom": "A blueprint or map is scaled so that 1 inch represents 5 feet and the question asks for flooring COST",
+  "back": "Convert each LINEAR dimension to real units first, then multiply for the area: areas scale by $k^{2}$ (here 36), not by $k$. Scaling the drawing's area by 6, and using the drawing's area with no scaling, are the two planted errors."
+ },
+ {
+  "topicSlug": "sat-ratios-proportions-percents-advanced",
+  "front": "On a map, 4 centimeters represents 50 kilometers. What is the first move for two towns that are 10 centimeters apart on the map?",
+  "back": "Find the unit rate: each centimeter is $50 \\div 4 = 12.5$ kilometers, so 10 centimeters is 125 kilometers (the same as $\\frac{10}{4} \\times 50$). If the question then gives a speed, time $=$ distance $\\div$ speed, in hours."
+ },
+ {
+  "topicSlug": "sat-ratios-proportions-percents-advanced",
+  "front": "How many minutes is 1.3 hours?",
+  "back": "78 minutes: $1.3 \\times 60$, because the decimal part of an hour is a fraction of 60 minutes ($0.3$ hour is 18 minutes). Reading it as 1 hour 30 minutes is the planted answer. Going the other way, divide minutes by 60: 45 minutes is 0.75 hour."
+ },
+ {
+  "topicSlug": "sat-ratios-proportions-percents-advanced",
+  "front": "A job uses 300 milliliters of a liquid that is sold in 4-liter jugs for 20 dollars each. What does the liquid USED cost?",
+  "back": "Find the fraction of a container, in matching units: $\\frac{300}{4{,}000} = 0.075$ of a jug, so the cost is $0.075 \\times 20 = 1.50$ dollars. Skipping the milliliter-to-liter conversion, or treating the jug's price as a price per liter, gives the planted answers."
+ }
+]

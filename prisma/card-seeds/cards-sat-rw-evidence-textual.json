@@ -1,0 +1,67 @@
+[
+ {
+  "topicSlug": "sat-evidence-textual",
+  "front": "Before you read the options on a support or weaken question, which three pieces of the claim do you pin down?",
+  "back": "Who or what the claim is about, what is said to happen (or to cause what), and which direction: more or less, faster or slower, sooner or later. Each option is then tested against those three pieces."
+ },
+ {
+  "topicSlug": "sat-evidence-textual",
+  "front": "The stem asks which finding would 'most directly support' a claim. What one question do you ask of each option?",
+  "back": "If this were true, would the claim be more likely to be right? A finding that is only on the same topic, or that shows what happens afterward, does not pass."
+ },
+ {
+  "topicSlug": "sat-evidence-textual",
+  "front": "A claim has a result and a reason ('X happens because of Y'). Why is a finding that shows only the result weak support?",
+  "back": "The text has usually granted the result already, so repeating it is half an answer. The best option shows the reason at work: where the reason is present or changes, the result follows."
+ },
+ {
+  "topicSlug": "sat-evidence-textual",
+  "front": "A finding gives a different reason for the same result that a claim explains. Does the finding support the claim or weaken it?",
+  "back": "It weakens the claim. A rival reason means the result could have happened without the reason the claim gives."
+ },
+ {
+  "topicSlug": "sat-evidence-textual",
+  "front": "A hypothesis says that A, and not B, causes a result. What kind of finding supports it best?",
+  "back": "One that separates the two: A with no B still gives the result, or B is held the same and only A changes. A finding that the result happens when both are present does not choose between them."
+ },
+ {
+  "topicSlug": "sat-evidence-textual",
+  "front": "The stem says 'weaken' or 'undermine.' What question do you ask of each option, and which wrong option is most tempting?",
+  "back": "Ask: if this were true, would the claim be less likely to be right? The most tempting wrong option is the one that supports the claim, so check the verb in the stem before you choose."
+ },
+ {
+  "topicSlug": "sat-evidence-textual",
+  "front": "A weakening finding usually takes one of three forms. What are they?",
+  "back": "The opposite result (the claim predicts more, the finding shows less or no difference). The effect without the cause (the result appears where the claimed cause is missing). A missing requirement (something the claim needs is not there)."
+ },
+ {
+  "topicSlug": "sat-evidence-textual",
+  "front": "A claim says that a change caused a result. What 'rival explanation' finding weakens it most?",
+  "back": "The same result also appeared where the change was never made. Then something else probably caused the result in both places."
+ },
+ {
+  "topicSlug": "sat-evidence-textual",
+  "front": "Wrong options are usually on the topic but miss the claim. What are the three near misses?",
+  "back": "Wrong group (another species, age group or town). Wrong variable (it measures something the claim never mentions). Wrong direction (it supports when the stem says weaken, or the reverse)."
+ },
+ {
+  "topicSlug": "sat-evidence-textual",
+  "front": "An option is on the topic, but if it were true the claim would be neither more nor less likely. Can it be the answer to a weaken question?",
+  "back": "No. An option that does nothing is not a weakener, and it is not support either. The answer has to change how likely the claim is, in the direction the stem asks for."
+ },
+ {
+  "topicSlug": "sat-evidence-textual",
+  "front": "A claim about a character has two parts joined by 'while,' 'yet' or 'although.' What must the right quotation do, and what is the half-right trap?",
+  "back": "The right quotation shows every part of the claim. The half-right trap shows one part and leaves out the other."
+ },
+ {
+  "topicSlug": "sat-evidence-textual",
+  "front": "What extra step do quotations from poems need before you judge them against the claim?",
+  "back": "Put each quotation into plain words first. Then compare the plain meaning, not the poetic wording, with the claim."
+ },
+ {
+  "topicSlug": "sat-evidence-textual",
+  "front": "What is the echo trap in quotation questions, and how do you avoid it?",
+  "back": "It is a quotation that repeats a word from the claim, often the work's best-known line, but means something else or even the opposite. Match the meaning, not the vocabulary."
+ }
+]

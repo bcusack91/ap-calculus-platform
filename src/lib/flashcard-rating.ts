@@ -13,7 +13,8 @@ import { rawOwnCardId, isOwnCardId } from '@/lib/user-flashcard-ids'
  * student's scheduler: standard or FSRS, src/lib/flashcard-scheduler.ts) and
  * write the same progress, daily-rollup and review-log rows.
  *
- * Site cards write FlashcardProgress in the active study context. Own cards
+ * Site cards write FlashcardProgress in the active study context and copy the
+ * new schedule to the card's rows in the student's other decks. Own cards
  * ('u:<id>') write UserFlashcard's own SRS columns instead and never touch
  * FlashcardDailyActivity, so they don't count against the daily limits.
  *
@@ -191,6 +192,14 @@ async function applySiteCardRating(input: ApplyRatingInput, prefs: SchedulerPref
       where: { userId_flashcardId_context: { userId, flashcardId, context } },
       create: { userId, flashcardId, context, ...schedule, reviewCount: 1 },
       update: { ...schedule, reviewCount: reviewCount + 1 },
+    })
+    // One memory per card (owner, 2026-12-07): a card sits in several of the
+    // student's decks (personal, its subject deck, each class deck), and a
+    // review in any of them moves every copy to the same schedule, so a
+    // student is never asked the same card once per deck.
+    await db.flashcardProgress.updateMany({
+      where: { userId, flashcardId, context: { not: context } },
+      data: { ...schedule, reviewCount: reviewCount + 1 },
     })
     return { stale: false as const, updated, result, reviewCount, logData, courseSlug, topicSlug }
   }

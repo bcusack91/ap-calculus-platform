@@ -139,7 +139,7 @@ async function drawHard(
   // sampling randomly: module N takes a different slice of each topic's items,
   // so the twelve modules are near-disjoint and a student working the whole
   // track meets ~240 distinct questions instead of re-seeing the same ones.
-  const { hardTierFor } = await import('../exit-quizzes/sat-hard-tier')
+  const { hardTierForForms: hardTierFor } = await import('../exit-quizzes/sat-hard-tier')
   const ordered = rotate(slugs, moduleNumber)
   const out: DiagnosticQuestion[] = []
   const seenStems = new Set<string>()

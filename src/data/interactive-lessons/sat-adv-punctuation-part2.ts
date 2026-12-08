@@ -8,19 +8,39 @@ export const lessonData = {
 
 **Part 2 of 3 — How the Wrong Answers Are Built**
 
-Each hard-tier archetype has a signature trap. Learn the trap, and elimination becomes mechanical.
+### Trap 1: The Comma After a Long Subject
 
-### Trap 1: The Long-Modifier Comma
-The single most common wrong answer at this level puts a lone comma **between a subject and its verb** — and it feels right because a long modifier ('The claim that the marshes removed more nitrogen than the wetlands immediately downstream') begs for a breath. **No single mark — comma, dash, or colon — may ever separate a subject from its verb.** If the interrupting material opened with a comma, it must close with one (that's a pair, which is legal); if nothing opened, nothing closes. Ask: *did a paired mark open earlier?* If not, the answer is usually **no punctuation at all**.
+In Part 1 the answer was always a mark. In the hardest items the answer is often **no mark at all**. No single comma, dash or colon may stand between a subject and its verb, however far apart they are.
 
-### Trap 2: The Fake Second Clause
-Semicolons and periods are wrong whenever the right-hand side has **no subject of its own**. Two verbs sharing one subject ('catalogued... and later argued') form a compound predicate — no comma before *and*, and certainly no semicolon. The trap counts on you seeing a second verb and assuming a second clause. Check for a second **subject**, not a second verb.
+> The assumption that the bronze fittings found beside the harbor wall had been cast in a local ______ unchallenged for almost a century.
 
-### Trap 3: The Mismatched Pair
-When a supplement opens with one mark, every option that closes it with a different mark is dead on arrival: dash-comma, paren-comma, comma-dash. Scan **backward** from the blank for an opening comma, dash, or parenthesis before you evaluate anything else — it's the fastest kill available.
+*Which choice completes the text so that it conforms to the conventions of Standard English?*
 
-### Trap 4: The Colon That Explains Nothing
-A colon promises that what follows will *specify or explain* the preceding clause. Hard items offer a colon where the second clause actually **contrasts** ('costs three times as much, however') or merely gives one example. Both sides may be grammatical clauses — the colon still fails on meaning, and the semicolon wins.`
+**Options:** *foundry, went*  /  *foundry went*  /  *foundry: went*  /  *foundry -- went*
+
+The subject is *The assumption*. Its verb is *went*. Everything between them is one long *that* clause. Scan back from the blank for an opening comma or dash: there is none. Nothing opened, so nothing closes: **foundry went**.
+
+**The trap** is **foundry, went**. After 20 words the sentence seems to need a pause, but a pause is not a rule. Paired subjects work the same way: *Neither the 1880 survey nor the map drawn a decade later shows the island* takes no mark before *shows*.
+
+### Trap 2: The Verb That Comes First
+
+> Preserved in the monastery's cellar ______ fourteen casks of vinegar, a hand-cranked press, and the account books of three abbots.
+
+**Options:** *are: fourteen*  /  *are, fourteen*  /  *are -- fourteen*  /  *are fourteen*
+
+The sentence is inverted. The verb is *are*, and the list after it is the subject: the casks, the press and the books *are preserved*. Subject and verb again: **are fourteen**.
+
+**The trap** is the colon, because a list is coming. A colon needs a complete clause on its left, and *Preserved in the monastery's cellar are* stops in the middle of the thought.
+
+### Trap 3: The Second Verb That Is Not a Second Clause
+
+> The cooperative bought the abandoned cannery for a fraction of its assessed ______ within two years converted it into a market hall with forty stalls.
+
+**Options:** *value and*  /  *value, and*  /  *value; and*  /  *value: and*
+
+One subject, *The cooperative*, has two verbs, *bought* and *converted*. The right side has no subject of its own, so it is not a clause, and no comma goes before *and*: **value and**.
+
+**The trap** is **value, and**, the rule for two complete clauses. Look for a second **subject**, not a second verb. *The cooperative bought the cannery, and its members converted it* has one, so it takes the comma. This sentence does not.`
     },
     {
       id: 'punc-adv-p2-q1',
@@ -35,7 +55,7 @@ Which choice completes the text so that it conforms to the conventions of Standa
         `south: collapsed`
       ],
       correctAnswer: 1,
-      explanation: `The subject is 'The hypothesis' and its verb is 'collapsed'; the long 'that...' clause in between changes nothing. No single comma, dash, or colon may separate a subject from its verb, so the correct choice is no punctuation. The comma is the classic long-modifier trap — the sentence feels like it needs a breath, but no paired mark ever opened. The colon additionally fails because a subject plus its modifier is not a complete clause.`
+      explanation: `The subject is 'The hypothesis' and its verb is 'collapsed'; the long 'that' clause between them changes nothing. No single comma, dash or colon may separate a subject from its verb, and no paired mark opened earlier, so the answer is no punctuation. The comma is the long-modifier trap, and the colon also fails because a subject plus its modifier is not a complete clause.`
     },
     {
       id: 'punc-adv-p2-q2',
@@ -50,7 +70,34 @@ Which choice completes the text so that it conforms to the conventions of Standa
         `: and`
       ],
       correctAnswer: 0,
-      explanation: `'Photographed' and 'returned' share the single subject 'The surveyor,' so this is a compound predicate, not two independent clauses — and no comma belongs before the conjunction. The comma option applies the two-independent-clauses rule, but 'returned in the afternoon...' has no subject of its own. The semicolon and colon both require an independent clause on the right, and a subjectless verb phrase is not one. Spot the trap by hunting for a second subject, not a second verb.`
+      explanation: `'Photographed' and 'returned' share the single subject 'The surveyor,' so this is a compound predicate, not two independent clauses, and no comma belongs before the conjunction. The comma option applies the rule for two complete clauses, but 'returned in the afternoon...' has no subject of its own. The semicolon and the colon both require an independent clause on the right, and a subjectless verb phrase is not one.`
+    },
+    {
+      id: 'punc-adv-p2-pairs',
+      type: 'text' as const,
+      content: `### Trap 4: The Pair You Must Finish
+
+An interruption in the middle of a sentence takes two marks of the same kind: two commas, two dashes or two parentheses. Hard items supply one half and leave the other to you, so scan in both directions.
+
+> The harbor's breakwater, which the original engineers had built from quarried limestone on the assumption that winter storms would never rise above the outer ______ rebuilt in concrete after the flood of 1953.
+
+**Options:** *reef was*  /  *reef, was*  /  *reef; was*  /  *reef -- was*
+
+This looks like Trap 1: a subject (*breakwater*), a long stretch, then the verb (*was rebuilt*). Scan back. A comma after *breakwater* opened a *which* clause, and it has to be closed before the verb: **reef, was**.
+
+**The trap** is **reef was**, from over-applying "no comma between subject and verb." That rule bans a single mark. A pair enclosing an interruption is legal, and dropping its second half is the error. A dash cannot answer a comma.
+
+**Trap 1 or Trap 4?** Both blanks sit just before the verb. Look behind you. If a comma follows the subject (*The breakwater, which...*), close it. If the modifier runs on from the subject with no mark (*The assumption that...*), add nothing.
+
+### Trap 5: When the Interruption Contains Commas
+
+> The novelist sent her three surviving notebooks ______ one from Lisbon, one from Tangier, and one from Marseille ______ to the university archive in 1978.
+
+**Options (first blank, second blank):** *dash, dash*  /  *comma, comma*  /  *colon, comma*  /  *parenthesis, comma*
+
+The interruption is a list with commas of its own, and the sentence carries on after it, so it must be opened and closed. Outer commas would blend with the inner ones and hide where the list starts and stops. **Dashes** keep the edges visible.
+
+**The trap** is the comma version. It is a matched pair, which is why it tempts. Ask one more question: are there commas inside the interruption? If so, the outer marks must be dashes. A comma cannot close what a colon opens, and the parenthesis never closes at all.`
     },
     {
       id: 'punc-adv-p2-q3',
@@ -65,7 +112,22 @@ Which choice completes the text so that it conforms to the conventions of Standa
         `; a category`
       ],
       correctAnswer: 2,
-      explanation: `Scan forward from the blank: the supplement closes with a comma after 'ensembles,' so it must open with a comma — interruptions require a matched pair. The dash creates a mismatched dash-comma pair. The colon fails twice: it cannot follow the bare noun phrase 'The festival's oldest competition,' and it cannot be closed by a comma. The semicolon requires an independent clause on each side, and neither side of it here would be one.`
+      explanation: `Scan forward from the blank: the interruption closes with a comma after 'ensembles,' so it must open with a comma, because interruptions take a matched pair. The dash creates a mismatched dash-comma pair. The colon and the semicolon each need a complete clause in front of them, and 'The festival's oldest competition' is only a subject.`
+    },
+    {
+      id: 'punc-adv-p2-close',
+      type: 'quiz' as const,
+      question: `The orchard's oldest tree, planted by the farm's founders and grafted at least twice with cuttings from a neighboring ______ bears fruit every other autumn.
+
+Which choice completes the text so that it conforms to the conventions of Standard English?`,
+      options: [
+        `estate still`,
+        `estate: still`,
+        `estate -- still`,
+        `estate, still`
+      ],
+      correctAnswer: 3,
+      explanation: `A comma after 'tree' opens the description 'planted by the farm's founders and grafted...', and that description must be closed with a second comma before the verb 'bears.' Leaving the mark out is the tempting error, since it looks like the rule against separating a subject from its verb, but that rule bans a single mark, not a pair. A dash cannot close what a comma opened, and a colon would need a complete clause on its left.`
     }
   ]
 }

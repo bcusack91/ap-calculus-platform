@@ -172,7 +172,7 @@ function JoinClassContent() {
                 Teacher: {success.teacher}
               </p>
               <p className="mb-6 rounded-lg bg-accent-subtle dark:bg-accent-light/10 px-4 py-3 text-sm text-gray-700 dark:text-gray-300">
-                Class flashcards go into a separate class deck that starts fresh, and your personal deck still keeps every card you earn.
+                Class flashcards go into a deck for this class, and your personal deck still keeps every card you earn. A review in one deck counts in the other.
                 <HelpLink article={HELP_ARTICLES.studyModesAndDecks} label="How decks work" className="ml-1" />
               </p>
               <div className="flex flex-col sm:flex-row gap-3 justify-center">

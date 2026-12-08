@@ -12,6 +12,7 @@ import { createCardTimer, MAX_CARD_MS } from '@/hooks/useCardShownTimer'
 let context = 'personal'
 const mockProgressFind = vi.fn()
 const mockProgressUpsert = vi.fn()
+const mockProgressUpdateMany = vi.fn()
 const mockLogCreate = vi.fn()
 const mockCardFind = vi.fn()
 const mockExecuteRaw = vi.fn()
@@ -32,6 +33,7 @@ vi.mock('@/lib/prisma', () => ({
     flashcardProgress: {
       findUnique: (...a: unknown[]) => mockProgressFind(...a),
       upsert: (...a: unknown[]) => mockProgressUpsert(...a),
+      updateMany: (...a: unknown[]) => mockProgressUpdateMany(...a),
     },
     flashcardReviewLog: { create: (...a: unknown[]) => mockLogCreate(...a) },
     flashcard: { findUnique: (...a: unknown[]) => mockCardFind(...a) },
@@ -67,6 +69,18 @@ beforeEach(() => {
 })
 
 describe('POST /api/flashcards/review — review log', () => {
+  it('copies the new schedule to the card in the student\'s other decks (one memory per card)', async () => {
+    context = 'class:cls-9'
+    mockProgressFind.mockResolvedValue({ easeFactor: 2.5, interval: 30, repetitions: 5, isMinuteInterval: false, reviewCount: 7 })
+    await post({ rating: 'good' })
+    expect(mockProgressUpdateMany).toHaveBeenCalledTimes(1)
+    const { where, data } = mockProgressUpdateMany.mock.calls[0][0]
+    expect(where).toEqual({ userId: 'student-1', flashcardId: 'card-1', context: { not: 'class:cls-9' } })
+    const written = mockProgressUpsert.mock.calls[0][0].update
+    expect(data).toEqual(written)
+    expect(data.reviewCount).toBe(8)
+  })
+
   it('logs a brand-new card as new, with interval 0 and the mapped rating', async () => {
     const res = await post({ rating: 'good', durationMs: 4200 })
     expect(res.status).toBe(200)

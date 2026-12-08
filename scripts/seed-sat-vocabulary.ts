@@ -1,6 +1,8 @@
 /**
  * Seed the SAT vocabulary deck (src/data/flashcards/sat-vocabulary.ts) as
- * Flashcard rows on the 'sat-vocabulary-context' topic. Idempotent:
+ * Flashcard rows on the 'sat-words-in-context-blanks' topic (the first of the
+ * two one-hour lessons 'sat-vocabulary-context' was cut into; rows still on
+ * the old topic are found there and re-pointed, never duplicated). Idempotent:
  *
  *   - each word's card has a stable id (sat-vocab-<word>); re-running updates
  *     it in place, never duplicates it;
@@ -29,6 +31,7 @@ config({ path: process.env.PROD ? '.env' : '.env.local', override: true })
 import { PrismaClient } from '@prisma/client'
 import {
   SAT_VOCABULARY,
+  SAT_VOCAB_LEGACY_TOPIC_SLUG,
   SAT_VOCAB_TOPIC_SLUG,
   satVocabCard,
   satVocabCardId,
@@ -51,7 +54,12 @@ async function main() {
     const topic = await prisma.topic.findUnique({ where: { slug: SAT_VOCAB_TOPIC_SLUG }, select: { id: true, title: true } })
     if (!topic) throw new Error(`Topic '${SAT_VOCAB_TOPIC_SLUG}' not found — seed the SAT topics first.`)
 
-    const existing = await prisma.flashcard.findMany({ where: { topicId: topic.id }, select: { id: true, front: true } })
+    // Cards seeded before the topic was cut in two are still on the old topic
+    // until prisma/split-sat-rw.ts moves them: treat them as this deck's.
+    const existing = await prisma.flashcard.findMany({
+      where: { topic: { slug: { in: [SAT_VOCAB_TOPIC_SLUG, SAT_VOCAB_LEGACY_TOPIC_SLUG] } }, videoDeck: null },
+      select: { id: true, front: true },
+    })
     const byId = new Map(existing.map((c) => [c.id, c]))
     const legacyByWord = new Map<string, string>()
     for (const c of existing) {
@@ -66,7 +74,7 @@ async function main() {
     for (const item of SAT_VOCABULARY) {
       const card = satVocabCard(item)
       const stableId = satVocabCardId(item.word)
-      const data = { front: card.front, back: card.back, hint: null }
+      const data = { front: card.front, back: card.back, hint: null, topicId: topic.id }
       if (byId.has(stableId)) {
         updated++
         if (!DRY) await prisma.flashcard.update({ where: { id: stableId }, data })
@@ -79,7 +87,7 @@ async function main() {
         continue
       }
       created++
-      if (!DRY) await prisma.flashcard.create({ data: { id: stableId, topicId: topic.id, ...data } })
+      if (!DRY) await prisma.flashcard.create({ data: { id: stableId, ...data } })
     }
 
     console.log(`Topic: ${topic.title} (${SAT_VOCAB_TOPIC_SLUG})`)
@@ -91,7 +99,7 @@ async function main() {
 
     if (ENROLL) {
       const learners = await prisma.flashcardProgress.findMany({
-        where: { flashcard: { topicId: topic.id } },
+        where: { flashcard: { topic: { slug: { in: [SAT_VOCAB_TOPIC_SLUG, SAT_VOCAB_LEGACY_TOPIC_SLUG] } } } },
         distinct: ['userId'],
         select: { userId: true },
       })

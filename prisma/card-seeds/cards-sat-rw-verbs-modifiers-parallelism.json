@@ -1,0 +1,72 @@
+[
+ {
+  "topicSlug": "sat-verbs-modifiers-parallelism",
+  "front": "Which tense? 'Since 1990, the city's population ___ (grew / has grown) every year.'",
+  "back": "'Has grown'. 'Since 1990' or 'for decades' marks an action that began in the past and is still true now: present perfect. A finished past time such as 'in 1887' takes the simple past: 'opened'."
+ },
+ {
+  "topicSlug": "sat-verbs-modifiers-parallelism",
+  "front": "Which tense? 'By the time the rescue boat arrived, the storm ___ (passed / had passed).'",
+  "back": "'Had passed'. When a text has two past events, the earlier one takes 'had' + verb. 'By the time' + a past verb is the usual clue. Before a future point ('by 2040'), use 'will have' + verb."
+ },
+ {
+  "topicSlug": "sat-verbs-modifiers-parallelism",
+  "front": "Which verb, and why? 'In a 2015 book, the historian argues that the road is Roman. He also ___ (claims / claimed) that it once reached the sea.'",
+  "back": "'Claims'. What a study, book or author says is reported in the present tense, and so is a general truth. Keep the tense the text already uses ('argues'); a date such as 2015 is not a reason to switch to the past."
+ },
+ {
+  "topicSlug": "sat-verbs-modifiers-parallelism",
+  "front": "Which form completes the sentence? 'The old mill, built beside a waterfall in 1790, ___ (grinding / grinds / to grind) flour for the whole valley.'",
+  "back": "'Grinds'. Cross out the description between the commas: 'The old mill ___ flour' still has no verb. A sentence needs a finite verb, one with a tense. An -ing form, a 'to' form or 'having' + verb cannot do that job alone."
+ },
+ {
+  "topicSlug": "sat-verbs-modifiers-parallelism",
+  "front": "Which form? 'The crew sailed north for a week, ___ (mapped / mapping / they mapped) the coast along the way.'",
+  "back": "'Mapping'. The sentence already has its main verb, 'sailed', so the -ing form adds detail to it. 'Mapped' puts a second finite verb after a comma with no 'and', and 'they mapped' joins two sentences with only a comma."
+ },
+ {
+  "topicSlug": "sat-verbs-modifiers-parallelism",
+  "front": "What is wrong with 'Climbing the tower stairs, the bells were heard by the visitors'?",
+  "back": "The modifier dangles: it says the bells were climbing. After an opening describing phrase and its comma, the very next noun must be who or what the phrase describes: 'Climbing the tower stairs, the visitors heard the bells.' The rule holds anywhere: a describing phrase sits next to what it describes."
+ },
+ {
+  "topicSlug": "sat-verbs-modifiers-parallelism",
+  "front": "Does this modifier dangle? 'Raised on a fishing boat, the author's stories are full of storms.'",
+  "back": "Yes. This is the possessive trap: the noun after the comma is 'stories', and stories were not raised on a boat. 'The author's' only describes them. Start with the person: 'Raised on a fishing boat, the author fills every story with storms.'"
+ },
+ {
+  "topicSlug": "sat-verbs-modifiers-parallelism",
+  "front": "Fix the list: 'The class spent the morning sorting shells, labeling jars, and they drew maps.'",
+  "back": "Change 'they drew' to 'drawing'. Items joined by 'and' or 'or' must share one grammatical form: all -ing words, all 'to' verbs, all past-tense verbs or all nouns. Check by reading each item straight after the lead-in words."
+ },
+ {
+  "topicSlug": "sat-verbs-modifiers-parallelism",
+  "front": "Which is right? 'The guide spoke both in Spanish and ___ (English / in English).'",
+  "back": "'In English'. Paired words ('both ... and', 'either ... or', 'neither ... nor', 'not only ... but also', 'not ... but') need the same form after each half. 'Both' is followed by 'in' + noun, so 'and' must be too."
+ },
+ {
+  "topicSlug": "sat-verbs-modifiers-parallelism",
+  "front": "Fix the comparison: 'The beak of a toucan is longer than a parrot.'",
+  "back": "It compares a beak with a bird. Compare like with like: 'longer than that of a parrot' or 'longer than a parrot's'. 'That of' stands in for a singular noun and 'those of' for a plural one."
+ },
+ {
+  "topicSlug": "sat-verbs-modifiers-parallelism",
+  "front": "Which is right? 'Mount Elbrus is higher than (any peak / any other peak / that of any other peak) in Europe.'",
+  "back": "'Any other peak'. Elbrus is itself a peak in Europe, so without 'other' it is compared with a group that includes it. The two sides are already the same kind of thing (a peak and a peak), so adding 'that of' is an over-correction."
+ },
+ {
+  "topicSlug": "sat-verbs-modifiers-parallelism",
+  "front": "Which small word completes each phrase? 'as fast ___ a horse', 'regarded ___ a classic', 'capable ___ flight'.",
+  "back": "'As fast as', 'regarded as', 'capable of'. Comparison words come in set pairs: 'as ... as', and 'more', 'less' or '-er' with 'than'. Some words take one fixed partner ('attributed to', 'differ from'); when the options change only that small word, choose the standard partner."
+ },
+ {
+  "topicSlug": "sat-verbs-modifiers-parallelism",
+  "front": "Which is right? 'The three (sisters / sister's / sisters') shop sells only candles.'",
+  "back": "'Sisters''. An apostrophe shows ownership and never makes a plural. One owner takes 's (the sister's shop); several owners take s' (the sisters' shop). A plural that owns nothing has no apostrophe: the sisters met."
+ },
+ {
+  "topicSlug": "sat-verbs-modifiers-parallelism",
+  "front": "Its or it's? 'The glacier has lost half of ___ ice.' What is the test?",
+  "back": "'Its'. Read the contraction in full: 'lost half of it is ice' fails. 'It's', 'they're' and 'who's' are contractions; 'its', 'their' and 'whose' show ownership. 'Its'' is never a word."
+ }
+]

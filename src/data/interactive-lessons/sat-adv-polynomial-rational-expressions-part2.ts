@@ -39,6 +39,32 @@ Two equal-distance legs at $20$ and $30$ mph do **not** average $25$ mph. Over $
 $4 - x = -(x - 4)$, $y^{2} - x^{2} = -(x^{2} - y^{2})$. In a complex fraction, that single negative is usually the only thing separating the right answer from the top distractor. Whenever a numerator and a denominator contain the same two terms in opposite order, **write the negative sign out explicitly** rather than cancelling in your head.`
     },
     {
+      id: 'prex2-traps-q1',
+      type: 'quiz' as const,
+      question: 'The graph of $f(x) = \\frac{2x^{2} + 2x - 24}{x^{2} - x - 6}$ has a hole at the point $(a, b)$ and a vertical asymptote at $x = c$. What is the value of $b + c$?',
+      options: [
+        '$\\frac{4}{5}$',
+        '$1$',
+        '$\\frac{14}{5}$',
+        '$\\frac{24}{5}$'
+      ],
+      correctAnswer: 0,
+      explanation: 'Factor: $\\frac{2(x + 4)(x - 3)}{(x - 3)(x + 2)}$. The factor $x - 3$ cancels, so the hole is at $a = 3$ with height $b = \\frac{2(7)}{5} = \\frac{14}{5}$, and the factor that stays gives the vertical asymptote $c = -2$. So $b + c = \\frac{14}{5} - 2 = \\frac{4}{5}$. The value $1$ is $a + c$ (the wrong coordinate of the hole), $\\frac{14}{5}$ is $b$ alone, and $\\frac{24}{5}$ comes from using $c = 2$.'
+    },
+    {
+      id: 'prex2-traps-q2',
+      type: 'quiz' as const,
+      question: 'Printer A can finish a print order alone in $x$ hours, and printer B can finish the same order alone in $x + 6$ hours. Running together, the two printers finish the order in $4$ hours. How many hours does printer B take to finish the order alone?',
+      options: [
+        '$4$',
+        '$6$',
+        '$8$',
+        '$12$'
+      ],
+      correctAnswer: 3,
+      explanation: 'Rates add: $\\frac{1}{x} + \\frac{1}{x + 6} = \\frac{1}{4}$. Clearing denominators gives $4(x + 6) + 4x = x(x + 6)$, so $x^{2} - 2x - 24 = 0$ and $(x - 6)(x + 4) = 0$, which means $x = 6$. Printer B takes $x + 6 = 12$ hours (check: $\\frac{1}{6} + \\frac{1}{12} = \\frac{1}{4}$). The value $6$ is printer A, the first number the algebra gives, $4$ is the combined time from the question, and $8$ comes from doubling the combined time.'
+    },
+    {
       id: 'prex2-speed',
       type: 'text' as const,
       content: `### Speed Techniques

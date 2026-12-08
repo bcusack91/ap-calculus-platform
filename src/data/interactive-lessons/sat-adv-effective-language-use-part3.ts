@@ -8,13 +8,7 @@ export const lessonData = {
 
 **Part 3 of 3 — Full Difficulty, Test Pace**
 
-Four questions at genuine 700-800 difficulty. These passages are long, so budget **60 seconds each** — and win the time back with reading order:
-
-1. **Goal sentence first.** Convert it to a structural checklist before touching the notes.
-2. **Options second**, scanned against the checklist. Two-halves goals kill single-half options on sight; audience goals kill options that explain what the audience already knows, or skip what it does not.
-3. **Notes last**, and only to break a tie.
-
-Start the clock.`
+Four questions at full 700-800 difficulty, mixing the archetypes. Allow about **60 seconds each**, and read in this order: the goal first, turned into a checklist; then the options, striking any that lacks a piece the goal requires or tells the audience what it already knows; then the notes, only to break a tie. The option that repeats the most striking note is usually the one built to be picked.`
     },
     {
       id: 'elu-adv-p3-q1',

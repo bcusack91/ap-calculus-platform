@@ -1,0 +1,106 @@
+[
+ {
+  "topicSlug": "sat-geometry-trigonometry-advanced",
+  "front": "Two angles of elevation to the top of a tower are measured from points $d$ apart on the same side of it. How do you set up the height?",
+  "back": "Use two right triangles that share the height $h$. Let $x$ be the distance from the nearer point to the base: $h = x\\tan\\theta_{near}$ and $h = (x + d)\\tan\\theta_{far}$. Set them equal, solve for $x$, then find $h$. Using $d$ as the whole base of one triangle is the most common wrong answer. With $30^{\\circ}$ and $60^{\\circ}$ angles, use the 30-60-90 ratios instead."
+ },
+ {
+  "topicSlug": "sat-geometry-trigonometry-advanced",
+  "front": "Two observers on opposite sides of a balloon, in line with the point below it, sight it at two angles. Do their ground distances add or subtract?",
+  "back": "They add: each ground distance is $\\frac{h}{\\tan\\theta}$, and together they span the gap between the observers. The distances subtract only when both sightings are from the same side. Subtracting here is the planted slip."
+ },
+ {
+  "topicSlug": "sat-geometry-trigonometry-advanced",
+  "front": "From a roof, you know the angle of depression to a shorter building's base and to its roof. How do you find the shorter building's height?",
+  "back": "The base sighting gives the gap between the buildings: your height divided by the tangent of that angle. The roof sighting gives the drop: the gap times the tangent of that angle. The building's height is your height minus the drop, and the drop itself is a planted option."
+ },
+ {
+  "topicSlug": "sat-geometry-trigonometry-advanced",
+  "front": "A stem gives $\\sin A = \\frac{9}{41}$ and a hypotenuse of $82$, then asks for area or perimeter.",
+  "back": "The ratio gives the shape ($9$-$40$-$41$) and the hypotenuse gives the size. The scale factor is $82 \\div 41 = 2$, so the legs are $18$ and $80$. The unscaled triangle's area or perimeter is always among the options.",
+  "renameFrom": "A stem gives $\\sin A = \\frac{8}{17}$ and a hypotenuse of $68$, then asks for area or perimeter."
+ },
+ {
+  "topicSlug": "sat-geometry-trigonometry-advanced",
+  "front": "Which Pythagorean triples should be instant recognition at this tier?",
+  "back": "$3$-$4$-$5$, $5$-$12$-$13$, $7$-$24$-$25$, $8$-$15$-$17$, $9$-$40$-$41$, and $20$-$21$-$29$. Recognizing one turns a two-minute problem into a ten-second one, because the third side arrives without any Pythagorean arithmetic."
+ },
+ {
+  "topicSlug": "sat-geometry-trigonometry-advanced",
+  "front": "The base of a ladder is pulled farther from the wall. How do you find how far the top slides down?",
+  "back": "The ladder's length is fixed, so the new height is $\\sqrt{L^{2} - (\\text{new base})^{2}}$; subtract it from the old height. The angle has changed, so the old angle no longer applies. The top does not drop as far as the base moves, and that distance is planted."
+ },
+ {
+  "topicSlug": "sat-geometry-trigonometry-advanced",
+  "front": "A stem reads $\\sin(\\text{expression}_1) = \\cos(\\text{expression}_2)$.",
+  "back": "The angles are complementary: the two expressions sum to $90$ degrees. The trap answers come from setting the expressions equal to each other, or summing them to $180$. Both produce clean integers, which is why they are believable."
+ },
+ {
+  "topicSlug": "sat-geometry-trigonometry-advanced",
+  "front": "In a right triangle with acute angles $D$ and $F$, how are the trig ratios of $F$ related to those of $D$?",
+  "back": "$\\sin F = \\cos D$, $\\cos F = \\sin D$, and $\\tan F = \\frac{1}{\\tan D}$, because the side opposite one angle is adjacent to the other. So $\\cos D = \\frac{2}{7}$ gives $\\sin F = \\frac{2}{7}$ with no further work."
+ },
+ {
+  "topicSlug": "sat-geometry-trigonometry-advanced",
+  "front": "A line parallel to one side of a triangle cuts it, with $AD:DB = 3:4$. What is the area ratio, and what is the trap?",
+  "back": "Convert part-to-part into part-to-whole first: $AD:AB = 3:7$, so the small triangle has $\\frac{9}{49}$ of the whole area. The quadrilateral is the whole triangle minus the small one, $\\frac{40}{49}$. Squaring $3:4$ gives the planted $\\frac{9}{16}$.",
+  "renameFrom": "A line parallel to one side of a triangle cuts it, with $AD:DB = 3:2$. What is the area ratio, and what is the trap?"
+ },
+ {
+  "topicSlug": "sat-geometry-trigonometry-advanced",
+  "front": "Two similar figures, and the item gives the DIFFERENCE of their areas rather than either area.",
+  "back": "With linear factor $k$, the areas are $A$ and $k^{2}A$, so the difference is $(k^{2} - 1)A$. For $k = 4$, the difference is $15A$. Dividing the difference by $k^{2}$, or using $k - 1$ in place of $k^{2} - 1$, gives the planted answers."
+ },
+ {
+  "topicSlug": "sat-geometry-trigonometry-advanced",
+  "front": "You know a triangle's area from one base. How do you get the altitude to a different side?",
+  "back": "A triangle has one area whichever side is the base, so $h = \\frac{2 \\times \\text{Area}}{\\text{that side}}$. For a right triangle with legs $6$ and $8$, the area is $24$ and the altitude to the hypotenuse is $\\frac{48}{10} = 4.8$. Dividing the area by the side without doubling is the planted slip."
+ },
+ {
+  "topicSlug": "sat-geometry-trigonometry-advanced",
+  "front": "A point with one unknown coordinate is a given distance from a known point. How many values does the distance equation give?",
+  "back": "Two: the equation becomes $(\\text{difference})^{2} = \\text{number}$, so take both square roots. A condition such as $a < 0$ picks one; with no condition, both count. The answer built from the rejected value is always an option."
+ },
+ {
+  "topicSlug": "sat-geometry-trigonometry-advanced",
+  "front": "$M$ is the midpoint of $\\overline{AB}$ and you know $A$ and $M$. How do you recover $B$?",
+  "back": "$B = 2M - A$. Computing $M - A$ instead is a planted option, as is reporting the distance from $M$ (rather than from $B$) to whatever point the question names."
+ },
+ {
+  "topicSlug": "sat-geometry-trigonometry-advanced",
+  "front": "A point is a set distance along a line of slope $\\frac{8}{15}$ from a known point. What is the fast route?",
+  "back": "Read the slope as a step: $15$ across and $8$ up covers $17$ units. Divide the distance by $17$ to count the steps, then add the scaled step to the starting point in the stated direction. The change in a coordinate, without the start added, is planted."
+ },
+ {
+  "topicSlug": "sat-geometry-trigonometry-advanced",
+  "front": "A point is equidistant from $A$ and $B$. Where must it lie?",
+  "back": "On the perpendicular bisector of $\\overline{AB}$: the line through the midpoint with the negative-reciprocal slope. Intersect it with the other line the point is on. If the point is on an axis, set the two squared distances equal instead; the squares cancel."
+ },
+ {
+  "topicSlug": "sat-geometry-trigonometry-advanced",
+  "front": "'How far is the point from the line?' in the $xy$-plane: which distance does the question mean?",
+  "back": "The perpendicular distance: the shortest segment from the point to the line meets it at a right angle, so its slope is the negative reciprocal of the line's. Find where that perpendicular meets the line, then use the distance formula. The vertical and horizontal distances to the line are longer and are offered as options.",
+  "renameFrom": "'How far is the tower from the straight road?' in the $xy$-plane: which distance does the question mean?"
+ },
+ {
+  "topicSlug": "sat-geometry-trigonometry-advanced",
+  "front": "You need the area of a triangle or quadrilateral given only its vertices in the $xy$-plane.",
+  "back": "Look for a horizontal or vertical side to use as the base: its length is a plain difference of coordinates, and the height is the perpendicular gap to the opposite vertex. If no side is level, draw the smallest rectangle around the figure and subtract the right triangles in its corners. Forgetting the $\\frac{1}{2}$ on a triangle is a standing distractor."
+ },
+ {
+  "topicSlug": "sat-geometry-trigonometry-advanced",
+  "front": "Triangle $ABP$ is formed by two lines that meet at $P$ and by the $y$-axis, which the lines hit at $A$ and $B$. What are its base and height?",
+  "back": "The base lies on the $y$-axis: the difference of the two $y$-intercepts. The height is the distance from $P$ to that axis, which is the size of its $x$-coordinate, not its $y$-coordinate. For a triangle on the $x$-axis the roles swap."
+ },
+ {
+  "topicSlug": "sat-geometry-trigonometry-advanced",
+  "front": "Three vertices of a rectangle are given. How do you tell which two segments are sides?",
+  "back": "Check slopes: the two segments whose slopes are negative reciprocals meet at the right angle, so they are the sides. The third segment is the diagonal. Treating the diagonal as a side, or answering for the triangle on the three points, gives the planted options."
+ },
+ {
+  "topicSlug": "sat-geometry-trigonometry-advanced",
+  "front": "You have computed a correct number in a hard geometry item. What is the last check before choosing an answer?",
+  "back": "Reread the last line of the question. The planted options are values from one step early: a leg when the perimeter was asked, the small triangle when the quadrilateral was asked, the area when a cost or a count was asked. A price per meter means perimeter, and a price per square meter means area.",
+  "renameFrom": "You have computed a correct number in a hard geometry item. What is the last check before bubbling?"
+ }
+]

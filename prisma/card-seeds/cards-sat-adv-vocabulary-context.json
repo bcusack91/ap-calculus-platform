@@ -1,0 +1,96 @@
+[
+ {
+  "topicSlug": "sat-vocabulary-context-advanced",
+  "front": "The sentence defines the blank after a colon or dash. How do you use that definition?",
+  "back": "Treat it as a contract: every clause of the definition must be true of the word you choose, and the word must claim nothing the definition does not. The same contract holds for an appositive after a comma or a clause after 'that is.' Test each option clause by clause, never against your overall impression of the text."
+ },
+ {
+  "topicSlug": "sat-vocabulary-context-advanced",
+  "front": "A defined blank has two options that point the right way, one of them harsher or more final than the other. Which do you take?",
+  "back": "The one that matches the definition exactly. An option stronger, harsher or more final than the definition is wrong even when it points the right way: if the text says a plan was 'set aside for now,' then 'shelved' fits and 'abandoned' claims too much."
+ },
+ {
+  "topicSlug": "sat-vocabulary-context-advanced",
+  "front": "Two choices both 'basically mean useless' on a colon-defined blank. How do you split them?",
+  "back": "Stop paraphrasing loosely; that is what makes them look alike. Ask which defect the definition names: wrong content, missing content, a slant, or a lack of real power or effect. The option that names a different defect attacks the wrong target: a map that is accurate but leaves out half the roads is incomplete, not inaccurate."
+ },
+ {
+  "topicSlug": "sat-vocabulary-context-advanced",
+  "front": "The sentence reads '...has served to ______ the problem rather than to end it.' What does the scaffold tell you?",
+  "back": "The blank is the middle move: something real happened, short of the extreme the sentence rejects. Predict what kind of change it was (smaller, narrower, later, elsewhere, or with conditions attached) before reading the options. Cross out any option that means the rejected word and any option that means nothing changed.",
+  "renameFrom": "The sentence reads '...served to ______ the claim rather than to overturn it.' What does the scaffold tell you?"
+ },
+ {
+  "topicSlug": "sat-vocabulary-context-advanced",
+  "front": "On a 'rather than X' item, one option is a synonym of X. Why is it there, and what else do you cross out?",
+  "back": "It is planted for the reader who stops at the first piece of evidence, and it is always wrong because the sentence rejects X. Also cross out the overshoot the other way: an option claiming a change the details deny, such as 'faster' when the amount stayed the same."
+ },
+ {
+  "topicSlug": "sat-vocabulary-context-advanced",
+  "front": "Which wordings set up the same middle-move blank as 'rather than'?",
+  "back": "'Not X so much as ______,' 'less to X than to ______,' 'has not X; it has ______,' and 'whether it X or merely ______ it.' Each rejects an extreme X and asks for the smaller move the details support. Find the rejected word first, then predict the move."
+ },
+ {
+  "topicSlug": "sat-vocabulary-context-advanced",
+  "front": "The sentence says something 'is not ______ in the way X is,' or calls it 'less a ______ than a Y.' Which distractor is deadliest?",
+  "back": "The word that truly describes the subject. A negated blank names a quality the author denies, so an option the passage affirms makes the sentence say the opposite. Mark the negation first, then fill the blank with the quality the comparison defines.",
+  "renameFrom": "The sentence says the text is 'not ______ in the way a riddle is.' Which distractor is deadliest?"
+ },
+ {
+  "topicSlug": "sat-vocabulary-context-advanced",
+  "front": "The sentence reads '______, not X' or 'better called ______ than X,' and both words fit the surface fact. How do you choose?",
+  "back": "The blank and the denied word describe the same fact in two ways, and the blank is the reading the evidence supports. Find the cause or detail the text gives (a speaker who pauses to choose each word is measured, not hesitant), and reject any option that cannot stand opposite X on the same scale."
+ },
+ {
+  "topicSlug": "sat-vocabulary-context-advanced",
+  "front": "The blank takes 'on'/'with'/'of' and three choices are idiomatic with that preposition. How do you decide?",
+  "back": "Idiom eliminates nothing when several options take the same preposition. Name the relation the passage shows in plain words (depends on, fits with, points to, unaffected by, at the same time as, belongs only to). Then choose the option that states that relation and claims no more."
+ },
+ {
+  "topicSlug": "sat-vocabulary-context-advanced",
+  "front": "Two options differ in whether they claim one thing caused or shaped another. How do you choose?",
+  "back": "Look for evidence of cause: contact, a mechanism, or an effect that appears only where the cause does. If the text shows only timing or resemblance, take the weaker word (preceded, accompanied, paralleled). A causal word such as 'produced' or 'inspired' then claims more than the text supports.",
+  "renameFrom": "How do you choose between 'influence' and 'anticipate' for someone whose ideas predate a later theory?"
+ },
+ {
+  "topicSlug": "sat-vocabulary-context-advanced",
+  "front": "No colon, no 'rather than': the blank in the last sentence names what the earlier sentences add up to. What is the method?",
+  "back": "This is the summary blank. List the facts, say in your own words what they have in common, and only then read the options. The answer must be true of every sentence, not just the most vivid one."
+ },
+ {
+  "topicSlug": "sat-vocabulary-context-advanced",
+  "front": "On a summary blank, each wrong option fits one of the facts. How do you catch it?",
+  "back": "Test every option against every fact; a wrong option fits one fact and breaks another. A tower clock that still chimes each noon though no one has climbed the tower in years is 'unattended,' while 'broken' fits the empty tower and breaks the daily chime."
+ },
+ {
+  "topicSlug": "sat-vocabulary-context-advanced",
+  "front": "You want to eliminate 'appreciate' because it means 'be grateful.' What's the check first?",
+  "back": "Check the word's less common sense before crossing it out: appreciate can mean to recognize or register, as in 'appreciate a difference.' Hard items use plain words in second senses, such as discount (set aside as unreliable), check (slow or stop), sound (well founded) and want (lack). An elimination based on the everyday sense can throw away the answer."
+ },
+ {
+  "topicSlug": "sat-vocabulary-context-advanced",
+  "front": "Two options point the same way and differ only in strength (suggests / establishes). How do you pick the rung?",
+  "back": "Think in ladders: suggests, supports, establishes; questions, doubts, rejects. Careful authors hedge and concede, so the answer is usually a lower rung than your first instinct. Quote the phrase that forbids the stronger word before you choose."
+ },
+ {
+  "topicSlug": "sat-vocabulary-context-advanced",
+  "front": "Authors admit their result's weaknesses yet call for a follow-up study. Which wrong option is built for the critical reader?",
+  "back": "The bottom-rung word, such as meaningless or worthless: the flaws are real, but authors who want a follow-up think the result is worth pursuing. The answer is a middle rung, such as 'promising but unproven.' The top rung (conclusive) fails too, since no one who lists weaknesses stands on it."
+ },
+ {
+  "topicSlug": "sat-vocabulary-context-advanced",
+  "front": "Before checking answer choices on a hard fill-in, what should you predict?",
+  "back": "A phrase, not a single word: 'present but secondary,' 'moved, not stopped,' 'slow because careful.' A phrase captures the exact shade the text supports; a one-word prediction often matches two options."
+ },
+ {
+  "topicSlug": "sat-vocabulary-context-advanced",
+  "front": "What counts as a legitimate elimination on a hard vocabulary item?",
+  "back": "Quoting the phrase the option contradicts: 'the town still holds the festival' kills 'abandoned,' and 'she signed it gladly' kills 'reluctant.' 'Doesn't sound right' is not an elimination. If you cannot cite the killing phrase, the option is still alive."
+ },
+ {
+  "topicSlug": "sat-vocabulary-context-advanced",
+  "front": "A passage praises a method for three sentences, then pivots with 'however,' and the blank sits after the pivot. What is the trap?",
+  "back": "Register momentum: distractors match the positive tone of the paragraph, but the blank obeys its own clause. The sentence containing the blank outranks the paragraph containing the sentence. Locate the blank relative to the pivot before judging tone.",
+  "renameFrom": "A passage praises a method for three sentences, then pivots with 'however' — and the blank sits after the pivot. What's the trap?"
+ }
+]

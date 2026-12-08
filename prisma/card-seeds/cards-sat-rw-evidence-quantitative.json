@@ -1,0 +1,67 @@
+[
+ {
+  "topicSlug": "sat-evidence-quantitative",
+  "front": "A question gives a text, a table and four options full of numbers. Which four things do you read in the table before any option?",
+  "back": "The title (what was measured), the units, the rows (usually the things compared) and the columns (usually the conditions or years). Then find the claim in the text: it tells you which cells matter."
+ },
+ {
+  "topicSlug": "sat-evidence-quantitative",
+  "front": "What two tests must an option pass on a table question?",
+  "back": "It must be accurate: each number matches its row and column. It must answer the claim: it shows exactly what the text says. Most wrong options pass the first test and fail the second."
+ },
+ {
+  "topicSlug": "sat-evidence-quantitative",
+  "front": "An option states numbers that are true to the table but compares something the text did not ask about. What is this trap called, and can the option be right?",
+  "back": "True but not asked. It cannot be right: accurate is not enough, and the option must show exactly what the claim says."
+ },
+ {
+  "topicSlug": "sat-evidence-quantitative",
+  "front": "The words before a blank tell you which comparison to make. What do you do for 'highest' or 'least', for 'rose' or 'declined', and for 'gap' or 'difference'?",
+  "back": "Highest, most, lowest, least: scan one column. Rose, fell, grew, declined: read one row across two times. More than, gap, difference: subtract two values."
+ },
+ {
+  "topicSlug": "sat-evidence-quantitative",
+  "front": "Is the row with the highest value also the row with the largest increase?",
+  "back": "Often not. The highest value comes from scanning a column, and the largest increase comes from subtracting across each row. Do the subtraction for every row before you decide."
+ },
+ {
+  "topicSlug": "sat-evidence-quantitative",
+  "front": "A table has a column of counts and a column of percents. What does a percent tell you, and what does it not tell you?",
+  "back": "A percent gives a share of a group. It does not say how many. A larger percent of a small group can be fewer than a smaller percent of a large group: 50% of 200 is 100, but 20% of 1,000 is 200."
+ },
+ {
+  "topicSlug": "sat-evidence-quantitative",
+  "front": "What is the finger check, and what does it catch?",
+  "back": "Before you choose, trace each number in your option to its row and its column heading, and redo any subtraction the option gives. It catches misread cells, swapped columns or years, and wrong calculated numbers."
+ },
+ {
+  "topicSlug": "sat-evidence-quantitative",
+  "front": "Why can a single value from a table never support a claim about a change or a difference?",
+  "back": "A change needs two values: before and after, or with and without. One cell, however striking, shows where something stood, not how it moved or how it compares."
+ },
+ {
+  "topicSlug": "sat-evidence-quantitative",
+  "front": "A claim has two parts ('A does this, but B does not'). An option gives accurate data for A only. Is it right?",
+  "back": "No. Half right is wrong. Count the parts of the claim before you read the options, and choose the option that covers every part."
+ },
+ {
+  "topicSlug": "sat-evidence-quantitative",
+  "front": "On a table question that asks for data that weaken a claim, what are the three steps, and which wrong option is most tempting?",
+  "back": "State the claim in your own words, ask what the table should show if the claim is true, then find the row that shows something else. The most tempting wrong option is accurate data that support the claim."
+ },
+ {
+  "topicSlug": "sat-evidence-quantitative",
+  "front": "A claim says something happened at EVERY site or in ALL groups. How much data does it take to weaken it?",
+  "back": "One row that goes the other way, or does not change, is enough. The other rows may all fit the claim."
+ },
+ {
+  "topicSlug": "sat-evidence-quantitative",
+  "front": "A claim says that one thing CAUSED a change. Which data in a table weaken it?",
+  "back": "Look for a group that did not get the cause. If that group changed just as much, something else probably caused the change, and the claim is weakened."
+ },
+ {
+  "topicSlug": "sat-evidence-quantitative",
+  "front": "An option sums up a table with a trend phrase such as 'fell steadily' or 'rose with each step.' How do you check it?",
+  "back": "Check every step in the table, not just the first and last values. If one step goes the other way, the option describes the table wrongly, even when its numbers are real."
+ }
+]

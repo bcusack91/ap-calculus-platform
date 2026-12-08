@@ -1,0 +1,102 @@
+[
+ {
+  "topicSlug": "sat-nonlinear-equations-functions-advanced",
+  "front": "'Line and parabola intersect at exactly one point' with an unknown constant",
+  "back": "Set equal, collect to one side, set discriminant = 0, solve for the parameter. Then KEEP READING: the question usually wants the tangent point's x or y, or applies a sign condition that rejects one parameter value. Every intermediate is a planted choice."
+ },
+ {
+  "topicSlug": "sat-nonlinear-equations-functions-advanced",
+  "front": "Line and parabola have NO points in common: least (or greatest) integer value of the constant",
+  "back": "Set them equal, collect to one side, and solve $b^{2} - 4ac < 0$ as a strict inequality. The boundary value makes the line tangent, which IS a common point, so step to the next integer past it. The same strictness applies to \"exactly two points\" ($> 0$) when you count integer values."
+ },
+ {
+  "topicSlug": "sat-nonlinear-equations-functions-advanced",
+  "front": "Parabola given as $y = a(x - h)^{2} + k$ with $a$ unknown, a point on it, and a tangent line with an unknown constant",
+  "back": "Vertex form first: substitute the point to find $a$, then expand to standard form. Only then set the line equal and put the discriminant at zero. The value of $a$ and the coordinates of the tangent point are the planted choices."
+ },
+ {
+  "topicSlug": "sat-nonlinear-equations-functions-advanced",
+  "front": "Asked for the sum of $y$-coordinates of line-parabola intersections",
+  "back": "The combined quadratic gives the sum of the $x$-coordinates as $-\\frac{b}{a}$ with no factoring. Then use the LINE: for $y = mx + b$, $y_1 + y_2 = m(x_1 + x_2) + 2b$. The $x$-sum itself is the planted choice, and so is adding the line's constant once, not twice."
+ },
+ {
+  "topicSlug": "sat-nonlinear-equations-functions-advanced",
+  "front": "Horizontal line $y = k$ cuts a parabola at two points a given distance apart",
+  "back": "The points straddle the axis of symmetry $x = -\\frac{b}{2a}$ at half the distance each side. Find the axis, step out, evaluate the parabola once. The vertex $y$-value (one-point tangency) is a planted distractor."
+ },
+ {
+  "topicSlug": "sat-nonlinear-equations-functions-advanced",
+  "front": "Radical equation $\\sqrt{\\text{expression}} = x - c$ solved by squaring",
+  "back": "Before solving, note that the other side cannot be negative, so a valid root needs $x \\geq c$. That tells you in advance which root of the quadratic survives. Test the OTHER SIDE, not the sign of the candidate: a negative candidate can be valid, and the value built from the rejected root is always among the choices."
+ },
+ {
+  "topicSlug": "sat-nonlinear-equations-functions-advanced",
+  "front": "Belief that squaring both sides can LOSE solutions",
+  "back": "Squaring only ADDS fake solutions; it never loses real ones. So after squaring, the danger is extra roots, and the fix is checking each root against the original equation (or the sign pre-check), not hunting for missing ones."
+ },
+ {
+  "topicSlug": "sat-nonlinear-equations-functions-advanced",
+  "front": "A coefficient sits in front of the radical, as in $3\\sqrt{x + 1} = x + 3$: what does squaring do to it?",
+  "back": "The coefficient is squared too: $9(x + 1) = x^{2} + 6x + 9$, so $x^{2} - 3x = 0$ and $x = 0$ or $x = 3$ (both check). Squaring to $3(x + 1)$ is the planted slip. Then check each candidate in the original equation as usual."
+ },
+ {
+  "topicSlug": "sat-nonlinear-equations-functions-advanced",
+  "front": "Equation with two radicals, such as $\\sqrt{x + 7} - \\sqrt{x} = 1$: first move",
+  "back": "Move one radical across so each side has one: $\\sqrt{x + 7} = 1 + \\sqrt{x}$. Squaring gives $x + 7 = 1 + 2\\sqrt{x} + x$, the $x$ terms cancel, and $\\sqrt{x} = 3$, so $x = 9$. Then report what is asked: $x$, $\\sqrt{x}$ and the larger radical are all planted."
+ },
+ {
+  "topicSlug": "sat-nonlinear-equations-functions-advanced",
+  "front": "Desmos check for radical equations",
+  "back": "Graph the left side and the right side as two curves. Their intersections are exactly the TRUE solutions: extraneous roots from squaring never show up on the graph. It is the fastest way to confirm which root survives."
+ },
+ {
+  "topicSlug": "sat-nonlinear-equations-functions-advanced",
+  "front": "Desmos check for tangency problems with a parameter",
+  "back": "Type the parabola and the line with a slider for the parameter; slide until the two intersection points merge into one. Read off both the parameter and the tangent point. Use algebra's discriminant for exactness, the slider for confirmation."
+ },
+ {
+  "topicSlug": "sat-nonlinear-equations-functions-advanced",
+  "front": "$|A| = r|B|$ with the variable inside both absolute values, such as $|x - 3| = 2|x + 3|$",
+  "back": "Two cases: same signs, $A = rB$, and opposite signs, $A = -rB$. Here $x = -9$ and $x = -1$, and both check, so the sum is $-10$. Each single-case answer is planted, so solve both cases before answering."
+ },
+ {
+  "topicSlug": "sat-nonlinear-equations-functions-advanced",
+  "front": "$|ax + b| = k + c$ has exactly ONE solution, where $k$ is an unknown constant",
+  "back": "An absolute-value equation has one solution only when the other side is $0$ (two when it is positive, none when it is negative). Set that side to $0$ to get the constant, then solve inside $= 0$ for $x$. Both are planted steps: finish with the combination the question asks for."
+ },
+ {
+  "topicSlug": "sat-nonlinear-equations-functions-advanced",
+  "front": "A variable is confined by $|x - c| \\le r$, and the question asks for the range of a linear function of $x$",
+  "back": "Unwrap to $c - r \\le x \\le c + r$, then put BOTH endpoints through the function. If the function decreases as $x$ increases (negative slope), the endpoints trade places. The unconverted interval and the one missing the constant term are planted."
+ },
+ {
+  "topicSlug": "sat-nonlinear-equations-functions-advanced",
+  "front": "Absolute-value inequality where you divide by a negative coefficient",
+  "back": "Dividing by a negative FLIPS the inequality: $-4|x - 7| \\geq -12$ becomes $|x - 7| \\leq 3$, an inside-the-interval answer. Forgetting the flip gives the outside of the interval. A model such as $y = M - s|x - c|$ with \"at least\" always leads here, to an interval centered on the peak at $x = c$."
+ },
+ {
+  "topicSlug": "sat-nonlinear-equations-functions-advanced",
+  "front": "$|x - c| \\leq r$: which number is the answer — 4 candidates in the choices",
+  "back": "Half-width $r$, endpoints $c - r$ and $c + r$, interval length $2r$, integer count $2r + 1$ (for integers $c$ and $r$). All appear as choices. Underline whether the stem asks for a length, an endpoint, or a count before finishing."
+ },
+ {
+  "topicSlug": "sat-nonlinear-equations-functions-advanced",
+  "front": "Counting integers in a closed interval $[a, b]$",
+  "back": "The count is $b - a + 1$, not $b - a$. The test plants $b - a$ every time. For strict inequalities, shrink to the integers strictly inside first, then apply the $+1$ rule to the surviving endpoints."
+ },
+ {
+  "topicSlug": "sat-nonlinear-equations-functions-advanced",
+  "front": "Items come off a line in sequence, the $n$th measuring a linear expression in $n$, and one is rejected when $|\\text{value} - \\text{target}| > \\text{tolerance}$: how many of the first $N$ are rejected?",
+  "back": "Write the kept range, then turn BOTH bounds into bounds on $n$. Count the kept items with last $-$ first $+ 1$ and subtract from $N$. The kept count, a one-bound count and the count without the $+1$ are all planted."
+ },
+ {
+  "topicSlug": "sat-nonlinear-equations-functions-advanced",
+  "front": "\"Each hour or part of an hour\" versus \"each full hour\", with a maximum or minimum charge",
+  "back": "\"Or part of\" rounds the count UP; \"each full\" rounds it DOWN. Price each customer separately, and apply the maximum (cap) or the \"never less than\" floor last, after the arithmetic. Rounding the other way and skipping the cap are the planted totals."
+ },
+ {
+  "topicSlug": "sat-nonlinear-equations-functions-advanced",
+  "front": "Two-rate (tiered) bill: you know the total and need the quantity",
+  "back": "Price exactly $N$ units first, fees included. If the bill is higher, subtract that amount, divide the remainder by the second rate, and add $N$ back. The units beyond $N$ alone and the whole bill divided by one rate are planted; against a flat rate, each unit beyond $N$ differs by just the gap between the rates."
+ }
+]

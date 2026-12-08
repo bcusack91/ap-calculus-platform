@@ -86,6 +86,19 @@ Whichever one the question names, the others are the wrong choices. **Label each
       explanation: 'Factor both parts: $\\frac{(x+7)(x-5)}{(x-5)(x+5)}$. The common factor $x - 5$ cancels, so there is a hole at $x = 5$ and the simplified rule is $\\frac{x+7}{x+5}$. The hole\'s height is $\\frac{5+7}{5+5} = \\frac{12}{10} = \\frac{6}{5}$, so the hole is at $\\left(5, \\frac{6}{5}\\right)$ and the sum is $5 + \\frac{6}{5} = \\frac{31}{5}$. The traps: $\\frac{6}{5}$ is the $y$-coordinate alone, the natural end of the computation. $5$ is the $x$-coordinate alone. $-5$ is the VERTICAL ASYMPTOTE — the excluded value whose factor did not cancel, which is a different feature of the same graph.'
     },
     {
+      id: 'prex1-q1b',
+      type: 'quiz' as const,
+      question: 'The graph of $f(x) = \\frac{3x^{2} - 12x - 15}{x^{2} - 3x - 10}$ has exactly one $x$-intercept and one $y$-intercept. What is the sum of the $x$-coordinate of the $x$-intercept and the $y$-coordinate of the $y$-intercept?',
+      options: [
+        '$-\\frac{5}{2}$',
+        '$\\frac{1}{2}$',
+        '$\\frac{5}{2}$',
+        '$\\frac{13}{2}$'
+      ],
+      correctAnswer: 1,
+      explanation: 'Factor: $\\frac{3(x-5)(x+1)}{(x-5)(x+2)}$. The factor $x - 5$ cancels, so $x = 5$ is a hole, not an intercept, and the only $x$-intercept is $x = -1$. The $y$-intercept is $f(0) = \\frac{-15}{-10} = \\frac{3}{2}$, so the sum is $-1 + \\frac{3}{2} = \\frac{1}{2}$. Using the hole at $x = 5$ as the $x$-intercept gives $\\frac{13}{2}$, subtracting instead of adding gives $\\frac{5}{2}$, and losing the sign of $f(0)$ gives $-\\frac{5}{2}$.'
+    },
+    {
       id: 'prex1-equations',
       type: 'text' as const,
       content: `### Archetype 2: Extraneous Solutions
@@ -179,6 +192,19 @@ This archetype has exactly three planted outcomes: keeping the extraneous root, 
       ],
       correctAnswer: 2,
       explanation: 'The domain requires $x \\ne 4$. Multiplying every term by $x - 4$ gives $3x = 2(x - 4) + 12$, so $3x = 2x + 4$ and $x = 4$. That single candidate is exactly the excluded value, so it is extraneous and must be discarded; no candidates remain, and the equation has NO solution. The traps: $x = 4$ is the extraneous root itself, kept by anyone who never wrote down the domain restriction. $x = -4$ is a sign slip on that same root. $x = \\frac{14}{3}$ comes from multiplying only the fraction on the right by $x - 4$ and leaving the $2$ untouched, giving $3x = 2 + 12$.'
+    },
+    {
+      id: 'prex1-q2b',
+      type: 'quiz' as const,
+      question: 'Solve $\\frac{x + 1}{x - 3} = \\frac{12}{x^{2} - 3x}$.',
+      options: [
+        '$x = -4$',
+        '$x = 3$',
+        '$x = -4$ and $x = 3$',
+        'There is no solution.'
+      ],
+      correctAnswer: 0,
+      explanation: 'Since $x^{2} - 3x = x(x - 3)$, the excluded values are $x = 0$ and $x = 3$. Multiplying both sides by $x(x - 3)$ gives $x(x + 1) = 12$, so $x^{2} + x - 12 = 0$ and $(x + 4)(x - 3) = 0$. The candidate $x = 3$ is excluded, and $x = -4$ checks: both sides equal $\\frac{3}{7}$. Keeping $x = 3$ gives the answer with two values, and discarding $x = -4$ as well gives "no solution."'
     },
     {
       id: 'prex1-context',
@@ -287,6 +313,19 @@ If a ratio's top rises $10$ percent and its bottom rises $25$ percent, the ratio
       explanation: 'Current level: $\\frac{7200 + 15x}{x} = 45$ gives $7200 + 15x = 45x$, so $30x = 7200$ and $x = 240$ classes. Target level: $\\frac{7200 + 15x}{x} = 33$ gives $7200 + 15x = 33x$, so $18x = 7200$ and $x = 400$ classes. The increase is $400 - 240 = 160$ additional classes. The traps: $400$ is the new production level — the natural end of the second computation, and the answer to a question that was not asked. $240$ is the current level. $640$ adds the two levels instead of subtracting them.'
     },
     {
+      id: 'prex1-q3b',
+      type: 'quiz' as const,
+      question: 'The members of a robotics club split a $\\$900$ entry fee evenly. If $5$ more members join, each member pays $\\$9$ less. How much does each member pay, in dollars, after the $5$ new members join?',
+      options: [
+        '$20$',
+        '$25$',
+        '$36$',
+        '$45$'
+      ],
+      correctAnswer: 2,
+      explanation: 'With $n$ members at the start, $\\frac{900}{n} - \\frac{900}{n + 5} = 9$. Clearing denominators gives $4{,}500 = 9n(n + 5)$, so $n^{2} + 5n - 500 = 0$, which factors as $(n + 25)(n - 20) = 0$, and $n = 20$. After the new members join there are $25$ members, and each pays $\\frac{900}{25} = 36$ dollars. The value $45$ is the cost per member BEFORE they join, and $20$ and $25$ are numbers of members, not dollars.'
+    },
+    {
       id: 'prex1-manipulation',
       type: 'text' as const,
       content: `### Archetype 4: Algebraic Manipulation Under Time Pressure
@@ -296,6 +335,32 @@ If a ratio's top rises $10$ percent and its bottom rises $25$ percent, the ratio
 - **Negative exponents.** Rewrite first: $\\frac{x^{-1} - y^{-1}}{x^{-2} - y^{-2}} = \\frac{\\frac{y - x}{xy}}{\\frac{(y - x)(y + x)}{x^{2}y^{2}}} = \\frac{xy}{x + y}$. At $x = 3$, $y = 6$ that is $2$.
 - **Factor theorem.** "$\\frac{x^{2}+kx-12}{x-4}$ has no remainder" means the numerator is $0$ at $x = 4$: $16 + 4k - 12 = 0$, so $k = -1$ and the quotient is $x + 3$. Then answer whatever is actually asked about the quotient — $k$ itself is a choice.
 - **Counting after canceling.** $\\frac{n^{2} - 64}{n - 8} = n + 8$ for $n \\neq 8$. For $1 \\leq n \\leq 20$, the values with $n + 8 \\leq 20$ are $n = 1$ through $12$, minus the excluded $n = 8$: $11$ values, not $12$.`
+    },
+    {
+      id: 'prex1-manipulation-q1',
+      type: 'quiz' as const,
+      question: 'For $x \\ne -2$, the expression $\\frac{3x^{2} + kx - 8}{x + 2}$ is equivalent to $3x + b$, where $k$ and $b$ are constants. What is the value of $k + b$?',
+      options: [
+        '$-4$',
+        '$-2$',
+        '$2$',
+        '$6$'
+      ],
+      correctAnswer: 1,
+      explanation: 'Dividing with no remainder means the numerator is $0$ at $x = -2$: $12 - 2k - 8 = 0$, so $k = 2$. Then $3x^{2} + 2x - 8 = (x + 2)(3x - 4)$, so $b = -4$ and $k + b = -2$. The values $2$ and $-4$ are $k$ alone and $b$ alone, and $6$ comes from writing the quotient as $3x + 4$.'
+    },
+    {
+      id: 'prex1-manipulation-q2',
+      type: 'quiz' as const,
+      question: 'For nonzero numbers $x$ and $y$ with $x^{2} \\ne y^{2}$, which expression is equivalent to $\\frac{x^{-1} + y^{-1}}{x^{-2} - y^{-2}}$?',
+      options: [
+        '$\\frac{xy}{x + y}$',
+        '$\\frac{xy}{x - y}$',
+        '$\\frac{y - x}{xy}$',
+        '$\\frac{xy}{y - x}$'
+      ],
+      correctAnswer: 3,
+      explanation: 'Rewrite with positive exponents: the top is $\\frac{y + x}{xy}$ and the bottom is $\\frac{y^{2} - x^{2}}{x^{2}y^{2}} = \\frac{(y - x)(y + x)}{x^{2}y^{2}}$. Dividing, the factor $y + x$ cancels and leaves $\\frac{xy}{y - x}$. Check with $x = 2$, $y = 6$: $\\frac{2/3}{2/9} = 3$ and $\\frac{12}{4} = 3$. Writing the bottom as $x^{2} - y^{2}$ over $x^{2}y^{2}$ flips the sign and gives $\\frac{xy}{x - y}$, and cancelling $y - x$ instead of $y + x$ gives $\\frac{xy}{x + y}$.'
     }
   ]
 };

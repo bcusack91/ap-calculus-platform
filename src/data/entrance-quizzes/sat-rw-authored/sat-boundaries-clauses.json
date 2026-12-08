@@ -1,0 +1,44 @@
+[
+  {
+    "part": 1,
+    "question": "The lighthouse at Cape Brenner was built in ______ still guides fishing boats into the harbor every night.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": ["1871, it", "1871 it", "1871. It", "1871 and, it"],
+    "correctAnswer": 2,
+    "explanation": "Each side of the blank can stand alone as a sentence, so a period is legal. A comma alone between two complete clauses is a comma splice, and no mark at all is a run-on. A comma belongs before \"and,\" not after it."
+  },
+  {
+    "part": 1,
+    "question": "Sofia Marin trained as an ______ she is best known for the furniture she designed in the 1960s.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": ["architect but,", "architect, but", "architect; but,", "architect but"],
+    "correctAnswer": 1,
+    "explanation": "A complete clause stands on each side of \"but,\" so a comma goes before the conjunction. With no mark, two complete clauses run together. A comma after \"but\" is on the wrong side, and a semicolon does not pair with a conjunction."
+  },
+  {
+    "part": 2,
+    "question": "The bread that made the village bakery famous calls for only three ______ flour, water, and salt.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": ["ingredients; flour", "ingredients. Flour", "ingredients — flour", "ingredients flour"],
+    "correctAnswer": 2,
+    "explanation": "The left side is a complete clause and the right side is a list that names the three ingredients, so a single dash (used like a colon) introduces it. A semicolon and a period both need a complete clause on the right, and a list is not one. With no mark, the list runs into the clause."
+  },
+  {
+    "part": 2,
+    "question": "The footbridge was designed to last a ______ engineers closed it after only thirty years.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": ["century, however,", "century; however,", "century however", "century, however"],
+    "correctAnswer": 1,
+    "explanation": "\"However\" is a linking word, not a conjunction, and a complete clause stands on each side of it, so a semicolon goes before it and a comma after. Commas alone make a comma splice, and no marks at all make a run-on."
+  },
+  {
+    "part": 3,
+    "question": "Because the river froze earlier than usual that ______ barges carrying grain were stranded upstream until spring.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": ["winter. The", "winter; the", "winter: the", "winter, the"],
+    "correctAnswer": 3,
+    "explanation": "The words before the blank are a subordinate clause opened by \"Because,\" and a subordinate clause that comes first is followed by a comma. A period, a semicolon and a colon each need a complete clause on the left, and a \"Because\" clause is not one."
+  },
+  {
+    "part": 3,
+    "question": "The orchestra had to tune ______ the hall's heating system raised the temperature on stage.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": ["again. After", "again; after", "again after", "again, after,"],
+    "correctAnswer": 2,
+    "explanation": "\"After the hall's heating system raised the temperature on stage\" is a subordinate clause that follows its main clause, so no mark is needed. A period would leave the \"after\" clause standing alone, and a semicolon needs a complete clause on its right. A comma after \"after\" separates the word from its own clause."
+  }
+]

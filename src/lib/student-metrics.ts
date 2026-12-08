@@ -411,6 +411,31 @@ type LoadOpts = { range: MetricsRange; classroomId: string | null; now?: Date }
 
 const scopeWhere = (classroomId: string | null) => (classroomId ? { classroomId } : {})
 
+type ScopedReviewLog = { userId: string; rating: FlashcardRating; durationMs: number | null; wasNew: boolean; intervalBefore: number; reviewedAt: Date }
+
+/**
+ * Review-log rows in scope. A class's scope is every review of a card that is
+ * in the student's deck for that class, whichever deck they reviewed it in
+ * (owner, 2026-12-07: a card has one memory across decks, so reviewing in
+ * Personal is credited to the class), plus anything reviewed in the class deck.
+ */
+async function reviewLogsInScope(userIds: string[], classroomId: string | null, since: Date | null): Promise<ScopedReviewLog[]> {
+  const select = { userId: true, flashcardId: true, classroomId: true, rating: true, durationMs: true, wasNew: true, intervalBefore: true, reviewedAt: true } as const
+  const when = since ? { reviewedAt: { gte: since } } : {}
+  if (!classroomId) return prisma.flashcardReviewLog.findMany({ where: { userId: { in: userIds }, ...when }, select })
+  const deck = await prisma.flashcardProgress.findMany({
+    where: { userId: { in: userIds }, context: `class:${classroomId}` },
+    select: { userId: true, flashcardId: true },
+  })
+  const inDeck = new Set(deck.map((d) => `${d.userId}|${d.flashcardId}`))
+  const cardIds = [...new Set(deck.map((d) => d.flashcardId))]
+  const logs = await prisma.flashcardReviewLog.findMany({
+    where: { userId: { in: userIds }, ...when, OR: [{ classroomId }, { flashcardId: { in: cardIds } }] },
+    select,
+  })
+  return logs.filter((l) => l.classroomId === classroomId || inDeck.has(`${l.userId}|${l.flashcardId}`))
+}
+
 async function overdueCount(userId: string, classroomId: string | null, now: Date): Promise<number> {
   return prisma.flashcardProgress.count({
     where: {
@@ -437,10 +462,7 @@ export async function loadStudentMetrics(userId: string, opts: LoadOpts): Promis
       where: { userId, ...scope, day: { gte: new Date(dayKey(weekSince)) } },
       select: { day: true, surface: true, seconds: true, courseSlug: true },
     }),
-    prisma.flashcardReviewLog.findMany({
-      where: { userId, ...scope, ...(since ? { reviewedAt: { gte: since } } : {}) },
-      select: { rating: true, durationMs: true, wasNew: true, intervalBefore: true, reviewedAt: true },
-    }),
+    reviewLogsInScope([userId], opts.classroomId, since),
     overdueCount(userId, opts.classroomId, now),
     prisma.questionActivity.findMany({
       where: { userId, ...scope, ...(since ? { answeredAt: { gte: since } } : {}) },
@@ -578,22 +600,12 @@ export async function loadClassMetrics(
   const scope = scopeWhere(opts.classroomId)
   const users = { userId: { in: userIds } }
 
-  const [time, reviews, reviewTimes, questions, exits, overdue] = await Promise.all([
+  const [time, reviewLogs, questions, exits, overdue] = await Promise.all([
     prisma.activeTimeDaily.findMany({
       where: { ...users, ...scope, ...(since ? { day: { gte: new Date(dayKey(since)) } } : {}) },
       select: { userId: true, day: true, seconds: true },
     }),
-    prisma.flashcardReviewLog.groupBy({
-      by: ['userId', 'rating'],
-      where: { ...users, ...scope, ...(since ? { reviewedAt: { gte: since } } : {}) },
-      _count: { _all: true },
-    }),
-    prisma.flashcardReviewLog.groupBy({
-      by: ['userId'],
-      where: { ...users, ...scope, durationMs: { not: null }, ...(since ? { reviewedAt: { gte: since } } : {}) },
-      _sum: { durationMs: true },
-      _count: { _all: true },
-    }),
+    reviewLogsInScope(userIds, opts.classroomId, since),
     prisma.questionActivity.groupBy({
       by: ['userId'],
       where: { ...users, ...scope, ...(since ? { answeredAt: { gte: since } } : {}) },
@@ -622,16 +634,16 @@ export async function loadClassMetrics(
     const t = time.filter((r) => r.userId === userId)
     const activeSeconds = t.reduce((n, r) => n + r.seconds, 0)
     const activeDays = new Set(t.filter((r) => r.seconds > 0).map((r) => dayKey(r.day))).size
-    const rv = reviews.filter((r) => r.userId === userId)
-    const reviewCount = rv.reduce((n, r) => n + r._count._all, 0)
-    const again = rv.find((r) => r.rating === 'AGAIN')?._count._all ?? 0
-    const timed = reviewTimes.find((r) => r.userId === userId)
+    const rv = reviewLogs.filter((r) => r.userId === userId)
+    const reviewCount = rv.length
+    const again = rv.filter((r) => r.rating === 'AGAIN').length
+    const timedRows = rv.filter((r) => r.durationMs != null)
     const q = questions.find((r) => r.userId === userId)
     const answered = q?._sum.answered ?? 0
     const correct = q?._sum.correct ?? 0
     const od = overdue.find((r) => r.userId === userId)?._count._all ?? 0
-    const timedCount = timed?._count._all ?? 0
-    const timedMs = timed?._sum.durationMs ?? 0
+    const timedCount = timedRows.length
+    const timedMs = timedRows.reduce((n, r) => n + (r.durationMs ?? 0), 0)
 
     const flags: ClassStudentRow['flags'] = []
     if (timedCount >= RUSHING_MIN_REVIEWS && timedMs / timedCount < RUSHING_AVG_MS) flags.push('rushing')

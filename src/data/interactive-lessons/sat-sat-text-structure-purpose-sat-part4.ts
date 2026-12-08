@@ -8,49 +8,46 @@ export const satTextStructurePurposePart4Data = {
 
 **Part 4 of 7 — What Job Does This Sentence Do?**
 
-Function questions point at one sentence (or a phrase, or the last two sentences) and ask: *"Which choice best describes the function of [this part] in the text as a whole?"*
+Function questions point at one sentence (or the last two sentences, or a quoted phrase) and ask: *"Which choice best describes the function of [this part] in the text as a whole?"*
 
-A sentence's function is always **relative to the sentences around it**. The same sentence can be evidence in one text and a counterargument in another.
+A sentence's function is always **relative to the sentences around it**.
 
 ### The Common Jobs
 
-| Function | Typical cues | What it does for its neighbors |
-|---|---|---|
-| Background / context | dates, "for decades," setting | Sets up what follows |
-| Claim | "argues," "the best explanation is" | States a position the text supports |
-| Evidence | data, a study, "researchers found" | Backs up a claim |
-| Example / illustration | "for instance," "one case," a named instance | Makes a general point concrete |
-| Concession | "admittedly," "to be sure," "may be true," "while deserved" | Grants a point before turning away from it |
-| Counterclaim | "some argue," "critics say" | Presents a view the author will answer |
-| Qualification | "only," "at least in," "however, this applies to" | Limits the scope of a claim |
-| Pivot / challenge | "but," "yet," "however," "in fact" | Turns the text toward its real point |
-| Explanation | "because," "the reason," "this happens when" | Gives a cause or mechanism |
-| Implication / conclusion | "thus," "in other words," "this suggests" | Draws out what the earlier sentences mean |
+| Function | Typical cues |
+|---|---|
+| Evidence | data, a study, "researchers found" |
+| Example | "for instance," a named case |
+| Concession | "admittedly," "to be sure," "may be true" |
+| Qualification | "only," "at least in," "however, this applies to" |
+| Pivot / challenge | "but," "yet," "however," "in fact" |
+| Heading off an objection | "this is not to say," "one might think" |
+| Implication | "thus," "in other words," "this suggests" |
 
-### Two Tests That Find the Function
+### Two Tests
 
-1. **The deletion test.** Imagine the sentence gone. What would the text lose? A missing example leaves a claim unsupported; a missing concession makes the author sound one-sided.
-2. **The receipt test.** Look at the **next** sentence. It usually shows what the target sentence was for: a concession is followed by "But..."; a counterclaim is followed by a rebuttal; a claim is followed by evidence.`,
+1. **The deletion test.** Imagine the sentence gone. What would the text lose?
+2. **The receipt test.** Read the **next** sentence. It shows what the target was for.
+
+### Worked Example
+
+> (1) A building material can shape the look of an entire city. (2) Much of central Bath, England, is built from a single honey-colored limestone quarried in the nearby hills. (3) Cheap to haul downhill and easy to carve, the stone went into houses and churches alike.
+
+**Which choice best describes the function of the second sentence in the text as a whole?**
+
+| Choice | Verdict |
+|---|---|
+| It gives a specific case of the general statement made in the first sentence. | **Correct.** Delete it and the claim in sentence 1 has no instance |
+| It states that central Bath is built largely from one kind of limestone. | **Content, not function.** It only repeats the sentence |
+| It explains why builders in Bath chose the stone for so many buildings. | **Wrong target.** That is the job of sentence 3 |
+| It presents an exception to the pattern that the first sentence describes. | **Reversed.** Bath fits the pattern |`,
     },
     {
       id: 'tsp4-quiz',
       type: 'multiple-choice' as const,
-      content: '**Practice: Naming the Job** 🎯',
+      content: `**Practice: Naming the Job**`,
       exercise: {
         questions: [
-          {
-            question: `Some people assume that plants need soil to grow. Hydroponic farms prove otherwise. At one farm outside Denver, lettuce grows with its roots dangling in trays of flowing water enriched with nutrients, and the farm harvests a new crop every four weeks.
-
-Which choice best describes the function of the third sentence in the text as a whole?`,
-            options: [
-              `It presents the assumption that the second sentence goes on to challenge.`,
-              `It gives a specific example that supports the claim made in the second sentence.`,
-              `It explains why the farm near Denver decided to stop growing its lettuce in soil.`,
-              `It describes a problem with lettuce harvests that hydroponic farms have not yet solved.`,
-            ],
-            correctAnswer: 1,
-            explanation: `The second sentence claims hydroponic farms prove plants don't need soil, and the third sentence backs that claim with a concrete case (lettuce growing in nutrient water). The assumption is stated in the first sentence, not the third. The text never says the farm once used soil, and a harvest every four weeks is a success, not a problem.`,
-          },
           {
             question: `Electric scooters have been blamed for cluttering sidewalks in many cities. That complaint is not without merit. But a two-year study in one midsize city found that most scooter trips replaced car trips rather than walks, cutting traffic in the busiest parts of downtown.
 
@@ -83,35 +80,34 @@ Which choice best describes the function of the second sentence in the text as a
     {
       id: 'tsp4-text2',
       type: 'text' as const,
-      content: `## Worked Example: Functions in a Five-Move Text
+      content: `## Worked Example: Functions in a Four-Move Text
 
 > (1) The violin maker Antonio Stradivari is often said to have used a secret varnish. (2) Chemists who have analyzed flakes of it have found mostly ordinary ingredients: oils, resins, and pigments that any workshop of his time could buy. (3) What sets his instruments apart, these chemists suggest, may lie beneath the varnish. (4) The wood itself appears to have been treated with minerals, possibly to protect it from worms, which would have changed how it vibrates.
 
-| Sentence | Function | Receipt (what the next sentence does with it) |
-|---|---|---|
-| 1 | Presents a popular belief | Sentence 2 tests the belief |
-| 2 | Evidence **against** the belief | Sentence 3 redirects the search |
-| 3 | Pivot to a new possibility | Sentence 4 supports it |
-| 4 | Evidence **for** the new possibility | (end of text) |
+Jobs: (1) popular belief; (2) evidence **against** it; (3) pivot to a new possibility; (4) evidence **for** that possibility.
 
-**Q: What is the function of sentence 2?**
-- ✅ *It presents findings that cast doubt on a popular explanation.*
-- ❌ *It explains why Stradivari chose ordinary ingredients.* (content the text never gives)
-- ❌ *It provides evidence that the varnish was secret.* (reverses the relationship)
-- ❌ *It introduces the wood treatment described later.* (that is sentence 3's and 4's job)
+**Which choice best describes the function of the second sentence in the text as a whole?**
 
-### Three Function Traps
-
-| Trap | What it looks like |
+| Choice | Verdict |
 |---|---|
-| Content, not function | The choice restates what the sentence says ("It states that chemists found oils") instead of naming its job |
-| Right job, wrong target | "Supports the claim in sentence 1" when the sentence actually supports sentence 3 |
-| Concession read as retraction | Treating "That praise, while deserved" as the author giving up the argument |`,
+| It presents findings that cast doubt on a popular explanation. | **Correct.** It answers sentence 1 and sets up the pivot |
+| It explains why Stradivari chose ordinary ingredients. | **Off the page.** No reason for his choice is given |
+| It provides evidence that the varnish was secret. | **Reversed.** The findings point the other way |
+| It introduces the wood treatment described later. | **Wrong target.** That is the job of sentences 3 and 4 |
+
+### Which Sentence Is the Target?
+
+The stem may number a sentence, quote it, or ask about "the last sentence" or "the last two sentences."
+
+- **A first sentence** usually sets up: background, a common view, or the claim to be supported.
+- **A last sentence** usually closes: an implication, a limit, or a verdict.
+- **A very short sentence** ("That view is mistaken.") is usually a pivot or a verdict.
+- **A concession** ("while deserved") grants a point; it does not give up the argument.`,
     },
     {
       id: 'tsp4-quiz2',
       type: 'multiple-choice' as const,
-      content: '**Advanced Practice: Function in Context** 🎯',
+      content: `**Advanced Practice: Function in Context**`,
       exercise: {
         questions: [
           {
@@ -126,19 +122,6 @@ Which choice best describes the function of the sentence "They are vivid, detail
             ],
             correctAnswer: 0,
             explanation: `Coming right after "treated... as a reliable record," the sentence lists qualities that explain the trust, and the next sentence ("They are also... partly copied") challenges that trust. Okafor's evidence is the matching passages, not the diaries' vividness; the study's finding is the copying; and the sentence describes the diaries, not the travel book.`,
-          },
-          {
-            question: `Animals that live in caves often lose traits they no longer need. The Mexican tetra is a striking case. Populations of this fish that live in dark caves have lost their eyes entirely, while members of the same species living in nearby rivers still have working eyes.
-
-Which choice best describes the function of the third sentence in the text as a whole?`,
-            options: [
-              `It presents an exception to the general pattern described in the first sentence.`,
-              `It explains why fish that live in rivers need working eyes more than cave fish do.`,
-              `It introduces a second species for comparison with the Mexican tetra.`,
-              `It provides details showing how the tetra illustrates the pattern stated earlier.`,
-            ],
-            correctAnswer: 3,
-            explanation: `Sentence 1 states a pattern (cave animals lose unneeded traits), sentence 2 names the tetra as a case, and sentence 3 supplies the details that make it a case: cave populations lost their eyes. That fits the pattern rather than breaking it. The river fish belong to the same species, and no reason for their need for eyes is given.`,
           },
           {
             question: `Ancient Roman concrete has survived two thousand years of seawater that would crumble most modern concrete within decades. Researchers studying samples from Roman harbor walls found that seawater seeping into the concrete reacted with volcanic ash in the mix, growing new mineral crystals that filled cracks as they formed. The material, in other words, grew stronger the longer it was exposed to the sea.
@@ -159,19 +142,24 @@ Which choice best describes the function of the last sentence in the text as a w
     {
       id: 'tsp4-dropdown',
       type: 'dropdown-select' as const,
-      content: '**Function Check** — Select the correct answer.',
+      content: `**Function Check** — Select the correct answer.`,
       exercise: {
         dropdowns: [
-          '"Admittedly" or "To be sure" usually signals a [concession|conclusion|definition|new topic]',
-          'A sentence saying a finding holds "only" for some group [qualifies a claim|proves a claim|introduces a counterexample|summarizes the text]',
-          'To find a sentence\'s function, ask what the text would [lose if the sentence were deleted|gain from a longer sentence|look like with no title|say about the author]',
-          'A choice that restates what a sentence says rather than what it does is usually [a trap|correct|the best summary|partly right]',
+          `"Admittedly" or "To be sure" usually signals a [concession|conclusion|definition|new topic]`,
+          `A sentence saying a finding holds "only" for some group [qualifies a claim|proves a claim|introduces a counterexample|summarizes the text]`,
+          `To find a sentence's function, ask what the text would [lose if the sentence were deleted|gain from a longer sentence|look like with no title|say about the author]`,
+          `A choice that restates what a sentence says rather than what it does is usually [a trap|correct|the best summary|partly right]`,
         ],
-        correctAnswers: ['concession', 'qualifies a claim', 'lose if the sentence were deleted', 'a trap'],
-        hint1: 'Granting a point before turning = concession.',
-        hint2: '"Only" narrows a claim.',
-        hint3: 'Function = the job the sentence does for the others.',
-        explanation: '"Admittedly" signals a concession, "only" qualifies, the deletion test reveals a sentence\'s job, and a choice that merely restates content misses the function.',
+        correctAnswers: [
+          `concession`,
+          `qualifies a claim`,
+          `lose if the sentence were deleted`,
+          `a trap`,
+        ],
+        hint1: `Granting a point before turning = concession.`,
+        hint2: `"Only" narrows a claim.`,
+        hint3: `Function = the job the sentence does for the others.`,
+        explanation: `"Admittedly" signals a concession, "only" qualifies, the deletion test reveals a sentence's job, and a choice that merely restates content misses the function.`,
       },
     },
     {
@@ -181,13 +169,9 @@ Which choice best describes the function of the last sentence in the text as a w
 
 | Concept | Rule |
 |---|---|
-| Function is relative | Judge a sentence by what it does for its neighbors |
 | Deletion test | What would the text lose without it? |
 | Receipt test | The next sentence shows what the target sentence was for |
-| Common jobs | Background, claim, evidence, example, concession, counterclaim, qualification, pivot, explanation, implication |
-| Traps | Content not function; right job, wrong target; concession read as retraction |
-
-*Next: Purpose and Structure in Literary Texts →*`,
+| Position | First sentences set up; last sentences close; short sentences turn |`,
     },
   ],
 }

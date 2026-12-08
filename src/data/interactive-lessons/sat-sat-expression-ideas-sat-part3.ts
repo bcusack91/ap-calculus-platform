@@ -4,155 +4,134 @@ export const satExpressionPart3Data = {
     {
       id: 'ei3-intro',
       type: 'text' as const,
-      content: `# Transitions II: Cause, Addition, Example, and Sequence
+      content: `# Transitions
 
-**Part 3 of 7 — Transitions: Cause, Addition, Example, and Sequence**
+**Part 2 of 3 — Cause, Addition, Example, Similarity, and Sequence**
 
-Part 2 covered the "but" family. The other transition families each carry a specific promise about the second sentence. Check whether the text keeps that promise.
+Each transition family makes a promise about the sentence that follows it. Find the choice whose promise the text keeps.
 
 ### The Families and Their Promises
 
 | Family | Transitions | The second sentence must… |
 |---|---|---|
-| **Cause → effect** | therefore, thus, consequently, as a result, accordingly | be a **result** of the first |
-| **Addition** | moreover, furthermore, in addition, additionally, also | add **another point** pushing the same way |
+| **Cause and effect** | therefore, thus, consequently, as a result, accordingly | be a **result** of the first |
+| **Addition** | moreover, furthermore, in addition, additionally | add a **separate point** that pushes the same way |
+| **Example** | for example, for instance | give **one case** of the first sentence's general claim |
 | **Similarity** | similarly, likewise | show a **different subject** doing a parallel thing |
-| **Example** | for example, for instance | give a **specific case** of the first sentence's general claim |
-| **Restatement** | in other words, that is | say the **same thing** more plainly |
-| **Sequence** | first, next, then, subsequently, finally | describe the **next step or event** in time |
+| **Sequence** | first, next, then, finally | give the **next step** or event |
 
 ### Check the Direction of Cause and Effect
 
-"Therefore," "thus," and "as a result" introduce the **effect**. If the second sentence gives the **reason** for the first, those words run backward.
+Cause words introduce the **effect**. "A late frost killed the orchard's blossoms. *As a result*, the fall harvest was small" works. Swap the two sentences and it runs backward: the second sentence would be the *reason*, not the result.
 
-- ✅ "The river flooded the valley. *As a result*, farmers lost most of their crops." (flood → crop loss)
-- ❌ "Farmers lost most of their crops. *As a result*, the river flooded the valley." (crop loss did not cause the flood)
+### Worked Example: Addition, Example, or Cause?
 
-### Example vs. Addition vs. Similarity
+> Clay roof tiles last far longer than wooden shingles, often for a century or more. ______ they do not burn, an advantage in regions prone to wildfire.
+>
+> Which choice completes the text with the most logical transition?
+>
+> For example, · Therefore, · Moreover, · Similarly,
 
-- **Example:** the second sentence is one *instance* of the first. "Some birds cannot fly. *For instance*, the ostrich runs rather than flies."
-- **Addition:** the second sentence is a *new, separate point*. "Cycling to work saves money on fuel. *Moreover*, it builds exercise into the day."
-- **Similarity:** the second sentence is about a *different subject* that behaves the same way. "Dolphins find prey by echolocation. *Similarly*, many bats hunt by listening for echoes."`
+**In your own words:** one advantage of clay tiles (they last), then a second, separate advantage (they do not burn).
+
+- **Moreover,** is correct: a new point, same direction.
+- **For example,** fails: not burning is not a case of lasting a long time.
+- **Therefore,** fails: lasting a century does not make a tile fireproof.
+- **Similarly,** fails: it needs a different subject, and both sentences are about clay tiles.
+
+### Worked Example: A Second Point, or a Result?
+
+> A new express route cut the bus trip downtown from 50 minutes to 30. ______ ridership on the line rose by a fifth within a year.
+>
+> Moreover, · As a result, · For instance, · Similarly,
+
+Ask whether the first sentence *explains* the second. The shorter trip is why more people rode, so **As a result,** is correct. **Moreover,** is the trap: it would present ridership as an unrelated second fact and hide the link between the two.`
     },
     {
       id: 'ei3-quiz',
       type: 'multiple-choice' as const,
-      content: '**Transition Families Practice** 🎯',
+      content: '**Transition Families Practice**',
       exercise: {
         questions: [
           {
-            question: `Beavers build dams that slow the flow of streams. ______ the water behind a dam spreads out and soaks into the surrounding soil, creating wetlands. Which choice completes the text with the most logical transition?`,
-            options: ['As a result,', 'For example,', 'Nevertheless,', 'Previously,'],
-            correctAnswer: 0,
-            explanation: `Slowing the stream is what makes the water spread out and form wetlands, so the second sentence is an effect of the first: "As a result" fits. The wetlands are not an instance of dam building, nothing is being overcome, and "Previously" would put the wetlands before the dams.`
+            question: `When the Erie Canal opened in 1825, the cost of shipping a ton of grain from Buffalo to New York City fell by about 90 percent. ______ farmers near the Great Lakes could now sell their crops in eastern cities at a profit, and settlement in the region grew quickly.
+
+Which choice completes the text with the most logical transition?`,
+            options: ['Nevertheless,', 'Consequently,', 'For instance,', 'Similarly,'],
+            correctAnswer: 1,
+            explanation: `Cheaper shipping is what made eastern markets profitable for these farmers, so the second sentence is an effect of the first: "Consequently" fits. Nothing in the second sentence pushes against the first ("Nevertheless"). The farmers' profits are a result of the lower cost, not one case of it ("For instance"), and they are not a separate, parallel situation ("Similarly").`
           },
           {
-            question: `Some animals change color with the seasons. ______ the snowshoe hare grows a white coat each fall and a brown one each spring. Which choice completes the text with the most logical transition?`,
-            options: ['For instance,', 'Consequently,', 'Nevertheless,', 'Finally,'],
-            correctAnswer: 0,
-            explanation: `The first sentence makes a general claim, and the snowshoe hare is one specific animal that does exactly that, so "For instance" fits. The hare's coat is not caused by other animals changing color, nothing about it pushes against the claim, and nothing marks it as the last step in a sequence.`
+            question: `Planting trees along city streets lowers summer temperatures by shading the pavement. ______ street trees absorb rainwater that would otherwise flood storm drains.
+
+Which choice completes the text with the most logical transition?`,
+            options: ['For instance,', 'Consequently,', 'In contrast,', 'Moreover,'],
+            correctAnswer: 3,
+            explanation: `The second sentence adds a separate benefit of street trees, so "Moreover" fits. Absorbing rainwater is a different benefit, not an instance of lower temperatures ("For instance"), and it is not caused by shading the pavement ("Consequently"). Both sentences praise street trees, so there is no contrast.`
           }
         ]
-      }    },
+      }
+    },
     {
       id: 'ei3-text2',
       type: 'text' as const,
-      content: `## Deep Dive: Keeping Each Family's Promise
+      content: `## Scope, Time, and Purpose
 
-### Worked Example 1: Cause or Addition?
+### Worked Example: Example or Similarity?
 
-"Many cities are replacing old streetlights with LED bulbs. ______ one large city cut its streetlight energy use by more than half after switching."
+> Some trees depend on fire to reproduce. ______ the cones of the lodgepole pine are sealed with resin and release their seeds only when a wildfire melts them open.
+>
+> Which choice completes the text with the most logical transition?
+>
+> Similarly, · For instance, · As a result, · In addition,
 
-| Candidate | Promise | Kept? |
-|---|---|---|
-| For example, | The city is one case of the general trend | ✅ One city that switched to LEDs |
-| Moreover, | A separate, new point | ❌ It is the same point, narrowed to one city |
-| As a result, | Sentence 2 is caused by sentence 1 | ❌ Other cities switching did not cut this city's energy use |
-| In contrast, | A different subject behaving differently | ❌ The city follows the trend |
+**In your own words:** sentence one makes a general claim about *some trees*. The lodgepole pine is one of those trees.
 
-### Worked Example 2: Similarity vs. Example
+- **For instance,** is correct: one case of the general claim.
+- **Similarly,** fails: the lodgepole is not a second subject beside "some trees"; it belongs to them.
+- **As a result,** fails: other trees' need for fire does not cause the lodgepole's cones to be sealed.
+- **In addition,** fails: sentence two is the same point made specific, not a new point.
 
-| Text | Right choice | Why |
-|---|---|---|
-| "Dolphins find prey by echolocation. ___ many bats hunt by listening for echoes." | Similarly, | Bats are not dolphins; they are a parallel case |
-| "Some mammals find prey by echolocation. ___ many bats hunt by listening for echoes." | For example, | Bats are one of the mammals the claim covers |
+Change the first sentence to "The jack pine depends on fire to reproduce," and the lodgepole becomes a *different* tree doing a parallel thing: "Similarly." Read the first sentence for its **scope**. A general claim invites an example; a claim about one subject invites a parallel.
 
-One word in sentence 1 changes the answer. Read the first sentence for its **scope**: a general claim invites an example; a claim about one specific subject invites a parallel.
+### Time: Next, Finally, Meanwhile
 
-### Worked Example 3: Sequence and Restatement
-
-| Text | Right choice |
+| Transition | Use it when… |
 |---|---|
-| "The bakers first mixed the dough. ___ they left it to rise for two hours." | Next, |
-| "Many deep-sea fish are bioluminescent. ___ they produce their own light through chemical reactions." | In other words, |
+| next, then | the second sentence is the following step |
+| finally | it is the **last** step of a process already under way |
+| meanwhile | two things happen during the **same period**, usually to two subjects |
 
-### Direction Check for Cause and Effect
+"Through the 1890s, one team dug the tunnel from the north. *Meanwhile*, a second team dug from the south."
 
-| Order in the text | "As a result" correct? |
-|---|---|
-| Cause, then effect | ✅ Yes |
-| Effect, then cause | ❌ No; the second sentence is the reason, not the result |
-| Two unrelated facts | ❌ No; nothing causes anything |`
+### Purpose: To That End
+
+Sentence one states a **goal**; sentence two states an action taken to reach it. "The town wants to halve its landfill waste within ten years. *To that end*, it has begun collecting food scraps for composting." The action is a step toward the goal, not a result or an example of it.`
     },
     {
       id: 'ei3-quiz2',
       type: 'multiple-choice' as const,
-      content: '**Transition Families Challenge** 🎯',
+      content: '**Transition Families Challenge**',
       exercise: {
         questions: [
           {
-            question: `Octopuses can change the color of their skin in a fraction of a second to blend in with their surroundings. ______ cuttlefish use pigment cells in their skin to match the rocks and sand around them. Which choice completes the text with the most logical transition?`,
+            question: `Octopuses can change the color of their skin in a fraction of a second to blend in with their surroundings. ______ cuttlefish use pigment cells in their skin to match the rocks and sand around them.
+
+Which choice completes the text with the most logical transition?`,
             options: ['Similarly,', 'Therefore,', 'For instance,', 'Still,'],
             correctAnswer: 0,
-            explanation: `Cuttlefish are a different animal doing a parallel thing, so "Similarly" fits. Cuttlefish camouflage is not caused by octopus camouflage, cuttlefish are not an instance of octopuses, and nothing is overcome.`
+            explanation: `Cuttlefish are a different animal doing a parallel thing, so "Similarly" fits. "For instance" would work only if the first sentence made a general claim that covered cuttlefish, and it is about octopuses alone. Cuttlefish camouflage is not caused by octopus camouflage ("Therefore"), and nothing is overcome ("Still").`
           },
           {
-            question: `To make paper by hand, workers first beat plant fibers into a watery pulp. ______ they lift a fine screen up through the pulp, catching a thin layer of fibers that dries into a sheet. Which choice completes the text with the most logical transition?`,
-            options: ['After that,', 'Instead,', 'Similarly,', 'For example,'],
-            correctAnswer: 0,
-            explanation: `"First" in the opening sentence starts a process, and lifting the screen is the following step, so "After that" fits. The screen step does not replace the pulp step, it is not a parallel case, and it is not an example of beating fibers.`
-          },
-          {
-            question: `Planting trees along city streets lowers summer temperatures by shading the pavement. ______ street trees absorb rainwater that would otherwise flood storm drains. Which choice completes the text with the most logical transition?`,
-            options: ['Moreover,', 'In contrast,', 'Consequently,', 'For instance,'],
-            correctAnswer: 0,
-            explanation: `The second sentence adds a separate benefit of street trees, so "Moreover" fits. Absorbing rainwater does not contradict cooling, it is not caused by shading, and it is a different benefit rather than an instance of lower temperatures.`
+            question: `In the mid-1870s, Alexander Graham Bell was working in Boston on a device that could send speech over a wire. ______ in Chicago, Elisha Gray was designing a similar device of his own; papers describing both inventions reached the patent office on the same day in 1876.
+
+Which choice completes the text with the most logical transition?`,
+            options: ['Afterward,', 'As a result,', 'Meanwhile,', 'For example,'],
+            correctAnswer: 2,
+            explanation: `Two inventors in two cities were working during the same period, which the same-day filings confirm, so "Meanwhile" fits. "Afterward" would place Gray's work later than Bell's, which the same-day filings rule out. Gray's work was independent of Bell's, so it is neither a result of it nor an example of it.`
           }
         ]
       }
-    },
-    {
-      id: 'ei3-dropdown',
-      type: 'dropdown-select' as const,
-      content: '**Transition Families Check** — Select the correct answer.',
-      exercise: {
-        dropdowns: [
-          '"Therefore" introduces [a result|a reason|an example|a contrast]',
-          '"The dam slowed the stream. ___, wetlands formed." [As a result|For example|However|Similarly]',
-          '"Many spiders spin webs to catch prey. ___, the orb weaver builds a new spiral web each night." [For instance|Therefore|In contrast|Meanwhile]',
-          '"Similarly" needs [a second subject doing a parallel thing|a cause followed by its effect|a claim followed by an exception|one step followed by the next]'
-        ],
-        correctAnswers: ['a result', 'As a result', 'For instance', 'a second subject doing a parallel thing'],
-        hint1: 'Therefore = so.',
-        hint2: 'Slowing the water is what creates the wetlands.',
-        hint3: 'The orb weaver is one of the many web-spinning spiders.',
-        explanation: '"Therefore" introduces a result. The dam causes the wetlands ("As a result"). The orb weaver is one case of the general claim ("For instance"). "Similarly" needs a different subject behaving in a parallel way.'
-      }
-    },
-    {
-      id: 'ei3-summary',
-      type: 'text' as const,
-      content: `## Part 3 Summary
-
-| Family | Promise to check |
-|---|---|
-| Cause → effect | Sentence 2 is the result, and the direction is right |
-| Addition | Sentence 2 is a new point pushing the same way |
-| Similarity | A different subject behaves in a parallel way |
-| Example | Sentence 2 is one case of sentence 1's general claim |
-| Restatement | Sentence 2 says the same thing more plainly |
-| Sequence | Sentence 2 is the next step or event |
-
-*Next: Rhetorical Synthesis — Reading the Goal →*`    }
+    }
   ]
 };

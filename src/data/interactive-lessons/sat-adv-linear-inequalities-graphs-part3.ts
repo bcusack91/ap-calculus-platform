@@ -8,28 +8,24 @@ export const lessonData = {
 
 **Part 3 of 3 — Four Questions, Full Difficulty**
 
-Target pace: **75 seconds per question**.
+Target pace: **75 seconds per question**. Before you start each one:
 
-Pre-flight checklist:
-
-1. Count the constraints. **Every one of them must be used or consciously ruled out.**
-2. Requirement $\\rightarrow$ round up. Budget/capacity $\\rightarrow$ round down. Say it before you round.
-3. Strict inequality $\\rightarrow$ the boundary itself is OUT.
-
-Start the clock.`
+1. Count the conditions. Every one must be used or shown not to matter.
+2. A goal rounds up and a cap rounds down. A strict inequality excludes its boundary.
+3. Read the last sentence again: least or greatest, one quantity or the total, a value or a count.`
     },
     {
       id: 'advlig3-q1',
       type: 'quiz' as const,
-      question: `A technician performs inspections that take 22 minutes each during a 7-hour shift that includes two required 20-minute breaks. Policy requires at least 12 and at most 20 inspections per shift. What is the greatest number of inspections the technician can complete in one shift?`,
+      question: `A technician performs inspections that take $22$ minutes each during a $7$-hour shift that includes two required $20$-minute breaks. Policy requires at least $12$ and at most $20$ inspections per shift. What is the greatest number of inspections the technician can complete in one shift?`,
       options: ['$17$', '$18$', '$19$', '$20$'],
       correctAnswer: 0,
-      explanation: 'Working time: $7 \\times 60 - 2 \\times 20 = 420 - 40 = 380$ minutes. Then $380 \\div 22 = 17.27$, and capacity rounds DOWN: $17$ inspections ($374$ minutes used). The policy bounds are consistent ($12 \\le 17 \\le 20$). The traps: $18$ rounds up and would need $396$ minutes. $19$ ignores the breaks ($420 \\div 22 = 19.09$, rounded down). $20$ is the policy cap, which the clock never lets the technician reach — a stated bound is not automatically attainable.'
+      explanation: `Working time is $7(60) - 2(20) = 380$ minutes, and $380 \\div 22 = 17.27$, so the technician completes $17$ inspections, which is within the policy range. $18$ rounds up and would need $396$ minutes. $19$ is $420 \\div 22$ rounded down, which ignores the breaks, and $20$ is the policy cap, which the clock does not allow.`
     },
     {
       id: 'advlig3-q2',
       type: 'quiz' as const,
-      question: `A florist makes $b$ bouquets and $w$ wreaths. She can make at most 60 items in total. Each bouquet uses 5 roses and each wreath uses 8 roses, and at most 400 roses are available. She must make at least 15 wreaths. Which system represents these conditions?`,
+      question: `A florist makes $b$ bouquets and $w$ wreaths. She can make at most $60$ items in total. Each bouquet uses $5$ roses and each wreath uses $8$ roses, and at most $400$ roses are available. She must make at least $15$ wreaths. Which system of inequalities represents these conditions?`,
       options: [
         '$b + w \\le 60$, $8b + 5w \\le 400$, $w \\ge 15$',
         '$b + w \\le 60$, $5b + 8w \\le 400$, $w \\le 15$',
@@ -37,7 +33,7 @@ Start the clock.`
         '$b + w \\ge 60$, $5b + 8w \\le 400$, $w \\ge 15$'
       ],
       correctAnswer: 2,
-      explanation: '"At most 60 items" gives $b + w \\le 60$. Roses: $5$ per bouquet and $8$ per wreath with at most $400$ gives $5b + 8w \\le 400$ — the rate must attach to its own variable. "At least 15 wreaths" gives $w \\ge 15$. The $8b + 5w$ option swaps the rose rates between products; the $w \\le 15$ option flips "at least" into an upper bound; the $b + w \\ge 60$ option turns the item cap into a minimum. On system-translation items, check each option against ONE phrase at a time — a single reversed symbol is the entire question.'
+      explanation: `At most $60$ items gives $b + w \\le 60$, roses at $5$ per bouquet and $8$ per wreath give $5b + 8w \\le 400$, and at least $15$ wreaths gives $w \\ge 15$. The system with $8b + 5w$ swaps the rose counts between the two products. The one with $w \\le 15$ turns the minimum into a maximum, and the one with $b + w \\ge 60$ turns the item cap into a minimum.`
     },
     {
       id: 'advlig3-q3',
@@ -45,15 +41,15 @@ Start the clock.`
       question: 'The point $(a, 7)$ is a solution to the system $y < 5x - 3$ and $y \\ge -x + 9$. What is the least possible integer value of $a$?',
       options: ['$2$', '$3$', '$9$', '$10$'],
       correctAnswer: 1,
-      explanation: 'Substitute $y = 7$. First inequality: $7 < 5a - 3$, so $5a > 10$ and $a > 2$ — STRICT, so $a = 2$ is excluded and the least integer is $3$. Second: $7 \\ge -a + 9$, so $a \\ge 2$, which $a = 3$ satisfies. The traps: $2$ is the boundary value the strict inequality throws out. $10$ is the unfinished intermediate from $5a > 10$. $9$ is the intercept of the second boundary line, a number copied from the problem. When the two bounds nearly coincide ($a > 2$ vs. $a \\ge 2$), strictness alone decides the answer.'
+      explanation: `Substituting $y = 7$ gives $7 < 5a - 3$, so $a > 2$, and $7 \\ge -a + 9$, so $a \\ge 2$. Both must hold, and the strict inequality excludes $2$, so the least integer is $3$. $2$ is that excluded boundary value. $10$ is the unfinished step $5a > 10$, and $9$ is a constant copied from the second inequality.`
     },
     {
       id: 'advlig3-q4',
       type: 'quiz' as const,
-      question: `A carpenter builds only benches this month. Each bench requires 12 boards and 16 bolts. He has 300 boards and 360 bolts, and each bench sells for $\\$45$. What is the greatest revenue he can earn?`,
-      options: ['$\\$22$', '$\\$990$', '$\\$1{,}035$', '$\\$1{,}125$'],
-      correctAnswer: 1,
-      explanation: 'Boards allow $300 \\div 12 = 25$ benches; bolts allow $360 \\div 16 = 22.5 \\rightarrow 22$ benches. The bolts bind, so revenue is $22 \\times 45 = \\$990$. The traps: $\\$1{,}125$ prices the board-only limit ($25 \\times 45$), ignoring the binding constraint. $\\$1{,}035$ prices the rounded-UP count ($23 \\times 45$). $\\$22$ is the bench count itself dressed as dollars. Full chain: both constraints, round down, then convert to the asked-for units — three separate places to lose the point.'
+      question: `A warehouse begins a sale with $2{,}400$ units in stock and ships $65$ units per hour. The manager wants the stock at the end of shipping to be at least $500$ units and no more than $1{,}050$ units. What is the least whole number of hours of shipping that meets both conditions?`,
+      options: [`$17$`, `$20$`, `$21$`, `$29$`],
+      correctAnswer: 2,
+      explanation: `The condition is $500 \\le 2{,}400 - 65t \\le 1{,}050$, which gives $1{,}350 \\le 65t \\le 1{,}900$ and $20.77 \\le t \\le 29.23$. The least whole number is $21$, leaving $1{,}035$ units. $20$ rounds down and leaves $1{,}100$ units, above the upper limit. $29$ is the greatest whole number of hours, and $17$ comes from dividing $1{,}050$ by $65$ and rounding up, without subtracting from the starting stock.`
     }
   ]
 };

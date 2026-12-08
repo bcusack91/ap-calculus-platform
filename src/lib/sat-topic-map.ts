@@ -95,7 +95,7 @@ const SAT_PUNCTUATION_TOPICS = new Set([
  * slugs return null.
  */
 export function satBankSlugsForCourseTopic(topicSlug: string): SatBankSlug[] | null {
-  // An Advanced Math topic cut to a one-hour lesson is covered by what covered the topic it was cut from.
+  // A topic cut to a one-hour lesson (math or Reading & Writing) is covered by what covered the topic it was cut from.
   topicSlug = satSplitBase(topicSlug) ?? topicSlug
   if (SAT_MATH_TOPICS.has(topicSlug)) return ['sat-math']
   if (SAT_READING_TOPICS.has(topicSlug)) return ['sat-reading']
@@ -239,6 +239,19 @@ const CURRICULUM_TO_SKILLS: Record<string, string[]> = {
   'sat-sentence-structure': ['sat-skill-form-structure-sense', 'sat-skill-boundaries'],
   'sat-subject-verb-agreement': ['sat-skill-form-structure-sense'],
   'sat-pronoun-agreement': ['sat-skill-form-structure-sense'],
+
+  // --- Reading & Writing cut to one-hour lessons (src/lib/sat-topic-split.ts) ---
+  // Listed by name where the lesson is narrower than the topic it was cut
+  // from; the others fall back to their base topic (satSplitBase) below.
+  'sat-central-ideas': ['sat-skill-central-ideas-details'],
+  'sat-inferences': ['sat-skill-inferences'],
+  'sat-evidence-textual': ['sat-skill-command-of-evidence'],
+  'sat-evidence-quantitative': ['sat-skill-command-of-evidence'],
+  'sat-rhetorical-synthesis': ['sat-skill-rhetorical-synthesis'],
+  'sat-boundaries-clauses': ['sat-skill-boundaries'],
+  'sat-boundaries-supplements': ['sat-skill-boundaries'],
+  'sat-agreement': ['sat-skill-form-structure-sense'],
+  'sat-verbs-modifiers-parallelism': ['sat-skill-form-structure-sense'],
 
   // NOT mapped by design: 'sat-time-management' and other strategy-only topics
   // have no question pool, so no amount of play should complete them.

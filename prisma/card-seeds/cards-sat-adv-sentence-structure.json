@@ -1,0 +1,109 @@
+[
+ {
+  "topicSlug": "sat-sentence-structure-advanced",
+  "front": "Sentence opens with a descriptive phrase ('Having restocked the shelves before dawn,') and the blank is the entire main clause",
+  "back": "Ask who or what did the opener's action, or had it done to it, then read only the subject of each option. The noun the phrase describes must be the first noun after the comma. All four options are usually correct clauses, so do not judge them on style.",
+  "renameFrom": "Sentence opens with a participial phrase ('Having mapped the fault for eleven seasons,') and the blank is the entire main clause"
+ },
+ {
+  "topicSlug": "sat-sentence-structure-advanced",
+  "front": "Opener describes a person, and an option begins with that person's name as a possessive ('Mendez's survey...'). Why is it wrong?",
+  "back": "A possessive only labels the noun after it, so the subject is 'survey', not Mendez. The sentence then says the survey did what only Mendez did. The person must be the subject itself: 'Mendez concluded...'"
+ },
+ {
+  "topicSlug": "sat-sentence-structure-advanced",
+  "front": "Opener describes a thing that people act on ('Carved from a single block of oak,'). Which main clause works?",
+  "back": "The one that puts the thing first, often in the passive: 'the chest was bought by a collector'. The natural active clause with the person first ('a collector bought the chest') says the collector was carved from oak. That smooth active version is the trap."
+ },
+ {
+  "topicSlug": "sat-sentence-structure-advanced",
+  "front": "After an opening modifier, options that begin with the placeholder 'it', an abstract noun ('the discovery'), or an -ing word ('measuring the wall')",
+  "back": "Eliminate them. 'It' refers to nothing, and an abstract noun or -ing word names an idea or an action, never the person or thing the opener describes. Look for the concrete noun that could have done it."
+ },
+ {
+  "topicSlug": "sat-sentence-structure-advanced",
+  "front": "Verb blank 20 words from its subject, plural nouns crowding the blank",
+  "back": "The wrong options agree with the nearest noun, which sits inside a phrase or clause and can never be the subject. Strike prepositional phrases, 'that/which/who' clauses and participle phrases ('built in 1920'), then read subject and verb alone: 'The row [of maples along the fence] needs pruning.'"
+ },
+ {
+  "topicSlug": "sat-sentence-structure-advanced",
+  "front": "Agreement item: three options are plural verb forms and one is singular. What does that pattern suggest?",
+  "back": "Options that share a number are wrong for the same reason, so the odd one out is right whenever it matches the head noun. Still find the head noun to confirm it, and check the tense too, since hard items stack a second test."
+ },
+ {
+  "topicSlug": "sat-sentence-structure-advanced",
+  "front": "'Each of', 'every one of', 'either of', 'neither of' + a plural noun: singular or plural verb?",
+  "back": "Singular. The subject is 'each', 'one', 'either' or 'neither', and the plural noun sits inside the 'of' phrase. 'Neither of the bridges is open' is correct."
+ },
+ {
+  "topicSlug": "sat-sentence-structure-advanced",
+  "front": "'The number of [plural noun]...' is the subject: which verb form?",
+  "back": "Singular, because the number is one figure: 'The number of applicants has doubled.' The plural noun sits inside the 'of' phrase, and a plural verb in a nearby 'that' clause can make a plural form sound right. The verb answers only to 'number'."
+ },
+ {
+  "topicSlug": "sat-sentence-structure-advanced",
+  "front": "Group or quantity noun as the subject ('a committee of judges', 'a series of storms', 'a range of options'): which verb form?",
+  "back": "Singular. Team, committee, collection, series, variety and range each name one group, and the plural noun after 'of' does not count. 'A series of storms has closed the pass.'"
+ },
+ {
+  "topicSlug": "sat-sentence-structure-advanced",
+  "front": "Which tense fills 'By the time the inspectors returned in 1990, the roof ___'?",
+  "back": "Past perfect ('had collapsed'). 'By the time' with a past verb fixes a past moment, and the action was complete before it. 'Has collapsed' measures up to now, not up to 1990, and 'was collapsing' puts the event in progress at that moment.",
+  "renameFrom": "'By the time the team arrived in 1974, the population ___' — which tense?"
+ },
+ {
+  "topicSlug": "sat-sentence-structure-advanced",
+  "front": "'Since the quota was introduced in 2012, the stock ___' — which tense?",
+  "back": "Present perfect ('has recovered'). 'Since' or 'ever since' with a past starting point opens a span that runs to now. The simple past closes the period that 'since' keeps open, and the past perfect needs a later past moment the sentence never gives."
+ },
+ {
+  "topicSlug": "sat-sentence-structure-advanced",
+  "front": "A closed past period ('in 1834', 'in the two years after the vote') with no link to the present: which tense?",
+  "back": "Simple past. The present perfect needs a link to now, and the past perfect needs a second, later past moment; with neither, use the simple past. 'The council has voted in 1998' is not English."
+ },
+ {
+  "topicSlug": "sat-sentence-structure-advanced",
+  "front": "Series item blank after 'asked the volunteers to sort..., to label..., and ___'",
+  "back": "Match the form of the earlier items: infinitive with infinitive ('to pack'). Go back to the frame ('asked the volunteers') and check that each item read alone after it makes a sentence. The traps swap in an -ing word, a new clause or a noun with the same meaning.",
+  "renameFrom": "Series item blank after 'asked them to describe..., to justify..., and ___'"
+ },
+ {
+  "topicSlug": "sat-sentence-structure-advanced",
+  "front": "Series of past-tense verbs ('The pilot checked..., radioed..., and ___'). Why do 'was circling' and 'would circle' fail?",
+  "back": "A series keeps one form, so the third verb is simple past like the first two: 'circled'. 'Was circling' and 'would circle' are real past forms, but they break the list's form. A time phrase such as 'every hour' does not license the switch."
+ },
+ {
+  "topicSlug": "sat-sentence-structure-advanced",
+  "front": "Sentence opens with a place phrase: 'Inside the cellar ___ the barrels of last year's cider.'",
+  "back": "Inversion: the subject comes after the verb. Turn it round ('The barrels...sit inside the cellar') and the subject is plural. The trap verb agrees with a noun in the opening phrase, which is only the object of a preposition; a past-tense setting also rules out present forms.",
+  "renameFrom": "Sentence opens with a place phrase: 'Beneath the floor ___ the foundations...'"
+ },
+ {
+  "topicSlug": "sat-sentence-structure-advanced",
+  "front": "'Neither the coaches nor the referee ___': which subject controls the verb?",
+  "back": "With 'neither...nor' and 'either...or', the verb agrees with the nearer subject, the one after 'nor' or 'or'. Here 'referee' is nearer, so the verb is singular. Items make the first half long and plural, so read only from 'nor' to the blank.",
+  "renameFrom": "'Neither the three towns nor the settlement ___' — which subject controls the verb?"
+ },
+ {
+  "topicSlug": "sat-sentence-structure-advanced",
+  "front": "'The pilot, along with three engineers and a navigator, ___': singular or plural verb?",
+  "back": "Singular. 'Along with', 'together with', 'as well as' and 'in addition to' never make a compound subject; only 'and' does. Strike the phrase between the commas and the singular subject stands alone.",
+  "renameFrom": "'The curator, along with two students and a conservator, ___' — singular or plural verb?"
+ },
+ {
+  "topicSlug": "sat-sentence-structure-advanced",
+  "front": "'Every one of the five wells ___ dry since the drought began': two checks stacked on one blank",
+  "back": "Number and tense. 'Every one of' is singular whatever plural noun follows, and 'since' needs the present perfect, so only 'has run' passes both. Hard items stack two rules so that each wrong option passes one check and fails the other.",
+  "renameFrom": "'Each of the four stations ___ transmitting data ever since' — two checks stacked on one blank"
+ },
+ {
+  "topicSlug": "sat-sentence-structure-advanced",
+  "front": "'Not only for X but also ___' / 'less for X than ___' — what must follow the second half?",
+  "back": "The same form that followed the first marker, very often the same word: 'not only for its speed but also for its range'. In 'not because A but because B' the second 'because' repeats; 'since' means the same but is a change of form. Near-synonyms of the right word are the whole trap list."
+ },
+ {
+  "topicSlug": "sat-sentence-structure-advanced",
+  "front": "'thanked the crew not only for its speed but also ___': why does 'its care' fail when 'for its care' works?",
+  "back": "'For' stands after 'not only', so it belongs to the first half alone and must be repeated after 'but also'. It would carry over only if it stood before the pair: 'thanked the crew for not only its speed but also its care'. Dropping the repeated preposition is the trap."
+ }
+]

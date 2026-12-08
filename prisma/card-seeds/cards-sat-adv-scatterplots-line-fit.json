@@ -1,0 +1,103 @@
+[
+ {
+  "topicSlug": "sat-scatterplots-line-fit-advanced",
+  "front": "Define the residual, and say what its sign means.",
+  "back": "residual $=$ actual $-$ predicted, always in that order. Positive means the point lies above the line; negative means below. Finish with the sign check: say in words whether the actual value is higher or lower than the line says."
+ },
+ {
+  "topicSlug": "sat-scatterplots-line-fit-advanced",
+  "front": "You are given the model, an $x$-value, and the residual, and asked for the ACTUAL $y$.",
+  "back": "actual $=$ predicted $+$ residual. Compute the predicted value first, then add the residual with its sign. A negative residual means the actual value is the smaller one; the prediction itself and the sum with the sign flipped are both planted."
+ },
+ {
+  "topicSlug": "sat-scatterplots-line-fit-advanced",
+  "front": "Two data points have the same $x$-value. How do their residuals compare with their actual $y$-values?",
+  "back": "They share one predicted value, so the gap between their actual values equals the gap between their residuals. If the second point is $4$ lower, its residual is $4$ less. You never need the prediction."
+ },
+ {
+  "topicSlug": "sat-scatterplots-line-fit-advanced",
+  "front": "A line of best fit is described by two points it passes through, such as $(4, 30)$ and $(12, 54)$. How do you predict at another $x$?",
+  "back": "Find the slope, then step from a known point: at $x = 10$, $30 + 3(10 - 4) = 48$. A given $y$-value is not the $y$-intercept. The average of the two $y$-values is the prediction only at the $x$ exactly halfway between the points.",
+  "renameFrom": "A line of best fit is described by two points it passes through, such as $(2, 46)$ and $(14, 22)$."
+ },
+ {
+  "topicSlug": "sat-scatterplots-line-fit-advanced",
+  "front": "A table of data and a line of best fit: which point has the residual of greatest magnitude?",
+  "back": "Compute actual $-$ predicted for every row, then compare sizes with the signs ignored. A residual of $-1.9$ beats one of $1.6$. Report the winning residual with its own sign."
+ },
+ {
+  "topicSlug": "sat-scatterplots-line-fit-advanced",
+  "front": "Two sets of residuals for the same data. How do you decide which model fits better?",
+  "back": "Compare magnitudes: the model whose residuals are smaller in size overall fits better. The plain sum is useless, because positive and negative residuals cancel in any decent fit. A few tiny residuals do not make up for a few large ones."
+ },
+ {
+  "topicSlug": "sat-scatterplots-line-fit-advanced",
+  "front": "How should the slope of a line of best fit always be phrased?",
+  "back": "Each additional unit of $x$ is associated with a change of $m$ in the predicted $y$. A statement that $x$ causes the change, or that every individual will change by exactly $m$, claims more than a line of best fit can show."
+ },
+ {
+  "topicSlug": "sat-scatterplots-line-fit-advanced",
+  "front": "In a line of best fit $y = mx + b$, what does the slope times a span of $x$, such as $m(8)$, represent?",
+  "back": "A predicted change in $y$ across $8$ additional units of $x$, not a level and not a rate. The predicted level at $x = 8$ also needs the intercept. Units test: slope times a span carries plain $y$-units."
+ },
+ {
+  "topicSlug": "sat-scatterplots-line-fit-advanced",
+  "front": "A line of best fit has a $y$-intercept, but the data never came near $x = 0$. What does the intercept mean?",
+  "back": "It is the predicted $y$ when $x = 0$, and because $0$ is outside the data it is an extrapolation, not an observed amount. Reject statements that give it as a recorded fact, as the least value recorded, or as a rate."
+ },
+ {
+  "topicSlug": "sat-scatterplots-line-fit-advanced",
+  "front": "How do you rewrite a slope in other units, such as kilograms per week as grams per day?",
+  "back": "Convert the top and the bottom separately. $2.1$ kilograms per week is $2{,}100$ grams per week, and $2{,}100 \\div 7 = 300$ grams per day. A smaller time unit means a smaller amount per unit, so divide; the intercept plays no part."
+ },
+ {
+  "topicSlug": "sat-scatterplots-line-fit-advanced",
+  "front": "A model uses $t$, the number of years since a starting year. The prediction for one year is how many times the prediction for another?",
+  "back": "Turn each calendar year into $t$, compute both predictions in full with the intercept, then divide. The ratio of the $t$-values, the increase divided by the earlier value, and the plain difference are all planted."
+ },
+ {
+  "topicSlug": "sat-scatterplots-line-fit-advanced",
+  "front": "A linear model \"first exceeds\" a target. How do you finish?",
+  "back": "Match the target's units to the model's, solve the inequality, and round up to the next whole input. If the boundary lands exactly on a whole number the values are only equal there, so take the next one. Then convert to the day, year or unit asked."
+ },
+ {
+  "topicSlug": "sat-scatterplots-line-fit-advanced",
+  "front": "A model built from data over a stated range is used far outside that range.",
+  "back": "The prediction is unreliable because the input lies outside the range the model was built from; a strong fit inside the range says nothing beyond it. If the output is impossible, such as a negative price, report what the model gives, sign included, and then reject it."
+ },
+ {
+  "topicSlug": "sat-scatterplots-line-fit-advanced",
+  "front": "In an extrapolation item, what does the most tempting wrong option look like?",
+  "back": "It has the right number but calls it reliable, often \"because the association is strong\". The next most tempting has the right caveat with a wrong number, or says something true that does not address the concern. Check both halves: the value and the reason."
+ },
+ {
+  "topicSlug": "sat-scatterplots-line-fit-advanced",
+  "front": "Two linear models, $y = a_1 + b_1 t$ and $y = a_2 + b_2 t$. Where do they cross?",
+  "back": "$t = \\frac{a_2 - a_1}{b_1 - b_2}$: the intercept gap divided by the slope gap. Dividing by the sum of the slopes is planted. A negative $t$ means the models never meet for $t \\ge 0$, so do not drop the sign."
+ },
+ {
+  "topicSlug": "sat-scatterplots-line-fit-advanced",
+  "front": "You solved a two-model item and found the crossing time. What is the trap?",
+  "back": "The question may want the value at that moment, not the time, or the reverse, and both are offered. Read the unit named in the final clause, substitute the time into one model with its intercept, and check in the other."
+ },
+ {
+  "topicSlug": "sat-scatterplots-line-fit-advanced",
+  "front": "Two models, and the question asks: when Model 1 reaches a given value, what does Model 2 predict?",
+  "back": "Nothing is set equal. Solve Model 1 alone for the time, then substitute that time into Model 2. The time itself and Model 1's given value are the planted answers."
+ },
+ {
+  "topicSlug": "sat-scatterplots-line-fit-advanced",
+  "front": "A new point is added far above the others, at an $x$-value near the mean of the existing $x$-values.",
+  "back": "The whole line shifts up: the slope barely changes and the $y$-intercept increases. A point near the middle of the $x$-values has little power to tilt the line. A point at an extreme $x$ is the one that changes the slope."
+ },
+ {
+  "topicSlug": "sat-scatterplots-line-fit-advanced",
+  "front": "Positive association. A point is added at the far right, far below all the others. What happens to the slope and the $y$-intercept?",
+  "back": "The right end is pulled down, so the line flattens: smaller slope. A flatter line through the same center meets the $y$-axis higher: greater $y$-intercept. The trap is \"smaller slope and smaller intercept\"; only the right end drops."
+ },
+ {
+  "topicSlug": "sat-scatterplots-line-fit-advanced",
+  "front": "An unusual point at an extreme $x$ is removed from a scatterplot. How do you find the effect on the line of best fit?",
+  "back": "Work out what adding the point did, then reverse it: the line springs back. Removing a far-right, very low point from a positive association lets the right end rise, so the slope increases and the $y$-intercept decreases."
+ }
+]

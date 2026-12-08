@@ -1,0 +1,54 @@
+[
+  {
+    "part": 1,
+    "question": "The first public library in the town of Wrenfield opened in 1894 in a single rented room. Within ten years, its collection ______ to more than 9,000 volumes, and the town council voted to build a permanent home for it.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": ["grows", "grew", "has grown", "will grow"],
+    "correctAnswer": 1,
+    "explanation": "The text tells a finished past story with the verbs \"opened\" and \"voted\", so the simple past \"grew\" keeps the tense consistent. \"Grows\" and \"will grow\" leave the past, and \"has grown\" connects the growth to the present rather than to the years just after 1894."
+  },
+  {
+    "part": 1,
+    "question": "The snow leopard, an animal so well hidden by its pale spotted coat that people rarely see it in the wild, ______ in the high mountains of Central Asia.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": ["living", "to live", "lives", "having lived"],
+    "correctAnswer": 2,
+    "explanation": "Without the description between the commas, the sentence reads \"The snow leopard ______ in the high mountains\". The subject needs a verb with a tense, and only \"lives\" has one. \"Living\", \"to live\" and \"having lived\" leave the sentence a fragment."
+  },
+  {
+    "part": 2,
+    "question": "The wind off the water was fierce that night. Running to catch the last ferry of the evening, ______\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "Mateo's hat blew off into the harbor.",
+      "the hat blew off Mateo's head into the harbor.",
+      "a gust of wind took Mateo's hat into the harbor.",
+      "Mateo lost his hat to a gust of wind."
+    ],
+    "correctAnswer": 3,
+    "explanation": "The one running for the ferry is Mateo, so \"Mateo\" must come right after the comma. The other options begin with \"Mateo's hat\", \"the hat\" and \"a gust of wind\", which would mean that a hat or the wind was running to catch the ferry."
+  },
+  {
+    "part": 2,
+    "question": "To prepare for the expedition, the climbers spent the spring hiking with heavy packs, studying maps of the route, and ______ their equipment in cold weather.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": ["testing", "tested", "to test", "they tested"],
+    "correctAnswer": 0,
+    "explanation": "The first two items in the list are \"-ing\" words, \"hiking\" and \"studying\", so the third must be \"testing\". \"Tested\" and \"to test\" are different verb forms, and \"they tested\" is a whole statement placed in a list of \"-ing\" phrases."
+  },
+  {
+    "part": 3,
+    "question": "Ornithologists have measured hundreds of seabirds, and their records show that the wingspan of the wandering albatross is greater than ______\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "the Andean condor.",
+      "that of the Andean condor.",
+      "those of the Andean condor.",
+      "the Andean condor is."
+    ],
+    "correctAnswer": 1,
+    "explanation": "A wingspan must be compared with a wingspan, and \"that of\" stands in for the singular noun \"wingspan\". \"The Andean condor\" and \"the Andean condor is\" compare a wingspan with a bird. \"Those of\" is plural and does not match \"wingspan\"."
+  },
+  {
+    "part": 3,
+    "question": "The twins who run the oldest bakery in the city say that ______ planning to retire next year, ending ninety years of family ownership.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": ["their", "there", "they're", "theirs"],
+    "correctAnswer": 2,
+    "explanation": "The sentence needs a subject and verb, \"they are planning\", and the contraction of \"they are\" is \"they're\". \"Their\" and \"theirs\" show ownership, and \"there\" names a place; none of them supplies the verb \"are\"."
+  }
+]

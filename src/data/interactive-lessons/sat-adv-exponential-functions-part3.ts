@@ -8,33 +8,33 @@ export const lessonData = {
 
 **Part 3 of 3 — Four Questions at Full Difficulty**
 
-Budget about **75 seconds per question**. Before computing anything, name the archetype: rebasing, compound-vs-linear, doubling count, or threshold crossing. Decide whether the answer should sit above or below the linear estimate — that alone often eliminates two choices. Use the calculator for powers like $(0.93)^{4}$, but set up the expression by hand first.`
+Budget about **75 seconds per question**. Before computing, name the archetype: rebasing, many periods, counting doublings, threshold, comparison, or one period's change. Decide whether the answer should sit above or below the linear figure. Set up the expression by hand, use the calculator only for the power, and reread the last sentence before you choose.`
     },
     {
       id: 'ea3-q1',
       type: 'quiz' as const,
-      question: 'A radioactive sample has a half-life of $8$ years. A lab measures $6$ grams remaining $40$ years after the sample was created. How many grams were present $16$ years after the sample was created?',
+      question: 'The charge on a capacitor, in microcoulombs, is modeled by $Q(t) = 80(0.5)^{t/5}$, where $t$ is the number of seconds after a switch is opened. By what percent does the charge decrease during any $2$-second interval, to the nearest tenth of a percent?',
       options: [
-        '$24$',
-        '$48$',
-        '$96$',
-        '$192$'
+        '$12.9\\%$',
+        '$20.0\\%$',
+        '$24.2\\%$',
+        '$75.8\\%$'
       ],
-      correctAnswer: 1,
-      explanation: 'Fastest route: $16$ years is $\\frac{40 - 16}{8} = 3$ half-lives BEFORE the measurement, so multiply $6$ by $2^{3} = 8$ to get $48$ grams. (Longer route: original amount is $6 \\cdot 2^{5} = 192$ grams, and two halvings later, $192 \\div 4 = 48$.) $192$ is the original amount, an intermediate; $24$ multiplies by $2^{2}$, miscounting the half-lives; $96$ multiplies by $2^{4}$, the matching miscount in the other direction.'
+      correctAnswer: 2,
+      explanation: 'Over $2$ seconds the exponent rises by $\\frac{2}{5}$, so the charge is multiplied by $(0.5)^{0.4} \\approx 0.758$, a decrease of about $24.2\\%$. $75.8\\%$ is the share of the charge that remains. $20.0\\%$ is two-fifths of the $50\\%$ lost in $5$ seconds, a linear split, and $12.9\\%$ is the decrease over a single second, from $(0.5)^{0.2}$.'
     },
     {
       id: 'ea3-q2',
       type: 'quiz' as const,
-      question: 'A $\\$10{,}000$ machine can be written down two ways: Plan A subtracts a fixed $\\$700$ each year; Plan B removes $7\\%$ of the current value each year. To the nearest dollar, by how much does the Plan B value exceed the Plan A value after $4$ years?',
+      question: 'A post is shared by $6$ people, and the number of people who have shared it triples every $2$ hours. After a certain number of hours, $4{,}374$ people have shared the post. How many hours after the start had one-ninth of that number of people shared it?',
       options: [
-        '$281$',
-        '$2519$',
-        '$2800$',
-        '$7481$'
+        '$4$',
+        '$8$',
+        '$10$',
+        '$12$'
       ],
-      correctAnswer: 0,
-      explanation: 'Plan A: $10000 - 4(700) = \\$7200$. Plan B: $10000(0.93)^{4} = 10000(0.748052) \\approx \\$7481$. Difference: $7481 - 7200 = \\$281$. Plan B keeps more value because each $7\\%$ is taken from a smaller base than the flat $\\$700$ assumes. $7481$ is Plan B\'s value and $2800$ is Plan A\'s total loss — both intermediates; $2519$ is Plan B\'s loss, the right computation aimed at the wrong quantity.'
+      correctAnswer: 1,
+      explanation: 'Since $4{,}374 \\div 6 = 729 = 3^{6}$, the full count takes $6$ triplings, or $12$ hours. One-ninth is $3^{2}$ smaller, so it came $2$ triplings earlier, at $4$ triplings, which is $8$ hours. $12$ is the time of the full count, and $10$ is one tripling back, when one-third had shared it. $4$ is the number of triplings, not a number of hours.'
     },
     {
       id: 'ea3-q3',
@@ -52,15 +52,15 @@ Budget about **75 seconds per question**. Before computing anything, name the ar
     {
       id: 'ea3-q4',
       type: 'quiz' as const,
-      question: 'An algae patch covers $2$ square meters and doubles in area every $3$ days. The pond\'s surface is $4096$ square meters. On what day does the algae cover exactly HALF the pond?',
+      question: 'Two funds each start with $4{,}000$ dollars. Fund A increases by a fixed $300$ dollars each year. Fund B\'s value is modeled by $B(t) = 4{,}000(1.21)^{t/2}$ dollars after $t$ years. To the nearest dollar, by how many dollars does Fund B\'s value exceed Fund A\'s value after $5$ years?',
       options: [
-        '$11$',
-        '$16.5$',
-        '$30$',
-        '$33$'
+        '$356$',
+        '$600$',
+        '$942$',
+        '$6{,}442$'
       ],
       correctAnswer: 2,
-      explanation: 'Full coverage: $2 \\cdot 2^{k} = 4096$, so $2^{k} = 2048 = 2^{11}$ and full coverage takes $11$ doublings, or $33$ days. Half the pond is exactly one doubling earlier: day $30$. $33$ is FULL coverage; $16.5$ is half of $33$ — the linear-time trap (half the time covers far less than half the pond); $11$ is the number of doublings, not a number of days.'
+      explanation: 'Fund A: $4{,}000 + 5(300) = 5{,}500$. Fund B: $4{,}000(1.21)^{2.5} = 4{,}000(1.1)^{5} \\approx 6{,}442$, so B is ahead by about $942$ dollars. $6{,}442$ is Fund B\'s value, not the difference. $356$ uses only two full two-year periods, $4{,}000(1.21)^{2} \\approx 5{,}856$, and $600$ uses simple growth of $2.5 \\times 21$ percent, which gives $6{,}100$.'
     }
   ]
 };

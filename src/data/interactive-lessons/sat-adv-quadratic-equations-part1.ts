@@ -18,7 +18,7 @@ A line and a parabola "intersect at exactly one point," or an equation "has no r
 2. Write the discriminant $b^{2} - 4ac$ **in terms of the parameter**.
 3. Set it $= 0$ (tangent / one solution), $> 0$ (two), or $< 0$ (none).
 
-**Worked example.** The line $y = 8x + b$ is tangent to $y = 2x^{2} - 12x + 19$. Setting equal: $2x^{2} - 20x + (19 - b) = 0$. Tangency means discriminant zero: $400 - 8(19 - b) = 0$, so $400 - 152 + 8b = 0$, that is, $248 + 8b = 0$, and $b = -31$.
+**Worked example.** The line $y = 6x + b$ is tangent to $y = 2x^{2} - 10x + 21$. Setting equal: $2x^{2} - 16x + (21 - b) = 0$. Tangency means discriminant zero: $256 - 8(21 - b) = 0$, so $256 - 168 + 8b = 0$, that is, $88 + 8b = 0$, and $b = -11$.
 
 **The 700-800 twist:** the question rarely asks for the parameter itself. It asks for the $x$- or $y$-coordinate of the tangent point, or a value built from it. Read the last sentence twice — every intermediate value ($m$, then $x$, then $y$) appears among the choices.
 
@@ -71,6 +71,19 @@ No discriminant needed. $k = h(4) = 80$ is the value the discriminant route prod
       ],
       correctAnswer: 2,
       explanation: 'Set equal: $x^{2} + 4x + k = 2x - 5$ gives $x^{2} + 2x + (k + 5) = 0$. One intersection means discriminant zero: $4 - 4(k + 5) = 0$, so $k + 5 = 1$ and $k = -4$. The trap choices: $-1$ is the $x$-coordinate of the tangent point (from $x^{2} + 2x + 1 = 0$), $-6$ comes from the sign slip $4 + 4(k+5) = 0$, and $-5$ comes from setting the constant term $k + 5$ equal to $0$ instead of the discriminant.'
+    },
+    {
+      id: 'qa1-q1b',
+      type: 'quiz' as const,
+      question: 'In the $xy$-plane, the line $y = kx - 7$, where $k$ is a negative constant, is tangent to the parabola $y = 3x^{2} - 2x + 5$. What is the $y$-coordinate of the point of tangency?',
+      options: [
+        '$-14$',
+        '$-2$',
+        '$13$',
+        '$21$'
+      ],
+      correctAnswer: 3,
+      explanation: 'Set equal: $3x^{2} - (k + 2)x + 12 = 0$. Tangency means discriminant zero: $(k + 2)^{2} - 144 = 0$, so $k = 10$ or $k = -14$, and the negative value is $k = -14$. The repeated solution is $x = \\frac{k + 2}{6} = -2$, and the line gives $y = -14(-2) - 7 = 21$ (the parabola agrees: $12 + 4 + 5 = 21$). $-14$ is the slope and $-2$ is the $x$-coordinate, both steps on the way, and $13$ is the $y$-coordinate you get from the positive slope $k = 10$.'
     },
     {
       id: 'qa1-optimize',
@@ -147,6 +160,19 @@ Max height, max revenue, min cost. Vertex at $t = -\\frac{b}{2a}$, then substitu
       ],
       correctAnswer: 2,
       explanation: 'Vertex at $t = -\\frac{30}{2(-5)} = 3$ seconds. Then $h(3) = -5(9) + 30(3) + 2 = -45 + 90 + 2 = 47$ meters. The classic trap: $3$ is the TIME of the maximum, not the height — always the most-picked wrong answer. $45$ is the size of the squared term $-5(9)$ alone, and $92$ is $90 + 2$ with the $-45$ dropped.'
+    },
+    {
+      id: 'qa1-q2b',
+      type: 'quiz' as const,
+      question: 'A kayak outfitter charges $\\$100$ per person for a group of $18$. For each additional person beyond $18$, the price per person drops by $\\$3$ for everyone in the group. What is the greatest possible revenue, in dollars, from one group?',
+      options: [
+        '$1975$',
+        '$1976$',
+        '$1976.33$',
+        '$2600$'
+      ],
+      correctAnswer: 1,
+      explanation: 'With $n$ additional people, revenue is $(18 + n)(100 - 3n) = 1800 + 46n - 3n^{2}$, whose vertex is at $n = \\frac{46}{6} \\approx 7.67$. People come in whole numbers, so test both neighbors: $n = 7$ gives $25 \\times 79 = 1975$ and $n = 8$ gives $26 \\times 76 = 1976$, so the greatest revenue is $1976$ dollars. $1976.33$ is the value at the vertex itself, which no whole group reaches, and $2600$ is $26 \\times 100$, which forgets to lower the price.'
     },
     {
       id: 'qa1-vieta',
@@ -231,6 +257,19 @@ When the item asks for the greatest or least $b$, list every pair first, then ch
       explanation: 'Vieta: $r + s = \\frac{9}{2}$ and $rs = 2$. Then $r^{2} + s^{2} = (r+s)^{2} - 2rs = \\frac{81}{4} - 4 = \\frac{65}{4}$. (Check: the roots are $\\frac{1}{2}$ and $4$, and $\\frac{1}{4} + 16 = \\frac{65}{4}$.) $\\frac{81}{4}$ forgets to subtract $2rs$ entirely; $\\frac{73}{4}$ subtracts $rs$ only once; $\\frac{97}{4}$ ADDS $2rs$ instead of subtracting.'
     },
     {
+      id: 'qa1-q3b',
+      type: 'quiz' as const,
+      question: 'The solutions of $3x^{2} - 6x - 2 = 0$ are $r$ and $s$. What is the value of $\\frac{r}{s} + \\frac{s}{r}$?',
+      options: [
+        '$-8$',
+        '$-6$',
+        '$-4$',
+        '$8$'
+      ],
+      correctAnswer: 0,
+      explanation: 'Combine the fractions: $\\frac{r}{s} + \\frac{s}{r} = \\frac{r^{2} + s^{2}}{rs}$. Vieta gives $r + s = 2$ and $rs = -\\frac{2}{3}$, so $r^{2} + s^{2} = (r + s)^{2} - 2rs = 4 + \\frac{4}{3} = \\frac{16}{3}$, and $\\frac{16/3}{-2/3} = -8$. $-6$ uses $(r + s)^{2} = 4$ as the numerator and forgets the $-2rs$; $-4$ comes from the sign slip $4 - \\frac{4}{3}$; $8$ drops the negative in $rs$.'
+    },
+    {
       id: 'qa1-geometry',
       type: 'text' as const,
       content: `### Archetype 4: Geometry That Hides a Quadratic
@@ -292,6 +331,32 @@ A fence, a frame, a right triangle. Name ONE unknown, write an area equation or 
 **Planted choices:** $20$, $29$ (the half-perimeter) and $11$ (the square-root term).`
     },
     {
+      id: 'qa1-geometry-q1',
+      type: 'quiz' as const,
+      question: 'A rectangular lot measures $20$ feet by $30$ feet. A gravel path of uniform width runs along the inside of all four edges, and the rectangle left in the middle for planting has an area of $336$ square feet. What is the perimeter, in feet, of the planting rectangle?',
+      options: [
+        '$38$',
+        '$76$',
+        '$88$',
+        '$100$'
+      ],
+      correctAnswer: 1,
+      explanation: 'With path width $x$, the planting rectangle is $(20 - 2x)$ by $(30 - 2x)$, so $(20 - 2x)(30 - 2x) = 336$, which simplifies to $x^{2} - 25x + 66 = 0$, or $(x - 3)(x - 22) = 0$. A width of $22$ feet does not fit inside the lot, so $x = 3$, the planting rectangle is $14$ by $24$ (area $336$), and its perimeter is $2(14 + 24) = 76$ feet. $88$ comes from subtracting $x$ once per dimension instead of twice ($17$ by $27$), $100$ is the perimeter of the whole lot, and $38$ is $14 + 24$ without doubling.'
+    },
+    {
+      id: 'qa1-geometry-q2',
+      type: 'quiz' as const,
+      question: 'In a right triangle, the longer leg is $7$ centimeters longer than the shorter leg, and the hypotenuse is $1$ centimeter longer than twice the shorter leg. What is the area, in square centimeters, of the triangle?',
+      options: [
+        '$40$',
+        '$60$',
+        '$68$',
+        '$120$'
+      ],
+      correctAnswer: 1,
+      explanation: 'Let the shorter leg be $x$, so the sides are $x$, $x + 7$ and $2x + 1$. The Pythagorean theorem gives $x^{2} + (x + 7)^{2} = (2x + 1)^{2}$, which simplifies to $x^{2} - 5x - 24 = 0$, or $(x - 8)(x + 3) = 0$, so $x = 8$ and the sides are $8$, $15$ and $17$. The area is $\\frac{1}{2}(8)(15) = 60$. $120$ forgets the $\\frac{1}{2}$, $40$ is the perimeter, and $68$ uses the hypotenuse $17$ as the height.'
+    },
+    {
       id: 'qa1-inequalities',
       type: 'text' as const,
       content: `### Archetype 5: "For How Many Whole Numbers…"
@@ -328,6 +393,32 @@ A profit model and a threshold: at least some amount, or operating at a loss. Th
 | Count | $33 - 17 + 1 = 17$ |
 
 **Planted choices:** $16$ forgets the $+1$. $18$ rounds an endpoint outward. Multiplying by $-1$ flips the inequality: forget that and you count the wrong region.`
+    },
+    {
+      id: 'qa1-inequalities-q1',
+      type: 'quiz' as const,
+      question: 'A concert hall models its nightly profit, in dollars, as $P(x) = -2x^{2} + 180x - 2800$, where $x$ is the ticket price in dollars. For how many whole-dollar ticket prices is the nightly profit at least $\\$800$?',
+      options: [
+        '$29$',
+        '$30$',
+        '$31$',
+        '$51$'
+      ],
+      correctAnswer: 2,
+      explanation: 'Require $-2x^{2} + 180x - 2800 \\geq 800$, so $-2x^{2} + 180x - 3600 \\geq 0$, and dividing by $-2$ flips it to $x^{2} - 90x + 1800 \\leq 0$, or $(x - 30)(x - 60) \\leq 0$. That holds for $30 \\leq x \\leq 60$, and both endpoints count because the profit there is exactly $800$: $60 - 30 + 1 = 31$ prices. $30$ forgets the $+1$, $29$ leaves out both endpoints, and $51$ counts the prices from $20$ to $70$, where the profit is at least $0$ instead of at least $800$.'
+    },
+    {
+      id: 'qa1-inequalities-q2',
+      type: 'quiz' as const,
+      question: 'When a machine shop runs $x$ machines, its cost per part, in dollars, is $C(x) = x^{2} - 28x + 190$. For how many whole numbers $x$ is the cost per part less than $\\$40$?',
+      options: [
+        '$5$',
+        '$12$',
+        '$13$',
+        '$14$'
+      ],
+      correctAnswer: 2,
+      explanation: 'Require $x^{2} - 28x + 190 < 40$, so $x^{2} - 28x + 150 < 0$. The zeros are $x = 14 \\pm \\sqrt{46} \\approx 7.22$ and $20.78$, and the parabola opens up, so the inequality holds between them: the whole numbers $8$ through $20$, which is $20 - 8 + 1 = 13$ values. $12$ forgets the $+1$, $14$ rounds an endpoint outward to include $7$ (where the cost is $43$), and $5$ comes from finding where $C(x) < 0$ without moving the $40$ over.'
     }
   ]
 };

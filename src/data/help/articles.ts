@@ -396,24 +396,24 @@ export const HELP_ARTICLE_LIST: HelpArticle[] = [
     slug: A.studyModesAndDecks,
     title: 'Study modes and decks',
     description:
-      'Your flashcards live in separate decks: personal, class and course. Learn what each deck holds, how joining a class switches decks, and how to switch back.',
+      'Your flashcards are filed in decks: personal, class and course. Learn what each deck holds, how a review counts in every deck, and how to switch decks.',
     audience: 'student',
     blocks: [
-      { type: 'p', text: 'A **study mode** picks which flashcard deck you are reviewing. Each deck keeps its own progress. A card can be new in one deck and mastered in another.' },
+      { type: 'p', text: 'A **study mode** picks which flashcard deck you are reviewing. A deck is a set of cards. A card keeps one schedule across all your decks: when you review it in one deck, that review counts in every deck that holds it, so you are never asked the same card once per deck.' },
       { type: 'h2', id: 'three-decks', text: 'The three kinds of deck' },
       {
         type: 'list',
         items: [
           '**Personal**: your main deck. It keeps every card you have ever earned, from every course.',
-          '**Class**: one deck per class you join. It starts fresh when you join.',
-          '**Course**: a deck for one course, like MCAT or SAT. You create it yourself. It only holds that course’s cards.',
+          '**Class**: one deck per class you join. It holds the cards for that class’s course and for the topics your teacher has taught.',
+          '**Course**: a deck for one course, like MCAT or SAT. It only holds that course’s cards.',
         ],
       },
       { type: 'h2', id: 'joining-a-class', text: 'What happens when you join a class' },
       {
         type: 'list',
         items: [
-          'Joining a class starts a new class deck.',
+          'Joining a class starts a class deck. Cards you already earned that belong to the class are added to it, with the progress you already have.',
           'If you were in your personal deck, you switch to the class deck automatically.',
           'Your personal deck is not deleted. It keeps every card and all your progress.',
         ],
@@ -428,7 +428,7 @@ export const HELP_ARTICLE_LIST: HelpArticle[] = [
         ],
       },
       { type: 'h2', id: 'where-cards-go', text: 'Where new cards go' },
-      { type: 'p', text: 'When you unlock a topic’s cards, they go into your personal deck, your class deck, and that course’s deck if you have one. They never go into a different course’s deck.' },
+      { type: 'p', text: 'When you unlock a topic’s cards, they go into your personal deck, that course’s deck, and the deck of each of your classes that teaches the course or the topic. They never go into a different course’s deck.' },
     ],
     related: [A.reviewingFlashcards, A.joiningAClass, A.flashcardsLocked],
   },

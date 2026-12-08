@@ -1,0 +1,72 @@
+[
+ {
+  "topicSlug": "sat-agreement",
+  "front": "Find the subject, then choose the verb: 'The stack of old postcards in the two drawers ___ (is / are) covered in dust.'",
+  "back": "The subject is 'stack', so the verb is 'is'. Cross out the prepositional phrases 'of old postcards' and 'in the two drawers': a noun inside one can never be the subject. The noun nearest the blank is usually the trap."
+ },
+ {
+  "topicSlug": "sat-agreement",
+  "front": "Singular or plural verb? 'The pilot, along with two engineers, ___ (checks / check) the engines before each flight.'",
+  "back": "'Checks'. The subject is 'pilot' alone. 'Along with', 'as well as', 'together with' and 'including' are not 'and': they never make a subject plural."
+ },
+ {
+  "topicSlug": "sat-agreement",
+  "front": "Which verb? 'Beside the frozen pond ___ (stands / stand) three wooden huts.'",
+  "back": "'Stand'. The sentence opens with a place phrase, so the subject comes after the verb: three huts stand beside the pond. 'Pond' is inside the prepositional phrase and cannot be the subject."
+ },
+ {
+  "topicSlug": "sat-agreement",
+  "front": "Which verb? 'There ___ (is / are) several reasons for the delay.'",
+  "back": "'Are'. 'There' is never the subject; the subject follows the verb. Here it is 'several reasons', which is plural."
+ },
+ {
+  "topicSlug": "sat-agreement",
+  "front": "The four options differ in both number and tense (for example: was / were / is / are). What do you settle first?",
+  "back": "Settle number first: find the true subject, which usually removes two or three options. Then let the other verbs in the text set the time."
+ },
+ {
+  "topicSlug": "sat-agreement",
+  "front": "Which verb? 'Each of the bridges ___ (is / are) inspected yearly.' Which similar words are plural instead?",
+  "back": "'Is'. 'Each', 'every', 'either', 'neither', 'one', 'anyone', 'everyone' and 'nobody' are always singular, even before 'of' and a plural noun. 'Several', 'few', 'both' and 'many' are plural."
+ },
+ {
+  "topicSlug": "sat-agreement",
+  "front": "'The number of visitors ___ doubled' and 'A number of visitors ___ complained': has or have in each?",
+  "back": "'The number of visitors has doubled': the subject is one figure, so it is singular. 'A number of visitors have complained': 'a number of' means 'several', so it is plural."
+ },
+ {
+  "topicSlug": "sat-agreement",
+  "front": "Which verb? 'Neither the letters nor the diary ___ (reveals / reveal) the date.' What changes if the two subjects are joined by 'and'?",
+  "back": "'Reveals'. With 'or', 'either ... or' and 'neither ... nor', the verb matches the nearer subject, here 'diary'. Two subjects joined by 'and' are plural: the letters and the diary reveal the date."
+ },
+ {
+  "topicSlug": "sat-agreement",
+  "front": "Which verbs? 'The jury ___ (has / have) reached a verdict.' 'A series of storms ___ (has / have) delayed the harvest.'",
+  "back": "'Has' in both. A collective noun (team, committee, jury, audience, orchestra) acts as one unit and is singular. So are 'a series of' and nouns that only look plural, such as 'news', 'physics' and 'economics'."
+ },
+ {
+  "topicSlug": "sat-agreement",
+  "front": "Which verbs? 'Collecting fossils ___ (takes / take) patience.' 'What the divers found ___ (was / were) unexpected.'",
+  "back": "'Takes' and 'was'. An -ing phrase or a whole clause used as a subject counts as one thing, so it is singular. The plural nouns inside it do not matter."
+ },
+ {
+  "topicSlug": "sat-agreement",
+  "front": "Which verb? 'She is one of the engineers who ___ (designs / design) bridges.'",
+  "back": "'Design'. Inside a 'who', 'which' or 'that' clause, the verb agrees with the noun the word stands for, usually the noun just before it. Here 'who' stands for 'engineers'."
+ },
+ {
+  "topicSlug": "sat-agreement",
+  "front": "Its or their? 'The museum extended ___ hours for the summer.' What is the method?",
+  "back": "'Its'. Point at the one noun that answers 'whose?': the museum, a single organization. A singular noun takes 'it' or 'its'; a plural noun takes 'they', 'them' or 'their'. The nearest noun is often the wrong one."
+ },
+ {
+  "topicSlug": "sat-agreement",
+  "front": "Its or their? 'Each of the rivers has ___ own delta.' 'The arctic fox changes ___ coat in winter.'",
+  "back": "'Its' in both. 'Each', 'every' and 'one' are singular, and so is a kind of animal or plant named in the singular. Use 'their' when the noun is plural: arctic foxes change their coats."
+ },
+ {
+  "topicSlug": "sat-agreement",
+  "front": "'When Ramos met Kimura, she explained the design.' What is wrong, and what do you choose on the SAT?",
+  "back": "'She' could be either person, so the pronoun is unclear. A pronoun must point at exactly one noun. If your finger lands on two nouns, or on none, choose the option that is a noun."
+ }
+]

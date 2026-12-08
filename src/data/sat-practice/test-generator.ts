@@ -412,7 +412,7 @@ const poolCache = new Map<string, Promise<ExitQuizQuestion[]>>()
 function loadPool(slug: string): Promise<ExitQuizQuestion[]> {
   let cached = poolCache.get(slug)
   if (!cached) {
-    cached = generateExitQuiz(slug, POOL_SIZE, undefined, POOL_SEED)
+    cached = generateExitQuiz(slug, POOL_SIZE, undefined, POOL_SEED, { frozenForms: true })
       .then((items) => {
         const seen = new Set<string>()
         return items.filter((q) => {

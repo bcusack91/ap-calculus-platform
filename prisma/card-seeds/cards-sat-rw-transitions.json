@@ -1,0 +1,67 @@
+[
+ {
+  "topicSlug": "sat-transitions",
+  "front": "On a transition question, what do you do before you look at the four choices?",
+  "back": "Read the sentences on both sides of the blank and say in your own words how the second relates to the first: a result, an exception, an example, and so on. Then find the choice whose promise matches. If the text has three sentences, the blank links the two it sits between."
+ },
+ {
+  "topicSlug": "sat-transitions",
+  "front": "\"By contrast\" or \"nevertheless\": what does each one need?",
+  "back": "\"By contrast\" needs two subjects set side by side on one feature. \"Nevertheless\" (or \"even so\", \"still\") needs an obstacle and a result that holds anyway, often about a single subject. \"However\" can do either job."
+ },
+ {
+  "topicSlug": "sat-transitions",
+  "front": "When is \"instead\" (or \"rather\") the right transition?",
+  "back": "When the sentence before the blank denies something and the sentence after it says what is true in its place. Look for a \"not\". With nothing denied, \"instead\" has nothing to replace."
+ },
+ {
+  "topicSlug": "sat-transitions",
+  "front": "\"Therefore\", \"consequently\", \"as a result\": which sentence must hold the effect?",
+  "back": "The sentence AFTER the transition. Cause words introduce the result of what came before. If the second sentence is the reason for the first, a cause word runs backward and is wrong."
+ },
+ {
+  "topicSlug": "sat-transitions",
+  "front": "What must the second sentence do for \"moreover\" or \"furthermore\" to fit?",
+  "back": "Add a separate point that pushes the same way as the first. If it is one case of the first sentence, use \"for example\". If it is a result of the first sentence, use \"therefore\"."
+ },
+ {
+  "topicSlug": "sat-transitions",
+  "front": "\"For instance\" or \"similarly\": how does the scope of the first sentence decide?",
+  "back": "A general claim (some birds, many cities) followed by one member of that group takes \"for instance\". A claim about one subject followed by a different subject doing a parallel thing takes \"similarly\" or \"likewise\"."
+ },
+ {
+  "topicSlug": "sat-transitions",
+  "front": "\"Next\", \"finally\", \"meanwhile\": when is each one right?",
+  "back": "\"Next\" (or \"then\") gives the following step. \"Finally\" gives the LAST step of a process already under way. \"Meanwhile\" links two things that happen during the same period, usually to two subjects."
+ },
+ {
+  "topicSlug": "sat-transitions",
+  "front": "When does \"to that end\" fit?",
+  "back": "When the first sentence states a goal and the second states an action taken to reach it. The action is a step toward the goal, not a result of it and not an example of it."
+ },
+ {
+  "topicSlug": "sat-transitions",
+  "front": "\"In other words\" or \"indeed\": what is the equals-sign test?",
+  "back": "If the second sentence says the same thing in plainer words and adds no new fact, an equals sign fits between the two: use \"in other words\" or \"that is\". If it goes beyond the first with a stronger fact, use \"indeed\" or \"in fact\"."
+ },
+ {
+  "topicSlug": "sat-transitions",
+  "front": "\"Specifically\" or \"for instance\": what is the difference?",
+  "back": "\"Specifically\" gives the exact detail behind a vague phrase: the whole of what was meant. \"For instance\" gives one case out of several."
+ },
+ {
+  "topicSlug": "sat-transitions",
+  "front": "\"Admittedly\" (or \"granted\") versus \"still\" (or \"nevertheless\"): where does the weakness sit?",
+  "back": "\"Admittedly\" and \"granted\" introduce a point against what was just said, so the weakness comes AFTER the blank. \"Still\" and \"nevertheless\" follow such a point, so the weakness comes BEFORE the blank and the writer holds firm."
+ },
+ {
+  "topicSlug": "sat-transitions",
+  "front": "\"Subsequently\" or \"consequently\": what does each one claim?",
+  "back": "\"Subsequently\" means later in time and claims no cause. \"Consequently\" means as a result. Ask: did the first event make the second happen, or did the second only come after it?"
+ },
+ {
+  "topicSlug": "sat-transitions",
+  "front": "Less common transitions: what do \"after all\", \"sure enough\" and \"if so\" each promise?",
+  "back": "Read them literally. \"After all\" gives the reason the previous statement is fair. \"Sure enough\" says that what was predicted then happened. \"If so\" gives what follows if the previous suggestion is right."
+ }
+]

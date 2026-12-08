@@ -1,0 +1,61 @@
+{
+ "_readme": "prisma/split-sat-rw.ts. Retired base slug -> { card front: new topic slug }. \"*\" maps every card on the base that is not listed by its front. null = the card deliberately STAYS on the retired topic (old-SAT format, not taught by the new lessons, or a duplicate); a front that is not listed at all is reported as NOT MAPPED and also stays. Written from the LOCAL database (2026-12-07); production has a few more cards (prisma/flashcard-fixes/sat-2026-09), which the dry run lists as NOT MAPPED so they can be added here before APPLY. 2026-12-07 (later): every card other than the vocabulary deck STAYS on its retired topic, because each new topic has its own new card set (prisma/card-seeds/cards-sat-rw-*.json) with check questions, and the old generic cards would duplicate it.",
+ "sat-vocabulary-context": {
+  "*": "sat-words-in-context-blanks"
+ },
+ "sat-central-ideas-details": {
+  "Substantiate": null,
+  "Undermine": null,
+  "Skeptical": null,
+  "Volatile": null,
+  "Advocate (v.)": null
+ },
+ "sat-finding-textual-evidence": {
+  "What makes good textual evidence on the SAT?": null,
+  "What is a common trap in evidence questions?": null,
+  "What makes textual evidence \"strong\" vs. \"weak\"?": null,
+  "How do you handle evidence questions in science passages?": null,
+  "Strategy for paired questions (Q1 + evidence Q2)?": null,
+  "What is a \"paired evidence\" question on the SAT?": null,
+  "Should you answer Question 1 or Question 2 first in a paired set?": null,
+  "What should you do if none of the evidence choices seem to match your answer?": null,
+  "What transition words signal evidence that SUPPORTS a claim?": null,
+  "What transition words signal evidence that CONTRADICTS a claim?": null
+ },
+ "sat-transitions-organization": {
+  "Contrast transitions (list 5)": null,
+  "Cause-effect transitions (list 5)": null,
+  "Addition transitions (list 5)": null
+ },
+ "sat-punctuation": {
+  "When do you use a semicolon?": null,
+  "What must come before a colon?": null,
+  "What is a comma splice?": null,
+  "What is a comma splice and how do you fix it?": null,
+  "When do you use a colon?": null,
+  "What is the Oxford comma?": null,
+  "When do you use dashes (—) on the SAT?": null,
+  "When should you NOT use a comma?": null,
+  "How do you punctuate a nonrestrictive clause?": null
+ },
+ "sat-grammar-usage": {
+  "What is subject-verb agreement?": null,
+  "Are \"everyone,\" \"each,\" and \"neither\" singular or plural?": null,
+  "What is pronoun-antecedent agreement?": null,
+  "Do \"along with,\" \"as well as,\" and \"together with\" make a subject plural?": null,
+  "What's the difference between \"its\" and \"it's\"?": null,
+  "What is a dangling modifier?": null,
+  "What is parallel structure?": null,
+  "When should you use \"who\" vs. \"whom\"?": null,
+  "What are the most common grammar errors tested on the SAT?": null,
+  "When is \"NO CHANGE\" the correct answer on SAT Writing?": null
+ },
+ "sat-sentence-structure": {
+  "What is a dangling modifier?": null,
+  "What is parallel structure?": null
+ },
+ "sat-pronoun-agreement": {
+  "When do you use \"who\" vs. \"whom\"?": null,
+  "Pronoun-antecedent agreement rule?": null
+ }
+}

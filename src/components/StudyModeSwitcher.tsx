@@ -31,7 +31,7 @@ export function deckDisplayName(option: Pick<ContextOption, 'label' | 'kind'>): 
 /** One-line description of what a deck holds. */
 function deckHint(option: Pick<ContextOption, 'kind'>): string {
   if (option.kind === 'personal') return 'Your personal deck keeps every card you have earned, in every course.'
-  if (option.kind === 'class') return 'Your class deck is separate: it starts fresh when you join and your personal deck keeps every card.'
+  if (option.kind === 'class') return 'Your class deck holds the cards for this class. A review here also counts in your other decks, and your personal deck keeps every card.'
   return 'This course deck only holds this course\'s cards; your personal deck keeps every card too.'
 }
 

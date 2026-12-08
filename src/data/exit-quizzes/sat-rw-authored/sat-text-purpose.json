@@ -1,0 +1,132 @@
+[
+  {
+    "id": "sat-text-purpose-new-1",
+    "question": "Mangrove trees grow along tropical coasts in water salty enough to kill most plants. They survive by handling salt in two ways. The roots of many species block most of the salt as they draw water in, working like a fine filter. The salt that does get through is moved into older leaves, which the tree then sheds.\n\nWhich choice best states the main purpose of the text?",
+    "options": [
+      "To argue that coastal towns should plant mangroves along their shores",
+      "To explain how mangrove trees are able to live in salty coastal water",
+      "To describe the way a mangrove tree sheds its oldest leaves each year",
+      "To compare mangroves with other trees that grow in salty coastal water"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text names a problem (water salty enough to kill most plants) and then gives the two ways mangroves handle salt, so it explains how they survive. The leaf-shedding choice is too narrow: it is one of the two ways. Nothing is recommended to coastal towns, and no other salt-tolerant trees appear, so those two choices are off the page.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-text-purpose-new-2",
+    "question": "The Pony Express is one of the best-known mail services in American history, yet it ran for only about eighteen months. Beginning in April 1860, its riders carried letters between Missouri and California in roughly ten days, changing horses at stations along the route. In October 1861 a telegraph line linking the two coasts was completed, and the service closed within days.\n\nWhich choice best states the main purpose of the text?",
+    "options": [
+      "To argue that the telegraph was the most important invention of its century",
+      "To explain how riders changed horses at the stations along a mail route",
+      "To trace the full history of mail delivery across the United States",
+      "To describe a famous mail service and how quickly it came to an end"
+    ],
+    "correctIndex": 3,
+    "explanation": "The text says what the Pony Express did and stresses how short its life was (\"only about eighteen months,\" \"closed within days\"), so it describes the service and its quick end. Changing horses is a single detail, so that choice is too narrow, and the history of all American mail is far too broad. The text reports the telegraph's arrival without arguing anything about its importance.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-text-purpose-new-3",
+    "question": "The following text is from a short story. Kofi is teaching his younger sister, Ama, to ride a bicycle.\n\nKofi jogged beside the bicycle with one hand on the seat, as he had all week. \"Don't let go,\" Ama said, and he promised he wouldn't. At the corner he opened his fingers and kept running, his hand hovering an inch from the seat. She rode the length of the block before she looked back and saw how far behind he was.\n\nWhich choice best states the main purpose of the text?",
+    "options": [
+      "To show a brother quietly letting his sister ride on her own",
+      "To portray a girl's anger at a brother who has broken his word",
+      "To warn that a promise made to a child should never be broken",
+      "To describe the street where two children practice every day"
+    ],
+    "correctIndex": 0,
+    "explanation": "Kofi lets go without telling Ama, stays close in case she falls, and she rides the block alone: the details add up to a brother quietly letting her succeed. The anger choice over-reads, since the text ends before Ama reacts at all. The warning about promises turns the scene into a moral the story never states, and the street is barely described.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-text-purpose-new-4",
+    "question": "Dust from the Sahara is usually treated as a nuisance: it dims skies and irritates lungs far from Africa. But the same dust feeds the Amazon. Each year winds carry millions of tons of it across the Atlantic, and it contains phosphorus, a nutrient that heavy rains steadily wash out of the rainforest's soil. The dust replaces roughly what the rains remove.\n\nWhich choice best states the main purpose of the text?",
+    "options": [
+      "To describe the harm that Saharan dust does to skies and to lungs",
+      "To argue that the Amazon would disappear without dust from the Sahara",
+      "To point out a benefit of something usually seen only as a nuisance",
+      "To explain why heavy rains wash phosphorus out of rainforest soil"
+    ],
+    "correctIndex": 2,
+    "explanation": "The first sentence gives the usual view of the dust, and \"But\" turns to the author's real point: the dust resupplies the Amazon with a nutrient. The harm to skies and lungs is only the setup before the pivot, so that choice is too narrow. The text says the dust replaces lost phosphorus, not that the forest would disappear without it, and it never explains why rain removes phosphorus.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-text-purpose-new-5",
+    "question": "Architect Tomas Haugen designed the Halden concert hall almost entirely in wood at a time when most halls were built of concrete and steel. Critics called the choice sentimental. Haugen's reasons, however, were acoustic: wood panels absorb harsh high sounds and reflect warm low ones, and he adjusted the thickness of each panel to suit the music the hall would hold.\n\nWhich choice best states the main purpose of the text?",
+    "options": [
+      "To explain the practical reasons for a design that critics dismissed",
+      "To argue that every concert hall should be built of wood, not concrete",
+      "To describe the way that wood panels absorb harsh, high-pitched sounds",
+      "To criticize an architect for making a sentimental choice of material"
+    ],
+    "correctIndex": 0,
+    "explanation": "The text reports the critics' view and then, after \"however,\" gives Haugen's acoustic reasons, so its purpose is to explain the reasoning behind a dismissed design. \"Sentimental\" is the critics' word, not the author's, so the criticizing choice has the wrong verb. The text makes no claim about every concert hall, and the absorbing of high sounds is one detail of the reasoning.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-text-purpose-new-6",
+    "question": "Historians once described the Norse settlements in Greenland as a failure of imagination: farmers who clung to raising cattle, as they had in Europe, until the cold starved them. Bones from the settlements' trash heaps tell a different story. Over the centuries, the share of seal in the settlers' diet rose from about a fifth to as much as four-fifths. The Norse, it appears, changed a good deal before they left.\n\nWhich choice best states the main purpose of the text?",
+    "options": [
+      "To explain why the Norse settlers finally decided to leave Greenland",
+      "To prove that the Norse settlements in Greenland were a lasting success",
+      "To describe what scientists can learn from studying ancient trash heaps",
+      "To present evidence that challenges an older account of some settlers"
+    ],
+    "correctIndex": 3,
+    "explanation": "The text states the older account (settlers who refused to change), pivots at \"tell a different story,\" and gives the diet evidence against it. Why the Norse left is never explained, so that choice is off the page. \"Prove\" and \"lasting success\" are far stronger than \"it appears\" and a text that still ends with the settlers leaving, and trash heaps in general are too broad an object.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-text-purpose-new-7",
+    "question": "The following text is from a novel. Mr. Bello, a retired teacher, is at a clinic.\n\nThe doctor who came in was tall and brisk and called him Mr. Bello, and he knew her at once: Nkechi, third row, who used to chew her pencils. She did not seem to know him. He answered her questions about his knee, and when she wrote on her chart he noticed, with a satisfaction he kept to himself, that her handwriting had become excellent.\n\nWhich choice best states the main purpose of the text?",
+    "options": [
+      "To portray a teacher's deep hurt at being forgotten by a former student",
+      "To show a teacher's private pride in a student who does not know him",
+      "To describe the way a careful doctor examines a patient's injured knee",
+      "To suggest that good teachers are rarely thanked by those they taught"
+    ],
+    "correctIndex": 1,
+    "explanation": "Mr. Bello recognizes his former student, is not recognized, and feels \"a satisfaction he kept to himself\" at what she has become: private pride. Deep hurt is an emotion the text never shows; he is satisfied, not wounded. The examination is only the setting, and the claim about teachers going unthanked is a general moral the passage does not draw.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-text-purpose-new-8",
+    "question": "Sociologist Ravi Anand wanted to know whether the design of a house affects how well neighbors know one another. In a survey of 600 households in one city, residents of houses with front porches could name, on average, twice as many neighbors as residents of houses without them. Anand cautions that the survey cannot show which came first: sociable people may simply choose houses with porches.\n\nWhich choice best states the main purpose of the text?",
+    "options": [
+      "To show that adding a porch to a house makes its residents more sociable",
+      "To argue that sociable people prefer to buy houses that have front porches",
+      "To report a survey's finding along with a caution about what it can show",
+      "To describe the steps a sociologist took to survey a city's 600 households"
+    ],
+    "correctIndex": 2,
+    "explanation": "The text gives the finding (porch residents name twice as many neighbors) and then Anand's caution that the survey cannot show cause, so the purpose covers both. Saying porches make residents sociable ignores the caution. Saying sociable people prefer porches turns a \"may\" into a claim, and the survey's steps are never described.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "sat-text-purpose-new-9",
+    "question": "The following text is from a poem. The speaker watches their grown child set out alone in a sailboat.\n\nI taught you every knot this boat would need, / and how to read the weather in the west. / Now you untie the line without my help / and wave. I wave, and wish the knots had held / a little worse, and am ashamed, and proud.\n\nWhich choice best states the main purpose of the text?",
+    "options": [
+      "To express a speaker's pride in a child who has become a skilled sailor",
+      "To convey a speaker's regret at ever having taught a child how to sail",
+      "To warn parents that the children they raise will leave them in time",
+      "To express a speaker's pride mixed with a wish to keep a child near"
+    ],
+    "correctIndex": 3,
+    "explanation": "The speaker is \"proud\" but also wishes \"the knots had held a little worse,\" that is, wishes the child were not quite so ready to go, and is ashamed of the wish. The right answer has to hold both feelings. Pride alone is one half of the mixed feeling, regret at having taught the child is the other half made too strong, and the warning to parents is a moral the poem does not state.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "sat-text-purpose-new-10",
+    "question": "Machine-made lace was greeted in the 1840s as the end of the handmade craft, and in terms of sales the prediction was sound: within a generation most lace workers in the town of Averly had left the trade. Yet historian Colette Marsh notes that the few who remained began signing their work and selling it to collectors. Cheap machine lace, she suggests, may have helped turn handmade lace from a common trade into an art.\n\nWhich choice best states the main purpose of the text?",
+    "options": [
+      "To describe how machine-made lace drove a town's lace workers from the trade",
+      "To present a view that a machine may have helped turn a trade into an art",
+      "To argue that machines always raise the value of the crafts they replace",
+      "To prove that handmade lace sold better after the 1840s than it had before"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text grants that the machine cost most workers their trade, then pivots at \"Yet\" to Marsh's cautious view (\"suggests,\" \"may have\") that it also helped make handmade lace an art. The workers leaving is only the half before the pivot. \"Always\" stretches one town's case into a rule, and the text says sales fell, so the last choice both reverses the text and claims proof where the historian only suggests.",
+    "difficulty": "hard"
+  }
+]

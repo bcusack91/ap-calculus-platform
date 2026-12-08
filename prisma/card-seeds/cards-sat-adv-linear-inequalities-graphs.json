@@ -1,0 +1,100 @@
+[
+ {
+  "topicSlug": "sat-linear-inequalities-graphs-advanced",
+  "front": "Minimum purchase requirement plus overall budget",
+  "back": "Fund the requirement first (25 folders at 4 dollars each is 100 dollars), subtract from the budget, THEN divide the remainder by the other item's price and round down. Skipping the requirement gives the big tempting wrong answer."
+ },
+ {
+  "topicSlug": "sat-linear-inequalities-graphs-advanced",
+  "front": "Budget division gives 22.67 — how many can you buy?",
+  "back": "22. Budgets and capacities always round DOWN; a fraction of leftover money never funds a whole unit. The round-up neighbor (23) is in the options every single time."
+ },
+ {
+  "topicSlug": "sat-linear-inequalities-graphs-advanced",
+  "front": "A stated cap ('at most 30 deliveries') in a time problem",
+  "back": "A stated cap is not automatically reachable. Convert the shift to minutes, subtract any break, divide and round down; the answer is the smaller of the clock limit and the cap. The cap itself is a standard distractor.",
+  "renameFrom": "Policy cap ('at most 20 inspections') in a time problem"
+ },
+ {
+  "topicSlug": "sat-linear-inequalities-graphs-advanced",
+  "front": "Two resources both limit production (boards AND bolts)",
+  "back": "Compute the limit from each resource separately and take the SMALLER, the binding constraint. The larger limit is always planted as an option, often multiplied into a revenue figure to look even more finished."
+ },
+ {
+  "topicSlug": "sat-linear-inequalities-graphs-advanced",
+  "front": "A problem gives both a minimum and a maximum. Which one decides the GREATEST amount still allowed?",
+  "back": "Only the maximum: subtract what is already used from the cap. The minimum gives the least still needed, which is the other end of the range and is planted. A minimum never lowers a maximum."
+ },
+ {
+  "topicSlug": "sat-linear-inequalities-graphs-advanced",
+  "front": "One quantity is fixed and a goal must be reached: least number of the other item",
+  "back": "Subtract what the fixed part supplies, divide what is still needed by the other item's rate, and round UP. Then check that the total still fits under any cap. Planted: the round-down neighbor, the most available (cap minus the fixed count), and the goal divided by one rate."
+ },
+ {
+  "topicSlug": "sat-linear-inequalities-graphs-advanced",
+  "front": "Requirement division gives 6.08 hours needed — how many must you work?",
+  "back": "7. 'At least' requirements round UP; rounding down leaves the target barely missed (often by a couple of dollars, on purpose). Expect the round-down neighbor as bait. If the division comes out exact, that value is the answer and nothing is rounded."
+ },
+ {
+  "topicSlug": "sat-linear-inequalities-graphs-advanced",
+  "front": "Exactly 40 rentals in a day, two prices, an earnings goal: least number at the higher price",
+  "back": "Write the other count as $40 - x$, build $\\text{earnings} \\geq \\text{goal}$, solve, round UP. Traps: the round-down neighbor, the OTHER count, and the goal divided by one price (ignores the second source of money).",
+  "renameFrom": "Venue sells out; need at least 30,100 dollars — least VIP count"
+ },
+ {
+  "topicSlug": "sat-linear-inequalities-graphs-advanced",
+  "front": "Fixed total: the swap shortcut",
+  "back": "Start with every item at the lower rate and find the shortfall. Each swap to the higher rate adds the DIFFERENCE of the two rates, so divide the shortfall by that difference and round up. Example: 90 dollars short with a gain of 25 dollars per swap needs $4$ swaps."
+ },
+ {
+  "topicSlug": "sat-linear-inequalities-graphs-advanced",
+  "front": "Least score needed when one item counts several times in the average",
+  "back": "Count the weighted item that many times in BOTH the total and the divisor: three scores plus a project that counts twice is divided by $5$. Multiply through by the divisor, solve, and round up. Counting the item once is the planted choice."
+ },
+ {
+  "topicSlug": "sat-linear-inequalities-graphs-advanced",
+  "front": "$13.2 < n \\le 30.8$: how many whole numbers $n$ are possible?",
+  "back": "Move each end inward to a whole number: $14$ through $30$. Then count $30 - 14 + 1 = 17$. A strict end that lands exactly on a whole number is excluded too. Planted: $16$ (no $+1$) and the greatest value $30$ in place of the count."
+ },
+ {
+  "topicSlug": "sat-linear-inequalities-graphs-advanced",
+  "front": "A quantity that DECREASES must stay between two limits: which limit gives the least time?",
+  "back": "The UPPER limit. Solving $a \\le \\text{start} - rt \\le b$ divides by a negative, which reverses both signs, so the limits trade places. Round the least time up and check it in the original condition."
+ },
+ {
+  "topicSlug": "sat-linear-inequalities-graphs-advanced",
+  "front": "Point $(5, b)$ in a system of two inequalities: greatest or least integer $b$",
+  "back": "Substitute $x = 5$ into BOTH inequalities, get a bound from each, and keep the stricter one. Then respect strictness: $b < 2$ makes the greatest integer $1$, while $b \\le 2$ allows $2$. Using only one inequality is the planted single-constraint trap.",
+  "renameFrom": "Point $(6, b)$ in a system of two inequalities: greatest or least integer $b$"
+ },
+ {
+  "topicSlug": "sat-linear-inequalities-graphs-advanced",
+  "front": "Strict vs non-strict boundary on 'which pair is a solution'",
+  "back": "One option is engineered to land EXACTLY on a boundary: it passes with $\\leq$ but fails with $<$. Check every boundary hit against the actual symbol. The point where the two boundary lines cross is a solution only when neither inequality is strict."
+ },
+ {
+  "topicSlug": "sat-linear-inequalities-graphs-advanced",
+  "front": "Graph described in words: solid or dashed line, shaded above or below",
+  "back": "Solid means the boundary is included ($\\le$ or $\\ge$); dashed means excluded ($<$ or $>$). With $y$ alone on the left, above is greater and below is less. For standard form, test $(0, 0)$: if it makes the inequality true, the shading is on the origin's side."
+ },
+ {
+  "topicSlug": "sat-linear-inequalities-graphs-advanced",
+  "front": "Translate words to a system — where the wrong options differ",
+  "back": "Only three ways they vary it: a flipped inequality direction (at least vs at most), swapped rates between the two variables, or a cap turned into a minimum. Check each option against one phrase at a time."
+ },
+ {
+  "topicSlug": "sat-linear-inequalities-graphs-advanced",
+  "front": "'At least three times as many small boxes, $s$, as large boxes, $l$': which inequality?",
+  "back": "$s \\ge 3l$. The quantity being described stands alone, and the multiplier goes on the SMALLER group. Test numbers: $10$ large boxes must force at least $30$ small ones, while $3s \\ge l$ would allow $4$."
+ },
+ {
+  "topicSlug": "sat-linear-inequalities-graphs-advanced",
+  "front": "Last check before answering a constraint problem: what does the final sentence ask for?",
+  "back": "Least or greatest, one quantity or the total, a value or a count. The other quantity (the second item's count, the greatest value in place of how many, one end of a range in place of the sum) is planted as a choice."
+ },
+ {
+  "topicSlug": "sat-linear-inequalities-graphs-advanced",
+  "front": "Desmos exploit for inequality systems",
+  "back": "Type both inequalities as written; the overlap shading is the solution region. Plot answer-choice points to see which lands inside, or add the line $x = 5$ and read the segment of overlap it crosses for integer-$b$ questions."
+ }
+]

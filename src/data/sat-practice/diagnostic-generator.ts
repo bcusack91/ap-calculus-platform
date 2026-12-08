@@ -480,7 +480,7 @@ async function drawHardTierItems(
   exclude: Set<string> = new Set(),
   usedStems: Set<string> = new Set(),
 ): Promise<DiagnosticQuestion[]> {
-  const { hardTierFor } = await import('../exit-quizzes/sat-hard-tier')
+  const { hardTierForForms: hardTierFor } = await import('../exit-quizzes/sat-hard-tier')
   const out: DiagnosticQuestion[] = []
   const ordered = shuffle(slugs)
   for (let pass = 0; out.length < count && pass < 3; pass++) {

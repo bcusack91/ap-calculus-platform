@@ -1480,5 +1480,660 @@
    "sat-geometry-trigonometry-hard-25",
    "sat-circles-hard-18"
   ]
+ },
+ "sat-central-ideas": {
+  "templates": {
+   "sat-reading-comprehension": [
+    "rc-q1",
+    "rc-q2",
+    "rc-q3",
+    "rc-q18"
+   ],
+   "sat-central-ideas-details": [
+    "ci-q1",
+    "ci-q2",
+    "ci-q3",
+    "ci-q4",
+    "ci-q5",
+    "ci-q12",
+    "ci-q13",
+    "ci-q6",
+    "ci-q7",
+    "ci-q8",
+    "ci-q9",
+    "ci-q10"
+   ],
+   "sat-finding-textual-evidence": [
+    "ft-q8"
+   ]
+  },
+  "hard": [
+   "sat-central-ideas-details-hard-1",
+   "sat-central-ideas-details-hard-2",
+   "sat-central-ideas-details-hard-4",
+   "sat-central-ideas-details-hard-5",
+   "sat-central-ideas-details-hard-6",
+   "sat-central-ideas-details-hard-8",
+   "sat-central-ideas-details-hard-9",
+   "sat-central-ideas-details-hard-10",
+   "sat-central-ideas-details-hard-12",
+   "sat-central-ideas-details-hard-13",
+   "sat-central-ideas-details-hard-15",
+   "sat-central-ideas-details-hard-17",
+   "sat-central-ideas-details-hard-18",
+   "sat-central-ideas-details-hard-19",
+   "sat-central-ideas-details-hard-21",
+   "sat-central-ideas-details-hard-23",
+   "sat-central-ideas-details-hard-25"
+  ]
+ },
+ "sat-inferences": {
+  "templates": {
+   "sat-reading-comprehension": [
+    "rc-q4",
+    "rc-q5",
+    "rc-q6",
+    "rc-q19"
+   ],
+   "sat-finding-textual-evidence": [
+    "ft-q7"
+   ]
+  },
+  "hard": [
+   "sat-central-ideas-details-hard-3",
+   "sat-central-ideas-details-hard-7",
+   "sat-central-ideas-details-hard-11",
+   "sat-central-ideas-details-hard-14",
+   "sat-central-ideas-details-hard-16",
+   "sat-central-ideas-details-hard-20",
+   "sat-central-ideas-details-hard-22",
+   "sat-central-ideas-details-hard-24"
+  ]
+ },
+ "sat-evidence-textual": {
+  "templates": {
+   "sat-reading-comprehension": [
+    "rc-q10",
+    "rc-q11",
+    "rc-q12",
+    "rc-q13",
+    "rc-q20"
+   ],
+   "sat-finding-textual-evidence": [
+    "ft-q2",
+    "ft-q3",
+    "ft-q5",
+    "ft-q11",
+    "ft-q12",
+    "ft-q20",
+    "ft-q21",
+    "ft-q22",
+    "ft-q35",
+    "ft-q37"
+   ],
+   "sat-command-evidence": [
+    "ce-q19",
+    "ce-q20",
+    "ce-q26"
+   ]
+  },
+  "hard": [
+   "sat-command-evidence-hard-3",
+   "sat-command-evidence-hard-4",
+   "sat-command-evidence-hard-6",
+   "sat-command-evidence-hard-8",
+   "sat-command-evidence-hard-10",
+   "sat-command-evidence-hard-12",
+   "sat-command-evidence-hard-14",
+   "sat-command-evidence-hard-16",
+   "sat-command-evidence-hard-18",
+   "sat-command-evidence-hard-20",
+   "sat-command-evidence-hard-22",
+   "sat-command-evidence-hard-24"
+  ]
+ },
+ "sat-evidence-quantitative": {
+  "templates": {},
+  "hard": [
+   "sat-command-evidence-hard-1",
+   "sat-command-evidence-hard-2",
+   "sat-command-evidence-hard-5",
+   "sat-command-evidence-hard-7",
+   "sat-command-evidence-hard-9",
+   "sat-command-evidence-hard-11",
+   "sat-command-evidence-hard-13",
+   "sat-command-evidence-hard-15",
+   "sat-command-evidence-hard-17",
+   "sat-command-evidence-hard-19",
+   "sat-command-evidence-hard-21",
+   "sat-command-evidence-hard-23",
+   "sat-command-evidence-hard-25"
+  ]
+ },
+ "sat-words-in-context-blanks": {
+  "templates": {
+   "sat-vocabulary-context": [
+    "vocab-q1",
+    "vocab-q2",
+    "vocab-q3",
+    "vocab-q4",
+    "vocab-q5",
+    "vocab-q9",
+    "vocab-q10",
+    "vocab-q11",
+    "vocab-q12",
+    "vocab-q13",
+    "vocab-q14",
+    "vocab-q16",
+    "vocab-q17",
+    "vocab-q19",
+    "vocab-q20",
+    "vocab-q21",
+    "vocab-q22",
+    "vocab-q24",
+    "vocab-q25",
+    "vocab-q26",
+    "vocab-q28",
+    "vocab-q29",
+    "vocab-q30",
+    "vocab-q31",
+    "vocab-q32",
+    "vocab-q33",
+    "vocab-q34",
+    "vocab-q35",
+    "vocab-q36",
+    "vocab-q37",
+    "vocab-q39",
+    "vocab-q41",
+    "vocab-q44",
+    "vocab-q45",
+    "vocab-q46",
+    "vocab-q47",
+    "vocab-q48",
+    "vocab-q49",
+    "vocab-q50",
+    "vocab-q51",
+    "vocab-q53",
+    "vocab-q56",
+    "vocab-q57",
+    "vocab-q58"
+   ]
+  },
+  "hard": [
+   "sat-vocabulary-context-hard-1",
+   "sat-vocabulary-context-hard-2",
+   "sat-vocabulary-context-hard-3",
+   "sat-vocabulary-context-hard-7",
+   "sat-vocabulary-context-hard-8",
+   "sat-vocabulary-context-hard-10",
+   "sat-vocabulary-context-hard-11",
+   "sat-vocabulary-context-hard-12",
+   "sat-vocabulary-context-hard-13",
+   "sat-vocabulary-context-hard-14",
+   "sat-vocabulary-context-hard-16",
+   "sat-vocabulary-context-hard-17",
+   "sat-vocabulary-context-hard-19",
+   "sat-vocabulary-context-hard-20",
+   "sat-vocabulary-context-hard-21",
+   "sat-vocabulary-context-hard-22",
+   "sat-vocabulary-context-hard-23",
+   "sat-vocabulary-context-hard-24",
+   "sat-vocabulary-context-hard-25",
+   "sat-vocabulary-context-hard-26",
+   "sat-vocabulary-context-hard-27",
+   "sat-vocabulary-context-hard-29",
+   "sat-vocabulary-context-hard-31",
+   "sat-vocabulary-context-hard-33"
+  ]
+ },
+ "sat-words-in-context-meaning": {
+  "templates": {
+   "sat-vocabulary-context": [
+    "vocab-q6",
+    "vocab-q7",
+    "vocab-q8",
+    "vocab-q15",
+    "vocab-q18",
+    "vocab-q23",
+    "vocab-q27",
+    "vocab-q38",
+    "vocab-q40",
+    "vocab-q42",
+    "vocab-q43",
+    "vocab-q52",
+    "vocab-q54",
+    "vocab-q55"
+   ]
+  },
+  "hard": [
+   "sat-vocabulary-context-hard-4",
+   "sat-vocabulary-context-hard-5",
+   "sat-vocabulary-context-hard-6",
+   "sat-vocabulary-context-hard-9",
+   "sat-vocabulary-context-hard-15",
+   "sat-vocabulary-context-hard-18",
+   "sat-vocabulary-context-hard-28",
+   "sat-vocabulary-context-hard-30",
+   "sat-vocabulary-context-hard-32"
+  ]
+ },
+ "sat-text-purpose": {
+  "templates": {
+   "sat-text-structure-purpose": [
+    "sat-text-structure-purpose-0",
+    "sat-text-structure-purpose-3",
+    "sat-text-structure-purpose-6",
+    "sat-text-structure-purpose-7",
+    "sat-text-structure-purpose-8",
+    "sat-text-structure-purpose-9",
+    "sat-text-structure-purpose-10",
+    "sat-text-structure-purpose-11",
+    "sat-text-structure-purpose-23",
+    "sat-text-structure-purpose-26",
+    "sat-text-structure-purpose-28",
+    "sat-text-structure-purpose-30",
+    "sat-text-structure-purpose-31",
+    "sat-text-structure-purpose-33",
+    "sat-text-structure-purpose-36"
+   ],
+   "sat-reading-comprehension": [
+    "rc-q7",
+    "rc-q8",
+    "rc-q9"
+   ]
+  },
+  "hard": []
+ },
+ "sat-text-structure-function": {
+  "templates": {
+   "sat-text-structure-purpose": [
+    "sat-text-structure-purpose-1",
+    "sat-text-structure-purpose-2",
+    "sat-text-structure-purpose-4",
+    "sat-text-structure-purpose-5",
+    "sat-text-structure-purpose-12",
+    "sat-text-structure-purpose-13",
+    "sat-text-structure-purpose-14",
+    "sat-text-structure-purpose-15",
+    "sat-text-structure-purpose-16",
+    "sat-text-structure-purpose-17",
+    "sat-text-structure-purpose-18",
+    "sat-text-structure-purpose-19",
+    "sat-text-structure-purpose-20",
+    "sat-text-structure-purpose-21",
+    "sat-text-structure-purpose-22",
+    "sat-text-structure-purpose-24",
+    "sat-text-structure-purpose-25",
+    "sat-text-structure-purpose-27",
+    "sat-text-structure-purpose-29",
+    "sat-text-structure-purpose-32",
+    "sat-text-structure-purpose-34",
+    "sat-text-structure-purpose-35",
+    "sat-text-structure-purpose-37"
+   ],
+   "sat-reading-comprehension": [
+    "rc-q14",
+    "rc-q15"
+   ]
+  },
+  "hard": [
+   "sat-reading-comprehension-hard-1",
+   "sat-reading-comprehension-hard-2",
+   "sat-reading-comprehension-hard-4",
+   "sat-reading-comprehension-hard-6",
+   "sat-reading-comprehension-hard-8",
+   "sat-reading-comprehension-hard-10",
+   "sat-reading-comprehension-hard-12",
+   "sat-reading-comprehension-hard-14",
+   "sat-reading-comprehension-hard-16",
+   "sat-reading-comprehension-hard-18",
+   "sat-reading-comprehension-hard-20",
+   "sat-reading-comprehension-hard-22",
+   "sat-reading-comprehension-hard-25"
+  ]
+ },
+ "sat-cross-text-positions": {
+  "templates": {
+   "sat-cross-text-connections": [
+    "sat-cross-text-connections-0",
+    "sat-cross-text-connections-3",
+    "sat-cross-text-connections-4",
+    "sat-cross-text-connections-6",
+    "sat-cross-text-connections-7",
+    "sat-cross-text-connections-8",
+    "sat-cross-text-connections-9",
+    "sat-cross-text-connections-10",
+    "sat-cross-text-connections-11",
+    "sat-cross-text-connections-12",
+    "sat-cross-text-connections-13",
+    "sat-cross-text-connections-14",
+    "sat-cross-text-connections-15",
+    "sat-cross-text-connections-16",
+    "sat-cross-text-connections-34",
+    "sat-cross-text-connections-36"
+   ]
+  },
+  "hard": [
+   "sat-reading-comprehension-hard-3",
+   "sat-reading-comprehension-hard-5",
+   "sat-reading-comprehension-hard-7",
+   "sat-reading-comprehension-hard-9",
+   "sat-reading-comprehension-hard-11",
+   "sat-reading-comprehension-hard-13",
+   "sat-reading-comprehension-hard-15",
+   "sat-reading-comprehension-hard-17",
+   "sat-reading-comprehension-hard-19",
+   "sat-reading-comprehension-hard-21",
+   "sat-reading-comprehension-hard-23",
+   "sat-reading-comprehension-hard-24"
+  ]
+ },
+ "sat-cross-text-agreement": {
+  "templates": {
+   "sat-cross-text-connections": [
+    "sat-cross-text-connections-1",
+    "sat-cross-text-connections-2",
+    "sat-cross-text-connections-5",
+    "sat-cross-text-connections-17",
+    "sat-cross-text-connections-18",
+    "sat-cross-text-connections-19",
+    "sat-cross-text-connections-20",
+    "sat-cross-text-connections-21",
+    "sat-cross-text-connections-22",
+    "sat-cross-text-connections-23",
+    "sat-cross-text-connections-24",
+    "sat-cross-text-connections-25",
+    "sat-cross-text-connections-26",
+    "sat-cross-text-connections-27",
+    "sat-cross-text-connections-28",
+    "sat-cross-text-connections-29",
+    "sat-cross-text-connections-30",
+    "sat-cross-text-connections-31",
+    "sat-cross-text-connections-32",
+    "sat-cross-text-connections-33",
+    "sat-cross-text-connections-35",
+    "sat-cross-text-connections-37"
+   ],
+   "sat-reading-comprehension": [
+    "rc-q16",
+    "rc-q17"
+   ]
+  },
+  "hard": []
+ },
+ "sat-transitions": {
+  "templates": {
+   "sat-effective-language-use": [
+    "elu-q1",
+    "elu-q2",
+    "elu-q3",
+    "elu-q4",
+    "elu-q5",
+    "elu-q10",
+    "elu-q11",
+    "elu-q13",
+    "elu-q14",
+    "elu-q16",
+    "elu-q17",
+    "elu-q18",
+    "elu-q21",
+    "elu-q22",
+    "elu-q23",
+    "elu-q24",
+    "elu-q25",
+    "elu-q26",
+    "elu-q27",
+    "elu-q28",
+    "elu-q35",
+    "elu-q36",
+    "elu-q38",
+    "elu-q39"
+   ]
+  },
+  "hard": [
+   "sat-transitions-organization-hard-1",
+   "sat-transitions-organization-hard-2",
+   "sat-transitions-organization-hard-3",
+   "sat-transitions-organization-hard-4",
+   "sat-transitions-organization-hard-5",
+   "sat-transitions-organization-hard-6",
+   "sat-transitions-organization-hard-7",
+   "sat-transitions-organization-hard-8",
+   "sat-transitions-organization-hard-9",
+   "sat-transitions-organization-hard-10",
+   "sat-transitions-organization-hard-11",
+   "sat-transitions-organization-hard-12",
+   "sat-transitions-organization-hard-13",
+   "sat-transitions-organization-hard-14",
+   "sat-transitions-organization-hard-15",
+   "sat-transitions-organization-hard-16",
+   "sat-transitions-organization-hard-17",
+   "sat-transitions-organization-hard-18",
+   "sat-transitions-organization-hard-19",
+   "sat-transitions-organization-hard-20",
+   "sat-transitions-organization-hard-21",
+   "sat-transitions-organization-hard-22",
+   "sat-transitions-organization-hard-23",
+   "sat-transitions-organization-hard-24",
+   "sat-transitions-organization-hard-25"
+  ]
+ },
+ "sat-rhetorical-synthesis": {
+  "templates": {
+   "sat-effective-language-use": [
+    "elu-q6",
+    "elu-q7",
+    "elu-q8",
+    "elu-q9",
+    "elu-q12",
+    "elu-q15",
+    "elu-q19",
+    "elu-q20",
+    "elu-q29",
+    "elu-q30",
+    "elu-q31",
+    "elu-q32",
+    "elu-q33",
+    "elu-q34",
+    "elu-q37"
+   ]
+  },
+  "hard": [
+   "sat-effective-language-use-hard-1",
+   "sat-effective-language-use-hard-2",
+   "sat-effective-language-use-hard-3",
+   "sat-effective-language-use-hard-4",
+   "sat-effective-language-use-hard-5",
+   "sat-effective-language-use-hard-6",
+   "sat-effective-language-use-hard-7",
+   "sat-effective-language-use-hard-8",
+   "sat-effective-language-use-hard-9",
+   "sat-effective-language-use-hard-10",
+   "sat-effective-language-use-hard-11",
+   "sat-effective-language-use-hard-12",
+   "sat-effective-language-use-hard-13",
+   "sat-effective-language-use-hard-14",
+   "sat-effective-language-use-hard-15",
+   "sat-effective-language-use-hard-16",
+   "sat-effective-language-use-hard-17",
+   "sat-effective-language-use-hard-18",
+   "sat-effective-language-use-hard-19",
+   "sat-effective-language-use-hard-20",
+   "sat-effective-language-use-hard-21",
+   "sat-effective-language-use-hard-22",
+   "sat-effective-language-use-hard-23",
+   "sat-effective-language-use-hard-24",
+   "sat-effective-language-use-hard-25"
+  ]
+ },
+ "sat-boundaries-clauses": {
+  "templates": {
+   "sat-grammar-usage": [
+    "gu-q27",
+    "gu-q28",
+    "gu-q40"
+   ],
+   "sat-grammar-conventions": [
+    "gc-q2",
+    "gc-q4",
+    "gc-q5",
+    "gc-q6",
+    "gc-q7",
+    "gc-q9",
+    "gc-q13",
+    "gc-q14",
+    "gc-q17",
+    "gc-q18",
+    "gc-q22",
+    "gc-q23"
+   ],
+   "sat-sentence-structure": [
+    "ss-q3"
+   ]
+  },
+  "hard": [
+   "sat-punctuation-hard-1",
+   "sat-punctuation-hard-6",
+   "sat-punctuation-hard-9",
+   "sat-punctuation-hard-12",
+   "sat-punctuation-hard-13",
+   "sat-punctuation-hard-16",
+   "sat-punctuation-hard-17",
+   "sat-punctuation-hard-20",
+   "sat-punctuation-hard-22"
+  ]
+ },
+ "sat-boundaries-supplements": {
+  "templates": {
+   "sat-grammar-conventions": [
+    "gc-q1",
+    "gc-q3",
+    "gc-q8",
+    "gc-q15",
+    "gc-q16",
+    "gc-q20",
+    "gc-q21",
+    "gc-q24",
+    "gc-q25"
+   ]
+  },
+  "hard": [
+   "sat-punctuation-hard-2",
+   "sat-punctuation-hard-3",
+   "sat-punctuation-hard-4",
+   "sat-punctuation-hard-5",
+   "sat-punctuation-hard-7",
+   "sat-punctuation-hard-8",
+   "sat-punctuation-hard-10",
+   "sat-punctuation-hard-11",
+   "sat-punctuation-hard-14",
+   "sat-punctuation-hard-15",
+   "sat-punctuation-hard-18",
+   "sat-punctuation-hard-19",
+   "sat-punctuation-hard-21",
+   "sat-punctuation-hard-23",
+   "sat-punctuation-hard-24",
+   "sat-punctuation-hard-25"
+  ]
+ },
+ "sat-agreement": {
+  "templates": {
+   "sat-grammar-usage": [
+    "gu-q1",
+    "gu-q2",
+    "gu-q3",
+    "gu-q4",
+    "gu-q6",
+    "gu-q7",
+    "gu-q8",
+    "gu-q12",
+    "gu-q30",
+    "gu-q33",
+    "gu-q37",
+    "gu-q39"
+   ],
+   "sat-subject-verb-agreement": [
+    "sva-q1",
+    "sva-q2",
+    "sva-q3",
+    "sva-q4",
+    "sva-q5",
+    "sva-q6",
+    "sva-q7",
+    "sva-q8",
+    "sva-q9",
+    "sva-q10",
+    "sva-q11",
+    "sva-q12",
+    "sva-q13",
+    "sva-q14",
+    "sva-q15",
+    "sva-q16",
+    "sva-q17",
+    "sva-q18",
+    "sva-q19",
+    "sva-q20"
+   ],
+   "sat-pronoun-agreement": [
+    "pa-q29"
+   ]
+  },
+  "hard": [
+   "sat-sentence-structure-hard-3",
+   "sat-sentence-structure-hard-4",
+   "sat-sentence-structure-hard-7",
+   "sat-sentence-structure-hard-9",
+   "sat-sentence-structure-hard-11",
+   "sat-sentence-structure-hard-15",
+   "sat-sentence-structure-hard-17",
+   "sat-sentence-structure-hard-19",
+   "sat-sentence-structure-hard-20",
+   "sat-sentence-structure-hard-24"
+  ]
+ },
+ "sat-verbs-modifiers-parallelism": {
+  "templates": {
+   "sat-grammar-usage": [
+    "gu-q11",
+    "gu-q13",
+    "gu-q14",
+    "gu-q15",
+    "gu-q16",
+    "gu-q17",
+    "gu-q18",
+    "gu-q22",
+    "gu-q23",
+    "gu-q24",
+    "gu-q25",
+    "gu-q26",
+    "gu-q31",
+    "gu-q32",
+    "gu-q35",
+    "gu-q36"
+   ],
+   "sat-grammar-conventions": [
+    "gc-q10",
+    "gc-q11",
+    "gc-q12",
+    "gc-q19"
+   ]
+  },
+  "hard": [
+   "sat-sentence-structure-hard-1",
+   "sat-sentence-structure-hard-2",
+   "sat-sentence-structure-hard-5",
+   "sat-sentence-structure-hard-6",
+   "sat-sentence-structure-hard-8",
+   "sat-sentence-structure-hard-10",
+   "sat-sentence-structure-hard-12",
+   "sat-sentence-structure-hard-13",
+   "sat-sentence-structure-hard-14",
+   "sat-sentence-structure-hard-16",
+   "sat-sentence-structure-hard-18",
+   "sat-sentence-structure-hard-21",
+   "sat-sentence-structure-hard-22",
+   "sat-sentence-structure-hard-23",
+   "sat-sentence-structure-hard-25"
+  ]
  }
 }

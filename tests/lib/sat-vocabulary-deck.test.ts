@@ -6,11 +6,13 @@ import { describe, it, expect } from 'vitest'
 import {
   SAT_VOCABULARY,
   SAT_VOCAB_CARDS,
+  SAT_VOCAB_LEGACY_TOPIC_SLUG,
   SAT_VOCAB_TOPIC_SLUG,
   satVocabCardId,
   vocabHeadword,
 } from '@/data/flashcards/sat-vocabulary'
 import { hasExitQuiz } from '@/data/exit-quizzes'
+import { satCreditSlugs, satSuccessors } from '@/lib/sat-topic-split'
 
 describe('SAT vocabulary deck', () => {
   it('has roughly 250+ words, all unique', () => {
@@ -69,7 +71,12 @@ describe('SAT vocabulary deck', () => {
   })
 
   it('targets the SAT words-in-context topic, which has an exit quiz (cards unlock with lesson + quiz)', () => {
-    expect(SAT_VOCAB_TOPIC_SLUG).toBe('sat-vocabulary-context')
+    // The first of the two one-hour lessons the old topic was cut into
+    // (src/lib/sat-topic-split.ts): the fill-in-the-blank lesson the deck serves.
+    expect(SAT_VOCAB_TOPIC_SLUG).toBe('sat-words-in-context-blanks')
+    expect(satSuccessors(SAT_VOCAB_LEGACY_TOPIC_SLUG)[0]).toBe(SAT_VOCAB_TOPIC_SLUG)
+    // A pass on the old topic still unlocks the deck.
+    expect(satCreditSlugs(SAT_VOCAB_TOPIC_SLUG)).toContain(SAT_VOCAB_LEGACY_TOPIC_SLUG)
     expect(hasExitQuiz(SAT_VOCAB_TOPIC_SLUG)).toBe(true)
   })
 })

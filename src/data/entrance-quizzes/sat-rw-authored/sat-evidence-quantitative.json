@@ -1,0 +1,74 @@
+[
+  {
+    "part": 1,
+    "question": "A nutrition student compared the caffeine in one cup of four common drinks. In a class presentation, the student notes that not every drink called a tea contains caffeine: ______\n\n**Caffeine in one cup, by drink (milligrams)**\n\n| Drink | Caffeine |\n|---|---|\n| Black tea | 47 |\n| Green tea | 28 |\n| Brewed coffee | 95 |\n| Herbal tea | 0 |\n\nWhich choice most effectively uses data from the table to complete the statement?",
+    "options": [
+      "green tea has 28 milligrams per cup, while black tea has 47.",
+      "brewed coffee has 95 milligrams per cup, the most in the table.",
+      "herbal tea has 0 milligrams per cup, while black tea has 47.",
+      "herbal tea has 47 milligrams per cup, while black tea has 0."
+    ],
+    "correctAnswer": 2,
+    "explanation": "The statement needs a tea with no caffeine, and the table shows herbal tea at 0 milligrams. The green tea option is accurate, but both of its teas contain caffeine. The coffee option is accurate but is not about tea. The last option swaps the values for herbal tea and black tea."
+  },
+  {
+    "part": 1,
+    "question": "Transportation researcher Lena Aoki studied a city that began giving free bus passes to teenagers at the start of 2022. Aoki claims that the pass program led many more teenagers to ride the bus.\n\n**Average weekday bus trips by riders aged 13 to 18**\n\n| Year | Trips |\n|---|---|\n| 2020 (before passes) | 4,100 |\n| 2021 (before passes) | 4,300 |\n| 2022 (after passes) | 7,900 |\n| 2023 (after passes) | 8,400 |\n\nWhich choice best describes data from the table that support Aoki's claim?",
+    "options": [
+      "Trips were 4,100 and 4,300 in the two years before passes and 7,900 and 8,400 in the two years after.",
+      "Trips rose from 4,100 in 2020 to 4,300 in 2021, an increase of 200 trips per weekday.",
+      "Trips reached 8,400 in 2023, the highest weekday average of the four years in the table.",
+      "Trips rose from 7,900 in 2022 to 8,400 in 2023, an increase of 500 trips per weekday."
+    ],
+    "correctAnswer": 0,
+    "explanation": "The claim is about what changed when the passes began, so the evidence must compare the years before with the years after. The options about 2020 to 2021 and about 2022 to 2023 are accurate, but each stays on one side of the change. The option about 8,400 gives a single value, which cannot show an increase."
+  },
+  {
+    "part": 2,
+    "question": "A housing report compared median monthly rents in three districts of one city. The report notes that the district with the largest rent increase was not the most expensive district in 2023: ______\n\n**Median monthly rent, in dollars**\n\n| District | 2015 | 2023 |\n|---|---|---|\n| Harbor | 1,450 | 1,700 |\n| Old Town | 900 | 1,500 |\n| Midway | 1,100 | 1,250 |\n\nWhich choice most effectively uses data from the table to complete the statement?",
+    "options": [
+      "Harbor's rent rose by 600 dollars, yet Old Town's 2023 rent of 1,700 dollars was the highest.",
+      "Midway's rent rose by 150 dollars, the smallest increase of the three districts in the table.",
+      "Harbor's rent was 1,450 dollars in 2015 and 1,700 dollars in 2023, the highest in both years.",
+      "Old Town's rent rose by 600 dollars, yet Harbor's 2023 rent of 1,700 dollars was the highest."
+    ],
+    "correctAnswer": 3,
+    "explanation": "The statement needs the largest increase (Old Town, 900 to 1,500, a rise of 600 dollars) and the highest 2023 rent (Harbor, 1,700 dollars). The option that gives Harbor the 600-dollar rise swaps the two districts; Harbor rose by 250 dollars. The Midway option and the option about Harbor in both years are accurate, but neither names the district with the largest increase."
+  },
+  {
+    "part": 2,
+    "question": "A student newspaper at Linden High School reported on three clubs. The article points out that the club with the highest percentage of ninth graders is also the smallest club: ______\n\n**Club membership at Linden High School**\n\n| Club | Members | Percent who are ninth graders |\n|---|---|---|\n| Chess | 40 | 50% |\n| Robotics | 60 | 20% |\n| Drama | 120 | 25% |\n\nWhich choice most effectively uses data from the table to complete the statement?",
+    "options": [
+      "chess has 40 members, and 50 of them are ninth graders.",
+      "chess has 40 members, and 50% of them are ninth graders.",
+      "drama has 120 members, and 25% of them are ninth graders.",
+      "chess has 60 members, and 20% of them are ninth graders."
+    ],
+    "correctAnswer": 1,
+    "explanation": "Chess has the highest percentage (50%) and the fewest members (40), so the answer gives both values with their units. The option saying 50 of them are ninth graders turns a percent into a count. The drama option is accurate but describes the largest club. The last option gives chess the values from the robotics row."
+  },
+  {
+    "part": 3,
+    "question": "Psychologist Amara Nwosu-Bell had students study a text in one of three conditions and then take the same quiz. She claims that instrumental music during study does not hurt memory but that music with lyrics does.\n\n**Average quiz score (out of 20)**\n\n| Study condition | Score |\n|---|---|\n| Silence | 15.1 |\n| Instrumental music | 14.9 |\n| Music with lyrics | 11.2 |\n\nWhich choice best describes data from the table that support Nwosu-Bell's claim?",
+    "options": [
+      "Scores averaged 15.1 in silence, the highest average of the three study conditions.",
+      "Scores averaged 14.9 with instrumental music, nearly matching the 15.1 in silence.",
+      "Scores averaged 15.1 in silence and 14.9 with instrumental music but 11.2 with lyrics.",
+      "Scores averaged 11.2 with lyrics, the lowest average of the three study conditions."
+    ],
+    "correctAnswer": 2,
+    "explanation": "The claim has two parts, so the evidence must show instrumental music close to silence and lyrics well below both. Only the option with all three scores does that. The option comparing instrumental music with silence supports only the first part. The options about the highest and the lowest average each give one value and no comparison."
+  },
+  {
+    "part": 3,
+    "question": "A gardening blog claims that tomato plants of every variety produce more fruit when they are watered daily than when they are watered every third day. A reader tested the claim with three varieties.\n\n**Average tomatoes per plant**\n\n| Variety | Watered daily | Watered every third day |\n|---|---|---|\n| Roma | 22 | 15 |\n| Cherry | 61 | 48 |\n| Beefsteak | 9 | 13 |\n\nWhich choice best describes data from the table that weaken the blog's claim?",
+    "options": [
+      "Roma plants averaged 22 tomatoes when watered daily and 15 when watered every third day.",
+      "Beefsteak plants averaged 9 tomatoes when watered daily and 13 when watered every third day.",
+      "Cherry plants averaged 61 tomatoes when watered daily, the most of any variety in the test.",
+      "Beefsteak plants averaged 13 tomatoes when watered daily and 9 when watered every third day."
+    ],
+    "correctAnswer": 1,
+    "explanation": "The claim says daily watering gives more fruit for every variety, so a variety that did better with less frequent watering weakens it: beefsteak, 9 against 13. The Roma option is accurate, but it supports the claim. The last option puts the beefsteak numbers in the wrong columns, which would also support the claim."
+  }
+]

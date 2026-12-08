@@ -1,0 +1,105 @@
+[
+ {
+  "topicSlug": "sat-central-ideas-details-advanced",
+  "front": "A hard passage grants a benefit, then shows it fails at the crucial time or place. What must the correct main-idea answer contain?",
+  "back": "Both halves of the turn: the real benefit and its limit ('the ramp gets visitors to the door, but the lift inside is still out of order'). This is the concede-then-limit shape. An option that someone could have written after reading only up to the turn, or only the last sentence, keeps one half and is wrong."
+ },
+ {
+  "topicSlug": "sat-central-ideas-details-advanced",
+  "front": "The passage says a finding 'may reflect' an alternative explanation. A choice says the author 'demonstrates' the original claim is false. What's wrong?",
+  "back": "It inflates a hedge and turns a doubt into a denial. Questioning a reading is not asserting its opposite. The right answer is exactly as strong as the text: 'proves', 'never', 'no effect', 'always' and 'only' need an equally absolute sentence in the text."
+ },
+ {
+  "topicSlug": "sat-central-ideas-details-advanced",
+  "front": "A choice recommends a policy ('the city should extend the rule...') after a passage that only describes a problem. Verdict?",
+  "back": "Eliminate it: the option adds advice. The text describes a limit and recommends nothing, and with no 'should' in the text there is none in the answer. This holds even when the advice sounds sensible."
+ },
+ {
+  "topicSlug": "sat-central-ideas-details-advanced",
+  "front": "A choice is 100% verifiable from the passage — every word supported. Why can it still be wrong on a main-idea question?",
+  "back": "It may offer one detail as the point. A mechanism from one clause, a background fact or the conceded half is true, but it is something the text used on the way. Ask what the whole text was built to establish: on a hard item, both halves of the turn."
+ },
+ {
+  "topicSlug": "sat-central-ideas-details-advanced",
+  "front": "On a literary 'most strongly suggests' item, the tempting choice assigns regret, resentment, or suspicion. What do you check first?",
+  "back": "Find the planted phrase or action that settles the character's state, often put in negatives ('he did not hurry', 'nobody minded the wait'). The options are written to supply the feeling you expected from the set-up. The planted phrase overrules it."
+ },
+ {
+  "topicSlug": "sat-central-ideas-details-advanced",
+  "front": "Hard main-idea item: what do you do before you look at the options?",
+  "back": "Read to the turn ('yet', 'however', 'a complication', 'a different matter') and say both halves in your own words. Then match: the right option holds both. The wrong options fit a reader who stopped at the turn or read only the last sentence.",
+  "renameFrom": "Where does the thesis of a hard main-idea passage almost always sit, and how should that change your reading order?"
+ },
+ {
+  "topicSlug": "sat-central-ideas-details-advanced",
+  "front": "A fix improves the measured location but the problem moves — off the books, to the next street, offshore. What's the main idea, and what are the traps?",
+  "back": "Shifted, not added: a real gain where the measuring was done, and little change once the wider area is counted. Traps: 'no effect anywhere' (small is not zero), an invented motive for the move, and advice. The last number in the text usually says how much of the gain was real."
+ },
+ {
+  "topicSlug": "sat-central-ideas-details-advanced",
+  "front": "Two surviving choices both mention the study's limitation. One says the data are 'wrong,' the other says they're 'incomplete.' How do hard passages usually split this?",
+  "back": "Choose 'incomplete'. These texts treat the first measurement as accurate where it was taken and fault what it leaves out. An option that calls the data wrong or the instrument unreliable attacks evidence the text itself relies on."
+ },
+ {
+  "topicSlug": "sat-central-ideas-details-advanced",
+  "front": "Two options survive on a hard main-idea or inference item. Which one do you choose?",
+  "back": "The one that claims less. The right answer is usually hedged, two-part and a little dull, while distractors sound decisive: proofs, failures, recommendations. If an option attracts you because it is bold, the boldness is probably the inflation.",
+  "renameFrom": "The correct answer on a hard main-idea item usually 'sounds' a particular way. How?"
+ },
+ {
+  "topicSlug": "sat-central-ideas-details-advanced",
+  "front": "A text reports only a pattern ('the three shops that closed all stood on the street that lost its bus stop'). An option says shoppers 'disliked' the longer walk. What is the error?",
+  "back": "An invented motive. The text reports which shops closed, not what anyone felt or intended; opinion, intent and emotion need their own evidence in the text. The pattern supports only a claim about the pattern.",
+  "renameFrom": "A passage reports a correlation ('the four mills that struck all had the new clock system'). A choice says workers 'disliked' the clocks. What's the error?"
+ },
+ {
+  "topicSlug": "sat-central-ideas-details-advanced",
+  "front": "'X is usually explained by Y. A researcher notes a complication.' What are the three moves for this shape?",
+  "back": "Name the standard account, name the complication, then copy the strength of the claim. The new evidence weakens the usual reading without replacing it with its opposite. The right option pairs the evidence with a hedged doubt ('may not reflect', 'partly')."
+ },
+ {
+  "topicSlug": "sat-central-ideas-details-advanced",
+  "front": "The text says 'in seven of nine trials' or 'most'. How must the answer state the count?",
+  "back": "As 'most', 'mostly', 'some' or 'not all', never 'all' or 'none'. An option that turns seven of nine into 'every' inflates the count just as 'proves' inflates 'may'. Check the count and the verb separately: one option can inflate both."
+ },
+ {
+  "topicSlug": "sat-central-ideas-details-advanced",
+  "front": "A control group or a closer look shows that something else produces part of a result. How does the right answer treat the usual cause?",
+  "back": "It says the usual cause 'alone does not explain' the result, or explains only part of it. It never says the usual cause does nothing. If a smaller effect remains once the rival cause is accounted for, the answer keeps that remainder too."
+ },
+ {
+  "topicSlug": "sat-central-ideas-details-advanced",
+  "front": "Critics argue over which of two things is better or truer, and the text says 'the labels mislead' or 'not which is right but...'. What does the right answer do?",
+  "back": "It refuses the ranking and gives the text's reason: each does something different, or each gives up something. Any option that crowns one of the two takes a side in a contest the text has cancelled. 'Both fail' is wrong too: it inflates 'cannot have both'."
+ },
+ {
+  "topicSlug": "sat-central-ideas-details-advanced",
+  "front": "A result holds in one setting and vanishes in another ('steady where..., falling where not'). What is the main idea, and what do wrong answers do?",
+  "back": "The condition itself: whether the result holds depends on the named factor, and for whom. Wrong answers drop the condition ('it works'), add advice, or blame a group for the difference."
+ },
+ {
+  "topicSlug": "sat-central-ideas-details-advanced",
+  "front": "A test or a trained model scores well at home and worse elsewhere, because it was reading a cue beside the thing it was meant to read. What does the right main-idea answer report?",
+  "back": "Both measurements: the high first score, and what the wider test showed, that part of the score came from the cue. This is the 'wrong signal' form of a measure that was too narrow. 'Partly' matters: the text does not show that the test or model measures nothing."
+ },
+ {
+  "topicSlug": "sat-central-ideas-details-advanced",
+  "front": "A curve flattens, but a second quantity keeps changing. What is the main idea?",
+  "back": "The hidden measure: the plateau is a change of kind, not an end. The right answer reports the first measurement (it levels off) and the second (change continues in another form). 'Progress stops' keeps only the first half."
+ },
+ {
+  "topicSlug": "sat-central-ideas-details-advanced",
+  "front": "'Which choice does the text most strongly suggest?' What kind of statement is the answer, and how do you reach it?",
+  "back": "The smallest statement that must hold if every sentence of the text is true. List what is established, then take one step, often by joining two details the text leaves side by side. An option about something the evidence does not address has changed the subject."
+ },
+ {
+  "topicSlug": "sat-central-ideas-details-advanced",
+  "front": "A text lists evidence that a thing existed or happened (descriptions, announcements), then what is missing (no copy, no witness). What is the inference?",
+  "back": "The cautious one: the surviving record does not establish that it existed or happened. Not 'it never existed', not 'the person lied', not 'it was destroyed'. Each of those tells a story the text does not tell."
+ },
+ {
+  "topicSlug": "sat-central-ideas-details-advanced",
+  "front": "In a fiction excerpt a character says one thing and does another, or acts without comment. What do you infer?",
+  "back": "Actions count as statements: infer the state the action requires and stop. A cook who calls a new recipe nonsense and then copies it out has been won over, no more. Do not add a motive, a plan or a future the text never mentions."
+ }
+]

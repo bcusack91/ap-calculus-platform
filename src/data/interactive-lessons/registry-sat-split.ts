@@ -1,9 +1,15 @@
 /**
- * Lessons of the SAT math topics cut to one-hour lessons
- * (src/lib/sat-topic-split.ts). Each is a pick of the parts of an existing
- * seven-part lesson; no content is copied. A part is relabelled as it loads:
- * its "Part 3 of 7" line and its title heading are rewritten for the new
- * lesson, and its topicSlug is the new topic's.
+ * Lessons of the SAT topics cut to one-hour lessons
+ * (src/lib/sat-topic-split.ts). A math lesson is a pick of the parts of an
+ * existing seven-part lesson; no content is copied. A part is relabelled as it
+ * loads: its "Part 3 of 7" line, its title heading and its "Part 3 Summary"
+ * heading are rewritten for the new lesson, and its topicSlug is the new
+ * topic's.
+ *
+ * Reading and Writing (the second half of this file): six topics are picks of
+ * the Text Structure, Cross-Text and Expression of Ideas lessons, relabelled
+ * the same way; ten have lessons written for them (the `sat-rw-*` part files,
+ * which carry their own headings and topicSlug and load as they are).
  */
 import type { InteractiveTopicConfig, LessonData } from './registry'
 
@@ -22,7 +28,8 @@ function lesson(slug: string, topicTitle: string, picks: Pick[]): InteractiveTop
                 ...s,
                 content: s.content
                   .replace(/^# (?!#).*$/m, `# ${topicTitle}`)
-                  .replace(/^\*\*Part \d+ of \d+.*\*\*\s*$/m, `**Part ${i + 1} of ${picks.length} — ${p.title}**`),
+                  .replace(/^\*\*Part \d+ of \d+.*\*\*\s*$/m, `**Part ${i + 1} of ${picks.length} — ${p.title}**`)
+                  .replace(/^## Part \d+ Summary\s*$/m, `## Part ${i + 1} Summary`),
               }
             : s))
         // A part cut from the middle of an old part has no heading of its own.
@@ -138,6 +145,39 @@ const CT: Record<number, () => Promise<LessonData>> = {
   5: () => import('./sat-sat-circles-trig-sat-part5').then((m) => m.satCirclesTrigPart5Data),
 }
 const ct = (n: number) => CT[n]
+
+// ---- Reading and Writing ----
+const TSP: Record<number, () => Promise<LessonData>> = {
+  1: () => import('./sat-sat-text-structure-purpose-sat-part1').then((m) => m.satTextStructurePurposePart1Data),
+  2: () => import('./sat-sat-text-structure-purpose-sat-part2').then((m) => m.satTextStructurePurposePart2Data),
+  3: () => import('./sat-sat-text-structure-purpose-sat-part3').then((m) => m.satTextStructurePurposePart3Data),
+  4: () => import('./sat-sat-text-structure-purpose-sat-part4').then((m) => m.satTextStructurePurposePart4Data),
+  5: () => import('./sat-sat-text-structure-purpose-sat-part5').then((m) => m.satTextStructurePurposePart5Data),
+  6: () => import('./sat-sat-text-structure-purpose-sat-part6').then((m) => m.satTextStructurePurposePart6Data),
+}
+const tsp = (n: number) => TSP[n]
+const CTC: Record<number, () => Promise<LessonData>> = {
+  1: () => import('./sat-sat-cross-text-connections-sat-part1').then((m) => m.satCrossTextConnectionsPart1Data),
+  2: () => import('./sat-sat-cross-text-connections-sat-part2').then((m) => m.satCrossTextConnectionsPart2Data),
+  3: () => import('./sat-sat-cross-text-connections-sat-part3').then((m) => m.satCrossTextConnectionsPart3Data),
+  4: () => import('./sat-sat-cross-text-connections-sat-part4').then((m) => m.satCrossTextConnectionsPart4Data),
+  5: () => import('./sat-sat-cross-text-connections-sat-part5').then((m) => m.satCrossTextConnectionsPart5Data),
+  6: () => import('./sat-sat-cross-text-connections-sat-part6').then((m) => m.satCrossTextConnectionsPart6Data),
+}
+const ctc = (n: number) => CTC[n]
+const EI: Record<number, () => Promise<LessonData>> = {
+  2: () => import('./sat-sat-expression-ideas-sat-part2').then((m) => m.satExpressionPart2Data),
+  3: () => import('./sat-sat-expression-ideas-sat-part3').then((m) => m.satExpressionPart3Data),
+  4: () => import('./sat-sat-expression-ideas-sat-part4').then((m) => m.satExpressionPart4Data),
+  5: () => import('./sat-sat-expression-ideas-sat-part5').then((m) => m.satExpressionPart5Data),
+  6: () => import('./sat-sat-expression-ideas-sat-part6').then((m) => m.satExpressionPart6Data),
+}
+const ei = (n: number) => EI[n]
+
+/** A lesson written for its topic: the part files load as they are (no relabelling). */
+function written(parts: { title: string; load: () => Promise<LessonData> }[]): InteractiveTopicConfig {
+  return { parts: parts.map((p) => ({ title: p.title, loader: p.load })) }
+}
 
 /** Rational expressions: the old Part 5, cut in two. */
 const RATIONAL_SECOND = new Set(['pf5-text4', 'pf5-quiz4', 'pf5-text5', 'pf5-quiz5', 'pf5-summary'])
@@ -272,5 +312,92 @@ export const registrySatSplit: Record<string, InteractiveTopicConfig> = {
     { title: "SOH-CAH-TOA & Special Triangles", load: ct(3) },
     { title: "The Unit Circle", load: ct(4) },
     { title: "Complementary Angles & Identities", load: ct(5) },
+  ]),
+  // ---- Reading and Writing: Information and Ideas (lessons written for these topics) ----
+  'sat-central-ideas': written([
+    { title: 'The Main Idea of an Informational Text', load: () => import('./sat-rw-central-ideas-part1').then((m) => m.satRwCentralIdeasPart1Data) },
+    { title: 'Detail Questions', load: () => import('./sat-rw-central-ideas-part2').then((m) => m.satRwCentralIdeasPart2Data) },
+    { title: 'Stories and Poems', load: () => import('./sat-rw-central-ideas-part3').then((m) => m.satRwCentralIdeasPart3Data) },
+  ]),
+  'sat-inferences': written([
+    { title: 'The Smallest Step the Text Forces', load: () => import('./sat-rw-inferences-part1').then((m) => m.satRwInferencesPart1Data) },
+    { title: 'What a Result Shows and What It Does Not', load: () => import('./sat-rw-inferences-part2').then((m) => m.satRwInferencesPart2Data) },
+    { title: 'The Wrong-Answer Families', load: () => import('./sat-rw-inferences-part3').then((m) => m.satRwInferencesPart3Data) },
+  ]),
+  'sat-evidence-textual': written([
+    { title: 'Pin Down the Claim, Then Test Each Option', load: () => import('./sat-rw-evidence-textual-part1').then((m) => m.satRwEvidenceTextualPart1Data) },
+    { title: 'Weaken Items and Rival Explanations', load: () => import('./sat-rw-evidence-textual-part2').then((m) => m.satRwEvidenceTextualPart2Data) },
+    { title: 'Quotations That Illustrate a Claim', load: () => import('./sat-rw-evidence-textual-part3').then((m) => m.satRwEvidenceTextualPart3Data) },
+  ]),
+  'sat-evidence-quantitative': written([
+    { title: 'Read the Table Before the Options', load: () => import('./sat-rw-evidence-quantitative-part1').then((m) => m.satRwEvidenceQuantitativePart1Data) },
+    { title: 'Completing a Statement: The Right Row and the Right Comparison', load: () => import('./sat-rw-evidence-quantitative-part2').then((m) => m.satRwEvidenceQuantitativePart2Data) },
+    { title: 'Supporting or Weakening a Claim with Two Pieces of Data', load: () => import('./sat-rw-evidence-quantitative-part3').then((m) => m.satRwEvidenceQuantitativePart3Data) },
+  ]),
+  // ---- Craft and Structure ----
+  'sat-words-in-context-blanks': written([
+    { title: 'The Method and Definition Clues', load: () => import('./sat-rw-words-in-context-blanks-part1').then((m) => m.satRwWordsInContextBlanksPart1Data) },
+    { title: 'Contrast, Cause and Negation Clues', load: () => import('./sat-rw-words-in-context-blanks-part2').then((m) => m.satRwWordsInContextBlanksPart2Data) },
+    { title: 'Choosing Among Close Options', load: () => import('./sat-rw-words-in-context-blanks-part3').then((m) => m.satRwWordsInContextBlanksPart3Data) },
+  ]),
+  'sat-words-in-context-meaning': written([
+    { title: '"Most Nearly Means": Substitute and Test', load: () => import('./sat-rw-words-in-context-meaning-part1').then((m) => m.satRwWordsInContextMeaningPart1Data) },
+    { title: 'Secondary Senses, Older Texts and Figurative Language', load: () => import('./sat-rw-words-in-context-meaning-part2').then((m) => m.satRwWordsInContextMeaningPart2Data) },
+    { title: 'Tone, Connotation and Register', load: () => import('./sat-rw-words-in-context-meaning-part3').then((m) => m.satRwWordsInContextMeaningPart3Data) },
+  ]),
+  // Picks of the Text Structure and Purpose lesson (its Part 7, mixed practice, is not used).
+  'sat-text-purpose': lesson('sat-text-purpose', 'Text Structure & Purpose: Main Purpose', [
+    { title: 'Reading for What a Text Does', load: tsp(1) },
+    { title: 'Main Purpose Questions', load: tsp(2) },
+    { title: 'Purpose in Stories and Poems', load: tsp(5) },
+  ]),
+  'sat-text-structure-function': lesson('sat-text-structure-function', 'Text Structure & Purpose: Structure & Sentence Function', [
+    { title: 'Overall Structure Questions', load: tsp(3) },
+    { title: 'The Function of a Sentence', load: tsp(4) },
+    { title: 'Trap Answers, Stories and Poems', load: tsp(6) },
+  ]),
+  // Picks of the Cross-Text Connections lesson (its Part 7 is not used).
+  'sat-cross-text-positions': lesson('sat-cross-text-positions', 'Cross-Text: Mapping Positions & Predicting the Response', [
+    { title: 'Meet the Paired Texts', load: ctc(1) },
+    { title: "Mapping Each Author's Position", load: ctc(2) },
+    { title: 'How Would Text 2 Respond to Text 1?', load: ctc(3) },
+  ]),
+  'sat-cross-text-agreement': lesson('sat-cross-text-agreement', 'Cross-Text: Agreement, Disagreement & Traps', [
+    { title: 'Agreement Questions', load: ctc(4) },
+    { title: 'Difference and Disagreement Questions', load: ctc(5) },
+    { title: 'Cross-Text Traps', load: ctc(6) },
+  ]),
+  // ---- Expression of Ideas: picks of the Expression of Ideas lesson (Parts 1 and 7 are not used) ----
+  'sat-transitions': lesson('sat-transitions', 'Transitions', [
+    { title: 'Contrast, Concession, and Replacement', load: ei(2) },
+    { title: 'Cause, Addition, Example, Similarity, and Sequence', load: ei(3) },
+    // Written for this topic.
+    { title: 'Restatement, Emphasis, and Other Precise Transitions', load: () => import('./sat-rw-transitions-part3').then((m) => m.satRwTransitionsPart3Data) },
+  ]),
+  'sat-rhetorical-synthesis': lesson('sat-rhetorical-synthesis', 'Rhetorical Synthesis', [
+    { title: 'Reading the Goal', load: ei(4) },
+    { title: 'Choosing the Right Notes', load: ei(5) },
+    { title: 'Comparisons', load: ei(6) },
+  ]),
+  // ---- Standard English Conventions (lessons written for these topics) ----
+  'sat-boundaries-clauses': written([
+    { title: 'Complete Clauses and the Three Full Stops', load: () => import('./sat-rw-boundaries-clauses-part1').then((m) => m.satRwBoundariesClausesPart1Data) },
+    { title: 'Colons, Dashes and Linking Words', load: () => import('./sat-rw-boundaries-clauses-part2').then((m) => m.satRwBoundariesClausesPart2Data) },
+    { title: 'Subordinate Clauses and Mixed Boundaries', load: () => import('./sat-rw-boundaries-clauses-part3').then((m) => m.satRwBoundariesClausesPart3Data) },
+  ]),
+  'sat-boundaries-supplements': written([
+    { title: 'Supplements: Extra Information Inside a Sentence', load: () => import('./sat-rw-boundaries-supplements-part1').then((m) => m.satRwBoundariesSupplementsPart1Data) },
+    { title: 'Commas That Belong: Openers and Lists', load: () => import('./sat-rw-boundaries-supplements-part2').then((m) => m.satRwBoundariesSupplementsPart2Data) },
+    { title: 'Punctuation That Does Not Belong', load: () => import('./sat-rw-boundaries-supplements-part3').then((m) => m.satRwBoundariesSupplementsPart3Data) },
+  ]),
+  'sat-agreement': written([
+    { title: 'Finding the True Subject', load: () => import('./sat-rw-agreement-part1').then((m) => m.satRwAgreementPart1Data) },
+    { title: 'Subjects That Hide Their Number', load: () => import('./sat-rw-agreement-part2').then((m) => m.satRwAgreementPart2Data) },
+    { title: 'Pronouns That Match Their Nouns', load: () => import('./sat-rw-agreement-part3').then((m) => m.satRwAgreementPart3Data) },
+  ]),
+  'sat-verbs-modifiers-parallelism': written([
+    { title: 'Verb Tense and Complete Sentences', load: () => import('./sat-rw-verbs-modifiers-parallelism-part1').then((m) => m.satRwVerbsModifiersParallelismPart1Data) },
+    { title: 'Modifiers and Parallel Structure', load: () => import('./sat-rw-verbs-modifiers-parallelism-part2').then((m) => m.satRwVerbsModifiersParallelismPart2Data) },
+    { title: 'Comparisons, Possessives and Look-Alike Words', load: () => import('./sat-rw-verbs-modifiers-parallelism-part3').then((m) => m.satRwVerbsModifiersParallelismPart3Data) },
   ]),
 }

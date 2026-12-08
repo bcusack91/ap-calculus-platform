@@ -6,48 +6,43 @@ export const lessonData = {
       type: 'text' as const,
       content: `# Circles: Timed Drill
 
-**Part 3 of 3 — Four Items at Test Pace**
+**Part 3 of 3 — Four Questions at Full Difficulty**
 
-About **90 seconds each**. These four cover the highest-frequency hard-tier skeletons: parallel chords, rolling-wheel arc length, the annulus cost chain, and the chord-plus-center triangle.
+Allow about **90 seconds each**. In the first ten seconds, name the archetype and write down the center and $r$ (not $r^{2}$). Before you click, reread the last sentence of the question: the half-chord, the distance to the center, the single arc and the other tangent value are all waiting among the choices.
 
-Run the checklist before every answer:
-
-1. **Is my $r$ actually $r$, or is it still $r^{2}$?**
-2. **Radians or degrees — and did the question mix them?**
-3. **Which layer was requested?** Length, area, volume, or dollars.
-4. **Same side or opposite sides?** Subtract or add.`
+If a question runs past two minutes, mark it, guess from the choices you have not eliminated, and move on.`
     },
     {
       id: 'circ-adv-p3-q1',
       type: 'quiz' as const,
-      question: `A circle has radius $13$. Two parallel chords lie on the same side of the center; one has length $10$ and the other has length $24$. What is the distance between the two chords?`,
-      options: ['$7$', '$12$', '$14$', '$17$'],
-      correctAnswer: 0,
-      explanation: `Each chord's distance from the center comes from the half-chord and the radius. For the chord of length $10$: $\\sqrt{13^{2} - 5^{2}} = \\sqrt{144} = 12$. For the chord of length $24$: $\\sqrt{13^{2} - 12^{2}} = \\sqrt{25} = 5$. Because both chords are on the SAME side, the distance between them is $12 - 5 = 7$. The traps: $17$ adds the two distances, which is the answer for chords on OPPOSITE sides — the one clause in the stem that decides the whole problem; $14$ subtracts the chord LENGTHS ($24 - 10$); $12$ is just one chord's distance from the center.`
+      question: `A circle has radius $25$. Two parallel chords lie on opposite sides of the center; one has length $14$ and the other has length $48$. What is the distance between the two chords?`,
+      options: ['$17$', '$24$', '$31$', '$34$'],
+      correctAnswer: 2,
+      explanation: `The chord of length $14$ is $\\sqrt{25^{2} - 7^{2}} = 24$ from the center, and the chord of length $48$ is $\\sqrt{25^{2} - 24^{2}} = 7$ from it. On opposite sides of the center the distances add: $24 + 7 = 31$. $17$ subtracts them, which is the answer for chords on the same side; $24$ is one chord's distance from the center; $34$ subtracts the chord lengths.`
     },
     {
       id: 'circ-adv-p3-q2',
       type: 'quiz' as const,
-      question: `A bicycle wheel of radius $0.4$ m rotates through $\\dfrac{5\\pi}{3}$ radians each second as the bicycle rolls without slipping. To the nearest tenth of a meter, how far does the bicycle travel in $6$ seconds?`,
-      options: ['$2.1$', '$12.6$', '$25.1$', '$31.4$'],
-      correctAnswer: 1,
-      explanation: `Rolling without slipping means the distance travelled equals the arc length. Per second: $r\\theta = 0.4\\left(\\frac{5\\pi}{3}\\right) = \\frac{2\\pi}{3} \\approx 2.09$ m. Over $6$ seconds: $6 \\times \\frac{2\\pi}{3} = 4\\pi \\approx 12.6$ m. The traps: $2.1$ is the distance for ONE second, ignoring the six; $25.1$ uses the DIAMETER $0.8$ in place of the radius, doubling the answer; $31.4$ multiplies the angle by the time ($\\frac{5\\pi}{3} \\times 6 = 10\\pi$) and reports radians as though they were meters, skipping the radius entirely.`
+      question: `In the $xy$-plane, the line $y = x + k$ is tangent to the circle $x^{2} + y^{2} - 2x - 4y - 3 = 0$. What is the positive value of $k$?`,
+      options: ['$1$', '$3$', '$4$', '$5$'],
+      correctAnswer: 3,
+      explanation: `The circle is $(x - 1)^{2} + (y - 2)^{2} = 8$. Substituting $y = x + k$ and collecting gives $2x^{2} + (2k - 6)x + (k - 2)^{2} - 7 = 0$, and setting the discriminant to $0$ reduces to $k^{2} - 2k - 15 = 0$, so $k = 5$ or $k = -3$. $3$ comes from reading the center as $(-1, -2)$; $1$ sends the line through the center, which cuts the circle twice; $4$ is the distance of $k$ from $1$, one step short of $k$.`
     },
     {
       id: 'circ-adv-p3-q3',
       type: 'quiz' as const,
-      question: `A circular garden of radius $9$ m is surrounded by a path of uniform width $3$ m. The path is to be covered with gravel to a depth of $0.1$ m, and gravel costs $50$ dollars per cubic meter. To the nearest dollar, what is the total cost of the gravel for the path?`,
-      options: ['$141$', '$990$', '$2262$', '$9896$'],
+      question: `A gate arm $4$ m long swings up through an angle of $75$ degrees and later swings back down through an angle of $1.3$ radians. To the nearest tenth of a meter, what total distance does the tip of the arm travel?`,
+      options: ['$5.2$', '$10.4$', '$20.9$', '$305.2$'],
       correctAnswer: 1,
-      explanation: `The path is an annulus with outer radius $9 + 3 = 12$, so its area is $\\pi(12^{2} - 9^{2}) = 63\\pi \\approx 197.92$ square meters. Volume $= 197.92 \\times 0.1 \\approx 19.79$ cubic meters, and the cost is $19.79 \\times 50 \\approx 990$ dollars. The traps: $2262$ gravels the ENTIRE outer circle, garden included, instead of just the ring; $141$ uses $\\pi w^{2} = 9\\pi$ for the path area, treating the width as a radius; $9896$ omits the depth, pricing square meters as though they were cubic meters.`
+      explanation: `The first arc is $4 \\cdot \\frac{75\\pi}{180} \\approx 5.24$ m and the second is $4(1.3) = 5.2$ m, for a total of about $10.4$ m. $5.2$ is one arc alone; $20.9$ uses $8$ m, the diameter of the tip's circle, as the radius; $305.2$ puts $75$ into $s = r\\theta$ as though it were in radians.`
     },
     {
       id: 'circ-adv-p3-q4',
       type: 'quiz' as const,
-      question: `In the $xy$-plane, the line $y = 4$ intersects the circle $(x - 3)^{2} + (y - 1)^{2} = 25$ at two points. Those two points and the center of the circle form a triangle. What is the perimeter of that triangle?`,
-      options: ['$8$', '$10$', '$13$', '$18$'],
+      question: `In the $xy$-plane, a circle is given by $x^{2} + y^{2} - 2x + 10y - 23 = 0$, and $P$ is the point $(3, -2)$. What is the shortest distance from $P$ to the circle itself, to the nearest hundredth?`,
+      options: ['$1.06$', '$3.61$', '$10.61$', '$3.39$'],
       correctAnswer: 3,
-      explanation: `Substituting $y = 4$ gives $(x - 3)^{2} + 9 = 25$, so $(x - 3)^{2} = 16$ and $x = -1$ or $x = 7$. The chord runs from $(-1, 4)$ to $(7, 4)$, a length of $8$. The other two sides are radii, each $5$ — this is the step the whole item is built on. Perimeter $= 8 + 5 + 5 = 18$. The traps: $8$ is the chord alone; $13$ adds only one radius; $10$ is the diameter, which is what you get by assuming the chord passes through the center — it does not, since the center is at $y = 1$ and the line is at $y = 4$.`
+      explanation: `Completing the square: $(x - 1)^{2} + (y + 5)^{2} = 23 + 1 + 25 = 49$, so the center is $(1, -5)$ and $r = 7$. The distance from $P$ to the center is $\\sqrt{2^{2} + 3^{2}} = \\sqrt{13} \\approx 3.61$, less than $7$, so $P$ is inside and the shortest distance is $7 - 3.61 = 3.39$. $3.61$ is the distance to the center; $10.61$ is the distance to the far side; $1.06$ reads the center as $(-1, 5)$.`
     }
   ]
 }

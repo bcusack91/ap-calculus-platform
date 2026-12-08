@@ -44,6 +44,32 @@ Whenever a radical equation asks for the **sum** of the solutions, the sum-of-al
 $\\sqrt{75} + \\sqrt{27} \\neq \\sqrt{102}$. Radicals add only after they are simplified to a **common radicand**: $5\\sqrt{3} + 3\\sqrt{3} = 8\\sqrt{3}$. The $\\sqrt{102}$ route and its follow-on both appear as choices, so students who make the error still find a home for their answer.`
     },
     {
+      id: 'expr-adv-p2-traps-q1',
+      type: 'quiz' as const,
+      question: 'For positive numbers $p$ and $q$, $p^{3/2}q^{-1/2} = 20$ and $p = 4$. What is the value of $q$?',
+      options: [
+        '$\\frac{25}{4}$',
+        '$\\frac{4}{25}$',
+        '$\\frac{5}{2}$',
+        '$\\frac{2}{5}$'
+      ],
+      correctAnswer: 1,
+      explanation: 'Since $4^{3/2} = (\\sqrt{4})^{3} = 8$, the equation is $8q^{-1/2} = 20$, so $q^{-1/2} = \\frac{5}{2}$. The negative exponent means a reciprocal: $q^{1/2} = \\frac{2}{5}$, and squaring gives $q = \\frac{4}{25}$. Dropping the negative sign and squaring $\\frac{5}{2}$ gives $\\frac{25}{4}$; the values $\\frac{5}{2}$ and $\\frac{2}{5}$ are steps on the way, not $q$.'
+    },
+    {
+      id: 'expr-adv-p2-traps-q2',
+      type: 'quiz' as const,
+      question: 'What is the value of $\\left(\\sqrt{45} + \\sqrt{20}\\right)^{2}$?',
+      options: [
+        '$25$',
+        '$65$',
+        '$95$',
+        '$125$'
+      ],
+      correctAnswer: 3,
+      explanation: 'Simplify to a common radicand first: $\\sqrt{45} + \\sqrt{20} = 3\\sqrt{5} + 2\\sqrt{5} = 5\\sqrt{5}$, and $(5\\sqrt{5})^{2} = 25 \\cdot 5 = 125$. Adding the radicands to get $\\sqrt{65}$ and then squaring gives $65$, the illegal radical move. Squaring only the $5$ in $5\\sqrt{5}$ gives $25$, and expanding with the middle term $\\sqrt{900} = 30$ counted once instead of twice gives $95$.'
+    },
+    {
       id: 'expr-adv-p2-speed',
       type: 'text' as const,
       content: `### Speed Techniques

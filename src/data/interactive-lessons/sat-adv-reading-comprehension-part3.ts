@@ -8,13 +8,11 @@ export const lessonData = {
 
 **Part 3 of 3 — Four Items at Full Difficulty**
 
-Pacing target: **70 seconds per question** (cross-text pairs earn 90). The pre-choice ritual:
+Four items, mixed types. Target: five minutes for the set.
 
-1. **Function items:** name the sentence's target and check the next sentence for the receipt.
-2. **Cross-text items:** read Text 2's final sentence first; eliminate any "denies the result" choice on sight; watch for the committed near-miss.
-3. **Structure items:** map the beats in order; reject answers whose verbs (defends, urges, proves) don't match the passage's actual moves.
+Function: name the sentence's role and its target from the sentences on either side, then match. Cross-text: read Text 2's last sentence first, say what it grants and what it limits, and strike any option that denies the data or recommends a policy. Structure: map the moves in order, then test each verb in the option against a sentence.
 
-Trust eliminations made on quoted phrases. On this question type, your second-guess is statistically worse than your first elimination.`
+If two options survive, take the one that claims less.`
     },
     {
       id: 'advrc3-q1',
@@ -29,7 +27,7 @@ Which choice best describes the function of the sentence "The town's population,
         'It corrects the date at which the falls were submerged, moving it from 1931 to 1948.'
       ],
       correctAnswer: 0,
-      explanation: `The sentence is the pivot, flagged by "though": a town supposedly ended in 1931 kept growing for seventeen more years, and the final sentence draws the receipt — "it was not the town," so the memorial commemorates "the death of an explanation." The improved-economy choice overshoots the fact into a causal claim: the passage never credits the dam with the growth, only uses the growth to break the ending story. The memorial-timing choice invents a construction history the passage never gives — the memorial is scenery, not argument, and 1948 is a population peak, not a building date. The corrected-date choice invents a dating dispute; 1931 stands unchallenged, and the sentence adds a second date rather than correcting the first.`
+      explanation: `The sentence is the turn, marked by "though": a town said to have ended in 1931 kept growing for seventeen more years, and the last sentence draws the consequence ("it was not the town"). The improved-economy option turns the fact into a causal claim the passage never makes; the growth is used only to break the ending story. The corrects-the-date option invents a dispute: 1931 stands, and 1948 is a population peak, not a new date for the dam.`
     },
     {
       id: 'advrc3-q2',
@@ -38,7 +36,7 @@ Which choice best describes the function of the sentence "The town's population,
 Students who take notes by hand recall lecture material better than students who type, a result replicated across laboratories. Typists transcribe nearly verbatim, while writers must compress ideas into fewer words, and compression is the processing that fixes material in memory. Schools should accordingly steer students toward handwritten notes.
 
 Text 2
-The replicated studies observe each participant once, comparing lifelong writers with lifelong typists on a single unfamiliar task. Students who type notes daily develop compression habits of their own — abbreviating, restructuring, flagging — that a one-session design has no chance to observe. The laboratory gap is real. The one study that followed students across a full term found it narrowing month by month.
+The replicated studies observe each participant once, comparing lifelong writers with lifelong typists on a single unfamiliar task. Students who type notes daily develop compression habits of their own (abbreviating, restructuring, flagging) that a one-session design has no chance to observe. The laboratory gap is real. The one study that followed students across a full term found it narrowing month by month.
 
 Based on the texts, how would the author of Text 2 most likely respond to the recommendation in Text 1?`,
       options: [
@@ -48,12 +46,12 @@ Based on the texts, how would the author of Text 2 most likely respond to the re
         'By noting that a gap found in single sessions may shrink as typists adapt, so the advice outruns the data.'
       ],
       correctAnswer: 3,
-      explanation: `Text 2's shape is accept-and-narrow: "The laboratory gap is real" concedes the data, and the design critique (one session, unfamiliar task, habits "a one-session design has no chance to observe") plus the term-long study's narrowing gap confine the result to the lab. The recommendation is where Text 1 outran its evidence, so the single-session choice is the response. The never-produced-better-recall choice is the denial overshoot, contradicted by "is real." The laptop-ban choice reverses the direction of Text 2's caution — a critic of over-strong recommendations doesn't answer with a stronger one. The agreeing choice hands Text 2 the very conclusion its two paragraphs undermine, mistaking its concession about the data for agreement about the advice.`
+      explanation: `Text 2 grants the data ("The laboratory gap is real") and limits it by design: one session on an unfamiliar task cannot observe habits that daily typists develop, and the term-long study found the gap narrowing. So the recommendation goes further than the evidence. The denying option contradicts the concession, and the ban option answers an over-strong recommendation with a stronger one that Text 2 never makes.`
     },
     {
       id: 'advrc3-q3',
       type: 'quiz' as const,
-      question: `The proposal to reintroduce the lynx has now failed at two referendums, and after each defeat the campaign blamed public misinformation. Panel surveys collected before both votes tell a plainer story. Voters answered factual questions about the lynx correctly at high rates in both campaigns — in the second, opponents outscored supporters. What divides the sides, the surveys find, is not information but stakes: opposition concentrates in the small fraction of voters whose herds and livelihoods the animal would touch. A campaign that spends its budget correcting facts is speaking to the voters it already has.
+      question: `The proposal to reintroduce the lynx has now failed at two referendums, and after each defeat the campaign blamed public misinformation. Panel surveys collected before both votes tell a plainer story. Voters answered factual questions about the lynx correctly at high rates in both campaigns; in the second, opponents outscored supporters. What divides the sides, the surveys find, is not information but stakes: opposition concentrates in the small fraction of voters whose herds and livelihoods the animal would touch. A campaign that spends its budget correcting facts is speaking to the voters it already has.
 
 Which choice best describes the overall structure of the text?`,
       options: [
@@ -63,16 +61,16 @@ Which choice best describes the overall structure of the text?`,
         'It notes that voters knew little about the lynx, argues this divided them, and proposes a campaign to correct facts.'
       ],
       correctAnswer: 2,
-      explanation: `Three beats, in order: the blamed cause (misinformation), the evidence against it (high factual accuracy; opponents outscoring supporters), and the relocated division ("not information but stakes"), capped by the consequence for strategy. The reports-offers-locates choice maps all three with matching verbs — reports, offers evidence against, locates. The praises-the-campaign choice imposes advocacy and blames opponents the passage never faults: the passage analyzes why campaigns lose without endorsing either side; if anything it treats the opponents' position as grounded in real stakes. The third-referendum choice promotes a prediction the text never makes — no third vote is mentioned. The voters-knew-little choice asserts the exact claim the surveys refute, mistaking the campaigns' excuse for the passage's finding.`
+      explanation: `Three moves in order: the campaign's stated cause (misinformation), the survey evidence against it (high factual accuracy, opponents outscoring supporters), and the divide placed elsewhere ("not information but stakes"). The voters-knew-little option asserts the claim the surveys refute, taking the campaign's excuse for the passage's finding. The third-vote option adds a prediction the text never makes, and the praises option imposes advocacy on a passage that faults the campaign's strategy.`
     },
     {
       id: 'advrc3-q4',
       type: 'quiz' as const,
       question: `Text 1
-Ancient DNA recovered from fourteenth-century plague victims shows that the medieval strain differs remarkably little from strains circulating today, which respond readily to antibiotics. Some historians conclude that the Black Death's staggering lethality owed less to the pathogen itself than to the medieval world — its crowding, its malnutrition, its absence of effective medicine.
+Ancient DNA recovered from fourteenth-century plague victims shows that the medieval strain differs remarkably little from strains circulating today, which respond readily to antibiotics. Some historians conclude that the Black Death's staggering lethality owed less to the pathogen itself than to the medieval world: its crowding, its malnutrition, its absence of effective medicine.
 
 Text 2
-Similarity is scored across the whole genome, and virulence can turn on a handful of genes; how strongly those genes are expressed cannot be read from sequence at all. The medieval genomes are authentic and beautifully recovered. What they cannot yet tell us is how the strain behaved in a living host — which is the very thing the lethality debate is about.
+Similarity is scored across the whole genome, and virulence can turn on a handful of genes; how strongly those genes are expressed cannot be read from sequence at all. The medieval genomes are authentic and beautifully recovered. What they cannot yet tell us is how the strain behaved in a living host, which is the very thing the lethality debate is about.
 
 Based on the texts, how would the author of Text 2 most likely respond to the conclusion described in Text 1?`,
       options: [
@@ -82,7 +80,7 @@ Based on the texts, how would the author of Text 2 most likely respond to the co
         'By arguing that the medieval strain, despite its similarity to today\'s strains, would have resisted modern antibiotics.'
       ],
       correctAnswer: 1,
-      explanation: `Text 2 concedes the data in the strongest terms ("authentic and beautifully recovered") and attacks the inferential bridge: whole-genome similarity is the wrong measure for virulence, which "can turn on a handful of genes" and on expression that sequence can't reveal. The conclusion — pathogen versus conditions — is exactly what the sequences "cannot yet tell us," so the genomic-similarity choice has the right shape and the right modesty ("does not settle," not "is wrong"). The sequencing-denial choice is the denial overshoot, contradicted by Text 2's own praise of the recovery. The conditions-fully-explain choice flips Text 2 to the other side of the debate, when its position is that the evidence decides for neither. The antibiotic-resistance choice commits Text 2 to a biological claim it never makes; antibiotics appear only in Text 1, and Text 2's argument needs no position on them.`
+      explanation: `Text 2 grants the data ("authentic and beautifully recovered") and attacks the inference: whole-genome similarity cannot show virulence, which can turn on a few genes and on expression that sequence does not reveal. So the genomes do not settle whether the pathogen or the conditions made the plague lethal. The denying option contradicts the concession, and the fully-explain option puts Text 2 on one side of a debate it says the evidence cannot yet decide.`
     }
   ]
 }

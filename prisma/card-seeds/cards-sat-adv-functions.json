@@ -1,0 +1,109 @@
+[
+ {
+  "topicSlug": "sat-functions-advanced",
+  "front": "A machine's rate (items per minute) and a cost function of the number of items are given, and the question asks for MINUTES",
+  "back": "Write the chain with units: minutes to items to dollars. Solve backward and stop at the link the last sentence names. The item count is always a choice: it is where the algebra ends one step early, in the wrong units.",
+  "renameFrom": "A word problem gives pages per minute AND a cost-per-page function, then asks for MINUTES"
+ },
+ {
+  "topicSlug": "sat-functions-advanced",
+  "front": "A linear cost model $f(x) = mx + b$ in context, and you need x from a given total",
+  "back": "Strip the fixed fee $b$ before dividing: $x = \\frac{\\text{total} - b}{m}$. Dividing the whole total by $m$ is the most-planted error and always gives a plausible choice. Example: $f(x) = 6x + 30$ and a total of $270$ give $x = 40$, not $45$."
+ },
+ {
+  "topicSlug": "sat-functions-advanced",
+  "front": "$f$ is given by a table, $g$ by a formula, and the equation is $f(g(x)) = k$. Where do you start?",
+  "back": "Start at the outer function: find the table input that makes $f$ equal $k$, set $g(x)$ equal to that input, then undo $g$. The value of $g(x)$ itself is the top planted choice; applying $g$ forward to it is the second.",
+  "renameFrom": "A table of $f$-values plus $g(x) = 2x - 1$, and the equation $f(g(x)) = 4$"
+ },
+ {
+  "topicSlug": "sat-functions-advanced",
+  "front": "$g(x) = f(4x) + 1$, $f$ is given by a table, and you need $x$ for a given $g$-value",
+  "back": "Peel the outside first (subtract $1$), read the table backward to get $4x$, then divide by $4$. $f(4x)$ is a horizontal compression, so $x$ is a quarter of the table input. The table input itself, and four times it, are both choices.",
+  "renameFrom": "$g(x) = f(2x) + 3$ and you need $x$ for a given $g$-value"
+ },
+ {
+  "topicSlug": "sat-functions-advanced",
+  "front": "Graph is translated, then reflected across the $x$-axis",
+  "back": "The reflection negates everything already built: left $1$ and up $4$, then reflect, gives $-[f(x + 1) + 4] = -f(x + 1) - 4$, not $-f(x + 1) + 4$. Forgetting the reflection, and reflecting only the $f$ term, are both planted."
+ },
+ {
+  "topicSlug": "sat-functions-advanced",
+  "front": "A second machine starts LATER than the first and, at every corresponding age, its output is a fixed percent higher. How do you write it from the first one's function?",
+  "back": "A later start means it is younger at time $t$, so the input gets smaller: $t - 8$ for an $8$-hour delay (inside). The percent scales the output: $15\\%$ more multiplies outside, giving $1.15h(t - 8)$. Putting $1.15$ inside, or turning the delay into a vertical shift, are the planted choices.",
+  "renameFrom": "A second plant/machine/batch started LATER and is 20% taller/faster at every corresponding age"
+ },
+ {
+  "topicSlug": "sat-functions-advanced",
+  "front": "Two functions chain a quantity to hours and hours to dollars, and you are given a BUDGET in dollars.",
+  "back": "Work backward: set the dollars function equal to the budget and solve for hours, then set the hours function equal to that and solve for the quantity. The hours value is a planted choice. For the greatest whole quantity that stays within the budget, round DOWN."
+ },
+ {
+  "topicSlug": "sat-functions-advanced",
+  "front": "A table gives values of $f$, and $g(x) = f(x - 3)$. You must find $g(8)$.",
+  "back": "Evaluate the inside first: $g(8) = f(5)$, then read $f(5)$ from the table. The inner value $5$ is planted, as is $f(8) - 3$, which moves the shift outside. Reading $f(8)$ and ignoring the shift lands on a table value, which makes it feel right.",
+  "renameFrom": "A table gives values of $f$, and $g(x) = f(x - 6)$. You must find $g(10)$."
+ },
+ {
+  "topicSlug": "sat-functions-advanced",
+  "front": "A supply is sold only in whole packs, and the amount needed comes out to a fractional number of packs",
+  "back": "Round UP, then price the whole packs: $6.3$ packs means buy $7$. The rounded-down count leaves the job short, and paying for $6.3$ packs is a purchase that cannot be made. Both are choices.",
+  "renameFrom": "A supply is sold only in whole spools/bottles/bags and the requirement comes out fractional"
+ },
+ {
+  "topicSlug": "sat-functions-advanced",
+  "front": "What does $g(f(a)) - g(f(b))$ represent when $f$ turns area into gallons, $g$ turns gallons into dollars, and neither is said to be proportional?",
+  "back": "Track units: each term is a dollar amount, so it is the additional COST of covering area $a$ rather than area $b$. It is not $g(f(a - b))$, which matches only when both functions are proportional: a fixed fee cancels in the difference but not there. The gallons-only choice stops one link short.",
+  "renameFrom": "\"Which expression represents...\" with $g(f(1250)) - g(f(900))$ and no proportionality stated"
+ },
+ {
+  "topicSlug": "sat-functions-advanced",
+  "front": "A chain includes a unit conversion (for example $1$ inch $= 2.54$ centimeters) and you must go back from a cost to the original unit",
+  "back": "Undo the cost rule first (fee off, then divide by the rate), then undo the conversion by dividing. Size check: the larger unit has the smaller count, so the number of inches must be less than the number of centimeters. Multiplying where you should divide fails that check."
+ },
+ {
+  "topicSlug": "sat-functions-advanced",
+  "front": "Two functions are given by tables. You are told $p(f(k)) = 5$ and asked for $f(p(k))$.",
+  "back": "Use the given order to find $k$: outer function first ($p$ of what is $5$?), then read $f$ backward. Then evaluate the other order inside first: $p(k)$, then $f$ of that. $f(k)$ and $p(k)$ are each one step short, and both are choices."
+ },
+ {
+  "topicSlug": "sat-functions-advanced",
+  "front": "The point $(8, 3)$ is on the graph of $f$. Which point must be on the graph of $g(x) = f(2x) + 5$?",
+  "back": "Make the inside equal the known input: $2x = 8$, so $x = 4$, and $g(4) = 3 + 5 = 8$. The point is $(4, 8)$. Inside changes act on $x$ and do the opposite of what they look like ($f(2x)$ halves every $x$-coordinate); outside changes act on $y$ as written."
+ },
+ {
+  "topicSlug": "sat-functions-advanced",
+  "front": "$u(d)$ gives the kilowatt-hours a shop uses in $d$ days, and $c(e)$ gives the cost of $e$ kilowatt-hours. Which composition gives the cost for $D$ days, and how do you decide?",
+  "back": "$c(u(D))$. The inner function is the one whose input matches what you have (days); the outer is the one whose output matches what you want (dollars). $u(c(D))$ feeds days into a function that expects kilowatt-hours, and $u(D) \\cdot c(D)$ multiplies two outputs."
+ },
+ {
+  "topicSlug": "sat-functions-advanced",
+  "front": "Two linear rules are chained and the question asks how much the final output CHANGES when the input changes. What is the fast route?",
+  "back": "In a change the constants cancel, so only the slopes matter: multiply the slopes, then multiply by the input change. For $L(w) = 2w + 9$ and $I(L) = \\frac{L}{4}$, a rise of $12$ in $w$ changes $I$ by $\\frac{2}{4} \\times 12 = 6$. Feeding the change through the full rules wrongly applies the constants."
+ },
+ {
+  "topicSlug": "sat-functions-advanced",
+  "front": "A percent discount or fee sits inside a chain and you know the amount AFTER it. How do you undo it?",
+  "back": "Write the percent as a multiplier for the part KEPT ($20\\%$ off is $\\times 0.8$; a $4\\%$ fee is $\\times 0.96$) and divide by it first. Dividing by the part taken off ($0.2$) is planted, and adding the percent back does not undo a deduction."
+ },
+ {
+  "topicSlug": "sat-functions-advanced",
+  "front": "Your algebra is finished, but the question says EACH, ROUND TRIP, EXCEEDS or HOW MANY MORE, or names a different unit than the rule",
+  "back": "One step is left after the algebra: split the total, double the one-way distance, subtract the budget, or convert the unit. The total or the one-way value is always a choice. Reread the last sentence and name the units of your number before you answer."
+ },
+ {
+  "topicSlug": "sat-functions-advanced",
+  "front": "Every link in a chain is a plain rate (boxes per minute, kilograms per box, dollars per kilogram). What is the fast route?",
+  "back": "Multiply only the rates that connect what you are given to what is asked, into one constant: $0.4$ kilogram per box at $5$ dollars per kilogram is $2$ dollars per box. Then one division finishes it. The other links (minutes, kilograms) are choices and are not needed."
+ },
+ {
+  "topicSlug": "sat-functions-advanced",
+  "front": "A chain leads to an inequality and the question asks for the first whole value giving FEWER than (or MORE than) a target",
+  "back": "Solve for the exact boundary, then step past it: the boundary value gives exactly the target, which is not fewer. If the boundary is $w = 9$ and you need $w > 9$, the answer is $10$. The boundary itself and the intermediate value at the boundary are planted."
+ },
+ {
+  "topicSlug": "sat-functions-advanced",
+  "front": "One link of a chain is not linear, for example area $A = s^{2}$ between a side length and the paint used",
+  "back": "Undo one link at a time, last link first, and undo a square with a square root, not by halving. From $0.2A = 80$: $A = 400$, then $s = 20$. Doubling the output does not double the input, because paint grows with the square of the side."
+ }
+]

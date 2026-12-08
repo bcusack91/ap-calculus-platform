@@ -13,9 +13,13 @@
  * context, one synonym, and, when there is one, the wrong meaning a test-taker
  * is most likely to pick.
  *
- * Seeded as Flashcard rows on the 'sat-vocabulary-context' topic by
- * scripts/seed-sat-vocabulary.ts, so the cards unlock with that topic's lesson
- * + exit quiz like any topic's cards (src/lib/flashcard-unlock.ts).
+ * Seeded as Flashcard rows on the 'sat-words-in-context-blanks' topic
+ * ("Words in Context: Completing the Text") by scripts/seed-sat-vocabulary.ts,
+ * so the cards unlock with that topic's lesson + exit quiz like any topic's
+ * cards (src/lib/flashcard-unlock.ts). Until 2026-12-07 the deck sat on
+ * 'sat-vocabulary-context', which was cut into two one-hour lessons
+ * (src/lib/sat-topic-split.ts); prisma/split-sat-rw.ts moves the existing rows,
+ * and a pass on the old topic still unlocks them (satCreditSlugs).
  */
 import type { SeedFlashcard } from './types'
 
@@ -33,7 +37,9 @@ export interface SatVocabWord {
   trap?: string
 }
 
-export const SAT_VOCAB_TOPIC_SLUG = 'sat-vocabulary-context'
+export const SAT_VOCAB_TOPIC_SLUG = 'sat-words-in-context-blanks'
+/** Where the deck was seeded before the topic was cut in two (the seed script still finds rows there). */
+export const SAT_VOCAB_LEGACY_TOPIC_SLUG = 'sat-vocabulary-context'
 
 const w = (word: string, pos: SatVocabPos, sentence: string, definition: string, synonym: string, trap?: string): SatVocabWord =>
   trap ? { word, pos, sentence, definition, synonym, trap } : { word, pos, sentence, definition, synonym }

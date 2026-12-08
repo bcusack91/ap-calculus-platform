@@ -1,0 +1,106 @@
+[
+ {
+  "topicSlug": "sat-statistics-data-interpretation-advanced",
+  "front": "A hard item mentions a mean. What is the first thing you write down?",
+  "back": "$\\text{sum} = n \\times \\text{mean}$. Every mean is a total in disguise: six values with mean $12$ total $72$. Do the work on the total and divide once at the end."
+ },
+ {
+  "topicSlug": "sat-statistics-data-interpretation-advanced",
+  "front": "Twelve boards have a mean length of $5.5$ meters. A board measuring $7.7$ meters is removed. What is the new mean?",
+  "back": "The total is $66$; after removal it is $58.3$ across eleven boards, so the new mean is $58.3/11 = 5.3$. The planted error divides by $12$ again. When a value leaves or joins, the count changes too.",
+  "renameFrom": "Ten sheets have mean $6.4$. A sheet measuring $9.1$ is removed. What is the new mean?"
+ },
+ {
+  "topicSlug": "sat-statistics-data-interpretation-advanced",
+  "front": "Thirty scores have a recorded mean of $71.5$, but a score of $64$ was entered as $46$. How do you correct the mean?",
+  "back": "The entry was $18$ too low, so the total was $18$ too low. A change of $d$ in one value moves the mean by $d/n$: $18/30 = 0.6$, so the correct mean is $72.1$. Planted choices move the mean the wrong way ($70.9$) or by the full $18$.",
+  "renameFrom": "Twenty-five scores have mean $79.2$, but a score of $58$ was mistakenly entered as $85$. How do you correct it?"
+ },
+ {
+  "topicSlug": "sat-statistics-data-interpretation-advanced",
+  "front": "$24$ students average $70$ and $16$ students average $80$. What is the combined mean?",
+  "back": "$\\frac{24(70) + 16(80)}{40} = \\frac{2960}{40} = 74$, not $75$, the average of the two averages. Averaging the group means works only when the groups are the same size. The combined mean sits nearer the larger group's mean.",
+  "renameFrom": "$18$ students average $84$ and $12$ students average $91$. What is the combined mean?"
+ },
+ {
+  "topicSlug": "sat-statistics-data-interpretation-advanced",
+  "front": "You know both group averages and the blended average, but not how many people are in each group. How do you recover the size ratio?",
+  "back": "Use the lever: $n_1 d_1 = n_2 d_2$, so sizes go with the opposite distances. With group means $40$ and $50$ and a combined mean of $44$, the distances are $4$ and $6$, so the sizes are in ratio $6:4 = 3:2$. The group whose mean is closer is the bigger one; $2:3$ is the planted reversal."
+ },
+ {
+  "topicSlug": "sat-statistics-data-interpretation-advanced",
+  "front": "A question asks how many values must be ADDED to raise a set's mean to a target.",
+  "back": "Measure from the target: the old group's total shortfall must equal the newcomers' total surplus. Ten values with mean $50$, joined by values of $80$, reach a mean of $60$ when $20t = 100$, so $t = 5$. Planted choices measure the newcomers from the old mean or leave the count fixed."
+ },
+ {
+  "topicSlug": "sat-statistics-data-interpretation-advanced",
+  "front": "A data set is edited (a value added, removed, or corrected). What must you never do?",
+  "back": "Never predict the median from the mean: compute both before and after. Adding or removing one value changes the count, so the middle position slides half a step, even when the value is an outlier. With an even count the median is the average of the two middle values."
+ },
+ {
+  "topicSlug": "sat-statistics-data-interpretation-advanced",
+  "front": "Every value in a data set becomes $ax + b$. What happens to mean, median, and standard deviation?",
+  "back": "Mean and median both become $a(\\text{value}) + b$. Standard deviation and range are multiplied by $|a|$ only: adding $b$ shifts every value together and leaves spread unchanged. Order matters: add $3$ then double is $2(x + 3)$, double then add $3$ is $2x + 3$."
+ },
+ {
+  "topicSlug": "sat-statistics-data-interpretation-advanced",
+  "front": "You need the median of a frequency table with $N$ entries.",
+  "back": "Find it by position: run a cumulative count down the table until you reach entry number $\\frac{N+1}{2}$, or average entries $\\frac{N}{2}$ and $\\frac{N}{2} + 1$ when $N$ is even. The middle row of the table and the median of the counts column are planted."
+ },
+ {
+  "topicSlug": "sat-statistics-data-interpretation-advanced",
+  "front": "You have correctly computed the new mean. What is the last check before you choose an answer?",
+  "back": "Read the last sentence twice. It may ask for a change, a median, a count or a ratio, not the value you just found. The intermediate result is always among the choices.",
+  "renameFrom": "You have correctly computed the new mean. What is the last check before bubbling?"
+ },
+ {
+  "topicSlug": "sat-statistics-data-interpretation-advanced",
+  "front": "A value equal to the mean is added to a data set, or a pair that averages to the mean is removed. What happens to the mean and the median?",
+  "back": "The mean is unchanged. The median may still move, so check it: $10, 12, 20$ has mean $14$ and median $12$, and adding $14$ makes the median $13$. A pair taken one from each side of the middle leaves the median alone, so both unchanged can be the answer."
+ },
+ {
+  "topicSlug": "sat-statistics-data-interpretation-advanced",
+  "front": "The least value in a list is replaced by a larger value. When does the median change?",
+  "back": "When the new value lands on the other side of the middle. In $2, 6, 9, 10, 13$, replacing $2$ by $12$ gives $6, 9, 10, 12, 13$: the median rises from $9$ to $10$ while the mean rises by $10/5 = 2$. Always re-sort before reading the median."
+ },
+ {
+  "topicSlug": "sat-statistics-data-interpretation-advanced",
+  "front": "Groups are given as percents: $20$ percent of members average $30$ visits and the rest average $10$. What is the overall mean?",
+  "back": "The percents are the weights: $0.20(30) + 0.80(10) = 6 + 8 = 14$. The total number of members is not needed. Planted choices are the unweighted $20$ and the swapped-weights $26$."
+ },
+ {
+  "topicSlug": "sat-statistics-data-interpretation-advanced",
+  "front": "A part from the whole: $10$ games have a mean of $30$ points and the first $6$ have a mean of $25$. What is the mean of the last $4$?",
+  "back": "Subtract totals: $300 - 150 = 150$ points over $4$ games, a mean of $37.5$. The planted $35$ assumes equal halves, $2(30) - 25$. Divide the remainder by the size of the remaining part, not by $6$ or $10$."
+ },
+ {
+  "topicSlug": "sat-statistics-data-interpretation-advanced",
+  "front": "How do you find the mean from a frequency table?",
+  "back": "Multiply each value by its count, add, and divide by the total count. For values $1, 2, 3$ with counts $5, 3, 2$: $\\frac{5 + 6 + 6}{10} = 1.7$. Averaging the row labels (here $2$) ignores the counts and is planted."
+ },
+ {
+  "topicSlug": "sat-statistics-data-interpretation-advanced",
+  "front": "Several new entries are added at the top value of a frequency table. Can the median change?",
+  "back": "Yes. The added entries leave the middle values alone but move the middle position, which can cross into the next row. Find the new $N$ and the new middle position, then run the cumulative count again; an answer of $0$ is the trap."
+ },
+ {
+  "topicSlug": "sat-statistics-data-interpretation-advanced",
+  "front": "Two data sets have the same mean and the same median. How do you compare their standard deviations?",
+  "back": "By inspection: standard deviation measures how far values typically lie from the mean, so the set with more of its values far from the mean has the greater one. In a table, look at where the counts pile up. Equal centers do not mean equal spread, and more distinct values do not mean more spread."
+ },
+ {
+  "topicSlug": "sat-statistics-data-interpretation-advanced",
+  "front": "Greatest possible value under a fixed total: five integers in order with a known mean, median, least and greatest value.",
+  "back": "Turn the mean into a total and subtract the known values to get the sum of the two unknowns. To make one as large as possible, push the other down to the limit the order allows, then check the result still fits the order. Pushing the other value up gives the least possible value, which is planted."
+ },
+ {
+  "topicSlug": "sat-statistics-data-interpretation-advanced",
+  "front": "A target mean with whole-number scores: the bound on the next score comes out as a decimal. Which way do you round?",
+  "back": "At most rounds the bound down; at least rounds it up. A needed score of at least $81.4$ means $82$, and a time of at most $27.6$ means $27$. Rounding to the nearest whole number can break the condition."
+ },
+ {
+  "topicSlug": "sat-statistics-data-interpretation-advanced",
+  "front": "A mean is given for a list with one value missing, and the question asks for the median.",
+  "back": "Use the total to find the missing value, insert it, re-sort, and only then read the median. Known values $4, 7, 9, 16, 19$ with a six-value mean of $10$: the total is $60$, so the missing value is $5$, and $4, 5, 7, 9, 16, 19$ has median $8$. The missing value, the mean, and the median of the known values ($9$) are all planted."
+ }
+]

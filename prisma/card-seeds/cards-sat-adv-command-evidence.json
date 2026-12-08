@@ -1,0 +1,112 @@
+[
+ {
+  "topicSlug": "sat-command-evidence-advanced",
+  "front": "A table conclusion has two clauses, for example 'the change sped up one step but left the overall result almost unchanged'. What must the correct option contain?",
+  "back": "Count the clauses before you read the options. The answer is the one option with numbers for every clause: here a large change beside a small one. An option that serves one clause is out, however accurate it is.",
+  "renameFrom": "The conclusion reads \"A but not B\" — the change sped the targeted step WITHOUT improving outcomes, or the gain was CONCENTRATED among one group"
+ },
+ {
+  "topicSlug": "sat-command-evidence-advanced",
+  "front": "A conclusion says the effect of a pool's free swim lessons was 'concentrated among children'. An option reports only that child swimmers rose from 200 to 450. Which trap is this?",
+  "back": "The half: accurate numbers for one clause of a two-clause claim. One group's rise cannot show concentration, since adult swimmers might have doubled too. The answer puts the children's gain beside a small adult gain in the same option.",
+  "renameFrom": "A choice cites one true row: \"Teen borrowers rose from 3,100 to 6,800 after fines were eliminated\""
+ },
+ {
+  "topicSlug": "sat-command-evidence-advanced",
+  "front": "A student doubts that a loyalty card raised a cafe's sales. An option reports the headline result: sales at the cafe rose 9 percent. Why is it wrong, and what does a skeptic cite?",
+  "back": "It is the other side's figure: accurate, and it argues for the card. Decide first whether the student credits or doubts the cause. A skeptic cites the comparison row, for example that a sister cafe with no card rose 8 percent, so both changes appear together.",
+  "renameFrom": "The student's conclusion is skeptical (\"the data give little reason to credit the program\"), and a choice reports the program's headline result — graduates earned 22 percent more"
+ },
+ {
+  "topicSlug": "sat-command-evidence-advanced",
+  "front": "An option gives a combined total for two groups, or says how many people used a new service. Can it support 'the effect was concentrated in one group'?",
+  "back": "No. A total merges the groups, so it cannot place an effect in either one, and a count of users shows how many got a service, not what it did. The same goes for an average of two rows: it hides the difference the conclusion depends on.",
+  "renameFrom": "A choice reports a total or a base rate: \"Total borrowers rose by 4,200,\" \"Thirty percent of fans used the express lanes\""
+ },
+ {
+  "topicSlug": "sat-command-evidence-advanced",
+  "front": "A claim about a novel names a route: a character shows grief 'through what she does, never through anything she says'. What do you do before weighing the quotations?",
+  "back": "Underline the restriction and read each quotation only for a violation. A quotation in which she tells someone how much she misses him is out, however strong the grief: that is the broken restriction. One forbidden phrase is enough to eliminate.",
+  "renameFrom": "A literary claim restricts the channel — \"yields in private while conceding nothing in public,\" \"adaptation without confrontation\" — and a quotation shows the right behavior"
+ },
+ {
+  "topicSlug": "sat-command-evidence-advanced",
+  "front": "A claim says a coach 'teaches by example, not by instruction'. One quotation has the coach declaring that instructions never helped any player. Does it illustrate the claim?",
+  "back": "No. It states the belief behind the practice, and the claim describes the practice. Choose the quotation that shows the coach doing it, such as running the drill beside a struggling player and saying nothing about why.",
+  "renameFrom": "The claim describes a positive practice (\"teaches by staged demonstration rather than explanation\") and a quote restates the writer's denial that words can teach"
+ },
+ {
+  "topicSlug": "sat-command-evidence-advanced",
+  "front": "Two explanations compete, and the item asks for a finding that supports one of them specifically. What question do you ask of every option?",
+  "back": "Would the rival explanation predict this too? If so, the option supports nothing. The answer is a result only the favored account predicts: usually the effect appears where the favored cause is present without the rival cause, and not the other way round.",
+  "renameFrom": "Two explanations compete (pesticide drift vs. an introduced competitor) and you need a finding that supports one SPECIFICALLY"
+ },
+ {
+  "topicSlug": "sat-command-evidence-advanced",
+  "front": "Frogs are vanishing from a pond; a fungus and a new predator fish are the two suspects. An option says the fungus is too scarce there to harm frogs. Is that the best support for the fish account?",
+  "back": "No. It weakens the rival account but gives no positive evidence for the fish, since a third cause could be at work. Prefer the finding that the fish account itself predicts, such as frogs surviving in fenced-off corners of the pond that the fish cannot enter.",
+  "renameFrom": "A choice knocks down the rival hypothesis: \"Pesticide residues fall below the concentrations shown to harm bees\""
+ },
+ {
+  "topicSlug": "sat-command-evidence-advanced",
+  "front": "An option restates the fact both accounts are trying to explain ('frogs declined at most ponds'), or a fact the text calls already accepted. Which trap is this, and why does it fail?",
+  "back": "True of both. Each account exists to explain that fact, so each predicts it, and it favors neither. The same holds for a detail about the proposed cause that the rival account could also live with, such as 'the fish are now common'.",
+  "renameFrom": "A choice states the phenomenon everyone is trying to explain, or reports that the proposed cause grew: \"Counts declined at 80 percent of meadows,\" \"The introduced bee's population has grown every year\""
+ },
+ {
+  "topicSlug": "sat-command-evidence-advanced",
+  "front": "An option offers a number that would be perfect support, but the table has no such row, or the option reaches it with an inference after 'so'. What do you do?",
+  "back": "Eliminate it: not in the data. A table item is closed-book, so every number must be readable from the given rows or computed from them. Check each figure, and each claim after 'so', against the table before you judge the logic.",
+  "renameFrom": "A choice supplies a fact that would be perfect support — \"The 800 non-member redeemers had made no prior store visits\" — but the table never reports it"
+ },
+ {
+  "topicSlug": "sat-command-evidence-advanced",
+  "front": "A conclusion says 'Brand X batteries outlast Brand Y only in cold weather'. How many comparisons must the evidence give?",
+  "back": "Two. 'Only' claims that X beats Y in the cold and that X does not beat Y in the warm, so the option needs all four numbers. The cold comparison alone proves 'outlasts in the cold' and leaves 'only' with no support."
+ },
+ {
+  "topicSlug": "sat-command-evidence-advanced",
+  "front": "A conclusion has the form 'it is C, not B as such': for example, 'it is the added salt, not the long cooking as such, that toughens the beans'. Which rows must the evidence set side by side?",
+  "back": "B with C against B without C, to show they differ, and B without C against no B, to show they match. Long cooking with salt gives tough beans; long cooking without salt looks like short cooking. Comparing B with C against no B is what someone blaming B would cite."
+ },
+ {
+  "topicSlug": "sat-command-evidence-advanced",
+  "front": "Two groups both recovered after a setback, and one of them also got a program. The conclusion: that group recovered 'by more than the recovery the two shared'. What must the evidence show?",
+  "back": "The two gains side by side, such as 30 against 12. The program group's gain alone cannot separate the program from the shared recovery, and 'both rose' shows only the shared part."
+ },
+ {
+  "topicSlug": "sat-command-evidence-advanced",
+  "front": "A student says a program's effect cannot be judged from the figures, because the two groups 'were unlike from the outset'. Which cells of the table are the evidence?",
+  "back": "The 'before' column, read across the groups: for example 40 against 25 at the start. A comparison of the two gains is the program's own evidence, and the 'after' column says nothing about where the groups began."
+ },
+ {
+  "topicSlug": "sat-command-evidence-advanced",
+  "front": "An item asks for the quotation in which an author states a general claim. One quotation warmly praises a single case that fits the claim. Do you keep it?",
+  "back": "No. A single example is evidence for the claim, not a statement of it. Choose the quotation worded for all cases ('any', 'every', 'no painter ever') that also keeps the claim's ranking or contrast intact."
+ },
+ {
+  "topicSlug": "sat-command-evidence-advanced",
+  "front": "A conclusion says a change 'moved customers from one day to another and added none'. What number, not printed in the table, do you compute?",
+  "back": "The total for each column. 'Moved, not added' is a claim that the total stayed the same, so add both days before and both days after. The answer gives the gain, the matching loss and the unchanged total; the gain alone suggests new customers."
+ },
+ {
+  "topicSlug": "sat-command-evidence-advanced",
+  "front": "A table gives each group's rate and its size. The conclusion: one group has the highest rate, but most of the people who did the thing come from other groups. What do you compute?",
+  "back": "Multiply rate by size for every group to get counts. For example, 90 percent of 200 is 180, while 30 percent of 2,000 is 600. An option that compares group sizes counts everyone surveyed, not the people who did the thing."
+ },
+ {
+  "topicSlug": "sat-command-evidence-advanced",
+  "front": "Use per item fell while the number of items rose. What must you do before accepting any statement about total use?",
+  "back": "Multiply per-item use by the number of items for each year. For example, $2 \\times 100 = 200$ liters before and $1.5 \\times 160 = 240$ liters after: the total rose although each item used less. An option that carries the per-item saving over to the total has skipped this step."
+ },
+ {
+  "topicSlug": "sat-command-evidence-advanced",
+  "front": "A claim says a narrator judges her brother's jokes 'both cruel and funny, and withdraws neither judgment'. One quotation says she sees now that the jokes were never really cruel. Why is it wrong?",
+  "back": "It blends the two judgments: the later view cancels the earlier one. When a claim says two judgments are kept apart, the quotation must state both and let both stand. A quotation with only one of them is the half."
+ },
+ {
+  "topicSlug": "sat-command-evidence-advanced",
+  "front": "A conclusion says a figure fell (or rose). An option gives only the 'after' values, or both groups' values for a single year. Can it support the conclusion?",
+  "back": "No. One value cannot show a change, and one year shows a gap between groups, not a rise or a fall. A claim about change needs a before and an after for the same group."
+ }
+]

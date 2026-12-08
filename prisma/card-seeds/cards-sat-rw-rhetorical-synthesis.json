@@ -1,0 +1,62 @@
+[
+ {
+  "topicSlug": "sat-rhetorical-synthesis",
+  "front": "In a Rhetorical Synthesis question, all four choices are usually accurate. What decides the answer?",
+  "back": "The goal in the sentence \"The student wants to ___\". Read it before the notes and turn it into a checklist of what the sentence must contain. Only one choice does that job; the others are true but do a different job."
+ },
+ {
+  "topicSlug": "sat-rhetorical-synthesis",
+  "front": "The goal says \"introduce X to an audience unfamiliar with X\". What must the sentence do?",
+  "back": "Say what X is: who the person was, or what kind of thing it is. A choice that names X but only reports one detail about it assumes the reader already knows X, so it fails."
+ },
+ {
+  "topicSlug": "sat-rhetorical-synthesis",
+  "front": "Notes about a study: what is the difference between the aim, the method and the finding?",
+  "back": "The aim is what the researchers wanted to find out. The method is what they did. The finding is what they learned (the result). The goal asks for one of the three, and the other two are the traps."
+ },
+ {
+  "topicSlug": "sat-rhetorical-synthesis",
+  "front": "The goal names an audience \"already familiar with X\". Which choices fail?",
+  "back": "Any that spend the sentence explaining what X is, however accurate. A familiar audience needs the specifics: the new development, the result, the detail the goal asks for."
+ },
+ {
+  "topicSlug": "sat-rhetorical-synthesis",
+  "front": "How many of the notes does the correct synthesis choice usually use, and what is a \"note-stuffer\"?",
+  "back": "Usually one or two: tick only the notes that serve the goal. A note-stuffer packs several notes into one long sentence, none of them serving the goal. It looks thorough, but the test does not reward coverage."
+ },
+ {
+  "topicSlug": "sat-rhetorical-synthesis",
+  "front": "The goal is to \"explain why\" (or how). Why does a choice that gives only the feature fail?",
+  "back": "It is half the goal: the feature without the reason it matters. The correct sentence joins the feature to the reason, often with \"because\". A sentence that only says what the topic is fails too: background only."
+ },
+ {
+  "topicSlug": "sat-rhetorical-synthesis",
+  "front": "What must a sentence contain when the goal is to emphasize a trade-off or to give a balanced view?",
+  "back": "Both halves: a benefit AND its cost (or a strength and a limit), usually joined by \"but\" or \"yet\". One half alone fails, and so do two facts from the same side."
+ },
+ {
+  "topicSlug": "sat-rhetorical-synthesis",
+  "front": "The goal names one angle: a limitation, a cost, or evidence that supports a claim. What trap do the notes always include?",
+  "back": "The opposite angle: an advantage when the goal asks for a limitation, a benefit when it asks for a cost. A wrong choice is built from it. For \"evidence that supports a claim\", a sentence that only states the claim also fails."
+ },
+ {
+  "topicSlug": "sat-rhetorical-synthesis",
+  "front": "The goal is to emphasize a similarity (or a difference) between X and Y. What must the sentence contain?",
+  "back": "Both X and Y, plus a feature they share (similarity) or a feature on which they differ (difference). If the goal names the feature, such as \"a difference in height\", the sentence must use that feature."
+ },
+ {
+  "topicSlug": "sat-rhetorical-synthesis",
+  "front": "What are the three ways a comparison choice fails?",
+  "back": "One-sided: it has only X or only Y. Wrong feature: it compares X and Y on a feature the goal did not name. Wrong direction: it gives a similarity when the goal asked for a difference, or the reverse."
+ },
+ {
+  "topicSlug": "sat-rhetorical-synthesis",
+  "front": "The goal is to emphasize a change over time, or that a result exceeded a plan. What does the sentence need?",
+  "back": "Both sides, because it is a comparison in disguise: the before AND the after, or the plan AND the outcome. One number alone shows no change."
+ },
+ {
+  "topicSlug": "sat-rhetorical-synthesis",
+  "front": "The goal is to emphasize an advantage of X over Y. A choice compares X and Y on one feature. How can it still be wrong?",
+  "back": "On that feature, Y comes out ahead. The correct sentence must name both X and Y and use a feature on which X wins."
+ }
+]

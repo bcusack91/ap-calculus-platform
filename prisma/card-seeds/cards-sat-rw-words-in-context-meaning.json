@@ -1,0 +1,62 @@
+[
+ {
+  "topicSlug": "sat-words-in-context-meaning",
+  "front": "'As used in the text, what does the word most nearly mean?' What is the method for this question?",
+  "back": "Substitute and test. Read the whole text, cover the word and say your own word for the gap. Then put each option into the full sentence and keep the one that leaves the meaning, and the grammar, unchanged."
+ },
+ {
+  "topicSlug": "sat-words-in-context-meaning",
+  "front": "In a 'most nearly means' question, which wrong answer is the most common?",
+  "back": "The everyday meaning: the first meaning you think of, which this text is not using. In \"a grave mistake\", \"grave\" means serious, not a burial place. It is a real meaning of the word, and it is wrong only because this sentence does not use it."
+ },
+ {
+  "topicSlug": "sat-words-in-context-meaning",
+  "front": "What is a 'context word' trap in a 'most nearly means' question?",
+  "back": "An option that is not a meaning of the word at all, only a word tied to the topic or to something else the text says. Ask of every option: can the word mean this, and is this what the text says? An option that repeats a view the text corrects is a trap too."
+ },
+ {
+  "topicSlug": "sat-words-in-context-meaning",
+  "front": "A text from the 1800s uses a familiar word such as 'fortune'. Which meaning is probably the trap?",
+  "back": "The modern meaning. Familiar words often had a different main meaning then: in Jane Austen, \"a good fortune\" is wealth, not luck. The method does not change: substitute and test."
+ },
+ {
+  "topicSlug": "sat-words-in-context-meaning",
+  "front": "In older or formal writing, what can 'want' and 'sensible of' mean?",
+  "back": "\"Want\" can mean lack or need: \"a want of care\" is a lack of care. \"Sensible of\" means aware of: \"sensible of the honour\". \"Desire\" and \"reasonable\" are the modern-meaning traps."
+ },
+ {
+  "topicSlug": "sat-words-in-context-meaning",
+  "front": "In older writing, what can 'intelligence', 'humour' and 'discover' mean?",
+  "back": "\"Intelligence\" can mean news, \"humour\" can mean mood, and \"discover\" can mean reveal or show. The neighboring words decide: only news can be \"received\" in a letter."
+ },
+ {
+  "topicSlug": "sat-words-in-context-meaning",
+  "front": "Literal or figurative? What do you ask before you test the options?",
+  "back": "Ask what the word is attached to: something you could touch, or an idea. In texts about people, ideas and events, the physical meaning is usually the trap: delays \"erode\" trust by weakening it, not by washing it away."
+ },
+ {
+  "topicSlug": "sat-words-in-context-meaning",
+  "front": "In a science text, which meaning of a word like 'culture' or 'fault' is often the right one?",
+  "back": "The physical or technical meaning: a culture of bacteria, a fault in the crust. Here the idea meaning (a way of life, a mistake) is the trap."
+ },
+ {
+  "topicSlug": "sat-words-in-context-meaning",
+  "front": "Tone blank: the options share one core meaning (firm, stubborn, determined). How do you choose?",
+  "back": "Find the stance. Whose opinion does the blank report, and is it admiring, critical, neutral or cautious? Mark each option plus, minus or neutral for its connotation, and cross out every option with the wrong sign."
+ },
+ {
+  "topicSlug": "sat-words-in-context-meaning",
+  "front": "Two options point the same way, but one goes further (weakened, destroyed; suggests, proves). How do you choose?",
+  "back": "The text decides how far to go. A limiting phrase (\"still\", \"some\", \"may\", a small sample, \"further study\") calls for the mild word. A strong word has to be earned by words such as \"in every case\" or \"without exception\"."
+ },
+ {
+  "topicSlug": "sat-words-in-context-meaning",
+  "front": "What do 'not X but ______' and 'less X than ______' ask for?",
+  "back": "A neighbor of X. The sentence names a word that goes too far, or not far enough, and the blank is the nearby word that the rest of the text supports: a narrow loss is \"less a defeat than a setback\"."
+ },
+ {
+  "topicSlug": "sat-words-in-context-meaning",
+  "front": "What is register, and how does it rule out an option?",
+  "back": "Register is how formal or how dramatic a word is. The right option sounds like the text around it: a measured report on a two percent drop in sales does not call the drop \"catastrophic\" or \"a letdown\"."
+ }
+]

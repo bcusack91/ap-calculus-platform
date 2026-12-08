@@ -1,0 +1,44 @@
+[
+  {
+    "part": 1,
+    "question": "A retired surveyor recently gave her life's work to the town library. The shelves in the back room of the library now ______ hundreds of maps that she drew by hand between 1960 and 1995.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": ["holds", "hold", "has held", "is holding"],
+    "correctAnswer": 1,
+    "explanation": "The subject is the plural \"shelves\"; \"in the back room of the library\" is a pair of prepositional phrases and cannot contain the subject. The plural \"hold\" is correct. \"Holds,\" \"has held\" and \"is holding\" are singular and agree with \"library\" or \"room.\""
+  },
+  {
+    "part": 1,
+    "question": "Engineers inspected the footbridge over the canal after a cyclist reported that it swayed. According to their report, there ______ two reasons the bridge was closed last winter: rust in the cables and cracks in the deck.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": ["was", "is", "were", "has been"],
+    "correctAnswer": 2,
+    "explanation": "\"There\" is never the subject. The subject follows the verb and is the plural \"two reasons,\" so \"were\" is correct. \"Was,\" \"is\" and \"has been\" are singular."
+  },
+  {
+    "part": 2,
+    "question": "A traveling exhibition of landscape paintings opens at the county museum this week. Each of the paintings in the three main galleries ______ accompanied by a short note written by the artist.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": ["is", "are", "were", "have been"],
+    "correctAnswer": 0,
+    "explanation": "\"Each\" is singular even when a plural noun follows in an \"of\" phrase, so the singular \"is\" is correct. \"Are,\" \"were\" and \"have been\" are plural and agree with \"paintings\" or \"galleries,\" which are not the subject."
+  },
+  {
+    "part": 2,
+    "question": "Anja Holt has raced dog sleds across Alaska for twenty years. Training young sled dogs for long-distance races, she says, ______ months of daily practice before the first snow falls.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": ["demand", "have demanded", "are demanding", "demands"],
+    "correctAnswer": 3,
+    "explanation": "The subject is the action \"training young sled dogs,\" and an -ing phrase used as a subject is singular, so \"demands\" is correct. \"Demand,\" \"have demanded\" and \"are demanding\" are plural and agree with \"dogs\" or \"races,\" nouns inside the phrase."
+  },
+  {
+    "part": 3,
+    "question": "For decades the city council has met in a cramped room above the fire station. After hearing from dozens of residents, the council voted last night to move ______ monthly meetings to the new library.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": ["their", "its", "her", "these"],
+    "correctAnswer": 1,
+    "explanation": "The meetings belong to \"the council,\" a group acting as one unit, so the singular \"its\" is correct. \"Their\" points at the plural \"residents,\" who do not hold the meetings. \"Her\" has no woman to refer to, and \"these\" points at meetings that have not been mentioned."
+  },
+  {
+    "part": 3,
+    "question": "Producing maple syrup depends on the weather. Sugar maples are tapped in late winter, when ______ sap begins to rise on warm afternoons that follow a freezing night.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": ["its", "this", "his", "their"],
+    "correctAnswer": 3,
+    "explanation": "The sap belongs to \"sugar maples,\" a plural noun, so \"their\" is correct. \"Its\" is singular and would have to point at \"weather\" or \"syrup,\" which have no sap. \"His\" has no man to refer to, and \"this\" points at sap that has not been mentioned."
+  }
+]

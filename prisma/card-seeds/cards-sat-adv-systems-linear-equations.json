@@ -1,0 +1,105 @@
+[
+ {
+  "topicSlug": "sat-systems-linear-equations-advanced",
+  "front": "System with constant $k$ has NO solution — fastest method?",
+  "back": "Take the factor from the pair of coefficients you know (for example $6 \\div 2 = 3$), multiply the partner coefficient by it to get $k$, then confirm the constants do NOT follow the same factor. One division, one multiplication, one check."
+ },
+ {
+  "topicSlug": "sat-systems-linear-equations-advanced",
+  "front": "System has infinitely many solutions — what's the structure?",
+  "back": "The second equation is one multiple of the first, every piece: both coefficients AND the constant. One factor therefore fixes every unknown constant. If both constants are given, they hand you the factor directly ($8 = 20 \\times \\frac{2}{5}$, so the factor is $\\frac{2}{5}$)."
+ },
+ {
+  "topicSlug": "sat-systems-linear-equations-advanced",
+  "front": "Scale factor sign trap (coefficients with opposite signs)",
+  "back": "$8 \\div (-6) = -\\frac{4}{3}$, and a negative factor flips every sign it touches: $-9 \\times \\left(-\\frac{4}{3}\\right) = 12$. The same answer with the wrong sign is always among the options. Write the factor down with its sign before applying it."
+ },
+ {
+  "topicSlug": "sat-systems-linear-equations-advanced",
+  "front": "Mirrored coefficients: $6x + 5y = 49$ and $5x + 6y = 50$",
+  "back": "Add the equations for a multiple of $x + y$: $11x + 11y = 99$, so $x + y = 9$. Subtract for $x - y$, and fix the order first: first minus second gives $x - y = -1$, while the reverse gives $y - x = 1$, the right size with the wrong sign. The undivided total and the combination you were not asked for are both planted.",
+  "renameFrom": "Mirrored coefficients: $4x + 3y = 104$ and $3x + 4y = 92$"
+ },
+ {
+  "topicSlug": "sat-systems-linear-equations-advanced",
+  "front": "Asked for $x + y$, the cost of one of each, or an expression like $4x + 2y$: what do you check before solving for $x$ and $y$?",
+  "back": "Add the whole equations, subtract them, and see whether either result is a multiple of the ask. The signal is equal coefficients: $7a + 4b = 40$ minus $4a + b = 19$ is $3a + 3b = 21$, so $a + b = 7$. Solving for each variable still works, but it is slower and both values are planted as choices.",
+  "renameFrom": "Asked for x + y but you solved for x and y separately"
+ },
+ {
+  "topicSlug": "sat-systems-linear-equations-advanced",
+  "front": "Break-even problem asks about the COMPETITOR",
+  "back": "Two steps: (1) find the break-even $n$ from cost = revenue for the first company; (2) substitute that $n$ into the OTHER company's equation. The first company's own dollar figure at break-even is the natural stopping point and the top planted choice."
+ },
+ {
+  "topicSlug": "sat-systems-linear-equations-advanced",
+  "front": "Mixture problem (two concentrations, target blend)",
+  "back": "Two equations: the amounts add to the total, and (rate 1)(x) + (rate 2)(y) = (target rate)(total). Then reread the ask: hard versions want the DIFFERENCE between the two amounts, or the cost of one ingredient, not either amount. Both individual amounts will be options."
+ },
+ {
+  "topicSlug": "sat-systems-linear-equations-advanced",
+  "front": "Revenue-from-one-category ask (tickets, baskets, posters)",
+  "back": "After solving the count system, multiply the requested category's count by ITS price. Planted choices: the raw count, the other category's revenue, and the price times the wrong count. Check the unit of every candidate answer."
+ },
+ {
+  "topicSlug": "sat-systems-linear-equations-advanced",
+  "front": "'A exceeds B by 15' — which subtraction?",
+  "back": "A minus B = 15, in that order, which is the same as A = B + 15: the extra goes with the quantity being exceeded. Reversing it gives a different, wrong answer that is planted. After solving, check the gap in the original sentence."
+ },
+ {
+  "topicSlug": "sat-systems-linear-equations-advanced",
+  "front": "Graphing-calculator route for a word-problem system: what does the intersection give you, and what is left to do?",
+  "back": "Type both equations with the unknowns renamed $x$ and $y$ (for example $7x + 11y = 499$), with no rearranging, and read the intersection point. On hard items the intersection is never the final answer. Reread the last sentence and name the unit, the subject and the form (one value, a sum or a difference).",
+  "renameFrom": "Desmos bypass for word-problem systems"
+ },
+ {
+  "topicSlug": "sat-systems-linear-equations-advanced",
+  "front": "No solution with fraction coefficients: $\\frac{3}{5}x + \\frac{1}{10}y = 4$ and $6x + ky = 7$",
+  "back": "Take the factor straight from the known pair: $6 \\div \\frac{3}{5} = 10$, so $k = 10 \\cdot \\frac{1}{10} = 1$. Or clear the fractions first: the first equation times $10$ is $6x + y = 40$. Planted: the factor itself and the coefficient copied without scaling."
+ },
+ {
+  "topicSlug": "sat-systems-linear-equations-advanced",
+  "front": "No solution when a line is given in slope-intercept form ($y = mx + b$)",
+  "back": "No solution means equal slopes and different $y$-intercepts. A line in standard form $Ax + By = C$ has slope $-\\frac{A}{B}$, so $8x + 6y = 5$ has slope $-\\frac{4}{3}$. Then answer the actual ask: if it wants $9m$, the slope itself is planted."
+ },
+ {
+  "topicSlug": "sat-systems-linear-equations-advanced",
+  "front": "The factor runs one way: infinitely many solutions for $ax + 10y = 25$ and $2x + 4y = c$",
+  "back": "The unknowns sit in different equations, so write the direction first: second equation times $\\frac{5}{2}$ equals the first, because $4 \\cdot \\frac{5}{2} = 10$. Then $a = 2 \\cdot \\frac{5}{2} = 5$, but $c \\cdot \\frac{5}{2} = 25$, so $c = 10$. Multiplying $25$ by $\\frac{5}{2}$ where you should divide is the planted error."
+ },
+ {
+  "topicSlug": "sat-systems-linear-equations-advanced",
+  "front": "No solution, infinitely many solutions, or exactly one: what decides which?",
+  "back": "The coefficients decide whether the lines are parallel: proportional left sides mean parallel. The constant then decides between the same line (it follows the same factor: infinitely many solutions) and lines that never meet (it does not: no solution). If the coefficients are not proportional, there is exactly one solution, whatever the constants are."
+ },
+ {
+  "topicSlug": "sat-systems-linear-equations-advanced",
+  "front": "No shortcut: a system asks for an expression such as $x^{2} + y^{2}$",
+  "back": "If neither the sum nor the difference of the equations is a multiple of the ask, solve the system by substitution or elimination. Write the asked expression down before you solve and evaluate it last. Planted: $x + y$, $(x + y)^{2}$ and the difference of the squares."
+ },
+ {
+  "topicSlug": "sat-systems-linear-equations-advanced",
+  "front": "Two categories, a count and a weighted total: the fast route",
+  "back": "Pretend every item is the smaller kind. The shortfall against the real total, divided by the gap between the two sizes, is the number of the larger kind. Example: $30$ coins, dimes and quarters, worth $450$ cents. All dimes is $300$, the shortfall is $150$, and $150 \\div 15 = 10$ quarters."
+ },
+ {
+  "topicSlug": "sat-systems-linear-equations-advanced",
+  "front": "'$3$ times as many child tickets as adult tickets': which equation?",
+  "back": "$c = 3a$: the larger quantity stands alone, and the multiplier goes on the smaller one. Writing $a = 3c$ reverses the relationship. Substitute to get one equation in one variable, then answer the ask, which is often a total or a different purchase."
+ },
+ {
+  "topicSlug": "sat-systems-linear-equations-advanced",
+  "front": "Mixture speed check: a $26$ percent blend made from a $20$ percent and a $35$ percent ingredient",
+  "back": "The target is $6$ away from $20$ and $9$ away from $35$, so the amounts are in the opposite ratio, $9 : 6 = 3 : 2$. The ingredient nearer the target is always the larger share. Split the total in that ratio, then answer the ask."
+ },
+ {
+  "topicSlug": "sat-systems-linear-equations-advanced",
+  "front": "Two travelers start apart and move toward each other until they meet",
+  "back": "Their distances add up to the starting gap: (rate 1)(time) + (rate 2)(time) = gap. Shortcut: the gap divided by the time is the sum of the two speeds. Then report what is asked, usually one traveler's distance, not a speed."
+ },
+ {
+  "topicSlug": "sat-systems-linear-equations-advanced",
+  "front": "Two quantities change at steady rates: at the moment A is exactly $20$ more than B, what do you set up, and what is planted?",
+  "back": "Write $A = B + 20$: the extra goes with the smaller quantity. For $A = 80 + 6t$ and $B = 20 + 10t$, $80 + 6t = 40 + 10t$ gives $t = 10$, when B is $120$. Planted: the time, the other quantity (A is $140$) and the value at the moment the two are equal."
+ }
+]

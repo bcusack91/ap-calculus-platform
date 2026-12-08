@@ -1,0 +1,67 @@
+[
+ {
+  "topicSlug": "sat-cross-text-agreement",
+  "front": "Agreement question (\"both authors would most likely agree with which statement?\"): what test do you run on each choice?",
+  "back": "The two-signature test. Would the author of Text 1 sign the statement? Would the author of Text 2? If either would refuse, or one text gives no basis for it, eliminate the choice."
+ },
+ {
+  "topicSlug": "sat-cross-text-agreement",
+  "front": "How strongly worded is the right answer to an agreement question, usually?",
+  "back": "Mild: \"can affect,\" \"some,\" \"has been observed.\" Two authors who argue can still both sign a modest statement. A sweeping version (\"any,\" \"every\") usually loses one signature."
+ },
+ {
+  "topicSlug": "sat-cross-text-agreement",
+  "front": "Two authors disagree. Where does their shared ground usually hide?",
+  "back": "In a background fact both state, in a point one author concedes (\"grants,\" \"agrees that,\" \"does not dispute\"), in part of a claim both accept, or in a problem both see while they differ on the fix."
+ },
+ {
+  "topicSlug": "sat-cross-text-agreement",
+  "front": "What are the three agreement traps?",
+  "back": "One author only: one text says it, and the other rejects it or never addresses it. Neither author: plausible, but in neither text. Too strong: a sweeping version of a mild shared point (\"always,\" \"only,\" \"proves\")."
+ },
+ {
+  "topicSlug": "sat-cross-text-agreement",
+  "front": "Difference question (\"a difference in how the authors view X\"): what is the two-column method?",
+  "back": "Write one phrase for each author on the issue the stem names. A choice has two halves (\"Text 1 ..., while Text 2 ...\"). Each half must match its own author, and both halves must be about that same issue."
+ },
+ {
+  "topicSlug": "sat-cross-text-agreement",
+  "front": "What are the four ways a difference choice goes wrong?",
+  "back": "Swapped halves: each author gets the other's view. One bad half: one half is accurate, the other invented. Different issues: both halves true, but not views of one thing. Exaggerated: \"doubts\" becomes \"denies,\" \"some\" becomes \"all.\""
+ },
+ {
+  "topicSlug": "sat-cross-text-agreement",
+  "front": "A difference choice has two true halves. How can it still be wrong?",
+  "back": "The halves may be about different issues. Each half must state its author's view of the one issue the stem names. A true detail from Text 1 set beside a true detail from Text 2 is not a difference in view."
+ },
+ {
+  "topicSlug": "sat-cross-text-agreement",
+  "front": "Stem: \"Which part of Text 1's argument would the author of Text 2 most likely challenge?\" What are the links of an argument, and which one usually breaks?",
+  "back": "Observation (what was seen), then inference (what it is taken to mean), then prediction or recommendation (what should follow). Text 2 usually accepts the early links and breaks a later one. List the links and pick the one Text 2's evidence hits."
+ },
+ {
+  "topicSlug": "sat-cross-text-agreement",
+  "front": "Too-strong trap: one choice says the author finds a claim false; another says the claim may not hold in every case. Which words in the text point to the limited version?",
+  "back": "\"Only for,\" \"may,\" \"little evidence,\" \"cautions.\" These limit a claim; they do not deny it. Ask: did the author deny the claim, or only limit it?"
+ },
+ {
+  "topicSlug": "sat-cross-text-agreement",
+  "front": "Full-agreement trap: what does it skip, and how do you catch it?",
+  "back": "It has Text 2 simply agree with Text 1 and skips the point where Text 2 parts ways. Find Text 2's turn word (\"but,\" \"however,\" \"cautions\"). The right answer includes what comes after it."
+ },
+ {
+  "topicSlug": "sat-cross-text-agreement",
+  "front": "Invented-recommendation trap: what is it, and what do you look for?",
+  "back": "A choice that has an author propose a policy or plan that no text proposes. Look for \"should\" in the texts. If the author only reports a finding or raises a problem, a choice that adds a plan is wrong."
+ },
+ {
+  "topicSlug": "sat-cross-text-agreement",
+  "front": "True-but-not-responsive trap: what is it, and what question catches it?",
+  "back": "A choice that restates a fact from the texts but does not answer the stem. Ask: is this a response to the target, or only something true? A detail of how a study was run is not what the author would say about the claim."
+ },
+ {
+  "topicSlug": "sat-cross-text-agreement",
+  "front": "Traps of aim: what do \"wrong direction,\" \"swapped authors,\" and \"wrong point of contact\" each do?",
+  "back": "Wrong direction: gives the view of the author being responded to. Swapped authors: hands one author's point to the other. Wrong point of contact: answers a part of the text the stem did not name. Underline who responds and reread the exact target."
+ }
+]

@@ -1,0 +1,210 @@
+[
+  {
+    "id": "sat-inferences-new-1",
+    "question": "Archaeologist Mele Tavita studied fingerprints pressed into the clay of 1,000-year-old pots from a single village. Because the ridges of a fingerprint grow wider as a person grows, the width of the ridges indicates roughly how old the person was. Tavita found that about a third of the prints on the pots were too narrow to have been left by adults. This finding suggests that ______\n\nWhich choice most logically completes the text?",
+    "options": [
+      "children took part in making the village's pottery.",
+      "adults in the village had unusually narrow hands.",
+      "most of the pots were made for children to use.",
+      "pottery was the most highly valued craft in the village."
+    ],
+    "correctIndex": 0,
+    "explanation": "Ridge width tracks age, and a third of the prints were too narrow for adults, so some of the hands that shaped the pots were children's. Who the pots were made for is a different question that prints cannot answer, and the importance of pottery compared with other crafts is never discussed.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-inferences-new-2",
+    "question": "Young sunflowers turn through the day to follow the sun, but mature sunflowers stop moving and face east. Plant biologist Hana Sato turned some mature potted sunflowers to face west and compared them with plants left facing east. The east-facing flowers warmed up faster each morning and received about five times as many visits from bees. Sato's results suggest that facing east ______\n\nWhich choice most logically completes the text?",
+    "options": [
+      "keeps mature sunflowers cooler than facing west would.",
+      "is the only reason that bees ever visit a sunflower.",
+      "helps mature sunflowers attract pollinating insects.",
+      "allows young sunflowers to grow taller than older ones."
+    ],
+    "correctIndex": 2,
+    "explanation": "East-facing flowers got about five times as many bee visits as west-facing ones, so the direction helps bring in pollinators. Staying cooler is reversed, since the east-facing flowers warmed faster. \"The only reason\" is too strong: the west-facing flowers still received some visits.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-inferences-new-3",
+    "question": "For decades the public library in a mill town closed at five o'clock on weekdays. In 2019 it began staying open until nine on two evenings a week. Over the next year the library issued 900 new cards, and staff recorded that more than two-thirds of the new cardholders made their first visit after six in the evening.\n\nBased on the text, what does the text most strongly suggest about the library's earlier hours?",
+    "options": [
+      "They were set to match the working hours of the town's mills.",
+      "They kept away many residents who were busy during the day.",
+      "They suited most residents better than the later hours did.",
+      "They caused the library to lose most of its longtime members."
+    ],
+    "correctIndex": 1,
+    "explanation": "Most new cardholders first came after six, a time when the library used to be closed, so the old hours had been shutting out people who could come only in the evening. The option about suiting residents better is reversed. Why the old hours were chosen, and what happened to longtime members, are not in the text.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-inferences-new-4",
+    "question": "A tree adds one ring of wood each year, and the ring is narrow when the growing season is dry. Researcher Aroha Ngata examined beams in a building raised around 1150 from trees felled in the surrounding valley. In every beam, the rings formed from 1130 to 1140 were far narrower than the rings formed before or after. Ngata concludes that ______\n\nWhich choice most logically completes the text?",
+    "options": [
+      "the building was abandoned when its water supply ran short.",
+      "the trees were felled before they had finished growing.",
+      "the valley received more rain in those years than it does today.",
+      "the valley went through an unusually dry period in those years."
+    ],
+    "correctIndex": 3,
+    "explanation": "Narrow rings mean dry growing seasons, and every beam shows narrow rings for the same eleven years, so the valley was dry then. More rain is the reverse of what narrow rings indicate. The fate of the building is outside the text, which describes only when it was built.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-inferences-new-5",
+    "question": "The following text is from an original short story.\n\nAmara had not opened the trumpet case since the move. On Sunday she carried it down from the closet shelf, oiled the valves, and wiped the bell until it shone. She set the instrument on a stand by the window and stacked her old exercise books beside it. Then she went to ask the neighbors which hours of the day they were usually out.\n\nBased on the text, what does the text most strongly suggest about Amara?",
+    "options": [
+      "She intends to sell the trumpet to one of her neighbors.",
+      "She is getting ready to begin playing the trumpet again.",
+      "She has practiced the trumpet daily ever since the move.",
+      "She stopped playing because her old neighbors objected."
+    ],
+    "correctIndex": 1,
+    "explanation": "Amara cleans the trumpet, sets out exercise books, and asks when the neighbors are out, which are the steps of someone about to start practicing. Daily practice since the move contradicts the first sentence. Selling the trumpet does not fit the exercise books, and the reason she stopped is never given.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-inferences-new-6",
+    "question": "A city gave low-income households vouchers worth 20 dollars a month to spend at farmers' markets. In the first year only 30 percent of the vouchers were used, and some officials concluded that the households had little interest in fresh produce. Policy researcher Dev Raman found, however, that in the two districts where a market stood within a short walk of a bus stop, more than 80 percent of the vouchers were used. Raman argues that the low overall use of the vouchers ______\n\nWhich choice most logically completes the text?",
+    "options": [
+      "reflects trouble reaching the markets, not a lack of interest.",
+      "shows that the vouchers were worth too little to be of any use.",
+      "confirms that most households would rather not buy fresh produce.",
+      "proves that bus service is poor in every district of the city."
+    ],
+    "correctIndex": 0,
+    "explanation": "Where markets were easy to reach, more than 80 percent of vouchers were used, so interest was there when access was. That points to access as the obstacle. The option about households not wanting produce is the officials' conclusion, which Raman's finding undercuts, and the voucher's value was the same in the districts where use was high.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-inferences-new-7",
+    "question": "Male frogs of one species that live beside roaring waterfalls call at a much higher pitch than males of the same species that live by quiet ponds; higher calls are easier to hear over the low rumble of the water. To learn whether waterfall frogs raise their pitch in response to the noise around them, biologist Luana Kahale reared eggs from waterfall parents in a silent laboratory, apart from any adult frogs. As adults, these frogs still called at the high pitch. The result suggests that the high-pitched call ______\n\nWhich choice most logically completes the text?",
+    "options": [
+      "is learned by young frogs from listening to their parents.",
+      "makes waterfall frogs harder for their predators to find.",
+      "is inherited, not adjusted to the noise that a frog hears.",
+      "is produced only when a frog is close to rushing water."
+    ],
+    "correctIndex": 2,
+    "explanation": "Frogs raised in silence, away from adults, still called high, so the pitch is not a response to noise and was not copied from parents. That leaves inheritance. The option about being produced only near rushing water is reversed by the laboratory result, and predators are never mentioned.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-inferences-new-8",
+    "question": "A sea chart drawn in 1632 by the mapmaker Joris Aldert shows a stretch of coast that Aldert claimed to have surveyed from his own ship. Historian Nadia Rahimi compared the chart with one printed forty years earlier and found the same misplaced headlands and the same small island, which later voyages showed does not exist. Rahimi concludes that Aldert ______\n\nWhich choice most logically completes the text?",
+    "options": [
+      "had never in his career sailed along any coast.",
+      "surveyed the coast with more care than his rivals.",
+      "meant his chart to mislead the captains of rival ships.",
+      "drew at least part of his chart from the older one."
+    ],
+    "correctIndex": 3,
+    "explanation": "Two charts sharing the same errors, including an island that does not exist, cannot both come from independent surveys; the later one copied the earlier. \"Never sailed along any coast\" is too strong for evidence about one stretch of one chart. An intent to mislead is a motive the text does not supply.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-inferences-new-9",
+    "question": "Psychologist Tomasz Wolak gave two groups of adults the same set of difficult puzzles. One group was told that the puzzles were \"a test of reasoning ability\"; the other was told that they were \"a game some people enjoy.\" Both groups solved about the same number of puzzles in the first ten minutes. After that, however, members of the \"test\" group gave up, on average, eleven minutes sooner than members of the \"game\" group.\n\nBased on the text, what does the text most strongly suggest about the label given to a task?",
+    "options": [
+      "It determines how much skill people bring to the task.",
+      "It can affect how long people keep working at the task.",
+      "It matters only when the task is one that is easy to do.",
+      "It influences adults more than it influences children."
+    ],
+    "correctIndex": 1,
+    "explanation": "The puzzles were identical and early performance was the same; the difference was the label and how long people persisted. So the label can affect persistence. Skill is ruled out because both groups solved about the same number at first, and children were not part of the study.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-inferences-new-10",
+    "question": "A regional health agency ranks hospitals by the share of surgical patients who die within thirty days. Northgate Hospital has ranked last for three years. Analyst Chidi Eze notes that Northgate is the region's only trauma center, so ambulances bring it the most severely injured patients, and smaller hospitals transfer their riskiest cases there. Eze therefore warns that Northgate's ranking ______\n\nWhich choice most logically completes the text?",
+    "options": [
+      "may reflect its patients' condition more than its quality of care.",
+      "shows that its surgeons are less skilled than surgeons elsewhere.",
+      "proves that it offers the best surgical care found in the region.",
+      "will rise once smaller hospitals stop transferring their patients."
+    ],
+    "correctIndex": 0,
+    "explanation": "Northgate receives the patients most likely to die wherever they are treated, so its death rate has another explanation besides poor care. Less skilled surgeons is the reading Eze is warning against. \"Proves that it offers the best care\" swings too far the other way: the text gives no evidence about the quality of care in either direction.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-inferences-new-11",
+    "question": "Some biologists proposed that homing pigeons find their way by recognizing landmarks such as rivers and roads. If so, pigeons released in a region they have never seen should wander until they come across something familiar. Biologist Greta Halvorsen drove pigeons in covered crates to a release site 200 kilometers beyond any place they had flown. Most of the birds circled once and then set off in the direction of home. This result suggests that the pigeons ______\n\nWhich choice most logically completes the text?",
+    "options": [
+      "recognized rivers and roads that they had seen from the crates.",
+      "navigate less accurately over land that they have never seen.",
+      "rely on something besides familiar landmarks to set a course.",
+      "are unable to use landmarks during any part of a flight."
+    ],
+    "correctIndex": 2,
+    "explanation": "The landmark hypothesis predicts wandering in unfamiliar country, but the birds headed for home almost at once, so they must have another guide. Seeing landmarks from the crates is ruled out because the crates were covered. Being unable to use landmarks at any stage is too strong: the result shows landmarks were not needed here, not that they are never used.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-inferences-new-12",
+    "question": "When the play The Salt Road opened in 1911, it ended with two sisters parting in silence, and several reviewers called the final scene \"needlessly bleak.\" Within a month its author, Clara Venn, had rewritten the ending so that the sisters exchange a few words of forgiveness. In a letter that season she remarked, \"An audience must be let out of the door gently, or it will not come back through it.\"\n\nBased on the text, what does the text most strongly suggest about Venn's revision of the ending?",
+    "options": [
+      "It was forced on her by the theater's owner over her protests.",
+      "It restored an ending she had drafted before the play opened.",
+      "It made the final scene bleaker than reviewers had found it.",
+      "It was shaped by her concern for how audiences took the play."
+    ],
+    "correctIndex": 3,
+    "explanation": "Venn softened the ending within a month of the complaints and wrote that an audience must be \"let out of the door gently,\" which ties the change to audience reaction. A bleaker scene is reversed, since the new ending adds forgiveness. The theater owner and an earlier draft are not mentioned anywhere in the text.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-inferences-new-13",
+    "question": "Ecologists expected that clearing an invasive shrub from a woodland would let native wildflowers recover. Over three years, wildflower numbers in the cleared plots rose by 40 percent. But the team, led by Bettina Oyelaran, had also monitored nearby plots where the shrub was left in place, and wildflower numbers there rose by nearly the same amount during the same years, which were the wettest in two decades. Oyelaran concludes that the increase in the cleared plots ______\n\nWhich choice most logically completes the text?",
+    "options": [
+      "shows that the invasive shrub is of benefit to wildflowers.",
+      "cannot be attributed with confidence to removing the shrub.",
+      "would have been greater if the years had been even wetter.",
+      "proves that clearing the shrub does harm to wildflowers."
+    ],
+    "correctIndex": 1,
+    "explanation": "Wildflowers rose just as much where the shrub stayed, in unusually wet years, so the weather could explain the rise in both sets of plots. The clearing therefore cannot be given the credit. Saying the shrub benefits wildflowers, or that clearing harms them, goes past the evidence: the two sets of plots did about equally well, which shows no effect in either direction.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "sat-inferences-new-14",
+    "question": "Vocabulary tests given to young children usually count the words a child knows in one language. On such tests, four-year-olds growing up with two languages often score below children who speak only one. Linguist Paloma Ferrer tested bilingual children in both of their languages and counted each concept that a child could name in either one. By that measure, the bilingual children knew as many concepts as their single-language peers. Ferrer's results imply that single-language tests ______\n\nWhich choice most logically completes the text?",
+    "options": [
+      "capture only part of what a bilingual child knows.",
+      "are more accurate for bilingual children than for others.",
+      "show that learning two languages slows a child's thinking.",
+      "should give way to tests that use no words at all."
+    ],
+    "correctIndex": 0,
+    "explanation": "Counted across both languages, the bilingual children matched their peers, so a test in one language misses the words they know only in the other. The option about slowed thinking is the impression the low scores might give, which Ferrer's count contradicts. Wordless tests are a proposal the text never makes; Ferrer's own measure still used words.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "sat-inferences-new-15",
+    "question": "The following text is from an original short story. The narrator has come to a tailor's shop to be fitted for a suit.\n\nMr. Adeyemi did not ask my name. He turned me toward the window, ran the tape across my shoulders, and made a small sound, as a man does on finding a key in the pocket where he left it. He opened a ledger near its beginning, not at the fresh pages at the back, and wrote my measurements beneath a column of older figures in faded ink. \"He stood crooked too,\" he said. \"I always allowed for it.\"\n\nBased on the text, what does the text most strongly suggest about Mr. Adeyemi?",
+    "options": [
+      "He regards the narrator's posture as a fault to be corrected.",
+      "He has mistaken the narrator for a customer from years before.",
+      "He connects the narrator with a customer he fitted long ago.",
+      "He keeps his ledger carelessly, writing wherever there is room."
+    ],
+    "correctIndex": 2,
+    "explanation": "Mr. Adeyemi needs no name, reacts to the narrator's shoulders as to something familiar, and enters the figures under old ones, saying \"He stood crooked too.\" He has linked the narrator to an earlier customer. The word \"too\" shows he knows they are two different people, so he has not mistaken one for the other. \"I always allowed for it\" shows he fits the posture, not that he corrects it, and turning to a chosen early page is deliberate, not careless.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "sat-inferences-new-16",
+    "question": "Historians have long blamed the collapse of the weavers' guild in the town of Aldmoor on cheap cloth from steam-powered mills, the first of which opened in the region in 1815. Economic historian Yusuf Karim has now tabulated the guild's membership rolls. They show that membership fell by half between 1790 and 1810, the decades after a new canal drew merchant traffic away from Aldmoor, and that it declined only slightly faster after 1815. Karim's figures suggest that mill-made cloth ______\n\nWhich choice most logically completes the text?",
+    "options": [
+      "had no effect whatever on the weavers who worked in Aldmoor.",
+      "was reaching Aldmoor by canal well before the year 1815.",
+      "was the original cause of the guild's loss of its members.",
+      "sped up a decline in the guild that began for other reasons."
+    ],
+    "correctIndex": 3,
+    "explanation": "Membership had already halved before the first mill opened, so mills cannot have started the decline; the slightly faster fall after 1815 suggests they added to it. \"No effect whatever\" is too strong given that faster fall. The original-cause option restates the historians' view that the dates contradict, and the canal is said to have drawn trade away, not to have brought in mill cloth.",
+    "difficulty": "hard"
+  }
+]

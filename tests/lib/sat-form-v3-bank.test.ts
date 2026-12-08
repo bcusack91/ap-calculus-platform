@@ -131,7 +131,8 @@ describe('SAT v3 conventions bank (controlled)', { timeout: 300_000 }, () => {
     const addedKeys: string[] = []
     const slugs = new Set([...SAT_FORM_V3_ADDED].map((id) => id.split('#')[0]))
     for (const slug of slugs) {
-      for (const q of await generateExitQuiz(slug, 400, undefined, 20260915)) {
+      // Exclusion ids name the text the forms were frozen with (hardTierForForms).
+      for (const q of await generateExitQuiz(slug, 400, undefined, 20260915, { frozenForms: true })) {
         if (q.id && SAT_FORM_V3_ADDED.has(q.id)) addedKeys.push(questionKey({ question: q.question, options: q.options, correctIndex: q.correctIndex }))
       }
     }

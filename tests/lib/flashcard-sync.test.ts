@@ -45,6 +45,15 @@ const db = {
       progress.set(k, row)
       return row
     }),
+    // The card's rows in the student's other decks take the same schedule.
+    updateMany: vi.fn(async ({ where, data }: { where: { userId: string; flashcardId: string; context: { not: string } }; data: Row }) => {
+      let count = 0
+      for (const [k, row] of progress) {
+        const [u, c, ctx] = k.split('|')
+        if (u === where.userId && c === where.flashcardId && ctx !== where.context.not) { progress.set(k, { ...row, ...data }); count++ }
+      }
+      return { count }
+    }),
   },
   flashcardReviewLog: {
     findUnique: vi.fn(async ({ where }: { where: { id: string } }) => logs.get(where.id) ?? null),
