@@ -23,8 +23,8 @@ import { attemptExam, formVersionForScoring, isPsatAttemptFormat, type SatAttemp
  *   routes were stored (scoringVersion 1, answers grouped by section) are
  *   matched against every Module 2 the student could have sat.
  *   Adaptive PSAT/NMSQT attempts (format 'psat-full') rebuild the same way
- *   from buildPsatForm. The form version comes from scoringVersion (4 = form
- *   v3, 3 = form v2, anything lower = v1; see formVersionForScoring).
+ *   from buildPsatForm. The form version comes from scoringVersion (5 = form
+ *   v4, 4 = form v3, 3 = form v2, anything lower = v1; see formVersionForScoring).
  * - Diagnostics (DiagnosticTest.results.review): a stored copy of the
  *   questions as served, the chosen indices, and `typed` grid-in answers.
  *

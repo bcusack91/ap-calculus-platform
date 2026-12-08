@@ -23,7 +23,7 @@ describe('scoringVersion <-> form version', () => {
     expect(scoringVersionForForm(3)).toBe(4)
     expect(scoringVersionForForm(2)).toBe(3)
     expect(scoringVersionForForm(1)).toBe(2)
-    expect(SAT_SCORING_VERSION).toEqual({ LEGACY: 1, ROUTED: 2, ROUTED_FORM_V2: 3, ROUTED_FORM_V3: 4 })
+    expect(SAT_SCORING_VERSION).toEqual({ LEGACY: 1, ROUTED: 2, ROUTED_FORM_V2: 3, ROUTED_FORM_V3: 4, ROUTED_FORM_V4: 5 })
   })
 })
 

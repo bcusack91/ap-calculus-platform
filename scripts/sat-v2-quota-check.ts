@@ -91,7 +91,7 @@ function check(f: SATFullTest, label: string, base: SATFullTest | null): void {
   const stems = f.sections.flatMap((s) => s.questions.map(stem))
   if (new Set(stems).size !== stems.length) issues.push('repeated stem')
   if (issues.length) failures++
-  const v3 = f.formVersion === 3 ? `  bank=${String(bank).padStart(2)}  c&s=${String(cs).padStart(2)}` : ''
+  const v3 = (f.formVersion ?? 1) >= 3 ? `  bank=${String(bank).padStart(2)}  c&s=${String(cs).padStart(2)}` : ''
   console.log(`${label.padEnd(28)} borrowed=${String(borrowed).padStart(2)}${v3}  ${issues.join('; ') || 'OK'}`)
 }
 

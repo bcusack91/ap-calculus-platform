@@ -1,5 +1,5 @@
 /**
- * SAT form version 3 (current): the v2 build minus SAT_FORM_V3_EXCLUDED (v2's
+ * SAT form version 3 (frozen; v4 is current, sat-form-v4.test.ts): the v2 build minus SAT_FORM_V3_EXCLUDED (v2's
  * list plus the "lesson drill" conventions items and weak-distractor items),
  * plus the SAT-format conventions bank (v3-bank/conventions.ts) and the Craft
  * and Structure lesson pools (sat-text-structure-purpose,
@@ -63,15 +63,14 @@ const excludedPassageIds = new Set(
 )
 
 describe('SAT form v3', { timeout: 300_000 }, () => {
-  it('is the current version: every builder defaults to it', async () => {
-    expect(CURRENT_SAT_FORM_VERSION).toBe(3)
-    expect((await buildSatForm(1, 'full')).formVersion).toBe(3)
-    expect((await buildSatForm(1, 'mini')).formVersion).toBe(3)
-    expect((await buildPsatForm(1)).formVersion).toBe(3)
-    expect((await generateFullTest(1)).formVersion).toBe(3)
-    expect((await generateMiniTest(1)).formVersion).toBe(3)
-    expect((await generatePsatFullTest(1)).formVersion).toBe(3)
-    expect(await buildSatForm(1, 'full')).toBe(await buildSatForm(1, 'full', null, null, 3))
+  it('builds at version 3 when asked (v4 is now the default)', async () => {
+    expect(CURRENT_SAT_FORM_VERSION).toBe(4)
+    expect((await buildSatForm(1, 'full', null, null, 3)).formVersion).toBe(3)
+    expect((await buildSatForm(1, 'mini', null, null, 3)).formVersion).toBe(3)
+    expect((await buildPsatForm(1, null, null, 3)).formVersion).toBe(3)
+    expect((await generateFullTest(1, 3)).formVersion).toBe(3)
+    expect((await generateMiniTest(1, 3)).formVersion).toBe(3)
+    expect((await generatePsatFullTest(1, 3)).formVersion).toBe(3)
   })
 
   it('excludes the whole v2 list plus its own additions, all real candidates', async () => {

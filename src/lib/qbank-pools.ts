@@ -10,7 +10,7 @@
  * SAT: the topic pools SAT practice tests and diagnostics draw from (with the
  * 700-800 tier blended in the same way, and the same seed, so an item has the
  * same question key here as on a practice form) minus the current form's
- * exclusions (SAT_FORM_V3_EXCLUDED), the SAT-format conventions bank
+ * exclusions (SAT_FORM_V4_EXCLUDED), the SAT-format conventions bank
  * (v3-bank/), the passage bank, and a fixed set of grid-ins.
  *
  * ACT: the lesson-built exit pools of the ACT topics (`act-*-act`), filed
@@ -36,7 +36,7 @@
 import { questionKey } from '@/lib/question-key'
 import { isSplitMcatTopic } from '@/lib/mcat-topic-split'
 import { generateExitQuiz, listExitQuizSlugs, type ExitQuizQuestion } from '@/data/exit-quizzes'
-import { SAT_FORM_V3_EXCLUDED } from '@/data/sat-practice/form-v3-exclusions'
+import { SAT_FORM_V4_EXCLUDED } from '@/data/sat-practice/form-v4-exclusions'
 import { SAT_V3_CONVENTIONS } from '@/data/sat-practice/v3-bank/conventions'
 import { LESSON_BUILT_EXIT_TOPICS, type LessonExitItem } from '@/data/exit-quizzes/lesson-built'
 import { CARS_PASSAGES, SECTION_PASSAGES } from '@/data/mcat/passages'
@@ -380,10 +380,10 @@ export async function buildSatPool(): Promise<QbankPool> {
     const topicSlug = canonicalizeSlug(pool.slug)
     for (const q of pool.items) {
       // Not on the exam = not in the program: the items the current SAT form
-      // (v3) leaves out (definitions, test strategy, broken/two-answer/giveaway
+      // (v4) leaves out (definitions, test strategy, broken/two-answer/giveaway
       // items, lesson drills, weak distractors) are lesson checks, not SAT
-      // practice. SAT_FORM_V3_EXCLUDED includes the whole v2 list.
-      if (q.id && SAT_FORM_V3_EXCLUDED.has(q.id)) continue
+      // practice. SAT_FORM_V4_EXCLUDED includes the whole v2 and v3 lists.
+      if (q.id && SAT_FORM_V4_EXCLUDED.has(q.id)) continue
       const correctIndex = keyIndexOf(q)
       if (typeof q.question !== 'string' || !Array.isArray(q.options) || correctIndex < 0 || correctIndex >= q.options.length) continue
       const key = questionKey({ question: q.question, options: q.options, correctIndex })
@@ -407,7 +407,7 @@ export async function buildSatPool(): Promise<QbankPool> {
   {
     const discipline = SAT_DOMAIN_LABELS.conventions
     for (const b of SAT_V3_CONVENTIONS) {
-      if (SAT_FORM_V3_EXCLUDED.has(b.id)) continue
+      if (SAT_FORM_V4_EXCLUDED.has(b.id)) continue
       if (b.correctIndex < 0 || b.correctIndex >= b.options.length) continue
       const key = questionKey({ question: b.question, options: b.options, correctIndex: b.correctIndex })
       const topicSlug = canonicalizeSlug(b.topicSlug)
@@ -428,7 +428,7 @@ export async function buildSatPool(): Promise<QbankPool> {
 
   for (const p of SAT_PASSAGES) {
     if (!p.questions.length) continue
-    if (p.questions.some((_, i) => SAT_FORM_V3_EXCLUDED.has(`sat-passage-${p.id}-q${i}`))) continue
+    if (p.questions.some((_, i) => SAT_FORM_V4_EXCLUDED.has(`sat-passage-${p.id}-q${i}`))) continue
     const { domain, topicSlug } = satPassageInfo(p)
     const discipline = SAT_DOMAIN_LABELS[domain]
     const passage: QbankPassage = { id: p.id, title: p.title, body: p.text }

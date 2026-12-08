@@ -74,7 +74,7 @@ describe('SAT v3 conventions bank (controlled)', { timeout: 300_000 }, () => {
     let form: SATFullTest | null = null
     let testNumber = 0
     for (let n = 1; n <= PRACTICE_FORM_COUNT && !form; n++) {
-      const f = await buildSatForm(n, 'full')
+      const f = await buildSatForm(n, 'full', null, null, 3)
       if (bankIn(f).length) {
         form = f
         testNumber = n
@@ -93,7 +93,7 @@ describe('SAT v3 conventions bank (controlled)', { timeout: 300_000 }, () => {
         seconds: 20,
       })),
     )
-    const grade = await gradeSatPractice({ testNumber, format: 'full', responses })
+    const grade = await gradeSatPractice({ testNumber, format: 'full', formVersion: 3, responses })
     expect(grade.formVersion).toBe(3)
     expect(grade.rw.tier).toBe('easier')
     const items = await satPracticeReviewItems({

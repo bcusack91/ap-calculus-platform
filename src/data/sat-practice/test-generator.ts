@@ -18,12 +18,14 @@
  *
  * FORM VERSIONS. Version 1 is the original draw. Version 2 is the same build
  * with the items and passages in SAT_FORM_V2_EXCLUDED skipped (lesson concept
- * checks, broken, two-answer and giveaway items). Version 3 (current) skips
+ * checks, broken, two-answer and giveaway items). Version 3 skips
  * SAT_FORM_V3_EXCLUDED (v2's list plus the "lesson drill" conventions items
  * and weak-distractor items), draws Standard English Conventions from the
  * SAT-format conventions bank (v3-bank/) as well as the pools, and draws Craft
  * and Structure from the Text Structure and Purpose and Cross-Text
- * Connections lesson pools as well as Words in Context. Past attempts are
+ * Connections lesson pools as well as Words in Context. Version 4 (current)
+ * is v3 without SAT_FORM_V4_EXCLUDED (the original text of the 700-800 items
+ * corrected in December 2026, plus late weak-distractor finds). Past attempts are
  * reviewed and graded by replaying the deterministic draw, so v1 and v2 must
  * keep rebuilding byte-for-byte (tests/fixtures/sat-form-v{1,2}-fingerprints
  * .json): every later-version difference is behind a version check, and a v1
@@ -39,6 +41,7 @@ import { satSectionScaled, satRouteFor, SAT_ROUTING_THRESHOLD, type SatRoute } f
 import { arrangeInPassageBlocks } from '@/lib/mcat-diagnostic-order'
 import { SAT_FORM_V2_EXCLUDED } from './form-v2-exclusions'
 import { SAT_FORM_V3_EXCLUDED } from './form-v3-exclusions'
+import { SAT_FORM_V4_EXCLUDED } from './form-v4-exclusions'
 import { SAT_V3_CONVENTIONS } from './v3-bank/conventions'
 
 /* ------------------------------------------------------------------ */
@@ -128,20 +131,21 @@ export type SatExam = 'sat' | 'psat'
 /**
  * Form version (see header): 1 = the original draw, 2 = the draw without
  * SAT_FORM_V2_EXCLUDED, 3 = the draw without SAT_FORM_V3_EXCLUDED plus the
- * conventions bank and the Craft and Structure lesson pools. Stored on
+ * conventions bank and the Craft and Structure lesson pools, 4 = the v3 draw
+ * without SAT_FORM_V4_EXCLUDED. Stored on
  * attempts through scoringVersion (src/lib/sat-attempt-format.ts).
  */
-export type SatFormVersion = 1 | 2 | 3
+export type SatFormVersion = 1 | 2 | 3 | 4
 
 /** Every form version, oldest first. */
-export const SAT_FORM_VERSIONS: readonly SatFormVersion[] = [1, 2, 3]
+export const SAT_FORM_VERSIONS: readonly SatFormVersion[] = [1, 2, 3, 4]
 
 /** The version new tests are built at. */
-export const CURRENT_SAT_FORM_VERSION: SatFormVersion = 3
+export const CURRENT_SAT_FORM_VERSION: SatFormVersion = 4
 
-/** Coerce an unknown value to a form version (anything but 2 or 3 is v1). */
+/** Coerce an unknown value to a form version (anything but 2, 3 or 4 is v1). */
 export function satFormVersion(v: unknown): SatFormVersion {
-  return v === 3 ? 3 : v === 2 ? 2 : 1
+  return v === 4 ? 4 : v === 3 ? 3 : v === 2 ? 2 : 1
 }
 
 export interface SATFullTest {
@@ -149,7 +153,7 @@ export interface SATFullTest {
   format: 'full' | 'mini'
   /** 'psat' = an adaptive PSAT/NMSQT form (buildPsatForm); absent = SAT. */
   exam?: SatExam
-  /** 2 or 3 on a v2/v3 form; absent = version 1 (never written on v1, keeping it byte-identical). */
+  /** 2, 3 or 4 on a v2+ form; absent = version 1 (never written on v1, keeping it byte-identical). */
   formVersion?: SatFormVersion
   sections: SATTestSection[]
   totalQuestions: number
@@ -181,7 +185,7 @@ export const RW_DOMAIN_SLUGS: Record<RWDomain, string[]> = {
 }
 
 /**
- * Version 3 only: extra pools per R&W domain, appended after the v1/v2 slugs.
+ * Version 3 and later: extra pools per R&W domain, appended after the v1/v2 slugs.
  * Craft and Structure gains the Text Structure and Purpose and Cross-Text
  * Connections lessons' exit-quiz pools. A pool that isn't registered yet
  * loads empty (loadPool), so the domain still fills from the others.
@@ -192,7 +196,7 @@ const RW_DOMAIN_SLUGS_V3_EXTRA: Partial<Record<RWDomain, string[]>> = {
 
 /** The pools an R&W domain draws from on a form version (v1 and v2 share RW_DOMAIN_SLUGS). */
 export function rwDomainSlugs(domain: RWDomain, version: SatFormVersion): string[] {
-  if (version !== 3) return RW_DOMAIN_SLUGS[domain]
+  if (version < 3) return RW_DOMAIN_SLUGS[domain]
   return [...RW_DOMAIN_SLUGS[domain], ...(RW_DOMAIN_SLUGS_V3_EXTRA[domain] ?? [])]
 }
 
@@ -327,7 +331,7 @@ export const PSAT_DIFFICULTY_PROFILE: Record<'module1' | 'harder' | 'easier', Ps
 interface BuildContext {
   /** 0-based fixed form. */
   form: number
-  /** Form version: 2 skips SAT_FORM_V2_EXCLUDED, 3 skips SAT_FORM_V3_EXCLUDED (and adds the v3 pools). */
+  /** Form version: 2 skips SAT_FORM_V2_EXCLUDED, 3 skips SAT_FORM_V3_EXCLUDED (and adds the v3 pools), 4 skips SAT_FORM_V4_EXCLUDED. */
   version: SatFormVersion
   /** Which fixed form an item or passage id belongs to (default practiceFormOf). */
   formOf?: (id: string) => number
@@ -387,7 +391,7 @@ const isHard = (q: { difficulty?: string }) => q.difficulty === 'hard'
 
 /** The ids a form version skips (null on v1: it skips nothing). */
 export function satFormExclusions(version: SatFormVersion): ReadonlySet<string> | null {
-  return version === 3 ? SAT_FORM_V3_EXCLUDED : version === 2 ? SAT_FORM_V2_EXCLUDED : null
+  return version === 4 ? SAT_FORM_V4_EXCLUDED : version === 3 ? SAT_FORM_V3_EXCLUDED : version === 2 ? SAT_FORM_V2_EXCLUDED : null
 }
 
 /** v2+ only: an item left off this version's forms. Always false on v1. */
@@ -472,7 +476,7 @@ async function drawDomain(
       candidates.push({ ...q, section, sourceSlug: slug, domain })
     }
   }
-  if (ctx.version === 3) {
+  if (ctx.version >= 3) {
     for (const q of v3BankQuestions(domain)) {
       if (excludedFrom(ctx, q.id) || ctx.usedStems.has(stemOf(q.question))) continue
       candidates.push(q)
