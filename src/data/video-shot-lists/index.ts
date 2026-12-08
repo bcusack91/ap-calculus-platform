@@ -22,6 +22,12 @@ const SHOT_LISTS: Record<string, () => Promise<ShotList>> = {
   'current-resistance-ohms-law': () => import('./ap-physics-2/circuits').then((m) => m.currentResistance),
   'series-parallel-circuits': () => import('./ap-physics-2/circuits').then((m) => m.seriesParallel),
   'kirchhoffs-laws': () => import('./ap-physics-2/circuits').then((m) => m.kirchhoff),
+  'electric-charge-coulombs-law': () => import('./ap-physics-2/electrostatics').then((m) => m.chargeCoulomb),
+  'electric-fields-potential': () => import('./ap-physics-2/electrostatics').then((m) => m.fieldsPotential),
+  'fluids-density-and-pressure': () => import('./ap-physics-1/fluids').then((m) => m.densityPressure),
+  'fluids-buoyancy': () => import('./ap-physics-1/fluids').then((m) => m.buoyancy),
+  'fluids-continuity': () => import('./ap-physics-1/fluids').then((m) => m.continuity),
+  'fluids-bernoulli': () => import('./ap-physics-1/fluids').then((m) => m.bernoulli),
 }
 
 export function hasShotList(topicSlug: string): boolean {

@@ -32,6 +32,7 @@ import { LESSON as FL4 } from '../../scripts/video-lessons/fluids4-lesson'
 import { LESSON as ES1 } from '../../scripts/video-lessons/electrostatics1-lesson'
 import { LESSON as ES2 } from '../../scripts/video-lessons/electrostatics2-lesson'
 import { LESSON as ES3 } from '../../scripts/video-lessons/electrostatics3-lesson'
+import { LESSONS as AP1_FLUIDS } from '../../scripts/video-lessons/ap-physics1-fluids'
 
 const cards = [
   { front: 'Front one', back: 'Back one' },
@@ -159,7 +160,7 @@ describe('review decks', () => {
     expect(new Set(all.map((c) => c.front)).size).toBe(all.length)
   })
 
-  it.each([CIRC1, CIRC2, FL1, FL2, FL3, FL4, ES1, ES2, ES3])('every video of $key that has a recap section has a deck', (lesson) => {
+  it.each([CIRC1, CIRC2, FL1, FL2, FL3, FL4, ES1, ES2, ES3, ...AP1_FLUIDS])('every video of $key that has a recap section has a deck', (lesson) => {
     for (const v of lesson.videos) {
       if (!v.sections.some((s) => isRecapSection(s.id))) continue
       const deck = reviewCardsFor(lesson.key, v.video) ?? []
@@ -178,7 +179,7 @@ describe('review decks', () => {
     }
   })
 
-  it.each([CIRC1, CIRC2, FL1, FL2, FL3, FL4, ES1, ES2, ES3])('every recap of $key asks exactly three valid questions with no answer-length tell', (lesson) => {
+  it.each([CIRC1, CIRC2, FL1, FL2, FL3, FL4, ES1, ES2, ES3, ...AP1_FLUIDS])('every recap of $key asks exactly three valid questions with no answer-length tell', (lesson) => {
     const stems = new Set<string>()
     for (const v of lesson.videos) {
       for (const sec of v.sections) {

@@ -26,6 +26,11 @@ export const NOTE_SHEET_TOPICS: Record<string, { lessonKey: string }> = {
   // AP Physics 2 Unit 10: the MCAT electrostatics videos without their MCAT-only sections (ap2-es*).
   'electric-charge-coulombs-law': { lessonKey: 'ap2-es1' },
   'electric-fields-potential': { lessonKey: 'ap2-es2' },
+  // AP Physics 1 Unit 8: the MCAT fluids videos (Parts 1–3) without their MCAT-only sections (ap1-fl*).
+  'fluids-density-and-pressure': { lessonKey: 'ap1-fl1' },
+  'fluids-buoyancy': { lessonKey: 'ap1-fl2' },
+  'fluids-continuity': { lessonKey: 'ap1-fl3' },
+  'fluids-bernoulli': { lessonKey: 'ap1-fl4' },
 }
 
 export const hasNoteSheets = (topicSlug: string): boolean => Object.prototype.hasOwnProperty.call(NOTE_SHEET_TOPICS, topicSlug)

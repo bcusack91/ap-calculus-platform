@@ -195,6 +195,10 @@
   "series-parallel-circuits",
   "kirchhoffs-laws",
   "electric-charge-coulombs-law",
-  "electric-fields-potential"
+  "electric-fields-potential",
+  "fluids-density-and-pressure",
+  "fluids-buoyancy",
+  "fluids-continuity",
+  "fluids-bernoulli"
  ]
 }

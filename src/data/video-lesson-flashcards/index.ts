@@ -12,6 +12,7 @@ import { decks as mcatEs2 } from './mcat-es2'
 import { decks as mcatEs3 } from './mcat-es3'
 import { ap2Circ1, ap2Circ2, ap2Circ3 } from './ap2-circ'
 import { ap2Es1, ap2Es2 } from './ap2-es'
+import { ap1Fl1, ap1Fl2, ap1Fl3, ap1Fl4 } from './ap1-fl'
 
 /**
  * Review flashcards for section-based video lessons, by lesson key (the
@@ -44,6 +45,10 @@ export const REVIEW_DECKS: Record<string, Record<number, ReviewCard[]>> = {
   'ap2-circ3': ap2Circ3,
   'ap2-es1': ap2Es1,
   'ap2-es2': ap2Es2,
+  'ap1-fl1': ap1Fl1,
+  'ap1-fl2': ap1Fl2,
+  'ap1-fl3': ap1Fl3,
+  'ap1-fl4': ap1Fl4,
 }
 
 export const reviewCardsFor: ReviewCardLookup = (lessonKey, video) => REVIEW_DECKS[lessonKey]?.[video]

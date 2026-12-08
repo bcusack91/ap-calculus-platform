@@ -60,6 +60,11 @@ const VIDEO_DECKS: Record<string, string[]> = {
   // ... and the MCAT electrostatics videos (video-lesson-flashcards/ap2-es.ts).
   'electric-charge-coulombs-law': ['mcat-es1'],
   'electric-fields-potential': ['mcat-es2', 'mcat-es3'],
+  // AP Physics 1 reuses the MCAT fluids videos (video-lesson-flashcards/ap1-fl.ts).
+  'fluids-density-and-pressure': ['mcat-fl1'],
+  'fluids-buoyancy': ['mcat-fl2'],
+  'fluids-continuity': ['mcat-fl3'],
+  'fluids-bernoulli': ['mcat-fl3'],
 }
 
 /** A topic's questions: [checkKey(front), the card's questions (its first, then any further ones)]. */
