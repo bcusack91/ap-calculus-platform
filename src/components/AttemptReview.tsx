@@ -43,6 +43,8 @@ import ReviewReport from '@/components/ReviewReport'
 import FrqReviewList, { frqTotals, type AttemptReviewFrqItem } from '@/components/FrqReview'
 import { buildReviewReport } from '@/lib/review-report'
 import { isToolCourse, toolCourseSlug } from '@/lib/question-tool-courses'
+import StudiedSplitLine from '@/components/mcat/StudiedSplitLine'
+import type { StudiedSplit } from '@/lib/mcat-studied-split'
 
 export interface ReviewPassageView {
   id: string
@@ -78,6 +80,8 @@ export interface AttemptReviewItem {
   skill?: string
   /** One explanation per option, in the shown order (authored items only). */
   optionExplanations?: string[]
+  /** MCAT diagnostics: topic cleared before the attempt (true), not yet (false), not counted (null). */
+  studied?: boolean | null
 }
 
 export interface AttemptReviewData {
@@ -93,6 +97,8 @@ export interface AttemptReviewData {
   items: (AttemptReviewItem | null)[]
   /** Free-response items with the student's responses and rubric (AP practice exams). */
   frq?: AttemptReviewFrqItem[]
+  /** MCAT diagnostics: "On topics studied" split (src/lib/mcat-studied-split.ts). */
+  studiedSplit?: StudiedSplit | null
 }
 
 export type ItemStatus = 'correct' | 'wrong' | 'skipped' | 'typed'
@@ -289,6 +295,7 @@ export function Explanation({ text, ready, item }: { text: string; ready?: boole
 }
 
 type Filter = 'missed' | 'flagged' | 'all' | 'report' | 'frq'
+type TopicScope = 'all' | 'studied' | 'notStudied'
 
 /** Attempts long enough for a Report tab: full-lengths, practice tests, question-bank sets, SAT tests and diagnostics. */
 const REPORT_KINDS = new Set(['mcat-fl', 'mcat-practice', 'qbank', 'sat-practice', 'diagnostic', 'act-fl', 'ap-practice'])
@@ -461,7 +468,22 @@ export default function AttemptReview({ attempt, studentName }: { attempt: Attem
     }
   }, [])
 
-  const rows: Row[] = useMemo(() => attempt.items.map((item, pos) => ({ pos, item })), [attempt.items])
+  const allRows: Row[] = useMemo(() => attempt.items.map((item, pos) => ({ pos, item })), [attempt.items])
+  // MCAT diagnostics: narrow any tab to questions on studied / not-yet-studied topics.
+  const hasScope = allRows.some((r) => typeof r.item?.studied === 'boolean')
+  const [scope, setScope] = useState<TopicScope>('all')
+  const scopeCounts = useMemo(
+    () => ({
+      all: allRows.length,
+      studied: allRows.filter((r) => r.item?.studied === true).length,
+      notStudied: allRows.filter((r) => r.item?.studied === false).length,
+    }),
+    [allRows],
+  )
+  const rows = useMemo(
+    () => (scope === 'all' ? allRows : allRows.filter((r) => r.item?.studied === (scope === 'studied'))),
+    [allRows, scope],
+  )
   const missed = useMemo(() => rows.filter((r) => r.item && (itemStatus(r.item) === 'wrong' || itemStatus(r.item) === 'skipped')), [rows])
   const flagged = useMemo(() => rows.filter((r) => r.item?.flagged), [rows])
   const frq = attempt.frq ?? []
@@ -514,8 +536,9 @@ export default function AttemptReview({ attempt, studentName }: { attempt: Attem
   }, [hasReport, attempt.items, stats])
 
   const openQuestion = (index: number) => {
-    const r = rows.find((x) => x.item?.index === index)
+    const r = allRows.find((x) => x.item?.index === index)
     if (!r) return
+    setScope('all')
     setFilter('all')
     setOpen((prev) => new Set(prev).add(r.pos))
     requestAnimationFrame(() => document.getElementById(`review-card-${r.pos}`)?.scrollIntoView({ block: 'start' }))
@@ -535,6 +558,11 @@ export default function AttemptReview({ attempt, studentName }: { attempt: Attem
 
   const taken = new Date(attempt.takenAt)
   const unavailable = attempt.items.filter((i) => !i).length
+  const scopes: { key: TopicScope; label: string; count: number }[] = [
+    { key: 'all', label: 'All topics', count: scopeCounts.all },
+    { key: 'studied', label: studentName ? 'Studied topics' : "Topics you've studied", count: scopeCounts.studied },
+    { key: 'notStudied', label: 'Not yet studied', count: scopeCounts.notStudied },
+  ]
   const tabs: { key: Filter; label: string; count?: number }[] = [
     { key: 'missed', label: 'Missed', count: missed.length },
     { key: 'flagged', label: 'Flagged', count: flagged.length },
@@ -568,7 +596,33 @@ export default function AttemptReview({ attempt, studentName }: { attempt: Attem
             )}
           </p>
         )}
+        {attempt.studiedSplit && (
+          <div className="mt-4">
+            <StudiedSplitLine split={attempt.studiedSplit} audience={studentName ? 'teacher' : 'student'} />
+          </div>
+        )}
       </header>
+
+      {hasScope && filter !== 'report' && filter !== 'frq' && (
+        <div className="mb-3 flex flex-wrap items-center gap-2" role="group" aria-label="Filter by topic">
+          <span className="text-xs font-medium uppercase tracking-wide text-gray-500 dark:text-gray-400">Topics</span>
+          {scopes.map((t) => (
+            <button
+              key={t.key}
+              type="button"
+              onClick={() => setScope(t.key)}
+              aria-pressed={scope === t.key}
+              className={`rounded-full border px-3 py-1 text-xs font-semibold transition focus:outline-none focus-visible:ring-2 focus-visible:ring-accent-ring ${
+                scope === t.key
+                  ? 'border-accent bg-accent-subtle text-accent-hover dark:text-accent-muted'
+                  : 'border-gray-300 bg-white text-gray-600 hover:border-accent-muted dark:border-gray-600 dark:bg-gray-800 dark:text-gray-300'
+              }`}
+            >
+              {t.label} ({t.count})
+            </button>
+          ))}
+        </div>
+      )}
 
       <div className="mb-4 flex flex-wrap gap-2" role="group" aria-label="Show questions">
         {tabs.map((t) => (
@@ -614,7 +668,9 @@ export default function AttemptReview({ attempt, studentName }: { attempt: Attem
         />
       ) : visible.length === 0 ? (
         <p className="rounded-xl border border-gray-200 bg-white px-4 py-6 text-center text-sm text-gray-500 dark:border-gray-700 dark:bg-gray-800 dark:text-gray-400">
-          {filter === 'missed' ? 'Nothing missed on this attempt.' : filter === 'flagged' ? studentName ? 'No questions were flagged.' : 'You did not flag any questions.' : 'No questions to show.'}
+          {scope !== 'all' && rows.length === 0
+            ? scope === 'studied' ? 'No questions on studied topics in this attempt.' : 'No questions on topics not yet studied.'
+            : filter === 'missed' ? `Nothing missed${scope === 'all' ? ' on this attempt' : ' in this group'}.` : filter === 'flagged' ? studentName ? 'No questions were flagged.' : 'You did not flag any questions.' : 'No questions to show.'}
         </p>
       ) : (
         <div className="space-y-3">

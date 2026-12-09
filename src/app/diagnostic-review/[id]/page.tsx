@@ -7,6 +7,8 @@ import Link from 'next/link'
 import DiagnosticReview, { type ReviewQuestion } from '@/components/DiagnosticReview'
 import DiagnosticAttemptScores from '@/components/DiagnosticAttemptScores'
 import { diagnosticPathForCategory } from '@/lib/diagnostic-attempt-scores'
+import StudiedSplitLine from '@/components/mcat/StudiedSplitLine'
+import type { StudiedSplit } from '@/lib/mcat-studied-split'
 
 interface AttemptResults {
   form?: number | string
@@ -46,6 +48,7 @@ export default function DiagnosticAttemptReviewPage() {
   const router = useRouter()
   const { status } = useSession()
   const [attempt, setAttempt] = useState<Attempt | null>(null)
+  const [studiedSplit, setStudiedSplit] = useState<StudiedSplit | null>(null)
   const [error, setError] = useState<string | null>(null)
   const [loading, setLoading] = useState(true)
 
@@ -65,7 +68,11 @@ export default function DiagnosticAttemptReviewPage() {
         }
         return r.json()
       })
-      .then(data => { if (!cancelled) setAttempt(data.attempt) })
+      .then(data => {
+        if (cancelled) return
+        setAttempt(data.attempt)
+        setStudiedSplit(data.studiedSplit ?? null)
+      })
       .catch(e => { if (!cancelled) setError(e instanceof Error ? e.message : 'Failed to load') })
       .finally(() => { if (!cancelled) setLoading(false) })
     return () => { cancelled = true }
@@ -116,6 +123,12 @@ export default function DiagnosticAttemptReviewPage() {
           <p className="mb-6 text-sm text-gray-500 dark:text-gray-400">{niceName} · {date}</p>
 
           <DiagnosticAttemptScores category={attempt.category} results={attempt.results} />
+
+          {studiedSplit && (
+            <div className="mb-6">
+              <StudiedSplitLine split={studiedSplit} />
+            </div>
+          )}
 
           {review && Array.isArray(review.questions) && Array.isArray(review.answers) ? (
             <DiagnosticReview

@@ -5,6 +5,10 @@ import { Prisma } from '@prisma/client'
 import { diagnosticQuestionRows } from '@/lib/question-activity-rows'
 import { recordQuestions } from '@/lib/study-tracking'
 import { touchDailyStreak } from '@/lib/streak'
+import { studiedSplitFor } from '@/lib/mcat-studied-split-server'
+import { isMcatDiagnosticCategory, reviewOf } from '@/lib/mcat-studied-split'
+import { recommendedTopicsFromTags } from '@/lib/mcat-recommendations'
+import type { MCATDiagnosticQuestion } from '@/data/mcat-practice/diagnostic-generator'
 
 function parseMaybeJsonArray(value: unknown): string | number | boolean | object | undefined {
   if (value == null) return undefined
@@ -50,6 +54,27 @@ export async function POST(req: Request) {
       parsedResults = typeof results === 'string' ? JSON.parse(results) : results
     } catch {
       return NextResponse.json({ error: 'Invalid results format' }, { status: 400 })
+    }
+
+    // Recommended lessons: re-scored here with each question's exact topic
+    // (the browser's keyword matcher places only about 2 in 3 questions) and
+    // without topics the student had already cleared. The browser list stays
+    // if this fails.
+    let recommendedTopics: unknown = undefined
+    const review = isMcatDiagnosticCategory(category) ? reviewOf(parsedResults) : null
+    if (review && parsedResults && typeof parsedResults === 'object' && !Array.isArray(parsedResults)) {
+      try {
+        recommendedTopics = await recommendedTopicsFromTags(
+          session.user.id,
+          review.questions as unknown as MCATDiagnosticQuestion[],
+          review.answers,
+          new Date(),
+        )
+        parsedResults = { ...(parsedResults as Prisma.InputJsonObject), recommendedTopics: recommendedTopics as Prisma.InputJsonValue }
+      } catch (e) {
+        console.error('MCAT tag recommendations failed (browser list kept):', e)
+        recommendedTopics = undefined
+      }
     }
 
     // Link to an assigned class diagnostic when one is claimed — but only
@@ -108,7 +133,19 @@ export async function POST(req: Request) {
       { classroomId: assignedClassroomId },
     )
 
-    return NextResponse.json({ success: true, id: diagnostic.id })
+    // "On topics you've studied" line for the results screen. Best effort:
+    // the attempt is saved either way.
+    const studiedSplit = await studiedSplitFor({
+      id: diagnostic.id,
+      userId: studentId,
+      results: diagnostic.results,
+      createdAt: diagnostic.createdAt,
+    }).catch((e) => {
+      console.error('MCAT studied split error:', e)
+      return null
+    })
+
+    return NextResponse.json({ success: true, id: diagnostic.id, studiedSplit, ...(recommendedTopics ? { recommendedTopics } : {}) })
   } catch (error) {
     console.error('MCAT Diagnostic submit error:', error)
     return NextResponse.json({ error: 'Internal server error' }, { status: 500 })

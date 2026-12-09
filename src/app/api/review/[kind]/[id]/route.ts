@@ -4,6 +4,9 @@ import { isReviewKind, resolveAttempt } from '@/lib/question-resolver'
 import { requireStudentInClassroom } from '@/lib/teacher-auth'
 import { courseSlugsForTopics } from '@/lib/study-tracking'
 import { reviewFlashcardCourse, reviewTopicSlugs } from '@/lib/review-flashcard-course'
+import { prisma } from '@/lib/prisma'
+import { isMcatDiagnosticCategory } from '@/lib/mcat-studied-split'
+import { studiedReviewFor } from '@/lib/mcat-studied-split-server'
 
 export const dynamic = 'force-dynamic'
 
@@ -46,8 +49,23 @@ export async function GET(req: Request, { params }: { params: Promise<{ kind: st
     const slugs = reviewTopicSlugs(attempt)
     if (slugs.length) flashcardCourseSlug = reviewFlashcardCourse(attempt, await courseSlugsForTopics(slugs))
   }
+  // MCAT diagnostics: "On topics studied" split and a per-question studied
+  // flag for the Studied / Not yet studied filter (as of when it was taken).
+  let studiedSplit = null
+  let items = attempt.items
+  if (kind === 'diagnostic' && attempt.course === 'mcat') {
+    const row = await prisma.diagnosticTest.findFirst({
+      where: { id, userId: ownerId },
+      select: { id: true, userId: true, category: true, results: true, createdAt: true },
+    })
+    const studied = row && isMcatDiagnosticCategory(row.category) ? await studiedReviewFor(row).catch(() => null) : null
+    if (studied) {
+      studiedSplit = studied.split
+      items = items.map((it) => (it ? { ...it, studied: studied.flags[it.index] ?? null } : it))
+    }
+  }
   return NextResponse.json(
-    { attempt: { ...attempt, flashcardCourseSlug }, student },
+    { attempt: { ...attempt, items, flashcardCourseSlug, studiedSplit }, student },
     { headers: { 'Cache-Control': 'private, no-store' } },
   )
 }

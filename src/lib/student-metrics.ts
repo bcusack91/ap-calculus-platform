@@ -3,6 +3,8 @@ import { prisma } from '@/lib/prisma'
 import { coursesContaining } from '@/lib/course-includes'
 import { studyCourseFor } from '@/lib/study-course-server'
 import { TOPIC_CLEAR_PERCENT } from '@/lib/mastery'
+import type { StudiedSplit } from '@/lib/mcat-studied-split'
+import { studiedSplitsFor } from '@/lib/mcat-studied-split-server'
 import { courseSlugsForTopics } from '@/lib/study-tracking'
 
 /**
@@ -235,6 +237,8 @@ export type McatTrendPoint = {
   kind: 'diagnostic' | 'class-diagnostic' | 'full-length' | 'external'
   total: number | null
   sections: Partial<Record<McatSectionKey, number>>
+  /** Diagnostics only: "On topics studied" split (src/lib/mcat-studied-split.ts). */
+  studied?: StudiedSplit | null
 }
 
 const MCAT_DIAG_FIELDS: Record<McatSectionKey, string> = {
@@ -265,11 +269,15 @@ function fullLengthSectionKey(short: unknown, section: unknown): McatSectionKey 
   return null
 }
 
-export type DiagnosticRowLite = { category: string; results: unknown; createdAt: Date; classDiagnosticId: string | null }
+export type DiagnosticRowLite = { id?: string; category: string; results: unknown; createdAt: Date; classDiagnosticId: string | null }
 
 export type ExternalScoreLite = { takenAt: Date; totalScore: number; sectionScores: unknown }
 const EXTERNAL_SECTION_KEYS: Record<string, McatSectionKey> = { 'chem-phys': 'C/P', cars: 'CARS', 'bio-biochem': 'B/B', 'psych-soc': 'P/S' }
-export function mcatTrend(rows: DiagnosticRowLite[], external: ExternalScoreLite[] = []): McatTrendPoint[] {
+export function mcatTrend(
+  rows: DiagnosticRowLite[],
+  external: ExternalScoreLite[] = [],
+  splits: Map<string, StudiedSplit> = new Map(),
+): McatTrendPoint[] {
   const points: McatTrendPoint[] = []
   for (const e of external) {
     const sections: Partial<Record<McatSectionKey, number>> = {}
@@ -307,6 +315,7 @@ export function mcatTrend(rows: DiagnosticRowLite[], external: ExternalScoreLite
         kind: row.classDiagnosticId ? 'class-diagnostic' : 'diagnostic',
         total,
         sections,
+        studied: row.id ? splits.get(row.id) ?? null : null,
       })
     }
   }
@@ -490,7 +499,7 @@ export async function loadStudentMetrics(userId: string, opts: LoadOpts): Promis
         ...(opts.classroomId ? { classDiagnostic: { classroomId: opts.classroomId } } : {}),
       },
       orderBy: { createdAt: 'asc' },
-      select: { category: true, results: true, createdAt: true, classDiagnosticId: true },
+      select: { id: true, category: true, results: true, createdAt: true, classDiagnosticId: true },
     }),
     prisma.mcatTestAttempt.findMany({
       where: { userId, ...(since ? { completedAt: { gte: since } } : {}) },
@@ -537,6 +546,11 @@ export async function loadStudentMetrics(userId: string, opts: LoadOpts): Promis
   const weekClearedInCourse = weekCourses ? weekCleared.filter((slug) => weekCourses.get(slug) === targetCourse) : weekCleared
 
   const isMcat = diagnostics.length > 0 || practice.length > 0 || primaryCourseSlug === 'mcat-prep'
+  const mcatSplits = isMcat
+    ? await studiedSplitsFor(
+        diagnostics.filter((d) => d.category.startsWith('mcat-full-diagnostic')).map((d) => ({ id: d.id, userId, results: d.results, createdAt: d.createdAt })),
+      ).catch(() => new Map<string, StudiedSplit>())
+    : new Map<string, StudiedSplit>()
 
   return {
     range: opts.range,
@@ -562,7 +576,7 @@ export async function loadStudentMetrics(userId: string, opts: LoadOpts): Promis
     },
     mcat: isMcat
       ? {
-          trend: mcatTrend(diagnostics, externalScores),
+          trend: mcatTrend(diagnostics, externalScores, mcatSplits),
           pacing: mcatPacing(diagnostics, practice),
           examPace: MCAT_EXAM_SECONDS_PER_QUESTION,
         }

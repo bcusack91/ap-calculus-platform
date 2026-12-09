@@ -294,6 +294,12 @@ const DIAGNOSTIC_DOMAINS: MCATDiagnosticDomain[] = [
   },
 ]
 
+/** Every exit-quiz pool the science multiple-choice questions are drawn from (tag build: scripts/mcat-diagnostic-tags). */
+export const MCAT_DIAGNOSTIC_POOL_SLUGS: readonly string[] = DIAGNOSTIC_DOMAINS.filter((d) => d.id !== 'cars').flatMap((d) => [
+  ...d.slugs,
+  ...(d.bankSlugs ?? []),
+])
+
 type CarsContext = {
   authorType: string
   claim: string
@@ -1368,9 +1374,19 @@ export function selectPlanTopics({
   return selected.slice(0, limit)
 }
 
+/**
+ * Server-side attribution for scoreMCATDiagnostic (src/lib/mcat-recommendations.ts):
+ * `topicOf` names the exact curriculum topic of a question from the tag file
+ * (null = do not vote; undefined = fall back to the keyword matcher).
+ */
+export type MissAttribution = {
+  topicOf?: (q: MCATDiagnosticQuestion) => { slug: string; name: string } | null | undefined
+}
+
 export function scoreMCATDiagnostic(
   questions: MCATDiagnosticQuestion[],
   answers: Record<number, number>,
+  attribution: MissAttribution = {},
 ): MCATDiagnosticResults {
   const domainResults: MCATDomainResult[] = DIAGNOSTIC_DOMAINS.map(domain => {
     const domainQs = questions
@@ -1439,8 +1455,16 @@ export function scoreMCATDiagnostic(
     // Authored passage questions carry skill/discipline tags; fold them into
     // the matcher's fallback text so misses still attribute to a curriculum
     // topic (the map file's contract is unchanged).
-    const fallbackText = [q.explanation, q.skill, q.discipline].filter(Boolean).join(' ')
-    const rule = matchSubtopic(q.domain, q.question, q.options, fallbackText)
+    // On the server the tag file names the exact topic (see MissAttribution);
+    // the browser preview and CARS/figure items keep the keyword matcher.
+    const tagged = attribution.topicOf?.(q)
+    let rule: { slug: string; title: string } | null
+    if (tagged === undefined) {
+      const fallbackText = [q.explanation, q.skill, q.discipline].filter(Boolean).join(' ')
+      rule = matchSubtopic(q.domain, q.question, q.options, fallbackText)
+    } else {
+      rule = tagged ? { slug: tagged.slug, title: tagged.name } : null
+    }
     if (!rule) return
     const entry = missVotes.get(rule.slug) ?? { slug: rule.slug, name: rule.title, domainId: q.domain, count: 0 }
     entry.count++

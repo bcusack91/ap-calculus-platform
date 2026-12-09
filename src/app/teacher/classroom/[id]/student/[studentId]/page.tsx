@@ -25,6 +25,7 @@ import {
 } from '@/components/teacher/StudyReportShared'
 import { ActiveTimeChart, HBarList, McatTrendChart, Meter, PacingChart, dayList } from '@/components/teacher/StudyReportCharts'
 import QuizResultsSections, { type EntranceQuizResult, type ExitQuizResult } from '@/components/teacher/QuizResultsSections'
+import StudiedSplitLine from '@/components/mcat/StudiedSplitLine'
 
 /**
  * Per-student study report for a teacher (owner request 2026-09-29: robust
@@ -541,6 +542,20 @@ function McatSection({ mcat }: { mcat: NonNullable<StudentMetrics['mcat']> }) {
       ) : (
         <McatTrendChart trend={mcat.trend} />
       )}
+      {(() => {
+        const latest = [...mcat.trend].reverse().find((t) => t.studied)
+        return latest?.studied ? (
+          <div className="mt-4">
+            <h3 className="mb-2 text-sm font-semibold text-gray-900 dark:text-white">
+              Latest diagnostic by topics studied{' '}
+              <span className="font-normal text-gray-500 dark:text-gray-400">
+                ({new Date(latest.at).toLocaleDateString(undefined, { month: 'short', day: 'numeric' })})
+              </span>
+            </h3>
+            <StudiedSplitLine split={latest.studied} audience="teacher" />
+          </div>
+        ) : null
+      })()}
       <h3 className="mt-6 mb-2 text-sm font-semibold text-gray-900 dark:text-white">Pacing</h3>
       {mcat.pacing.length === 0 ? (
         <p className="text-sm text-gray-500 dark:text-gray-400">No timed full-length or section practice in this range.</p>

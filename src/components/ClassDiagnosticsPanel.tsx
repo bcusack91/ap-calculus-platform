@@ -6,6 +6,8 @@ import { ClipboardCheck, FileSearch, Minus, Plus, Trash2, TrendingDown, Trending
 import ConfirmDialog, { ConfirmRequest } from '@/components/teacher/ConfirmDialog'
 import { formatDueDate } from '@/components/ClassDiagnosticBanner'
 import { formatApGrowth } from '@/lib/ap-score-band'
+import StudiedSplitLine from '@/components/mcat/StudiedSplitLine'
+import type { StudiedSplit } from '@/lib/mcat-studied-split'
 
 /**
  * Assigned class diagnostics — shown in Work › Assignments (where teachers
@@ -33,6 +35,8 @@ interface DiagStudent {
   rwScore: number | null
   /** MCAT only: the four 118-132 section scaled scores of the first sitting. */
   sections: { short: string; scaled: number }[] | null
+  /** MCAT only: "On topics studied" split of the counted sitting. */
+  studiedSplit?: StudiedSplit | null
   attemptCount: number
   latestEstimatedScore: number | null
   /** Latest attempt minus the one before it (needs ≥2 attempts). */
@@ -512,6 +516,7 @@ export default function ClassDiagnosticsPanel({
                                   ? ` (M ${s.mathScore} · RW ${s.rwScore})`
                                   : s.percentage !== null ? ` (${s.percentage}%)` : ''}
                               </span>
+                              {s.studiedSplit && <StudiedSplitLine split={s.studiedSplit} audience="teacher" compact />}
                               {s.growthDelta !== null && s.growthFromTitle && d.growth && (
                                 <ChangeChip delta={s.growthDelta} band={d.growth.noiseBand} label={`vs ${s.growthFromTitle}`} />
                               )}

@@ -221,7 +221,7 @@ describe('diagnostic submit routes — DIAGNOSTIC rows', () => {
 
   it('MCAT: per-question rows with the domain as discipline, graded from the stored key', async () => {
     const res = await mcatDiagnosticSubmit(post({ category: 'mcat-full-diagnostic', results: JSON.stringify(mcatResults) }))
-    expect(await res.json()).toEqual({ success: true, id: 'd1' })
+    expect(await res.json()).toMatchObject({ success: true, id: 'd1' })
     const rows = writtenRows()
     expect(rows.map((r) => [r.source, r.questionKey, r.discipline, r.topicSlug, r.correct])).toEqual([
       ['DIAGNOSTIC', 'm1', 'General Chemistry', 'mcat-general-chemistry', 1],
@@ -260,7 +260,7 @@ describe('diagnostic submit routes — DIAGNOSTIC rows', () => {
     mockCreateMany.mockRejectedValue(new Error('db down'))
     const res = await mcatDiagnosticSubmit(post({ category: 'mcat-full-diagnostic', results: mcatResults }))
     expect(res.status).toBe(200)
-    expect(await res.json()).toEqual({ success: true, id: 'd1' })
+    expect(await res.json()).toMatchObject({ success: true, id: 'd1' })
   })
 
   it('SAT grid-ins (no typed answer in review) fall back to the domain remainder', () => {

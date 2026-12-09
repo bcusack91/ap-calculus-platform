@@ -25,6 +25,8 @@ import { topicFlashcardReviewHref } from '@/lib/flashcard-links'
 import HelpLink, { HELP_ARTICLES } from '@/components/HelpLink'
 import { useActivitySurface } from '@/hooks/useActivitySurface'
 import { attemptScoreLine, summarizeAttemptScores } from '@/lib/diagnostic-attempt-scores'
+import StudiedSplitLine from '@/components/mcat/StudiedSplitLine'
+import type { StudiedSplit } from '@/lib/mcat-studied-split'
 
 /**
  * In-progress sitting, so a refresh or a closed tab does not destroy a
@@ -253,6 +255,7 @@ export default function MCATDiagnosticPage() {
     { id: string; category: string; results: string; createdAt: string }[]
   >([])
   const [planStatus, setPlanStatus] = useState<PlanStatus | null>(null)
+  const [studiedSplit, setStudiedSplit] = useState<StudiedSplit | null>(null)
   const [challengeSubmitted, setChallengeSubmitted] = useState(false)
 
   useEffect(() => {
@@ -483,6 +486,14 @@ export default function MCATDiagnosticPage() {
       {
         const range = projectionRange(diagnosticResults.estimatedScore, 'medium')
         void reportDiagnosticSubmit(submitRes, { courseSlug: 'mcat', scoreLabel: `${range.low}–${range.high}`, scorePercent: diagnosticResults.percentage })
+      }
+      if (submitRes.ok) {
+        const saved = await submitRes.clone().json().catch(() => null)
+        if (saved?.studiedSplit) setStudiedSplit(saved.studiedSplit as StudiedSplit)
+        // The server re-scores recommendations with each question's exact topic.
+        if (Array.isArray(saved?.recommendedTopics)) {
+          setResults((prev) => (prev ? { ...prev, recommendedTopics: saved.recommendedTopics } : prev))
+        }
       }
 
       const statusRes = await fetch('/api/mcat-diagnostic/plan-status')
@@ -799,6 +810,12 @@ export default function MCATDiagnosticPage() {
               </div>
             </div>
 
+            {studiedSplit && (
+              <div className="-mt-4 mb-8">
+                <StudiedSplitLine split={studiedSplit} />
+              </div>
+            )}
+
             {/* Section Scores */}
             <div className="mb-8 rounded-2xl border border-gray-200 bg-white p-6 dark:border-gray-700 dark:bg-gray-800">
               <h3 className="mb-4 text-lg font-semibold text-gray-800 dark:text-gray-200">
@@ -932,7 +949,7 @@ export default function MCATDiagnosticPage() {
             <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
               {planStatus?.canRetakeDiagnostic || assignedId ? (
                 <button
-                  onClick={() => { setResults(null); setTestData(null); setPhase('testing'); startTest() }}
+                  onClick={() => { setResults(null); setStudiedSplit(null); setTestData(null); setPhase('testing'); startTest() }}
                   className="flex-1 rounded-xl border-2 border-emerald-500 py-3 font-semibold text-emerald-600 transition hover:bg-emerald-50 dark:text-emerald-400 dark:hover:bg-emerald-900/20"
                 >
                   Take Next Diagnostic

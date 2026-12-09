@@ -1,6 +1,7 @@
 'use client'
 
 import { useState } from 'react'
+import StudiedSplitLine from '@/components/mcat/StudiedSplitLine'
 import type { ActiveTimeSummary, McatSectionKey, McatTrendPoint, PacingPoint } from '@/lib/student-metrics'
 import { fmtDay, fmtDuration } from './StudyReportShared'
 
@@ -377,6 +378,7 @@ export function McatTrendChart({ trend }: { trend: McatTrendPoint[] }) {
   const shown = hover ?? trend.length - 1
   const p = trend[shown]
   const kinds = (['diagnostic', 'class-diagnostic', 'full-length', 'external'] as const).filter((k) => trend.some((t) => t.kind === k))
+  const hasStudied = trend.some((t) => t.studied)
 
   return (
     <div>
@@ -389,6 +391,12 @@ export function McatTrendChart({ trend }: { trend: McatTrendPoint[] }) {
           <span className="font-semibold text-gray-900 dark:text-white">{fmtDay(p.at, { month: 'short', day: 'numeric', year: 'numeric' })}</span>
           {' · '}{KIND_LABEL[p.kind]}{hover == null ? ' (latest)' : ''} —{' '}
           {MCAT_SERIES.map((s) => `${s.key === 'total' ? 'Total' : s.key} ${trendValue(p, s.key) ?? '—'}`).join(' · ')}
+          {p.studied && (
+            <>
+              {' · '}
+              <StudiedSplitLine split={p.studied} audience="teacher" compact />
+            </>
+          )}
         </p>
       )}
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 print:hidden">
@@ -408,6 +416,8 @@ export function McatTrendChart({ trend }: { trend: McatTrendPoint[] }) {
               {MCAT_SERIES.map((s) => (
                 <th key={s.key} className="py-1.5 pr-3 font-medium text-right">{s.key === 'total' ? 'Total' : s.key}</th>
               ))}
+              {hasStudied && <th className="py-1.5 pr-3 font-medium text-right">Studied topics</th>}
+              {hasStudied && <th className="py-1.5 pr-3 font-medium text-right">Not yet studied</th>}
             </tr>
           </thead>
           <tbody>
@@ -420,6 +430,12 @@ export function McatTrendChart({ trend }: { trend: McatTrendPoint[] }) {
                     {trendValue(t, s.key) ?? '—'}
                   </td>
                 ))}
+                {hasStudied && (
+                  <td className="py-1.5 pr-3 text-right">{t.studied && t.studied.studied.total > 0 ? `${t.studied.studied.correct}/${t.studied.studied.total}` : '—'}</td>
+                )}
+                {hasStudied && (
+                  <td className="py-1.5 pr-3 text-right">{t.studied ? `${t.studied.notStudied.correct}/${t.studied.notStudied.total}` : '—'}</td>
+                )}
               </tr>
             ))}
           </tbody>

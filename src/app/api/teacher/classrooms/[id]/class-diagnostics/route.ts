@@ -4,6 +4,8 @@ import { requireClassroomAccess } from '@/lib/teacher-auth'
 import { scheduleClassroom } from '@/lib/cycle-scheduler-server'
 import { CLASS_PLAN_COURSES, classPlanCourse, scoreLabelFromResults } from '@/lib/class-plan-config'
 import { isOpenClassDiagnostic, OPEN_DIAGNOSTIC_TEST_DATA, defaultDiagnosticCourseKey, estimatedScoreOf } from '@/lib/class-diagnostic-open'
+import { studiedSplitsFor } from '@/lib/mcat-studied-split-server'
+import type { StudiedSplit } from '@/lib/mcat-studied-split'
 import { SAT_DIAGNOSTIC_SCORE_SD } from '@/lib/sat-scoring'
 import { hasStoredReview, teacherReviewHref } from '@/lib/teacher-review-attempts'
 import { apClassGrowthBand, apGrowthBand, apSittingOf, type ApGrowthBand } from '@/lib/ap-score-band'
@@ -271,6 +273,14 @@ export async function GET(_req: NextRequest, { params }: Ctx) {
     )
   }
 
+  // MCAT: "On topics studied" split per attempt (src/lib/mcat-studied-split.ts).
+  const mcatAttempts = diagnostics
+    .filter(d => d.courseKey === 'mcat')
+    .flatMap(d => d.attempts.map(a => ({ id: a.id, userId: a.userId, results: a.results, createdAt: a.createdAt })))
+  const mcatSplits = mcatAttempts.length > 0
+    ? await studiedSplitsFor(mcatAttempts).catch(() => new Map<string, StudiedSplit>())
+    : new Map<string, StudiedSplit>()
+
   return NextResponse.json({
     diagnostics: diagnostics.map(d => {
       // First attempt per student counts (retaking an assigned test is rare
@@ -344,6 +354,7 @@ export async function GET(_req: NextRequest, { params }: Ctx) {
           rwScore: typeof results?.rwScore === 'number' ? results.rwScore : null,
           // MCAT: the four 118-132 section scaled scores of the first sitting.
           sections: d.courseKey === 'mcat' ? mcatSections(attempt?.results) : null,
+          studiedSplit: d.courseKey === 'mcat' && attempt ? mcatSplits.get(attempt.id) ?? null : null,
           attemptCount: all.length,
           latestEstimatedScore: latestScore,
           scoreDelta,
