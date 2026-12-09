@@ -47,6 +47,17 @@ export function getUtcDayKey(now: Date = new Date()): string {
   return now.toISOString().slice(0, 10)
 }
 
+/**
+ * The day to grade a submission against: the day GET served, when that is
+ * today or yesterday (UTC), else today. A set loaded before 00:00 UTC and
+ * submitted after it was graded against the next day's questions.
+ */
+export function gradingDay(served: string | undefined, now: Date = new Date()): string {
+  const today = getUtcDayKey(now)
+  const yesterday = getUtcDayKey(new Date(now.getTime() - 86_400_000))
+  return served === today || served === yesterday ? served : today
+}
+
 /** The @db.Date value for a day key (UTC midnight). */
 export function dayKeyToDate(dayKey: string): Date {
   return new Date(`${dayKey}T00:00:00.000Z`)

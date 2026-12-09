@@ -3,7 +3,7 @@ import { z } from 'zod'
 import { auth } from '@/lib/auth'
 import { prisma } from '@/lib/prisma'
 import { touchDailyStreak, displayStreak } from '@/lib/streak'
-import { getDailyQuestions, getUtcDayKey, dayKeyToDate, DAILY_CHALLENGE_SIZE, isDailySetKey, pickDailySet } from '@/lib/daily-challenge'
+import { getDailyQuestions, dayKeyToDate, DAILY_CHALLENGE_SIZE, gradingDay, isDailySetKey, pickDailySet } from '@/lib/daily-challenge'
 import { getStudentCourseRanking } from '@/lib/student-courses-server'
 import { recordQuestions } from '@/lib/study-tracking'
 
@@ -15,6 +15,10 @@ const answerSchema = z.object({
   // The question set GET served (the student's course bank). Optional so an
   // older client still grades — the server then re-resolves the set.
   set: z.string().max(64).optional(),
+  // The UTC day GET served. A set loaded before 00:00 UTC and submitted after
+  // it must be graded against the questions shown, not the next day's.
+  // Optional so an older client still grades (as today).
+  day: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).optional(),
 })
 
 /**
@@ -38,9 +42,9 @@ export async function POST(request: Request) {
       return NextResponse.json({ error: 'Invalid answers payload' }, { status: 400 })
     }
 
-    const day = getUtcDayKey()
+    const { answers, set: requestedSet, day: servedDay } = parsed.data
+    const day = gradingDay(servedDay)
     const dayDate = dayKeyToDate(day)
-    const { answers, set: requestedSet } = parsed.data
     const set = isDailySetKey(requestedSet)
       ? requestedSet
       : pickDailySet(await getStudentCourseRanking(userId).catch(() => [] as string[]))

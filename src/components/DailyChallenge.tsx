@@ -76,7 +76,7 @@ export function DailyChallenge() {
       const res = await fetch('/api/daily-challenge/answer', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ answers, set: data.set }),
+        body: JSON.stringify({ answers, set: data.set, day: data.day }),
       })
       const body = await res.json()
       if (res.ok) {

@@ -57,10 +57,18 @@ function dayOfYear(): number {
   return Math.floor((now.getTime() - startUtc) / (1000 * 60 * 60 * 24))
 }
 
+/**
+ * An exit-quiz question with its key under `correctAnswer`, the name the
+ * Question of the Day page reads. Exit-quiz questions carry the key as
+ * `correctIndex`; serving them unconverted left the page with no key at all,
+ * so every answer was marked incorrect (reported by a student, 2026-12-08).
+ */
+export type DailyQuizQuestion = ExitQuizQuestion & { correctAnswer: number }
+
 export interface DailyQuestion {
   section: 'math' | 'reading-writing'
   topicSlug: string
-  question: ExitQuizQuestion
+  question: DailyQuizQuestion
   dayNumber: number
   /** True when this slug was chosen because the diagnostic flagged it weak. */
   targeted?: boolean
@@ -104,20 +112,24 @@ export async function getDailyQuestions(
   const mathSlug = mathTargeted ? mathPoolSlugs![day % mathPoolSlugs!.length] : MATH_SLUGS[day % MATH_SLUGS.length]
   const rwSlug = rwTargeted ? rwPoolSlugs![day % rwPoolSlugs!.length] : RW_SLUGS[day % RW_SLUGS.length]
 
-  // Generate a small pool and pick deterministically. A broken slug must never
-  // take the endpoint down — fall back to the first slug of the section.
+  // Generate a small pool from a seed for the day, so every request that day
+  // (a refresh, another student) gets the same question — an unseeded pool
+  // was a fresh random draw on every request. A broken slug must never take
+  // the endpoint down — fall back to the first slug of the section.
+  const seedFor = (slug: string) => day * 1009 + [...slug].reduce((h, c) => (h * 31 + c.charCodeAt(0)) | 0, 0)
   const safePool = async (slug: string, fallback: string) => {
     try {
-      return { slug, pool: await generateExitQuiz(slug, 5) }
+      return { slug, pool: await generateExitQuiz(slug, 5, undefined, seedFor(slug)) }
     } catch {
-      return { slug: fallback, pool: await generateExitQuiz(fallback, 5) }
+      return { slug: fallback, pool: await generateExitQuiz(fallback, 5, undefined, seedFor(fallback)) }
     }
   }
+  const withKey = (q: ExitQuizQuestion): DailyQuizQuestion => ({ ...q, correctAnswer: q.correctIndex })
   const { slug: mathSlugUsed, pool: mathPool } = await safePool(mathSlug, MATH_SLUGS[0])
   const { slug: rwSlugUsed, pool: rwPool } = await safePool(rwSlug, RW_SLUGS[0])
 
-  const mathQ = mathPool[day % mathPool.length]
-  const rwQ = rwPool[day % rwPool.length]
+  const mathQ = withKey(mathPool[day % mathPool.length])
+  const rwQ = withKey(rwPool[day % rwPool.length])
 
   return [
     { section: 'math', topicSlug: mathSlugUsed, question: mathQ, dayNumber: day, targeted: mathTargeted },
