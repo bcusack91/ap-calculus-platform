@@ -1,0 +1,562 @@
+[
+  {
+    "id": "dd-so-01",
+    "topic": "mcat-sociology-structure-stratification-mcat",
+    "difficulty": "easy",
+    "question": "A county opens a community college whose stated purpose is to train nurses for the regional hospital. A decade later, a survey finds that its evening classes have also become the main setting in which recent immigrants and long-term residents of the county form friendships. For the college, these friendships are best described as:",
+    "options": [
+      "A manifest function",
+      "A latent function",
+      "A latent dysfunction",
+      "A hidden curriculum"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A latent function is an unintended and unrecognized consequence of an institution that still helps society, here friendships that build cohesion. The manifest function is the intended, stated purpose, which was training nurses. A latent dysfunction is also unintended but is harmful, and new friendships across groups are not harmful. The hidden curriculum refers to unstated norms and values that schools teach students, such as obedience and punctuality, not to relationships that happen to form on campus."
+  },
+  {
+    "id": "dd-so-02",
+    "topic": "mcat-sociology-structure-stratification-mcat",
+    "difficulty": "medium",
+    "question": "A sociologist notes that anesthesiologists earn about eight times what hospital orderlies earn. She argues that the gap benefits society as a whole: unless positions demanding long training and heavy responsibility carry greater rewards, too few capable people would compete to fill them. Her argument reflects which theoretical perspective?",
+    "options": [
+      "Conflict theory",
+      "Symbolic interactionism",
+      "Social constructionism",
+      "Functionalism"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Functionalism explains social arrangements by what they contribute to the stability of society, and it treats unequal rewards as a way of drawing talented people into demanding positions. Conflict theory reads the same pay gap as the result of powerful groups protecting their advantages, not as something that serves everyone. Symbolic interactionism works at the micro level, on the meanings people create in face-to-face interaction, and does not explain a society-wide reward system. Social constructionism asks how shared ideas come to be treated as real, which is not the claim she is making."
+  },
+  {
+    "id": "dd-so-03",
+    "topic": "mcat-sociology-structure-stratification-mcat",
+    "difficulty": "medium",
+    "question": "A first-generation college student earns top grades, and a full scholarship covers all her costs. At medical school interview dinners, however, she is unsure how to make small talk about travel and the arts or which conventions of dress and dining apply, and interviewers rate her as a weaker \"fit\" than equally qualified peers. In Bourdieu's terms, her disadvantage stems most directly from a difference in:",
+    "options": [
+      "Economic capital",
+      "Social capital",
+      "Cultural capital",
+      "Human capital"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Cultural capital is the set of tastes, manners, styles of speech and knowledge of elite conventions that gatekeepers read as signs of belonging, and that is what she lacks at the dinners. Economic capital is money and property, and the scholarship removes the financial barrier. Social capital is the network of relationships a person can draw on for help, but the problem described is how she comes across, not whom she knows. Human capital is skill and education, and her grades match those of her peers."
+  },
+  {
+    "id": "dd-so-04",
+    "topic": "mcat-sociology-structure-stratification-mcat",
+    "difficulty": "medium",
+    "question": "A longitudinal study follows 5,000 children. Among those with test scores in the top quarter, 74% from high-income families but only 29% from low-income families finish college, and adult income in the sample closely tracks parental income. The pattern best illustrates:",
+    "options": [
+      "Social reproduction",
+      "Structural mobility",
+      "A working meritocracy",
+      "Intergenerational upward mobility"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Social reproduction is the passing of class position from parents to children through institutions such as schools, which is what happens when equally able children reach different outcomes according to family income. Structural mobility is a shift in the positions of many people caused by change in the economy as a whole, and no such change is described. A meritocracy would reward the high-scoring children equally whatever their background, so the data count against it. Intergenerational upward mobility would mean children ending up above their parents, but here adult income follows parental income."
+  },
+  {
+    "id": "dd-so-05",
+    "topic": "mcat-sociology-structure-stratification-mcat",
+    "difficulty": "medium",
+    "question": "In one year, a country with a midyear population of 20 million records 500,000 births, 200,000 deaths, 100,000 immigrants and 200,000 emigrants. What was the country's population growth rate for the year?",
+    "options": [
+      "1.0%",
+      "1.5%",
+      "2.0%",
+      "3.0%"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Population change equals births minus deaths plus immigrants minus emigrants: 500,000 − 200,000 + 100,000 − 200,000 = 200,000, and 200,000 ÷ 20,000,000 = 1.0%. The value 1.5% counts only natural increase (births minus deaths) and ignores migration. The value 2.0% adds the immigrants but forgets to subtract the emigrants. The value 3.0% adds both migration figures (600,000 in total) as if emigration increased the population."
+  },
+  {
+    "id": "dd-so-06",
+    "topic": "mcat-sociology-structure-stratification-mcat",
+    "difficulty": "hard",
+    "question": "A government sets its poverty line at 50% of the national median household income. Over the next decade, every household's real income exactly doubles. Using this definition, the country's poverty rate will:",
+    "options": [
+      "Fall sharply, because the line is an absolute measure",
+      "Fall sharply, because the line is a relative measure",
+      "Stay the same, because the line is a relative measure",
+      "Stay the same, because the line is an absolute measure"
+    ],
+    "correctAnswer": 2,
+    "explanation": "A line defined as a fraction of the median is a relative poverty measure: it moves with the income distribution. If every income doubles, the median and the line double too, so exactly the same households sit below the line and the rate does not change. A sharp fall is what an absolute measure (a fixed basket of necessities) would show when all incomes double, so pairing a fall with either label misreads how this line works. Saying the rate stays the same but calling the line absolute gets the outcome right for the wrong reason, because an absolute line would not rise with the median."
+  },
+  {
+    "id": "dd-so-07",
+    "topic": "mcat-sociology-structure-stratification-mcat",
+    "difficulty": "medium",
+    "question": "A religious community forms around a preacher whose followers obey him because of his extraordinary personal appeal. After his death, leadership passes by custom to the eldest son in each generation. A century later, the community is run by a board elected under written bylaws. In Weber's terms, the basis of authority changed in which order?",
+    "options": [
+      "Traditional, then charismatic, then rational-legal",
+      "Charismatic, then rational-legal, then traditional",
+      "Rational-legal, then traditional, then charismatic",
+      "Charismatic, then traditional, then rational-legal"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Obedience based on a leader's exceptional personal qualities is charismatic authority, obedience based on long-standing custom such as inheritance is traditional authority, and obedience to an office filled under written rules is rational-legal authority. The orders that begin with traditional or rational-legal authority mislabel the founding preacher, whose power came from personal appeal and not from custom or an office. The order that puts rational-legal second swaps the last two stages: inheritance by the eldest son rests on custom, while the elected board rests on bylaws."
+  },
+  {
+    "id": "dd-so-08",
+    "topic": "mcat-sociology-structure-stratification-mcat",
+    "difficulty": "hard",
+    "question": "Across 200 counties, a researcher finds that counties with a higher percentage of foreign-born residents have higher average household incomes. She concludes that foreign-born individuals earn more than native-born individuals. The most serious flaw in her conclusion is that it:",
+    "options": [
+      "Infers causation from a correlation between two variables",
+      "Draws an individual-level inference from group-level data",
+      "Generalizes from a sample too small to be representative",
+      "Relies on self-reported income, which is often inaccurate"
+    ],
+    "correctAnswer": 1,
+    "explanation": "This is the ecological fallacy: a pattern among counties does not show what is true of the people inside them. Foreign-born residents may settle in high-income counties while earning less than their native-born neighbors, which would produce the same county-level pattern. Her conclusion compares two groups of people and makes no causal claim, so confusing correlation with causation is not the main error. Two hundred counties is a reasonably large sample, and nothing indicates how income was measured, so sample size and self-report are not the problem identified by the design."
+  },
+  {
+    "id": "dd-so-09",
+    "topic": "mcat-sociology-culture-socialization-mcat",
+    "difficulty": "easy",
+    "question": "A city licenses a fleet of driverless taxis, and within months they carry thousands of passengers a day. The city still has no rule about who is at fault when one of them crashes, and pedestrians and other drivers have no agreed way of signaling to a car with no one at the wheel. This situation best illustrates:",
+    "options": [
+      "Culture shock",
+      "Cultural diffusion",
+      "Culture lag",
+      "Cultural relativism"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Culture lag is the period in which material culture (here a new technology) has changed but nonmaterial culture, the laws and norms that govern its use, has not yet caught up. Culture shock is the disorientation a person feels on entering an unfamiliar culture, which is an individual experience and not a gap inside one society. Cultural diffusion is the spread of a cultural element from one group to another. Cultural relativism is the practice of judging a culture by its own standards."
+  },
+  {
+    "id": "dd-so-10",
+    "topic": "mcat-sociology-culture-socialization-mcat",
+    "difficulty": "medium",
+    "question": "In a survey of 2,000 adolescents, those whose three closest friends shoplift are four times as likely to begin shoplifting within a year. In interviews, they describe picking up from those friends both the methods and the justifications (\"stores expect it\"). Which theory of deviance best accounts for these findings?",
+    "options": [
+      "Differential association",
+      "Labeling theory",
+      "Strain theory",
+      "Social control theory"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Differential association theory holds that deviance is learned in close relationships, where a person acquires both the techniques and the attitudes that favor breaking rules; both appear in the interviews. Labeling theory explains continued deviance by the reaction of others to a first act, but no one has labeled these adolescents. Strain theory locates deviance in a gap between cultural goals and the legitimate means of reaching them, which the study did not measure. Social control theory explains deviance by weak bonds to conventional society, whereas these adolescents have strong bonds, to deviant peers."
+  },
+  {
+    "id": "dd-so-11",
+    "topic": "mcat-sociology-culture-socialization-mcat",
+    "difficulty": "medium",
+    "question": "A 15-year-old is caught spray-painting a wall once. Teachers begin calling him \"the delinquent,\" he is barred from school teams, and local employers decline to hire him. Within a year he describes himself as a criminal and is committing burglaries. His burglaries are best described as:",
+    "options": [
+      "Primary deviance",
+      "Secondary deviance",
+      "Resocialization",
+      "A degradation ceremony"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Secondary deviance is rule-breaking that follows from a person's taking on a deviant label as part of his identity, which is what happens once he sees himself as a criminal. Primary deviance is the initial act, the spray-painting, committed before any label was attached. Resocialization is the deliberate replacement of old norms with new ones, typically inside a total institution, and he is in no such setting. A degradation ceremony is a public ritual that strips a person of a former identity; it could describe how the label was applied, but not the later crimes."
+  },
+  {
+    "id": "dd-so-12",
+    "topic": "mcat-sociology-culture-socialization-mcat",
+    "difficulty": "easy",
+    "question": "A surgeon arrives at her hospital's formal fundraising dinner in wrinkled scrubs. Other guests raise their eyebrows and a colleague teases her, but no one files a complaint and she faces no penalty from the hospital. She has violated:",
+    "options": [
+      "A more, and received a formal sanction",
+      "A folkway, and received a formal sanction",
+      "A more, and received an informal sanction",
+      "A folkway, and received an informal sanction"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Folkways are norms of everyday custom and etiquette, such as dress, whose violation is seen as odd but not immoral. Raised eyebrows and teasing are informal sanctions because they come from ordinary people and not from an authority applying official rules. Mores carry moral weight, and breaking one (for example, falsifying a patient's chart) would bring outrage, so the options naming a more overstate the norm. A formal sanction would be an official penalty such as a fine or reprimand, and none was given."
+  },
+  {
+    "id": "dd-so-13",
+    "topic": "mcat-sociology-culture-socialization-mcat",
+    "difficulty": "easy",
+    "question": "Six months before starting officer training, a college senior who has been accepted into the program begins rising at 5 a.m., cuts his hair short, and practices using 24-hour time and military forms of address with friends who have already enlisted. His behavior is best described as:",
+    "options": [
+      "Anticipatory socialization",
+      "Resocialization",
+      "Primary socialization",
+      "Assimilation"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Anticipatory socialization is rehearsing the norms and behaviors of a role or group before actually entering it, which is what he is doing voluntarily ahead of training. Resocialization is the stripping away of old norms and their replacement, as will happen once he is inside the training program itself; choosing it confuses the preparation with the later process. Primary socialization is the early childhood learning of basic norms, mainly in the family. Assimilation is a minority group's adoption of a dominant culture, not preparation for an occupational role."
+  },
+  {
+    "id": "dd-so-14",
+    "topic": "mcat-sociology-culture-socialization-mcat",
+    "difficulty": "medium",
+    "question": "A 4-year-old spends an afternoon pretending to be a doctor and then a bus driver, taking on one role at a time with her stuffed animals. When older children invite her into a baseball game, she cannot keep track of what the different positions expect of one another. According to Mead, she is in:",
+    "options": [
+      "The preparatory stage",
+      "The game stage",
+      "The play stage",
+      "The latency stage"
+    ],
+    "correctAnswer": 2,
+    "explanation": "In Mead's play stage, a child takes the role of one specific other at a time (doctor, driver) but cannot yet coordinate several roles at once. The game stage is defined by exactly the ability she lacks: holding in mind the expectations of many positions together, which leads to the generalized other. The preparatory stage comes earlier and involves simple imitation without understanding the role being copied. The latency stage belongs to Freud's psychosexual theory, not to Mead's account of the self."
+  },
+  {
+    "id": "dd-so-15",
+    "topic": "mcat-sociology-culture-socialization-mcat",
+    "difficulty": "medium",
+    "question": "Two ethnic groups settle in the same port city. After several generations, about 70% of marriages are between the groups, and residents share a dialect, a cuisine and a set of holidays that neither group had on arrival and that draw on both traditions. This outcome is best described as:",
+    "options": [
+      "Assimilation",
+      "Multiculturalism",
+      "Subculture formation",
+      "Amalgamation"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Amalgamation is the blending of groups into a new culture that differs from each original one, usually alongside widespread intermarriage, as here. Assimilation would mean one group giving up its ways and adopting those of the other, but the shared culture draws on both. Multiculturalism would mean the two groups keeping their distinct languages and customs side by side. A subculture is a smaller group whose norms differ from those of the wider society, whereas this blended culture is shared by the whole city."
+  },
+  {
+    "id": "dd-so-16",
+    "topic": "mcat-sociology-culture-socialization-mcat",
+    "difficulty": "hard",
+    "question": "A study of 50 cities finds that wage protests did not arise in the cities where workers were poorest. They arose where workers' pay had risen modestly while the incomes of local executives, widely reported in the news, had tripled. Which concept best explains where the protests occurred?",
+    "options": [
+      "Absolute deprivation",
+      "Relative deprivation",
+      "Resource mobilization",
+      "A moral panic"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Relative deprivation is the sense of being worse off than a comparison group, and it predicts discontent where a visible gap opens even if conditions are improving, which matches the cities that protested. Absolute deprivation predicts protest where material hardship is greatest, yet the poorest cities stayed quiet. Resource mobilization explains movements by access to money, organization and leadership, and the study reports no difference in those. A moral panic is an exaggerated public fear that some group threatens society's values, which is not what the workers express."
+  },
+  {
+    "id": "dd-so-17",
+    "topic": "mcat-sociology-groups-interaction-mcat",
+    "difficulty": "easy",
+    "question": "A charge nurse is expected to enforce staffing rules strictly on the nurses she supervises and, as part of the same job, to act as their sympathetic advocate when they bring complaints to management. She finds the two expectations hard to satisfy at once. Her difficulty is best described as:",
+    "options": [
+      "Role conflict",
+      "Role exit",
+      "Role strain",
+      "Status inconsistency"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Role strain is tension between competing expectations attached to a single status, and both demands here belong to her one position as charge nurse. Role conflict would require the demands to come from two different statuses, such as nurse and parent; choosing it overlooks that only one job is involved. Role exit is the process of leaving a role that has been central to identity. Status inconsistency describes ranking high on one dimension of status and low on another, such as high education with low income."
+  },
+  {
+    "id": "dd-so-18",
+    "topic": "mcat-sociology-groups-interaction-mcat",
+    "difficulty": "medium",
+    "question": "Before deliberating, six mock jurors each privately favor a prison sentence of about 3 years. After 40 minutes of discussion in which each argues for a long sentence, the group settles on 7 years, and each juror's private recommendation is now above 6 years. This shift is best explained by:",
+    "options": [
+      "Group polarization",
+      "Groupthink",
+      "Deindividuation",
+      "Social facilitation"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Group polarization is the tendency for discussion among people who already lean one way to push the group, and its members' private views, further in that direction. Groupthink is poor decision-making caused by pressure for harmony that silences doubts; here no doubts are suppressed, and the members' opinions simply grow more extreme. Deindividuation is a loss of self-awareness and restraint in anonymous crowd settings, not a change of opinion in a small identifiable group. Social facilitation concerns performance on tasks in front of others, not attitudes."
+  },
+  {
+    "id": "dd-so-19",
+    "topic": "mcat-sociology-groups-interaction-mcat",
+    "difficulty": "hard",
+    "question": "Students entering survey data average 50 records in 10 minutes when working alone. When five students work together and only the team's combined total is reported, they average 35 records each. Which change would most likely bring per-person output back toward 50?",
+    "options": [
+      "Adding two more students to each team",
+      "Telling teams that the task is very easy",
+      "Reporting each team's rank among teams",
+      "Posting each member's own record count"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The drop is social loafing: people exert less effort when their individual contributions are pooled and cannot be identified. Making each member's output visible restores individual accountability, which is the standard remedy. Enlarging the team spreads responsibility more thinly and usually increases loafing. Describing the task as easy lowers its perceived importance and does nothing for accountability. Reporting team rank still evaluates only the pooled total, so any one member's effort remains hidden."
+  },
+  {
+    "id": "dd-so-20",
+    "topic": "mcat-sociology-groups-interaction-mcat",
+    "difficulty": "medium",
+    "question": "Typists are timed alone and then again while four evaluators watch. One task is typing their own name; the other is typing their name backward with digits inserted between the letters. Compared with typing alone, performance in front of the evaluators is most likely to be:",
+    "options": [
+      "Faster on both of the tasks",
+      "Faster on the name task, slower on the backward task",
+      "Slower on the name task, faster on the backward task",
+      "Slower on both of the tasks"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Social facilitation: the presence of evaluators raises arousal, which strengthens the dominant, well-practiced response. That helps on a simple, overlearned task such as typing one's own name and hurts on a novel, complex task where the dominant response is often wrong. Predicting improvement on both tasks ignores the task-difficulty condition, and predicting impairment on both treats an audience as purely distracting. The reversed pattern assigns the benefit to the unpracticed task, the opposite of what arousal does."
+  },
+  {
+    "id": "dd-so-21",
+    "topic": "mcat-sociology-groups-interaction-mcat",
+    "difficulty": "medium",
+    "question": "A first-year medical student has never met a surgeon. Still, she models her study schedule, vocabulary and clothing on the surgical residents whose online posts she follows, and she judges her own progress against theirs. For her, these residents function as:",
+    "options": [
+      "A primary group",
+      "A secondary group",
+      "A reference group",
+      "An in-group"
+    ],
+    "correctAnswer": 2,
+    "explanation": "A reference group is a group a person uses as a standard for evaluating herself and shaping her behavior, whether or not she belongs to it. A primary group involves close, enduring, face-to-face ties such as family, and she has never met these residents. A secondary group is a larger, impersonal group that people join to pursue a goal, but she is not a member of the residents' program. An in-group is a group one belongs to and identifies with, and she is still an outsider."
+  },
+  {
+    "id": "dd-so-22",
+    "topic": "mcat-sociology-groups-interaction-mcat",
+    "difficulty": "easy",
+    "question": "A chemist who has won major international prizes uses a wheelchair. At conferences, strangers and journalists routinely ask first about her disability and describe her in print as \"the disabled scientist,\" treating her research as an afterthought. For these observers, her disability is functioning as:",
+    "options": [
+      "An achieved status",
+      "A master status",
+      "A status set",
+      "A role conflict"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A master status is the one status that dominates how others perceive a person and overrides the rest, as her disability does for these observers despite her scientific standing. An achieved status is one earned through effort, such as prize-winning chemist, which is the status being overlooked. A status set is the full collection of statuses a person holds, not the single one that eclipses the others. Role conflict is a clash between the demands of two statuses, and no competing demands are described."
+  },
+  {
+    "id": "dd-so-23",
+    "topic": "mcat-sociology-groups-interaction-mcat",
+    "difficulty": "hard",
+    "question": "Participants estimate the age of an unfamiliar tree species from photographs, first alone and then after hearing three other participants' estimates. Their estimates move toward the group's, and when they are retested alone and anonymously a week later, they keep the shifted estimates. The retest result most strongly indicates:",
+    "options": [
+      "Informational social influence",
+      "Normative social influence",
+      "Obedience to authority",
+      "Group polarization"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Informational social influence occurs when people in an ambiguous situation treat others' judgments as evidence about what is correct, so they privately accept the new view and keep it when no one is watching. Normative social influence is going along to gain approval or avoid rejection; it produces public compliance that fades in private, and the anonymous retest rules it out. Obedience requires a direct instruction from an authority figure, and the other participants were peers who gave none. Group polarization is a shift past the group's initial average, whereas these estimates converged on it."
+  },
+  {
+    "id": "dd-so-24",
+    "topic": "mcat-sociology-groups-interaction-mcat",
+    "difficulty": "medium",
+    "question": "A gym salesperson gets a visitor to agree out loud to join for 20 dollars a month. While filling in the contract, the salesperson mentions a required 15-dollar monthly \"facility charge\" that was not disclosed earlier. Most visitors in this situation sign anyway. The salesperson is using:",
+    "options": [
+      "The foot-in-the-door technique",
+      "The door-in-the-face technique",
+      "The that's-not-all technique",
+      "The lowball technique"
+    ],
+    "correctAnswer": 3,
+    "explanation": "In the lowball technique, a person commits to an attractive offer and the cost is then raised; having committed, most people go through with it. Foot-in-the-door also relies on commitment, but it uses a small first request followed by a separate, larger request, not a worsening of the same deal. Door-in-the-face starts with a large request that is refused and then retreats to a smaller one. That's-not-all sweetens an offer with extras before the person has answered, the opposite of adding a cost after agreement."
+  },
+  {
+    "id": "dd-so-25",
+    "topic": "mcat-sociology-interaction-organizations-mcat",
+    "difficulty": "medium",
+    "question": "A landlord tells an interviewer, and confirms on an anonymous attitude scale, that he has no negative feelings toward a particular ethnic group. He nevertheless turns away every applicant from that group because he fears that his other tenants would move out. His conduct shows:",
+    "options": [
+      "Prejudice without discrimination",
+      "Discrimination without prejudice",
+      "Both prejudice and discrimination",
+      "Neither prejudice nor discrimination"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Prejudice is an attitude and discrimination is behavior: he holds no negative attitude, yet he treats applicants unequally because of their group, so this is discrimination without prejudice. Prejudice without discrimination is the reverse case, a person with negative attitudes who still treats people equally. Choosing both assumes that unequal treatment must reveal a hidden attitude, which the anonymous scale contradicts. Choosing neither excuses the behavior because of its motive, but refusing housing on the basis of group membership is discrimination whatever the reason."
+  },
+  {
+    "id": "dd-so-26",
+    "topic": "mcat-sociology-interaction-organizations-mcat",
+    "difficulty": "hard",
+    "question": "Researchers mail 4,000 résumés to employers. The résumés are identical except that half carry names common in one ethnic group and half carry names common in another. Callback rates are 10% and 6%. What does this design allow the researchers to conclude?",
+    "options": [
+      "Employers hold prejudiced attitudes toward one group",
+      "Applicants in one group experienced stereotype threat",
+      "Employers treated the two sets of résumés unequally",
+      "Applicants in one group had weaker qualifications"
+    ],
+    "correctAnswer": 2,
+    "explanation": "An audit study holds qualifications constant and varies only the group signal, so the callback gap is direct evidence of unequal treatment, which is discrimination. It measures behavior, not attitudes: the gap could come from personal prejudice, from assumptions about customers or from screening habits, so prejudice cannot be concluded. Stereotype threat is a drop in a person's own performance when a negative stereotype is made salient, and the applicants here are fictitious and perform no task. Weaker qualifications are ruled out because the résumés were identical."
+  },
+  {
+    "id": "dd-so-27",
+    "topic": "mcat-sociology-interaction-organizations-mcat",
+    "difficulty": "medium",
+    "question": "A city fire department requires every recruit to be at least 178 cm tall. The rule was adopted decades ago with no group in mind and is applied identically to everyone, yet it excludes about 90% of female applicants and has no demonstrated link to job performance. This is best classified as:",
+    "options": [
+      "Institutional discrimination",
+      "Individual discrimination",
+      "Prejudice",
+      "Stereotype threat"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Institutional discrimination is unequal treatment built into the policies and routine practices of an organization, and it can operate without any biased intent, as this neutral-looking height rule does. Individual discrimination is unequal treatment by a particular person acting on his or her own, but here every official simply applies the same written rule. Prejudice is a negative attitude, and none is described. Stereotype threat is anxiety about confirming a stereotype that lowers a person's own performance, which is unrelated to an eligibility rule."
+  },
+  {
+    "id": "dd-so-28",
+    "topic": "mcat-sociology-interaction-organizations-mcat",
+    "difficulty": "medium",
+    "question": "Adults aged 70 to 80 take the same word-recall test. Those told that it \"measures the memory decline that comes with aging\" recall 20% fewer words than those told that it \"measures reading skill.\" Among 25-year-olds, the instructions make no difference. The older adults' lower scores in the first condition are best explained by:",
+    "options": [
+      "A self-fulfilling prophecy",
+      "Individual discrimination",
+      "Implicit prejudice",
+      "Stereotype threat"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Stereotype threat is the drop in performance that occurs when a negative stereotype about one's own group is made salient in a setting where it applies; the framing matters only for the older adults, whom the stereotype targets. A self-fulfilling prophecy works through another person's expectations changing how that person treats the target, and here the testers treat everyone identically apart from one sentence. Individual discrimination would be unequal treatment of the older adults, which did not occur. Implicit prejudice is an unconscious negative attitude held toward a group, and no one's attitudes were measured."
+  },
+  {
+    "id": "dd-so-29",
+    "topic": "mcat-sociology-interaction-organizations-mcat",
+    "difficulty": "easy",
+    "question": "While with a dying patient's family, a hospice nurse is calm, soft-spoken and reassuring. In the staff room minutes later, she cries, complains about the schedule and jokes darkly with coworkers. In the dramaturgical approach, the staff room is her:",
+    "options": [
+      "Front stage",
+      "Primary group",
+      "Back stage",
+      "Role exit"
+    ],
+    "correctAnswer": 2,
+    "explanation": "In Goffman's dramaturgical approach, the back stage is the region hidden from the audience where a performer can drop the role and prepare for the next performance; the staff room serves that purpose. The front stage is where she performs for an audience, here the patient's family at the bedside. A primary group is a set of close, lasting personal ties and is not a dramaturgical term. Role exit is leaving a role altogether, and she returns to her patients afterward."
+  },
+  {
+    "id": "dd-so-30",
+    "topic": "mcat-sociology-interaction-organizations-mcat",
+    "difficulty": "medium",
+    "question": "Two airline gate agents face the same angry passengers. The first keeps smiling while privately seething. The second reminds herself that delayed travelers are afraid of missing family events, and she comes to feel real sympathy as she helps them. The second agent is engaged in:",
+    "options": [
+      "Surface acting",
+      "Deep acting",
+      "Face-work",
+      "Back-stage behavior"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Both agents are doing emotional labor, but deep acting means changing the feeling itself so that the displayed emotion becomes real, as the second agent does by reframing the situation. Surface acting is what the first agent does: showing an emotion that is not felt. Face-work refers to efforts to repair or protect someone's social image after an awkward moment, not to managing one's own feelings for a job. Back-stage behavior happens away from the audience, and she is in front of the passengers the whole time."
+  },
+  {
+    "id": "dd-so-31",
+    "topic": "mcat-sociology-interaction-organizations-mcat",
+    "difficulty": "medium",
+    "question": "A food cooperative is founded by 30 members who vote on every decision. Twenty years later it has 5,000 members; a handful of long-serving officers set the agenda, control the budget information and are re-elected unopposed, while turnout at member votes is under 3%. This development best illustrates:",
+    "options": [
+      "The McDonaldization of society",
+      "Groupthink among the officers",
+      "The iron cage of rationality",
+      "The iron law of oligarchy"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The iron law of oligarchy (Michels) holds that even organizations founded on democratic ideals come to be run by a small group of leaders as they grow, because leaders gain expertise and control of information while ordinary members disengage. McDonaldization is the spread of efficiency, calculability, predictability and control through standardized procedures, which is not what is described. Groupthink is faulty decision-making in a cohesive group that suppresses dissent, and nothing is said about the quality of decisions. The iron cage is Weber's image of people trapped by rationalized rules, not of power concentrating in a few hands."
+  },
+  {
+    "id": "dd-so-32",
+    "topic": "mcat-sociology-interaction-organizations-mcat",
+    "difficulty": "hard",
+    "question": "In a survey of 300 professionals who found their current job through a personal contact, 83% say the contact was someone they saw only occasionally or rarely, not a close friend or relative. Which explanation best accounts for this finding?",
+    "options": [
+      "Weak ties reach information that a close circle lacks",
+      "Strong ties are more motivated to pass on job information",
+      "Weak ties give more emotional support during a job search",
+      "Strong ties link people to distant parts of a network"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Close friends and relatives tend to know the same people and hear the same news, so they add little new information. Acquaintances (weak ties) move in different circles and act as bridges to job leads a person would not otherwise hear about. Strong ties may well be more motivated to help, but that would predict more jobs coming through close contacts, the opposite of the finding. Emotional support is what strong ties, not weak ties, mainly provide. Linking distant parts of a network is the property of weak ties, so attributing it to strong ties reverses the idea."
+  },
+  {
+    "id": "dd-so-33",
+    "topic": "mcat-sociology-health-disparities-mcat",
+    "difficulty": "medium",
+    "question": "On January 1, 1,000 of a town's 5,000 residents have a lifelong, incurable condition. During the year, 200 more residents are diagnosed with it, and no one dies or moves. What is the incidence of the condition for that year?",
+    "options": [
+      "40 per 1,000",
+      "50 per 1,000",
+      "200 per 1,000",
+      "240 per 1,000"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Incidence is new cases divided by the population at risk. The 1,000 residents who already have the condition cannot become new cases, so the population at risk is 4,000, and 200 ÷ 4,000 = 50 per 1,000. The value 40 per 1,000 divides the new cases by all 5,000 residents. The value 200 per 1,000 is the prevalence on January 1 (1,000 ÷ 5,000), and 240 per 1,000 is the prevalence at the end of the year (1,200 ÷ 5,000); both count existing cases, not new ones."
+  },
+  {
+    "id": "dd-so-34",
+    "topic": "mcat-sociology-health-disparities-mcat",
+    "difficulty": "hard",
+    "question": "In 1990, infant mortality was 12 per 1,000 live births in Group A and 4 per 1,000 in Group B. In 2020, the rates were 6 per 1,000 and 1.5 per 1,000. Over this period, the disparity between the groups:",
+    "options": [
+      "Narrowed in absolute terms but widened in relative terms",
+      "Widened in absolute terms but narrowed in relative terms",
+      "Narrowed in both absolute and relative terms",
+      "Widened in both absolute and relative terms"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The absolute difference fell from 12 − 4 = 8 deaths per 1,000 to 6 − 1.5 = 4.5 per 1,000, while the relative ratio rose from 12 ÷ 4 = 3.0 to 6 ÷ 1.5 = 4.0. Saying the gap narrowed on both measures looks only at the subtraction, and saying it widened on both looks only at the ratio. The option that reverses the two confuses which measure is the difference and which is the ratio. When rates fall in both groups, the two measures can move in opposite directions, so a claim about a disparity should state which one is meant."
+  },
+  {
+    "id": "dd-so-35",
+    "topic": "mcat-sociology-structure-stratification-mcat",
+    "difficulty": "medium",
+    "question": "A man with chronic back pain is excused from work by his employer. Over the following months he declines every medical appointment, physical therapy referral and treatment plan, saying he is content to stay home. Coworkers who were at first sympathetic now resent him. In Parsons's sick role, he has failed to meet:",
+    "options": [
+      "The right to be exempt from normal duties",
+      "The right not to be blamed for the condition",
+      "The obligation to seek help and try to recover",
+      "The obligation to keep working while unwell"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Parsons's sick role grants two rights (exemption from normal duties and freedom from blame) in exchange for two obligations: to want to get well and to seek and cooperate with competent help. He takes the exemption while refusing care, so the obligation is unmet and the exemption loses its legitimacy in others' eyes. Exemption from duties and freedom from blame are rights he receives, not requirements he can fail. An obligation to keep working while unwell is not part of the sick role, which specifically releases the sick person from work."
+  },
+  {
+    "id": "dd-so-36",
+    "topic": "mcat-sociology-structure-stratification-mcat",
+    "difficulty": "easy",
+    "question": "Forty years ago, the gradual fall in testosterone that occurs as men age was regarded as an ordinary part of getting older. Today it is widely described as \"low T,\" with dedicated clinics, diagnostic thresholds and prescription treatments. This change best illustrates:",
+    "options": [
+      "The sick role",
+      "Fundamental cause theory",
+      "The weathering hypothesis",
+      "Medicalization"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Medicalization is the process by which a condition or behavior once seen as a normal part of life comes to be defined and treated as a medical problem. The sick role describes the rights and obligations of a person who is recognized as ill, not how a condition comes to count as an illness. Fundamental cause theory explains why socioeconomic status stays linked to health as diseases and treatments change. The weathering hypothesis attributes early health decline in marginalized groups to the cumulative burden of chronic stress."
+  },
+  {
+    "id": "dd-so-37",
+    "topic": "mcat-sociology-health-disparities-mcat",
+    "difficulty": "hard",
+    "question": "Before an effective screening test for a cancer existed, death rates from it were the same in every income group. Twenty years after the test was introduced, the death rate in the highest income fifth was half that in the lowest fifth. This pattern is best explained by:",
+    "options": [
+      "The weathering hypothesis",
+      "The mortality-morbidity paradox",
+      "Fundamental cause theory",
+      "The illness experience"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Fundamental cause theory holds that socioeconomic status provides flexible resources (money, knowledge, connections) that are used to gain whatever health advantages are available, so a gap opens once a disease becomes preventable or treatable. When nothing could be done about the cancer, resources made no difference, and rates were equal. The weathering hypothesis concerns accelerated health decline from the cumulative stress of marginalization and does not predict a gap that appears only after a new technology. The mortality-morbidity paradox is that women live longer than men but report more illness. The illness experience is a person's subjective experience of living with a condition."
+  },
+  {
+    "id": "dd-so-38",
+    "topic": "mcat-sociology-health-disparities-mcat",
+    "difficulty": "hard",
+    "question": "In a national birth registry, rates of low birth weight are nearly equal for Black and white mothers aged 15 to 19. The gap widens with each older age group and is largest at ages 30 to 34, including among college graduates. Which explanation best fits this age pattern?",
+    "options": [
+      "Fundamental cause theory",
+      "The weathering hypothesis",
+      "The social gradient in health",
+      "Medicalization"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The weathering hypothesis proposes that chronic exposure to discrimination and disadvantage wears down the body cumulatively (a rising allostatic load), so health gaps grow with the number of years of exposure; a disparity that is absent in the teens and widest in the thirties fits that prediction. Fundamental cause theory and the social gradient both tie health to socioeconomic resources, but the gap persists among college graduates and neither predicts widening with age. Medicalization is the redefinition of ordinary life events as medical problems and says nothing about differences between groups."
+  },
+  {
+    "id": "dd-so-39",
+    "topic": "mcat-sociology-health-disparities-mcat",
+    "difficulty": "hard",
+    "question": "In a study of 17,000 government office workers, all with secure jobs and the same health coverage, 10-year mortality rose at each step down the employment ladder: even the second-highest grade had higher mortality than the highest. This finding most directly contradicts the claim that:",
+    "options": [
+      "Status harms health only below a poverty threshold",
+      "Health differences track differences in social position",
+      "Workers with less job control have poorer health",
+      "Equal insurance coverage leaves health gaps in place"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The study shows a social gradient: health worsens stepwise at every level of the hierarchy, including among well-paid employees near the top. That contradicts a threshold view in which only the poor are harmed, since no one in the sample is poor and the second-highest grade still does worse than the highest. The claim that health tracks social position is exactly what the data show. Lower job control at lower grades is one proposed explanation for the gradient, so the finding is consistent with it. Gaps despite identical coverage are also what was observed, so that claim is supported, not contradicted."
+  },
+  {
+    "id": "dd-so-40",
+    "topic": "mcat-sociology-health-disparities-mcat",
+    "difficulty": "medium",
+    "question": "At a workplace screening, a man's blood pressure is 165/100 mm Hg on three readings. He feels entirely well, does not think of himself as unwell and continues all his usual activities, and neither his family nor his employer treats him any differently. This case is best described as:",
+    "options": [
+      "Illness without disease",
+      "Sickness without disease",
+      "Disease with illness",
+      "Disease without illness"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Disease is the objective, biologically defined abnormality, which the repeated high readings establish. Illness is the person's subjective experience of being unwell, and he has none. Sickness is the social recognition of a person as unwell, and no one treats him differently, so only disease is present. Illness without disease would be feeling unwell with no measurable abnormality, the reverse of this case. Sickness without disease would mean others treat him as sick with no abnormality present. Disease with illness would require him to feel unwell."
+  }
+]

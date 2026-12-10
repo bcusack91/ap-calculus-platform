@@ -1,0 +1,562 @@
+[
+  {
+    "id": "dd-oc-01",
+    "topic": "mcat-organic-chemistry-functional-groups-mcat",
+    "difficulty": "easy",
+    "question": "A peptide chemist removes a protecting group with trifluoroacetic acid, CF₃COOH (pKa about 0.5), because acetic acid, CH₃COOH (pKa 4.8), is too weak for the job. Which statement best explains why trifluoroacetic acid is the stronger acid?",
+    "options": [
+      "Fluorine lone pairs delocalize the negative charge by resonance",
+      "Fluorine atoms withdraw electron density through the sigma bonds",
+      "Fluorine atoms donate electron density to the carboxylate oxygens",
+      "Fluorine atoms hydrogen-bond to the acidic proton and loosen it"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The three electronegative fluorines pull electron density through the sigma bonds (the inductive effect), spreading out the negative charge of the trifluoroacetate ion and stabilizing the conjugate base, which lowers the pKa. Resonance delocalization onto fluorine is not possible because the CF₃ carbon is sp³ and has no p orbital linking fluorine to the carboxylate. Electron donation toward the carboxylate would destabilize the anion and weaken the acid. An internal hydrogen bond to the acidic proton would hold the proton more tightly, not release it."
+  },
+  {
+    "id": "dd-oc-02",
+    "topic": "mcat-organic-chemistry-functional-groups-mcat",
+    "difficulty": "medium",
+    "question": "A mixture of three isomers of formula C₄H₁₀O, namely butan-1-ol, 2-methylpropan-2-ol (tert-butyl alcohol) and diethyl ether, is separated by fractional distillation at 1 atm. In what order are the compounds collected, from the first fraction to the last?",
+    "options": [
+      "Diethyl ether, 2-methylpropan-2-ol, butan-1-ol",
+      "Diethyl ether, butan-1-ol, 2-methylpropan-2-ol",
+      "2-Methylpropan-2-ol, diethyl ether, butan-1-ol",
+      "Butan-1-ol, 2-methylpropan-2-ol, diethyl ether"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The lowest-boiling compound distills first. Diethyl ether has no O–H bond, so it cannot hydrogen-bond to itself and boils lowest (about 35 °C). Both alcohols hydrogen-bond, but the compact, branched tert-butyl alcohol has less surface contact and a more hindered OH, so it boils lower (about 82 °C) than straight-chain butan-1-ol (about 118 °C). Placing butan-1-ol before the tertiary alcohol ignores the effect of branching, putting an alcohol ahead of the ether ignores hydrogen bonding, and the fully reversed order lists the highest boiler first."
+  },
+  {
+    "id": "dd-oc-03",
+    "topic": "mcat-organic-chemistry-functional-groups-mcat",
+    "difficulty": "medium",
+    "question": "A drug candidate contains four different nitrogen atoms: one in an amide, one attached directly to a benzene ring (aniline type), one in a pyridine ring, and one in a trialkylamine side chain. In blood plasma at pH 7.4, which nitrogen is found predominantly in its protonated form?",
+    "options": [
+      "The amide nitrogen",
+      "The aniline-type nitrogen",
+      "The pyridine-type ring nitrogen",
+      "The trialkylamine nitrogen"
+    ],
+    "correctAnswer": 3,
+    "explanation": "A nitrogen is mostly protonated only when the pKa of its conjugate acid is above the pH. A trialkylammonium ion has a pKa near 10, so at pH 7.4 the alkylamine is protonated. The amide nitrogen lone pair is delocalized into the carbonyl and is essentially nonbasic. The aniline lone pair is delocalized into the ring (conjugate acid pKa near 5), and the pyridine lone pair sits in an sp² orbital with more s character (conjugate acid pKa near 5), so both remain neutral at pH 7.4."
+  },
+  {
+    "id": "dd-oc-04",
+    "topic": "mcat-organic-chemistry-functional-groups-mcat",
+    "difficulty": "medium",
+    "question": "A metabolite isolated from a urine sample is shown by spectroscopy to have the condensed structure HOCH₂CH₂CH(CH₃)COOH. Before reporting the finding, the analyst must give the compound its IUPAC name. Which name is correct?",
+    "options": [
+      "4-Hydroxy-3-methylbutanoic acid",
+      "3-Carboxybutan-1-ol",
+      "4-Hydroxy-2-methylbutanoic acid",
+      "1-Hydroxy-3-methylbutan-4-oic acid"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The carboxylic acid is the highest-priority group, so it sets the suffix (-oic acid) and its carbon is C1. Counting from it, the methyl branch is on C2 and the OH, named as the hydroxy prefix, is on C4: 4-hydroxy-2-methylbutanoic acid. Putting the methyl at C3 comes from miscounting the chain, as if the branch were one carbon further from the acid. Naming the compound as an alcohol with a carboxy substituent gives priority to the wrong group, and numbering from the hydroxyl end makes the same priority error."
+  },
+  {
+    "id": "dd-oc-05",
+    "topic": "mcat-organic-chemistry-functional-groups-mcat",
+    "difficulty": "hard",
+    "question": "Mass spectrometry and elemental analysis give an unknown liquid the molecular formula C₄H₆O₂. The liquid does not dissolve in aqueous sodium bicarbonate, and no gas is released when the two are mixed. Which structure is consistent with all of these findings?",
+    "options": [
+      "CH₂=CHCOOCH₃",
+      "CH₃CH=CHCOOH",
+      "CH₃CH₂CH₂COOH",
+      "CH₃COOCH₂CH₃"
+    ],
+    "correctAnswer": 0,
+    "explanation": "C₄H₆O₂ has $(2 \\times 4 + 2 - 6)/2 = 2$ degrees of unsaturation, and the bicarbonate result rules out a carboxylic acid, which would dissolve as its salt and release CO₂. CH₂=CHCOOCH₃ fits both findings: an ester C=O plus a C=C, with no acidic hydrogen. CH₃CH=CHCOOH has the right formula but is a carboxylic acid. CH₃CH₂CH₂COOH and CH₃COOCH₂CH₃ are both C₄H₈O₂, with only one degree of unsaturation, and butanoic acid would also react with bicarbonate."
+  },
+  {
+    "id": "dd-oc-06",
+    "topic": "mcat-organic-chemistry-functional-groups-mcat",
+    "difficulty": "medium",
+    "question": "A compound contains exactly three ionizable groups: a carboxylic acid (pKa 4.2), a phenol (pKa 10.0) and a primary alkylammonium group (pKa 9.0). The compound is dissolved in a buffer at pH 7.0. What is the net charge of the predominant form?",
+    "options": [
+      "−2",
+      "−1",
+      "0",
+      "+1"
+    ],
+    "correctAnswer": 2,
+    "explanation": "A group is mostly deprotonated when the pH is above its pKa. At pH 7.0 the carboxylic acid (pKa 4.2) is deprotonated (−1), the phenol (pKa 10.0) is still protonated and neutral (0), and the ammonium group (pKa 9.0) is still protonated (+1), giving a net charge of 0. A charge of −1 treats the amine as neutral, and −2 also deprotonates the phenol, as if pH 7 were above both pKa values. A charge of +1 leaves the carboxylic acid protonated, as if pH 7 were below 4.2."
+  },
+  {
+    "id": "dd-oc-07",
+    "topic": "mcat-organic-chemistry-stereochemistry-mcat",
+    "difficulty": "medium",
+    "question": "A chemist prepares pentane-2,4-diol, CH₃CH(OH)CH₂CH(OH)CH₃, by a nonselective reduction and then separates every stereoisomer present. How many stereoisomers of this diol exist, and how many of them rotate plane-polarized light?",
+    "options": [
+      "2 stereoisomers, both optically active",
+      "3 stereoisomers, 2 of them optically active",
+      "4 stereoisomers, all optically active",
+      "3 stereoisomers, all optically active"
+    ],
+    "correctAnswer": 1,
+    "explanation": "C2 and C4 are stereocenters carrying the same four groups, so the (2R,4S) arrangement has an internal mirror plane through C3 and is a meso compound. That leaves three stereoisomers: the (2R,4R) and (2S,4S) enantiomers, which are optically active, and the achiral meso form, which is not. Four active isomers comes from applying 2ⁿ without checking for symmetry. Two isomers overlooks the meso form, and calling all three active forgets that a meso compound is achiral despite having stereocenters."
+  },
+  {
+    "id": "dd-oc-08",
+    "topic": "mcat-organic-chemistry-stereochemistry-mcat",
+    "difficulty": "medium",
+    "question": "The pure (−) enantiomer of a natural product has a specific rotation of −50°. A sample isolated from a different plant species, measured under identical conditions, has a specific rotation of −35°. Assuming only the two enantiomers are present, what is the composition of the sample?",
+    "options": [
+      "15% (−) and 85% (+)",
+      "30% (−) and 70% (+)",
+      "70% (−) and 30% (+)",
+      "85% (−) and 15% (+)"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Enantiomeric excess = observed/pure = 35/50 = 70%, with the (−) enantiomer in excess because the sign is negative. The remaining 30% of the sample is racemic, that is 15% (−) and 15% (+), so the sample is 70% + 15% = 85% (−) and 15% (+). Reporting 70% (−) and 30% (+) mistakes the enantiomeric excess for the fraction of the major enantiomer. The two mixtures richer in the (+) enantiomer would give a positive rotation."
+  },
+  {
+    "id": "dd-oc-09",
+    "topic": "mcat-organic-chemistry-stereochemistry-mcat",
+    "difficulty": "medium",
+    "question": "A reaction gives a mixture of (2R,3S)-3-chlorobutan-2-ol and (2S,3S)-3-chlorobutan-2-ol. A student proposes separating the two compounds by careful fractional distillation, with no chiral reagent or chiral column. Is the proposal reasonable in principle?",
+    "options": [
+      "Yes, because they are diastereomers with different boiling points",
+      "No, because they are enantiomers with identical boiling points",
+      "No, because they are two drawings of a single meso compound",
+      "Yes, because they are constitutional isomers of each other"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The two compounds have the same connectivity and differ in configuration at C2 only (C3 is S in both), so they are stereoisomers that are not mirror images: diastereomers. Diastereomers have different physical properties, including boiling point, so ordinary separation methods can work. Enantiomers would require every stereocenter to be inverted, giving (2S,3R). A meso compound is impossible here because C2 and C3 carry different substituents (OH versus Cl). Constitutional isomers would differ in connectivity, which these do not."
+  },
+  {
+    "id": "dd-oc-10",
+    "topic": "mcat-organic-chemistry-stereochemistry-mcat",
+    "difficulty": "hard",
+    "question": "The measured dipole moment of gaseous 1,2-dichloroethane, ClCH₂CH₂Cl, is about 1.1 D at room temperature and increases steadily as the sample is heated, although no bonds are broken. Which statement best explains the increase?",
+    "options": [
+      "More molecules occupy the anti conformation, which has a net dipole",
+      "More molecules occupy eclipsed conformations, which have no net dipole",
+      "More molecules occupy gauche conformations, which have a net dipole",
+      "More molecules have ionized C–Cl bonds, which separate more charge"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Rotation about the C–C bond interconverts conformers. In the anti conformer the two C–Cl bond dipoles point in opposite directions and cancel, so it has no net dipole; in the gauche conformers (60° apart) they do not cancel. Anti is lower in energy, so it dominates at low temperature, and heating populates more of the higher-energy gauche conformers, raising the average dipole moment. Saying that anti has the net dipole reverses the geometry. Eclipsed forms with no dipole would not raise the average, and the statement says no bonds break, so ionization is excluded."
+  },
+  {
+    "id": "dd-oc-11",
+    "topic": "mcat-organic-chemistry-stereochemistry-mcat",
+    "difficulty": "medium",
+    "question": "The (S) enantiomer of a drug binds its target receptor about 100 times more tightly than the (R) enantiomer, even though the two enantiomers have identical melting points, solubilities in water and NMR spectra. Which statement best explains the difference in binding?",
+    "options": [
+      "The enantiomers differ in polarity, so only one can reach the binding site",
+      "The receptor is chiral, so the two drug-receptor complexes are diastereomeric",
+      "The enantiomers differ in connectivity, so only one matches the binding site",
+      "The receptor is achiral, so it can recognize only the dextrorotatory form"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Enantiomers behave identically in achiral surroundings but differently toward another chiral object. A receptor is built from L-amino acids and is itself chiral, so its complexes with the (S) and (R) drug are diastereomers, which differ in energy and therefore in binding strength. Enantiomers have the same polarity and the same connectivity; only the three-dimensional arrangement differs. An achiral receptor could not tell the two apart at all, and the direction of optical rotation is not something a binding site detects."
+  },
+  {
+    "id": "dd-oc-12",
+    "topic": "mcat-organic-chemistry-stereochemistry-mcat",
+    "difficulty": "hard",
+    "question": "Combustion calorimetry is carried out on four isomeric dimethylcyclohexanes. The isomer that releases the least heat per mole is the most stable one. Considering the best chair conformation of each, which isomer should release the least heat?",
+    "options": [
+      "cis-1,2-Dimethylcyclohexane",
+      "trans-1,3-Dimethylcyclohexane",
+      "cis-1,4-Dimethylcyclohexane",
+      "cis-1,3-Dimethylcyclohexane"
+    ],
+    "correctAnswer": 3,
+    "explanation": "A methyl group is more stable equatorial than axial because an axial methyl suffers 1,3-diaxial strain. In a chair, cis-1,3 substituents can both be equatorial, so cis-1,3-dimethylcyclohexane is the most stable of the four. For 1,2 and 1,4 substitution it is the trans isomer that is diequatorial, so the cis-1,2 and cis-1,4 isomers must each place one methyl axial, as must trans-1,3. Choosing a different isomer usually comes from assuming that trans is always the more stable arrangement or that cis always is."
+  },
+  {
+    "id": "dd-oc-13",
+    "topic": "mcat-organic-chemistry-sn1-sn2-e1-e2-mcat",
+    "difficulty": "medium",
+    "question": "Four alkyl bromides are placed in separate test tubes, and the same solution of sodium iodide in acetone is added to each. Sodium bromide is insoluble in acetone, so a precipitate signals reaction. In which tube does the precipitate appear most quickly?",
+    "options": [
+      "1-Bromobutane",
+      "2-Bromobutane",
+      "1-Bromo-2,2-dimethylpropane",
+      "2-Bromo-2-methylpropane"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Iodide in acetone (a strong nucleophile in a polar aprotic solvent) reacts by the SN2 mechanism, whose rate falls as steric hindrance to backside attack increases. 1-Bromobutane is an unhindered primary halide and reacts fastest. 2-Bromobutane is secondary and slower, and tertiary 2-bromo-2-methylpropane is essentially unreactive by SN2. 1-Bromo-2,2-dimethylpropane is primary, but the bulky tert-butyl group next to the reacting carbon blocks the backside approach, so choosing it reflects counting only the degree of the carbon that bears bromine."
+  },
+  {
+    "id": "dd-oc-14",
+    "topic": "mcat-organic-chemistry-sn1-sn2-e1-e2-mcat",
+    "difficulty": "medium",
+    "question": "Optically pure (R)-octan-2-ol is converted to its tosylate, a step that does not break the C–O bond. The tosylate is treated with one equivalent of sodium bromide in acetone, and the resulting 2-bromooctane is then treated with sodium methanethiolate (CH₃SNa) in DMSO. Compared with the starting alcohol, what is the spatial arrangement at C2 of the final thioether?",
+    "options": [
+      "Inverted, because only the final step takes place at C2",
+      "Inverted, because each of the three steps inverts C2",
+      "Racemic, because a secondary bromide ionizes in DMSO",
+      "Retained, because two backside attacks each invert C2"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Tosylation leaves the configuration untouched, and both later steps are SN2 reactions (strong, weakly basic nucleophiles in polar aprotic solvents), each of which inverts the carbon by backside attack. Two inversions restore the original arrangement, so the thioether has the same spatial arrangement as the alcohol. Calling it inverted because only the last step occurs at C2 overlooks the bromide displacement, which also inverts C2. Counting three inversions wrongly treats tosylation as a reaction at carbon. Racemization would need a carbocation, which a secondary substrate does not form with a strong nucleophile in an aprotic solvent."
+  },
+  {
+    "id": "dd-oc-15",
+    "topic": "mcat-organic-chemistry-sn1-sn2-e1-e2-mcat",
+    "difficulty": "medium",
+    "question": "Four alkyl bromides are each heated with potassium tert-butoxide in tert-butyl alcohol, conditions that strongly favor E2 elimination. Which bromide cannot form an alkene by this mechanism?",
+    "options": [
+      "(1-Bromoethyl)benzene, C₆H₅CHBrCH₃",
+      "(Bromomethyl)benzene, C₆H₅CH₂Br",
+      "(2-Bromoethyl)benzene, C₆H₅CH₂CH₂Br",
+      "Bromocyclohexane, C₆H₁₁Br"
+    ],
+    "correctAnswer": 1,
+    "explanation": "In an E2 reaction the base removes a hydrogen from the carbon adjacent (β) to the one bearing the leaving group. In (bromomethyl)benzene the only β-carbon is a ring carbon with no hydrogen, so there is no β-hydrogen to remove and no alkene can form. (1-Bromoethyl)benzene has β-hydrogens on its methyl group, and (2-bromoethyl)benzene has them on the CH₂ next to the ring; both give styrene. Bromocyclohexane has β-hydrogens on both neighboring ring carbons and gives cyclohexene."
+  },
+  {
+    "id": "dd-oc-16",
+    "topic": "mcat-organic-chemistry-sn1-sn2-e1-e2-mcat",
+    "difficulty": "hard",
+    "question": "A chemist wants to replace the bromine of 2-bromopropane with a new group and obtain as little propene as possible. Which set of conditions gives the highest proportion of substitution product?",
+    "options": [
+      "NaOCH₂CH₃ in ethanol at 55 °C",
+      "KOC(CH₃)₃ in tert-butyl alcohol at 55 °C",
+      "NaOH in ethanol at 75 °C",
+      "NaSCH₃ in DMSO at 25 °C"
+    ],
+    "correctAnswer": 3,
+    "explanation": "With a secondary halide, SN2 and E2 compete, and the outcome depends mainly on the basicity of the reagent. Methanethiolate is a strong nucleophile but a weak base, and a polar aprotic solvent at low temperature further favors SN2, so substitution dominates. Ethoxide and hydroxide are strong bases, and with secondary halides in hot alcohol they give mostly E2 elimination to propene. tert-Butoxide is both strongly basic and bulky, so it gives almost exclusively elimination."
+  },
+  {
+    "id": "dd-oc-17",
+    "topic": "mcat-organic-chemistry-sn1-sn2-e1-e2-mcat",
+    "difficulty": "easy",
+    "question": "A student tries to make 1-bromobutane by heating butan-1-ol with aqueous sodium bromide, but recovers only the alcohol. When concentrated HBr is used in place of NaBr, 1-bromobutane forms in good yield. Why does HBr succeed where NaBr fails?",
+    "options": [
+      "HBr supplies a stronger nucleophile than NaBr can supply",
+      "HBr protonates the OH group, so water is the leaving group",
+      "HBr converts the alcohol to a stable primary carbocation",
+      "HBr deprotonates the alcohol to a more reactive alkoxide"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Hydroxide is a strong base and a very poor leaving group, so bromide cannot displace it from the neutral alcohol. Strong acid protonates the oxygen, and bromide can then displace neutral water, a weak base and good leaving group, in an SN2 step. The nucleophile is bromide ion in both experiments. A primary carbocation is too unstable to form, so the primary alcohol reacts by SN2, not through a cation. HBr is an acid and protonates the alcohol; it cannot deprotonate it, and an alkoxide would be even harder to displace."
+  },
+  {
+    "id": "dd-oc-18",
+    "topic": "mcat-organic-chemistry-sn1-sn2-e1-e2-mcat",
+    "difficulty": "hard",
+    "question": "With sodium ethoxide in ethanol, cis-1-bromo-4-tert-butylcyclohexane undergoes E2 elimination several hundred times faster than its trans isomer. The bulky tert-butyl group stays equatorial in both isomers. What feature of the cis isomer explains its faster reaction?",
+    "options": [
+      "Its bromine is axial, anti-periplanar to adjacent axial hydrogens",
+      "Its bromine is equatorial, where the base can approach more easily",
+      "Its tert-butyl group is axial, which strains and weakens the C–Br bond",
+      "Its bromide ionizes faster, giving a more stable carbocation"
+    ],
+    "correctAnswer": 0,
+    "explanation": "E2 requires the leaving group and a β-hydrogen to be anti-periplanar, which in a cyclohexane chair means both must be axial. With tert-butyl locked equatorial, a cis-1,4 relationship places bromine axial, already aligned with the axial hydrogens on the neighboring carbons. In the trans isomer bromine is equatorial and no hydrogen is anti to it unless the ring flips to the very unfavorable chair with tert-butyl axial. An equatorial bromine is therefore the slow case, the tert-butyl group is not axial in either isomer, and E2 is concerted, so no carbocation is involved."
+  },
+  {
+    "id": "dd-oc-19",
+    "topic": "mcat-organic-chemistry-carbonyls-mcat",
+    "difficulty": "easy",
+    "question": "Isoamyl acetate, CH₃COOCH₂CH₂CH(CH₃)₂, is the ester responsible for the smell of bananas. A bottle of flavoring that has been stored for years with traces of moisture and acid has lost much of its banana odor and smells of vinegar. Which two compounds have formed?",
+    "options": [
+      "Ethanol and 3-methylbutanoic acid",
+      "Acetic acid and 3-methylbutanoic acid",
+      "Ethanol and 3-methylbutan-1-ol",
+      "Acetic acid and 3-methylbutan-1-ol"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Ester hydrolysis breaks the bond between the acyl carbon and the alkoxy oxygen: the acyl part (CH₃CO–) becomes the carboxylic acid, acetic acid (the acid in vinegar), and the alkoxy part becomes the alcohol, 3-methylbutan-1-ol. Ethanol with 3-methylbutanoic acid assigns the carbonyl to the wrong side of the ester oxygen. Hydrolysis gives one acid and one alcohol, so two acids or two alcohols cannot both come from a single ester and water."
+  },
+  {
+    "id": "dd-oc-20",
+    "topic": "mcat-organic-chemistry-carbonyls-mcat",
+    "difficulty": "hard",
+    "question": "N-Ethylpropanamide, CH₃CH₂CONHCH₂CH₃, is heated for several hours in a large excess of aqueous HCl until no amide remains. Which pair of species is present in the acidic solution at the end of the reaction?",
+    "options": [
+      "Propanoate ion and ethylamine",
+      "Propanoic acid and ethylamine",
+      "Propanoic acid and ethylammonium ion",
+      "Propanoate ion and ethylammonium ion"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Hydrolysis cleaves the bond between the carbonyl carbon and nitrogen, giving the carboxylic acid from the acyl part and the amine from the nitrogen part. In strongly acidic solution the pH is far below the pKa of propanoic acid (about 5), so the acid stays protonated, and far below the pKa of ethylammonium (about 11), so the amine is protonated. Propanoate with neutral ethylamine is what hydrolysis in aqueous NaOH would give. The other two pairs assign one of the protonation states as if the solution were basic."
+  },
+  {
+    "id": "dd-oc-21",
+    "topic": "mcat-organic-chemistry-carbonyls-mcat",
+    "difficulty": "hard",
+    "question": "Heptane-2,6-dione, CH₃CO(CH₂)₃COCH₃, is heated with aqueous NaOH and undergoes an intramolecular aldol condensation to give a single cyclic enone in high yield. Which description of the ring-forming step is correct?",
+    "options": [
+      "A six-membered ring, from the C1 enolate attacking C6",
+      "A four-membered ring, from the C3 enolate attacking C6",
+      "A five-membered ring, from the C1 enolate attacking C5",
+      "A seven-membered ring, from the C1 enolate attacking C7"
+    ],
+    "correctAnswer": 0,
+    "explanation": "An enolate carbon must attack a carbonyl carbon, and the carbonyls are C2 and C6. Deprotonating the C1 methyl gives an enolate whose attack on C6 closes a ring containing C1 through C6, a strain-free six-membered ring; dehydration then gives 3-methylcyclohex-2-enone. The C3 enolate attacking C6 would give a highly strained four-membered ring, so that pathway reverses instead of proceeding. C5 and C7 are not carbonyl carbons, so neither can serve as the electrophile."
+  },
+  {
+    "id": "dd-oc-22",
+    "topic": "mcat-organic-chemistry-carbonyls-mcat",
+    "difficulty": "medium",
+    "question": "Ethyl benzoate is synthesized with an ¹⁸O label in the single-bonded (ethoxy) oxygen, C₆H₅C(=O)–¹⁸O–CH₂CH₃, and is then hydrolyzed completely with unlabeled aqueous NaOH. Where is the ¹⁸O found after the reaction?",
+    "options": [
+      "In the carbonyl oxygen of the benzoate ion",
+      "In the hydroxyl oxygen of the ethanol",
+      "In the hydroxide ion or water of the solvent",
+      "Shared equally by the two benzoate oxygens"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Hydroxide attacks the carbonyl carbon to give a tetrahedral intermediate, which collapses by breaking the bond between the acyl carbon and the ethoxy oxygen. The labeled oxygen therefore leaves attached to the ethyl group and ends up in ethanol. Finding the label in benzoate, on one oxygen or shared between both, would require cleavage of the O–CH₂ bond (attack on the ethyl carbon), which is not how ester hydrolysis proceeds. The label does not pass to the solvent because the ethoxy oxygen never separates from its ethyl carbon."
+  },
+  {
+    "id": "dd-oc-23",
+    "topic": "mcat-organic-chemistry-carbonyls-mcat",
+    "difficulty": "medium",
+    "question": "3-Methylbutan-2-one, CH₃COCH(CH₃)₂, is stirred for a long time in a large excess of D₂O containing a catalytic amount of NaOD. How many hydrogen atoms per molecule are replaced by deuterium?",
+    "options": [
+      "1",
+      "3",
+      "4",
+      "6"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Base removes only hydrogens on carbons α to the carbonyl, because only those give a resonance-stabilized enolate; the enolate is then reprotonated by D₂O, and repetition exchanges every α-hydrogen. The methyl group attached to the carbonyl has 3 α-hydrogens and the CH on the other side has 1, for a total of 4. An answer of 3 or 1 counts only one side of the carbonyl. An answer of 6 counts the two methyl groups of the isopropyl unit, but those hydrogens are β and not acidic."
+  },
+  {
+    "id": "dd-oc-24",
+    "topic": "mcat-organic-chemistry-carbonyls-mcat",
+    "difficulty": "medium",
+    "question": "A pure sample of 5-hydroxypentanal, HOCH₂CH₂CH₂CH₂CHO, is dissolved in an inert solvent. Its IR spectrum shows only a very weak C=O stretching band, even though no oxidation, reduction or reaction with the solvent has taken place. What best accounts for the weak carbonyl band?",
+    "options": [
+      "The molecule cyclizes to a five-membered lactone",
+      "The molecule converts almost fully to its enol",
+      "The molecule loses water to give a conjugated alkene",
+      "The molecule cyclizes to a six-membered hemiacetal"
+    ],
+    "correctAnswer": 3,
+    "explanation": "An alcohol adds reversibly to an aldehyde to give a hemiacetal, and when both groups are in one molecule and a five- or six-membered ring results, the cyclic form is favored. Here the C5 oxygen attacks C1 to give a six-membered ring containing five carbons and one oxygen, which has no C=O, just as glucose exists mainly as a cyclic hemiacetal. A lactone is a cyclic ester; forming one would require oxidation and it would show a strong C=O band. Simple aldehydes contain only a trace of enol at equilibrium. Dehydration would not remove the carbonyl group."
+  },
+  {
+    "id": "dd-oc-25",
+    "topic": "mcat-organic-chemistry-spectroscopy-mcat",
+    "difficulty": "easy",
+    "question": "Ethyl hexanoate, CH₃(CH₂)₄COOCH₂CH₃, is reduced with LiAlH₄ and worked up, and the volatile ethanol is removed. A chemist compares the IR spectrum of the product, hexan-1-ol, with that of the starting ester. Which change confirms that the reduction went to completion?",
+    "options": [
+      "A new sharp band near 1735 cm⁻¹ and loss of a broad band near 3300 cm⁻¹",
+      "A new sharp band near 2250 cm⁻¹ and loss of a strong band near 1735 cm⁻¹",
+      "A new broad band near 3300 cm⁻¹ and loss of a strong band near 1735 cm⁻¹",
+      "A new broad band near 3300 cm⁻¹ and loss of a sharp band near 2250 cm⁻¹"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The ester C=O stretch is a strong band near 1735 cm⁻¹; it must vanish when the ester is consumed. The alcohol product shows a broad, hydrogen-bonded O–H stretch near 3300 cm⁻¹ that the ester lacks. Gaining the 1735 band and losing the 3300 band describes the reverse process (an alcohol becoming a carbonyl compound). Bands near 2250 cm⁻¹ belong to triple bonds such as C≡N, which neither compound contains."
+  },
+  {
+    "id": "dd-oc-26",
+    "topic": "mcat-organic-chemistry-spectroscopy-mcat",
+    "difficulty": "hard",
+    "question": "An unknown alkyl bromide of formula C₄H₉Br gives a ¹H NMR spectrum with three signals: a doublet at δ 1.0 (6H), a multiplet at δ 2.0 (1H) and a doublet at δ 3.3 (2H). Which compound is the unknown?",
+    "options": [
+      "1-Bromo-2-methylpropane",
+      "2-Bromo-2-methylpropane",
+      "1-Bromobutane",
+      "2-Bromobutane"
+    ],
+    "correctAnswer": 0,
+    "explanation": "A 6H doublet is two equivalent methyl groups on a carbon bearing one hydrogen, an isopropyl unit. The 2H doublet at δ 3.3 is a CH₂ attached to bromine with a single neighboring hydrogen, so the structure is (CH₃)₂CHCH₂Br, 1-bromo-2-methylpropane. 2-Bromo-2-methylpropane has nine equivalent hydrogens and gives one singlet. 1-Bromobutane would show four signals, with its CH₂Br as a triplet and a 3H methyl triplet. 2-Bromobutane would also show four signals, with a 1H signal (CHBr) furthest downfield instead of a 2H signal."
+  },
+  {
+    "id": "dd-oc-27",
+    "topic": "mcat-organic-chemistry-spectroscopy-mcat",
+    "difficulty": "medium",
+    "question": "A student records the ¹H NMR spectrum of 1,1-dichloroethane, CH₃CHCl₂, to confirm its identity. Which description matches the spectrum that should be observed?",
+    "options": [
+      "A singlet (3H) upfield and a singlet (1H) downfield",
+      "A quartet (3H) upfield and a doublet (1H) downfield",
+      "A doublet (3H) downfield and a quartet (1H) upfield",
+      "A doublet (3H) upfield and a quartet (1H) downfield"
+    ],
+    "correctAnswer": 3,
+    "explanation": "By the n + 1 rule, the three methyl hydrogens have one neighbor and appear as a doublet, while the single CH hydrogen has three neighbors and appears as a quartet. The CH hydrogen sits on the carbon bearing two electronegative chlorines, so it is strongly deshielded and lies downfield (about δ 5.9) of the methyl doublet (about δ 2.1). Assigning the quartet to the 3H signal confuses a signal's own hydrogen count with its number of neighbors. Two singlets ignores coupling between the adjacent carbons, and placing the CH upfield reverses the deshielding effect of chlorine."
+  },
+  {
+    "id": "dd-oc-28",
+    "topic": "mcat-organic-chemistry-spectroscopy-mcat",
+    "difficulty": "medium",
+    "question": "The mass spectrum of a monosubstituted benzene, C₆H₅X, shows two molecular-ion peaks of nearly equal height at m/z 156 and m/z 158, and no significant peak at higher m/z. Which compound is it? (Atomic masses: H = 1, C = 12.)",
+    "options": [
+      "Chlorobenzene",
+      "Bromobenzene",
+      "Iodobenzene",
+      "Benzenethiol"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Bromine occurs as ⁷⁹Br and ⁸¹Br in about a 1:1 ratio, so a compound with one bromine shows M and M + 2 peaks of nearly equal height. The phenyl group has mass 77, and 77 + 79 = 156 and 77 + 81 = 158, matching the data. Chlorine (³⁵Cl and ³⁷Cl, about 3:1) would give peaks at 112 and 114 in a 3:1 height ratio. Iodine has a single stable isotope and would give one molecular ion at 204. Benzenethiol would show its molecular ion at 110 with only a small M + 2 peak from ³⁴S."
+  },
+  {
+    "id": "dd-oc-29",
+    "topic": "mcat-organic-chemistry-spectroscopy-mcat",
+    "difficulty": "easy",
+    "question": "An acid-base indicator has its absorption maximum at 280 nm in acidic solution. In basic solution it loses a proton, its conjugated π system becomes longer, and the absorption maximum moves to 550 nm. How does the solution look to the eye before and after base is added?",
+    "options": [
+      "Colorless before and colored after, since only 550 nm is visible light",
+      "Colored before and colorless after, since only 280 nm is visible light",
+      "Colored in both cases, since both wavelengths are visible light",
+      "Colorless in both cases, since neither wavelength is visible light"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Visible light spans roughly 400 to 700 nm. Absorption at 280 nm is in the ultraviolet, so the acidic form removes no visible light and looks colorless. Extending the conjugation lowers the energy gap for the π to π* transition and moves the absorption to 550 nm (green light), so the basic form absorbs visible light and appears colored (the complementary color, red-violet). The other choices place 280 nm inside the visible range or 550 nm outside it."
+  },
+  {
+    "id": "dd-oc-30",
+    "topic": "mcat-organic-chemistry-spectroscopy-mcat",
+    "difficulty": "hard",
+    "question": "An unknown of formula C₄H₈O shows IR bands at 1725 cm⁻¹ (strong) and 2720 cm⁻¹. Its ¹H NMR spectrum has a doublet at δ 1.1 (6H), a multiplet at δ 2.4 (1H) and a doublet at δ 9.6 (1H). Which compound is the unknown?",
+    "options": [
+      "Butanal",
+      "Butan-2-one",
+      "2-Methylpropanal",
+      "Tetrahydrofuran"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The C=O band with a C–H band near 2720 cm⁻¹ and a 1H signal near δ 9.6 identify an aldehyde. The 6H doublet is two equivalent methyl groups on a CH, and the aldehyde hydrogen is a doublet because it has exactly one neighboring hydrogen: (CH₃)₂CHCHO, 2-methylpropanal. Butanal is also an aldehyde, but its CHO hydrogen would be a triplet (two neighbors) and it has a 3H triplet, not a 6H doublet. Butan-2-one has no signal near δ 9.6 and no 2720 cm⁻¹ band. Tetrahydrofuran has no carbonyl group at all."
+  },
+  {
+    "id": "dd-oc-31",
+    "topic": "mcat-lab-methods-mcat",
+    "difficulty": "medium",
+    "question": "A compound has a partition coefficient K = 2.0, defined as its concentration in diethyl ether divided by its concentration in water at equilibrium. A 100 mL aqueous solution containing 12 g of the compound is extracted with two successive 50 mL portions of ether. How much compound remains in the water?",
+    "options": [
+      "1.3 g",
+      "3.0 g",
+      "4.0 g",
+      "6.0 g"
+    ],
+    "correctAnswer": 1,
+    "explanation": "For one 50 mL portion: (x/50)/((12 − x)/100) = 2.0 gives x = 6.0 g extracted, so half of the compound remains each time. After two portions, 12 g × ½ × ½ = 3.0 g remains. The value 6.0 g is what remains after only the first portion. The value 4.0 g is what a single 100 mL extraction would leave (one-third remains), showing that two smaller portions remove more. The value 1.3 g wrongly applies that one-third factor to each of the 50 mL portions."
+  },
+  {
+    "id": "dd-oc-32",
+    "topic": "mcat-molecular-biology-biotechnology-mcat",
+    "difficulty": "medium",
+    "question": "A circular plasmid of 6.0 kb contains one EcoRI site and one BamHI site, located 1.5 kb apart. The plasmid is digested to completion with both enzymes, and the products are separated on an agarose gel. What is observed after staining?",
+    "options": [
+      "Two bands; the 4.5 kb band lies nearer the positive electrode",
+      "Three bands; the 1.5 kb band lies nearer the positive electrode",
+      "Two bands; the 1.5 kb band lies nearer the negative electrode",
+      "Two bands; the 1.5 kb band lies nearer the positive electrode"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Cutting a circle at two sites gives two linear fragments, here 1.5 kb and 4.5 kb (only a linear molecule would give three pieces from two cuts). DNA is negatively charged because of its phosphate backbone, so it migrates toward the positive electrode, and the gel matrix slows large fragments more than small ones. The 1.5 kb fragment therefore travels farther and ends up nearer the positive electrode. Placing the 4.5 kb band farther along, or the 1.5 kb band nearer the negative electrode, reverses the size dependence."
+  },
+  {
+    "id": "dd-oc-33",
+    "topic": "mcat-lab-methods-mcat",
+    "difficulty": "easy",
+    "question": "A reaction is followed on silica gel TLC plates developed in the same solvent. The pure starting material gives a spot at Rf 0.60. After 1 h the reaction mixture shows spots at Rf 0.60 and Rf 0.25; after 3 h it shows only the spot at Rf 0.25. What can be concluded?",
+    "options": [
+      "It is complete at 3 h; the product is less polar than the starting material",
+      "It is incomplete at 3 h; the product is more polar than the starting material",
+      "It is complete at 3 h; the product is more polar than the starting material",
+      "It is incomplete at 3 h; the product is less polar than the starting material"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The spot at Rf 0.60 is starting material; its absence at 3 h shows that the starting material has been consumed. The new spot at Rf 0.25 is the product. On polar silica gel, more polar compounds adsorb more strongly and travel a shorter distance, so the lower Rf means the product is more polar than the starting material. Calling the reaction incomplete ignores the missing starting-material spot, and calling the product less polar reverses the relationship between polarity and Rf on silica."
+  },
+  {
+    "id": "dd-oc-34",
+    "topic": "mcat-lab-methods-mcat",
+    "difficulty": "hard",
+    "question": "A purified protein behaves as a single 180 kDa species on a native size-exclusion column. On SDS-PAGE without a reducing agent it gives one band at 90 kDa; with β-mercaptoethanol added it gives two bands, at 60 kDa and 30 kDa. Which structure is most consistent with these results?",
+    "options": [
+      "Two 90 kDa units, each a 60 kDa chain disulfide-bonded to a 30 kDa chain",
+      "Two 60 kDa chains and two 30 kDa chains, all joined by disulfide bonds",
+      "Three 60 kDa chains associated only through noncovalent interactions",
+      "Two 90 kDa chains, each cleaved by the reducing agent at a peptide bond"
+    ],
+    "correctAnswer": 0,
+    "explanation": "SDS disrupts noncovalent association but not disulfide bonds, so the shift from 180 kDa (native) to 90 kDa means two 90 kDa units are held together noncovalently. β-Mercaptoethanol reduces disulfide bonds, and the split of 90 kDa into 60 + 30 kDa shows that each unit is a 60 kDa chain disulfide-linked to a 30 kDa chain. If all four chains were disulfide-linked, the nonreducing gel would still show 180 kDa. Three 60 kDa chains would give a 60 kDa band without reducing agent and no 30 kDa band. Reducing agents break S–S bonds, not peptide bonds."
+  },
+  {
+    "id": "dd-oc-35",
+    "topic": "mcat-lab-methods-mcat",
+    "difficulty": "medium",
+    "question": "A protein with an isoelectric point (pI) of 8.0 is bound to a cation-exchange column, whose resin carries fixed negative charges, in a low-salt buffer at pH 6.0. The researcher wants to release the protein without adding salt. Which change to the buffer will elute it?",
+    "options": [
+      "Keep the pH at 6.0 and double the volume of the wash",
+      "Lower the buffer pH to 4.5 at the same low salt level",
+      "Raise the buffer pH to 9.5 at the same low salt level",
+      "Keep the pH at 6.0 and cool the column to 4 °C"
+    ],
+    "correctAnswer": 2,
+    "explanation": "A protein is positively charged when the pH is below its pI and negatively charged when the pH is above it. At pH 6.0 the protein (pI 8.0) is positive and held by the negative resin. Raising the pH to 9.5, above the pI, gives the protein a net negative charge, so it is repelled by the resin and elutes. Lowering the pH to 4.5 makes the protein more positive and binds it more tightly. More of the same buffer or a lower temperature does not change the protein's charge, so the electrostatic attraction remains."
+  },
+  {
+    "id": "dd-oc-36",
+    "topic": "mcat-lab-methods-spectroscopy-assays-mcat",
+    "difficulty": "easy",
+    "question": "A synthetic peptide made only of glycine, alanine, leucine, lysine and glutamate residues is weighed out at 1 mg/mL, yet the solution gives almost no absorbance at 280 nm in a spectrophotometer that reads other proteins correctly. What is the most likely reason?",
+    "options": [
+      "It carries a net positive charge at neutral pH",
+      "Its peptide bonds absorb only in the visible region",
+      "It is too small to scatter ultraviolet light",
+      "It has no aromatic side chains (Trp, Tyr)"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Absorbance of proteins at 280 nm comes almost entirely from the aromatic rings of tryptophan and tyrosine side chains. A peptide lacking these residues is nearly transparent at 280 nm, however concentrated it is, so A₂₈₀ underestimates it. Net charge does not create or remove a chromophore. Peptide bonds absorb in the far UV (around 190 to 220 nm), not in the visible region. Absorbance measurements rely on absorption of light by chromophores, not on scattering by large particles."
+  },
+  {
+    "id": "dd-oc-37",
+    "topic": "mcat-lab-methods-spectroscopy-assays-mcat",
+    "difficulty": "medium",
+    "question": "A liver homogenate is fractionated by differential centrifugation: 600 × g for 10 min, then the supernatant at 10,000 × g for 20 min, then that supernatant at 100,000 × g for 60 min. Each fraction is assayed for succinate dehydrogenase, an enzyme of the citric acid cycle. Where is most of the activity found?",
+    "options": [
+      "The 600 × g pellet",
+      "The 10,000 × g pellet",
+      "The 100,000 × g pellet",
+      "The 100,000 × g supernatant"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Succinate dehydrogenase is bound to the inner mitochondrial membrane, so it marks the mitochondrial fraction. In differential centrifugation the largest, densest particles pellet first: nuclei and unbroken cells at about 600 × g, mitochondria (with lysosomes and peroxisomes) at about 10,000 × g, and small membrane fragments (microsomes) and ribosomes at about 100,000 × g. The final supernatant is the cytosol, which would hold soluble enzymes such as those of glycolysis. Choosing the other fractions places the enzyme in the nucleus, the endoplasmic reticulum or the cytosol."
+  },
+  {
+    "id": "dd-oc-38",
+    "topic": "mcat-lab-methods-spectroscopy-assays-mcat",
+    "difficulty": "medium",
+    "question": "For double-stranded DNA in a 1 cm cuvette, an absorbance of 1.0 at 260 nm corresponds to 50 µg/mL. A plasmid preparation is diluted 1:20 (1 part sample plus 19 parts buffer), and the diluted solution gives an absorbance of 0.40 at 260 nm. What is the DNA concentration of the undiluted preparation?",
+    "options": [
+      "1.0 µg/mL",
+      "20 µg/mL",
+      "400 µg/mL",
+      "2,500 µg/mL"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Absorbance is proportional to concentration, so the diluted solution contains 0.40 × 50 = 20 µg/mL. The original preparation is 20 times more concentrated: 20 × 20 = 400 µg/mL. Stopping at 20 µg/mL forgets the dilution factor. The value 1.0 µg/mL divides by the dilution factor instead of multiplying. The value 2,500 µg/mL divides 50 by the absorbance instead of multiplying (50/0.40 × 20)."
+  },
+  {
+    "id": "dd-oc-39",
+    "topic": "mcat-lab-methods-spectroscopy-assays-mcat",
+    "difficulty": "easy",
+    "question": "A virologist has a mixture of two kinds of intact virus particles that have the same diameter and shape but different buoyant densities (1.30 g/mL and 1.40 g/mL) because they package different amounts of nucleic acid. Which method is best suited to separating the two kinds of particles?",
+    "options": [
+      "Differential centrifugation at increasing speeds",
+      "Equilibrium centrifugation in a density gradient",
+      "Size-exclusion chromatography on porous beads",
+      "SDS-polyacrylamide gel electrophoresis"
+    ],
+    "correctAnswer": 1,
+    "explanation": "In equilibrium (isopycnic) density-gradient centrifugation, each particle migrates until it reaches the point in the gradient where the medium's density equals its own, so particles separate by density alone, forming bands at 1.30 and 1.40 g/mL. Differential centrifugation separates mainly by size and is too crude to resolve particles of the same size. Size-exclusion chromatography also separates by size, which is identical here. SDS-PAGE would denature the particles into their individual polypeptides instead of separating intact viruses."
+  },
+  {
+    "id": "dd-oc-40",
+    "topic": "mcat-lab-methods-spectroscopy-assays-mcat",
+    "difficulty": "hard",
+    "question": "Lactate dehydrogenase is assayed in a 1.0 cm cuvette by following the conversion of NADH to NAD⁺ at 340 nm, where only NADH absorbs (ε = 6.0 × 10³ M⁻¹cm⁻¹). The absorbance falls linearly from 0.80 to 0.50 over 5.0 min. What is the rate of NADH consumption?",
+    "options": [
+      "1.0 × 10⁻⁵ M/min",
+      "1.7 × 10⁻⁵ M/min",
+      "2.7 × 10⁻⁵ M/min",
+      "5.0 × 10⁻⁵ M/min"
+    ],
+    "correctAnswer": 0,
+    "explanation": "By the Beer-Lambert law, a change in absorbance corresponds to a change in concentration of ΔA/(εl) = 0.30/(6.0 × 10³ × 1.0) = 5.0 × 10⁻⁵ M. Spread over 5.0 min, the rate is 1.0 × 10⁻⁵ M/min. The value 5.0 × 10⁻⁵ is the total concentration change, not divided by the time. The values 1.7 × 10⁻⁵ and 2.7 × 10⁻⁵ come from using the final absorbance (0.50) or the initial absorbance (0.80) in place of the change in absorbance."
+  }
+]

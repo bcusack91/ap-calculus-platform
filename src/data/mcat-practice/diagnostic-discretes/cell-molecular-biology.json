@@ -1,0 +1,674 @@
+[
+  {
+    "id": "dd-cb-01",
+    "topic": "mcat-cell-biology-organelles-mcat",
+    "difficulty": "medium",
+    "question": "Fibroblasts cultured from a patient synthesize acid hydrolases that are fully active when assayed at pH 5, but the enzymes are found in the culture medium instead of in lysosomes, and the lysosomes are filled with undigested material. Which step is most likely defective in these cells?",
+    "options": [
+      "Cleavage of the hydrolase signal peptides in the rough ER lumen",
+      "Recognition of a KDEL retrieval sequence on the hydrolases",
+      "Tagging of the hydrolases with mannose 6-phosphate in the Golgi",
+      "Attachment of ubiquitin chains to the hydrolases in the cytosol"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Soluble lysosomal enzymes are sorted in the Golgi by a mannose 6-phosphate tag; without it they follow the default secretory route and are released from the cell, which is exactly what is seen. A signal peptide defect would keep the enzymes from entering the ER at all, so they could not be secreted. KDEL retrieval returns resident proteins to the ER and has no role in lysosomal sorting. Ubiquitin marks cytosolic proteins for the proteasome and would lower enzyme levels, not redirect active enzyme to the medium."
+  },
+  {
+    "id": "dd-cb-02",
+    "topic": "mcat-cell-biology-organelles-mcat",
+    "difficulty": "easy",
+    "question": "A researcher treats cultured cells with a drug that depolymerizes microtubules but leaves actin filaments and intermediate filaments intact. Which process will be most directly impaired?",
+    "options": [
+      "Kinesin-driven movement of secretory vesicles to the cell periphery",
+      "Actin-driven extension of lamellipodia at the cell's leading edge",
+      "Keratin-based resistance of the cell sheet to mechanical stretch",
+      "Myosin-driven constriction of the contractile ring at cytokinesis"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Kinesin walks along microtubules toward their plus ends at the cell periphery, so removing the tracks stops long-range vesicle transport. The contractile ring and lamellipodia are built from actin (with myosin II in the ring), so choosing either confuses microfilament functions with microtubule functions. Keratin is an intermediate filament protein that gives tensile strength and does not depend on microtubules."
+  },
+  {
+    "id": "dd-cb-03",
+    "topic": "mcat-cell-biology-organelles-mcat",
+    "difficulty": "hard",
+    "question": "A researcher engineers a soluble protein that carries an N-terminal ER signal sequence and, in the middle of the chain, a functional nuclear localization signal (NLS). It has no transmembrane segment and no retention signal. When the gene is expressed in mammalian cells, where will most of the protein be found?",
+    "options": [
+      "In the ER membrane, because the NLS acts as a stop-transfer anchor",
+      "In the nucleus, because the NLS is still present after ER import",
+      "In the cytosol, because the two signals cancel each other out",
+      "Outside the cell, because the signal sequence acts during translation"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The signal recognition particle binds the ER signal sequence as soon as it emerges from the ribosome, so the chain is threaded into the ER lumen as it is made and is never exposed to the cytosol. Nuclear import receptors work in the cytosol on finished proteins, so the NLS is never read; with no retention signal, the soluble protein follows the default pathway and is secreted. Choosing the nucleus ignores the timing of the two sorting steps, signals do not cancel, and an NLS is a short basic sequence, not a hydrophobic membrane anchor."
+  },
+  {
+    "id": "dd-cb-04",
+    "topic": "mcat-cell-biology-organelles-mcat",
+    "difficulty": "easy",
+    "question": "Rats are given a barbiturate daily for a week. Their hepatocytes then inactivate the drug much faster than before, and electron micrographs show a marked expansion of a membrane system that carries no ribosomes. Which organelle has expanded, and what is its relevant function?",
+    "options": [
+      "Rough ER, which synthesizes secreted proteins",
+      "Smooth ER, which houses drug-metabolizing enzymes",
+      "Golgi apparatus, which sorts and packages proteins",
+      "Lysosomes, which digest material taken up by the cell"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The smooth ER of liver cells holds the oxidative enzymes that detoxify lipid-soluble drugs, and repeated exposure to a drug makes this ribosome-free membrane system proliferate, which speeds drug inactivation (one basis of tolerance). The rough ER is studded with ribosomes, so it does not fit the micrographs. The Golgi modifies and sorts proteins and the lysosome degrades macromolecules; neither is the site of drug-metabolizing enzymes."
+  },
+  {
+    "id": "dd-cb-05",
+    "topic": "mcat-cell-biology-membrane-transport-mcat",
+    "difficulty": "medium",
+    "question": "Ouabain inhibits the Na⁺/K⁺-ATPase. When ouabain is applied to the basolateral side of intestinal epithelial cells, uptake of glucose from the lumen through the apical Na⁺-glucose cotransporter (SGLT1) falls sharply within minutes, even though ouabain does not bind SGLT1. What best explains this result?",
+    "options": [
+      "The K⁺ gradient that drives glucose uptake has reversed",
+      "The Na⁺ gradient that drives glucose uptake has run down",
+      "GLUT2 in the basolateral membrane now exports Na⁺ instead",
+      "SGLT1 can no longer hydrolyze ATP to move glucose uphill"
+    ],
+    "correctAnswer": 1,
+    "explanation": "SGLT1 is a secondary active transporter: it moves glucose uphill by coupling it to Na⁺ flowing down the gradient that the Na⁺/K⁺-ATPase maintains. With the pump blocked, intracellular Na⁺ rises, the gradient collapses and cotransport stops. SGLT1 never hydrolyzes ATP itself, which is the error of treating it as a primary pump. Glucose entry is coupled to Na⁺, not K⁺, and GLUT2 is a facilitated glucose carrier that does not transport Na⁺."
+  },
+  {
+    "id": "dd-cb-06",
+    "topic": "mcat-cell-biology-membrane-transport-mcat",
+    "difficulty": "hard",
+    "question": "In an intact sheet of intestinal epithelial cells, SGLT1 is confined to the apical membrane, the Na⁺/K⁺-ATPase and GLUT2 are confined to the basolateral membrane, and glucose is carried through the cells from the apical side to the basal side. A treatment that opens the tight junctions, without changing the amount or activity of any transporter, abolishes this net movement of glucose through the cells. What best explains the result?",
+    "options": [
+      "Desmosomes detach, so the transporters can no longer bind their solutes",
+      "Transporters are released from the bilayer into the surrounding medium",
+      "Gap junctions close, so glucose cannot pass between adjacent cells",
+      "Apical and basolateral proteins intermix, so transport loses direction"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Tight junctions act as a fence in the plane of the membrane: they stop membrane proteins from diffusing between the apical and basolateral domains. Directional transport depends on Na⁺-coupled uptake on one face and facilitated exit on the other, so once the proteins mix, glucose enters and leaves on both sides and net movement stops. Integral proteins stay embedded in the bilayer when junctions open. Gap junctions connect the cytoplasm of neighboring cells and desmosomes provide mechanical attachment; neither sorts transporters or affects solute binding."
+  },
+  {
+    "id": "dd-cb-07",
+    "topic": "mcat-cell-biology-membrane-transport-mcat",
+    "difficulty": "medium",
+    "question": "Uptake of two solutes into cultured cells is measured. The rate for solute X rises linearly with its external concentration over the whole range tested and is unaffected by a structural analog of X. The rate for solute Y levels off at high concentration and is reduced by a structural analog of Y. Neither rate changes when cellular ATP is depleted and ion gradients are abolished. How does each solute most likely cross the membrane?",
+    "options": [
+      "X by simple diffusion; Y by facilitated diffusion",
+      "X by facilitated diffusion; Y by simple diffusion",
+      "X by simple diffusion; Y by primary active transport",
+      "X by facilitated diffusion; Y by secondary active transport"
+    ],
+    "correctAnswer": 0,
+    "explanation": "A rate that never saturates and ignores analogs means no binding site is involved, so X diffuses through the bilayer. Saturation and competition by an analog show that Y uses a limited number of carrier proteins, and its independence from ATP and ion gradients makes that carrier a passive one, which is facilitated diffusion. Reversing the two assignments misreads which curve saturates. Primary active transport would stop without ATP, and secondary active transport would stop without an ion gradient."
+  },
+  {
+    "id": "dd-cb-08",
+    "topic": "mcat-cell-biology-membrane-transport-mcat",
+    "difficulty": "medium",
+    "question": "A mutation alters the cytoplasmic tail of the LDL receptor so that it can no longer associate with adaptor proteins in clathrin-coated pits. The extracellular domain is normal. Compared with cells expressing the normal receptor, cells that make only the mutant receptor will:",
+    "options": [
+      "internalize LDL but fail to release it in endosomes",
+      "take up LDL normally by diffusion through the bilayer",
+      "bind LDL at the surface but fail to internalize it",
+      "fail to bind LDL but internalize the empty receptors"
+    ],
+    "correctAnswer": 2,
+    "explanation": "LDL binding depends on the extracellular domain, which is intact, but receptor-mediated endocytosis requires the cytoplasmic tail to be gathered into clathrin-coated pits by adaptor proteins. The mutant receptors therefore hold LDL at the surface without bringing it in. Loss of binding would need a change in the extracellular domain. Failure to release LDL in endosomes would also need a change in the ligand-binding domain and occurs only after internalization. An LDL particle is far too large to diffuse across a bilayer."
+  },
+  {
+    "id": "dd-cb-09",
+    "topic": "mcat-cell-biology-signaling-mcat",
+    "difficulty": "medium",
+    "question": "Liver cell membranes containing a β-adrenergic receptor, the stimulatory G protein Gs and adenylyl cyclase are incubated with epinephrine and GTPγS, a GTP analog that G proteins bind but cannot hydrolyze. The epinephrine is then washed away. What will be observed?",
+    "options": [
+      "cAMP production stops, because Gα rejoins the βγ subunits at once",
+      "cAMP production stops, because the receptor is no longer occupied",
+      "cAMP production never begins, because activation needs GTP hydrolysis",
+      "cAMP production continues, because Gα cannot inactivate itself"
+    ],
+    "correctAnswer": 3,
+    "explanation": "A G protein is switched on by binding GTP and switched off when the α subunit hydrolyzes that GTP to GDP. With a nonhydrolyzable analog bound, Gα stays active and keeps stimulating adenylyl cyclase even after the hormone is gone. Expecting the signal to stop when the receptor empties overlooks that the receptor is needed only to load the nucleotide. Hydrolysis is the off step, not the activating step, and Gα reassociates with βγ only after it returns to the GDP-bound form."
+  },
+  {
+    "id": "dd-cb-10",
+    "topic": "mcat-cell-biology-signaling-mcat",
+    "difficulty": "easy",
+    "question": "A hormone increases synthesis of an enzyme in target cells only after a delay of several hours, and the response is abolished by an inhibitor of RNA polymerase II. When the hormone is covalently linked to large beads that cannot enter cells, it has no effect. Which description of the hormone's receptor is most consistent with these data?",
+    "options": [
+      "A ligand-gated ion channel in the plasma membrane",
+      "An intracellular protein that binds DNA once hormone is bound",
+      "A cell-surface receptor coupled to a heterotrimeric G protein",
+      "A transmembrane receptor with intrinsic tyrosine kinase activity"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The hormone must enter the cell to act, and its slow effect requires new transcription: the pattern of a lipid-soluble hormone, such as a steroid, whose receptor is an intracellular ligand-activated transcription factor. Ion channels, G protein-coupled receptors and receptor tyrosine kinases all bind ligand at the cell surface, so a bead-bound hormone would still activate them, and their first effects appear within seconds to minutes."
+  },
+  {
+    "id": "dd-cb-11",
+    "topic": "mcat-cell-biology-signaling-mcat",
+    "difficulty": "hard",
+    "question": "Cells that express a normal receptor tyrosine kinase are engineered to also produce, in large excess, a truncated version that has normal extracellular and transmembrane domains but no cytoplasmic kinase domain. Growth factor binding per receptor is normal, yet downstream signaling nearly disappears. What best explains the loss of signaling?",
+    "options": [
+      "Truncated receptors hydrolyze the GTP on Ras before it can relay the signal",
+      "Normal receptors are destroyed when the truncated ones enter the nucleus",
+      "Normal receptors pair with truncated ones and are not cross-phosphorylated",
+      "Truncated receptors use up the ATP that normal receptors need for catalysis"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Receptor tyrosine kinases are activated when ligand brings two receptors together and each kinase domain phosphorylates its partner. When truncated receptors are in excess, most normal receptors dimerize with a partner that has no kinase, so the normal receptor is never phosphorylated and cannot recruit signaling proteins (a dominant-negative effect). A receptor without a kinase domain cannot consume ATP, has no GTPase activity toward Ras, and remains a plasma membrane protein."
+  },
+  {
+    "id": "dd-cb-12",
+    "topic": "mcat-cell-biology-signaling-mcat",
+    "difficulty": "medium",
+    "question": "Liver cells are given a brief pulse of glucagon, whose receptor signals through a stimulatory G protein. In a second dish, the cells also receive a drug that inhibits cAMP phosphodiesterase. Compared with the first dish, glycogen breakdown in the second dish will be:",
+    "options": [
+      "greater and longer lasting, because cAMP is degraded more slowly",
+      "abolished, because protein kinase A requires AMP for its activation",
+      "smaller and shorter lived, because cAMP is produced more slowly",
+      "unchanged, because phosphodiesterase acts upstream of the receptor"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Glucagon raises cAMP, which activates protein kinase A and, through it, glycogen breakdown; the signal ends when phosphodiesterase converts cAMP to AMP. Blocking phosphodiesterase lets cAMP build up higher and persist longer, so the response is amplified and prolonged. The drug does not affect adenylyl cyclase, so cAMP production is not slowed. Phosphodiesterase acts downstream of the receptor, on the second messenger, and protein kinase A is activated by cAMP, not by its breakdown product."
+  },
+  {
+    "id": "dd-cb-13",
+    "topic": "mcat-cell-biology-cell-cycle-mcat",
+    "difficulty": "medium",
+    "question": "An asynchronous culture of normal fibroblasts is switched to medium lacking growth factors. Cells that were in S, G₂ or mitosis at the time of the switch complete their current cycle. Two days later, the DNA content of the cells is measured (2C is the content of a diploid cell before replication). Most cells will:",
+    "options": [
+      "have 2C DNA content and be arrested in G₁/G₀",
+      "have 4C DNA content and be arrested in G₂",
+      "have between 2C and 4C DNA and be stalled in S phase",
+      "have 4C DNA content and be arrested at metaphase"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Growth factors are needed to pass the restriction point in G₁. Cells already past it finish S, G₂ and mitosis, but every cell then stops in the following G₁ (or enters G₀) with unreplicated, 2C DNA. A G₂ arrest with 4C DNA results from DNA damage or incomplete replication, not from growth factor withdrawal. Stalling within S phase would require a block to DNA synthesis, and a metaphase arrest would require a spindle defect."
+  },
+  {
+    "id": "dd-cb-14",
+    "topic": "mcat-cell-biology-cell-cycle-mcat",
+    "difficulty": "medium",
+    "question": "A viral protein binds the retinoblastoma protein (Rb) in host cells and prevents Rb from binding its normal partners. What is the most likely consequence for an infected cell that is receiving no growth factor signals?",
+    "options": [
+      "Cyclin D-CDK4 is inhibited, so Rb can no longer be phosphorylated",
+      "p53 is degraded with Rb, so the cell skips S phase and enters mitosis",
+      "E2F is free to activate S-phase genes, so the cell enters S phase",
+      "E2F stays bound and inactive, so the cell remains arrested in G₁"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Unphosphorylated Rb holds the transcription factor E2F inactive until growth factor signaling leads cyclin-CDK complexes to phosphorylate Rb. A viral protein that occupies Rb releases E2F without any growth signal, so genes for DNA replication are switched on and the cell passes the G₁/S restriction point. Continued arrest is what happens when Rb is functional. The viral protein acts on Rb, not on cyclin D-CDK4, and loss of Rb function does not remove p53 or let a cell bypass S phase."
+  },
+  {
+    "id": "dd-cb-15",
+    "topic": "mcat-cell-biology-cell-cycle-mcat",
+    "difficulty": "medium",
+    "question": "Lymphocytes engineered to overexpress Bcl-2 survive doses of radiation that kill normal lymphocytes, although their DNA is damaged to the same extent and p53 is activated normally. Which observation would be expected in the irradiated Bcl-2-overexpressing cells?",
+    "options": [
+      "Phosphatidylserine flips to the outer membrane leaflet",
+      "Cytochrome c remains inside the mitochondria",
+      "Caspase-3 is cleaved to its active form in the cytosol",
+      "DNA is cut into nucleosome-sized fragments"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Bcl-2 is an anti-apoptotic protein that keeps the outer mitochondrial membrane intact, so cytochrome c is not released and the intrinsic pathway is blocked downstream of p53. Without cytosolic cytochrome c the apoptosome does not form and executioner caspases such as caspase-3 stay inactive. DNA laddering and exposure of phosphatidylserine on the cell surface are later events that depend on active caspases, so each would be seen in dying normal cells, not in the surviving cells."
+  },
+  {
+    "id": "dd-cb-16",
+    "topic": "mcat-cell-biology-cell-cycle-mcat",
+    "difficulty": "hard",
+    "question": "In a species with 2n = 8, a diploid cell in G₁ contains 4 pg of nuclear DNA. How many chromosomes and how much nuclear DNA does one cell from this organism contain at metaphase of meiosis II?",
+    "options": [
+      "4 chromosomes and 2 pg of DNA",
+      "8 chromosomes and 4 pg of DNA",
+      "8 chromosomes and 8 pg of DNA",
+      "4 chromosomes and 4 pg of DNA"
+    ],
+    "correctAnswer": 3,
+    "explanation": "S phase doubles the DNA to 8 pg, and meiosis I separates homologs, giving each daughter cell 4 chromosomes and half of the DNA, 4 pg. At metaphase II each of those 4 chromosomes still has two sister chromatids, so the cell holds 4 pg. The 2 pg value is reached only after sister chromatids separate and the cell divides again. Eight chromosomes with 4 pg describes the G₁ cell, and eight chromosomes with 8 pg describes a cell in G₂ or in meiosis I."
+  },
+  {
+    "id": "dd-cb-17",
+    "topic": "mcat-molecular-biology-dna-replication-mcat",
+    "difficulty": "easy",
+    "question": "A nucleoside analog is converted in cells to a triphosphate that DNA polymerase accepts as a substrate, but the analog has a hydrogen in place of the 3′-hydroxyl group on its sugar. What happens when the polymerase incorporates this analog into a growing strand?",
+    "options": [
+      "The analog mispairs and causes a base substitution",
+      "The strand continues past the analog at a faster rate",
+      "Elongation of that strand stops at the analog",
+      "The strand continues to grow from its 5′ end instead"
+    ],
+    "correctAnswer": 2,
+    "explanation": "DNA polymerase extends a strand by joining the 3′-OH of the last nucleotide to the 5′-phosphate of the incoming one. An analog with no 3′-OH can be added, but nothing can be attached after it, so the chain terminates. Polymerases cannot add to a 5′ end. The change is in the sugar, not the base, so pairing is unaffected, and nothing about a missing hydroxyl group could speed synthesis."
+  },
+  {
+    "id": "dd-cb-18",
+    "topic": "mcat-molecular-biology-dna-replication-mcat",
+    "difficulty": "medium",
+    "question": "A telomerase inhibitor is added to a culture of cancer cells that depend on telomerase. The cells continue to divide at a normal rate for about 30 generations and only then stop dividing. What best explains the delay?",
+    "options": [
+      "Each division deletes a centromere until chromosomes cannot attach",
+      "Each division removes one origin of replication until none remain",
+      "Each division leaves more primers in place until ligase is exhausted",
+      "Each division trims the telomeres until they reach a critical length"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Without telomerase, the lagging strand cannot be completed at the very end of a linear chromosome, so a short stretch of telomere is lost at every replication. The noncoding repeats act as a buffer, and division stops only when they become critically short, many generations later. Origins and centromeres are internal sequences that are copied in full and are not lost at the ends. Primers are still removed normally; the end-replication problem is a gap that cannot be filled, not an accumulation of primers."
+  },
+  {
+    "id": "dd-cb-19",
+    "topic": "mcat-molecular-biology-dna-replication-mcat",
+    "difficulty": "hard",
+    "question": "In E. coli, Dam methylase methylates adenines in GATC sequences, but a newly made strand remains unmethylated for a few minutes after replication. A mutant lacking Dam methylase has an elevated mutation rate even though all of its mismatch repair proteins are functional. What best explains this?",
+    "options": [
+      "Repair enzymes cannot detect the distortion that a mismatch causes",
+      "Repair enzymes cannot tell the new strand from the template strand",
+      "DNA polymerase III has lost its 3′→5′ proofreading activity",
+      "Thymine dimers can no longer be excised after exposure to UV light"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Mismatch repair must remove the incorrect base, which lies on the new strand; E. coli identifies that strand because it is temporarily unmethylated while the template is methylated. With no methylation on either strand, the system picks a strand at random and half the time makes the error permanent. Mismatch detection itself is intact because the repair proteins are functional. Proofreading belongs to the polymerase and is unaffected, and thymine dimers are handled by nucleotide excision repair, a separate pathway."
+  },
+  {
+    "id": "dd-cb-20",
+    "topic": "mcat-molecular-biology-dna-replication-mcat",
+    "difficulty": "medium",
+    "question": "Spontaneous deamination converts cytosine in DNA to uracil. A cell line lacks the glycosylase that removes uracil from DNA. Which type of mutation will accumulate, and which repair pathway is impaired?",
+    "options": [
+      "C·G to T·A substitutions; base excision repair",
+      "C·G to G·C substitutions; base excision repair",
+      "C·G to G·C substitutions; mismatch repair",
+      "C·G to T·A substitutions; nucleotide excision repair"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Uracil pairs with adenine, so if it is not removed, replication places A opposite it and the next round gives a T·A pair where C·G used to be. Removal of a single damaged base by a glycosylase, followed by cutting of the backbone, gap filling and ligation, is base excision repair. Nucleotide excision repair removes bulky, helix-distorting lesions such as thymine dimers. A C·G to G·C change would require uracil to pair with cytosine, which it does not."
+  },
+  {
+    "id": "dd-cb-21",
+    "topic": "mcat-molecular-biology-transcription-mcat",
+    "difficulty": "medium",
+    "question": "At low concentration, the toxin α-amanitin inhibits RNA polymerase II without affecting RNA polymerases I and III. Cells are given this dose together with radiolabeled uridine for a short period. Newly synthesized (labeled) RNA of which type will be most reduced?",
+    "options": [
+      "The 5S ribosomal RNA",
+      "Precursors of protein-coding mRNA",
+      "The 45S precursor of ribosomal RNA",
+      "Precursors of transfer RNA"
+    ],
+    "correctAnswer": 1,
+    "explanation": "RNA polymerase II transcribes protein-coding genes, so labeled pre-mRNA falls first. The large rRNA precursor is made by RNA polymerase I in the nucleolus, and tRNA and 5S rRNA are made by RNA polymerase III, so their synthesis continues at this dose. Choosing one of them mixes up which polymerase makes which class of RNA."
+  },
+  {
+    "id": "dd-cb-22",
+    "topic": "mcat-molecular-biology-transcription-mcat",
+    "difficulty": "medium",
+    "question": "A point mutation changes the invariant GU at the 5′ end of intron 2 of a gene, so the spliceosome no longer recognizes that splice site, and no alternative site is used. Compared with cDNA made from normal mature mRNA, cDNA made from the mutant's mature mRNA will be:",
+    "options": [
+      "longer, because intron 2 sequence is retained",
+      "shorter, because exon 2 is deleted from the gene",
+      "identical in length, differing at a single base",
+      "absent, because transcription cannot begin"
+    ],
+    "correctAnswer": 0,
+    "explanation": "If the 5′ splice site of intron 2 is not recognized and no other site substitutes, the intron stays in the processed transcript, so the mature mRNA and the cDNA copied from it are longer. A splicing mutation does not delete DNA from the gene. The single-base change lies in an intron, which is absent from normal mature mRNA, so the two cDNAs cannot differ by only that base. Splice sites have no role in transcription initiation, which depends on the promoter."
+  },
+  {
+    "id": "dd-cb-23",
+    "topic": "mcat-molecular-biology-transcription-mcat",
+    "difficulty": "medium",
+    "question": "A segment of the template strand of a gene reads 5′-TGGCAT-3′. RNA polymerase transcribes this entire segment. What is the sequence of the RNA produced from it?",
+    "options": [
+      "5′-UGGCAU-3′",
+      "5′-UACGGU-3′",
+      "5′-ACCGUA-3′",
+      "5′-AUGCCA-3′"
+    ],
+    "correctAnswer": 3,
+    "explanation": "RNA is complementary and antiparallel to the template: the polymerase reads the template 3′→5′ (T, A, C, G, G, T) and builds 5′-AUGCCA-3′. Writing 5′-ACCGUA-3′ gives the complementary bases but forgets to reverse the strand polarity. 5′-UGGCAU-3′ copies the template itself with U in place of T, which would be correct only if the given strand were the coding strand. 5′-UACGGU-3′ reverses the template without complementing it."
+  },
+  {
+    "id": "dd-cb-24",
+    "topic": "mcat-molecular-biology-transcription-mcat",
+    "difficulty": "hard",
+    "question": "A single-copy gene is expressed in liver and brain. Nuclear RNA from both tissues contains the same 9.0 kb primary transcript, and Southern blots of genomic DNA from the two tissues are identical. Cytoplasmic mRNA, however, is 2.1 kb in liver and 1.7 kb in brain, and the brain protein lacks an internal segment of about 130 amino acids found in the liver protein. Which mechanism best accounts for the difference?",
+    "options": [
+      "Cleavage of the protein by a protease in brain",
+      "Use of a downstream promoter in brain",
+      "Skipping of an exon during splicing in brain",
+      "Deletion of an exon from the gene in brain"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The DNA and the primary transcript are the same in both tissues, but the mature mRNAs differ by 0.4 kb, which is about 130 codons, so brain cells must leave out an exon when they splice the transcript (alternative splicing). A different promoter would change the length of the primary transcript and would alter the beginning of the protein, not an internal segment. Identical Southern blots rule out a deletion in the gene. Proteolysis would shorten the protein without changing the size of the mRNA."
+  },
+  {
+    "id": "dd-cb-25",
+    "topic": "mcat-molecular-biology-translation-mcat",
+    "difficulty": "medium",
+    "question": "In a gene of 400 codons, one nucleotide is deleted from codon 5 and one nucleotide is inserted into codon 8. Neither change creates a stop codon. Compared with the normal protein, the protein made from this doubly mutant gene will most likely:",
+    "options": [
+      "differ in every residue from position 5 to the C-terminus",
+      "be one residue shorter but otherwise identical",
+      "be missing entirely, because the start codon is out of frame",
+      "differ only in a few residues near its N-terminus"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The deletion shifts the reading frame at codon 5, and the insertion three codons later shifts it back, so only the codons between the two changes are misread and the rest of the protein is normal. A change in every later residue is what the deletion alone would cause. The total number of nucleotides is unchanged, so the protein is not shortened. The start codon lies upstream of both mutations and is unaffected."
+  },
+  {
+    "id": "dd-cb-26",
+    "topic": "mcat-molecular-biology-translation-mcat",
+    "difficulty": "easy",
+    "question": "A bacterium uses all 61 sense codons, yet sequencing of its genome reveals genes for only 40 different tRNA anticodons. Every codon is nonetheless translated accurately. What best explains this?",
+    "options": [
+      "Ribosomes pass over codons with no matching tRNA and stay in frame",
+      "Release factors supply the amino acid at codons with no matching tRNA",
+      "Flexible pairing at the third codon base lets one tRNA read several codons",
+      "Each aminoacyl-tRNA synthetase can attach its amino acid to any tRNA"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Wobble allows the first base of the anticodon to pair with more than one base at the third position of the codon, so a single tRNA can read several synonymous codons and fewer than 61 tRNAs are needed. Synthetases are highly specific for their own tRNAs; if they were not, translation would not be accurate. Ribosomes do not skip codons, and release factors recognize stop codons and end translation instead of adding amino acids."
+  },
+  {
+    "id": "dd-cb-27",
+    "topic": "mcat-molecular-biology-translation-mcat",
+    "difficulty": "medium",
+    "question": "A mature human mRNA with its 5′ cap and poly(A) tail is introduced into E. coli. The RNA is stable and abundant, but no protein is made from it, although the same coding sequence is translated well when it is placed behind a bacterial leader sequence. What is the most likely reason?",
+    "options": [
+      "The mRNA lacks a Shine-Dalgarno sequence to position the 30S subunit",
+      "The mRNA still has introns that bacterial ribosomes cannot remove",
+      "The mRNA begins with AUG, which bacterial initiator tRNA cannot read",
+      "The mRNA has codons for amino acids that bacteria do not possess"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Bacterial ribosomes find the start codon when 16S rRNA in the 30S subunit pairs with a Shine-Dalgarno sequence just upstream; eukaryotic mRNAs rely on the 5′ cap and scanning instead, so the bacterial ribosome cannot initiate on them. AUG is the start codon in both domains. The genetic code and the 20 amino acids are shared, as shown by the fact that the same coding sequence works behind a bacterial leader. A mature mRNA has already had its introns removed, and ribosomes never perform splicing."
+  },
+  {
+    "id": "dd-cb-28",
+    "topic": "mcat-molecular-biology-translation-mcat",
+    "difficulty": "hard",
+    "question": "A bacterial strain cannot grow without histidine because a mutation changed a tyrosine codon (UAC) in a histidine-synthesis gene to UAG. A second mutation, in a gene for $\\text{tRNA}^{\\text{Tyr}}$, changes the anticodon so that it pairs with UAG, and the double mutant grows without histidine. What does the double mutant most likely make from the histidine-synthesis gene?",
+    "options": [
+      "Truncated enzyme that ends at the mutant site",
+      "Full-length enzyme with tyrosine at the mutant site",
+      "Full-length enzyme with histidine at the mutant site",
+      "Messenger RNA in which UAG has reverted to UAC"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The altered tRNA is still charged with tyrosine by its synthetase but now reads the stop codon UAG, so the ribosome inserts tyrosine and continues to the normal end of the gene (nonsense suppression), restoring the original protein. A truncated enzyme is what the single mutant makes and would not restore growth. The tRNA carries tyrosine, not histidine; histidine is the pathway's product, not the amino acid inserted. The second mutation is in a tRNA gene and does not change the mRNA sequence."
+  },
+  {
+    "id": "dd-cb-29",
+    "topic": "mcat-molecular-biology-biotechnology-mcat",
+    "difficulty": "easy",
+    "question": "A PCR is started with 100 double-stranded copies of a target sequence. Assuming that every cycle doubles the number of copies, approximately how many copies are present after 10 cycles?",
+    "options": [
+      "1 × 10⁵",
+      "2 × 10³",
+      "1 × 10⁴",
+      "1 × 10³"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Ten doublings multiply the starting amount by 2¹⁰ = 1,024, or about 10³, so 100 copies become about 1 × 10⁵. An answer of 1 × 10³ multiplies by the number of cycles (100 × 10), treating amplification as linear. An answer of 2 × 10³ uses 100 × 2 × 10, again linear growth. An answer of 1 × 10⁴ uses 10² instead of 2¹⁰ as the amplification factor."
+  },
+  {
+    "id": "dd-cb-30",
+    "topic": "mcat-molecular-biology-biotechnology-mcat",
+    "difficulty": "hard",
+    "question": "A 6 kb circular plasmid is digested with restriction enzymes. EcoRI alone gives a single 6 kb band. BamHI alone gives bands of 4 kb and 2 kb. Digestion with both enzymes together gives bands of 3 kb, 2 kb and 1 kb. Where is the EcoRI site?",
+    "options": [
+      "At a position that coincides with one of the BamHI sites",
+      "In the 4 kb BamHI fragment, 1 kb from one BamHI site",
+      "In the 2 kb BamHI fragment, 1 kb from each BamHI site",
+      "In the 4 kb BamHI fragment, 2 kb from each BamHI site"
+    ],
+    "correctAnswer": 1,
+    "explanation": "One EcoRI band from a circle means a single EcoRI site. In the double digest the 2 kb BamHI fragment survives intact while the 4 kb fragment is replaced by 3 kb and 1 kb pieces, so EcoRI cuts inside the 4 kb fragment, 1 kb from one BamHI site and 3 kb from the other. A cut in the 2 kb fragment would leave a 4 kb band and two 1 kb pieces. A cut in the middle of the 4 kb fragment would give two 2 kb pieces, and a site coinciding with a BamHI site would leave the 4 kb and 2 kb pattern unchanged."
+  },
+  {
+    "id": "dd-cb-31",
+    "topic": "mcat-molecular-biology-biotechnology-mcat",
+    "difficulty": "medium",
+    "question": "A patient lacks a particular enzyme activity. For the gene that encodes the enzyme, a Southern blot shows a normal band, a Northern blot shows mRNA of normal size and abundance, and a Western blot shows no detectable protein. Which defect is most consistent with these results?",
+    "options": [
+      "A deletion that removes the entire gene",
+      "A promoter mutation that prevents transcription",
+      "A point mutation that prevents translation initiation",
+      "A splice-site mutation that removes two exons"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The Southern blot shows the gene is present and the Northern blot shows it is transcribed and processed into an mRNA of normal length, so the block lies after mRNA production: the message is not translated (or the protein is lost at once). A gene deletion would remove the Southern band. A promoter mutation would remove the Northern band. Loss of two exons would give a visibly shorter mRNA on the Northern blot."
+  },
+  {
+    "id": "dd-cb-32",
+    "topic": "mcat-molecular-biology-biotechnology-mcat",
+    "difficulty": "hard",
+    "question": "In a Sanger sequencing experiment, a primer is extended in four reactions, each containing one dideoxynucleotide. Counting the nucleotides added to the primer, the terminated products are: ddATP reaction, 1 and 4; ddCTP reaction, 2; ddGTP reaction, 3 and 6; ddTTP reaction, 5. What is the sequence of the template strand in this region?",
+    "options": [
+      "5′-TGCTAC-3′",
+      "5′-GTAGCA-3′",
+      "5′-ACGATG-3′",
+      "5′-CATCGT-3′"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Reading the products from shortest to longest gives the newly made strand in the 5′→3′ direction: A, C, G, A, T, G. The template is complementary and antiparallel to it: 3′-TGCTAC-5′, which is written 5′-CATCGT-3′. Choosing 5′-ACGATG-3′ reports the new strand instead of the template. 5′-TGCTAC-3′ has the complementary bases but the wrong polarity, and 5′-GTAGCA-3′ is the new strand read backward."
+  },
+  {
+    "id": "dd-cb-33",
+    "topic": "mcat-microbiology-bacteria-mcat",
+    "difficulty": "medium",
+    "question": "In a hypotonic buffer, lysozyme alone rapidly lyses bacterial species X. Species Y is lysed by lysozyme only if EDTA is first added to disrupt its lipopolysaccharide-containing outer layer. Which Gram stain result and envelope structure are expected for species Y?",
+    "options": [
+      "It stains pink, with no peptidoglycan anywhere in its envelope",
+      "It stains pink, with thin peptidoglycan under an outer membrane",
+      "It stains purple, with thick peptidoglycan and teichoic acids",
+      "It stains purple, with thin peptidoglycan and no outer membrane"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Lipopolysaccharide is found only in the outer membrane of Gram-negative bacteria, which shields a thin peptidoglycan layer from lysozyme until the membrane is disrupted. Thin peptidoglycan does not retain crystal violet after the alcohol wash, so the cells take up the pink counterstain. Thick, exposed peptidoglycan with teichoic acids describes species X, the Gram-positive organism. Thin peptidoglycan with no outer membrane does not match an LPS-containing envelope, and a cell with no peptidoglycan would not need lysozyme to lyse."
+  },
+  {
+    "id": "dd-cb-34",
+    "topic": "mcat-microbiology-bacteria-mcat",
+    "difficulty": "easy",
+    "question": "A bacterial isolate is stabbed into a tube of soft agar in which oxygen is plentiful at the top and absent at the bottom. After incubation, growth is seen along the entire stab but is clearly densest near the top. What best describes this organism's metabolism?",
+    "options": [
+      "It requires O₂ and cannot make ATP in its absence",
+      "It ignores O₂ and makes ATP only by fermentation",
+      "It can ferment, but gains more ATP by respiring with O₂",
+      "It is poisoned by O₂ and grows only where none is present"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Growth everywhere shows the organism can live without oxygen, and the heavier growth at the top shows it does better with oxygen, because aerobic respiration yields far more ATP per glucose than fermentation: a facultative anaerobe. An obligate aerobe would grow only at the top. An aerotolerant anaerobe would grow evenly throughout, since oxygen neither helps nor harms it. An obligate anaerobe would grow only at the bottom."
+  },
+  {
+    "id": "dd-cb-35",
+    "topic": "mcat-microbiology-bacteria-mcat",
+    "difficulty": "medium",
+    "question": "A flask is inoculated with 1.0 × 10³ bacteria. The culture shows no increase in cell number for the first 60 minutes (lag phase) and then divides exponentially with a doubling time of 20 minutes. Assuming nutrients remain unlimited, how many cells are present 3 hours after inoculation?",
+    "options": [
+      "6.4 × 10⁴",
+      "3.2 × 10⁴",
+      "6.0 × 10³",
+      "5.1 × 10⁵"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Exponential growth lasts 180 − 60 = 120 minutes, which is 6 doublings, so the count is 1.0 × 10³ × 2⁶ = 6.4 × 10⁴. The value 5.1 × 10⁵ ignores the lag phase and uses 9 doublings. The value 3.2 × 10⁴ miscounts the doublings as 5. The value 6.0 × 10³ multiplies by the number of doublings instead of raising 2 to that power."
+  },
+  {
+    "id": "dd-cb-36",
+    "topic": "mcat-microbiology-viruses-mcat",
+    "difficulty": "hard",
+    "question": "Purified genomic RNA from virus A produces progeny virions when it is introduced alone into host cells. Purified genomic RNA from virus B produces none unless a protein extracted from virus B particles is introduced with it. Neither virus makes DNA at any stage, and host cells contain no enzyme that copies RNA from RNA. Which conclusion is best supported?",
+    "options": [
+      "A's genome is negative-sense and is translated directly by ribosomes",
+      "B's genome is positive-sense and is translated directly by ribosomes",
+      "A's genome is negative-sense and must be copied before translation",
+      "B's genome is negative-sense and must be copied before translation"
+    ],
+    "correctAnswer": 3,
+    "explanation": "A positive-sense genome is itself an mRNA: ribosomes translate it, producing the viral RNA polymerase, so naked RNA is infectious, as with virus A. A negative-sense genome is complementary to mRNA and cannot be translated, so it is useless unless the RNA-dependent RNA polymerase carried in the virion comes with it, as with virus B. Calling B positive-sense leaves its need for a virion protein unexplained. A cannot be negative-sense, because the host has no enzyme to copy it and ribosomes cannot translate a negative strand."
+  },
+  {
+    "id": "dd-cb-37",
+    "topic": "mcat-microbiology-viruses-mcat",
+    "difficulty": "hard",
+    "question": "Cultured cells are infected with a nonenveloped virus, washed, and then broken open at intervals; each lysate is tested for infectious particles. For the first few hours almost no infectious particles are recovered from inside the cells. Lysates made several hours later contain thousands of infectious particles per cell. What best explains the early absence of infectious particles?",
+    "options": [
+      "Entering virions were destroyed, and the cells were infected again later",
+      "Viral genomes have integrated, and the virus has entered a latent state",
+      "Infectious virions are present, but breaking the cells inactivates them",
+      "Entering virions have uncoated, and no new virions are assembled yet"
+    ],
+    "correctAnswer": 3,
+    "explanation": "After entry the capsid is removed so the genome can be expressed and replicated; during this eclipse period the cell contains viral nucleic acid and proteins but no complete particles, so nothing infectious is recovered until progeny are assembled. The cells were washed, so there was no second round of infection. A latent virus would not yield thousands of particles a few hours later. The same lysis method recovers infectious particles at later times, so lysis itself does not inactivate virions."
+  },
+  {
+    "id": "dd-cb-38",
+    "topic": "mcat-microbiology-viruses-mcat",
+    "difficulty": "easy",
+    "question": "Two viruses are treated with a mild detergent that dissolves lipid bilayers but does not denature proteins or damage nucleic acids. Virus P loses all infectivity; virus Q remains fully infectious. Which inference is best supported?",
+    "options": [
+      "P is enveloped, and its attachment proteins sit in the envelope",
+      "Q is enveloped, and its envelope protects it from the detergent",
+      "Q has a DNA genome, and DNA is not affected by the detergent",
+      "P is nonenveloped, and its capsid was dissolved by the detergent"
+    ],
+    "correctAnswer": 0,
+    "explanation": "An envelope is a lipid bilayer taken from a host membrane, and it holds the glycoproteins the virus uses to bind host receptors; dissolving it leaves the virus unable to attach and enter. A protein capsid is not dissolved by a detergent that spares proteins, so a nonenveloped virus such as Q stays infectious. An envelope is what makes a virus sensitive to detergent, not what protects it. The detergent harms neither RNA nor DNA, so genome type explains nothing here."
+  },
+  {
+    "id": "dd-cb-39",
+    "topic": "mcat-microbiology-viruses-mcat",
+    "difficulty": "medium",
+    "question": "An infectious agent purified from diseased brain tissue remains fully infectious after treatment with nucleases and with doses of UV light that destroy nucleic acids, but it loses infectivity after prolonged protease digestion. How does such an agent most likely increase in amount within the host?",
+    "options": [
+      "It replicates as a naked circular RNA without a capsid",
+      "It induces normal host protein to adopt its misfolded shape",
+      "It is reverse-transcribed and inserted into the host genome",
+      "It directs host ribosomes to translate its own RNA genome"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Resistance to treatments that destroy nucleic acids, together with sensitivity to protease, identifies an agent made only of protein: a prion. A prion propagates by acting as a template that converts the normally folded host protein into the misfolded, β-sheet-rich form, which then aggregates. Reverse transcription and translation of a genome describe retroviruses and positive-sense RNA viruses, and a naked circular RNA describes a viroid; all three depend on a nucleic acid that nucleases or UV light would have inactivated."
+  },
+  {
+    "id": "dd-cb-40",
+    "topic": "mcat-microbiology-genetics-mcat",
+    "difficulty": "medium",
+    "question": "An Hfr strain transfers genes to an F⁻ recipient in the order A, B, C, with entry times of 5, 12 and 20 minutes after mating begins. The F factor sequences needed for donor ability are transferred last, at about 100 minutes. If mating is interrupted by agitation at 15 minutes, which recipient cells can be recovered?",
+    "options": [
+      "Hfr recombinants carrying donor A and B alleles",
+      "F⁻ recombinants carrying donor B and C alleles",
+      "F⁻ recombinants carrying donor A and B alleles",
+      "F⁺ recombinants carrying donor A, B and C alleles"
+    ],
+    "correctAnswer": 2,
+    "explanation": "An Hfr cell transfers its chromosome linearly from the origin of transfer, so by 15 minutes genes A (5 min) and B (12 min) have entered but C (20 min) has not. The rest of the F factor enters only at the very end, so the recipients stay F⁻. Becoming Hfr or F⁺ would require the complete F sequence, which needs the full 100 minutes. Receiving C without A contradicts the fixed order of entry."
+  },
+  {
+    "id": "dd-cb-41",
+    "topic": "mcat-microbiology-genetics-mcat",
+    "difficulty": "medium",
+    "question": "Two auxotrophic bacterial strains are placed on opposite sides of a U-tube, separated by a filter whose pores block cells but allow DNA fragments, viruses and small molecules to pass. Prototrophic recombinants appear on one side, and their number is unchanged when DNase is added to the medium. Which mechanism of gene transfer is occurring?",
+    "options": [
+      "Transduction",
+      "Conjugation",
+      "Transposition",
+      "Transformation"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Transfer across a filter that blocks cells rules out conjugation, which needs direct contact through a pilus. Insensitivity to DNase rules out transformation, because naked DNA in the medium would be digested. DNA packaged inside a phage capsid passes the filter and is protected from DNase, which is transduction. Transposition moves a DNA element within a cell's own genome or plasmids and does not carry genes from one cell to another."
+  },
+  {
+    "id": "dd-cb-42",
+    "topic": "mcat-microbiology-genetics-mcat",
+    "difficulty": "hard",
+    "question": "A phage that packages random fragments of host DNA, each about 2% of the chromosome, is grown on a donor strain that is a⁺ b⁺ c⁺ and then used to infect an a⁻ b⁻ c⁻ recipient. Among transductants selected for a⁺, 60% are also b⁺ and fewer than 1% are also c⁺. What do these results indicate?",
+    "options": [
+      "Gene b is transferred earlier than gene c by an Hfr donor",
+      "Gene c lies much closer to gene a than gene b does",
+      "Gene b is on a plasmid and gene c is on the chromosome",
+      "Gene b lies much closer to gene a than gene c does"
+    ],
+    "correctAnswer": 3,
+    "explanation": "In generalized transduction two genes are inherited together only if they fit on the same small packaged fragment, so the frequency of cotransduction rises as the distance between the genes falls. Frequent cotransduction of b with a shows the two are close; rare cotransduction of c shows it is far from a. Reversing the genes misreads the percentages. The data come from phage-mediated transfer of chromosomal fragments, so they say nothing about plasmids or about order of entry in conjugation."
+  },
+  {
+    "id": "dd-cb-43",
+    "topic": "mcat-microbiology-genetics-regulation-mcat",
+    "difficulty": "hard",
+    "question": "An E. coli cell carrying a λ prophage is infected by a second λ particle. The second phage injects its DNA, but its lytic genes are not expressed and the cell survives. A λ mutant with altered operator sequences, however, grows in and lyses the same lysogenic cell. What best explains the lysogen's protection against the normal second phage?",
+    "options": [
+      "Restriction enzymes made by the host cut the incoming phage DNA",
+      "The prophage occupies the only site where phage DNA can replicate",
+      "Repressor made by the prophage binds the incoming phage's operators",
+      "Receptors for the phage have been removed from the cell surface"
+    ],
+    "correctAnswer": 2,
+    "explanation": "A prophage stays silent because it continuously makes a repressor that binds the operators controlling the lytic genes. The repressor is a diffusible protein, so it also binds the same operators on any incoming λ genome and shuts it down; a phage whose operators the repressor cannot recognize escapes. Restriction enzymes would not distinguish the normal phage from the operator mutant. The integration site is not required for replication of phage DNA, and the second phage did inject its DNA, so its receptor was present."
+  },
+  {
+    "id": "dd-cb-44",
+    "topic": "mcat-microbiology-genetics-regulation-mcat",
+    "difficulty": "medium",
+    "question": "In a recA⁻ E. coli strain, which cannot carry out homologous recombination, a kanamycin-resistance gene located on the chromosome is later found on a plasmid that shares no sequence with the chromosome. On the plasmid the gene is flanked by short inverted repeats, and a copy is still present on the chromosome. What best explains the movement of the gene?",
+    "options": [
+      "A lysogenic phage excised imprecisely and packaged the gene",
+      "Transposase acted on the repeats and inserted a copy of the element",
+      "Free DNA from lysed cells was taken up and joined to the plasmid",
+      "Crossing over between plasmid and chromosome exchanged the gene"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A gene bounded by inverted repeats that moves to an unrelated DNA molecule without homologous recombination is part of a transposon; its transposase recognizes the repeats and inserts the element at a new site, here by a replicative mechanism that leaves the original copy in place. Crossing over needs sequence homology and RecA, both of which are missing. Imprecise phage excision and uptake of free DNA describe transduction and transformation, which move DNA between cells and would not produce the flanking inverted repeats."
+  },
+  {
+    "id": "dd-cb-45",
+    "topic": "mcat-microbiology-genetics-regulation-mcat",
+    "difficulty": "medium",
+    "question": "An E. coli mutant lacks adenylyl cyclase and so cannot make cAMP. Its lac repressor, operator and promoter are normal. The mutant is grown with lactose as the only sugar. Compared with wild-type cells in the same medium, lac operon transcription in the mutant will be:",
+    "options": [
+      "high, because the repressor is not synthesized",
+      "low, because the repressor cannot leave the operator",
+      "low, because CAP cannot bind near the promoter",
+      "high, because glucose is absent from the medium"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Strong lac transcription needs two things: removal of the repressor by the inducer, and binding of the CAP-cAMP complex next to the promoter to help RNA polymerase bind. Without cAMP, CAP cannot bind DNA, so transcription stays low even though lactose has released the repressor. The repressor is normal and leaves the operator when allolactose is present. Absence of glucose raises transcription in wild-type cells only by way of cAMP, which this mutant cannot make, and the repressor gene is unaffected."
+  },
+  {
+    "id": "dd-cb-46",
+    "topic": "mcat-microbiology-antimicrobials-mcat",
+    "difficulty": "hard",
+    "question": "Penicillin kills a growing E. coli culture rapidly. When the same culture is first treated with a bacteriostatic inhibitor of protein synthesis, so that the cells stop growing, far fewer cells are killed by the same dose of penicillin. What best explains the protective effect?",
+    "options": [
+      "The inhibitor induces β-lactamase, which destroys the penicillin",
+      "Penicillin is lethal only while cells are building new cell wall",
+      "The inhibitor occupies the ribosomal site that penicillin targets",
+      "The inhibitor binds penicillin and keeps it out of the periplasm"
+    ],
+    "correctAnswer": 1,
+    "explanation": "β-Lactams block the transpeptidases that cross-link new peptidoglycan; a growing cell keeps expanding and remodeling its wall, so the weakened wall ruptures under osmotic pressure. A cell that has stopped growing is not making new wall and is largely spared. Induction of β-lactamase would require new protein synthesis, which the inhibitor blocks. Penicillin's targets are penicillin-binding proteins, not ribosomes, and nothing in the experiment suggests that the two drugs bind each other."
+  },
+  {
+    "id": "dd-cb-47",
+    "topic": "mcat-microbiology-genetics-mcat",
+    "difficulty": "medium",
+    "question": "Bacteria from a culture never exposed to streptomycin are spread on a drug-free master plate and grown into a lawn. The lawn is pressed onto sterile velvet and transferred, in the same orientation, to three plates containing streptomycin. A few colonies grow on each streptomycin plate, and they lie at the same positions on all three. What does this result show?",
+    "options": [
+      "Resistance genes moved between the three plates by conjugation",
+      "Each cell had an equal chance of adapting once the drug was present",
+      "Streptomycin induced resistance mutations in the cells it contacted",
+      "Resistant mutants arose on the master plate before any drug exposure"
+    ],
+    "correctAnswer": 3,
+    "explanation": "If the drug caused resistance, or if any cell could adapt after exposure, resistant colonies would appear at random and different positions on each replica. Identical positions mean that small clones of resistant cells already existed at those spots on the drug-free master plate: mutation is random and precedes selection, and the antibiotic only reveals the mutants. Conjugation requires contact between cells and cannot move genes between separate plates."
+  },
+  {
+    "id": "dd-cb-48",
+    "topic": "mcat-microbiology-antimicrobials-mcat",
+    "difficulty": "easy",
+    "question": "An aminoglycoside antibiotic binds the 30S ribosomal subunit and causes misreading of mRNA. At therapeutic doses it has little effect on protein synthesis in the human cytosol, yet at high doses it can impair one human organelle. Which pairing explains both observations?",
+    "options": [
+      "Cytosolic ribosomes are 80S; mitochondrial ribosomes resemble bacterial ones",
+      "Cytosolic ribosomes lack rRNA; nuclear ribosomes resemble bacterial ones",
+      "Cytosolic ribosomes are 70S; mitochondrial ribosomes are the 80S type",
+      "Cytosolic ribosomes are 80S; rough ER ribosomes resemble bacterial ones"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Selective toxicity comes from structural differences: bacteria have 70S ribosomes (30S and 50S subunits), while the eukaryotic cytosol has 80S ribosomes (40S and 60S) that bind the drug poorly. Mitochondria, descended from bacteria, keep bacteria-like ribosomes, so high doses can inhibit mitochondrial protein synthesis. Reversing the 70S and 80S assignments would make the human cytosol the main target. Ribosomes on the rough ER are ordinary 80S cytosolic ribosomes, all ribosomes contain rRNA, and translation does not take place in the nucleus."
+  }
+]

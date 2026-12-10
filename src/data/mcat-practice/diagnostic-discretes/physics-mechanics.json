@@ -1,0 +1,450 @@
+[
+  {
+    "id": "dd-pm-01",
+    "topic": "mcat-physics-mechanics-kinematics-mcat",
+    "difficulty": "medium",
+    "question": "A jumping insect leaves the ground moving straight up at 2.0 m/s. High-speed video shows that its legs extend through a distance of 0.50 mm while it is still pushing against the ground. Assuming the insect starts from rest and accelerates uniformly during push-off, what is the magnitude of its acceleration while pushing off?",
+    "options": [
+      "$4.0 \\times 10^{2}$ m/s²",
+      "$2.0 \\times 10^{3}$ m/s²",
+      "$4.0 \\times 10^{3}$ m/s²",
+      "$8.0 \\times 10^{3}$ m/s²"
+    ],
+    "correctAnswer": 2,
+    "explanation": "With no time given, use $v^2 = v_0^2 + 2ad$: $a = v^2/(2d) = (2.0)^2/(2 \\times 5.0 \\times 10^{-4}) = 4.0 \\times 10^{3}$ m/s². The value $8.0 \\times 10^{3}$ m/s² leaves out the factor of 2, and $2.0 \\times 10^{3}$ m/s² divides $v$ rather than $v^2$ by $2d$. The value $4.0 \\times 10^{2}$ m/s² comes from converting 0.50 mm to $5.0 \\times 10^{-3}$ m instead of $5.0 \\times 10^{-4}$ m."
+  },
+  {
+    "id": "dd-pm-02",
+    "topic": "mcat-physics-mechanics-kinematics-mcat",
+    "difficulty": "medium",
+    "question": "A delivery drone flying horizontally at a constant 12 m/s releases a sealed package of medical supplies from a height of 45 m above level ground. Air resistance is negligible and $g = 10$ m/s². How far does the package travel horizontally between its release and the moment it reaches the ground?",
+    "options": [
+      "18 m",
+      "36 m",
+      "54 m",
+      "108 m"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The vertical motion starts from rest: $45 = \\tfrac{1}{2}(10)t^2$, so $t = 3.0$ s. The horizontal velocity stays 12 m/s, so the range is $12 \\times 3.0 = 36$ m. A distance of 54 m uses $t = h/g = 4.5$ s, and 108 m uses $t = 2h/g = 9$ s without taking the square root. A distance of 18 m comes from $t = \\sqrt{h/(2g)} = 1.5$ s, which misplaces the factor of 2."
+  },
+  {
+    "id": "dd-pm-03",
+    "topic": "mcat-physics-mechanics-kinematics-mcat",
+    "difficulty": "hard",
+    "question": "A ball is thrown straight up at 20 m/s from the edge of a cliff and, on its way back down, just misses the edge and falls to the ground 25 m below the launch point. Air resistance is negligible and $g = 10$ m/s². How long after it is thrown does the ball reach the ground?",
+    "options": [
+      "2.2 s",
+      "4.0 s",
+      "5.0 s",
+      "6.2 s"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Taking up as positive, the displacement at landing is $-25$ m: $-25 = 20t - 5t^2$, so $t^2 - 4t - 5 = 0$ and $t = 5.0$ s (the other root, $-1$ s, is not physical). A time of 4.0 s is only the time to return to launch height. A time of 2.2 s treats the ball as dropped from rest from 25 m, and 6.2 s adds that from-rest fall time to the 4.0 s, ignoring that the ball passes the edge already moving down at 20 m/s."
+  },
+  {
+    "id": "dd-pm-04",
+    "topic": "mcat-physics-mechanics-forces-newton-laws-mcat",
+    "difficulty": "medium",
+    "question": "A patient's leg is held in traction by one continuous cable that supports a freely hanging 4.0 kg mass. The cable runs over ideal pulleys so that two segments of it pull on a bracket at the foot, one from each side, each making an angle of 30° with the long axis of the leg. What is the net force that the cable exerts on the bracket along the axis of the leg? ($\\cos 30^\\circ \\approx 0.87$, $g = 10$ m/s²)",
+    "options": [
+      "35 N",
+      "40 N",
+      "70 N",
+      "80 N"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The hanging mass is in equilibrium, so the tension everywhere in the cable is $mg = 40$ N. Each segment contributes $40\\cos 30^\\circ \\approx 35$ N along the leg, and the perpendicular components cancel, giving about 70 N. Stopping at 35 N counts only one segment, 40 N uses $\\sin 30^\\circ$ for the two components, and 80 N adds the two tensions as if both pulled straight along the leg."
+  },
+  {
+    "id": "dd-pm-05",
+    "topic": "mcat-physics-mechanics-forces-newton-laws-mcat",
+    "difficulty": "medium",
+    "question": "To locate a patient's center of mass, a physical therapist has the patient lie on a rigid 2.0 m board that rests on two supports, one under each end. Each support sits on a scale that was zeroed with the board in place. The patient weighs 600 N, with the head directly over one support, and the scale under the feet reads 240 N. How far from the head end is the patient's center of mass?",
+    "options": [
+      "0.40 m",
+      "0.80 m",
+      "1.00 m",
+      "1.20 m"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Taking torques about the head-end support removes the unknown force there: $(240\\ \\text{N})(2.0\\ \\text{m}) = (600\\ \\text{N})x$, so $x = 0.80$ m. The value 1.20 m is the distance from the foot end (or comes from using the 360 N head-end reading in the same equation). The value 0.40 m is just the ratio 240/600 without the board length, and 1.00 m assumes the weight is shared equally, which the unequal readings rule out."
+  },
+  {
+    "id": "dd-pm-06",
+    "topic": "mcat-physics-mechanics-forces-newton-laws-mcat",
+    "difficulty": "medium",
+    "question": "A 20 kg supply crate sits at rest on a loading ramp inclined at 30° above the horizontal. The coefficients of friction between the crate and the ramp are $\\mu_s = 0.70$ and $\\mu_k = 0.50$. What is the magnitude of the friction force acting on the crate? ($\\sin 30^\\circ = 0.50$, $\\cos 30^\\circ \\approx 0.87$, $g = 10$ m/s²)",
+    "options": [
+      "87 N",
+      "100 N",
+      "122 N",
+      "140 N"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The crate is at rest, so static friction exactly balances the component of weight along the ramp: $mg\\sin 30^\\circ = (200)(0.50) = 100$ N. The value 122 N is $\\mu_s N = (0.70)(200)(0.87)$, which is the maximum static friction available, not the amount actually needed. The value 87 N uses the kinetic coefficient even though nothing is sliding, and 140 N multiplies $\\mu_s$ by the full weight rather than by the normal force."
+  },
+  {
+    "id": "dd-pm-07",
+    "topic": "mcat-physics-mechanics-forces-newton-laws-mcat",
+    "difficulty": "easy",
+    "question": "A nurse pushes horizontally with a force of 80 N on a 30 kg equipment cart, which in turn pushes a 10 kg cart directly in front of it. The carts stay in contact and roll across a level floor with negligible friction. What is the magnitude of the force that the 30 kg cart exerts on the 10 kg cart?",
+    "options": [
+      "20 N",
+      "40 N",
+      "60 N",
+      "80 N"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The two carts accelerate together: $a = 80/(30 + 10) = 2.0$ m/s². The only horizontal force on the 10 kg cart is the contact force, so it equals $(10)(2.0) = 20$ N. The value 60 N is the net force on the 30 kg cart, 80 N assumes the push is passed along undiminished, and 40 N splits the push equally regardless of mass."
+  },
+  {
+    "id": "dd-pm-08",
+    "topic": "mcat-physics-mechanics-work-energy-power-mcat",
+    "difficulty": "medium",
+    "question": "In a materials test, a strip of tendon is stretched slowly from its resting length. The applied force rises linearly from 0 to 400 N as the tendon lengthens by the first 4.0 mm, and then stays constant at 400 N while the tendon lengthens by a further 2.0 mm. How much work is done on the tendon during the entire 6.0 mm stretch?",
+    "options": [
+      "0.80 J",
+      "1.6 J",
+      "2.4 J",
+      "1600 J"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Work is the area under the force-displacement graph. The linear rise is a triangle of area $\\tfrac{1}{2}(400\\ \\text{N})(0.0040\\ \\text{m}) = 0.80$ J, and the constant section is a rectangle of area $(400\\ \\text{N})(0.0020\\ \\text{m}) = 0.80$ J, for a total of 1.6 J. The value 2.4 J multiplies the final force by the whole 6.0 mm, as if the force had been 400 N from the start. The value 0.80 J counts only one of the two sections, and 1600 J leaves the lengths in millimeters instead of converting them to meters."
+  },
+  {
+    "id": "dd-pm-09",
+    "topic": "mcat-physics-mechanics-work-energy-power-mcat",
+    "difficulty": "easy",
+    "question": "A 20 kg child starts from rest at the top of a playground slide, 5.0 m above the ground, and reaches the bottom moving at 8.0 m/s. How much mechanical energy was converted to thermal energy by friction during the descent? ($g = 10$ m/s²)",
+    "options": [
+      "280 J",
+      "360 J",
+      "640 J",
+      "1000 J"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The child loses $mgh = (20)(10)(5.0) = 1000$ J of gravitational potential energy and gains $\\tfrac{1}{2}mv^2 = \\tfrac{1}{2}(20)(8.0)^2 = 640$ J of kinetic energy, so $1000 - 640 = 360$ J was dissipated. The value 640 J is the kinetic energy at the bottom and 1000 J is the entire potential energy lost. The value 280 J comes from leaving the factor of $\\tfrac{1}{2}$ out of the kinetic energy (1280 J) and taking the difference from 1000 J."
+  },
+  {
+    "id": "dd-pm-10",
+    "topic": "mcat-physics-mechanics-work-energy-power-mcat",
+    "difficulty": "hard",
+    "question": "A cyclist and bicycle with a combined mass of 80 kg climb a straight road at a constant 5.0 m/s. The road rises 1.0 m for every 20 m traveled along it, and air drag plus rolling resistance total 20 N. What power must the cyclist deliver to the bicycle to maintain this speed? ($g = 10$ m/s²)",
+    "options": [
+      "100 W",
+      "200 W",
+      "300 W",
+      "4100 W"
+    ],
+    "correctAnswer": 2,
+    "explanation": "At constant speed the forward force equals the weight component along the road plus the resistive force: $mg(1/20) + 20 = 40 + 20 = 60$ N, so $P = Fv = (60)(5.0) = 300$ W. Equivalently, the cyclist gains height at 0.25 m/s, costing $800 \\times 0.25 = 200$ W, plus $20 \\times 5.0 = 100$ W against resistance. Answering 200 W ignores the resistive forces and 100 W ignores the climb. The value 4100 W uses the full weight, as if the rider were moving straight up at 5.0 m/s."
+  },
+  {
+    "id": "dd-pm-11",
+    "topic": "mcat-physics-mechanics-momentum-collisions-mcat",
+    "difficulty": "medium",
+    "question": "On a level, low-friction track, a 2.0 kg cart moving at 6.0 m/s collides with a 1.0 kg cart that is at rest. Velcro pads make the carts stick together after the collision. How much kinetic energy is converted to other forms during the collision?",
+    "options": [
+      "0 J",
+      "12 J",
+      "24 J",
+      "36 J"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Momentum is conserved: $(2.0)(6.0) = (3.0)v$, so $v = 4.0$ m/s. Kinetic energy falls from $\\tfrac{1}{2}(2.0)(6.0)^2 = 36$ J to $\\tfrac{1}{2}(3.0)(4.0)^2 = 24$ J, a loss of 12 J. The value 24 J is the kinetic energy that remains, and 36 J would require the carts to end at rest, which violates momentum conservation. A loss of 0 J describes an elastic collision, which is impossible when the objects stick together."
+  },
+  {
+    "id": "dd-pm-12",
+    "topic": "mcat-physics-mechanics-momentum-collisions-mcat",
+    "difficulty": "hard",
+    "question": "A 60 kg gymnast drops from the bars and reaches the mat moving straight down at 4.0 m/s. By bending the knees, the gymnast comes to rest 0.20 s after first touching the mat. What is the average force that the mat exerts on the gymnast during this interval? ($g = 10$ m/s²)",
+    "options": [
+      "600 N",
+      "1200 N",
+      "1800 N",
+      "2400 N"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The impulse-momentum theorem gives the average NET force: $\\Delta p/\\Delta t = (60)(4.0)/0.20 = 1200$ N upward. The net force is the mat's force minus the weight, so $F_{\\text{mat}} = 1200 + 600 = 1800$ N. Answering 1200 N forgets that gravity keeps acting during the landing, and 600 N is just the weight, which would give no deceleration at all. The value 2400 N comes from doubling the momentum change, as if the gymnast rebounded upward at 4.0 m/s."
+  },
+  {
+    "id": "dd-pm-13",
+    "topic": "mcat-physics-mechanics-momentum-collisions-mcat",
+    "difficulty": "medium",
+    "question": "A nucleus with mass number 220 is at rest when it undergoes alpha decay, producing an alpha particle (mass number 4) and a daughter nucleus (mass number 216) that fly apart in opposite directions. Treating the motion as nonrelativistic, what is the ratio of the alpha particle's kinetic energy to the daughter nucleus's kinetic energy?",
+    "options": [
+      "1 : 54",
+      "1 : 1",
+      "54 : 1",
+      "2916 : 1"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The parent is at rest, so the two products carry momenta of equal magnitude $p$. Since $KE = p^2/(2m)$, kinetic energy is inversely proportional to mass at equal momentum, and the ratio is $216/4 = 54$ to 1 in favor of the alpha particle. A ratio of 1 : 54 assigns more energy to the heavier fragment, and 1 : 1 confuses equal momentum with equal kinetic energy. The ratio 2916 : 1 squares the mass ratio, which is the ratio of $v^2$ values, forgetting the factor of mass in $\\tfrac{1}{2}mv^2$."
+  },
+  {
+    "id": "dd-pm-14",
+    "topic": "mcat-physics-mechanics-fluids-mcat",
+    "difficulty": "medium",
+    "question": "A patient's mean arterial pressure measured at heart level is 100 mmHg. When the patient stands still, an artery in the foot lies 1.25 m below the heart. Treating the blood between the two points as a static fluid of density 1060 kg/m³, what is the approximate mean arterial pressure in the foot? (1 mmHg ≈ 133 Pa, $g = 10$ m/s²)",
+    "options": [
+      "0 mmHg",
+      "100 mmHg",
+      "113 mmHg",
+      "200 mmHg"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Pressure in a static fluid increases with depth by $\\rho g h = (1060)(10)(1.25) \\approx 1.3 \\times 10^{4}$ Pa, and $1.3 \\times 10^{4}/133 \\approx 100$ mmHg, so the pressure in the foot is about $100 + 100 = 200$ mmHg. Answering 100 mmHg ignores the column of blood above the foot, and 0 mmHg subtracts the hydrostatic term, which would apply to a point 1.25 m above the heart. The value 113 mmHg adds the 13 kPa directly to a pressure in mmHg without converting units."
+  },
+  {
+    "id": "dd-pm-15",
+    "topic": "mcat-physics-mechanics-fluids-mcat",
+    "difficulty": "easy",
+    "question": "Two syringes filled with water are joined by a short tube. The plunger of the small syringe has an area of 1.0 cm², and the plunger of the large syringe has an area of 5.0 cm². A student pushes the small plunger in a distance of 10 cm with a steady force of 10 N. Ignoring friction, what force does the water exert on the large plunger, and how far does that plunger move?",
+    "options": [
+      "2.0 N, and it moves 50 cm",
+      "10 N, and it moves 2.0 cm",
+      "50 N, and it moves 10 cm",
+      "50 N, and it moves 2.0 cm"
+    ],
+    "correctAnswer": 3,
+    "explanation": "By Pascal's principle the pressure is the same at both plungers, so $F_2 = F_1(A_2/A_1) = 10 \\times 5 = 50$ N. Water is incompressible, so the volume displaced is the same: $d_2 = d_1(A_1/A_2) = 10/5 = 2.0$ cm, and the work in ($10\\ \\text{N} \\times 0.10$ m) equals the work out ($50\\ \\text{N} \\times 0.020$ m). A 50 N force moving 10 cm would create energy, a 10 N force treats force rather than pressure as transmitted, and 2.0 N over 50 cm inverts the area ratio."
+  },
+  {
+    "id": "dd-pm-16",
+    "topic": "mcat-general-chemistry-solutions-gases-mcat",
+    "difficulty": "hard",
+    "question": "A scuba diver 20 m below the surface of a lake exhales an air bubble with a volume of 10 mL. Atmospheric pressure at the surface is 1.0 atm, and each 10 m of water adds about 1.0 atm of pressure. If the temperature of the air in the bubble stays constant and no gas dissolves, what is the volume of the bubble just before it reaches the surface?",
+    "options": [
+      "3.3 mL",
+      "10 mL",
+      "20 mL",
+      "30 mL"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The absolute pressure at 20 m is the atmospheric pressure plus the pressure of the water: $1.0 + 2.0 = 3.0$ atm. At constant temperature $P_1V_1 = P_2V_2$, so $V_2 = (3.0)(10)/1.0 = 30$ mL. Answering 20 mL uses only the 2.0 atm gauge pressure of the water, and 3.3 mL inverts the pressure ratio, as if the bubble were compressed while rising. A volume of 10 mL would require the pressure to be unchanged."
+  },
+  {
+    "id": "dd-pm-17",
+    "topic": "mcat-physics-mechanics-buoyancy-mcat",
+    "difficulty": "medium",
+    "question": "A solid metal implant hangs from a spring scale that reads 9.0 N in air. When the implant is completely submerged in water (density 1000 kg/m³) without touching the container, the scale reads 7.0 N. What is the density of the metal?",
+    "options": [
+      "780 kg/m³",
+      "1300 kg/m³",
+      "3500 kg/m³",
+      "4500 kg/m³"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The buoyant force is the drop in the scale reading, $9.0 - 7.0 = 2.0$ N, and equals the weight of the displaced water. Because the implant and the displaced water have the same volume, $\\rho_{\\text{metal}}/\\rho_{\\text{water}} = W/F_B = 9.0/2.0 = 4.5$, giving 4500 kg/m³. The value 3500 kg/m³ divides the submerged reading by the buoyant force, 1300 kg/m³ divides the reading in air by the submerged reading, and 780 kg/m³ inverts that ratio, which would describe an object that floats."
+  },
+  {
+    "id": "dd-pm-18",
+    "topic": "mcat-physics-mechanics-buoyancy-mcat",
+    "difficulty": "medium",
+    "question": "A foam float with a volume of 200 cm³ and a density of 250 kg/m³ is held completely under water in a freshwater tank (density 1000 kg/m³) by a thin thread tied to the bottom of the tank. What is the tension in the thread? ($g = 10$ m/s²)",
+    "options": [
+      "0.50 N",
+      "1.5 N",
+      "2.0 N",
+      "2.5 N"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The buoyant force is $\\rho_{\\text{water}}Vg = (1000)(2.0 \\times 10^{-4})(10) = 2.0$ N upward, and the weight is $(250)(2.0 \\times 10^{-4})(10) = 0.50$ N downward. The thread pulls downward, so equilibrium requires $T = 2.0 - 0.50 = 1.5$ N. Answering 2.0 N neglects the float's weight, 0.50 N is the weight alone, and 2.5 N adds the two forces as if the weight and the buoyant force pointed the same way."
+  },
+  {
+    "id": "dd-pm-19",
+    "topic": "mcat-physics-mechanics-buoyancy-mcat",
+    "difficulty": "hard",
+    "question": "The pressure needed to keep a spherical alveolus of radius $r$ from collapsing is $P = 2\\gamma/r$, where $\\gamma$ is the surface tension of its fluid lining. During exhalation, an alveolus shrinks from a radius of $1.0 \\times 10^{-4}$ m to $5.0 \\times 10^{-5}$ m. As its surfactant becomes more concentrated, $\\gamma$ falls from 0.030 N/m to 0.010 N/m. How does the collapsing pressure change?",
+    "options": [
+      "It falls to one-third of its initial value",
+      "It falls to two-thirds of its initial value",
+      "It rises to 1.5 times its initial value",
+      "It rises to twice its initial value"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Initially $P = 2(0.030)/(1.0 \\times 10^{-4}) = 600$ Pa; afterward $P = 2(0.010)/(5.0 \\times 10^{-5}) = 400$ Pa, two-thirds of the starting value. Halving the radius alone would double the pressure, but the threefold drop in surface tension more than offsets it ($2 \\times \\tfrac{1}{3} = \\tfrac{2}{3}$). Answering one-third considers only the change in surface tension, twice considers only the change in radius, and 1.5 times inverts the combined ratio."
+  },
+  {
+    "id": "dd-pm-20",
+    "topic": "mcat-physics-mechanics-fluid-dynamics-mcat",
+    "difficulty": "medium",
+    "question": "A syringe has a barrel with an inner diameter of 10 mm and a needle with an inner diameter of 0.50 mm. A pump advances the plunger at a steady 2.0 mm/s, and the liquid medication can be treated as incompressible. At what speed does the medication move through the needle?",
+    "options": [
+      "$5.0 \\times 10^{-6}$ m/s",
+      "0.040 m/s",
+      "0.80 m/s",
+      "16 m/s"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Continuity requires $A_1v_1 = A_2v_2$, and area scales with the square of diameter, so $v_2 = v_1(d_1/d_2)^2 = (2.0\\ \\text{mm/s})(20)^2 = 800$ mm/s $= 0.80$ m/s. The value 0.040 m/s uses the diameter ratio without squaring it, and 16 m/s cubes it. The value $5.0 \\times 10^{-6}$ m/s divides by the area ratio, which would mean the fluid slows down in the narrow needle."
+  },
+  {
+    "id": "dd-pm-21",
+    "topic": "mcat-physics-mechanics-fluid-dynamics-mcat",
+    "difficulty": "medium",
+    "question": "An aneurysm is a segment of an artery whose wall has ballooned outward, so the vessel is wider there than upstream. Treat blood as an ideal fluid in steady flow through a horizontal artery. Compared with the normal segment just upstream, how do the blood's speed and pressure inside the aneurysm compare?",
+    "options": [
+      "Speed is lower and pressure is higher",
+      "Speed is lower and pressure is lower",
+      "Speed is higher and pressure is lower",
+      "Speed is higher and pressure is higher"
+    ],
+    "correctAnswer": 0,
+    "explanation": "By continuity ($Av$ constant), a larger cross-sectional area means a lower speed. By Bernoulli's equation at constant height, $P + \\tfrac{1}{2}\\rho v^2$ is constant, so lower speed means higher pressure, which tends to push the weakened wall out further. Higher speed with lower pressure describes a narrowed (stenotic) segment instead. The remaining two combinations have speed and pressure changing in the same direction, which contradicts Bernoulli's equation for horizontal ideal flow."
+  },
+  {
+    "id": "dd-pm-22",
+    "topic": "mcat-physics-mechanics-fluid-dynamics-mcat",
+    "difficulty": "hard",
+    "question": "Water (density 1000 kg/m³) flows steadily through a horizontal pipe at 2.0 m/s, where the pressure is $1.20 \\times 10^{5}$ Pa. The pipe then narrows to half of its original cross-sectional area. Treating water as an ideal fluid, what is the pressure in the narrow section?",
+    "options": [
+      "$1.14 \\times 10^{5}$ Pa",
+      "$1.12 \\times 10^{5}$ Pa",
+      "$1.18 \\times 10^{5}$ Pa",
+      "$1.26 \\times 10^{5}$ Pa"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Continuity gives $v_2 = 2v_1 = 4.0$ m/s. Bernoulli's equation at constant height gives $P_2 = P_1 - \\tfrac{1}{2}\\rho(v_2^2 - v_1^2) = 1.20 \\times 10^{5} - 500(16 - 4) = 1.14 \\times 10^{5}$ Pa. The value $1.12 \\times 10^{5}$ Pa subtracts $\\tfrac{1}{2}\\rho v_2^2$ without crediting the kinetic energy the water already had. The value $1.18 \\times 10^{5}$ Pa uses $(v_2 - v_1)^2$ in place of $v_2^2 - v_1^2$, and $1.26 \\times 10^{5}$ Pa has the pressure rising where the fluid speeds up."
+  },
+  {
+    "id": "dd-pm-23",
+    "topic": "mcat-physics-mechanics-viscosity-mcat",
+    "difficulty": "hard",
+    "question": "Saline flows through an intravenous catheter at a rate $Q$ under a fixed pressure difference. The saline is then replaced with a blood product whose viscosity is four times that of saline, and the catheter is replaced with one of the same length but twice the inner radius. If the pressure difference is unchanged and the flow remains laminar, what is the new flow rate?",
+    "options": [
+      "$Q/2$",
+      "$Q$",
+      "$4Q$",
+      "$64Q$"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Poiseuille's law gives $Q = \\pi r^4 \\Delta P/(8\\eta L)$. Doubling the radius multiplies the flow by $2^4 = 16$, and quadrupling the viscosity divides it by 4, so the new rate is $16Q/4 = 4Q$. An answer of $Q$ uses $r^2$ (the area) instead of $r^4$, and $Q/2$ uses $r$ to the first power. The value $64Q$ multiplies by the viscosity ratio instead of dividing by it."
+  },
+  {
+    "id": "dd-pm-24",
+    "topic": "mcat-physics-mechanics-viscosity-mcat",
+    "difficulty": "easy",
+    "question": "A region of muscle is supplied by four identical arterioles arranged in parallel between the same artery and the same vein. Two of the four arterioles constrict until they are completely closed, while the pressure difference between the artery and the vein stays constant. What happens to the total blood flow to the region?",
+    "options": [
+      "It falls to one-half of its original value",
+      "It falls to one-quarter of its original value",
+      "It remains at its original value",
+      "It rises to twice its original value"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Each open arteriole sees the same pressure difference, so each carries the same flow as before; with two of four open, total flow is halved. Equivalently, the parallel resistance rises from $R/4$ to $R/2$, and $Q = \\Delta P/R_{\\text{total}}$ is cut in half. One-quarter would apply if only one vessel stayed open. Flow staying the same would require the remaining vessels to carry more at an unchanged pressure difference, and doubling treats removing parallel paths as lowering resistance."
+  },
+  {
+    "id": "dd-pm-25",
+    "topic": "mcat-physics-mechanics-viscosity-mcat",
+    "difficulty": "easy",
+    "question": "A patient with severe anemia has a low red blood cell count, which lowers the viscosity of the blood, and a raised cardiac output, which increases the speed of blood through the aortic valve. Blood density and valve diameter are essentially unchanged. A physician hears a new murmur over the valve. Which statement best explains the murmur?",
+    "options": [
+      "The Reynolds number has decreased, favoring laminar flow",
+      "The Reynolds number has decreased, favoring turbulent flow",
+      "The Reynolds number has increased, favoring laminar flow",
+      "The Reynolds number has increased, favoring turbulent flow"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The Reynolds number is $Re = \\rho v D/\\eta$, so a higher speed and a lower viscosity both raise it. Above a critical value, smooth laminar flow breaks down into turbulent flow, whose eddies produce audible sound (a murmur). The statements that the Reynolds number decreased get the dependence on speed and viscosity backward. An increased Reynolds number favoring laminar flow reverses the meaning of the number: laminar flow is quiet and occurs at LOW Reynolds numbers."
+  },
+  {
+    "id": "dd-pm-26",
+    "topic": "mcat-physics-waves-interference-mcat",
+    "difficulty": "medium",
+    "question": "A string 0.60 m long is fixed at both ends. When it is driven at 300 Hz, it vibrates in a standing wave with exactly three antinodes along its length. What is the speed of waves on the string?",
+    "options": [
+      "120 m/s",
+      "60 m/s",
+      "180 m/s",
+      "360 m/s"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Three antinodes means three half-wavelengths fit on the string: $L = 3(\\lambda/2)$, so $\\lambda = 2L/3 = 0.40$ m and $v = f\\lambda = (300)(0.40) = 120$ m/s. The value 360 m/s uses the fundamental's wavelength, $2L = 1.2$ m, and 180 m/s sets the wavelength equal to the string length. The value 60 m/s counts each antinode as a full wavelength, giving $\\lambda = L/3 = 0.20$ m."
+  },
+  {
+    "id": "dd-pm-27",
+    "topic": "mcat-physics-waves-interference-mcat",
+    "difficulty": "hard",
+    "question": "Two small loudspeakers driven in phase by the same signal generator emit a pure tone. A listener stands at a point 3.0 m from one speaker and 3.5 m from the other. The speed of sound is 340 m/s. What is the lowest frequency at which the listener hears a minimum in loudness because of destructive interference?",
+    "options": [
+      "340 Hz",
+      "170 Hz",
+      "680 Hz",
+      "1020 Hz"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Destructive interference from in-phase sources requires a path difference of an odd number of half-wavelengths. The lowest frequency has the longest wavelength: $0.50\\ \\text{m} = \\lambda/2$, so $\\lambda = 1.0$ m and $f = 340/1.0 = 340$ Hz. At 680 Hz the path difference is one full wavelength, which gives constructive interference, and 1020 Hz is the next destructive frequency ($3\\lambda/2$), not the lowest. The value 170 Hz comes from setting the path difference equal to a quarter wavelength."
+  },
+  {
+    "id": "dd-pm-28",
+    "topic": "mcat-physics-waves-interference-mcat",
+    "difficulty": "medium",
+    "question": "A student blows across the open top of a test tube that is 17 cm deep and closed at the bottom, exciting standing waves in the air column. The speed of sound in the air is 340 m/s. What are the two lowest resonant frequencies of the air column?",
+    "options": [
+      "500 Hz and 1500 Hz",
+      "500 Hz and 1000 Hz",
+      "1000 Hz and 2000 Hz",
+      "1000 Hz and 3000 Hz"
+    ],
+    "correctAnswer": 0,
+    "explanation": "A tube closed at one end has a node at the closed end and an antinode at the open end, so the fundamental has $L = \\lambda/4$: $f_1 = v/(4L) = 340/(0.68) = 500$ Hz. Only odd harmonics fit, so the next resonance is $3f_1 = 1500$ Hz. The pair 500 Hz and 1000 Hz includes an even harmonic that a closed tube cannot support. The pair 1000 Hz and 2000 Hz treats the tube as open at both ends ($f_1 = v/2L$), and 1000 Hz and 3000 Hz combines that wrong fundamental with the odd-harmonic rule."
+  },
+  {
+    "id": "dd-pm-29",
+    "topic": "mcat-physics-waves-sound-mcat",
+    "difficulty": "easy",
+    "question": "A factory worker stands where the sound intensity level from a machine is 105 dB. Properly fitted earmuffs lower the level reaching the worker's eardrums to 75 dB. By what factor do the earmuffs reduce the sound intensity (in W/m²) reaching the eardrums?",
+    "options": [
+      "1.4",
+      "30",
+      "300",
+      "1000"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Sound level is $\\beta = 10\\log(I/I_0)$, so every 10 dB decrease divides the intensity by 10. A 30 dB reduction is three factors of 10, or $10^{3} = 1000$. A factor of 30 treats the decibel scale as linear, and 300 multiplies 30 by 10 instead of raising 10 to the third power. The value 1.4 is the ratio 105/75 of the decibel readings, which has no physical meaning as an intensity ratio."
+  },
+  {
+    "id": "dd-pm-30",
+    "topic": "mcat-physics-waves-sound-mcat",
+    "difficulty": "medium",
+    "question": "An ambulance siren emits a 900 Hz tone as the ambulance drives at 34 m/s directly toward a pedestrian standing still at the roadside. The speed of sound in air is 340 m/s. What frequency does the pedestrian hear as the ambulance approaches?",
+    "options": [
+      "810 Hz",
+      "818 Hz",
+      "990 Hz",
+      "1000 Hz"
+    ],
+    "correctAnswer": 3,
+    "explanation": "For a source moving toward a stationary observer, $f' = f\\,v/(v - v_s) = 900 \\times 340/306 = 1000$ Hz. The value 990 Hz uses the moving-observer form, $f(v + v_o)/v = 900 \\times 374/340$, which is not equivalent when the source is the one moving through the air. The values 818 Hz ($900 \\times 340/374$) and 810 Hz ($900 \\times 306/340$) are lower than the emitted frequency and would apply to motion away from the listener."
+  },
+  {
+    "id": "dd-pm-31",
+    "topic": "mcat-physics-waves-sound-mcat",
+    "difficulty": "medium",
+    "question": "An ultrasound transducer on the skin sends a short pulse into soft tissue, where the speed of sound is 1500 m/s. Echoes from the near wall and the far wall of a fluid-filled cyst return 40 μs and 100 μs after the pulse is emitted. Assuming the speed of sound in the cyst fluid is also 1500 m/s, what is the distance between the two walls of the cyst?",
+    "options": [
+      "4.5 cm",
+      "3.0 cm",
+      "7.5 cm",
+      "9.0 cm"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The far-wall echo travels the extra distance across the cyst twice (in and back) during the extra 60 μs, so the wall separation is $v\\,\\Delta t/2 = (1500)(60 \\times 10^{-6})/2 = 0.045$ m $= 4.5$ cm. The value 9.0 cm forgets to halve for the round trip. The values 3.0 cm and 7.5 cm are the depths of the near wall and the far wall below the skin, not the distance between them."
+  },
+  {
+    "id": "dd-pm-32",
+    "topic": "mcat-physics-waves-sound-mcat",
+    "difficulty": "hard",
+    "question": "A small alarm radiates sound uniformly in all directions in an open field. A technician standing 2.0 m from the alarm measures a sound level of 90 dB. Ignoring absorption and reflections, what sound level would be measured 20 m from the alarm?",
+    "options": [
+      "9 dB",
+      "50 dB",
+      "80 dB",
+      "70 dB"
+    ],
+    "correctAnswer": 3,
+    "explanation": "For a point source, intensity falls as $1/r^2$, so moving 10 times farther away reduces the intensity by a factor of 100. Each factor of 10 in intensity is 10 dB, so the level drops by 20 dB to 70 dB. The value 80 dB assumes intensity falls as $1/r$ (only one factor of 10), and 50 dB applies the factor of 100 twice. The value 9 dB divides the decibel reading itself by 10, treating the logarithmic scale as linear."
+  }
+]

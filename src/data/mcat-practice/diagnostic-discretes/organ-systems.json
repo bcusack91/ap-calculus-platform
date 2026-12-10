@@ -1,0 +1,450 @@
+[
+  {
+    "id": "dd-os-01",
+    "topic": "mcat-anatomy-physiology-musculoskeletal-mcat",
+    "difficulty": "medium",
+    "question": "An isolated skeletal muscle fiber is treated with a drug that inhibits the Ca²⁺-ATPase (SERCA) of the sarcoplasmic reticulum and is then given a single electrical stimulus. Compared with an untreated fiber, how will the resulting twitch differ?",
+    "options": [
+      "Contraction is absent, because Ca²⁺ cannot leave the sarcoplasmic reticulum",
+      "Contraction is absent, because myosin heads cannot hydrolyze ATP",
+      "Relaxation is delayed, because Ca²⁺ stays bound to troponin longer",
+      "Relaxation is faster, because Ca²⁺ is pumped out of the cytosol sooner"
+    ],
+    "correctAnswer": 2,
+    "explanation": "SERCA pumps Ca²⁺ from the cytosol back into the sarcoplasmic reticulum, which is what ends a twitch. With the pump blocked, the Ca²⁺ released by the stimulus lingers in the cytosol, stays on troponin, and keeps cross-bridges cycling, so relaxation is delayed. Release from the sarcoplasmic reticulum occurs through channels, not through the pump, so the first contraction still happens. The drug acts on the reticulum pump, not on the myosin ATPase, and blocking a pump cannot speed Ca²⁺ removal."
+  },
+  {
+    "id": "dd-os-02",
+    "topic": "mcat-anatomy-physiology-musculoskeletal-mcat",
+    "difficulty": "medium",
+    "question": "A mutation sharply reduces chondrocyte proliferation in a child's epiphyseal plates but has no effect on osteoblasts or on the periosteum. Which pattern of skeletal growth is most likely?",
+    "options": [
+      "Short limbs, with a skull vault of nearly normal size",
+      "Short limbs, with a skull vault that is equally undersized",
+      "Normal limb length, with a skull vault that is undersized",
+      "Normal limb length, with shafts that are abnormally thin"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Long bones lengthen by endochondral ossification: chondrocytes in the epiphyseal plate divide, and the cartilage they make is replaced by bone, so fewer dividing chondrocytes means short limbs. The flat bones of the skull vault form by intramembranous ossification, in which mesenchyme becomes bone directly with no cartilage model, so they are spared. Expecting an equally small skull treats all bone as cartilage-derived, and expecting normal limbs with a small skull reverses the two processes. Bone widens by deposition from the periosteum, which is unaffected, so thin shafts are not predicted."
+  },
+  {
+    "id": "dd-os-03",
+    "topic": "mcat-anatomy-physiology-musculoskeletal-mcat",
+    "difficulty": "easy",
+    "question": "A teenager tears the cartilage pad (meniscus) inside her knee and, in the same fall, fractures her tibia. The fracture heals within weeks, but the torn cartilage shows little repair after months. What best explains the difference?",
+    "options": [
+      "Cartilage lacks living cells, so no new matrix can be secreted after injury",
+      "Bone lacks nerve endings, so an injury does not inhibit its osteoblasts",
+      "Bone lacks collagen fibers, so its matrix can be replaced much faster",
+      "Cartilage lacks blood vessels, so repair cells and nutrients arrive slowly"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Cartilage is avascular: its chondrocytes are fed by slow diffusion through the matrix, and no blood supply delivers clotting factors, inflammatory cells or new matrix-forming cells to a tear, so repair is very limited. Bone is richly vascular, so a fracture is quickly invaded by vessels and bone-forming cells. Cartilage does contain living chondrocytes that maintain its matrix. Bone is well supplied with nerves, and about a third of its matrix is collagen, which gives it flexibility."
+  },
+  {
+    "id": "dd-os-04",
+    "topic": "mcat-anatomy-physiology-musculoskeletal-mcat",
+    "difficulty": "medium",
+    "question": "In a skeletal muscle, each thick filament is 1.6 μm long and each thin filament extends 1.0 μm from its Z line toward the center of the sarcomere. A fiber is stretched passively and then stimulated. What is the shortest sarcomere length (Z line to Z line) at which the fiber could develop no active tension?",
+    "options": [
+      "2.0 μm",
+      "3.6 μm",
+      "2.6 μm",
+      "3.2 μm"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Active tension requires myosin heads to overlap thin filaments. Overlap disappears when the tips of the two thin filaments just clear the ends of the thick filament, so the sarcomere must be as long as both thin filaments plus the thick filament: 1.0 + 1.0 + 1.6 = 3.6 μm. A length of 2.6 μm counts only one thin filament, and 3.2 μm doubles the thick filament instead of adding the thin filaments. At 2.0 μm the thin filaments merely meet in the middle, where overlap with the thick filament is still extensive."
+  },
+  {
+    "id": "dd-os-05",
+    "topic": "mcat-anatomy-physiology-musculoskeletal-mcat",
+    "difficulty": "hard",
+    "question": "A skinned skeletal muscle fiber (plasma membrane removed) is prepared from a mutant that lacks tropomyosin but has normal actin, myosin and troponin. The fiber is bathed in a solution that contains ATP but essentially no Ca²⁺. What is expected?",
+    "options": [
+      "Cross-bridges lock in rigor, because myosin cannot release from actin",
+      "The fiber stays relaxed, because troponin C has no Ca²⁺ bound to it",
+      "The fiber stays relaxed, because myosin needs Ca²⁺ to hydrolyze ATP",
+      "Cross-bridges cycle, because the binding sites on actin are exposed"
+    ],
+    "correctAnswer": 3,
+    "explanation": "At rest, tropomyosin lies over the myosin-binding sites on actin, and Ca²⁺ binding to troponin is needed only to move it aside. With no tropomyosin there is nothing covering the sites, so myosin binds actin and cycles for as long as ATP is available, whether or not Ca²⁺ is present. Rigor requires the absence of ATP, which is supplied here. Troponin without Ca²⁺ keeps a fiber relaxed only by holding tropomyosin in the blocking position. Myosin's ATPase does not depend on Ca²⁺ in skeletal muscle; Ca²⁺ regulates the thin filament."
+  },
+  {
+    "id": "dd-os-06",
+    "topic": "mcat-anatomy-physiology-reproductive-mcat",
+    "difficulty": "medium",
+    "question": "Two years after chemotherapy that damaged his seminiferous tubules, a man has no sperm in his semen but has normal facial hair, muscle mass and libido. Blood tests show normal testosterone and normal LH, but FSH is three times the upper limit of normal. Which change best explains the selective rise in FSH?",
+    "options": [
+      "Loss of testosterone from the damaged Leydig cells",
+      "Loss of inhibin from the damaged Sertoli cells",
+      "Loss of GnRH pulses from the hypothalamus",
+      "Loss of steroid receptors from the pituitary cells"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Sertoli cells in the seminiferous tubules secrete inhibin, which selectively suppresses FSH, so tubule damage removes that brake and FSH alone rises. Testosterone is normal, so the Leydig cells are working; losing testosterone would also raise LH and reduce virilization. Loss of GnRH pulses would lower both LH and FSH instead of raising one of them. A pituitary that could no longer sense sex steroids would release more LH as well as more FSH."
+  },
+  {
+    "id": "dd-os-07",
+    "topic": "mcat-anatomy-physiology-reproductive-mcat",
+    "difficulty": "medium",
+    "question": "A woman with regular 28-day cycles is evaluated for infertility. Blood drawn on day 21 shows estradiol in the normal range but a progesterone concentration no higher than it was on day 5. Which conclusion is best supported?",
+    "options": [
+      "No corpus luteum formed, so ovulation probably did not occur",
+      "A corpus luteum formed, so ovulation occurred on schedule",
+      "Implantation occurred, so hCG has shut down the corpus luteum",
+      "The LH surge was too large, so several follicles ovulated"
+    ],
+    "correctAnswer": 0,
+    "explanation": "After ovulation the ruptured follicle becomes the corpus luteum, which secretes large amounts of progesterone that peak about a week later (near day 21). Progesterone that never rises above its follicular-phase level means no functioning corpus luteum, so ovulation most likely did not happen. A normal corpus luteum would give high progesterone. hCG from an implanted embryo maintains the corpus luteum rather than shutting it down, and multiple ovulations would produce several corpora lutea and more progesterone, not less."
+  },
+  {
+    "id": "dd-os-08",
+    "topic": "mcat-anatomy-physiology-reproductive-mcat",
+    "difficulty": "hard",
+    "question": "A human somatic cell in G1 contains about 6 pg of nuclear DNA. Approximately how much nuclear DNA is present in a secondary oocyte arrested at metaphase II and in a spermatid, respectively?",
+    "options": [
+      "3 pg and 3 pg",
+      "12 pg and 3 pg",
+      "6 pg and 3 pg",
+      "6 pg and 6 pg"
+    ],
+    "correctAnswer": 2,
+    "explanation": "DNA replication before meiosis doubles the content to 12 pg in the primary oocyte or spermatocyte. Meiosis I separates homologs and halves it to 6 pg: the secondary oocyte has 23 chromosomes, but each still has two chromatids. Meiosis II separates the chromatids, so a spermatid holds 3 pg. Giving 3 pg for the oocyte assumes it has finished meiosis II, which happens only after fertilization. A value of 12 pg describes the primary oocyte, and 6 pg for a spermatid stops the count after meiosis I."
+  },
+  {
+    "id": "dd-os-09",
+    "topic": "mcat-anatomy-physiology-reproductive-mcat",
+    "difficulty": "medium",
+    "question": "A woman whose ovaries were removed takes estradiol alone on days 1 to 14, estradiol plus progesterone on days 15 to 25, and no hormones on days 26 to 28, then repeats the schedule. When is the onset of menstrual bleeding expected, and why?",
+    "options": [
+      "Days 12 to 14, because peak estradiol triggers shedding of the lining",
+      "Days 26 to 28, because steroid support of the endometrium is withdrawn",
+      "Days 15 to 17, because progesterone opposes the action of estradiol",
+      "Days 22 to 25, because the endometrium has reached its full thickness"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Estradiol makes the endometrium proliferate, and progesterone converts it to a secretory lining and maintains it. Menstruation is triggered when both steroids fall, as happens naturally when the corpus luteum regresses; here that occurs when the tablets stop on day 26. Peak estradiol at mid-cycle triggers the LH surge in a woman with ovaries, not shedding. Adding progesterone stabilizes the lining rather than breaking it down, and thickness alone does not cause bleeding while hormone support continues."
+  },
+  {
+    "id": "dd-os-10",
+    "topic": "mcat-cell-biology-mcat",
+    "difficulty": "hard",
+    "question": "Chromosome analysis of a man's sperm reveals one sperm cell carrying 24 chromosomes, including both an X and a Y. Assuming a single error during meiosis, when did nondisjunction take place?",
+    "options": [
+      "Meiosis II, when sister chromatids failed to separate",
+      "Meiosis I, when sister chromatids failed to separate",
+      "Meiosis II, when homologous chromosomes failed to separate",
+      "Meiosis I, when homologous chromosomes failed to separate"
+    ],
+    "correctAnswer": 3,
+    "explanation": "In a male, X and Y pair as homologs and normally go to opposite poles in meiosis I. A sperm containing both must come from a secondary spermatocyte that received both, which means the homologs failed to separate in meiosis I. Failure of sister chromatids to separate in meiosis II would give a sperm with two copies of the same sex chromosome (XX or YY), not one of each. The remaining two choices assign the wrong event to each division: homologs separate in meiosis I and sister chromatids in meiosis II."
+  },
+  {
+    "id": "dd-os-11",
+    "topic": "mcat-anatomy-physiology-sensory-mcat",
+    "difficulty": "easy",
+    "question": "A patient with a long-standing dietary deficiency of vitamin A has normal vision in daylight but great difficulty seeing in dim light. Which explanation is best?",
+    "options": [
+      "Cones cannot regenerate rhodopsin, which is built from retinal",
+      "Bipolar cells cannot make glutamate, which is built from retinal",
+      "Rods cannot regenerate rhodopsin, which is built from retinal",
+      "Ganglion cells cannot fire, since retinal gates their channels"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Retinal, the light-absorbing part of rhodopsin, is derived from vitamin A. Each photon that is absorbed uses up a rhodopsin molecule that must be regenerated, and dim-light vision depends on rods having a large store of rhodopsin, so deficiency shows up first as night blindness. Cones are responsible for daylight and color vision, which the patient retains, and their pigments are not rhodopsin. Glutamate is an amino acid neurotransmitter unrelated to retinal, and ganglion cells are not photosensitive: their channels are voltage-gated and ligand-gated."
+  },
+  {
+    "id": "dd-os-12",
+    "topic": "mcat-anatomy-physiology-sensory-mcat",
+    "difficulty": "medium",
+    "question": "A blindfolded volunteer sits in a chair that is spun smoothly up to a constant rate and then kept at that rate. After about 30 seconds she reports that she no longer feels any turning. When the chair is stopped abruptly, she feels strongly that she is spinning in the opposite direction. Which explanation best accounts for both reports?",
+    "options": [
+      "Canal endolymph caught up with the head, then kept moving when it stopped",
+      "Otoliths settled onto the hair cells, then slid forward when it stopped",
+      "Canal hair cells ran out of K⁺ during the spin, then recovered when it stopped",
+      "Cochlear fluid matched the spin rate, then reversed its flow when it stopped"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The semicircular canals respond only to changes in rotation. At the start the endolymph lags behind the head and bends the cupula, but at a constant rate the fluid catches up, the cupula straightens and the signal fades. When the chair stops, the fluid keeps moving by inertia and bends the cupula the other way, which signals rotation in the opposite direction. The otolith organs (utricle and saccule) report linear acceleration and head tilt, not rotation. Hair cells do not exhaust the K⁺ of the endolymph, and the cochlea serves hearing, not balance."
+  },
+  {
+    "id": "dd-os-13",
+    "topic": "mcat-anatomy-physiology-sensory-mcat",
+    "difficulty": "medium",
+    "question": "In one region of peripheral retina, about 100 rods feed (through bipolar cells) into a single ganglion cell. In the fovea, one cone feeds one ganglion cell. Compared with the foveal pathway, the peripheral pathway provides",
+    "options": [
+      "greater sensitivity to dim light but poorer spatial detail",
+      "greater sensitivity to dim light and sharper spatial detail",
+      "lesser sensitivity to dim light but sharper spatial detail",
+      "lesser sensitivity to dim light and poorer spatial detail"
+    ],
+    "correctAnswer": 0,
+    "explanation": "When many rods converge on one ganglion cell, their small signals add, so the ganglion cell can reach threshold in light too dim to excite any single pathway. The cost is that the brain cannot tell which of the 100 rods was stimulated, so two nearby points of light are not resolved. The one-to-one wiring of the fovea preserves location and gives the sharpest acuity but pools no signal. The other choices either grant convergence both advantages, reverse the trade-off, or deny it the sensitivity that summation provides."
+  },
+  {
+    "id": "dd-os-14",
+    "topic": "mcat-anatomy-physiology-sensory-mcat",
+    "difficulty": "medium",
+    "question": "With her left eye covered, a subject fixes her right eye on a cross and slowly moves a small dot outward, toward her right ear. At about 15° from the cross the dot vanishes, and it reappears as it moves farther out. Where was the image of the dot falling when it vanished?",
+    "options": [
+      "On the fovea, where there are no rod photoreceptors",
+      "On the far peripheral retina, where cones are sparse",
+      "On the optic disc, where there are no photoreceptors",
+      "On the optic chiasm, where the nerve fibers cross"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Ganglion cell axons leave the eye, and blood vessels enter it, at the optic disc. That patch of retina has no rods or cones, so an image falling there is not detected: this is the blind spot, which lies to the nasal side of the fovea and so corresponds to a point in the outer visual field. The fovea receives the image of the cross being fixated and has the sharpest vision. The far periphery cannot be the answer because the dot reappears farther out. Images form on the retina, never on the optic chiasm, which lies behind the eyes."
+  },
+  {
+    "id": "dd-os-15",
+    "topic": "mcat-anatomy-physiology-embryology-mcat",
+    "difficulty": "hard",
+    "question": "Human sperm cannot fertilize intact hamster eggs. If the zona pellucida is first removed from the hamster eggs, however, capacitated human sperm fuse with them readily. Which conclusion is best supported?",
+    "options": [
+      "Species-specific recognition of sperm resides in the egg membrane",
+      "Species-specific recognition of sperm resides in the zona pellucida",
+      "The zona pellucida is required for sperm to fuse with the membrane",
+      "The cortical reaction normally excludes sperm of other species"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The only difference between the two conditions is the zona pellucida, and removing it removes the barrier to foreign sperm, so the species check must be made by zona glycoproteins that bind only sperm of the same species. If recognition resided in the plasma membrane, human sperm would still fail after the zona was removed. Fusion occurring without a zona shows that the zona is not required for fusion. The cortical reaction happens only after a sperm has fused and blocks additional sperm; it plays no part in rejecting the first sperm."
+  },
+  {
+    "id": "dd-os-16",
+    "topic": "mcat-anatomy-physiology-embryology-mcat",
+    "difficulty": "medium",
+    "question": "A researcher injects a fluorescent dye into a small cluster of cells in a chick embryo just after gastrulation. Days later, labeled cells are found in skeletal muscle and in the dermis of the back, and nowhere else. The labeled cluster belonged to which germ layer, and which other tissue shares that origin?",
+    "options": [
+      "Mesoderm; the epidermis of the back",
+      "Ectoderm; the epidermis of the back",
+      "Endoderm; the lining of the stomach",
+      "Mesoderm; the bone of the vertebrae"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Skeletal muscle and dermis are both mesodermal, as are bone, cartilage, blood, the heart and the kidneys, so vertebral bone shares the origin of the labeled cells. The epidermis lies directly over the dermis but comes from ectoderm, which is why pairing mesoderm with epidermis is wrong and why ectoderm cannot be the labeled layer. Endoderm forms the epithelial lining of the gut and its outgrowths, not muscle or dermis."
+  },
+  {
+    "id": "dd-os-17",
+    "topic": "mcat-anatomy-physiology-embryology-mcat",
+    "difficulty": "medium",
+    "question": "A zygote has a cytoplasmic volume of $8.0 \\times 10^5$ μm³. It undergoes four rounds of cleavage with no growth between divisions. Assuming the divisions are equal, what is the approximate volume of each blastomere?",
+    "options": [
+      "1.0 × 10⁵ μm³",
+      "2.0 × 10⁵ μm³",
+      "8.0 × 10⁵ μm³",
+      "5.0 × 10⁴ μm³"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Cleavage divides the zygote's cytoplasm among more and more cells without growth, so total volume stays constant. Four rounds give $2^4 = 16$ cells, and $8.0 \\times 10^5 / 16 = 5.0 \\times 10^4$ μm³ each. A value of 1.0 × 10⁵ μm³ comes from counting only three rounds (8 cells), and 2.0 × 10⁵ μm³ comes from dividing by the number of rounds, 4, instead of the number of cells. Keeping 8.0 × 10⁵ μm³ assumes each cell grows back to full size, as in ordinary mitotic cell cycles."
+  },
+  {
+    "id": "dd-os-18",
+    "topic": "mcat-anatomy-physiology-embryology-mcat",
+    "difficulty": "easy",
+    "question": "During in vitro fertilization, an embryo develops into a blastocyst whose inner cell mass is normal but whose trophoblast cells cannot secrete the enzymes they normally produce. After transfer to the uterus, which step is most likely to fail first?",
+    "options": [
+      "Implantation of the blastocyst in the endometrium",
+      "Formation of the three primary germ layers",
+      "Compaction of the blastomeres into a morula",
+      "Folding of the neural plate into a neural tube"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The trophoblast is the outer cell layer of the blastocyst; it attaches to the uterine wall and secretes enzymes that digest a path into the endometrium, and it later contributes to the placenta. With a defective trophoblast, implantation fails first. Germ layers arise from the inner cell mass during gastrulation, which happens after implantation, and neurulation is later still. Compaction into a morula precedes the blastocyst stage, so it has already occurred."
+  },
+  {
+    "id": "dd-os-19",
+    "topic": "mcat-anatomy-physiology-organogenesis-mcat",
+    "difficulty": "hard",
+    "question": "In a fetal lamb, blood in the ascending aorta is 65% saturated with oxygen, whereas blood in the descending aorta is only 55% saturated. Which feature of the fetal circulation best explains the difference?",
+    "options": [
+      "The foramen ovale adds oxygen-poor blood from the lungs to the left atrium",
+      "The ductus arteriosus adds oxygen-poor blood past the head arteries",
+      "The ductus venosus diverts oxygen-rich blood away from the fetal liver",
+      "The umbilical arteries add oxygen-poor blood from the placenta to the aorta"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Oxygen-rich blood from the placenta is directed across the foramen ovale to the left heart and into the ascending aorta, which supplies the heart and brain. Oxygen-poor blood returning from the upper body goes to the right ventricle and pulmonary trunk and then through the ductus arteriosus, which joins the aorta beyond the branches to the head, diluting the blood that flows to the lower body. The foramen ovale carries the richer placental stream, not blood from the lungs. The ductus venosus does bypass the liver, but that raises saturation everywhere downstream. Umbilical arteries carry blood away from the aorta toward the placenta."
+  },
+  {
+    "id": "dd-os-20",
+    "topic": "mcat-cell-biology-cell-cycle-mcat",
+    "difficulty": "easy",
+    "question": "After two-thirds of a rat's liver is surgically removed, the remaining tissue restores the original liver mass within weeks. After a heart attack, by contrast, dead cardiac muscle is replaced by scar tissue. What best accounts for the difference?",
+    "options": [
+      "Hepatocytes are totipotent cells, but heart cells are multipotent",
+      "Hepatocytes revert to embryonic stem cells, but heart cells cannot",
+      "Hepatocytes can re-enter the cell cycle, but heart cells rarely do",
+      "Hepatocytes are replaced by fibroblasts, but heart cells are not"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Tissues differ in regenerative capacity. Mature hepatocytes are quiescent but can divide again when liver mass is lost, whereas adult cardiac muscle cells have almost entirely left the cell cycle, so lost muscle is filled in by fibroblasts and collagen. Hepatocytes are differentiated cells, not totipotent ones, and they regenerate the liver by dividing as hepatocytes without reverting to embryonic stem cells. Replacement by fibroblasts is what produces a scar, which is the outcome in the heart, not in the liver."
+  },
+  {
+    "id": "dd-os-21",
+    "topic": "mcat-anatomy-physiology-organogenesis-mcat",
+    "difficulty": "medium",
+    "question": "Embryonic salivary gland epithelium forms branches in culture only when grown with its underlying mesenchyme. When the two tissues are separated by a membrane impermeable to all molecules, no branching occurs. When they are separated by a porous filter that passes proteins but prevents cell-to-cell contact, branching is normal. Which conclusion is best supported?",
+    "options": [
+      "The mesenchyme induces branching through direct cell contact",
+      "The mesenchyme induces branching through a secreted signal",
+      "The epithelium branches without any signal from the mesenchyme",
+      "The mesenchyme cells migrate in and form the branches themselves"
+    ],
+    "correctAnswer": 1,
+    "explanation": "No branching behind the impermeable membrane shows that the epithelium needs something from the mesenchyme, which is induction. Normal branching across the porous filter shows that the signal crosses a gap that cells cannot, so it must be a diffusible (paracrine) factor. Direct contact is ruled out because the filter prevents contact yet branching proceeds. An epithelium that needed no signal would branch behind either barrier, and mesenchyme cells cannot be forming the branches because they cannot cross the filter."
+  },
+  {
+    "id": "dd-os-22",
+    "topic": "mcat-anatomy-physiology-organogenesis-mcat",
+    "difficulty": "hard",
+    "question": "In a developing limb, a morphogen is secreted from a point source, where its concentration is 40 nM, and its concentration falls by half every 100 μm from the source. Cells adopt fate A above 20 nM, fate B between 5 and 20 nM, and fate C below 5 nM. A mutation halves secretion, so the concentration at the source is 20 nM. How far from the source does the boundary between fates B and C now lie?",
+    "options": [
+      "100 μm",
+      "150 μm",
+      "200 μm",
+      "300 μm"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The B/C boundary lies where the concentration equals 5 nM. Starting from 20 nM, two halvings are needed (20 → 10 → 5), and each takes 100 μm, so the boundary is at 200 μm. Before the mutation it took three halvings from 40 nM, placing the boundary at 300 μm; choosing that value ignores the mutation. Halving the original distance to get 150 μm assumes position scales linearly with concentration, but the gradient is exponential, so halving the source shifts every boundary by one 100 μm step. A value of 100 μm counts only one halving."
+  },
+  {
+    "id": "dd-os-23",
+    "topic": "mcat-genetics-evolution-immunology-mcat",
+    "difficulty": "hard",
+    "question": "Spleen cells from a mouse never exposed to antigen X or antigen Y are passed over a surface coated with X, and the cells that stick are discarded. The remaining cells are transferred into an irradiated mouse that has no lymphocytes of its own. That mouse later makes a normal antibody response to Y but none to X. Which conclusion is best supported?",
+    "options": [
+      "Lymphocytes acquire their specificity only after meeting antigen",
+      "Each lymphocyte can respond to X or to Y, depending on the dose",
+      "Memory cells for X were removed, leaving a primary response to Y",
+      "Lymphocytes specific for X existed before any exposure to X"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Removing the few cells that bind X eliminates the response to X while leaving the response to Y intact, so the cells able to respond to X were a distinct, pre-existing subset whose receptors already fit X. This is the central claim of clonal selection. If specificity were acquired only on meeting antigen, or if any lymphocyte could respond to either antigen, the remaining cells could still have responded to X. Memory cells for X cannot have been present, because the donor had never encountered X."
+  },
+  {
+    "id": "dd-os-24",
+    "topic": "mcat-genetics-evolution-immunology-mcat",
+    "difficulty": "medium",
+    "question": "A strain B mouse rejects a skin graft from a strain A mouse in 10 days. A month later the same mouse receives two new grafts, one from strain A and one from an unrelated strain C. Which outcome is expected?",
+    "options": [
+      "The A graft is rejected in about 5 days, the C graft in about 10",
+      "The A graft is rejected in about 10 days, the C graft in about 5",
+      "Both the A graft and the C graft are rejected in about 5 days",
+      "The A graft is accepted, and the C graft is rejected in about 10"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Rejection is an adaptive response, so it shows memory and specificity. Memory T cells formed against strain A antigens respond faster the second time, and the A graft is lost in about half the time. Those cells do not recognize strain C antigens, so the C graft meets a first-time response and lasts about 10 days. Faster rejection of both grafts would mean memory is not antigen-specific, and faster rejection of C alone has no basis. Prior exposure to a foreign graft produces sensitization, not tolerance, so the A graft is not accepted."
+  },
+  {
+    "id": "dd-os-25",
+    "topic": "mcat-genetics-evolution-immunology-mcat",
+    "difficulty": "medium",
+    "question": "Mice that have recovered from infection with pathogen P donate either serum or purified T cells to naive mice, which are then challenged with P. Recipients of serum become as sick as untreated controls, whereas recipients of T cells are protected. Pathogen P is most likely",
+    "options": [
+      "a bacterium that harms the host by secreting a toxin",
+      "a bacterium that multiplies in the extracellular fluid",
+      "a microbe that survives and replicates inside host cells",
+      "a parasitic worm that lives in the lumen of the intestine"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Serum carries antibodies, which act on targets outside cells; T cells carry cell-mediated immunity, which destroys infected host cells or activates the macrophages that harbor microbes. Protection by T cells but not by serum points to a pathogen hidden inside host cells, out of reach of antibody. Secreted toxins and bacteria in extracellular fluid are neutralized or opsonized by antibody, so serum would have protected against them. A worm in the gut lumen is also extracellular and is attacked largely through antibody-dependent mechanisms."
+  },
+  {
+    "id": "dd-os-26",
+    "topic": "mcat-genetics-evolution-immunology-mcat",
+    "difficulty": "easy",
+    "question": "A child with a bacterial throat infection has enlarged, tender lymph nodes in the neck, while lymph nodes elsewhere are normal in size. The enlargement mainly reflects",
+    "options": [
+      "accumulation of lymph that can no longer drain toward the heart",
+      "production of new neutrophils to replace those lost in the throat",
+      "maturation of T cells newly arrived there from the bone marrow",
+      "proliferation of lymphocytes activated by antigen in those nodes"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Lymph from the throat drains to the neck nodes, carrying antigen and antigen-presenting cells. The rare lymphocytes specific for that antigen are activated there and divide rapidly (clonal expansion), which swells the node; nodes that drain uninfected regions stay small. Blocked lymph drainage causes swelling of the tissue upstream, not a local response tied to infection. Neutrophils are produced in the bone marrow, and T cells mature in the thymus, so neither process takes place in a lymph node."
+  },
+  {
+    "id": "dd-os-27",
+    "topic": "mcat-genetics-evolution-immunology-mcat",
+    "difficulty": "hard",
+    "question": "T cells are taken from a strain A mouse that has recovered from infection with virus V. In culture, these T cells kill V-infected cells from strain A, but they kill neither uninfected strain A cells nor V-infected cells from strain B, which carries different MHC alleles. What does this result show?",
+    "options": [
+      "T cell receptors recognize viral peptide bound to self MHC",
+      "T cell receptors recognize intact virus on any infected cell",
+      "T cell receptors recognize self MHC with or without peptide",
+      "T cell receptors recognize foreign MHC better than self MHC"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Killing required two things at once: the virus (uninfected strain A cells were spared) and strain A MHC (infected strain B cells were spared). A T cell receptor therefore binds a combination of viral peptide and the MHC molecule that presents it, and T cells selected in a strain A animal are restricted to strain A MHC. If the receptor bound intact virus, infected strain B cells would also have been killed. If self MHC alone were enough, uninfected strain A cells would have been killed. Better recognition of foreign MHC is contradicted by the survival of the strain B cells."
+  },
+  {
+    "id": "dd-os-28",
+    "topic": "mcat-genetics-evolution-immunology-mcat",
+    "difficulty": "hard",
+    "question": "Mice are immunized with a native, folded protein. Antibodies from these mice bind the folded protein but not the same protein after it has been unfolded by heat. T cells from the same mice, however, respond to antigen-presenting cells that were given either the folded or the unfolded protein. What best explains the difference?",
+    "options": [
+      "Antibodies bind short linear peptides; T cells bind intact folded shapes",
+      "Antibodies bind folded surface shapes; T cells bind processed peptides",
+      "Antibodies mature in affinity over time; T cells keep a fixed low affinity",
+      "Antibodies need helper cytokines to bind; T cells bind without any help"
+    ],
+    "correctAnswer": 1,
+    "explanation": "B cell receptors and antibodies bind intact antigen, and most of their epitopes are three-dimensional surface patches that exist only in the folded protein, so unfolding destroys them. T cell receptors bind short peptides that antigen-presenting cells produce by digesting the protein and display on MHC; digestion yields the same peptides whether or not the protein was folded first. The choice that swaps these roles predicts the opposite result. Affinity maturation and helper cytokines are real features of B cell responses, but neither explains why unfolding abolishes antibody binding while leaving the T cell response intact."
+  },
+  {
+    "id": "dd-os-29",
+    "topic": "mcat-organ-systems-endocrine-nervous-mcat",
+    "difficulty": "medium",
+    "question": "People living in a region with iodine-poor soil often develop an enlarged thyroid gland. In an affected adult who has had no treatment, which set of findings is expected?",
+    "options": [
+      "Low T4, high TSH, and thyroid growth driven by TSH",
+      "High T4, low TSH, and thyroid growth driven by T4",
+      "Low T4, low TSH, and thyroid growth driven by TRH",
+      "High T4, high TSH, and thyroid growth driven by TSH"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Iodine is required to synthesize thyroid hormone, so T4 falls. Less T4 means less negative feedback on the hypothalamus and anterior pituitary, so TSH rises, and TSH stimulates growth of thyroid tissue as well as hormone synthesis, producing a goiter. High T4 is impossible without iodine, which excludes both patterns that include it. Low T4 with low TSH would indicate a pituitary or hypothalamic failure, and in that case the thyroid would shrink for lack of TSH rather than enlarge."
+  },
+  {
+    "id": "dd-os-30",
+    "topic": "mcat-organ-systems-endocrine-nervous-mcat",
+    "difficulty": "medium",
+    "question": "A neuron has a resting potential of −70 mV and a threshold of −55 mV. Synapses A and B each produce an 8 mV EPSP at the axon hillock, and synapse C produces a 6 mV IPSP. Assuming the potentials add linearly, which pattern of simultaneous input triggers an action potential?",
+    "options": [
+      "A, B and C together",
+      "A and B, without C",
+      "A and C, without B",
+      "A alone, fired once"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Postsynaptic potentials that arrive together sum at the axon hillock. A and B give −70 + 8 + 8 = −54 mV, which is just past the −55 mV threshold, so the neuron fires. Adding C subtracts 6 mV and leaves −60 mV, below threshold; this is how an inhibitory synapse can veto excitation. A with C gives −68 mV, and A alone gives −62 mV, so neither reaches threshold. The error behind those choices is assuming that any EPSP, or the mere presence of excitatory input, is enough to trigger an action potential."
+  },
+  {
+    "id": "dd-os-31",
+    "topic": "mcat-organ-systems-endocrine-nervous-mcat",
+    "difficulty": "hard",
+    "question": "A neuron has a resting potential of −65 mV and a threshold of −45 mV. Because of an unusually high intracellular Cl⁻ concentration, its Cl⁻ equilibrium potential is −50 mV. When GABA opens Cl⁻ channels on this neuron, what happens?",
+    "options": [
+      "Cl⁻ enters the cell and the membrane hyperpolarizes below −65 mV",
+      "Cl⁻ enters the cell and the membrane depolarizes toward −50 mV",
+      "Cl⁻ leaves the cell and the membrane hyperpolarizes below −65 mV",
+      "Cl⁻ leaves the cell and the membrane depolarizes toward −50 mV"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Opening a channel drives the membrane potential toward that ion's equilibrium potential. Here −50 mV is less negative than the −65 mV resting potential, so the membrane must depolarize, and for a negative ion that means net movement out of the cell. Hyperpolarization by Cl⁻ entry is the usual effect of GABA, but it requires an equilibrium potential more negative than rest. The other two choices pair the direction of ion flow with the wrong voltage change: an anion entering makes the inside more negative, and an anion leaving makes it less negative."
+  },
+  {
+    "id": "dd-os-32",
+    "topic": "mcat-organ-systems-endocrine-nervous-mcat",
+    "difficulty": "easy",
+    "question": "Insulin for diabetes must be injected, whereas synthetic cortisol-like drugs and thyroxine are effective when swallowed as tablets. What best explains why insulin fails when taken by mouth?",
+    "options": [
+      "It is a steroid, so it cannot dissolve in the gut lumen",
+      "It is a peptide, so it crosses membranes too quickly",
+      "It is a peptide, so digestive proteases break it down",
+      "It is an amine, so liver enzymes store it in fat cells"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Insulin is a peptide hormone. In the stomach and small intestine it is hydrolyzed to amino acids by proteases just as dietary protein is, so no intact hormone is absorbed. Steroids such as cortisol and the small, lipid-soluble amino acid derivative thyroxine are not substrates for proteases and are absorbed intact. Insulin is not a steroid or an amine. Peptides are large and polar, so they cross membranes poorly rather than quickly, which is also why insulin acts through a cell-surface receptor."
+  }
+]

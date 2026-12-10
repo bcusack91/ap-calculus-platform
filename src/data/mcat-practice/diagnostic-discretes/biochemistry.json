@@ -1,0 +1,506 @@
+[
+  {
+    "id": "dd-bc-01",
+    "topic": "mcat-biochemistry-amino-acids-proteins-mcat",
+    "difficulty": "easy",
+    "question": "During isoelectric focusing, free glutamate stops migrating at the pH where its net charge is zero. Glutamate has $pK_a$ values of 2.2 (α-carboxyl), 4.2 (side-chain carboxyl), and 9.8 (α-amino). At approximately which pH does glutamate stop migrating?",
+    "options": [
+      "3.2",
+      "5.4",
+      "6.0",
+      "7.0"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The zwitterion of an acidic amino acid (net charge 0) exists between the two carboxyl $pK_a$ values, so $pI = (2.2 + 4.2)/2 = 3.2$. Averaging all three values gives 5.4, and averaging the α-carboxyl and α-amino values gives 6.0, which is correct only for an amino acid with no ionizable side chain. Averaging the side-chain and α-amino values gives 7.0, but between those two $pK_a$ values glutamate carries a net charge of −1."
+  },
+  {
+    "id": "dd-bc-02",
+    "topic": "mcat-biochemistry-amino-acids-proteins-mcat",
+    "difficulty": "easy",
+    "question": "A leucine side chain is buried in the tightly packed interior of a soluble globular enzyme. Site-directed mutagenesis replaces this leucine with one of four residues, and the melting temperature of each variant is measured. Which replacement is expected to lower the melting temperature the most?",
+    "options": [
+      "Isoleucine",
+      "Valine",
+      "Aspartate",
+      "Methionine"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The folded core is stabilized by nonpolar side chains packed away from water. Aspartate is negatively charged at physiological pH, so burying it strips away its favorable interactions with water with nothing to replace them, which strongly destabilizes the fold. Isoleucine, valine, and methionine are all nonpolar and can occupy a hydrophobic pocket with only minor packing changes, so choosing one of them overlooks the fact that charge, not small differences in shape, is the dominant penalty."
+  },
+  {
+    "id": "dd-bc-03",
+    "topic": "mcat-biochemistry-amino-acids-proteins-mcat",
+    "difficulty": "hard",
+    "question": "A purified protein elutes from a gel-filtration column under native conditions at 180 kDa. On SDS-PAGE without a reducing agent it runs as a single 90 kDa band; with β-mercaptoethanol it runs as two bands, 60 kDa and 30 kDa. Which description of the native protein fits all three results?",
+    "options": [
+      "Six 30 kDa chains, all joined to one another through interchain disulfide bonds",
+      "Two 90 kDa chains joined by a disulfide, each split in two by the reducing agent",
+      "Two disulfide-linked 60 kDa chains that bind two 30 kDa chains noncovalently",
+      "Two 90 kDa units held noncovalently, each a 60 and a 30 kDa chain joined by a disulfide"
+    ],
+    "correctAnswer": 3,
+    "explanation": "SDS disrupts noncovalent contacts but not disulfide bonds, so the drop from 180 to 90 kDa shows two 90 kDa units associated noncovalently. The reducing agent then breaks disulfides, releasing a 60 kDa and a 30 kDa chain from each unit. Six disulfide-linked 30 kDa chains would run at 180 kDa without reductant and at 30 kDa only with it. A reducing agent cannot split a single polypeptide, because it does not cleave peptide bonds. Disulfide-linked 60 kDa chains with noncovalently bound 30 kDa chains would give 120 and 30 kDa bands on the nonreducing gel."
+  },
+  {
+    "id": "dd-bc-04",
+    "topic": "mcat-biochemistry-amino-acids-proteins-mcat",
+    "difficulty": "medium",
+    "question": "A point mutation replaces an alanine in the middle of a membrane protein's α-helix with proline, and the mutant helix is found to be sharply kinked at that position. Which property of proline best accounts for the kink?",
+    "options": [
+      "Its side chain is charged and is repelled by neighboring residues",
+      "Its backbone nitrogen has no hydrogen to donate to a hydrogen bond",
+      "Its side chain is too small to fill the space within the helix",
+      "Its thiol group forms a covalent cross-link with a nearby residue"
+    ],
+    "correctAnswer": 1,
+    "explanation": "An α-helix is held together by hydrogen bonds from each backbone N–H to the C=O four residues earlier. Proline's side chain is bonded back to its own backbone nitrogen, so within a peptide that nitrogen has no hydrogen to donate, and the ring also locks the backbone angle, breaking the helical pattern. Proline is nonpolar and uncharged, so repulsion is not the cause. A side chain that is too small describes glycine, whose flexibility also disfavors helices for a different reason. A thiol that cross-links describes cysteine."
+  },
+  {
+    "id": "dd-bc-05",
+    "topic": "mcat-biochemistry-amino-acids-proteins-mcat",
+    "difficulty": "medium",
+    "question": "An enzyme's catalytic mechanism requires an active-site histidine to act as a general base, so the side chain must be deprotonated. In this active site the histidine side chain has a $pK_a$ of 6.0. At pH 7.0, approximately what percentage of enzyme molecules have the histidine in the catalytically competent form?",
+    "options": [
+      "9%",
+      "50%",
+      "91%",
+      "99%"
+    ],
+    "correctAnswer": 2,
+    "explanation": "By the Henderson-Hasselbalch equation, $[\\text{base}]/[\\text{acid}] = 10^{pH - pK_a} = 10^{1} = 10$, so the deprotonated fraction is $10/11 \\approx 91\\%$. Reporting 9% gives the protonated fraction instead (or inverts the ratio). A 50% value holds only when the pH equals the $pK_a$. A 99% value would need a ratio of 100 to 1, which occurs two pH units above the $pK_a$, not one."
+  },
+  {
+    "id": "dd-bc-06",
+    "topic": "mcat-biochemistry-amino-acids-proteins-mcat",
+    "difficulty": "hard",
+    "question": "A mixture of three proteins with isoelectric points of 4.5 (protein P), 7.2 (protein Q), and 9.5 (protein R) is loaded onto a cation-exchange column (negatively charged resin) in a low-salt buffer at pH 6.0. The column is washed, and then a gradient of increasing NaCl is applied. In what order do the proteins leave the column?",
+    "options": [
+      "P, then Q, then R",
+      "R, then Q, then P",
+      "Q, then P, then R",
+      "Q, then R, then P"
+    ],
+    "correctAnswer": 0,
+    "explanation": "A protein is positively charged when the pH is below its pI. At pH 6.0, P (pI 4.5) is negative, so it is repelled by the negative resin and washes through first. Q and R are both positive and bind; R is much further below its pI, carries more positive charge, and needs the most salt to be displaced, so it elutes last. The reverse order would be seen on an anion exchanger. The orders that begin with Q mistake the protein nearest neutrality for the one that fails to bind, when it is the sign of the charge at pH 6.0 that decides binding."
+  },
+  {
+    "id": "dd-bc-07",
+    "topic": "mcat-biochemistry-enzymes-kinetics-mcat",
+    "difficulty": "hard",
+    "question": "An enzyme has $K_m = 10$ µM and $V_{max} = 120$ µmol/min. A competitive inhibitor is added at a concentration that doubles the apparent $K_m$. What is the initial velocity at a substrate concentration of 10 µM in the presence of the inhibitor?",
+    "options": [
+      "30 µmol/min",
+      "40 µmol/min",
+      "60 µmol/min",
+      "80 µmol/min"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A competitive inhibitor leaves $V_{max}$ at 120 µmol/min and raises the apparent $K_m$ to 20 µM, so $v = (120)(10)/(20 + 10) = 40$ µmol/min. The value 60 µmol/min is the uninhibited rate at $[S] = K_m$, and 30 µmol/min comes from simply halving that rate as if doubling $K_m$ halved the velocity. The value 80 µmol/min results from placing the apparent $K_m$ in the numerator in place of the substrate concentration."
+  },
+  {
+    "id": "dd-bc-08",
+    "topic": "mcat-biochemistry-enzymes-kinetics-mcat",
+    "difficulty": "medium",
+    "question": "Initial velocities for an enzyme are measured over a range of substrate concentrations with and without a drug. On a double-reciprocal plot, the line obtained with the drug is parallel to the line obtained without it and lies above it. Which binding behavior of the drug accounts for this pattern?",
+    "options": [
+      "It binds the free enzyme only, at the active site",
+      "It binds free enzyme and enzyme-substrate complex equally",
+      "It binds the active site through a covalent bond",
+      "It binds the enzyme-substrate complex only"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Parallel double-reciprocal lines mean the slope ($K_m/V_{max}$) is unchanged while both intercepts shift, so $K_m$ and $V_{max}$ fall by the same factor: uncompetitive inhibition, in which the inhibitor binds only the enzyme-substrate complex. Binding the free enzyme at the active site is competitive inhibition, which gives lines crossing on the y-axis. Equal binding to both forms is pure noncompetitive inhibition, which gives lines crossing on the x-axis. Covalent modification removes active enzyme and lowers $V_{max}$ without lowering $K_m$, so the lines would not be parallel."
+  },
+  {
+    "id": "dd-bc-09",
+    "topic": "mcat-biochemistry-enzymes-kinetics-mcat",
+    "difficulty": "easy",
+    "question": "A cell lysate containing a Michaelis-Menten enzyme is diluted twofold with buffer, and the kinetic experiment is repeated using the same range of substrate concentrations. Compared with the undiluted lysate, what values of $V_{max}$ and $K_m$ will be measured?",
+    "options": [
+      "$V_{max}$ is unchanged and $K_m$ is doubled",
+      "$V_{max}$ is halved and $K_m$ is unchanged",
+      "$V_{max}$ is halved and $K_m$ is also halved",
+      "$V_{max}$ is unchanged and $K_m$ is halved"
+    ],
+    "correctAnswer": 1,
+    "explanation": "$V_{max} = k_{cat}[E]_{total}$, so halving the enzyme concentration halves $V_{max}$. $K_m$ is a property of the enzyme-substrate pair and does not depend on how much enzyme is present, so it is unchanged. A doubled $K_m$ with the same $V_{max}$ would describe a competitive inhibitor, not dilution. Halving both treats $K_m$ as if it scaled with enzyme amount, and a halved $K_m$ alone would mean the enzyme's affinity for substrate had changed."
+  },
+  {
+    "id": "dd-bc-10",
+    "topic": "mcat-biochemistry-enzymes-kinetics-mcat",
+    "difficulty": "medium",
+    "question": "A protease hydrolyzes peptide bonds through a short-lived species in which the planar carbonyl carbon of the substrate becomes tetrahedral. A chemist wants to design the tightest-binding reversible competitive inhibitor of this protease. The inhibitor should be a stable molecule whose shape and charge most closely resemble which of the following?",
+    "options": [
+      "The tetrahedral transition state of the reaction",
+      "The planar substrate before it binds the enzyme",
+      "The cleaved products as they leave the enzyme",
+      "The allosteric activator of the protease"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Enzymes lower activation energy because the active site is most complementary to the transition state, so it binds that species far more tightly than substrate or product. A stable transition-state analog therefore occupies the active site with very high affinity. A substrate look-alike binds only about as well as substrate, and a product look-alike binds weakly, since enzymes must release products readily. An activator mimic would bind a regulatory site and would not compete at the active site."
+  },
+  {
+    "id": "dd-bc-11",
+    "topic": "mcat-biochemistry-enzymes-kinetics-mcat",
+    "difficulty": "hard",
+    "question": "An enzyme sample is incubated briefly with a reagent that covalently and irreversibly modifies an essential active-site serine, and unreacted reagent is then removed by dialysis. The treated sample retains 40% of its original activity at saturating substrate. Compared with untreated enzyme, what kinetic parameters will the treated sample show?",
+    "options": [
+      "$V_{max}$ is unchanged and $K_m$ is 2.5 times higher",
+      "$V_{max}$ is 40% of normal and $K_m$ is 40% of normal",
+      "$V_{max}$ is 40% of normal and $K_m$ is 2.5 times higher",
+      "$V_{max}$ is 40% of normal and $K_m$ is unchanged"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Irreversible modification removes 60% of the enzyme molecules from the active pool, so $V_{max} = k_{cat}[E]_{active}$ falls to 40%. The surviving molecules are unmodified and bind substrate normally, so $K_m$ is unchanged. An unchanged $V_{max}$ with a higher $K_m$ would require a reversible competitive inhibitor that substrate can displace, but the modification is covalent and the free reagent was removed. Both parameters falling together describes uncompetitive inhibition, and a lower $V_{max}$ with a higher $K_m$ describes mixed inhibition by a reversibly bound inhibitor."
+  },
+  {
+    "id": "dd-bc-12",
+    "topic": "mcat-biochemistry-enzymes-kinetics-mcat",
+    "difficulty": "medium",
+    "question": "A tetrameric enzyme gives a sigmoidal plot of initial velocity against substrate concentration. A metabolite binds a regulatory site far from the active site and stabilizes the low-affinity (T) conformation, although the enzyme still reaches the same maximal velocity at saturating substrate. How does the metabolite change the substrate concentration needed for half-maximal velocity?",
+    "options": [
+      "It decreases, and the curve shifts to the left",
+      "It increases, and the curve shifts to the right",
+      "It decreases, and the curve becomes hyperbolic",
+      "It is unchanged, and the curve keeps its position"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Stabilizing the T state means more substrate is needed to pull the subunits into the high-affinity R state, so the substrate concentration giving half-maximal velocity rises and the sigmoidal curve moves right (an allosteric inhibitor). A leftward shift, or a curve that approaches a hyperbola, is what an allosteric activator produces by favoring the R state. An unchanged curve ignores that binding at a distant site alters active-site affinity through the conformational equilibrium."
+  },
+  {
+    "id": "dd-bc-13",
+    "topic": "mcat-biochemistry-carbohydrate-metabolism-mcat",
+    "difficulty": "medium",
+    "question": "Hepatocytes isolated from a rat fasted for 30 hours are incubated in separate dishes, each supplied with a single carbon source, and net release of glucose into the medium is measured. Which carbon source will fail to support net glucose production?",
+    "options": [
+      "Lactate",
+      "Alanine",
+      "Glycerol",
+      "Palmitate"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Palmitate is oxidized to acetyl-CoA, and animals cannot convert acetyl-CoA to pyruvate (the pyruvate dehydrogenase reaction is irreversible); its two carbons are lost as CO₂ in the citric acid cycle, so no net oxaloacetate is gained for gluconeogenesis. Lactate and alanine are converted to pyruvate, which pyruvate carboxylase turns into oxaloacetate. Glycerol is phosphorylated and oxidized to dihydroxyacetone phosphate, entering the pathway directly. Choosing one of these overlooks that each supplies a three-carbon gluconeogenic intermediate."
+  },
+  {
+    "id": "dd-bc-14",
+    "topic": "mcat-biochemistry-carbohydrate-metabolism-mcat",
+    "difficulty": "medium",
+    "question": "A patient has an inherited deficiency of the muscle isoform of glycogen phosphorylase; the liver isoform is normal. Which finding is most expected in this patient?",
+    "options": [
+      "A low blood glucose level after an overnight fast",
+      "No rise in blood lactate after strenuous forearm exercise",
+      "A lower than normal glycogen content in skeletal muscle",
+      "No rise in blood glucose after an injection of glucagon"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Without muscle glycogen phosphorylase, working muscle cannot release glucose 1-phosphate from glycogen to feed anaerobic glycolysis, so lactate fails to rise during intense exercise and the muscle fatigues and cramps. Fasting blood glucose and the glucagon response depend on liver glycogen phosphorylase and glucose 6-phosphatase, which are intact; muscle glycogen never contributes to blood glucose because muscle lacks glucose 6-phosphatase. Muscle glycogen content is increased, not decreased, because glycogen is still made but cannot be degraded."
+  },
+  {
+    "id": "dd-bc-15",
+    "topic": "mcat-biochemistry-carbohydrate-metabolism-mcat",
+    "difficulty": "hard",
+    "question": "Rapidly dividing cells are treated with a specific inhibitor of glucose 6-phosphate dehydrogenase, yet they continue to make the ribose 5-phosphate needed for nucleotide synthesis. Which route supplies ribose 5-phosphate in the treated cells?",
+    "options": [
+      "Rearrangement of fructose 6-phosphate and glyceraldehyde 3-phosphate",
+      "Oxidative decarboxylation of 6-phosphogluconate to ribulose 5-phosphate",
+      "Phosphorolysis of glycogen followed by loss of one carbon as CO₂",
+      "Carboxylation of pyruvate followed by reduction with NADPH"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The nonoxidative branch of the pentose phosphate pathway is reversible: transketolase and transaldolase can rearrange the glycolytic intermediates fructose 6-phosphate and glyceraldehyde 3-phosphate into pentose phosphates without the oxidative branch. Decarboxylation of 6-phosphogluconate lies downstream of the blocked dehydrogenase, so that substrate is not being formed. Glycogen phosphorolysis yields glucose 1-phosphate, a hexose that would still need the blocked oxidative steps to lose a carbon. Pyruvate carboxylation gives oxaloacetate for gluconeogenesis, not a pentose."
+  },
+  {
+    "id": "dd-bc-16",
+    "topic": "mcat-biochemistry-carbohydrate-metabolism-mcat",
+    "difficulty": "medium",
+    "question": "During an all-out sprint, a skeletal muscle fiber works anaerobically. Glycogen phosphorylase releases a glucose residue from glycogen, and the residue is metabolized to two molecules of lactate. What is the net yield of ATP per glucose residue?",
+    "options": [
+      "1 ATP",
+      "2 ATP",
+      "3 ATP",
+      "4 ATP"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Phosphorolysis uses inorganic phosphate, not ATP, to release glucose 1-phosphate, which is isomerized to glucose 6-phosphate, so the hexokinase step is skipped. Only phosphofructokinase-1 consumes an ATP, while four are produced by substrate-level phosphorylation: $4 - 1 = 3$. A yield of 2 ATP is correct for free glucose, which also pays for the hexokinase step. A yield of 4 ignores the investment phase entirely, and a yield of 1 counts only one of the two three-carbon units."
+  },
+  {
+    "id": "dd-bc-17",
+    "topic": "mcat-biochemistry-carbohydrate-metabolism-mcat",
+    "difficulty": "medium",
+    "question": "Skeletal muscle cells are placed in an oxygen-free chamber with abundant glucose, and an inhibitor of lactate dehydrogenase is added. Glycolysis soon stops, although ADP and inorganic phosphate remain plentiful. The reaction catalyzed by which enzyme is the first to stall for lack of a substrate?",
+    "options": [
+      "Fructose 1,6-bisphosphate aldolase",
+      "Phosphofructokinase-1",
+      "Pyruvate kinase",
+      "Glyceraldehyde 3-phosphate dehydrogenase"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Without oxygen, the only way to reoxidize the NADH made in glycolysis is the reduction of pyruvate to lactate. With lactate dehydrogenase blocked, NAD⁺ runs out, and glyceraldehyde 3-phosphate dehydrogenase, the one glycolytic step that needs NAD⁺, cannot proceed. Phosphofructokinase-1 needs ATP, not NAD⁺, and aldolase needs no cofactor at all, so both continue until their own substrates run out. Pyruvate kinase needs ADP and phosphoenolpyruvate; it slows only later, as a consequence of the upstream block."
+  },
+  {
+    "id": "dd-bc-18",
+    "topic": "mcat-biochemistry-carbohydrate-metabolism-mcat",
+    "difficulty": "hard",
+    "question": "A hepatocyte cell line expresses a mutant protein phosphatase 1 that is catalytically inactive. The cells are exposed to glucagon and then switched to medium containing insulin. After the switch, what is the state of glycogen synthase and glycogen phosphorylase in the mutant cells?",
+    "options": [
+      "Synthase phosphorylated and active; phosphorylase phosphorylated and inactive",
+      "Synthase phosphorylated and inactive; phosphorylase phosphorylated and active",
+      "Synthase dephosphorylated and active; phosphorylase dephosphorylated and inactive",
+      "Synthase dephosphorylated and inactive; phosphorylase dephosphorylated and active"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Glucagon signaling through protein kinase A leaves both enzymes phosphorylated: this inactivates glycogen synthase and activates glycogen phosphorylase. Insulin normally reverses this by activating protein phosphatase 1, which removes the phosphates. With the phosphatase dead, both enzymes stay phosphorylated, so synthase stays off and phosphorylase stays on. The dephosphorylated, synthase-active state is the normal fed response that these cells cannot reach. The other two choices reverse the rule that phosphorylation has opposite effects on the two enzymes."
+  },
+  {
+    "id": "dd-bc-19",
+    "topic": "mcat-biochemistry-lipid-metabolism-mcat",
+    "difficulty": "easy",
+    "question": "Isolated liver mitochondria are supplied with stearoyl-CoA, the CoA ester of a saturated 18-carbon fatty acid, and β-oxidation runs to completion. How many cycles of β-oxidation occur, and how many molecules of acetyl-CoA are produced, per molecule of stearoyl-CoA?",
+    "options": [
+      "8 cycles and 9 acetyl-CoA",
+      "9 cycles and 9 acetyl-CoA",
+      "8 cycles and 8 acetyl-CoA",
+      "9 cycles and 18 acetyl-CoA"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Each cycle removes one two-carbon unit as acetyl-CoA, and the final cycle splits a four-carbon acyl-CoA into two acetyl-CoA. An 18-carbon chain therefore gives $18/2 = 9$ acetyl-CoA after $9 - 1 = 8$ cycles. Nine cycles overlooks that the last cleavage yields two acetyl-CoA at once. Eight acetyl-CoA undercounts by forgetting that final two-carbon piece, and 18 acetyl-CoA treats each carbon, not each pair of carbons, as one acetyl unit."
+  },
+  {
+    "id": "dd-bc-20",
+    "topic": "mcat-biochemistry-lipid-metabolism-mcat",
+    "difficulty": "hard",
+    "question": "Hepatocytes are treated with a drug that specifically inhibits acetyl-CoA carboxylase. Compared with untreated cells, how do the rates of fatty acid synthesis and mitochondrial β-oxidation of long-chain fatty acids change?",
+    "options": [
+      "Synthesis increases and β-oxidation increases",
+      "Synthesis increases and β-oxidation decreases",
+      "Synthesis decreases and β-oxidation decreases",
+      "Synthesis decreases and β-oxidation increases"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Acetyl-CoA carboxylase makes malonyl-CoA, the two-carbon donor for fatty acid synthase, so blocking it lowers synthesis. Malonyl-CoA is also the inhibitor of carnitine palmitoyltransferase I, the gate for long-chain fatty acid entry into mitochondria; when malonyl-CoA falls, that inhibition is lifted and β-oxidation rises. Predicting a fall in β-oxidation misses this reciprocal control, and predicting a rise in synthesis mistakes the enzyme for one that consumes, not produces, the building block."
+  },
+  {
+    "id": "dd-bc-21",
+    "topic": "mcat-biochemistry-lipid-metabolism-mcat",
+    "difficulty": "medium",
+    "question": "A fasting rat is infused with ¹⁴C-labeled β-hydroxybutyrate. Labeled CO₂ is readily produced by heart, skeletal muscle, and brain, but almost none is produced by the liver, even though the liver takes up the tracer. What best explains the liver result?",
+    "options": [
+      "The liver cannot oxidize β-hydroxybutyrate to acetoacetate",
+      "The liver citric acid cycle is absent during a fast",
+      "The liver cannot transfer CoA from succinyl-CoA to acetoacetate",
+      "The liver exports all ketone bodies before they enter mitochondria"
+    ],
+    "correctAnswer": 2,
+    "explanation": "To be oxidized, acetoacetate must be activated to acetoacetyl-CoA by a CoA transferase (thiophorase) that uses succinyl-CoA. The liver does not express this enzyme, which is why it makes ketone bodies but cannot burn them. The liver does have β-hydroxybutyrate dehydrogenase, since it uses that enzyme to make β-hydroxybutyrate in the first place. Its citric acid cycle slows during a fast as oxaloacetate is drawn into gluconeogenesis, but it is not absent. Ketone bodies are made inside liver mitochondria, so export before entry does not describe the pathway."
+  },
+  {
+    "id": "dd-bc-22",
+    "topic": "mcat-biochemistry-lipid-metabolism-mcat",
+    "difficulty": "medium",
+    "question": "A child's plasma is still milky 12 hours after a fatty meal. Analysis shows a very high triacylglycerol level carried almost entirely in chylomicrons, with normal fat absorption from the intestine. A deficiency of which enzyme best explains these findings?",
+    "options": [
+      "Pancreatic lipase in the intestinal lumen",
+      "Lipoprotein lipase on capillary endothelium",
+      "Hormone-sensitive lipase in adipocytes",
+      "HMG-CoA reductase in hepatocytes"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Chylomicrons deliver dietary triacylglycerol to tissues, where lipoprotein lipase on capillary walls hydrolyzes it to fatty acids for uptake. Without that enzyme the particles cannot be cleared and persist in plasma. A lack of pancreatic lipase would prevent fat digestion and absorption, so fewer chylomicrons would form. Hormone-sensitive lipase mobilizes stored fat inside adipocytes during fasting and does not act on circulating particles. HMG-CoA reductase is the rate-limiting enzyme of cholesterol synthesis and does not clear triacylglycerol."
+  },
+  {
+    "id": "dd-bc-23",
+    "topic": "mcat-biochemistry-lipid-metabolism-mcat",
+    "difficulty": "medium",
+    "question": "Purified fatty acid synthase is incubated with acetyl-CoA, malonyl-CoA, and NADPH, and it releases laurate, a saturated 12-carbon fatty acid. Each round of chain elongation includes two reduction steps. How many molecules of NADPH are consumed per molecule of laurate formed?",
+    "options": [
+      "5",
+      "6",
+      "10",
+      "12"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The first two carbons come from acetyl-CoA, and each elongation round adds two carbons from malonyl-CoA, so a 12-carbon chain needs $(12 - 2)/2 = 5$ rounds. Each round uses two NADPH (one for the β-keto group, one for the double bond), giving $5 \\times 2 = 10$. Answering 5 counts one NADPH per round. Answering 12 assumes six rounds, as if the starting acetyl group also had to be reduced, and answering 6 counts two-carbon units, not reductions."
+  },
+  {
+    "id": "dd-bc-24",
+    "topic": "mcat-biochemistry-lipid-metabolism-mcat",
+    "difficulty": "hard",
+    "question": "Mice fasted for 24 hours are given a drug that blocks the breakdown of stored triacylglycerol in adipocytes. Liver enzyme activities are unaffected by the drug. Compared with fasted control mice, how do plasma free fatty acid and ketone body concentrations change over the next several hours?",
+    "options": [
+      "Free fatty acids fall and ketone bodies fall",
+      "Free fatty acids fall and ketone bodies rise",
+      "Free fatty acids rise and ketone bodies fall",
+      "Free fatty acids rise and ketone bodies rise"
+    ],
+    "correctAnswer": 0,
+    "explanation": "During a fast, adipocyte lipolysis releases the fatty acids that travel to the liver, where β-oxidation turns them into the acetyl-CoA used to make ketone bodies. Blocking lipolysis lowers plasma fatty acids and, by removing the liver's substrate, lowers ketone body production as well. A rise in ketone bodies treats them as a backup fuel made from some other source, but they are made from fatty acid carbon. A rise in fatty acids reverses the drug's effect, since adipose stores are the source of plasma free fatty acids in a fast."
+  },
+  {
+    "id": "dd-bc-25",
+    "topic": "mcat-biochemistry-bioenergetics-mcat",
+    "difficulty": "medium",
+    "question": "In a cultured muscle cell line the malate-aspartate shuttle is knocked out, so every cytosolic NADH made in glycolysis is reoxidized by the glycerol 3-phosphate shuttle, which passes the electrons to ubiquinone through FAD. Assuming 2.5 ATP per NADH and 1.5 ATP per FADH₂, how does the ATP yield per glucose compare with that of cells using only the malate-aspartate shuttle?",
+    "options": [
+      "It is 1 ATP lower",
+      "It is 2 ATP lower",
+      "It is 3 ATP lower",
+      "It is 5 ATP lower"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Glycolysis makes 2 cytosolic NADH per glucose. Through the malate-aspartate shuttle each is worth 2.5 ATP; through the glycerol 3-phosphate shuttle the electrons enter at ubiquinone, as from FADH₂, and each is worth 1.5 ATP. The loss is $2 \\times (2.5 - 1.5) = 2$ ATP. A loss of 1 ATP counts only one NADH per glucose. A loss of 3 ATP is the total yield from the two FADH₂ equivalents, not the difference, and a loss of 5 ATP assumes the cytosolic NADH contributes nothing at all."
+  },
+  {
+    "id": "dd-bc-26",
+    "topic": "mcat-biochemistry-bioenergetics-mcat",
+    "difficulty": "easy",
+    "question": "Isolated mitochondria are treated with a compound that blocks electron transfer through Complex I, and oxygen consumption is measured after each of four substrates is added separately. Which substrate will still support oxygen consumption?",
+    "options": [
+      "Malate",
+      "Pyruvate",
+      "Succinate",
+      "α-Ketoglutarate"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Succinate is oxidized by succinate dehydrogenase (Complex II), which passes electrons through FADH₂ directly to ubiquinone, bypassing Complex I, so electrons still reach Complexes III and IV and oxygen. Malate, pyruvate, and α-ketoglutarate are all oxidized by dehydrogenases that produce NADH, and NADH can deliver its electrons only through Complex I. Picking one of them overlooks which electron carrier each dehydrogenase reduces."
+  },
+  {
+    "id": "dd-bc-27",
+    "topic": "mcat-biochemistry-bioenergetics-mcat",
+    "difficulty": "medium",
+    "question": "One molecule of pyruvate enters a mitochondrion and is completely oxidized to CO₂ through pyruvate dehydrogenase and the citric acid cycle. Assuming 2.5 ATP per NADH and 1.5 ATP per FADH₂, and counting GTP as ATP, how many ATP are produced?",
+    "options": [
+      "9",
+      "10",
+      "12.5",
+      "15"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Pyruvate dehydrogenase yields 1 NADH, and one turn of the cycle yields 3 NADH, 1 FADH₂, and 1 GTP. The total is $4(2.5) + 1(1.5) + 1 = 12.5$ ATP. A value of 10 leaves out the NADH from pyruvate dehydrogenase, which is the yield for acetyl-CoA alone. A value of 9 also drops the GTP made by substrate-level phosphorylation. A value of 15 uses the older ratios of 3 ATP per NADH and 2 per FADH₂ instead of the ratios given."
+  },
+  {
+    "id": "dd-bc-28",
+    "topic": "mcat-biochemistry-bioenergetics-mcat",
+    "difficulty": "hard",
+    "question": "Inside-out vesicles are prepared from the mitochondrial inner membrane, so the catalytic head of ATP synthase faces the surrounding medium. The vesicles are equilibrated at pH 6.0 with cyanide present, then diluted rapidly into pH 8.5 buffer containing ADP and phosphate, with no oxidizable substrate. A brief burst of ATP synthesis follows. Which conclusion does this result support?",
+    "options": [
+      "Electron flow through Complex IV is needed for ATP synthase to act",
+      "A phosphorylated carrier of the chain donates its phosphate to ADP",
+      "Reduction of oxygen to water is needed for ADP to be phosphorylated",
+      "A proton gradient by itself is sufficient to drive ATP synthesis"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The pH jump leaves the vesicle interior acidic relative to the medium, an artificial proton gradient, and ATP is made although cyanide blocks Complex IV and no substrate is available to feed the chain. The gradient alone therefore powers ATP synthase, as the chemiosmotic model states. A requirement for electron flow through Complex IV or for oxygen reduction is ruled out, because neither can occur with cyanide present. A phosphorylated chain intermediate is not needed, since the electron transport chain is idle during the burst."
+  },
+  {
+    "id": "dd-bc-29",
+    "topic": "mcat-biochemistry-bioenergetics-mcat",
+    "difficulty": "hard",
+    "question": "In the electron transport chain, two electrons pass from NADH ($E^{\\circ\\prime} = -0.32$ V for NAD⁺/NADH) to oxygen ($E^{\\circ\\prime} = +0.82$ V for ½O₂/H₂O). Using $F = 96.5$ kJ·V⁻¹·mol⁻¹, what is the approximate standard free energy change for this transfer?",
+    "options": [
+      "−220 kJ/mol",
+      "−110 kJ/mol",
+      "−96.5 kJ/mol",
+      "+220 kJ/mol"
+    ],
+    "correctAnswer": 0,
+    "explanation": "$\\Delta E^{\\circ\\prime} = E^{\\circ\\prime}_{acceptor} - E^{\\circ\\prime}_{donor} = 0.82 - (-0.32) = 1.14$ V, and $\\Delta G^{\\circ\\prime} = -nF\\Delta E^{\\circ\\prime} = -(2)(96.5)(1.14) \\approx -220$ kJ/mol. The value −110 kJ/mol uses one electron instead of two. The value −96.5 kJ/mol comes from subtracting the magnitudes of the potentials (0.82 − 0.32 = 0.50 V) and ignoring the negative sign on the NADH potential. A positive 220 kJ/mol drops the negative sign in the equation, although electrons flowing to a more positive potential is spontaneous."
+  },
+  {
+    "id": "dd-bc-30",
+    "topic": "mcat-biochemistry-bioenergetics-mcat",
+    "difficulty": "medium",
+    "question": "A patient with chronic alcohol use and a poor diet is found to be deficient in thiamine. Blood pyruvate and lactate are elevated, and tissues that depend on aerobic glucose oxidation are short of ATP. The activity of which pair of enzymes is most directly reduced by the deficiency?",
+    "options": [
+      "Citrate synthase and aconitase",
+      "Succinate dehydrogenase and fumarase",
+      "Isocitrate dehydrogenase and malate dehydrogenase",
+      "Pyruvate dehydrogenase and α-ketoglutarate dehydrogenase"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Thiamine pyrophosphate is the coenzyme for the decarboxylation step of the two α-keto acid dehydrogenase complexes, pyruvate dehydrogenase and α-ketoglutarate dehydrogenase. With pyruvate dehydrogenase slowed, pyruvate accumulates and is reduced to lactate, and the cycle generates less NADH for ATP production. Citrate synthase, aconitase, and fumarase use no vitamin-derived coenzyme. Succinate dehydrogenase depends on FAD (from riboflavin), and isocitrate and malate dehydrogenases depend on NAD⁺ (from niacin), so choosing them confuses which vitamin serves which enzyme."
+  },
+  {
+    "id": "dd-bc-31",
+    "topic": "mcat-biochemistry-amino-acids-proteins-mcat",
+    "difficulty": "medium",
+    "question": "When a detergent is added to water above a threshold concentration, its molecules assemble spontaneously into micelles. Calorimetry shows that the enthalpy change for assembly is close to zero. What is the main thermodynamic driving force for micelle formation?",
+    "options": [
+      "An increase in the entropy of water released from around the tails",
+      "An increase in the entropy of the detergent molecules themselves",
+      "A decrease in enthalpy from covalent bonds formed between tails",
+      "A decrease in enthalpy from hydrogen bonds formed between tails"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Water molecules around an exposed hydrocarbon tail are forced into ordered, cage-like arrangements. Burying the tails in a micelle frees that water, raising its entropy, and with $\\Delta H \\approx 0$ this positive $\\Delta S$ makes $\\Delta G$ negative (the hydrophobic effect). The detergent molecules themselves become more ordered in a micelle, so their own entropy falls. No covalent bonds form between tails, and hydrocarbon tails have no groups that can hydrogen bond; either enthalpy argument also conflicts with the measured enthalpy change near zero."
+  },
+  {
+    "id": "dd-bc-32",
+    "topic": "mcat-molecular-biology-dna-replication-mcat",
+    "difficulty": "easy",
+    "question": "The genome of a newly isolated virus is purified and its base composition is determined: 28% adenine, 14% uracil, 33% guanine, and 25% cytosine. Which type of nucleic acid makes up this genome?",
+    "options": [
+      "Double-stranded DNA",
+      "Single-stranded DNA",
+      "Single-stranded RNA",
+      "Double-stranded RNA"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Uracil in place of thymine identifies the genome as RNA. In any fully base-paired duplex, adenine must equal its partner and guanine must equal cytosine; here adenine (28%) does not equal uracil (14%) and guanine (33%) does not equal cytosine (25%), so the molecule is single-stranded. Either DNA choice overlooks the uracil, and double-stranded RNA would require equal amounts of the paired bases."
+  },
+  {
+    "id": "dd-bc-33",
+    "topic": "mcat-organic-chemistry-carbonyls-mcat",
+    "difficulty": "medium",
+    "question": "Trehalose, the main blood sugar of insects, consists of two glucose units joined by a glycosidic bond between the anomeric carbon of one and the anomeric carbon of the other. A fresh aqueous solution of pure trehalose is tested with Benedict's reagent, and its optical rotation is followed for several hours. What results are expected?",
+    "options": [
+      "Positive Benedict's test; rotation changes over time",
+      "Negative Benedict's test; rotation stays constant",
+      "Positive Benedict's test; rotation stays constant",
+      "Negative Benedict's test; rotation changes over time"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A sugar reduces Benedict's reagent and mutarotates only if it has a free hemiacetal (anomeric) carbon that can open to the aldehyde form. In trehalose both anomeric carbons are locked in the glycosidic bond as acetals, so neither ring can open: the test is negative and the rotation does not drift. A positive test would require a free anomeric carbon, as in maltose. The mixed predictions fail because ring opening underlies both properties, so a sugar cannot show one without the other."
+  },
+  {
+    "id": "dd-bc-34",
+    "topic": "mcat-biochemistry-foundations-mcat",
+    "difficulty": "medium",
+    "question": "A lipid purified from the myelin sheath of neurons is completely hydrolyzed. Per molecule of lipid, the products are one fatty acid, one phosphate, one choline, and one long-chain amino alcohol; no glycerol and no sugar are detected. To which class does this lipid belong?",
+    "options": [
+      "Phosphatidylcholine",
+      "Triacylglycerol",
+      "Cerebroside",
+      "Sphingomyelin"
+    ],
+    "correctAnswer": 3,
+    "explanation": "A long-chain amino alcohol (sphingosine) carrying a single fatty acid in amide linkage, plus a phosphocholine head group and no glycerol, defines sphingomyelin. Phosphatidylcholine also has phosphate and choline but is built on glycerol and releases two fatty acids. A triacylglycerol yields glycerol and three fatty acids with no phosphate. A cerebroside shares the sphingosine backbone but carries a sugar head group in place of phosphocholine."
+  },
+  {
+    "id": "dd-bc-35",
+    "topic": "mcat-biochemistry-foundations-mcat",
+    "difficulty": "hard",
+    "question": "Three double-stranded DNA fragments of equal length are warmed slowly in the same buffer while their absorbance at 260 nm is recorded. Base analysis shows that fragment P is 30% adenine, fragment Q is 30% guanine and fragment R is 15% cytosine. In what order do the fragments separate into single strands as the temperature rises, from first to last?",
+    "options": [
+      "R, then P, then Q",
+      "Q, then P, then R",
+      "R, then Q, then P",
+      "P, then R, then Q"
+    ],
+    "correctAnswer": 0,
+    "explanation": "In double-stranded DNA, A = T and G = C, so P is 40% G-C (30% A plus 30% T leaves 40%), Q is 60% G-C and R is 30% G-C. G-C pairs have three hydrogen bonds and A-T pairs have two, so melting temperature rises with G-C content: R melts first, then P, then Q. The order Q, P, R comes from assuming that G-C-rich DNA melts first. The order R, Q, P forgets to double each percentage for the partner base, which makes P look 70% G-C. The order P, R, Q puts P first because adenine is the base named, without noticing that R (70% A-T) has more A-T pairs than P (60% A-T)."
+  },
+  {
+    "id": "dd-bc-36",
+    "topic": "mcat-molecular-biology-dna-replication-mcat",
+    "difficulty": "medium",
+    "question": "A researcher wants every adenosine incorporated along the length of a newly transcribed RNA to carry a ³²P label. RNA polymerase is supplied with a DNA template, unlabeled CTP, GTP, and UTP, and one labeled nucleotide. Which labeled nucleotide should be used?",
+    "options": [
+      "ATP labeled at the β phosphate",
+      "ATP labeled at the γ phosphate",
+      "ATP labeled at the α phosphate",
+      "dATP labeled at the α phosphate"
+    ],
+    "correctAnswer": 2,
+    "explanation": "During polymerization the 3′-OH of the growing chain attacks the α phosphate of the incoming nucleoside triphosphate; the α phosphate becomes part of the phosphodiester backbone, and the β and γ phosphates leave as pyrophosphate. Only an α label is therefore retained at every incorporated adenosine. A β or γ label is released with pyrophosphate (at most it could remain on the very first nucleotide of the transcript). RNA polymerase does not use deoxyribonucleotides, so labeled dATP would not be incorporated."
+  }
+]

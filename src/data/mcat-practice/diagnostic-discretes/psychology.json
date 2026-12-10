@@ -1,0 +1,632 @@
+[
+  {
+    "id": "dd-ps-01",
+    "topic": "mcat-psychology-behavior-sensation-perception-mcat",
+    "difficulty": "medium",
+    "question": "A child with a rare inherited retinal disorder has rods that work normally but no functional cones. Which pattern of vision would an examiner most likely find?",
+    "options": [
+      "Normal color vision and acuity, with no vision in dim light",
+      "Normal central acuity, with loss of all peripheral vision",
+      "No color vision and poor acuity, with intact vision in dim light",
+      "No color vision but sharp acuity, with no vision in dim light"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Cones provide color vision and the fine detail of central (foveal) vision, while rods handle vision in dim light, so losing cones removes color and sharp acuity but leaves night vision working. Normal color and acuity with no dim-light vision is the reverse pattern, expected when rods are lost. Sharp central acuity with peripheral loss also describes rod loss, because the fovea is packed with cones and the periphery with rods. Sharp acuity cannot coexist with absent cones, and dim-light vision would not be lost when rods are intact."
+  },
+  {
+    "id": "dd-ps-02",
+    "topic": "mcat-psychology-behavior-sensation-perception-mcat",
+    "difficulty": "medium",
+    "question": "Participants see a letter flashed for 50 ms and then choose which of two letters appeared. They are more accurate when the letter was shown inside a real word (WORK) than when it was shown alone or inside a scrambled string (OWRK). This result is best explained by:",
+    "options": [
+      "Top-down processing",
+      "Bottom-up processing",
+      "Sensory adaptation",
+      "Feature detection"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The physical letter is identical in every condition, so the advantage must come from the perceiver's knowledge of words shaping what is perceived, which is top-down processing. Bottom-up processing builds a percept from the stimulus features alone and would predict equal accuracy whenever the letter itself is the same. Feature detection (cells responding to lines and angles) is part of that bottom-up analysis and does not depend on whether the string is a word. Sensory adaptation is a drop in responsiveness to a constant stimulus and has nothing to do with a 50 ms flash."
+  },
+  {
+    "id": "dd-ps-03",
+    "topic": "mcat-psychology-behavior-sensation-perception-mcat",
+    "difficulty": "medium",
+    "question": "After years of working near jet engines without ear protection, a mechanic has lost hair cells mainly at the base of the cochlea, the end nearest the oval window, while hair cells at the apex are intact. Which finding is most likely on his hearing test?",
+    "options": [
+      "Reduced sensitivity to low-frequency tones only",
+      "Equal loss of sensitivity at every frequency",
+      "Normal thresholds but poor sound localization",
+      "Reduced sensitivity to high-frequency tones only"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The basilar membrane is tonotopically organized: its stiff, narrow base vibrates most to high frequencies and its wide, floppy apex to low frequencies, so damage at the base produces high-frequency hearing loss. Choosing low-frequency loss reverses the map. An equal loss at every frequency would suggest a conduction problem in the outer or middle ear, not a localized loss of hair cells. Sound localization depends on comparing timing and loudness between the two ears, and thresholds would not be normal with hair cells missing."
+  },
+  {
+    "id": "dd-ps-04",
+    "topic": "mcat-psychology-behavior-sensation-perception-mcat",
+    "difficulty": "easy",
+    "question": "A landscape painter wants a barn to look farther away than a fence on a flat canvas. She paints the barn much smaller than a barn that near would appear, and she lets the fence posts cover part of the barn's front wall. Which depth cues is she using?",
+    "options": [
+      "Relative size and retinal disparity",
+      "Relative size and interposition",
+      "Motion parallax and interposition",
+      "Linear perspective and convergence"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A smaller-than-expected image signals greater distance (relative size), and an object that covers part of another is seen as nearer (interposition); both are monocular pictorial cues that work on a flat canvas. Retinal disparity depends on the two eyes receiving different images of a scene, and a flat painting gives both eyes the same image. Motion parallax requires the observer or the scene to move. Convergence is the inward turning of the eyes for near objects, and linear perspective (parallel lines meeting in the distance) is not described."
+  },
+  {
+    "id": "dd-ps-05",
+    "topic": "mcat-psychology-behavior-sensation-perception-mcat",
+    "difficulty": "medium",
+    "question": "A stadium display is a 10 by 10 grid of identical, evenly spaced white lights, which viewers see as a plain square. When the lights in every other column are switched to red, viewers report vertical stripes. Later, with all lights white again, a technician slides the lights so that the gaps within each row are half the gaps between rows, and viewers report horizontal bands. The two reports illustrate which Gestalt principles, in order?",
+    "options": [
+      "Similarity, then proximity",
+      "Proximity, then similarity",
+      "Similarity, then continuity",
+      "Closure, then proximity"
+    ],
+    "correctAnswer": 0,
+    "explanation": "In the first change no light moved; lights that share a color were grouped together into columns, which is grouping by similarity. In the second change all lights looked alike, and those that were closer together were grouped into rows, which is grouping by proximity. Reversing the order assigns each principle to the wrong manipulation. Continuity is the tendency to see smooth, continuous lines instead of abrupt changes in direction, and closure is the tendency to fill gaps to see a complete figure; neither was manipulated here."
+  },
+  {
+    "id": "dd-ps-06",
+    "topic": "mcat-psychology-behavior-learning-memory-mcat",
+    "difficulty": "medium",
+    "question": "A veteran's heart races whenever he hears fireworks, because similar sounds once accompanied danger. During therapy, recorded fireworks are played repeatedly in a safe room until his heart rate no longer changes. After three months with no sessions and no fireworks, he hears fireworks at a festival and his heart races again, though less than it originally did. The return of the response illustrates:",
+    "options": [
+      "Stimulus generalization",
+      "Dishabituation",
+      "Second-order conditioning",
+      "Spontaneous recovery"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The conditioned response was extinguished by presenting the conditioned stimulus (fireworks sounds) without danger, and it reappeared in weaker form after a rest period with no new learning, which is spontaneous recovery. Stimulus generalization would be a response to sounds that merely resemble the conditioned stimulus, but here the same stimulus is presented. Dishabituation is the return of a habituated, unlearned response after a different stimulus intervenes, not the return of an extinguished conditioned response after time passes. Second-order conditioning requires pairing a new neutral stimulus with the conditioned stimulus, which did not happen."
+  },
+  {
+    "id": "dd-ps-07",
+    "topic": "mcat-psychology-behavior-learning-memory-mcat",
+    "difficulty": "medium",
+    "question": "A radio station awards a prize to the first caller after a hidden timer expires. The timer is reset to a different, unpredictable length each time, averaging two hours. Listeners who want the prize phone the station at a slow but steady rate all day. Their calling is maintained by which schedule of reinforcement?",
+    "options": [
+      "Variable-ratio",
+      "Variable-interval",
+      "Fixed-interval",
+      "Fixed-ratio"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Reinforcement becomes available after an unpredictable amount of time, and only the first response after that time is rewarded, which defines a variable-interval schedule and produces slow, steady responding. A variable-ratio schedule rewards after an unpredictable number of responses, so calling more often would earn more prizes and responding would be fast; here extra calls before the timer expires earn nothing. A fixed-interval schedule would use the same time period every time and produce a burst of calls near the end of each period. A fixed-ratio schedule rewards every nth call regardless of time."
+  },
+  {
+    "id": "dd-ps-08",
+    "topic": "mcat-psychology-behavior-learning-memory-mcat",
+    "difficulty": "medium",
+    "question": "A nursing student correctly remembers an unusual fact about a drug interaction and tells classmates she learned it in last week's pharmacology lecture. The lecture recording shows the fact was never mentioned; she actually read it on an online forum the same week. Her recall of the fact itself is accurate. Her mistake is best described as:",
+    "options": [
+      "The misinformation effect",
+      "Retroactive interference",
+      "A source monitoring error",
+      "A state-dependent memory"
+    ],
+    "correctAnswer": 2,
+    "explanation": "She retained the content of the memory but attributed it to the wrong origin, which is a source monitoring error. The misinformation effect is a change in the content of a memory for an event after exposure to misleading information, but her memory of the fact is accurate. Retroactive interference is a failure to recall older material because newer learning disrupts it, and she recalled the material without difficulty. State-dependent memory is better recall when a person's internal state at retrieval matches the state at encoding, which is not at issue."
+  },
+  {
+    "id": "dd-ps-09",
+    "topic": "mcat-psychology-behavior-learning-memory-mcat",
+    "difficulty": "easy",
+    "question": "Rats explore a maze daily for 10 days with no food anywhere in it, and their errors barely decrease. On day 11, food is placed in the goal box for the first time. On day 12, these rats make as few errors as rats that have found food in the goal box since day 1. The sudden improvement is best explained by:",
+    "options": [
+      "Latent learning",
+      "Insight learning",
+      "Observational learning",
+      "Shaping"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The rats had learned the maze layout during the unrewarded days, but the learning stayed hidden until a reward gave them a reason to show it, which is latent learning. Insight learning is a sudden solution to a problem that was not gradually learned; here ten days of exploration built the knowledge. Observational learning requires watching a model perform the behavior, and no model was present. Shaping reinforces successive approximations of a target behavior, but these rats received no reinforcement at all until day 11."
+  },
+  {
+    "id": "dd-ps-10",
+    "topic": "mcat-psychology-behavior-learning-memory-mcat",
+    "difficulty": "hard",
+    "question": "In a store, a child whines until his father buys him candy, at which point the whining stops. Over the following months the child whines on more shopping trips, and the father buys candy sooner each time. Which processes are strengthening the father's candy-buying and the child's whining, respectively?",
+    "options": [
+      "Positive reinforcement; negative reinforcement",
+      "Negative reinforcement; positive reinforcement",
+      "Negative reinforcement; positive punishment",
+      "Positive punishment; positive reinforcement"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Both behaviors are increasing, so both are being reinforced. The father's buying removes an aversive stimulus (the whining), which is negative reinforcement, and the child's whining is followed by something desirable being added (candy), which is positive reinforcement. Reversing the two labels assigns each consequence to the wrong person. Any answer that includes punishment is wrong because punishment makes a behavior less frequent, and neither behavior declines."
+  },
+  {
+    "id": "dd-ps-11",
+    "topic": "mcat-psychology-behavior-cognition-language-mcat",
+    "difficulty": "medium",
+    "question": "Students read that Maya wears hiking boots to class, composts her food scraps and volunteers at a nature reserve. Most judge that she is more likely to major in environmental science than in business, even though they have just been told that business majors outnumber environmental science majors 20 to 1 on her campus. Their judgment illustrates:",
+    "options": [
+      "The representativeness heuristic",
+      "The availability heuristic",
+      "Belief perseverance",
+      "Confirmation bias"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The students judge probability by how closely Maya matches their prototype of an environmental science major and ignore the base rate, which is the representativeness heuristic. The availability heuristic judges likelihood by how easily examples come to mind, but nothing here makes examples especially memorable. Belief perseverance is clinging to a belief after its supporting evidence has been discredited, and no evidence was discredited. Confirmation bias is seeking or favoring evidence for an existing belief, whereas these students formed a new judgment from a description."
+  },
+  {
+    "id": "dd-ps-12",
+    "topic": "mcat-psychology-behavior-cognition-language-mcat",
+    "difficulty": "hard",
+    "question": "Participants name the ink color of color words printed in a mismatching ink (for example, the word RED in blue ink). Literate adults are much slower on these items than when naming the color of plain colored patches. If the same task is given to 4-year-olds who know their colors but cannot yet read, how should their slowdown on the mismatching items compare with the adults' slowdown?",
+    "options": [
+      "Larger, since their selective attention is less mature",
+      "Equal, since the same words conflict with the same inks",
+      "Smaller, since word reading is not automatic for them",
+      "Larger, since color naming is not automatic for them"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The slowdown (the Stroop effect) arises because reading is an automatic process for skilled readers: the word's meaning is activated without intention and competes with the ink color. Children who cannot read have no automatic word response to compete, so the printed words act like meaningless shapes and interfere little. Predicting a larger slowdown from immature attention overlooks that there is nothing conflicting to filter out. Predicting an equal slowdown assumes the conflict lies in the display itself and not in the reader's processing. Slow color naming would slow the children on plain patches and word items alike, so it would not enlarge the difference between them."
+  },
+  {
+    "id": "dd-ps-13",
+    "topic": "mcat-psychology-behavior-cognition-language-mcat",
+    "difficulty": "easy",
+    "question": "Two groups of nurses estimate how many of a hospital's 1,000 yearly surgical patients develop an infection. Before answering, group 1 is asked whether the number is more or less than 20, and group 2 whether it is more or less than 300. Group 1's average estimate is 45 and group 2's is 210. The difference between the groups is best explained by:",
+    "options": [
+      "The availability heuristic",
+      "Hindsight bias",
+      "Overconfidence",
+      "The anchoring effect"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Each group's estimate stayed close to the arbitrary number it was first asked about, showing that an initial value serves as an anchor from which people adjust too little. The availability heuristic would require one group to have more easily recalled examples of infection, but only the comparison number differed. Hindsight bias is the feeling, after learning an outcome, that one knew it all along; no outcome was revealed. Overconfidence concerns how certain people are of their answers, not why the two groups' answers differ."
+  },
+  {
+    "id": "dd-ps-14",
+    "topic": "mcat-psychology-behavior-cognition-language-mcat",
+    "difficulty": "medium",
+    "question": "A cross-sectional study gives healthy 25-year-olds and healthy 70-year-olds two tests: an untimed vocabulary and general-knowledge test, and a timed test of unfamiliar abstract pattern puzzles. Based on research on how intellectual abilities change across adulthood, which result is expected for the older group compared with the younger group?",
+    "options": [
+      "Lower vocabulary scores and equal or higher puzzle scores",
+      "Equal or higher vocabulary scores and lower puzzle scores",
+      "Lower scores on both the vocabulary and puzzle tests",
+      "Equal scores on both the vocabulary and puzzle tests"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Vocabulary and general knowledge reflect crystallized intelligence, which holds steady or grows through adulthood, while fast reasoning about novel patterns reflects fluid intelligence, which peaks in early adulthood and then declines. Predicting lower vocabulary with preserved puzzle scores reverses the two abilities. Predicting lower scores on both treats intelligence as a single ability that declines with age. Predicting equal scores on both ignores the well-documented decline in fluid intelligence."
+  },
+  {
+    "id": "dd-ps-15",
+    "topic": "mcat-psychology-behavior-cognition-language-mcat",
+    "difficulty": "medium",
+    "question": "Patients choosing whether to start a preventive medication receive identical information in one of two wordings. Half read that the drug \"prevents relapse in 70 of every 100 patients\"; half read that it \"fails to prevent relapse in 30 of every 100 patients.\" In the first group 80% choose the drug; in the second, 50% do. The difference is best explained by:",
+    "options": [
+      "The anchoring effect",
+      "The availability heuristic",
+      "The framing effect",
+      "Belief perseverance"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The two statements are logically equivalent, yet presenting the outcome as a gain (relapse prevented) or as a loss (treatment fails) changed the decision, which is the framing effect. The anchoring effect would require an initial reference number that pulls later numerical estimates toward it; here patients made a choice from equivalent statistics. The availability heuristic depends on how easily examples come to mind, and neither wording supplied vivid examples. Belief perseverance is holding on to a belief after its basis has been discredited, and nothing was discredited."
+  },
+  {
+    "id": "dd-ps-16",
+    "topic": "mcat-psychology-behavior-development-mcat",
+    "difficulty": "medium",
+    "question": "A 9-year-old correctly arranges ten sticks from shortest to longest and knows that a ball of clay rolled into a snake still contains the same amount of clay. Asked, \"If feathers could break glass, what would happen if I hit a window with a feather?\", she insists the window would be fine because feathers cannot break glass. She is most likely in which of Piaget's stages?",
+    "options": [
+      "Preoperational",
+      "Concrete operational",
+      "Formal operational",
+      "Sensorimotor"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Ordering objects by length and conserving quantity are logical operations on real objects, which appear in the concrete operational stage, but she cannot yet reason from a premise that contradicts reality, a hallmark of formal operations. A preoperational child would fail the conservation task, judging that the clay changed in amount when its shape changed. A formal operational thinker would accept the hypothetical premise and conclude that the window breaks. The sensorimotor stage ends around age 2 and involves learning through action and the senses, well before any of these tasks."
+  },
+  {
+    "id": "dd-ps-17",
+    "topic": "mcat-psychology-behavior-development-mcat",
+    "difficulty": "easy",
+    "question": "In a laboratory playroom, a 14-month-old explores the toys without checking on his mother, shows little distress when she leaves him with a stranger, and turns away and keeps playing when she returns. This pattern is most consistent with which attachment style?",
+    "options": [
+      "Secure",
+      "Ambivalent (resistant)",
+      "Disorganized",
+      "Avoidant"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Little distress at separation combined with ignoring or turning away from the caregiver at reunion defines avoidant attachment. A securely attached infant uses the caregiver as a base, is upset when she leaves and seeks comfort and is soothed when she returns. An ambivalent (resistant) infant is intensely distressed at separation and both seeks and resists contact at reunion. A disorganized infant shows contradictory or confused behavior, such as freezing or approaching while looking away, not a consistent pattern of indifference."
+  },
+  {
+    "id": "dd-ps-18",
+    "topic": "mcat-psychology-behavior-development-mcat",
+    "difficulty": "medium",
+    "question": "A 15-year-old finds a wallet full of cash and returns it. Asked why, he says, \"My parents and friends would be disappointed in me if I kept it, and I want them to think of me as a good person.\" His reasoning best fits which level of Kohlberg's theory?",
+    "options": [
+      "Conventional, seeking social approval",
+      "Preconventional, avoiding punishment",
+      "Preconventional, seeking personal reward",
+      "Postconventional, honoring a social contract"
+    ],
+    "correctAnswer": 0,
+    "explanation": "He judges the act by whether it earns the approval of people close to him and fits the role of a good person, which is the first stage of conventional morality. Preconventional reasoning about punishment would focus on getting caught or being penalized, and disappointment is not a penalty imposed on him. Preconventional reasoning about reward would focus on what he gains, such as a finder's fee. Postconventional social-contract reasoning would appeal to rights and agreed principles that hold whether or not anyone approves."
+  },
+  {
+    "id": "dd-ps-19",
+    "topic": "mcat-psychology-behavior-mcat",
+    "difficulty": "easy",
+    "question": "Coworkers describe an engineer as the person who always finishes projects early, keeps a color-coded calendar and double-checks every calculation. They add that she is quiet at office parties and often disagrees bluntly in meetings. On which Big Five trait would she be expected to score highest?",
+    "options": [
+      "Agreeableness",
+      "Extraversion",
+      "Conscientiousness",
+      "Neuroticism"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Being organized, dependable and careful is the core of conscientiousness. Agreeableness involves warmth and cooperativeness, and her blunt disagreement points to a lower score there. Extraversion involves sociability and seeking stimulation, and she is quiet at parties. Neuroticism is a tendency toward anxiety and emotional instability; careful checking as a work habit, with no described distress, is not evidence of it."
+  },
+  {
+    "id": "dd-ps-20",
+    "topic": "mcat-psychology-behavior-development-mcat",
+    "difficulty": "medium",
+    "question": "A 6-year-old cannot finish a 50-piece jigsaw puzzle alone. When her older brother suggests sorting the edge pieces first and gives occasional hints, she completes it, and two weeks later she finishes a similar puzzle by herself. In Vygotsky's terms, the first puzzle was initially:",
+    "options": [
+      "Beyond her zone of proximal development",
+      "Within her level of independent performance",
+      "Beyond her stage of concrete operations",
+      "Within her zone of proximal development"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The zone of proximal development covers tasks a child cannot yet do alone but can do with guidance from a more knowledgeable other, and the brother's hints (scaffolding) let her succeed and later internalize the skill. A task beyond the zone could not be completed even with help. A task within her independent level would not have required help in the first place. Stages of concrete operations belong to Piaget's theory, which describes what a child can do alone at a given stage, not what guidance makes possible."
+  },
+  {
+    "id": "dd-ps-21",
+    "topic": "mcat-psychology-behavior-disorders-mcat",
+    "difficulty": "easy",
+    "question": "For the past eight months, a 30-year-old teacher has worried most of the day about her finances, her health, her job and her parents' safety, and she cannot stop the worry. She reports muscle tension, poor sleep and irritability but has never had a sudden surge of intense fear. The most likely diagnosis is:",
+    "options": [
+      "Generalized anxiety disorder",
+      "Panic disorder",
+      "Obsessive-compulsive disorder",
+      "Illness anxiety disorder"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Excessive, hard-to-control worry about many areas of life for at least six months, with tension, sleep problems and irritability, defines generalized anxiety disorder. Panic disorder requires recurrent unexpected panic attacks, which she has never had. Obsessive-compulsive disorder involves intrusive obsessions and repetitive compulsions performed to relieve them, and no rituals are described. Illness anxiety disorder is a preoccupation with having a serious disease specifically, whereas her worry spans many topics."
+  },
+  {
+    "id": "dd-ps-22",
+    "topic": "mcat-psychology-behavior-disorders-mcat",
+    "difficulty": "medium",
+    "question": "A 27-year-old with two past major depressive episodes has a five-day period in which she feels unusually elated, sleeps four hours a night without feeling tired, talks rapidly and starts several new projects. She keeps working effectively, is not hospitalized and has no psychotic symptoms. She has never had a more severe episode of this kind. The most appropriate diagnosis is:",
+    "options": [
+      "Bipolar I disorder",
+      "Cyclothymic disorder",
+      "Bipolar II disorder",
+      "Major depressive disorder"
+    ],
+    "correctAnswer": 2,
+    "explanation": "An elevated-mood episode of at least four days without marked impairment, hospitalization or psychosis is hypomania, and hypomania plus at least one major depressive episode defines bipolar II disorder. Bipolar I requires a full manic episode, which lasts about a week or causes severe impairment or hospitalization. Cyclothymic disorder involves two years of mood swings that never reach the threshold of a major depressive episode, but she has had two. Major depressive disorder is ruled out once any hypomanic or manic episode has occurred."
+  },
+  {
+    "id": "dd-ps-23",
+    "topic": "mcat-psychology-behavior-disorders-mcat",
+    "difficulty": "medium",
+    "question": "Two days after watching her brother's fatal accident, a woman reports that she cannot move her right arm. Her neurological examination, reflexes and imaging are all normal, the pattern of weakness does not follow any nerve pathway, and clinicians find no evidence that she is producing the symptom on purpose. The most likely diagnosis is:",
+    "options": [
+      "Illness anxiety disorder",
+      "Conversion disorder",
+      "Factitious disorder",
+      "Somatic symptom disorder"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A loss of voluntary motor or sensory function that is incompatible with any neurological condition, often after a severe stressor and not produced intentionally, is conversion disorder. Illness anxiety disorder is fear of having a serious disease with few or no symptoms, not an actual loss of function. Factitious disorder requires deliberately faking or producing symptoms to take on the sick role, which the clinicians ruled out. Somatic symptom disorder centers on excessive thoughts and anxiety about distressing bodily symptoms, not on a neurological deficit that defies anatomy."
+  },
+  {
+    "id": "dd-ps-24",
+    "topic": "mcat-psychology-behavior-disorders-mcat",
+    "difficulty": "easy",
+    "question": "A lawyer rereads every email exactly seven times before sending it, which takes about three hours a day. He calls the habit senseless and wishes he could stop, but when he tries to send an email after one reading he is flooded with the thought that a catastrophic error slipped through, and his anxiety climbs until he rereads. His condition is best classified as:",
+    "options": [
+      "Obsessive-compulsive personality disorder",
+      "Generalized anxiety disorder",
+      "Social anxiety disorder",
+      "Obsessive-compulsive disorder"
+    ],
+    "correctAnswer": 3,
+    "explanation": "He has an intrusive, distressing thought (an obsession) and a repetitive ritual performed to reduce the anxiety it causes (a compulsion), and he sees the behavior as senseless, which is typical of obsessive-compulsive disorder. In obsessive-compulsive personality disorder, perfectionism and rigidity feel right and reasonable to the person, with no true obsessions or anxiety-relieving rituals. Generalized anxiety disorder involves broad worry about many life areas without rituals. Social anxiety disorder is fear of being judged or embarrassed in front of others, which plays no part in his rereading."
+  },
+  {
+    "id": "dd-ps-25",
+    "topic": "mcat-psychology-behavior-disorders-mcat",
+    "difficulty": "hard",
+    "question": "A patient with Parkinson disease takes a drug that neurons convert into dopamine. At a high dose her tremor and stiffness improve, but she begins hearing voices and believing that her neighbors are spying on her. This side effect is most consistent with the view that the positive symptoms of schizophrenia arise from:",
+    "options": [
+      "Loss of dopamine neurons in the substantia nigra",
+      "Excess dopamine activity in mesolimbic pathways",
+      "Reduced serotonin activity in the raphe nuclei",
+      "Reduced acetylcholine activity in the hippocampus"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Raising brain dopamine produced hallucinations and delusions, which supports the dopamine hypothesis: positive symptoms reflect too much dopamine signaling, particularly in mesolimbic pathways. Loss of dopamine neurons in the substantia nigra is the cause of her Parkinson motor symptoms, the problem the drug corrects, not the cause of psychosis. Reduced serotonin activity is linked to depression, and the drug did not lower serotonin. Reduced acetylcholine in the hippocampus is associated with the memory loss of Alzheimer disease."
+  },
+  {
+    "id": "dd-ps-26",
+    "topic": "mcat-psychology-behavior-cognition-language-mcat",
+    "difficulty": "easy",
+    "question": "In a sleep laboratory, a volunteer's EEG shows low-amplitude, fast, irregular waves resembling those of an alert person, his eyes dart beneath closed lids, and recordings from his chin and limb muscles are nearly flat. He is most likely in which stage of sleep?",
+    "options": [
+      "Stage 1 (N1) sleep",
+      "Stage 2 (N2) sleep",
+      "Stage 3 (N3) sleep",
+      "REM sleep"
+    ],
+    "correctAnswer": 3,
+    "explanation": "An awake-like EEG together with rapid eye movements and near-total loss of skeletal muscle tone is the signature of REM sleep, sometimes called paradoxical sleep. Stage 1 shows slower theta waves and slow rolling eye movements with muscle tone still present. Stage 2 is marked by sleep spindles and K-complexes. Stage 3 shows high-amplitude, slow delta waves, the opposite of the fast, low-amplitude pattern described."
+  },
+  {
+    "id": "dd-ps-27",
+    "topic": "mcat-biological-basis-behavior-mcat",
+    "difficulty": "medium",
+    "question": "A patient takes her prescribed benzodiazepine for anxiety and then drinks several glasses of wine. She arrives at the emergency department heavily sedated and breathing dangerously slowly, although neither dose alone would be expected to do this. The combined effect occurs mainly because both substances:",
+    "options": [
+      "Enhance inhibitory signaling at GABA receptors",
+      "Block excitatory signaling at dopamine receptors",
+      "Mimic endogenous endorphins at opioid receptors",
+      "Block the reuptake of serotonin at synapses"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Benzodiazepines and alcohol are both depressants that increase the inhibitory effect of GABA, so together they suppress the brain activity that maintains arousal and breathing far more than either does alone. Blocking dopamine receptors is how antipsychotic drugs act. Mimicking endorphins at opioid receptors describes opiates such as morphine, which also slow breathing but through a different receptor. Blocking serotonin reuptake describes SSRI antidepressants, which are not sedating depressants."
+  },
+  {
+    "id": "dd-ps-28",
+    "topic": "mcat-biological-basis-behavior-mcat",
+    "difficulty": "medium",
+    "question": "After a stroke, a patient walks with a wide, unsteady gait, overshoots the cup when reaching for it, and cannot rapidly alternate tapping her palm and the back of her hand on her knee. Her muscle strength, sensation, speech comprehension and memory are normal. The stroke most likely damaged the:",
+    "options": [
+      "Basal ganglia",
+      "Primary motor cortex",
+      "Cerebellum",
+      "Somatosensory cortex"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The cerebellum coordinates the timing and accuracy of movement and balance, so damage causes an unsteady gait, overshooting and clumsy rapid alternating movements while strength is preserved. Basal ganglia damage disturbs the starting and stopping of movement, producing resting tremor, slowness or involuntary movements. Damage to the primary motor cortex causes weakness or paralysis on the opposite side, but her strength is normal. Damage to the somatosensory cortex would impair touch and body-position sense, which are intact."
+  },
+  {
+    "id": "dd-ps-29",
+    "topic": "mcat-biological-basis-behavior-mcat",
+    "difficulty": "hard",
+    "question": "After a lesion to one hypothalamic nucleus, a rat eats far more than normal and becomes obese. Which result is expected when the same nucleus is electrically stimulated in an intact rat that has been deprived of food for 24 hours?",
+    "options": [
+      "The rat eats more than other food-deprived rats",
+      "The rat eats little or nothing despite its deprivation",
+      "The rat stops drinking but eats a normal amount",
+      "The rat loses its daily cycle of sleep and waking"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Overeating after a lesion identifies the ventromedial hypothalamus, the satiety center: destroying it removes the signal to stop eating. Stimulating a nucleus has the opposite effect of destroying it, so stimulation produces a satiety signal and suppresses eating even in a hungry rat. Predicting extra eating assumes stimulation acts like the lesion, or confuses this nucleus with the lateral hypothalamus, whose stimulation triggers eating. Thirst is not controlled by this nucleus, and daily sleep and wake rhythms depend on the suprachiasmatic nucleus."
+  },
+  {
+    "id": "dd-ps-30",
+    "topic": "mcat-biological-basis-behavior-mcat",
+    "difficulty": "medium",
+    "question": "A researcher wants to know whether the auditory cortex responds to an unexpected tone 100 ms or 300 ms after the tone begins. Locating the response precisely matters less than timing it to within a few milliseconds, and participants cannot be exposed to radiation. Which method is the best choice?",
+    "options": [
+      "Electroencephalography (EEG)",
+      "Functional magnetic resonance imaging (fMRI)",
+      "Positron emission tomography (PET)",
+      "Computed tomography (CT)"
+    ],
+    "correctAnswer": 0,
+    "explanation": "EEG records the electrical activity of cortical neurons directly through scalp electrodes, giving millisecond timing with no radiation, at the cost of poor spatial precision. fMRI locates activity well but measures slow changes in blood oxygenation that unfold over seconds, far too slow to separate 100 ms from 300 ms. PET is also slow and requires injecting a radioactive tracer. CT uses X-rays and shows only brain structure, not activity."
+  },
+  {
+    "id": "dd-ps-31",
+    "topic": "mcat-social-psychology-mcat",
+    "difficulty": "easy",
+    "question": "A student earns an A in chemistry and a C in physics in the same semester. She tells her roommate that the chemistry grade shows how good she is at science and that the physics grade happened because the professor wrote unfair exams. Her explanations illustrate:",
+    "options": [
+      "The fundamental attribution error",
+      "The actor-observer bias",
+      "The self-serving bias",
+      "The just-world hypothesis"
+    ],
+    "correctAnswer": 2,
+    "explanation": "She credits her success to an internal cause (her ability) and blames her failure on an external cause (unfair exams), the pattern called the self-serving bias. The fundamental attribution error concerns explaining other people's behavior by their dispositions while underrating the situation. The actor-observer bias contrasts situational explanations for one's own behavior with dispositional explanations for others' behavior, but both grades here are her own. The just-world hypothesis is the belief that people get what they deserve, which would not excuse her poor grade."
+  },
+  {
+    "id": "dd-ps-32",
+    "topic": "mcat-social-psychology-mcat",
+    "difficulty": "medium",
+    "question": "Students who oppose a tuition increase write essays arguing in favor of it. Half are told the choice to write is entirely theirs and receive no payment; half are told the essay is required and are paid well. Afterward, only the first group reports a more favorable attitude toward the increase. Which theory best explains this result?",
+    "options": [
+      "The elaboration likelihood model",
+      "Social identity theory",
+      "The mere exposure effect",
+      "Cognitive dissonance theory"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Students who freely argued against their own view for no reward had no external justification for the inconsistency between attitude and behavior, so they reduced the discomfort by shifting the attitude; paid, required writers could blame the money and the requirement. The elaboration likelihood model explains how an audience processes a persuasive message, and both groups produced the same kind of arguments. Social identity theory concerns attitudes derived from group membership, which did not differ. Mere exposure predicts more liking with repeated exposure, but both groups were equally exposed to the topic."
+  },
+  {
+    "id": "dd-ps-33",
+    "topic": "mcat-social-psychology-mcat",
+    "difficulty": "medium",
+    "question": "Women and men with equal math backgrounds take a difficult math test. When told beforehand that the test has shown gender differences in the past, the women score lower than the men; when told the test has never shown gender differences, the two groups score equally. The women's lower scores in the first condition are best explained by:",
+    "options": [
+      "Social facilitation",
+      "Stereotype threat",
+      "Learned helplessness",
+      "Institutional discrimination"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Making a negative stereotype about one's group relevant to a task creates concern about confirming it, and that concern impairs performance; removing the stereotype's relevance removed the gap, which is the defining evidence for stereotype threat. Social facilitation concerns the effect of an audience on performance, and the testing conditions were the same in both versions. Learned helplessness develops from repeated exposure to uncontrollable outcomes, not from one sentence of instructions. Institutional discrimination refers to unequal treatment built into policies, yet both groups took the identical test under identical rules."
+  },
+  {
+    "id": "dd-ps-34",
+    "topic": "mcat-social-psychology-mcat",
+    "difficulty": "medium",
+    "question": "Listeners hear a speech proposing a new exam policy. For listeners told the policy will start at their own school next year, persuasion depends on whether the arguments are strong or weak. For listeners told it will start at a distant school in ten years, persuasion depends on whether the speaker is described as a famous professor, not on argument quality. The second group is being persuaded through:",
+    "options": [
+      "The peripheral route",
+      "The central route",
+      "Cognitive dissonance",
+      "The foot-in-the-door technique"
+    ],
+    "correctAnswer": 0,
+    "explanation": "With little personal stake, the second group is not motivated to analyze the arguments and relies on a surface cue (the speaker's status), which the elaboration likelihood model calls the peripheral route. The central route is careful evaluation of argument quality, the pattern shown by the personally involved first group. Cognitive dissonance explains attitude change after a person acts against an attitude, and these listeners did nothing but listen. The foot-in-the-door technique gains compliance with a large request by first securing a small one, and no sequence of requests was made."
+  },
+  {
+    "id": "dd-ps-35",
+    "topic": "mcat-social-psychology-mcat",
+    "difficulty": "hard",
+    "question": "At a comedy club, Tom laughs loudly at a comedian. An observer learns three things: almost no one else in the audience is laughing, Tom has laughed at this comedian on every previous visit, and Tom laughs at nearly every comedian he sees. According to Kelley's covariation model, the observer should attribute Tom's laughter to:",
+    "options": [
+      "Tom's disposition, since consensus and distinctiveness are high",
+      "The comedian's skill, since consensus and distinctiveness are low",
+      "Tom's disposition, since consensus and distinctiveness are low",
+      "The comedian's skill, since consensus and distinctiveness are high"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Few others laughing means low consensus, and Tom laughing at nearly every comedian means low distinctiveness; combined with high consistency, this pattern points to something about Tom, a dispositional attribution. Calling consensus and distinctiveness high misreads the cues: high consensus would require most of the audience to laugh, and high distinctiveness would require Tom to laugh at this comedian only. Attributing the laughter to the comedian's skill is the conclusion that follows when consensus and distinctiveness are both high, which is not the case here."
+  },
+  {
+    "id": "dd-ps-36",
+    "topic": "mcat-research-methods-mcat",
+    "difficulty": "medium",
+    "question": "Researchers find that adults who choose to take a daily herbal supplement score higher on a memory test than adults who do not. They then discover that supplement users have, on average, four more years of education, and that education predicts memory scores whether or not a person takes the supplement. In this study, education is best described as:",
+    "options": [
+      "A moderating variable",
+      "A confounding variable",
+      "A dependent variable",
+      "An independent variable"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Education is associated with both the supposed cause (supplement use) and the outcome (memory score), so it offers an alternative explanation for the group difference, which makes it a confound. A moderating variable changes the strength or direction of the relationship between two other variables, but education here predicts memory equally with or without the supplement. The dependent variable is the measured outcome, the memory score. The independent variable is the factor whose effect is being studied, supplement use."
+  },
+  {
+    "id": "dd-ps-37",
+    "topic": "mcat-research-methods-mcat",
+    "difficulty": "hard",
+    "question": "In a trial of a new sleep medication, 300 adults with insomnia are randomly assigned to the drug, to an identical-looking placebo, or to a waiting list that receives nothing. After four weeks, 60% of the drug group, 35% of the placebo group and 20% of the waiting-list group meet the criterion for improved sleep. Which estimate best isolates the improvement produced by participants' expectations alone?",
+    "options": [
+      "15 percentage points",
+      "25 percentage points",
+      "35 percentage points",
+      "40 percentage points"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The waiting-list group shows how many people improve with no treatment at all (natural recovery), so the placebo effect itself is the placebo rate minus that baseline: 35% minus 20% is 15 percentage points. A value of 25 points is the drug-specific effect (drug minus placebo). A value of 35 points takes the whole placebo-group rate, which still includes natural recovery. A value of 40 points is drug minus waiting list, which combines the drug's own effect with the expectation effect."
+  },
+  {
+    "id": "dd-ps-38",
+    "topic": "mcat-research-methods-mcat",
+    "difficulty": "easy",
+    "question": "A double-blind experiment randomly assigns 40 male varsity athletes, all aged 20, to one night of normal sleep or one night without sleep and finds slower reaction times after sleep loss. The procedures are tightly controlled. Which is the strongest criticism of concluding that sleep loss slows reaction time in adults generally?",
+    "options": [
+      "The study has limited internal validity",
+      "The study has limited test-retest reliability",
+      "The study has limited construct validity",
+      "The study has limited external validity"
+    ],
+    "correctAnswer": 3,
+    "explanation": "External validity is the extent to which results generalize beyond the sample, and a narrow sample of young male athletes may not represent adults in general. Internal validity is strong here because random assignment, blinding and tight control support a causal conclusion within the sample. Test-retest reliability concerns whether a measure gives consistent scores over repeated testing, which the scenario gives no reason to doubt. Construct validity concerns whether reaction time was measured in a way that truly captures it, which is also not in question."
+  },
+  {
+    "id": "dd-ps-39",
+    "topic": "mcat-research-methods-mcat",
+    "difficulty": "hard",
+    "question": "In a double-blind trial of an antidepressant, the drug causes a noticeably dry mouth and the placebo does not. By the second week, most participants and their clinicians have correctly guessed who is taking the drug. Symptom ratings then improve more in the drug group. The guessing most directly threatens the study's:",
+    "options": [
+      "External validity, since the sample no longer fits patients",
+      "Reliability, since the rating scale now gives unstable scores",
+      "Internal validity, since expectations now differ by group",
+      "Statistical power, since the usable sample is now smaller"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Once blinding fails, participants' and raters' expectations of improvement differ systematically between groups, so expectancy becomes a confound that could produce the difference without any drug effect, a threat to internal validity. External validity concerns generalizing to other people and settings, and the sample itself has not changed. Reliability concerns the consistency of a measure, and nothing suggests the scale became inconsistent. Statistical power depends on sample size and effect size, and no participants were lost."
+  },
+  {
+    "id": "dd-ps-40",
+    "topic": "mcat-research-methods-mcat",
+    "difficulty": "hard",
+    "question": "Thirty office workers each complete a 10-minute typing test in silence and then, right afterward, a second 10-minute typing test of equal difficulty while music plays. Accuracy is higher on the second test, and the researcher concludes that music improves typing accuracy. Which change to the design would best address the most serious alternative explanation?",
+    "options": [
+      "Having an assistant score the tests without knowing the hypothesis",
+      "Having twice as many workers complete both typing tests",
+      "Having the workers drawn at random from several offices",
+      "Having half the workers take the music test first"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Because every worker typed in silence first and with music second, practice or warm-up on the first test could explain the improvement; this order effect is confounded with the music. Counterbalancing (half the workers in each order) spreads any order effect equally across the two conditions. Blind scoring guards against scorer bias, but typing accuracy is an objective count and the order problem would remain. A larger sample increases power without removing the confound. Random sampling from several offices improves generalizability, not the validity of the causal claim."
+  },
+  {
+    "id": "dd-ps-41",
+    "topic": "mcat-biostatistics-mcat",
+    "difficulty": "hard",
+    "question": "A screening test is given to 1,000 people, 100 of whom have the disease. The test is positive in 90 of the people with the disease and in 180 of the people without it. What is the probability that a person with a positive result actually has the disease?",
+    "options": [
+      "33%",
+      "90%",
+      "80%",
+      "10%"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The question asks for the positive predictive value: true positives divided by all positives, 90 / (90 + 180) = 90 / 270, or about 33%. Answering 90% gives the sensitivity (90 of 100 people with the disease test positive), which answers a different question. Answering 80% gives the specificity (720 of 900 people without the disease test negative). Answering 10% gives the prevalence of the disease before any testing."
+  },
+  {
+    "id": "dd-ps-42",
+    "topic": "mcat-biostatistics-mcat",
+    "difficulty": "medium",
+    "question": "In a randomized trial, a new drug lowers systolic blood pressure by 4 mmHg more than placebo, with p = 0.03 (significance level 0.05). Which interpretation of the p-value is correct?",
+    "options": [
+      "There is a 3% probability that the null hypothesis of no drug effect is actually true",
+      "There is a 97% probability that the drug lowers blood pressure by 4 mmHg in patients",
+      "If the drug had no effect, a difference at least this large would arise in 3% of trials",
+      "The drug's effect is large enough to matter clinically, since the result is significant"
+    ],
+    "correctAnswer": 2,
+    "explanation": "A p-value is the probability of obtaining data at least as extreme as those observed, assuming the null hypothesis is true. It is not the probability that the null hypothesis is true, a common misreading that reverses the conditional. It also says nothing about the probability that the true effect equals the observed 4 mmHg. Statistical significance does not establish clinical importance: a small effect can be significant in a large enough sample."
+  },
+  {
+    "id": "dd-ps-43",
+    "topic": "mcat-biostatistics-mcat",
+    "difficulty": "easy",
+    "question": "At one hospital, most patients go home after 2 to 4 days, but a few stay longer than 60 days. Which statement about the distribution of length of stay at this hospital is correct?",
+    "options": [
+      "It is negatively skewed, so the mean exceeds the median",
+      "It is positively skewed, so the mean exceeds the median",
+      "It is positively skewed, so the median exceeds the mean",
+      "It is negatively skewed, so the median exceeds the mean"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A few very large values create a long tail to the right, which is a positive skew, and those extreme values pull the mean above the median. Calling the distribution negatively skewed mistakes the direction: skew is named for the side of the long tail, not the side where most values cluster. Saying the median exceeds the mean ignores that the mean is sensitive to outliers while the median is not, so the mean is dragged toward the tail."
+  },
+  {
+    "id": "dd-ps-44",
+    "topic": "mcat-biostatistics-mcat",
+    "difficulty": "medium",
+    "question": "Scores on an admissions test are normally distributed with a mean of 500 and a standard deviation of 100. Approximately what percentage of test takers score between 400 and 700?",
+    "options": [
+      "68%",
+      "95%",
+      "47.5%",
+      "81.5%"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The range runs from 1 standard deviation below the mean to 2 above it. About 34% of scores lie between the mean and 1 standard deviation below (half of 68%), and about 47.5% lie between the mean and 2 standard deviations above (half of 95%), for a total of 81.5%. Answering 68% treats the range as 1 standard deviation on both sides (400 to 600), and 95% treats it as 2 on both sides (300 to 700). Answering 47.5% counts only the part above the mean."
+  },
+  {
+    "id": "dd-ps-45",
+    "topic": "mcat-biostatistics-mcat",
+    "difficulty": "hard",
+    "question": "A pilot trial with 12 patients per group finds that a drug lowers pain scores by 2 points more than placebo, but the difference is not statistically significant (p = 0.20). A later trial with 600 patients per group finds the same 2-point difference with p below 0.001. Assuming the larger trial reflects the truth, the pilot trial's conclusion is best described as:",
+    "options": [
+      "A type I error caused by low statistical power",
+      "A type II error caused by low statistical power",
+      "A type II error caused by a lenient alpha level",
+      "A type I error caused by a lenient alpha level"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Failing to reject the null hypothesis when a real effect exists is a type II error (a false negative), and with only 12 patients per group the pilot trial had little power to detect a 2-point difference. A type I error is a false positive, rejecting a true null hypothesis, which is the opposite of what happened. A lenient (larger) alpha level makes rejecting the null easier, raising the risk of a type I error and lowering the risk of a type II error, so it cannot explain a missed effect."
+  }
+]

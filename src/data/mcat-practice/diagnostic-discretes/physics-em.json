@@ -1,0 +1,450 @@
+[
+  {
+    "id": "dd-pe-01",
+    "topic": "mcat-physics-electricity-electrostatics-mcat",
+    "difficulty": "medium",
+    "question": "Two identical small conducting spheres carry charges of +8.0 nC and −2.0 nC and are held a distance $r$ apart, where $r$ is much larger than either sphere. The spheres are touched together briefly and then returned to the same separation $r$. Compared with the original electrostatic force between them, the new force is:",
+    "options": [
+      "Repulsive, with 25/16 of the original magnitude",
+      "Repulsive, with 9/16 of the original magnitude",
+      "Attractive, with 9/16 of the original magnitude",
+      "Attractive, with 25/16 of the original magnitude"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Charge is conserved and identical conductors share it equally: $(+8.0 - 2.0)/2 = +3.0$ nC on each. The force is proportional to the product of the charges, which changes from $8.0 \\times 2.0 = 16$ to $3.0 \\times 3.0 = 9$, and like charges repel, so the force is repulsive with 9/16 of the original magnitude. The 25/16 values come from adding the magnitudes (10 nC, so 5.0 nC each) instead of the signed charges. The attractive choices overlook that both spheres now carry charge of the same sign."
+  },
+  {
+    "id": "dd-pe-02",
+    "topic": "mcat-physics-electricity-electrostatics-mcat",
+    "difficulty": "medium",
+    "question": "In a model of an ion pair in vacuum, a Na⁺ ion and a Cl⁻ ion are separated by 0.30 nm. Given $k = 9.0 \\times 10^{9}$ N·m²/C² and $e = 1.6 \\times 10^{-19}$ C, what is the magnitude of the electrostatic force that each ion exerts on the other?",
+    "options": [
+      "2.6 × 10⁻⁹ N",
+      "7.7 × 10⁻⁹ N",
+      "2.6 × 10⁻¹¹ N",
+      "7.7 × 10⁻¹⁹ N"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Each ion carries charge of magnitude $e$, so $F = ke^2/r^2 = (9.0 \\times 10^{9})(2.56 \\times 10^{-38})/(3.0 \\times 10^{-10})^2 = (2.3 \\times 10^{-28})/(9.0 \\times 10^{-20}) \\approx 2.6 \\times 10^{-9}$ N. Dividing by $r$ instead of $r^2$ gives 7.7 × 10⁻¹⁹ N, and squaring only the power of ten in the separation (dividing by 3 rather than 9) gives 7.7 × 10⁻⁹ N. Converting 0.30 nm to 3.0 × 10⁻⁹ m, ten times too large, gives 2.6 × 10⁻¹¹ N."
+  },
+  {
+    "id": "dd-pe-03",
+    "topic": "mcat-physics-electricity-electrostatics-mcat",
+    "difficulty": "hard",
+    "question": "A +9.0 μC point charge is fixed at $x = 0$ and a +4.0 μC point charge is fixed at $x = 50$ cm. A third, small positive charge is free to move along the line between them. At what value of $x$ is the net electrostatic force on the third charge equal to zero?",
+    "options": [
+      "20 cm",
+      "25 cm",
+      "30 cm",
+      "35 cm"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The two repulsive forces must balance: $9.0/x^2 = 4.0/(50 - x)^2$. Taking the square root gives $3(50 - x) = 2x$, so $x = 30$ cm, closer to the smaller charge, as it must be. The midpoint, 25 cm, would balance only equal charges. 20 cm puts the point nearer the larger charge, inverting the ratio. 35 cm comes from dividing the distance in the ratio 9 to 4 without taking the square root, as if force fell off as $1/r$."
+  },
+  {
+    "id": "dd-pe-04",
+    "topic": "mcat-physics-electricity-electric-fields-mcat",
+    "difficulty": "easy",
+    "question": "In a gel electrophoresis chamber the electric field between the electrodes is uniform, with magnitude 400 N/C. A small DNA fragment in the gel carries 200 excess electrons ($e = 1.6 \\times 10^{-19}$ C). What electric force acts on the fragment?",
+    "options": [
+      "1.3 × 10⁻¹⁴ N, toward the positive electrode",
+      "1.3 × 10⁻¹⁴ N, toward the negative electrode",
+      "6.4 × 10⁻¹⁷ N, toward the positive electrode",
+      "6.4 × 10⁻¹⁷ N, toward the negative electrode"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The fragment's charge has magnitude $200 \\times 1.6 \\times 10^{-19} = 3.2 \\times 10^{-17}$ C, so $F = qE = (3.2 \\times 10^{-17})(400) \\approx 1.3 \\times 10^{-14}$ N. The field points from the positive electrode toward the negative one, and a negative charge is pushed opposite to the field, toward the positive electrode. The 6.4 × 10⁻¹⁷ N values use the charge of a single electron. The choices directed toward the negative electrode treat the fragment as if it were positively charged."
+  },
+  {
+    "id": "dd-pe-05",
+    "topic": "mcat-physics-electricity-electric-fields-mcat",
+    "difficulty": "medium",
+    "question": "Point charges of +2.0 nC and −2.0 nC are fixed 6.0 cm apart. Given $k = 9.0 \\times 10^{9}$ N·m²/C², what is the magnitude of the net electric field at the point midway between the two charges?",
+    "options": [
+      "0 N/C",
+      "1.0 × 10⁴ N/C",
+      "2.0 × 10⁴ N/C",
+      "4.0 × 10⁴ N/C"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Each charge is 3.0 cm from the midpoint and produces a field of $kq/r^2 = (9.0 \\times 10^{9})(2.0 \\times 10^{-9})/(0.030)^2 = 2.0 \\times 10^{4}$ N/C. The field of the positive charge points away from it and the field of the negative charge points toward it, so at the midpoint both point toward the negative charge and add to $4.0 \\times 10^{4}$ N/C. Zero would be correct for two charges of the same sign (it is the potential, not the field, that vanishes here). 2.0 × 10⁴ N/C counts only one charge, and 1.0 × 10⁴ N/C uses the full 6.0 cm separation as the distance."
+  },
+  {
+    "id": "dd-pe-06",
+    "topic": "mcat-physics-electricity-electric-fields-mcat",
+    "difficulty": "hard",
+    "question": "A singly charged positive ion (charge $+e = 1.6 \\times 10^{-19}$ C, mass $3.2 \\times 10^{-26}$ kg) is released from rest in a uniform electric field of magnitude $2.0 \\times 10^{3}$ N/C. Ignoring gravity and collisions, how far does the ion travel during the first 2.0 μs after its release?",
+    "options": [
+      "1.0 cm",
+      "2.0 cm",
+      "4.0 cm",
+      "20 cm"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The acceleration is $a = qE/m = (1.6 \\times 10^{-19})(2.0 \\times 10^{3})/(3.2 \\times 10^{-26}) = 1.0 \\times 10^{10}$ m/s². From rest, $d = \\tfrac{1}{2}at^2 = \\tfrac{1}{2}(1.0 \\times 10^{10})(2.0 \\times 10^{-6})^2 = 2.0 \\times 10^{-2}$ m, or 2.0 cm. Leaving out the factor of one-half gives 4.0 cm. Doubling the time instead of squaring it (using $2.0 \\times 10^{-12}$ s² for $t^2$) gives 1.0 cm, and a power-of-ten slip in the acceleration gives 20 cm."
+  },
+  {
+    "id": "dd-pe-07",
+    "topic": "mcat-physics-electricity-electric-potential-mcat",
+    "difficulty": "easy",
+    "question": "The interior of a certain cell is held at an electric potential 100 mV lower than the extracellular fluid. A membrane pump moves one Ca²⁺ ion from the cytosol to the extracellular fluid. By how much does the electric potential energy of the ion increase? ($e = 1.6 \\times 10^{-19}$ C)",
+    "options": [
+      "1.6 × 10⁻¹⁷ J",
+      "3.2 × 10⁻¹⁷ J",
+      "1.6 × 10⁻²⁰ J",
+      "3.2 × 10⁻²⁰ J"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The change in potential energy is $\\Delta U = q\\Delta V$. A calcium ion carries $+2e = 3.2 \\times 10^{-19}$ C and moves up through 0.100 V, so $\\Delta U = (3.2 \\times 10^{-19})(0.100) = 3.2 \\times 10^{-20}$ J. Using a charge of $+e$ gives 1.6 × 10⁻²⁰ J. The two values near 10⁻¹⁷ J leave the potential difference as 100 instead of converting millivolts to volts, with and without the correct ionic charge."
+  },
+  {
+    "id": "dd-pe-08",
+    "topic": "mcat-physics-electricity-electric-potential-mcat",
+    "difficulty": "medium",
+    "question": "In an electron gun, electrons are released from rest at a heated cathode and accelerated through a potential difference of 200 V before leaving through a hole in the anode. If the accelerating potential difference is raised to 800 V, by what factor does the speed of the emerging electrons increase? (Speeds remain far below that of light.)",
+    "options": [
+      "16",
+      "4",
+      "2",
+      "√2"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Energy conservation gives $qV = \\tfrac{1}{2}mv^2$, so $v = \\sqrt{2qV/m}$ and speed is proportional to the square root of the potential difference. Raising the voltage 4-fold therefore doubles the speed. A factor of 4 is the increase in kinetic energy, not speed. A factor of 16 squares the voltage ratio instead of taking its root, and √2 would be the result of only doubling the voltage."
+  },
+  {
+    "id": "dd-pe-09",
+    "topic": "mcat-physics-electricity-electric-potential-mcat",
+    "difficulty": "hard",
+    "question": "Point P is 3.0 m from a fixed +6.0 nC point charge and 2.0 m from a fixed −2.0 nC point charge. Given $k = 9.0 \\times 10^{9}$ N·m²/C², how much work must an external agent do to bring a +2.0 μC charge slowly from very far away to point P?",
+    "options": [
+      "3.0 × 10⁻⁶ J",
+      "1.8 × 10⁻⁵ J",
+      "3.6 × 10⁻⁵ J",
+      "5.4 × 10⁻⁵ J"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Potential is a scalar, so the contributions add with their signs: $V_P = k(q_1/r_1 + q_2/r_2) = (9.0 \\times 10^{9})(6.0 \\times 10^{-9}/3.0 - 2.0 \\times 10^{-9}/2.0) = 18 - 9.0 = 9.0$ V. The work is $W = qV_P = (2.0 \\times 10^{-6})(9.0) = 1.8 \\times 10^{-5}$ J. Ignoring the negative charge gives 18 V and 3.6 × 10⁻⁵ J, and adding the two magnitudes gives 27 V and 5.4 × 10⁻⁵ J. Dividing by $r^2$, as for a field, gives 1.5 V and 3.0 × 10⁻⁶ J."
+  },
+  {
+    "id": "dd-pe-10",
+    "topic": "mcat-physics-electricity-dc-circuits-mcat",
+    "difficulty": "medium",
+    "question": "Two straight plastic tubes are filled with the same saline solution, and the electrical resistance of each fluid column is measured between electrodes at its two ends. Tube Y is twice as long as tube X and has twice the inner radius. What is the ratio of the resistance of the column in tube Y to that in tube X?",
+    "options": [
+      "2",
+      "1",
+      "1/2",
+      "1/4"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Resistance is $R = \\rho L/A$, and both columns have the same resistivity. Doubling the length doubles $R$, while doubling the radius quadruples the cross-sectional area ($A = \\pi r^2$) and cuts $R$ to one quarter, so $R_Y/R_X = 2 \\times \\tfrac{1}{4} = \\tfrac{1}{2}$. A ratio of 2 ignores the change in area, and 1/4 ignores the change in length. A ratio of 1 treats area as proportional to the radius rather than its square."
+  },
+  {
+    "id": "dd-pe-11",
+    "topic": "mcat-physics-electricity-dc-circuits-mcat",
+    "difficulty": "medium",
+    "question": "In a patch-clamp recording, a single open ion channel carries a steady current of 1.6 pA for 1.0 ms. If the current is carried entirely by monovalent cations ($e = 1.6 \\times 10^{-19}$ C), how many ions pass through the channel during this opening?",
+    "options": [
+      "1.0 × 10¹",
+      "5.0 × 10³",
+      "1.0 × 10⁴",
+      "1.0 × 10⁷"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The charge transferred is $Q = It = (1.6 \\times 10^{-12}\\ \\text{A})(1.0 \\times 10^{-3}\\ \\text{s}) = 1.6 \\times 10^{-15}$ C, and each monovalent ion carries $1.6 \\times 10^{-19}$ C, so $N = Q/e = 1.0 \\times 10^{4}$ ions. Treating the ions as divalent halves this to 5.0 × 10³. Leaving the time as 1.0 (not converting milliseconds) gives 1.0 × 10⁷, and taking the prefix pico as 10⁻¹⁵ gives 1.0 × 10¹."
+  },
+  {
+    "id": "dd-pe-12",
+    "topic": "mcat-physics-electricity-dc-circuits-mcat",
+    "difficulty": "easy",
+    "question": "The resistance measured from one hand to the other of a laboratory technician is 50 kΩ when the skin is dry but only 2.0 kΩ when the skin is wet with salt water. If the technician touches two terminals that differ in potential by 100 V, one with each wet hand, what current passes through the body?",
+    "options": [
+      "2.0 mA",
+      "20 mA",
+      "50 mA",
+      "200 mA"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Ohm's law with the wet-skin resistance gives $I = V/R = 100\\ \\text{V}/2000\\ \\Omega = 0.050$ A, or 50 mA. 2.0 mA is the current for dry skin (100 V across 50 kΩ). 20 mA comes from inverting the ratio, $R/V$, and 200 mA from multiplying 100 by 2.0 instead of dividing."
+  },
+  {
+    "id": "dd-pe-13",
+    "topic": "mcat-physics-electricity-kirchhoff-power-mcat",
+    "difficulty": "hard",
+    "question": "A 4.0 Ω resistor is connected in series with an ideal 24 V battery and with a parallel combination of a 12 Ω resistor and a 6.0 Ω resistor, so that all of the battery current passes through the 4.0 Ω resistor and then divides between the other two. How much power is dissipated in the 12 Ω resistor?",
+    "options": [
+      "12 W",
+      "24 W",
+      "48 W",
+      "108 W"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The parallel pair has resistance $(12 \\times 6.0)/(12 + 6.0) = 4.0$ Ω, so the total is 8.0 Ω and the battery current is $24/8.0 = 3.0$ A. The 4.0 Ω series resistor drops 12 V, leaving 12 V across the parallel pair, and the 12 Ω resistor dissipates $V^2/R = 144/12 = 12$ W. 24 W is the power in the 6.0 Ω resistor. 48 W puts the full 24 V across the 12 Ω resistor, and 108 W sends the full 3.0 A through it."
+  },
+  {
+    "id": "dd-pe-14",
+    "topic": "mcat-physics-electricity-kirchhoff-power-mcat",
+    "difficulty": "medium",
+    "question": "A power station delivers a fixed amount of electrical power to a hospital through a pair of long cables of fixed resistance. If the voltage at which the power is transmitted is raised from 2.0 kV to 20 kV while the delivered power stays the same, the rate at which energy is lost as heat in the cables is multiplied by:",
+    "options": [
+      "100",
+      "10",
+      "1/10",
+      "1/100"
+    ],
+    "correctAnswer": 3,
+    "explanation": "For fixed power $P = IV$, raising the transmission voltage 10-fold cuts the cable current to one tenth. The heat lost in the cables is $I^2R$, with $R$ fixed, so it falls to $(1/10)^2 = 1/100$. A factor of 1/10 forgets that the current is squared. The factors of 10 and 100 come from applying $V^2/R$ with the transmission voltage, which is not the voltage drop along the cables."
+  },
+  {
+    "id": "dd-pe-15",
+    "topic": "mcat-physics-electricity-kirchhoff-power-mcat",
+    "difficulty": "easy",
+    "question": "Three identical resistive heating pads are wired in parallel across an ideal 12 V power supply. The heating element in one pad breaks, leaving an open circuit in that branch. What happens to the power dissipated by each of the two working pads and to the current drawn from the supply?",
+    "options": [
+      "Each pad's power is unchanged; the supply current decreases",
+      "Each pad's power is unchanged; the supply current increases",
+      "Each pad's power increases; the supply current is unchanged",
+      "Each pad's power decreases; the supply current decreases"
+    ],
+    "correctAnswer": 0,
+    "explanation": "In parallel, each pad is connected directly across the ideal supply, so each working pad still has 12 V across it and dissipates the same power $V^2/R$. The supply now feeds two branches instead of three, so its current falls to two thirds of the original value. A higher current would require an added branch, not a lost one. The choices in which each pad's power changes treat the pads as if they shared a fixed current or a fixed voltage, as series elements would."
+  },
+  {
+    "id": "dd-pe-16",
+    "topic": "mcat-physics-electricity-kirchhoff-power-mcat",
+    "difficulty": "medium",
+    "question": "A single closed loop contains, in order, an ideal 12 V battery, a 2.0 Ω resistor, an ideal 6.0 V battery and a 4.0 Ω resistor. The batteries are oriented so that their emfs oppose each other (the 12 V battery drives current into the positive terminal of the 6.0 V battery). What is the potential difference across the 4.0 Ω resistor?",
+    "options": [
+      "2.0 V",
+      "4.0 V",
+      "6.0 V",
+      "12 V"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Kirchhoff's loop rule gives $12 - 6.0 - I(2.0 + 4.0) = 0$, so $I = 1.0$ A and the 4.0 Ω resistor drops $IR = 4.0$ V. 2.0 V is the drop across the 2.0 Ω resistor. 6.0 V is the net emf, which is shared between both resistors. 12 V results from adding the emfs as if the batteries aided each other (18 V, 3.0 A)."
+  },
+  {
+    "id": "dd-pe-17",
+    "topic": "mcat-physics-electricity-emf-capacitors-mcat",
+    "difficulty": "medium",
+    "question": "A car battery has an emf of 12 V. While it supplies 2.0 A to the headlights, the potential difference across its terminals is 11 V. Assuming the internal resistance is constant, what is the terminal potential difference while the battery supplies 6.0 A?",
+    "options": [
+      "11 V",
+      "10 V",
+      "9.0 V",
+      "3.0 V"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Terminal voltage is $V = \\varepsilon - Ir$. From the first measurement, $r = (12 - 11)/2.0 = 0.50$ Ω. At 6.0 A the internal drop is $(6.0)(0.50) = 3.0$ V, so $V = 12 - 3.0 = 9.0$ V. 3.0 V is the internal drop itself, not what remains at the terminals. 11 V assumes the terminal voltage does not depend on current, and 10 V subtracts only one more volt instead of scaling the drop with the current."
+  },
+  {
+    "id": "dd-pe-18",
+    "topic": "mcat-physics-electricity-emf-capacitors-mcat",
+    "difficulty": "medium",
+    "question": "The 32 μF capacitor of a defibrillator is charged to 5000 V and then connected across a patient's chest. The discharge is cut off at the moment the capacitor voltage has fallen to 2500 V. How much energy has the capacitor delivered up to that moment?",
+    "options": [
+      "100 J",
+      "200 J",
+      "300 J",
+      "400 J"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The stored energy is $U = \\tfrac{1}{2}CV^2 = \\tfrac{1}{2}(32 \\times 10^{-6})(5000)^2 = 400$ J initially. Because $U \\propto V^2$, halving the voltage leaves one quarter, 100 J, so 300 J has been delivered. 100 J is the energy still stored. 200 J assumes energy is proportional to voltage, and 400 J assumes the capacitor has discharged completely."
+  },
+  {
+    "id": "dd-pe-19",
+    "topic": "mcat-physics-electricity-emf-capacitors-mcat",
+    "difficulty": "hard",
+    "question": "An air-filled parallel-plate capacitor is charged by a battery and then disconnected from it, so that the plates are electrically isolated. A slab with dielectric constant 4 is then slid in to fill the space between the plates completely. How do the potential difference between the plates and the stored energy change?",
+    "options": [
+      "Voltage falls to 1/4; stored energy falls to 1/4",
+      "Voltage falls to 1/4; stored energy is unchanged",
+      "Voltage is unchanged; stored energy rises 4-fold",
+      "Voltage rises 4-fold; stored energy rises 4-fold"
+    ],
+    "correctAnswer": 0,
+    "explanation": "With the plates isolated, the charge $Q$ cannot change, while the dielectric raises the capacitance 4-fold. Then $V = Q/C$ falls to one quarter and $U = Q^2/2C$ also falls to one quarter (the field pulls the slab in and does work on it). An unchanged voltage with 4-fold energy describes a capacitor that stays connected to the battery. Unchanged energy forgets that $U$ depends on $C$ at fixed charge, and a 4-fold rise in both inverts the effect of the dielectric."
+  },
+  {
+    "id": "dd-pe-20",
+    "topic": "mcat-physics-electricity-rc-circuits-mcat",
+    "difficulty": "medium",
+    "question": "A 2.0 μF capacitor and an 8.0 μF capacitor, both initially uncharged, are connected in series with each other across an ideal 10 V battery. After the capacitors are fully charged, what is the potential difference across the 2.0 μF capacitor?",
+    "options": [
+      "2.0 V",
+      "5.0 V",
+      "8.0 V",
+      "10 V"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Series capacitors carry equal charge. The equivalent capacitance is $(2.0 \\times 8.0)/(2.0 + 8.0) = 1.6$ μF, so $Q = CV = 16$ μC on each, and the 2.0 μF capacitor has $V = Q/C = 16/2.0 = 8.0$ V (the 8.0 μF capacitor has the remaining 2.0 V). Choosing 2.0 V assigns the larger share to the larger capacitor, as with series resistors. 5.0 V splits the voltage equally, and 10 V would apply if the capacitors were in parallel."
+  },
+  {
+    "id": "dd-pe-21",
+    "topic": "mcat-physics-electricity-rc-circuits-mcat",
+    "difficulty": "medium",
+    "question": "A stretch of axon membrane can be modeled as a parallel-plate capacitor. Wrapping the axon in myelin makes the insulating layer between the conducting fluids about 50 times thicker, with little change in area or dielectric constant. Compared with the bare membrane, the charge that must be moved to change the potential difference across the myelinated stretch by 10 mV is:",
+    "options": [
+      "1/2500 as large",
+      "1/50 as large",
+      "the same",
+      "50 times as large"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Capacitance is $C = \\kappa\\varepsilon_0 A/d$, so making the insulating layer 50 times thicker reduces $C$ to 1/50. The charge needed for a given voltage change is $Q = C\\Delta V$, so it is also 1/50 as large, one reason myelinated axons conduct quickly with little ion flow. 50 times as large inverts the dependence on thickness. 1/2500 squares the factor, as if capacitance depended on $1/d^2$, and an unchanged charge ignores the dependence of capacitance on plate separation."
+  },
+  {
+    "id": "dd-pe-22",
+    "topic": "mcat-physics-electricity-rc-circuits-mcat",
+    "difficulty": "hard",
+    "question": "The resting membrane of a neuron behaves like a resistor and a capacitor in parallel. Cell A has a membrane resistance of 200 MΩ and a capacitance of 50 pF; cell B has 50 MΩ and 100 pF. The same small, constant current is injected into each cell. Which cell approaches its new steady membrane potential sooner, and which shows the larger final change in potential?",
+    "options": [
+      "Cell A settles sooner; cell A has the larger change",
+      "Cell A settles sooner; cell B has the larger change",
+      "Cell B settles sooner; cell B has the larger change",
+      "Cell B settles sooner; cell A has the larger change"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The time constant is $\\tau = RC$: for cell A, $(200 \\times 10^{6})(50 \\times 10^{-12}) = 10$ ms, and for cell B, $(50 \\times 10^{6})(100 \\times 10^{-12}) = 5$ ms, so cell B settles sooner. At steady state the capacitor carries no current, so the change in potential is $IR$, which is larger for cell A with its larger resistance. Choosing cell A as faster judges speed by capacitance alone, and choosing cell B for the larger change assumes the larger capacitance sets the final voltage."
+  },
+  {
+    "id": "dd-pe-23",
+    "topic": "mcat-physics-electricity-magnetism-mcat",
+    "difficulty": "medium",
+    "question": "In a proton therapy beam line, protons travel horizontally toward the north. A bending magnet must deflect the beam toward the east as it enters the magnet. In which direction must the magnetic field inside the magnet point?",
+    "options": [
+      "Vertically upward",
+      "Vertically downward",
+      "Horizontally toward the east",
+      "Horizontally toward the west"
+    ],
+    "correctAnswer": 0,
+    "explanation": "For a positive charge the force is along $\\vec{v} \\times \\vec{B}$. With the velocity toward the north and the field pointing up, the right-hand rule gives a force toward the east. A downward field would push the protons west, which is also the answer obtained by using the rule for a negative charge. A field toward the east or west is perpendicular to the velocity but produces a vertical force, since the magnetic force is never along the field itself."
+  },
+  {
+    "id": "dd-pe-24",
+    "topic": "mcat-physics-electricity-magnetism-mcat",
+    "difficulty": "medium",
+    "question": "In a cyclotron used to make isotopes for PET imaging, protons move in circles perpendicular to a uniform magnetic field. At one stage a proton has speed $v$, moves in a circle of radius $r$ and completes each orbit in time $T$. After the proton has been accelerated to speed $2v$ in the same field (still far below the speed of light), what are its orbit radius and orbital period?",
+    "options": [
+      "Radius $r$; period $T/2$",
+      "Radius $2r$; period $T$",
+      "Radius $2r$; period $2T$",
+      "Radius $4r$; period $2T$"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The magnetic force supplies the centripetal force, $qvB = mv^2/r$, so $r = mv/(qB)$ and doubling the speed doubles the radius. The period is $T = 2\\pi r/v = 2\\pi m/(qB)$, which does not depend on speed: the proton covers twice the circumference at twice the speed, so the period is still $T$. An unchanged radius with half the period assumes the faster proton stays on the same circle. A period of $2T$ counts the longer path but not the higher speed, and a radius of $4r$ scales the radius with kinetic energy rather than with speed."
+  },
+  {
+    "id": "dd-pe-25",
+    "topic": "mcat-physics-electricity-magnetism-mcat",
+    "difficulty": "easy",
+    "question": "An electron ($e = 1.6 \\times 10^{-19}$ C) moves at $2.0 \\times 10^{6}$ m/s through a uniform magnetic field of 0.50 T. The electron's velocity makes an angle of 30° with the field lines. What is the magnitude of the magnetic force on the electron?",
+    "options": [
+      "0 N",
+      "8.0 × 10⁻¹⁴ N",
+      "1.4 × 10⁻¹³ N",
+      "1.6 × 10⁻¹³ N"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The magnetic force is $F = qvB\\sin\\theta = (1.6 \\times 10^{-19})(2.0 \\times 10^{6})(0.50)(\\sin 30°) = (1.6 \\times 10^{-13})(0.50) = 8.0 \\times 10^{-14}$ N. Leaving out the angle gives 1.6 × 10⁻¹³ N, which holds only for motion perpendicular to the field. Using cos 30° gives 1.4 × 10⁻¹³ N. The force would be zero only for motion parallel to the field lines."
+  },
+  {
+    "id": "dd-pe-26",
+    "topic": "mcat-physics-electricity-induction-mcat",
+    "difficulty": "medium",
+    "question": "Two long, straight, parallel wires lie side by side and carry equal currents in the same direction. Consider the net magnetic field at a point midway between the wires and the magnetic force that each wire exerts on the other. Which description is correct?",
+    "options": [
+      "Doubled field at the midpoint; the wires repel",
+      "Doubled field at the midpoint; the wires attract",
+      "Zero field at the midpoint; the wires repel",
+      "Zero field at the midpoint; the wires attract"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Each wire's field circles it in the sense given by the right-hand rule. Midway between wires carrying equal currents in the same direction, the two fields are equal in size and opposite in direction, so they cancel. Each wire sits in the other's field, and the force $I\\vec{L} \\times \\vec{B}$ points toward the other wire, so parallel currents attract. Repulsion applies to opposite currents, as does a doubled field at the midpoint; the analogy with like charges repelling does not carry over to currents."
+  },
+  {
+    "id": "dd-pe-27",
+    "topic": "mcat-physics-electricity-induction-mcat",
+    "difficulty": "hard",
+    "question": "Singly charged ions (charge $1.6 \\times 10^{-19}$ C, mass $3.2 \\times 10^{-26}$ kg) pass undeflected through a velocity selector with crossed fields of $6.0 \\times 10^{4}$ V/m and 0.20 T. They then enter, through a slit in a flat detector plate, a region with a uniform 0.50 T magnetic field perpendicular to their velocity, travel a half circle, and strike the plate. How far from the slit do they strike?",
+    "options": [
+      "12 cm",
+      "24 cm",
+      "30 cm",
+      "60 cm"
+    ],
+    "correctAnswer": 1,
+    "explanation": "In the selector the electric and magnetic forces balance, $qE = qvB$, so $v = E/B = (6.0 \\times 10^{4})/0.20 = 3.0 \\times 10^{5}$ m/s. In the second region $r = mv/(qB) = (3.2 \\times 10^{-26})(3.0 \\times 10^{5})/[(1.6 \\times 10^{-19})(0.50)] = 0.12$ m. After a half circle the ion lands one diameter from the slit, 24 cm. 12 cm is the radius. Using the selector's 0.20 T field in the radius formula gives a 30 cm radius and a 60 cm diameter."
+  },
+  {
+    "id": "dd-pe-28",
+    "topic": "mcat-physics-electricity-induction-mcat",
+    "difficulty": "medium",
+    "question": "In transcranial magnetic stimulation, a coil held against the scalp produces a magnetic field that passes perpendicularly through a small loop of conducting brain tissue, and the field induces an emf around that loop. Which change would increase the emf induced during a pulse?",
+    "options": [
+      "Holding the field steady at twice its peak value",
+      "Reaching the same peak field in twice the time",
+      "Turning the coil so its field lies in the loop's plane",
+      "Reaching the same peak field in half the time"
+    ],
+    "correctAnswer": 3,
+    "explanation": "By Faraday's law the induced emf equals the rate of change of magnetic flux through the loop. Reaching the same peak field in half the time doubles that rate and so doubles the emf. A steady field, however strong, produces no change in flux and no emf. Taking twice as long halves the rate of change, and a field lying in the plane of the loop passes no flux through it at all."
+  },
+  {
+    "id": "dd-pe-29",
+    "topic": "mcat-physics-electricity-optics-mcat",
+    "difficulty": "medium",
+    "question": "A simplified model treats the eye as a single thin lens located 2.0 cm in front of the retina. When the eye is relaxed, a very distant object is in sharp focus on the retina. By how much must the refracting power of the eye increase for an object 25 cm in front of the lens to be in sharp focus on the retina?",
+    "options": [
+      "0.25 D",
+      "4.0 D",
+      "50 D",
+      "54 D"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Power in diopters is $P = 1/f = 1/d_o + 1/d_i$ with distances in meters. For a distant object, $P = 0 + 1/0.020 = 50$ D; for an object at 0.25 m, $P = 1/0.25 + 1/0.020 = 54$ D. The required increase is 4.0 D. 50 D and 54 D are the total powers in the two cases, not the change. 0.25 D takes the object distance in meters as the power instead of its reciprocal."
+  },
+  {
+    "id": "dd-pe-30",
+    "topic": "mcat-physics-electricity-optics-mcat",
+    "difficulty": "medium",
+    "question": "In one fluorescence microscopy technique, a laser beam travels inside a glass coverslip ($n = 1.50$) and strikes the flat boundary with a watery sample ($n = 1.35$). The beam must be totally reflected at this boundary. Given $\\sin 64° = 0.90$, the angle of incidence, measured from the normal to the boundary, must be:",
+    "options": [
+      "less than 26°",
+      "greater than 26°",
+      "less than 64°",
+      "greater than 64°"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Total internal reflection occurs when light in the higher-index medium meets the boundary at more than the critical angle, where $\\sin\\theta_c = n_2/n_1 = 1.35/1.50 = 0.90$, so $\\theta_c = 64°$. Angles of incidence greater than 64° from the normal are totally reflected. At less than 64° part of the light refracts into the sample. The 26° values measure the angle from the surface rather than from the normal."
+  },
+  {
+    "id": "dd-pe-31",
+    "topic": "mcat-physics-electricity-optics-mcat",
+    "difficulty": "hard",
+    "question": "A dentist holds a small concave mirror with a focal length of 3.0 cm so that a tooth is 2.0 cm in front of the mirror's surface. Which description of the image of the tooth is correct?",
+    "options": [
+      "Real, inverted, and 0.6 times the tooth's size",
+      "Real, inverted, and 3 times the tooth's size",
+      "Virtual, upright, and 0.6 times the tooth's size",
+      "Virtual, upright, and 3 times the tooth's size"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The mirror equation gives $1/d_i = 1/f - 1/d_o = 1/3.0 - 1/2.0 = -1/6.0$, so $d_i = -6.0$ cm: a virtual image behind the mirror. The magnification is $m = -d_i/d_o = +3$, upright and three times the tooth's size, as expected for an object inside the focal length of a concave mirror. Adding the reciprocals instead gives $d_i = 1.2$ cm and the factor 0.6. The real, inverted choices would require the tooth to be farther from the mirror than the focal point."
+  },
+  {
+    "id": "dd-pe-32",
+    "topic": "mcat-physics-electricity-optics-mcat",
+    "difficulty": "easy",
+    "question": "Green light with a wavelength of 560 nm in air enters the cornea of an eye, which has a refractive index of 1.40. Which statement describes the frequency and the wavelength of this light inside the cornea, compared with their values in air?",
+    "options": [
+      "Frequency unchanged; wavelength 400 nm",
+      "Frequency unchanged; wavelength 784 nm",
+      "Frequency lower; wavelength 560 nm",
+      "Frequency lower; wavelength 400 nm"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The frequency of light is set by its source and does not change at a boundary. The speed falls to $c/n$, so the wavelength falls to $\\lambda/n = 560/1.40 = 400$ nm. Multiplying by the index instead gives 784 nm. A lower frequency with an unchanged wavelength assigns the change in speed to the wrong quantity, and a lower frequency with a 400 nm wavelength would make the speed drop by more than the factor $n$."
+  }
+]

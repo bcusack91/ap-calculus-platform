@@ -1,0 +1,590 @@
+[
+  {
+    "id": "dd-gc-01",
+    "topic": "mcat-general-chemistry-atomic-structure-mcat",
+    "difficulty": "easy",
+    "question": "The selectivity filter of an ion channel discriminates among ions partly by ionic radius. The ions S²⁻, Cl⁻, K⁺ and Ca²⁺ are isoelectronic, each with 18 electrons. Which of these ions has the smallest radius?",
+    "options": [
+      "Ca²⁺",
+      "K⁺",
+      "S²⁻",
+      "Cl⁻"
+    ],
+    "correctAnswer": 0,
+    "explanation": "All four ions hold 18 electrons in the same arrangement, so size is set by nuclear charge: the more protons pulling on the same electron cloud, the smaller the ion. Ca²⁺ has 20 protons, the most of the four, so it is the smallest. K⁺ (19 protons) is the next smallest, a tempting choice for anyone who only separates cations from anions. Cl⁻ (17 protons) and S²⁻ (16 protons) are larger, and S²⁻ is the largest of all, the answer reached by reading the trend backwards."
+  },
+  {
+    "id": "dd-gc-02",
+    "topic": "mcat-general-chemistry-atomic-structure-mcat",
+    "difficulty": "medium",
+    "question": "Selenium ($Z = 34$) takes the place of sulfur in the amino acid selenocysteine. Which set of quantum numbers $(n, \\ell, m_\\ell, m_s)$ could describe one of the highest-energy electrons in a ground-state selenium atom?",
+    "options": [
+      "$(4, 1, -1, +\\tfrac{1}{2})$",
+      "$(4, 2, -1, +\\tfrac{1}{2})$",
+      "$(3, 2, 0, -\\tfrac{1}{2})$",
+      "$(4, 1, 2, -\\tfrac{1}{2})$"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Selenium is $[\\text{Ar}]\\,4s^2 3d^{10} 4p^4$, so its highest-energy electrons are in the 4p subshell: $n = 4$, $\\ell = 1$, with $m_\\ell$ equal to $-1$, 0 or $+1$. The set with $\\ell = 2$ and $n = 4$ describes a 4d electron, a subshell that is empty in selenium. The set with $n = 3$, $\\ell = 2$ describes a 3d electron, which is present but lower in energy than 4p. The set with $\\ell = 1$ and $m_\\ell = 2$ is not allowed at all, because $m_\\ell$ cannot exceed $\\ell$."
+  },
+  {
+    "id": "dd-gc-03",
+    "topic": "mcat-general-chemistry-atomic-structure-mcat",
+    "difficulty": "medium",
+    "question": "The first four ionization energies of a main-group element X are 578, 1817, 2745 and 11,577 kJ/mol. Based on these data, which formula is most likely for the oxide that X forms?",
+    "options": [
+      "X₂O",
+      "XO",
+      "XO₂",
+      "X₂O₃"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The fourth ionization energy is more than four times the third, so the fourth electron comes from a filled inner shell and X has three valence electrons. X therefore forms a 3+ ion, and two X³⁺ balance three O²⁻ to give X₂O₃. X₂O would fit a large jump after the first ionization (one valence electron), and XO a jump after the second. XO₂ would require four electrons to be removed before the large jump."
+  },
+  {
+    "id": "dd-gc-04",
+    "topic": "mcat-general-chemistry-atomic-structure-mcat",
+    "difficulty": "medium",
+    "question": "A paramagnetic metal ion shortens the relaxation time of nearby water protons, which is the basis of MRI contrast agents. Based on ground-state electron configurations, which ion has no unpaired electrons and so would be ineffective for this purpose?",
+    "options": [
+      "Mn²⁺",
+      "Zn²⁺",
+      "Cu²⁺",
+      "Fe³⁺"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Transition metals lose their 4s electrons first, so Zn²⁺ is $[\\text{Ar}]\\,3d^{10}$: every d orbital is filled, all electrons are paired, and the ion is diamagnetic. Mn²⁺ and Fe³⁺ are both $3d^5$, which cannot be fully paired, so each is paramagnetic. Cu²⁺ is $3d^9$ and has one unpaired electron; choosing it usually comes from giving Cu²⁺ the filled d subshell that belongs to Cu⁺ or to Zn²⁺."
+  },
+  {
+    "id": "dd-gc-05",
+    "topic": "mcat-general-chemistry-spectra-nuclear-mcat",
+    "difficulty": "easy",
+    "question": "Iodine-123, used to image the thyroid gland, has a half-life of 13 hours. A capsule is calibrated to have an activity of 160 MBq at 8:00 a.m. on Monday, but the patient does not swallow it until 11:00 p.m. on Tuesday. What is the activity of the capsule when it is taken?",
+    "options": [
+      "10 MBq",
+      "20 MBq",
+      "40 MBq",
+      "53 MBq"
+    ],
+    "correctAnswer": 1,
+    "explanation": "From 8:00 a.m. Monday to 11:00 p.m. Tuesday is 39 hours, which is three half-lives of 13 hours. The activity halves three times: 160 → 80 → 40 → 20 MBq. 40 MBq counts only two half-lives, and 10 MBq counts four. 53 MBq divides the activity by 3 instead of halving it three times, treating the decay as linear in the number of half-lives."
+  },
+  {
+    "id": "dd-gc-06",
+    "topic": "mcat-general-chemistry-spectra-nuclear-mcat",
+    "difficulty": "easy",
+    "question": "Nitrogen-13 ($Z = 7$), administered as labeled ammonia to image blood flow in heart muscle, decays by positron emission. Which nuclide is produced by this decay?",
+    "options": [
+      "¹³C",
+      "¹³O",
+      "¹²C",
+      "⁹B"
+    ],
+    "correctAnswer": 0,
+    "explanation": "In positron emission a proton becomes a neutron, so the atomic number falls by one while the mass number is unchanged: nitrogen-13 ($Z = 7$) becomes carbon-13 ($Z = 6$). Oxygen-13 would require the atomic number to rise by one, which is what β⁻ decay does. Carbon-12 loses a nucleon, as if a proton had been ejected. Boron-9 is the product of alpha decay (mass number down by 4, atomic number down by 2)."
+  },
+  {
+    "id": "dd-gc-07",
+    "topic": "mcat-general-chemistry-spectra-nuclear-mcat",
+    "difficulty": "medium",
+    "question": "A spectrophotometer is calibrated with the blue-green line of a hydrogen lamp, which is emitted when the electron falls from $n = 4$ to $n = 2$. The energy levels of hydrogen are $E_n = -13.6\\ \\text{eV}/n^2$. What is the energy of one photon of this line?",
+    "options": [
+      "0.85 eV",
+      "2.55 eV",
+      "3.40 eV",
+      "4.25 eV"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The photon carries the difference between the two levels: $E_4 = -13.6/16 = -0.85$ eV and $E_2 = -13.6/4 = -3.40$ eV, so $E_{\\text{photon}} = 3.40 - 0.85 = 2.55$ eV. 0.85 eV and 3.40 eV are the magnitudes of the individual level energies, not their difference. 4.25 eV adds the two magnitudes instead of subtracting them."
+  },
+  {
+    "id": "dd-gc-08",
+    "topic": "mcat-general-chemistry-spectra-nuclear-mcat",
+    "difficulty": "medium",
+    "question": "A fluorescent dye used to label antibodies absorbs light most strongly at 400 nm and emits at 500 nm. Using $hc = 1240\\ \\text{eV}\\cdot\\text{nm}$, how much energy does the dye dissipate without emitting light for each photon it absorbs and re-emits?",
+    "options": [
+      "0.62 eV",
+      "2.48 eV",
+      "3.10 eV",
+      "12.4 eV"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Photon energy is $E = hc/\\lambda$. The absorbed photon carries $1240/400 = 3.10$ eV and the emitted photon $1240/500 = 2.48$ eV, so $3.10 - 2.48 = 0.62$ eV is lost to nonradiative relaxation between the two events. 3.10 eV and 2.48 eV are the energies of the absorbed and emitted photons themselves. 12.4 eV comes from subtracting the wavelengths first ($1240/100$), which is not valid because energy is inversely, not linearly, related to wavelength."
+  },
+  {
+    "id": "dd-gc-09",
+    "topic": "mcat-general-chemistry-spectra-nuclear-mcat",
+    "difficulty": "medium",
+    "question": "Ultraviolet light with a wavelength of 248 nm shines on the metal cathode of a phototube, and the fastest electrons ejected have a kinetic energy of 1.9 eV. Using $hc = 1240\\ \\text{eV}\\cdot\\text{nm}$, what is the longest wavelength of light that can eject electrons from this cathode?",
+    "options": [
+      "180 nm",
+      "248 nm",
+      "400 nm",
+      "653 nm"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Each 248 nm photon carries $1240/248 = 5.0$ eV. Since $KE_{max} = hf - \\Phi$, the work function is $5.0 - 1.9 = 3.1$ eV, and the longest wavelength that still supplies this much energy per photon is $1240/3.1 = 400$ nm. The value 653 nm converts the electrons' kinetic energy (1.9 eV), not the work function, into a wavelength. The value 180 nm adds 1.9 eV to the photon energy instead of subtracting it. The value 248 nm assumes the light already in use is at the threshold, which would leave the electrons with no kinetic energy."
+  },
+  {
+    "id": "dd-gc-10",
+    "topic": "mcat-general-chemistry-stoichiometry-mcat",
+    "difficulty": "easy",
+    "question": "A patient with bipolar disorder takes a capsule containing 0.370 g of lithium carbonate, Li₂CO₃ (molar mass 74 g/mol), which dissolves completely in stomach acid. How many millimoles of lithium ion does one capsule deliver?",
+    "options": [
+      "2.5 mmol",
+      "5.0 mmol",
+      "10 mmol",
+      "20 mmol"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The capsule holds $0.370/74 = 0.0050$ mol, or 5.0 mmol, of Li₂CO₃, and each formula unit contains two lithium ions, so it delivers 10 mmol of Li⁺. 5.0 mmol is the amount of the compound, ignoring the subscript on lithium. 2.5 mmol applies the factor of 2 backwards, as if two formula units were needed per lithium ion. 20 mmol applies the factor of 2 twice."
+  },
+  {
+    "id": "dd-gc-11",
+    "topic": "mcat-general-chemistry-stoichiometry-mcat",
+    "difficulty": "hard",
+    "question": "Complete combustion of 6.0 g of a volatile compound containing only carbon, hydrogen and oxygen, detected in a patient's breath, yields 13.2 g of CO₂ (44 g/mol) and 7.2 g of H₂O (18 g/mol). What is the empirical formula of the compound?",
+    "options": [
+      "C₃H₈",
+      "C₃H₄O",
+      "C₃H₈O₂",
+      "C₃H₈O"
+    ],
+    "correctAnswer": 3,
+    "explanation": "13.2 g of CO₂ is 0.30 mol, so the sample held 0.30 mol C (3.6 g). 7.2 g of H₂O is 0.40 mol, which carries 0.80 mol H (0.8 g). The remaining $6.0 - 3.6 - 0.8 = 1.6$ g is oxygen, 0.10 mol, giving C : H : O = 3 : 8 : 1. C₃H₈ forgets that the masses of C and H do not add up to the sample mass. C₃H₄O counts one hydrogen per water molecule instead of two. C₃H₈O₂ overcounts oxygen: 1.6 g is 0.10 mol of O atoms, not 0.20."
+  },
+  {
+    "id": "dd-gc-12",
+    "topic": "mcat-general-chemistry-mcat",
+    "difficulty": "medium",
+    "question": "In one type of breath-alcohol test, orange dichromate (Cr₂O₇²⁻) is reduced to green Cr³⁺ while ethanol is oxidized to acetic acid, a change in which each ethanol molecule loses 4 electrons. How many moles of ethanol are oxidized per mole of dichromate consumed?",
+    "options": [
+      "0.67 mol",
+      "0.75 mol",
+      "1.5 mol",
+      "3.0 mol"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Chromium is +6 in Cr₂O₇²⁻ and +3 in Cr³⁺, so each chromium gains 3 electrons and one dichromate, with two chromium atoms, gains 6. Each ethanol supplies 4 electrons, so $6/4 = 1.5$ mol of ethanol is oxidized per mole of dichromate. 0.75 mol counts only one chromium atom per dichromate ($3/4$). 0.67 mol inverts the ratio ($4/6$). 3.0 mol assumes each ethanol gives up only 2 electrons, as it would if oxidation stopped at acetaldehyde."
+  },
+  {
+    "id": "dd-gc-13",
+    "topic": "mcat-general-chemistry-stoichiometry-mcat",
+    "difficulty": "medium",
+    "question": "In the final step of a drug synthesis, intermediate A (molar mass 150 g/mol) is converted to product B (molar mass 200 g/mol) with 1:1 stoichiometry. A chemist starts with 45 g of A and isolates 36 g of pure B. What is the percent yield?",
+    "options": [
+      "60%",
+      "75%",
+      "80%",
+      "125%"
+    ],
+    "correctAnswer": 0,
+    "explanation": "45 g of A is $45/150 = 0.30$ mol, so the theoretical yield is 0.30 mol of B, or $0.30 \\times 200 = 60$ g. The percent yield is $36/60 = 60\\%$. 80% divides the mass of B by the mass of A ($36/45$) without converting to moles. 125% inverts that mass ratio. 75% is just the ratio of the two molar masses."
+  },
+  {
+    "id": "dd-gc-14",
+    "topic": "mcat-general-chemistry-solutions-gases-mcat",
+    "difficulty": "medium",
+    "question": "Red blood cells neither swell nor shrink in normal saline, which is 0.15 M NaCl. Assuming complete dissociation of ionic solutes and a membrane impermeable to every solute listed, in which solution would red blood cells also keep their normal volume?",
+    "options": [
+      "0.15 M glucose",
+      "0.15 M MgCl₂",
+      "0.30 M KCl",
+      "0.10 M CaCl₂"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Osmotic pressure depends on the total concentration of dissolved particles. Normal saline is $2 \\times 0.15 = 0.30$ osmol/L, and CaCl₂ gives three ions per formula unit, so 0.10 M CaCl₂ is also $3 \\times 0.10 = 0.30$ osmol/L. 0.15 M glucose matches the molarity but not the particle count (0.15 osmol/L), so cells would swell. 0.15 M MgCl₂ (0.45 osmol/L) and 0.30 M KCl (0.60 osmol/L) are hypertonic, and cells would shrink; choosing KCl matches the 0.30 figure but forgets that KCl also dissociates."
+  },
+  {
+    "id": "dd-gc-15",
+    "topic": "mcat-general-chemistry-solutions-gases-mcat",
+    "difficulty": "easy",
+    "question": "An altitude-training chamber is filled with a dry gas mixture that is 20% oxygen and 80% nitrogen by moles, and the total pressure inside is held at 400 mmHg. Assuming ideal behavior, what is the partial pressure of oxygen in the chamber?",
+    "options": [
+      "320 mmHg",
+      "160 mmHg",
+      "80 mmHg",
+      "20 mmHg"
+    ],
+    "correctAnswer": 2,
+    "explanation": "By Dalton's law each gas contributes to the total pressure in proportion to its mole fraction, so $P_{O_2} = 0.20 \\times 400 = 80$ mmHg. The value 320 mmHg is the partial pressure of nitrogen ($0.80 \\times 400$). The value 160 mmHg is 20% of sea-level pressure (about 760 mmHg), which ignores the reduced total pressure in the chamber. The value 20 mmHg reads the percentage itself as a pressure."
+  },
+  {
+    "id": "dd-gc-16",
+    "topic": "mcat-general-chemistry-stoichiometry-mcat",
+    "difficulty": "medium",
+    "question": "The vapor of a volatile anesthetic has a density of 8.0 g/L under conditions at which one mole of any ideal gas occupies 25 L. Assuming ideal behavior, what is the molar mass of the anesthetic?",
+    "options": [
+      "0.32 g/mol",
+      "3.1 g/mol",
+      "179 g/mol",
+      "200 g/mol"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Molar mass is the mass of one mole, and one mole occupies 25 L, so $M = (8.0\\ \\text{g/L})(25\\ \\text{L/mol}) = 200$ g/mol. 179 g/mol uses the STP molar volume of 22.4 L/mol, which does not apply because the stated conditions give 25 L/mol. 3.1 g/mol divides the molar volume by the density, and 0.32 g/mol divides the density by the molar volume; neither gives units of g/mol."
+  },
+  {
+    "id": "dd-gc-17",
+    "topic": "mcat-general-chemistry-solutions-gases-mcat",
+    "difficulty": "medium",
+    "question": "A portable water-disinfection unit electrolyzes brine, producing chlorine gas at the anode: 2 Cl⁻ → Cl₂ + 2 e⁻. The unit draws a constant current of 1.93 A for 500 s. Taking the Faraday constant as 96,500 C/mol, how much Cl₂ is produced?",
+    "options": [
+      "2.5 mmol",
+      "5.0 mmol",
+      "10 mmol",
+      "20 mmol"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The charge passed is $Q = It = (1.93)(500) = 965$ C, which is $965/96{,}500 = 0.010$ mol of electrons. Two electrons are released for each Cl₂ formed, so $0.010/2 = 0.0050$ mol, or 5.0 mmol, of Cl₂ is produced. 10 mmol is the amount of electrons (or of chloride oxidized), not of Cl₂. 20 mmol multiplies by 2 instead of dividing. 2.5 mmol divides by 2 twice, as if four electrons were needed per Cl₂."
+  },
+  {
+    "id": "dd-gc-18",
+    "topic": "mcat-general-chemistry-thermodynamics-mcat",
+    "difficulty": "medium",
+    "question": "For the unfolding of a small protein, $\\Delta H = +200$ kJ/mol and $\\Delta S = +625$ J/(mol·K), and both values are approximately independent of temperature. Over which temperature range is unfolding spontaneous?",
+    "options": [
+      "Only above 320 K",
+      "Only below 320 K",
+      "At all temperatures",
+      "At no temperature"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Unfolding is spontaneous when $\\Delta G = \\Delta H - T\\Delta S < 0$. With both terms positive, $\\Delta G$ is zero at $T = \\Delta H/\\Delta S = 200{,}000/625 = 320$ K and becomes negative only above that temperature, where the $T\\Delta S$ term outweighs $\\Delta H$. Spontaneity only below 320 K would apply if both $\\Delta H$ and $\\Delta S$ were negative. Spontaneity at all temperatures requires a negative $\\Delta H$ with a positive $\\Delta S$, and at no temperature requires the reverse."
+  },
+  {
+    "id": "dd-gc-19",
+    "topic": "mcat-general-chemistry-thermodynamics-mcat",
+    "difficulty": "medium",
+    "question": "A student dissolves 8.0 g of NH₄NO₃ (80 g/mol) in water in an insulated cup. The temperature of the resulting solution, which has a mass of 100 g and a specific heat of 4.2 J/(g·°C), falls by 6.0 °C. What is the enthalpy of solution of NH₄NO₃?",
+    "options": [
+      "−25 kJ/mol",
+      "−2.5 kJ/mol",
+      "+2.5 kJ/mol",
+      "+25 kJ/mol"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The solution loses $q = mc\\Delta T = (100)(4.2)(6.0) = 2520$ J, and that heat is absorbed by the dissolving salt, so the process is endothermic. Per mole, $2.52\\ \\text{kJ}/0.10\\ \\text{mol} = +25$ kJ/mol. +2.5 kJ/mol is the heat for this 0.10 mol sample, not per mole. The negative values assign the sign of the solution's temperature change to the process: a falling temperature means the dissolving absorbed heat, so $\\Delta H$ is positive."
+  },
+  {
+    "id": "dd-gc-20",
+    "topic": "mcat-general-chemistry-thermodynamics-mcat",
+    "difficulty": "medium",
+    "question": "Yeast ferments glucose according to C₆H₁₂O₆(s) → 2 C₂H₅OH(l) + 2 CO₂(g). The standard enthalpies of formation are approximately −1270 kJ/mol for glucose, −280 kJ/mol for ethanol and −390 kJ/mol for CO₂. What is the standard enthalpy change of the reaction?",
+    "options": [
+      "−2610 kJ",
+      "−70 kJ",
+      "+70 kJ",
+      "+600 kJ"
+    ],
+    "correctAnswer": 1,
+    "explanation": "$\\Delta H^\\circ = \\sum \\Delta H^\\circ_f(\\text{products}) - \\sum \\Delta H^\\circ_f(\\text{reactants}) = [2(-280) + 2(-390)] - (-1270) = -1340 + 1270 = -70$ kJ. +70 kJ subtracts products from reactants. +600 kJ leaves out the coefficients of 2 ($-280 - 390 + 1270$). −2610 kJ adds the glucose term instead of subtracting it."
+  },
+  {
+    "id": "dd-gc-21",
+    "topic": "mcat-general-chemistry-thermodynamics-mcat",
+    "difficulty": "hard",
+    "question": "A metabolic reaction S → P has $\\Delta G^{\\circ\\prime} = +11.4$ kJ/mol at 25 °C. In a cell, the product is consumed so quickly that the ratio [P]/[S] is held at $1.0 \\times 10^{-3}$. Taking $2.3RT = 5.7$ kJ/mol, what is $\\Delta G$ for the reaction under these cellular conditions?",
+    "options": [
+      "−17.1 kJ/mol",
+      "−5.7 kJ/mol",
+      "+11.4 kJ/mol",
+      "+28.5 kJ/mol"
+    ],
+    "correctAnswer": 1,
+    "explanation": "$\\Delta G = \\Delta G^{\\circ\\prime} + RT\\ln Q = \\Delta G^{\\circ\\prime} + 2.3RT\\log Q = 11.4 + (5.7)(-3) = -5.7$ kJ/mol, so the reaction runs forward in the cell even though it is unfavorable under standard conditions. +11.4 kJ/mol ignores the concentration term. −17.1 kJ/mol is the concentration term alone, without $\\Delta G^{\\circ\\prime}$. +28.5 kJ/mol takes $\\log Q$ as $+3$, inverting the ratio."
+  },
+  {
+    "id": "dd-gc-22",
+    "topic": "mcat-general-chemistry-kinetics-mcat",
+    "difficulty": "easy",
+    "question": "After an overdose, the enzymes that clear a drug are saturated, so the drug is eliminated at a constant rate of 25 mg/L per hour for as long as its plasma concentration stays above 100 mg/L. A patient's plasma concentration is 400 mg/L. How long will it take to fall to 150 mg/L?",
+    "options": [
+      "6 hours",
+      "10 hours",
+      "16 hours",
+      "22 hours"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A constant rate of elimination is zero-order kinetics: the concentration falls by the same amount each hour, whatever its value. The level must drop by $400 - 150 = 250$ mg/L, which takes $250/25 = 10$ hours. 16 hours divides the starting concentration by the rate ($400/25$), the time to reach zero if the rate held. 6 hours divides the final concentration by the rate ($150/25$). 22 hours adds the two concentrations instead of subtracting them ($550/25$)."
+  },
+  {
+    "id": "dd-gc-23",
+    "topic": "mcat-general-chemistry-kinetics-mcat",
+    "difficulty": "hard",
+    "question": "A drug D reacts with a thiol G in solution. When [D] = [G] = 0.10 M, the initial rate is $2.0 \\times 10^{-3}$ M/s. With [D] = 0.20 M and [G] = 0.10 M the rate is $8.0 \\times 10^{-3}$ M/s, and with [D] = 0.20 M and [G] = 0.30 M it is $2.4 \\times 10^{-2}$ M/s. What is the rate constant?",
+    "options": [
+      "$2.0 \\times 10^{-2}\\ \\text{s}^{-1}$",
+      "$0.20\\ \\text{M}^{-1}\\text{s}^{-1}$",
+      "$2.0\\ \\text{M}^{-2}\\text{s}^{-1}$",
+      "$20\\ \\text{M}^{-2}\\text{s}^{-1}$"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Doubling [D] at fixed [G] quadruples the rate (second order in D), and tripling [G] at fixed [D] triples it (first order in G), so rate $= k[\\text{D}]^2[\\text{G}]$. From the first run, $k = (2.0 \\times 10^{-3})/[(0.10)^2(0.10)] = 2.0\\ \\text{M}^{-2}\\text{s}^{-1}$. $0.20\\ \\text{M}^{-1}\\text{s}^{-1}$ assumes first order in each reactant. $2.0 \\times 10^{-2}\\ \\text{s}^{-1}$ divides the rate by [D] alone. $20\\ \\text{M}^{-2}\\text{s}^{-1}$ has the right rate law but a power-of-ten error in $(0.10)^3$."
+  },
+  {
+    "id": "dd-gc-24",
+    "topic": "mcat-general-chemistry-kinetics-mcat",
+    "difficulty": "medium",
+    "question": "An antibiotic dissolved in an IV bag is hydrolyzed by a first-order process with rate constant $k = 0.070\\ \\text{h}^{-1}$. Taking $\\ln 2 \\approx 0.70$, what percentage of the original antibiotic remains intact 30 hours after the bag is prepared?",
+    "options": [
+      "12.5%",
+      "25%",
+      "33%",
+      "87.5%"
+    ],
+    "correctAnswer": 0,
+    "explanation": "For a first-order process, $t_{1/2} = \\ln 2/k = 0.70/0.070 = 10$ h, so 30 hours is three half-lives and $(1/2)^3 = 12.5\\%$ remains. 87.5% is the fraction that has been destroyed, not the fraction remaining. 25% corresponds to two half-lives. 33% divides by the number of half-lives instead of halving three times."
+  },
+  {
+    "id": "dd-gc-25",
+    "topic": "mcat-general-chemistry-kinetics-mcat",
+    "difficulty": "hard",
+    "question": "A peptide dimerizes in solution (2A → A₂). A plot of 1/[A] against time is a straight line with a slope of 0.50 M⁻¹s⁻¹, and the initial concentration of A is 0.50 M. How long does it take for [A] to fall to 0.125 M?",
+    "options": [
+      "0.75 s",
+      "8.0 s",
+      "12 s",
+      "16 s"
+    ],
+    "correctAnswer": 2,
+    "explanation": "A linear plot of 1/[A] against time means the reaction is second order: $1/[\\text{A}] = 1/[\\text{A}]_0 + kt$. Then $1/0.125 - 1/0.50 = 8.0 - 2.0 = 6.0\\ \\text{M}^{-1}$, and $t = 6.0/0.50 = 12$ s. 8.0 s takes the first half-life ($1/k[\\text{A}]_0 = 4$ s) and doubles it, but a second-order half-life lengthens as the concentration falls (the second one is 8 s). 16 s forgets to subtract $1/[\\text{A}]_0$. 0.75 s divides the concentration change by the slope, a zero-order calculation."
+  },
+  {
+    "id": "dd-gc-26",
+    "topic": "mcat-general-chemistry-energy-mechanisms-mcat",
+    "difficulty": "medium",
+    "question": "An uncatalyzed reaction has a forward activation energy of 80 kJ/mol and $\\Delta H = -50$ kJ/mol. An enzyme lowers the forward activation energy to 50 kJ/mol. What is the activation energy of the reverse reaction in the presence of the enzyme?",
+    "options": [
+      "0 kJ/mol",
+      "80 kJ/mol",
+      "100 kJ/mol",
+      "130 kJ/mol"
+    ],
+    "correctAnswer": 2,
+    "explanation": "A catalyst lowers the transition state without changing the energies of reactants or products, so $\\Delta H$ stays at −50 kJ/mol. The products lie 50 kJ/mol below the reactants, so the reverse barrier is $E_{a,\\text{fwd}} + |\\Delta H| = 50 + 50 = 100$ kJ/mol. 130 kJ/mol is the reverse barrier without the enzyme, as if catalysts sped up only the forward direction. 0 kJ/mol subtracts $|\\Delta H|$ instead of adding it. 80 kJ/mol is simply the uncatalyzed forward barrier."
+  },
+  {
+    "id": "dd-gc-27",
+    "topic": "mcat-general-chemistry-energy-mechanisms-mcat",
+    "difficulty": "hard",
+    "question": "A reaction with overall equation A + 2B → P proceeds in two elementary steps. Step 1 is a fast, reversible equilibrium: A + B ⇌ I. Step 2 is slow: I + B → P. Which rate law, written only in terms of reactant concentrations, is consistent with this mechanism?",
+    "options": [
+      "Rate $= k[\\text{A}][\\text{B}]$",
+      "Rate $= k[\\text{A}][\\text{B}]^2$",
+      "Rate $= k[\\text{A}]^2[\\text{B}]$",
+      "Rate $= k[\\text{B}]^2$"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The slow step sets the rate: rate $= k_2[\\text{I}][\\text{B}]$. The intermediate is removed using the fast equilibrium, $[\\text{I}] = K_1[\\text{A}][\\text{B}]$, which gives rate $= k_2K_1[\\text{A}][\\text{B}]^2$. Rate $= k[\\text{A}][\\text{B}]$ would hold if step 1 were the slow step. Rate $= k[\\text{B}]^2$ drops A, although the concentration of I depends on it. Rate $= k[\\text{A}]^2[\\text{B}]$ assigns the second-order dependence to the wrong reactant."
+  },
+  {
+    "id": "dd-gc-28",
+    "topic": "mcat-general-chemistry-energy-mechanisms-mcat",
+    "difficulty": "medium",
+    "question": "Two uncatalyzed reactions in a tissue sample have the same Arrhenius pre-exponential factor. Reaction 1 has an activation energy of 40 kJ/mol and reaction 2 has an activation energy of 80 kJ/mol. When a fever raises the temperature from 37 °C to 40 °C, how do the rate constants respond?",
+    "options": [
+      "Reaction 2 rises by the larger factor",
+      "Reaction 1 rises by the larger factor",
+      "Both rise by the same factor",
+      "Neither changes, since $A$ is fixed"
+    ],
+    "correctAnswer": 0,
+    "explanation": "From $k = Ae^{-E_a/RT}$, the ratio of rate constants at two temperatures is $\\exp[(E_a/R)(1/T_1 - 1/T_2)]$, which grows with $E_a$: the higher the barrier, the more sensitive the rate constant is to temperature. Reaction 2 therefore speeds up by the larger factor (the square of reaction 1's factor), even though it remains the slower reaction. Equal factors would require equal activation energies. Picking reaction 1 confuses being faster with being more temperature sensitive. A fixed pre-exponential factor does not freeze $k$, because the exponential term still depends on $T$."
+  },
+  {
+    "id": "dd-gc-29",
+    "topic": "mcat-general-chemistry-energy-mechanisms-mcat",
+    "difficulty": "medium",
+    "question": "On the energy diagram of a two-step reaction, with the reactants set at 0 kJ/mol, the first transition state lies at +50 kJ/mol, the intermediate at +20 kJ/mol, the second transition state at +80 kJ/mol and the products at −20 kJ/mol. What is the activation energy of the slower elementary step?",
+    "options": [
+      "50 kJ/mol",
+      "60 kJ/mol",
+      "80 kJ/mol",
+      "100 kJ/mol"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Each step's activation energy is measured from the species that begins that step. Step 1 climbs from the reactants (0) to +50, a barrier of 50 kJ/mol; step 2 climbs from the intermediate (+20) to +80, a barrier of 60 kJ/mol, so step 2 is the slower step. 50 kJ/mol is the barrier of the faster first step. 80 kJ/mol measures the second transition state from the reactants instead of from the intermediate. 100 kJ/mol is the reverse barrier of step 2, measured from the products."
+  },
+  {
+    "id": "dd-gc-30",
+    "topic": "mcat-general-chemistry-acid-base-equilibrium-mcat",
+    "difficulty": "medium",
+    "question": "Phosphate is the main buffer in urine, where H₂PO₄⁻ ($pK_a = 7.2$) is in equilibrium with HPO₄²⁻. In a urine sample at pH 6.2, approximately what percentage of this phosphate pair is present as H₂PO₄⁻?",
+    "options": [
+      "9%",
+      "50%",
+      "91%",
+      "99%"
+    ],
+    "correctAnswer": 2,
+    "explanation": "From Henderson-Hasselbalch, $\\log([\\text{HPO}_4^{2-}]/[\\text{H}_2\\text{PO}_4^-]) = 6.2 - 7.2 = -1$, so the ratio of base to acid is 1 : 10. The acid form is then $10/11 \\approx 91\\%$ of the pair. 9% is the fraction present as HPO₄²⁻, the result of inverting the ratio. 50% applies only when pH equals $pK_a$. 99% would correspond to a pH two units below the $pK_a$ (a 1 : 100 ratio)."
+  },
+  {
+    "id": "dd-gc-31",
+    "topic": "mcat-general-chemistry-acid-base-equilibrium-mcat",
+    "difficulty": "medium",
+    "question": "A skin-peel solution contains 0.10 M of a monoprotic weak acid with $K_a = 1.0 \\times 10^{-4}$ and no other acids or bases. Given that $\\sqrt{10} \\approx 3.2$ and $\\log 3.2 \\approx 0.5$, what is the approximate pH of the solution?",
+    "options": [
+      "1.0",
+      "2.5",
+      "4.0",
+      "5.0"
+    ],
+    "correctAnswer": 1,
+    "explanation": "For a weak acid, $[\\text{H}^+] \\approx \\sqrt{K_a C} = \\sqrt{(1.0 \\times 10^{-4})(0.10)} = \\sqrt{1.0 \\times 10^{-5}} \\approx 3.2 \\times 10^{-3}$ M, so $\\text{pH} \\approx 3 - 0.5 = 2.5$. A pH of 1.0 treats the acid as fully dissociated. A pH of 4.0 simply reports the $pK_a$. A pH of 5.0 takes $-\\log(K_aC)$ without the square root."
+  },
+  {
+    "id": "dd-gc-32",
+    "topic": "mcat-general-chemistry-acid-base-equilibrium-mcat",
+    "difficulty": "easy",
+    "question": "A pharmacist prepares 0.1 M aqueous solutions of four salts for use in IV fluids. Lactic acid and the ammonium ion are weak acids; HCl and HNO₃ are strong acids. Which solution has a pH above 7?",
+    "options": [
+      "Sodium lactate",
+      "Ammonium chloride",
+      "Potassium chloride",
+      "Sodium nitrate"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Lactate is the conjugate base of a weak acid, so it accepts protons from water (lactate + H₂O ⇌ lactic acid + OH⁻) and makes the solution basic, while Na⁺ does not react with water. Ammonium chloride is acidic, because NH₄⁺ is a weak acid and Cl⁻ is a negligible base. Potassium chloride and sodium nitrate are neutral: their anions are conjugates of strong acids, and their cations come from strong bases."
+  },
+  {
+    "id": "dd-gc-33",
+    "topic": "mcat-general-chemistry-acid-base-equilibrium-mcat",
+    "difficulty": "hard",
+    "question": "One liter of a Tris buffer contains 0.30 mol of Tris base and 0.10 mol of its conjugate acid, Tris-H⁺ ($pK_a = 8.1$). A technician adds 0.10 mol of HCl with negligible change in volume. Given $\\log 3 \\approx 0.5$, what is the pH after the addition?",
+    "options": [
+      "1.0",
+      "7.6",
+      "8.1",
+      "8.6"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The strong acid converts base to conjugate acid mole for mole: Tris base falls to 0.20 mol and Tris-H⁺ rises to 0.20 mol. With equal amounts, $\\text{pH} = pK_a + \\log(0.20/0.20) = 8.1$. A pH of 8.6 is the value before the addition ($8.1 + \\log 3$), as if the buffer absorbed the acid with no change at all. A pH of 7.6 inverts that original ratio. A pH of 1.0 treats the 0.10 M HCl as if it were in pure water, ignoring its reaction with the base."
+  },
+  {
+    "id": "dd-gc-34",
+    "topic": "mcat-general-chemistry-acid-base-equilibrium-mcat",
+    "difficulty": "medium",
+    "question": "The ion product of water rises with temperature, from $K_w = 1.0 \\times 10^{-14}$ at 25 °C to about $2.5 \\times 10^{-14}$ at 37 °C. Which statement correctly describes a sample of pure water at 37 °C?",
+    "options": [
+      "Its pH is 6.8 and it is acidic",
+      "Its pH is 6.8 and it is neutral",
+      "Its pH is 7.0 and it is neutral",
+      "Its pH is 7.2 and it is basic"
+    ],
+    "correctAnswer": 1,
+    "explanation": "In pure water $[\\text{H}^+] = [\\text{OH}^-] = \\sqrt{K_w}$. A larger $K_w$ means $[\\text{H}^+]$ exceeds $1.0 \\times 10^{-7}$ M ($\\sqrt{2.5 \\times 10^{-14}} \\approx 1.6 \\times 10^{-7}$ M), so the pH is about 6.8, below 7. The water is still neutral, because neutrality means $[\\text{H}^+] = [\\text{OH}^-]$, not pH 7. Calling it acidic applies the 25 °C benchmark of pH 7 at the wrong temperature. A pH of 7.0 assumes $K_w$ never changes, and a pH of 7.2 moves the pH in the wrong direction."
+  },
+  {
+    "id": "dd-gc-35",
+    "topic": "mcat-general-chemistry-titrations-equilibrium-mcat",
+    "difficulty": "easy",
+    "question": "A sample of a monoprotic weak-acid food preservative is titrated with 0.10 M NaOH. The equivalence point is reached after 40.0 mL of titrant, at pH 8.5. The pH had been 4.2 when 20.0 mL of titrant had been added. What is the $pK_a$ of the preservative?",
+    "options": [
+      "2.1",
+      "4.2",
+      "7.0",
+      "8.5"
+    ],
+    "correctAnswer": 1,
+    "explanation": "At 20.0 mL, half of the volume needed for equivalence, half of the acid has been converted to its conjugate base, so $[\\text{HA}] = [\\text{A}^-]$ and $\\text{pH} = pK_a = 4.2$. 8.5 is the pH at the equivalence point, which is set by hydrolysis of the conjugate base and is not the $pK_a$. 7.0 assumes neutrality, which applies to the equivalence point of a strong acid with a strong base. 2.1 halves the pH because the volume was halved."
+  },
+  {
+    "id": "dd-gc-36",
+    "topic": "mcat-general-chemistry-titrations-equilibrium-mcat",
+    "difficulty": "hard",
+    "question": "Milk of magnesia is a suspension of solid Mg(OH)₂ in water. Taking $K_{sp} \\approx 4 \\times 10^{-12}$ for Mg(OH)₂ at 25 °C and $\\log 2 \\approx 0.3$, what is the approximate pH of the liquid phase, a saturated solution of Mg(OH)₂ in otherwise pure water?",
+    "options": [
+      "3.7",
+      "8.3",
+      "10.0",
+      "10.3"
+    ],
+    "correctAnswer": 3,
+    "explanation": "If $s$ is the molar solubility, $K_{sp} = [\\text{Mg}^{2+}][\\text{OH}^-]^2 = (s)(2s)^2 = 4s^3$, so $s^3 = 1 \\times 10^{-12}$ and $s = 1 \\times 10^{-4}$ M. Then $[\\text{OH}^-] = 2s = 2 \\times 10^{-4}$ M, $\\text{pOH} = 4 - 0.3 = 3.7$ and $\\text{pH} = 10.3$. 3.7 is the pOH, not the pH. 10.0 takes $[\\text{OH}^-] = s$, forgetting that each formula unit releases two hydroxides. 8.3 sets $K_{sp} = s^2$, as for a 1:1 salt."
+  },
+  {
+    "id": "dd-gc-37",
+    "topic": "mcat-general-chemistry-titrations-equilibrium-mcat",
+    "difficulty": "medium",
+    "question": "The equilibrium N₂O₄(g) ⇌ 2 NO₂(g) is established in a sealed, rigid vessel. Argon is then injected until the total pressure in the vessel has doubled, with the temperature held constant. How does the system respond?",
+    "options": [
+      "It shifts toward N₂O₄, since total pressure rose",
+      "It shifts toward NO₂, since the gases are diluted",
+      "It does not shift, although $K_p$ becomes larger",
+      "It does not shift, since partial pressures are unchanged"
+    ],
+    "correctAnswer": 3,
+    "explanation": "In a rigid vessel, adding an inert gas changes neither the volume nor the moles of N₂O₄ and NO₂, so their partial pressures, and therefore $Q_p$, are unchanged and the system stays at equilibrium. A shift toward N₂O₄ would follow a compression that raised the partial pressures of the reacting gases, not a rise in total pressure caused by argon. A shift toward NO₂ would follow dilution by expansion, which does not occur at fixed volume. $K_p$ depends only on temperature, which is constant."
+  },
+  {
+    "id": "dd-gc-38",
+    "topic": "mcat-general-chemistry-titrations-equilibrium-mcat",
+    "difficulty": "hard",
+    "question": "A carboxylic acid and an alcohol react in an inert solvent to form an ester and water: acid + alcohol ⇌ ester + water, with $K_c = 4.0$. A mixture is prepared that is initially 1.0 M in the acid and 1.0 M in the alcohol, with no products present. What is the concentration of ester at equilibrium?",
+    "options": [
+      "0.33 M",
+      "0.50 M",
+      "0.67 M",
+      "0.80 M"
+    ],
+    "correctAnswer": 2,
+    "explanation": "If $x$ is the concentration of ester formed, $K_c = x^2/(1.0 - x)^2 = 4.0$. Taking the square root, $x/(1.0 - x) = 2.0$, so $x = 2.0/3.0 = 0.67$ M. 0.33 M is the concentration of acid (or alcohol) left over. 0.80 M comes from forgetting the square root and solving $x/(1.0 - x) = 4.0$. 0.50 M assumes that equilibrium means equal concentrations of reactants and products, which would require $K_c = 1$."
+  },
+  {
+    "id": "dd-gc-39",
+    "topic": "mcat-physics-electricity-electrochemistry-mcat",
+    "difficulty": "hard",
+    "question": "In an assay of lactate dehydrogenase activity, lactate reduces the blue dye methylene blue to its colorless form in a two-electron transfer. The standard reduction potentials are $E^{\\circ\\prime} = -0.19$ V for pyruvate/lactate and $E^{\\circ\\prime} = +0.01$ V for the dye. Taking $F = 96.5$ kJ/(V·mol), what is $\\Delta G^{\\circ\\prime}$ per mole of lactate oxidized?",
+    "options": [
+      "−38.6 kJ",
+      "−34.7 kJ",
+      "−19.3 kJ",
+      "+38.6 kJ"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The dye has the higher reduction potential, so it is reduced and lactate is oxidized: $E^{\\circ\\prime}_{\\text{cell}} = 0.01 - (-0.19) = +0.20$ V. Then $\\Delta G^{\\circ\\prime} = -nFE^{\\circ\\prime} = -(2)(96.5)(0.20) = -38.6$ kJ. −19.3 kJ uses $n = 1$ although two electrons are transferred. +38.6 kJ drops the negative sign, which would make a spontaneous electron transfer look unfavorable. −34.7 kJ adds the two tabulated potentials ($0.01 - 0.19 = -0.18$ V, taken as 0.18 V) instead of subtracting the potential of the couple that is oxidized."
+  },
+  {
+    "id": "dd-gc-40",
+    "topic": "mcat-physics-electricity-electrochemistry-mcat",
+    "difficulty": "hard",
+    "question": "The half-reaction O₂(g) + 4 H⁺(aq) + 4 e⁻ → 2 H₂O(l) has $E^\\circ = +1.23$ V, defined for [H⁺] = 1 M. Given $E = E^\\circ - \\dfrac{0.059\\ \\text{V}}{n}\\log Q$ at 25 °C, what is the reduction potential of this half-reaction at pH 7 when the O₂ pressure is 1 atm?",
+    "options": [
+      "0.82 V",
+      "1.13 V",
+      "1.23 V",
+      "1.64 V"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Here $n = 4$ and $Q = 1/[\\text{H}^+]^4 = 10^{28}$, so $E = 1.23 - (0.059/4)(28) = 1.23 - 0.41 = 0.82$ V: lowering [H⁺], a reactant, makes the reduction less favorable. 1.13 V leaves out the fourth power on [H⁺], using $\\log Q = 7$. 1.23 V assumes the potential does not depend on pH. 1.64 V adds the correction, as if removing a reactant favored the reduction."
+  },
+  {
+    "id": "dd-gc-41",
+    "topic": "mcat-physics-electricity-electrochemistry-mcat",
+    "difficulty": "medium",
+    "question": "A steel (iron) instrument tray is plated with a thin layer of a second metal. A deep scratch exposes the iron, and saline pools over the scratch. Standard reduction potentials: Mg²⁺/Mg, −2.37 V; Al³⁺/Al, −1.66 V; Zn²⁺/Zn, −0.76 V; Fe²⁺/Fe, −0.44 V; Sn²⁺/Sn, −0.14 V. With which plating metal would the exposed iron be oxidized in preference to the plating?",
+    "options": [
+      "Magnesium",
+      "Aluminum",
+      "Zinc",
+      "Tin"
+    ],
+    "correctAnswer": 3,
+    "explanation": "When two metals touch in an electrolyte, the one with the lower reduction potential is oxidized (it is the anode). Iron (−0.44 V) has a lower reduction potential than tin (−0.14 V), so beside tin the iron is the anode and corrodes. Magnesium, aluminum and zinc all have reduction potentials below iron's, so each of them would be oxidized in preference to iron and protect it, as a sacrificial anode does. Choosing magnesium, the most negative value, reverses the logic."
+  },
+  {
+    "id": "dd-gc-42",
+    "topic": "mcat-physics-electricity-electrochemistry-mcat",
+    "difficulty": "medium",
+    "question": "A two-electron redox reaction used in a glucose sensor has a standard cell potential of +0.118 V at 25 °C. At this temperature, $E^\\circ = \\dfrac{0.059\\ \\text{V}}{n}\\log K$. What is the equilibrium constant of the reaction?",
+    "options": [
+      "$10^{-4}$",
+      "4",
+      "$10^{2}$",
+      "$10^{4}$"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Rearranging, $\\log K = nE^\\circ/0.059 = (2)(0.118)/0.059 = 4$, so $K = 10^4$; a positive standard potential always corresponds to $K > 1$. $10^2$ leaves out $n = 2$. A value of 4 reports $\\log K$ rather than $K$. $10^{-4}$ reverses the sign, which would describe a reaction with a negative standard potential."
+  }
+]

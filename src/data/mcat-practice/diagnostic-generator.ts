@@ -16,8 +16,7 @@ import { arrangeInPassageBlocks } from '@/lib/mcat-diagnostic-order'
 /*  Types                                                              */
 /* ------------------------------------------------------------------ */
 
-import { buildFigureAnalysisQuestions, buildFeedbackQuestions } from './figure-items'
-import { FIGURE_DOMAINS, FEEDBACK_CONTEXTS } from './figure-contexts'
+import { MCAT_DIAGNOSTIC_DISCRETES } from './diagnostic-discretes'
 
 export interface MCATDiagnosticQuestion {
   id: string
@@ -120,9 +119,12 @@ export interface MCATDiagnosticDomain {
   /** The domain's primary topic slugs: question banks AND study recommendations. */
   slugs: string[]
   /**
-   * Extra exit-quiz banks drawn for questions only, never recommended as
-   * domain-level topics. Recommending all of them would let one weak domain
-   * fill every recommendation slot.
+   * Exit-quiz banks drawn for standalone questions (never recommended as
+   * domain-level topics: recommending all of them would let one weak domain
+   * fill every recommendation slot). Only banks of exam-level application
+   * questions belong here. The domains' own `slugs` banks are one-line recall
+   * and are no longer served; authored discretes
+   * (./diagnostic-discretes) supply the standalone questions instead.
    */
   bankSlugs?: string[]
   questionCount: number
@@ -294,18 +296,15 @@ const DIAGNOSTIC_DOMAINS: MCATDiagnosticDomain[] = [
   },
 ]
 
-/** Every exit-quiz pool the science multiple-choice questions are drawn from (tag build: scripts/mcat-diagnostic-tags). */
+/**
+ * Every exit-quiz pool that has supplied science multiple-choice questions, past or present (tag build:
+ * scripts/mcat-diagnostic-tags). The domains' own `slugs` banks are no longer served, but stored attempts
+ * still hold their questions, so their topic tags must stay.
+ */
 export const MCAT_DIAGNOSTIC_POOL_SLUGS: readonly string[] = DIAGNOSTIC_DOMAINS.filter((d) => d.id !== 'cars').flatMap((d) => [
   ...d.slugs,
   ...(d.bankSlugs ?? []),
 ])
-
-type CarsContext = {
-  authorType: string
-  claim: string
-  evidence: string
-  hiddenAssumption: string
-}
 
 function shuffle<T>(items: T[]): T[] {
   const out = [...items]
@@ -327,14 +326,6 @@ function hashString(input: string): string {
     hash |= 0
   }
   return Math.abs(hash).toString(36)
-}
-
-function buildChoiceSet(correct: string, distractors: string[]) {
-  const options = shuffle([correct, ...distractors.slice(0, 3)])
-  return {
-    options,
-    correctAnswer: options.indexOf(correct),
-  }
 }
 
 function inferQuestionDifficulty(question: MCATDiagnosticQuestion): 'easy' | 'medium' | 'hard' {
@@ -385,139 +376,6 @@ function selectQuestionsByDifficulty(
   }
 
   return pickRandom(dedupeQuestions(selected), questionCount)
-}
-
-function buildCarsSupplementQuestions(domainId: string, sourceSlug: string): MCATDiagnosticQuestion[] {
-  const contexts: CarsContext[] = [
-    {
-      authorType: 'a historian of science',
-      claim: 'standardized testing overweights speed relative to depth of reasoning',
-      evidence: 'students who annotate and revisit passages score higher despite answering fewer total items',
-      hiddenAssumption: 'higher scores in this cohort reflect stronger reasoning rather than selection bias',
-    },
-    {
-      authorType: 'a policy analyst',
-      claim: 'public trust increases when institutions publish transparent error-correction protocols',
-      evidence: 'agencies with visible correction logs show faster recovery in public approval after mistakes',
-      hiddenAssumption: 'the correction logs are a cause of trust recovery, not just a marker of better institutions',
-    },
-    {
-      authorType: 'a literary critic',
-      claim: 'ambiguity in narration can increase reader engagement when thematic stakes are explicit',
-      evidence: 'readers report stronger recall for stories with unresolved narrators but clear thematic conflict',
-      hiddenAssumption: 'reported recall corresponds to deeper engagement rather than novelty alone',
-    },
-    {
-      authorType: 'a sociologist',
-      claim: 'micro-level social norms can shift faster than formal policy language',
-      evidence: 'everyday workplace language changed months before official handbook updates in several industries',
-      hiddenAssumption: 'language changes indicate genuine norm shifts rather than temporary signaling behavior',
-    },
-    {
-      authorType: 'a philosopher of education',
-      claim: 'metacognitive reflection improves transfer of learning to unfamiliar problems',
-      evidence: 'students who justify why an approach works outperform peers on novel variants',
-      hiddenAssumption: 'the benefit comes from reflection itself rather than extra study time',
-    },
-  ]
-
-  const questions: MCATDiagnosticQuestion[] = []
-
-  // One question per (context, variant). This used to loop 160 times over the
-  // same 20 combinations, producing identical questions under different ids:
-  // they slipped past the id-based "already seen" exclusion and could appear
-  // twice in one test.
-  for (let i = 0; i < contexts.length * 4; i += 1) {
-    const ctx = contexts[Math.floor(i / 4)]
-    const variant = i % 4
-
-    if (variant === 0) {
-      const correct = `Evidence showing the reported effect disappears after controlling for the proposed mechanism`
-      const choices = buildChoiceSet(correct, [
-        'A replication in a nearby population with a similar outcome',
-        'A commentary that agrees with the author’s values',
-        'A summary that restates the claim in simpler language',
-      ])
-      questions.push({
-        id: `${domainId}-cars-${i}-weaken`,
-        question: `Passage Excerpt: ${ctx.authorType} argues that ${ctx.claim}. The author cites that ${ctx.evidence}.\n\nWhich additional finding would MOST weaken the argument?`,
-        options: choices.options,
-        correctAnswer: choices.correctAnswer,
-        explanation: `The strongest weakening evidence attacks the causal bridge from evidence to claim. If the effect disappears once the proposed mechanism is controlled, the argument's core inference is undermined.`,
-        domain: domainId,
-        sourceSlug,
-        difficulty: 'hard',
-        family: 'cars-reasoning',
-        promptType: 'standalone',
-      })
-      continue
-    }
-
-    if (variant === 1) {
-      const correct = ctx.hiddenAssumption
-      const choices = buildChoiceSet(correct, [
-        'All readers interpret evidence in exactly the same way',
-        'Any policy change automatically changes behavior immediately',
-        'Only quantitative evidence can support social claims',
-      ])
-      questions.push({
-        id: `${domainId}-cars-${i}-assumption`,
-        question: `Passage Excerpt: ${ctx.authorType} claims that ${ctx.claim}. The passage supports this by noting that ${ctx.evidence}.\n\nWhich assumption is MOST necessary for the author’s conclusion?`,
-        options: choices.options,
-        correctAnswer: choices.correctAnswer,
-        explanation: `A necessary assumption links evidence to conclusion. Here, the argument requires that the observed evidence genuinely supports the claimed mechanism.`,
-        domain: domainId,
-        sourceSlug,
-        difficulty: 'hard',
-        family: 'cars-reasoning',
-        promptType: 'standalone',
-      })
-      continue
-    }
-
-    if (variant === 2) {
-      const correct = 'A result that extends the same mechanism to a harder or broader context'
-      const choices = buildChoiceSet(correct, [
-        'A definition of key terms taken from a dictionary',
-        'A historical anecdote unrelated to the mechanism',
-        'A restatement of the original claim with stronger wording',
-      ])
-      questions.push({
-        id: `${domainId}-cars-${i}-strengthen`,
-        question: `Passage Excerpt: ${ctx.authorType} argues that ${ctx.claim}, citing that ${ctx.evidence}.\n\nWhich additional evidence would MOST strengthen the author’s position?`,
-        options: choices.options,
-        correctAnswer: choices.correctAnswer,
-        explanation: `The strongest support shows the same mechanism persists under stricter or broader conditions, reducing the chance that the original evidence was context-specific.`,
-        domain: domainId,
-        sourceSlug,
-        difficulty: 'hard',
-        family: 'cars-reasoning',
-        promptType: 'standalone',
-      })
-      continue
-    }
-
-    const correct = 'The author is making a qualified causal claim supported by correlational evidence'
-    const choices = buildChoiceSet(correct, [
-      'The author is rejecting all causal reasoning as invalid',
-      'The author proves the claim deductively with no empirical evidence',
-      'The author is only summarizing opposing viewpoints neutrally',
-    ])
-    questions.push({
-      id: `${domainId}-cars-${i}-reasoning`,
-      question: `Passage Excerpt: ${ctx.authorType} claims that ${ctx.claim} and cites ${ctx.evidence}.\n\nWhich statement best characterizes the author’s reasoning strategy?`,
-      options: choices.options,
-      correctAnswer: choices.correctAnswer,
-      explanation: `The argument presents a causal interpretation, but the support is observational/correlational. The strongest description captures both parts.`,
-      domain: domainId,
-      sourceSlug,
-      difficulty: 'medium',
-      family: 'cars-reasoning',
-      promptType: 'standalone',
-    })
-  }
-
-  return questions
 }
 
 /* ------------------------------------------------------------------ */
@@ -890,21 +748,6 @@ function allocateStandaloneQuota(passageCountByDomain: Map<string, number>): Map
   return quota
 }
 
-function buildSupplementalDomainBank(): Record<string, MCATDiagnosticQuestion[]> {
-  // Generated figure items: one explicit, checked study per context (see
-  // figure-contexts.ts). CARS supplements are built separately.
-  const bank: Record<string, MCATDiagnosticQuestion[]> = {}
-  for (const { domain, sourceSlug, contexts } of FIGURE_DOMAINS) {
-    bank[domain] = buildFigureAnalysisQuestions(domain, sourceSlug, contexts)
-  }
-  bank.cars = buildCarsSupplementQuestions('cars', 'mcat-cars')
-  return bank
-}
-
-function buildFeedbackLoopSubBank(): Record<string, MCATDiagnosticQuestion[]> {
-  return buildFeedbackQuestions(FEEDBACK_CONTEXTS)
-}
-
 /** Normalized question text, for spotting the same stem under different ids. */
 function questionStem(question: MCATDiagnosticQuestion): string {
   return question.question.replace(/\s+/g, ' ').trim().toLowerCase()
@@ -942,22 +785,16 @@ function dedupeQuestions(questions: MCATDiagnosticQuestion[]): MCATDiagnosticQue
 export async function generateMCATDiagnosticTest(
   options: MCATDiagnosticGenerationOptions = {},
 ): Promise<MCATDiagnosticTestData> {
-  const totalQuestionTarget = DIAGNOSTIC_DOMAINS.reduce((sum, domain) => sum + domain.questionCount, 0)
-  const minFeedbackLoopQuestions = 2
-  const maxFigureQuestions = Math.max(1, Math.round(totalQuestionTarget * 0.15))
   const excludeQuestionIds = options.excludeQuestionIds ?? new Set<string>()
-  const supplementalBank = buildSupplementalDomainBank()
-  const feedbackLoopBank = buildFeedbackLoopSubBank()
   const { bank: passageBank, passageMeta, passageTier } = buildPassageQuestionBank(excludeQuestionIds)
   const questions: MCATDiagnosticQuestion[] = []
-  const domainPools = new Map<string, MCATDiagnosticQuestion[]>()
 
   // Pass 1: build every domain's full candidate pool.
   const mergedByDomain = new Map<string, MCATDiagnosticQuestion[]>()
   for (const domain of DIAGNOSTIC_DOMAINS) {
     const domainQuestions: MCATDiagnosticQuestion[] = []
 
-    for (const slug of [...domain.slugs, ...(domain.bankSlugs ?? [])]) {
+    for (const slug of domain.bankSlugs ?? []) {
       try {
         // Load the WHOLE bank, not a random ~18. The "already seen" exclusion
         // runs after this, so a small random sample kept re-drawing questions
@@ -994,10 +831,26 @@ export async function generateMCATDiagnosticTest(
       }
     }
 
-    const supplemental = supplementalBank[domain.id] ?? []
-    const feedbackLoopQuestions = feedbackLoopBank[domain.id] ?? []
+    // Authored discretes: exam-style standalone questions, each labelled with
+    // the lesson to study on a miss.
+    for (const d of MCAT_DIAGNOSTIC_DISCRETES) {
+      if (d.domain !== domain.id) continue
+      domainQuestions.push({
+        id: d.id,
+        question: d.question,
+        options: d.options,
+        correctAnswer: d.correctAnswer,
+        explanation: d.explanation,
+        domain: domain.id,
+        sourceSlug: d.topic,
+        difficulty: d.difficulty,
+        family: 'authored-discrete',
+        promptType: 'standalone',
+      })
+    }
+
     // Passage sets are chosen per section below, not from domain pools.
-    const merged = dedupeQuestions([...domainQuestions, ...supplemental, ...feedbackLoopQuestions]).map((question) => ({
+    const merged = dedupeQuestions(domainQuestions).map((question) => ({
       ...question,
       difficulty: inferQuestionDifficulty(question),
       family: inferQuestionFamily(question),
@@ -1044,7 +897,6 @@ export async function generateMCATDiagnosticTest(
     const unseen = fresh.filter(
       (q) => !excludeQuestionIds.has(q.id) && (q.passage || !seenStems.has(questionStem(q))),
     )
-    domainPools.set(domain.id, unseen.some((q) => !q.passage) ? unseen : fresh)
 
     // Standalone questions fill the domain's quota after the section passage
     // sets. Unseen first, topped up from already-seen questions when the unseen
@@ -1074,107 +926,6 @@ export async function generateMCATDiagnosticTest(
   }
 
   const selectedQuestions = [...questions]
-  const selectedByDomain = new Map<string, Set<string>>()
-  for (const question of selectedQuestions) {
-    if (!selectedByDomain.has(question.domain)) selectedByDomain.set(question.domain, new Set())
-    selectedByDomain.get(question.domain)?.add(question.id)
-  }
-
-  const figureIndexes = selectedQuestions
-    .map((question, index) => ({ question, index }))
-    .filter(({ question }) => (question.promptType ?? inferPromptType(question)) === 'figure')
-
-  let excessFigureCount = figureIndexes.length - maxFigureQuestions
-  if (excessFigureCount > 0) {
-    for (const { question, index } of shuffle(figureIndexes)) {
-      if (excessFigureCount <= 0) break
-      if ((question.family ?? inferQuestionFamily(question)) === 'feedback-loop-reasoning') continue
-
-      const domainPool = domainPools.get(question.domain) ?? []
-      const usedInDomain = selectedByDomain.get(question.domain) ?? new Set<string>()
-      const nonFigureCandidates = domainPool.filter(
-        (candidate) =>
-          (candidate.promptType ?? inferPromptType(candidate)) !== 'figure' &&
-          // A lone passage question would be a partial passage block.
-          !candidate.passage &&
-          !usedInDomain.has(candidate.id) &&
-          !usedStems.has(questionStem(candidate)),
-      )
-
-      if (nonFigureCandidates.length === 0) continue
-
-      const replacement = pickRandom(nonFigureCandidates, 1)[0]
-      if (!replacement) continue
-
-      usedInDomain.delete(question.id)
-      usedInDomain.add(replacement.id)
-      usedStems.delete(questionStem(question))
-      usedStems.add(questionStem(replacement))
-      selectedQuestions[index] = replacement
-      excessFigureCount -= 1
-    }
-  }
-
-  const selectedFeedbackCount = selectedQuestions.filter(
-    (question) => (question.family ?? inferQuestionFamily(question)) === 'feedback-loop-reasoning',
-  ).length
-
-  if (selectedFeedbackCount < minFeedbackLoopQuestions) {
-    let needed = minFeedbackLoopQuestions - selectedFeedbackCount
-    const usedIds = new Set(selectedQuestions.map((q) => q.id))
-    const feedbackCandidates = shuffle(
-      Array.from(domainPools.values())
-        .flat()
-        .filter(
-          (candidate) =>
-            (candidate.family ?? inferQuestionFamily(candidate)) === 'feedback-loop-reasoning' &&
-            !usedIds.has(candidate.id),
-        ),
-    )
-
-    for (const candidate of feedbackCandidates) {
-      if (needed <= 0) break
-      // Two candidates can share a stem; never place the same question twice.
-      if (usedStems.has(questionStem(candidate))) continue
-
-      // Never swap out a passage question: that would shorten its passage
-      // block and leave an unrelated question in its place.
-      let replaceIndex = selectedQuestions.findIndex(
-        (question) =>
-          question.domain === candidate.domain &&
-          !question.passage &&
-          (question.family ?? inferQuestionFamily(question)) !== 'feedback-loop-reasoning',
-      )
-
-      if (replaceIndex < 0) {
-        // Fallback swap: same SECTION only (section totals are fixed), and
-        // never a domain's last question (every content area stays measured).
-        const sectionOf = (domainId: string) => DIAGNOSTIC_DOMAINS.find((d) => d.id === domainId)?.section
-        const domainCount = (domainId: string) => selectedQuestions.filter((q) => q.domain === domainId).length
-        replaceIndex = selectedQuestions.findIndex(
-          (question) =>
-            sectionOf(question.domain) === sectionOf(candidate.domain) &&
-            domainCount(question.domain) > 1 &&
-            !question.passage &&
-            (question.family ?? inferQuestionFamily(question)) !== 'feedback-loop-reasoning',
-        )
-      }
-
-      if (replaceIndex < 0) break
-
-      const replaced = selectedQuestions[replaceIndex]
-      selectedQuestions[replaceIndex] = candidate
-
-      usedIds.add(candidate.id)
-      usedStems.delete(questionStem(replaced))
-      usedStems.add(questionStem(candidate))
-      selectedByDomain.get(replaced.domain)?.delete(replaced.id)
-      selectedByDomain.get(candidate.domain)?.add(candidate.id)
-
-      needed -= 1
-    }
-  }
-
   // Record which authored passages actually made it into this test (and
   // whether any were still unreviewed drafts).
   const passageSources: MCATDiagnosticPassageSource[] = []

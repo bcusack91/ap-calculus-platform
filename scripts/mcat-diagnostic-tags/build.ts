@@ -17,6 +17,9 @@
  *     (topics.json, a snapshot of the live MCAT topics); "none" marks a
  *     passage question answerable from the passage alone.
  *
+ *  3. Authored diagnostic discretes (src/data/mcat-practice/diagnostic-discretes):
+ *     each item names its own lesson (`topic`), copied here as-is.
+ *
  * New or reworded questions show up as "missing"; tag them in
  * manual-tags.json (key printed) and rebuild.
  */
@@ -27,6 +30,7 @@ import { SECTION_PASSAGES } from '../../src/data/mcat/passages'
 import { MCAT_PART_SPLITS } from '../../src/lib/mcat-topic-split'
 import { stemTagKey } from '../../src/lib/mcat-studied-split'
 import { MCAT_DIAGNOSTIC_POOL_SLUGS } from '../../src/data/mcat-practice/diagnostic-generator'
+import { MCAT_DIAGNOSTIC_DISCRETES } from '../../src/data/mcat-practice/diagnostic-discretes'
 
 const HERE = path.join(process.cwd(), 'scripts/mcat-diagnostic-tags')
 const OUT = path.join(process.cwd(), 'src/data/mcat-practice/diagnostic-topic-tags.json')
@@ -64,6 +68,14 @@ async function main() {
     if (manual[key]) take(key, stems.get(key)!)
     else if (current.length === 1 && !keeps.has(current[0])) out[key] = current[0]
     else take(key, stems.get(key)!)
+  }
+
+  // 1b. Authored diagnostic discretes carry their own lesson label.
+  for (const d of MCAT_DIAGNOSTIC_DISCRETES) {
+    const key = stemTagKey(d.question)
+    if (!topics.has(d.topic)) invalid.push(`${d.id} → ${d.topic}`)
+    else if (out[key] && out[key] !== d.topic) invalid.push(`${d.id}: stem already tagged ${out[key]}`)
+    else out[key] = d.topic
   }
 
   // 2. Authored passage questions (CARS is never counted).
