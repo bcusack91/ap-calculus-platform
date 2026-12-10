@@ -3,6 +3,7 @@ import { prisma } from '@/lib/prisma'
 import { AdBanner, InArticleAd, SidebarAd } from '@/components/ad-banner'
 import { EmailCapture } from '@/components/email-capture'
 import { generateTopicFaqs } from '@/lib/topic-faqs'
+import { isThinTopic } from '@/lib/topic-indexing'
 import { isDuplicateTopic } from '@/lib/duplicate-topics'
 import { faqJsonLd, breadcrumbJsonLd } from '@/lib/jsonld'
 import { MarkdownCallout } from '@/components/MarkdownCallout'
@@ -82,11 +83,11 @@ export async function generateMetadata(props: TopicPageProps): Promise<Metadata>
   // Noindex genuinely thin pages: very little written content AND no practice
   // problems AND no subtopics. Keeps low-value pages out of the index so the
   // site is judged on its substantial content.
-  const contentLength = (topic.textContent || '').trim().length
-  const isThin =
-    contentLength < 600 &&
-    topic._count.exampleProblems === 0 &&
-    topic._count.subtopics === 0
+  const isThin = isThinTopic({
+    textLength: (topic.textContent || '').trim().length,
+    exampleCount: topic._count.exampleProblems,
+    subtopicCount: topic._count.subtopics,
+  })
 
   // A concept taught twice in one course: keep the fuller lesson in the index
   // so the two pages stop competing for the same query.

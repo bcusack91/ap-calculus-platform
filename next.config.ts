@@ -237,6 +237,16 @@ const nextConfig: NextConfig = {
         destination: 'https://www.studymondo.com/:path*',
         permanent: true,
       },
+      // The project's default Vercel address serves the whole site as a second
+      // copy. Googlebot was crawling and rendering pages there (Dec 2026 request
+      // logs), which spends crawl on a duplicate host. Pages go to the real
+      // domain; /api (cron jobs, webhooks), /_next and /_vercel stay reachable.
+      {
+        source: '/:path((?!api/|_next/|_vercel/).*)',
+        has: [{ type: 'host', value: 'ap-calculus-platform.vercel.app' }],
+        destination: 'https://www.studymondo.com/:path',
+        permanent: true,
+      },
     ]
     for (const [micro, parent] of Object.entries(microLessonRedirects)) {
       redirects.push(

@@ -2,6 +2,7 @@ import { RETIRED_COURSE_CATEGORIES } from '@/lib/course-includes'
 import { MetadataRoute } from 'next'
 import { isLegacyTopicSlug } from '@/lib/legacy-topic-redirects'
 import { prisma } from '@/lib/prisma'
+import { isThinTopic, isInteractiveIndexable } from '@/lib/topic-indexing'
 import { isDuplicateTopic } from '@/lib/duplicate-topics'
 import { hasInteractiveLesson } from '@/data/interactive-lessons/registry'
 import fs from 'fs'
@@ -379,6 +380,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     return [] as Array<{ slug: string; updatedAt: Date; textlen: number; examplecount: number; subtopiccount: number }>
   })
 
+  const countsOf = (topic: { textlen: number; examplecount: number; subtopiccount: number }) => ({
+    textLength: topic.textlen ?? 0,
+    exampleCount: topic.examplecount,
+    subtopicCount: topic.subtopiccount,
+  })
+
   const topicPages: MetadataRoute.Sitemap = topics
     // Redirected legacy slugs still exist as Topic rows; never submit a URL
     // that answers 308 (Search Console: "Page with redirect").
@@ -389,13 +396,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     // so submitting them would create "submitted but excluded by noindex"
     // warnings. Keep this rule in sync with generateMetadata in
     // src/app/topics/[slug]/page.tsx.
-    .filter((topic) => {
-      const isThin =
-        topic.textlen < 600 &&
-        topic.examplecount === 0 &&
-        topic.subtopiccount === 0
-      return !isThin
-    })
+    .filter((topic) => !isThinTopic(countsOf(topic)))
     .map((topic) => ({
       url: `${baseUrl}/topics/${topic.slug}`,
       lastModified: topic.updatedAt,
@@ -441,7 +442,10 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const interactivePages: MetadataRoute.Sitemap = topics
     .filter((topic) => !isLegacyTopicSlug(topic.slug))
     .filter((topic) => !isDuplicateTopic(topic.slug))
-    .filter((topic) => hasInteractiveLesson(topic.slug))
+    // One indexable URL per topic: the lesson is submitted only where the
+    // topic page is a thin stub (src/lib/topic-indexing.ts). Everywhere else
+    // the lesson page is noindexed and the topic page above is the entry.
+    .filter((topic) => isInteractiveIndexable(hasInteractiveLesson(topic.slug), countsOf(topic)))
     .map((topic) => ({
       url: `${baseUrl}/topics/${topic.slug}/interactive`,
       lastModified: topic.updatedAt,

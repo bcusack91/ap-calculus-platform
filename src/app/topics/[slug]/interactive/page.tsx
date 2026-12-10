@@ -10,6 +10,7 @@ import { Suspense } from 'react'
 import LessonArrivalSubtitle, { DEFAULT_LESSON_SUBTITLE } from '@/components/lesson/LessonArrivalSubtitle'
 import { InArticleAd } from '@/components/ad-banner'
 import { hasInteractiveLesson } from '@/data/interactive-lessons/registry'
+import { isInteractiveIndexable } from '@/lib/topic-indexing'
 import { isDuplicateTopic } from '@/lib/duplicate-topics'
 import { preloadAllLessonParts } from '@/data/interactive-lessons/server-loader'
 import { isPlaceholderContent } from '@/lib/placeholder-content'
@@ -40,7 +41,13 @@ export async function generateMetadata(props: InteractivePageProps): Promise<Met
   const params = await props.params
   const topic = await prisma.topic.findUnique({
     where: { slug: params.slug },
-    select: { title: true, description: true, slug: true, textContent: true }
+    select: {
+      title: true,
+      description: true,
+      slug: true,
+      textContent: true,
+      _count: { select: { exampleProblems: true, subtopics: true } },
+    }
   })
 
   // Real 404 for a missing slug (see the topic page's generateMetadata).
@@ -57,6 +64,22 @@ export async function generateMetadata(props: InteractivePageProps): Promise<Met
     return {
       title: `${topic.title} - Interactive Lesson | Study Mondo`,
       robots: { index: false, follow: false },
+    }
+  }
+
+  // One indexable URL per topic: when the topic page has real content of its
+  // own it is the one Google indexes, and this lesson stays out of the index
+  // (links on it are still followed). See src/lib/topic-indexing.ts.
+  const lessonIsTheIndexedPage = isInteractiveIndexable(true, {
+    textLength: (topic.textContent || '').trim().length,
+    exampleCount: topic._count.exampleProblems,
+    subtopicCount: topic._count.subtopics,
+  })
+  if (!lessonIsTheIndexedPage) {
+    return {
+      title: `${topic.title} - Interactive Lesson | Study Mondo`,
+      description: `Master ${topic.title} with our interactive, step-by-step lesson. Practice as you learn!`,
+      robots: { index: false, follow: true },
     }
   }
 
