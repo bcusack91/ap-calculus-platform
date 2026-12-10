@@ -14,6 +14,7 @@ Pinna → auditory canal → **tympanic membrane** (eardrum) → ossicles (**mal
 
 - Hair cells depolarize by **K+ INFLUX**: the endolymph around the stereocilia is uniquely K+-rich, so K+ rushes IN when the mechanically gated channels open, the reverse of the usual neuronal story
 - The **round window** bulges outward as the oval window is pushed in: incompressible fluid needs a pressure-relief valve
+- The middle ear is an air-filled space. The **auditory (Eustachian) tube** connects it to the back of the throat and opens during a swallow or yawn, which keeps air pressure equal on both sides of the eardrum. When it is blocked (a cold, a fast descent in an airplane), the unequal pressure stretches the eardrum tight, it vibrates poorly, and sound is muffled: a temporary **conductive** loss
 
 ### Middle-Ear Impedance Matching
 

@@ -48,6 +48,8 @@ r = +1 → Perfect positive correlation
 
 Cross-sectional, case-control and cohort studies are all **observational**: the researcher only records exposure. Only the RCT assigns it.
 
+A case-control study asks people who already have the outcome about their past, so it is open to **recall bias**: cases tend to remember and report more exposures than controls do. A cohort study measures exposure first and is free of it.
+
 **RCT Gold Standard:** Randomization balances known **and unknown** confounders across groups.
 
 \`\`\`

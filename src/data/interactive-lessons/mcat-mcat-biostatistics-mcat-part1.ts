@@ -25,6 +25,8 @@ export const mcatBiostatisticsPart1Data = {
 | Median | Middle value | Skewed data; resistant to outliers |
 | Mode | Most frequent value | Categorical data |
 
+**Skew pulls the mean toward the tail.** In a right-skewed (positively skewed) distribution a few very large values stretch the tail to the right, so mean > median > mode. In a left-skewed distribution the order reverses: mean < median < mode.
+
 **Example:** A drug trial shows patient recovery times: 5, 6, 7, 8, 100 days.
 - Mean = 25.2 days (affected by outlier)
 - Median = 7 days (better representation)

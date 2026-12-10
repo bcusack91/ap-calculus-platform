@@ -30,7 +30,7 @@ $^A_Z X$ where $A$ = mass number (protons + neutrons) and $Z$ = atomic number (p
 
 $N = N_0\\left(\\frac{1}{2}\\right)^{t/t_{1/2}}$
 
-After $n$ half-lives: $N = N_0/2^n$. Activity is proportional to the number of undecayed nuclei, so activity falls off with the same half-life behavior.`
+After $n$ half-lives: $N = N_0/2^n$. Activity (decays per second) is $A = \\lambda N$ with $\\lambda = \\ln 2/t_{1/2}$: it is proportional to the number of undecayed nuclei, so it falls off with the same half-life behavior, and for equal numbers of nuclei the isotope with the shorter half-life is the more active one.`
     },
     {
       id: 'pe7-worked',

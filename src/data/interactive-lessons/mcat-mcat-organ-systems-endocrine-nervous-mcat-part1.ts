@@ -22,6 +22,8 @@ The nervous system is **fast, wired, and brief** (milliseconds, point-to-point);
 | Blood transport | Dissolved free | Bound to **carrier proteins** (only free fraction active; long half-life) | Epinephrine free; T3/T4 carried |
 | Synthesis | Preprohormone → prohormone (ER/Golgi cleavage) → vesicles, released on demand | Made on demand, NOT stored | Modified tyrosine (epinephrine, thyroid hormone) or tryptophan (melatonin) |
 
+**Why insulin is injected.** Peptide hormones are proteins: taken by mouth they are digested to amino acids by stomach and pancreatic proteases before they can be absorbed. Steroids and thyroid hormone are small, lipid-soluble and not digested, so they work as tablets.
+
 **The classic trap pair:** epinephrine and thyroid hormone are both tyrosine derivatives but behave oppositely — epinephrine acts like a peptide (surface GPCR, instant), thyroid hormone like a steroid (nuclear receptor, days).
 
 ### Second-Messenger Cascades (Peptide Playbook)

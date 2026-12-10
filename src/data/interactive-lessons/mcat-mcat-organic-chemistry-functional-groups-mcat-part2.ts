@@ -27,6 +27,7 @@ Boiling separates molecules from each other, so stronger intermolecular attracti
 - Alcohols are next (self H-bonding); O-H beats N-H (oxygen is more electronegative → stronger H-bond), so alcohols outboil amines
 - Aldehydes/ketones/esters: dipole-dipole only among themselves — mid-range
 - Ethers and alkanes at the bottom; ethers boil close to alkanes of similar mass (diethyl ether 35 °C, n-pentane 36 °C)
+- **Intramolecular H-bonds do not count.** Only H-bonds BETWEEN molecules hold a liquid together. When an O-H sits next to an acceptor on the same molecule, it bonds inward and is no longer available to neighbors, so the boiling point drops: ortho-nitrophenol (O-H bonded to its own nitro group) boils at 216 °C, para-nitrophenol (groups too far apart, so it bonds to neighbors) at 279 °C. The ortho isomer is also less soluble in water for the same reason
 - Within a family: bp rises with chain length (dispersion) and FALLS with branching (less contact surface area — neopentane boils 27 °C below n-pentane)
 
 Reference ladder at comparable molecular weight: **acid > alcohol > amine ≈ ketone/aldehyde > ester > ether ≈ alkane** (e.g., acetic acid 118 °C vs 1-propanol 97 °C vs propanal 49 °C). Primary amines and small carbonyls boil within a few degrees of each other.

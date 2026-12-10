@@ -48,7 +48,8 @@ Before the cortical reaction, many species use a **fast block**: sperm fusion op
 ### Parturition and Lactation (briefly)
 
 - Labor: stretch and fetal signals → **oxytocin** → uterine contractions → more stretch → more oxytocin — a rare true **positive feedback** loop that terminates with delivery
-- Lactation: **prolactin** drives milk **synthesis**; **oxytocin** drives milk **ejection** (let-down) via myoepithelial contraction. During pregnancy, high estrogen/progesterone block prolactin's action; their fall at delivery permits lactation.`
+- Lactation: **prolactin** drives milk **synthesis**; **oxytocin** drives milk **ejection** (let-down) via myoepithelial contraction. During pregnancy, high estrogen/progesterone block prolactin's action; their fall at delivery permits lactation.
+- Prolactin also shuts down the reproductive axis: high prolactin **suppresses hypothalamic GnRH**, so LH and FSH fall and ovulation stops. Frequent nursing keeps prolactin high, which is why a breastfeeding mother often has no periods for months. A prolactin-secreting pituitary tumor does the same thing in anyone: missed periods and infertility with LOW LH and FSH. The hypothalamus holds prolactin in check with **dopamine**, so drugs that block dopamine raise it.`
     },
     {
       id: 'rep3-worked',

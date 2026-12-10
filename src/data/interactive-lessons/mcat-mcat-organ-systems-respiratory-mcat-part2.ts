@@ -10,7 +10,7 @@ export const mcatRespSubPart2Data = {
 
 ### Partial Pressures Drive Everything
 
-Dalton's law: each gas in a mixture exerts its own partial pressure, $P_x = F_x \\times P_{total}$. Henry's law: the amount of gas **dissolved** in liquid is proportional to its partial pressure. Gases always diffuse **down partial-pressure gradients** — never "toward where they're needed."
+Dalton's law: each gas in a mixture exerts its own partial pressure, $P_x = F_x \\times P_{total}$. Henry's law: the amount of gas **dissolved** in a liquid is proportional to its partial pressure above the liquid, $C = k_H \\times P$, where $k_H$ is that gas's solubility in that liquid. Double the partial pressure and the dissolved amount doubles. CO2 is about 20 times more soluble in plasma than O2, which is why CO2 crosses easily on a gradient of only 5 mmHg. A diver breathing air at depth dissolves extra N2 in blood and tissue; surfacing too fast drops the pressure and the gas leaves solution as bubbles (decompression sickness), the same thing that happens when a soda bottle is opened. Gases always diffuse **down partial-pressure gradients** — never "toward where they're needed."
 
 | Location | $P_{O_2}$ (mmHg) | $P_{CO_2}$ (mmHg) |
 |----------|------------------|-------------------|

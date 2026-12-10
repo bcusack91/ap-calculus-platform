@@ -14,6 +14,7 @@ export const mcatSocioStratPart4Data = {
 
 - **Fertility rate**: births per woman (total fertility rate); replacement level is about 2.1. **Mortality**: death rates, often summarized as life expectancy; **infant mortality** is the classic development-sensitive indicator.
 - **Migration**: immigration (in) minus emigration (out) = net migration. Push factors expel (war, famine, persecution); pull factors attract (jobs, safety, family networks).
+- **Population growth rate** puts the three together: (births − deaths + immigrants − emigrants) ÷ total population. A country of 10 million with 300,000 births, 100,000 deaths, 50,000 immigrants and 150,000 emigrants gains 100,000 people, a growth rate of 1%. Births minus deaths alone is the **rate of natural increase**.
 - **Population pyramids**: wide base = young, high-fertility population poised to grow (population momentum); barrel shape = stable; top-heavy = aging population, rising dependency ratio (non-working young + old per working-age adult).
 
 ### The Demographic Transition Model (DTM)

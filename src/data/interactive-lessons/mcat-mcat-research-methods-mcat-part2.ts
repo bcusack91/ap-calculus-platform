@@ -24,8 +24,11 @@ export const mcatResearchMethodsPart2Data = {
 | **Confounding** | Uncontrolled third variable, linked to both IV and DV, causes apparent effect | Treated patients recover faster, but they were also younger (age drives recovery) |
 | **Selection Bias** | Systematic differences in groups before study | Healthier patients self-select into treatment group |
 | **Attrition** | Differential dropout in groups | Sicker subjects quit drug trial early |
+| **Recall Bias** | Groups remember or report their past differently | In a case-control study, mothers of ill infants search their memory harder and report more past exposures than mothers of healthy infants |
 | **History** | Outside event during the study affects the outcome | A public-health campaign launches mid-study and changes participants' behavior |
 | **Maturation** | Subjects change naturally over time | Patients improve due to aging, not treatment |
+
+**Recall bias belongs to studies that look backward.** A case-control study starts from the outcome and asks people about earlier exposures, so it depends on memory. People with the disease have a reason to think hard about what might have caused it, and they report more exposures even when the true exposure was the same. That makes an exposure look harmful when it is not. A cohort study records exposure BEFORE the outcome happens, so it avoids recall bias; so does checking written records instead of asking.
 
 ### Threats to External Validity
 

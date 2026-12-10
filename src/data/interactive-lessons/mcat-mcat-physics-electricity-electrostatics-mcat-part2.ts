@@ -53,9 +53,15 @@ Then why does gravity run the solar system? Large objects are almost exactly neu
 
 **A size check.** One coulomb is huge. Lab charges are $\\mu\\text{C}$ or nC, and the forces between them at centimeter distances are a few newtons or less. An answer of hundreds of thousands of newtons usually means a $\\mu\\text{C}$ was never converted; a tiny answer usually means a distance was left in centimeters.
 
+**Charges in water.** Coulomb's law as written is for charges in a vacuum or air. Inside a material the force is divided by the material's **dielectric constant** $\\kappa$:
+
+$$F = \\frac{k\\,|q_1 q_2|}{\\kappa\\, r^2}$$
+
+- Water is very polar, with $\\kappa \\approx 80$: its molecules turn to face each ion and screen its charge, so two ions in water attract about 80 times more weakly than in air. This is one reason salts dissolve in water.
+- A nonpolar liquid such as hexane, or the oily interior of a protein or membrane, has $\\kappa$ of only 2 to 4. Ions there attract almost as strongly as in a vacuum, so salts do not dissolve in oil, and a salt bridge buried inside a protein is much stronger than one on its water-exposed surface.
+
 <!-- yield:low -->
 - The constant is sometimes written $k = \\dfrac{1}{4\\pi\\varepsilon_0}$, where $\\varepsilon_0 = 8.85 \\times 10^{-12}\\;\\text{C}^2/(\\text{N}\\cdot\\text{m}^2)$ is the permittivity of free space. More precisely $k = 8.99 \\times 10^{9}$; use $9.0 \\times 10^{9}$.
-- Coulomb's law as written is for charges in a vacuum or air. In water the force between two ions is about 80 times weaker, which is one reason salts dissolve.
 <!-- /yield -->`
     },
     {
@@ -244,8 +250,10 @@ So C would be in balance at $x = -0.40\\;\\text{m}$. Check the directions there:
 - **Coordinate as distance.** Each pair needs its own separation, not a charge's position on the axis.
 - **Balance between unlike charges.** Between a positive and a negative charge the two forces point the same way and can never cancel.
 
+- **Charges in water.** A medium divides the force by its dielectric constant: about 80 in water (salts dissolve), only 2 to 4 in oil or a protein's interior (ion pairs hold tightly).
+
 <!-- yield:low -->
-- Low-yield extras: $k = 1/(4\\pi\\varepsilon_0)$ with $\\varepsilon_0 = 8.85 \\times 10^{-12}\\;\\text{C}^2/(\\text{N}\\cdot\\text{m}^2)$ and the more precise $k = 8.99 \\times 10^{9}$; the roughly 80-fold weakening of the force between ions in water.
+- Low-yield extras: $k = 1/(4\\pi\\varepsilon_0)$ with $\\varepsilon_0 = 8.85 \\times 10^{-12}\\;\\text{C}^2/(\\text{N}\\cdot\\text{m}^2)$ and the more precise $k = 8.99 \\times 10^{9}$.
 <!-- /yield -->
 
 **Next up:** *Electrostatics Part 2: Electric Fields* asks what a charge does to the space around it, and turns Coulomb's law into the electric field.`

@@ -12,6 +12,8 @@ export const mcatSocioStratPart3Data = {
 
 **Social stratification** is society's layered ranking of people with unequal access to resources. Systems differ in rigidity: **caste** systems close movement (position ascribed at birth), **class** systems permit movement in principle. Every stratification question ultimately asks two things: what is being unequally distributed, and how do positions transmit across generations?
 
+Why does stratification exist at all? The functionalist answer is the **Davis-Moore thesis**: unequal rewards are useful to society because they draw the most able people into the positions that need the longest training and carry the most responsibility. The standard criticism is that it ignores inherited advantage and the low pay of many essential jobs. Conflict theory answers the same question differently: inequality persists because it serves those who already hold power.
+
 ### The Currencies of Position
 
 - **Socioeconomic status (SES)**: the composite of income, education, and occupation — the workhorse variable of health-disparities research.

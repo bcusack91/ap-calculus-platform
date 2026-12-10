@@ -56,6 +56,13 @@ $$N(t) = N_0 \\left(\\frac{1}{2}\\right)^{t/t_{1/2}} = N_0\\, e^{-\\lambda t}$$
 
 where $\\lambda = \\ln 2 / t_{1/2}$ (this $\\lambda$ is the decay constant, not a wavelength).
 
+**Activity** is the decay RATE, the number of decays per second (1 becquerel, Bq, is 1 decay per second):
+
+$$A = \\lambda N = \\frac{\\ln 2}{t_{1/2}}\\, N$$
+
+- Activity depends on BOTH how many nuclei are present and how quickly each one decays. For equal numbers of nuclei, the isotope with the SHORTER half-life is more active: a 6-hour isotope gives 4 times the decays per second of a 24-hour isotope.
+- Because $A$ is proportional to $N$, activity falls by half every half-life too: $A = A_0 (1/2)^{t/t_{1/2}}$. A detector reading that drops from 800 to 100 counts per second has passed 3 half-lives.
+
 **MCAT shortcut:** Work in units of half-lives.
 
 | Number of half-lives | Fraction remaining | Percent remaining |

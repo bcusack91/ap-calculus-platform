@@ -16,7 +16,9 @@ export const mcatLipidMetabPart1Data = {
 | Triacylglycerols (TG) | Glycerol + 3 fatty acids (esters) | Energy storage: ~9 kcal/g, stored ANHYDROUS (vs. ~4 kcal/g hydrated glycogen) |
 | Phospholipids | Glycerol + 2 FA + phosphate + head group | Amphipathic membrane builders |
 | Cholesterol | Rigid steroid ring + hydroxyl | Membrane fluidity buffer; precursor of steroids, bile acids, vitamin D |
-| Sphingolipids | Sphingosine backbone | Membranes, myelin, cell recognition |
+| Sphingolipids | Sphingosine backbone (a long-chain amino alcohol) in place of glycerol, with ONE fatty acid attached by an amide bond | Membranes, myelin, cell recognition |
+
+Two kinds of sphingolipid are worth telling apart. **Sphingomyelin** carries a phosphate + choline head group, so it is both a sphingolipid and a phospholipid, and it is abundant in the myelin sheath. **Glycosphingolipids** (cerebrosides, gangliosides) carry sugars instead of phosphate and sit on the outer face of the membrane for cell recognition. A quick identification test: hydrolysis that gives NO glycerol means a sphingolipid; one fatty acid + phosphate + choline means sphingomyelin.
 
 **Unsaturation lowers melting point** (kinks pack poorly) and increases membrane fluidity; cholesterol moderates fluidity in both directions.
 

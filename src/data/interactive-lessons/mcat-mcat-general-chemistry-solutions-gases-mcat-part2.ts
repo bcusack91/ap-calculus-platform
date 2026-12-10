@@ -54,6 +54,17 @@ Each gas in a mixture exerts its partial pressure independently, and each contri
 
 **MCAT application — gas collected over water:** the tube holds the gas plus water vapor, so $P_{\\text{gas}} = P_{\\text{atm}} - P_{\\text{H}_2\\text{O (vapor)}}$.
 
+### Henry's Law: Gases Dissolving in Liquids
+
+The concentration of a gas dissolved in a liquid is proportional to that gas's partial pressure above the liquid:
+
+$$C = k_H \\times P_{\\text{gas}}$$
+
+- $k_H$ depends on the gas, the solvent and the temperature. Only the partial pressure of THAT gas matters, not the total pressure.
+- **Pressure up, solubility up.** Soda is bottled under high CO2 pressure; opening the cap drops $P_{CO_2}$ and the gas comes out of solution. Tripling the partial pressure of O2 triples the dissolved O2.
+- **Temperature up, gas solubility DOWN.** This is the reverse of most solids. Warm water holds less dissolved O2 than cold water, and a warm soda goes flat faster.
+- In the body, Henry's law sets how much O2 and N2 dissolve in plasma at a given partial pressure (the *Respiratory System* lesson uses it).
+
 ## Faraday's Law: Electrochemical Stoichiometry
 
 In electrolysis, electric current drives non-spontaneous redox reactions. The amount of product depends on the charge passed.

@@ -13,7 +13,7 @@ export const mcatEmbryoPart1Data = {
 Fertilization normally occurs in the **ampulla** of the fallopian (uterine) tube — the widest section, closest to the ovary — NOT in the uterus. Before a sperm can fertilize anything, two preparatory events must occur:
 
 1. **Capacitation**: biochemical maturation of sperm in the female reproductive tract (membrane changes that destabilize the acrosomal cap and hyperactivate motility). Freshly ejaculated sperm cannot fertilize.
-2. **Acrosome reaction**: on contact with the zona pellucida (the glycoprotein coat around the oocyte), the sperm's acrosome releases hydrolytic enzymes that digest a path through the zona so the sperm membrane can fuse with the oocyte membrane.
+2. **Acrosome reaction**: on contact with the zona pellucida (the glycoprotein coat around the oocyte), the sperm's acrosome releases hydrolytic enzymes that digest a path through the zona so the sperm membrane can fuse with the oocyte membrane. Sperm first bind to zona glycoproteins that are **species-specific**, so the zona is the main barrier to fertilization by another species' sperm; with the zona removed, that barrier is gone.
 
 ### Blocks to Polyspermy
 

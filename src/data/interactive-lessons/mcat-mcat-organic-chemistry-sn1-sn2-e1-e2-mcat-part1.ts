@@ -47,6 +47,12 @@ Count the carbons attached to the carbon bearing the leaving group:
 - **Sterics**: backside attack (SN2) needs an open carbon → methyl > 1° > 2° >> 3° (3° essentially never does SN2)
 - **Carbocation stability**: ionization (SN1/E1) needs a stable cation → 3° > 2° >> 1° (1° essentially never does SN1/E1, absent resonance)
 
+**sp² carbons are off the table.** Everything above is for a leaving group on an sp³ carbon. A halogen attached directly to a C=C carbon (**vinyl halide**) or to a benzene-ring carbon (**aryl halide**, such as chlorobenzene) undergoes neither SN2 nor SN1:
+
+- No SN2: the backside of the carbon is blocked by the ring or the double bond, and the C-X bond to an sp² carbon is shorter and stronger
+- No SN1: a vinyl or aryl cation is very unstable, so the leaving group never departs on its own
+- Do not confuse these with **allylic and benzylic** halides, where the leaving group is on the sp³ carbon NEXT to the double bond or ring. Those react faster than ordinary substrates, by SN2 and by SN1
+
 Carbocation stability comes from **hyperconjugation and induction** by alkyl groups; allylic and benzylic cations get extra **resonance** stabilization.
 
 ### Leaving Group Quality

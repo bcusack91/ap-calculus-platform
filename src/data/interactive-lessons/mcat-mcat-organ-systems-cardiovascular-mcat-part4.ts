@@ -18,6 +18,8 @@ A left-ventricular PV loop (pressure on y, volume on x) is traversed **countercl
 4. **Left edge (down):** isovolumetric relaxation — all valves closed at ESV.
 
 - **Loop width = stroke volume** (EDV − ESV); **loop area ≈ stroke work** of the ventricle.
+- **Work is pressure times volume.** Pushing a volume $\\Delta V$ out against a pressure $P$ takes work $W = P\\,\\Delta V$, so per beat $W \\approx$ mean ejection pressure × stroke volume. Per second, **power = pressure × flow** ($P \\times Q$, with $Q$ the cardiac output). In SI units: 100 mmHg ≈ $1.3 \\times 10^4$ Pa and 70 mL = $7.0 \\times 10^{-5}$ m³, so one beat does about 0.9 J; at 5 L/min ($8.3 \\times 10^{-5}$ m³/s) the left ventricle's output power is about 1.1 W.
+- The right ventricle pumps the SAME volume but against about one-sixth the pressure, so it does about one-sixth the work. That is why its wall is thinner. Hypertension raises $P$, so the left ventricle does more work for the same output.
 - ↑ Preload → right edge moves right (wider loop). ↑ Afterload → taller loop, ejection ends early (narrower SV). ↑ Contractility → lower ESV (left edge shifts left, wider loop).
 
 ### Classic Valve Pathologies as Physics Problems

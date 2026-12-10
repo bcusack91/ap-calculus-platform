@@ -15,7 +15,7 @@ export const mcatBiochemPart5Data = {
 | Triglycerides | 3 fatty acids + glycerol | Energy storage |
 | Phospholipids | 2 fatty acids + glycerol + phosphate head | Membranes |
 | Steroids | 4 fused rings | Cholesterol (membranes) and steroid hormones (testosterone, estrogen) |
-| Sphingolipids | Sphingosine backbone | Myelin, cell signaling |
+| Sphingolipids | Sphingosine backbone (no glycerol) + one fatty acid; **sphingomyelin** adds phosphate + choline, glycosphingolipids add sugars | Myelin (sphingomyelin), cell recognition and signaling |
 
 ### $\\beta$-Oxidation (Mitochondrial Matrix)
 
