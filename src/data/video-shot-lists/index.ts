@@ -19,6 +19,7 @@ const SHOT_LISTS: Record<string, () => Promise<ShotList>> = {
   'mcat-physics-electricity-electrostatics-mcat': () => import('./mcat-prep/electrostatics-part1-charge-coulomb').then((m) => m.shotList),
   'mcat-physics-electricity-electric-fields-mcat': () => import('./mcat-prep/electrostatics-part2-electric-fields').then((m) => m.shotList),
   'mcat-physics-electricity-electric-potential-mcat': () => import('./mcat-prep/electrostatics-part3-electric-potential').then((m) => m.shotList),
+  'mcat-physics-electricity-magnetism-mcat': () => import('./mcat-prep/magnetism-part1-fields-forces').then((m) => m.shotList),
   'current-resistance-ohms-law': () => import('./ap-physics-2/circuits').then((m) => m.currentResistance),
   'series-parallel-circuits': () => import('./ap-physics-2/circuits').then((m) => m.seriesParallel),
   'kirchhoffs-laws': () => import('./ap-physics-2/circuits').then((m) => m.kirchhoff),

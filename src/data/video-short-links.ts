@@ -123,6 +123,15 @@ export const VIDEO_SHORT_LINKS: Record<string, VideoShortLink> = {
   equip2: { topicSlug: 'mcat-physics-electricity-electric-potential-mcat', clip: 6, campaign: 'mcat-estat3' },
   accel1: { topicSlug: 'mcat-physics-electricity-electric-potential-mcat', clip: 7, campaign: 'mcat-estat3' },
   accel2: { topicSlug: 'mcat-physics-electricity-electric-potential-mcat', clip: 8, campaign: 'mcat-estat3' },
+  // MCAT · Magnetism Part 1: Fields & Forces
+  magnet1: { topicSlug: 'mcat-physics-electricity-magnetism-mcat', clip: 1, campaign: 'mcat-magnet1' },
+  magnet2: { topicSlug: 'mcat-physics-electricity-magnetism-mcat', clip: 2, campaign: 'mcat-magnet1' },
+  deflect1: { topicSlug: 'mcat-physics-electricity-magnetism-mcat', clip: 3, campaign: 'mcat-magnet1' },
+  deflect2: { topicSlug: 'mcat-physics-electricity-magnetism-mcat', clip: 4, campaign: 'mcat-magnet1' },
+  orbit1: { topicSlug: 'mcat-physics-electricity-magnetism-mcat', clip: 5, campaign: 'mcat-magnet1' },
+  orbit2: { topicSlug: 'mcat-physics-electricity-magnetism-mcat', clip: 6, campaign: 'mcat-magnet1' },
+  selector1: { topicSlug: 'mcat-physics-electricity-magnetism-mcat', clip: 7, campaign: 'mcat-magnet1' },
+  selector2: { topicSlug: 'mcat-physics-electricity-magnetism-mcat', clip: 8, campaign: 'mcat-magnet1' },
 }
 
 export function lookupShortLink(code: string): (VideoShortLink & { code: string }) | null {
