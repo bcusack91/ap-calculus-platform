@@ -13,6 +13,7 @@ import { hasReferenceSheet, getCourseSlugFromTopic } from '@/data/ap-reference-s
 import ScratchPad from '@/components/ScratchPad'
 import DesmosCalculatorLink from '@/components/DesmosCalculatorLink'
 import StudyPlanNextUp from '@/components/StudyPlanNextUp'
+import PartPassageCard from '@/components/PartPassageCard'
 import { shuffleOptions } from '@/lib/shuffle-options'
 import QuestionFigure from '@/components/QuestionFigure'
 import { isSatMathTopic } from '@/lib/sat-math-topics'
@@ -432,6 +433,8 @@ export default function ExitQuiz({
               fetches see this attempt. */}
           {passed ? (
             <div className="mt-2">
+              {/* The part's practice passage, when one is waiting, comes before the move to the next topic. */}
+              {submitSettled && !isCourseLevelQuiz && <PartPassageCard topicSlug={topicSlug} />}
               {isCourseLevelQuiz ? (
                 <div className="flex justify-center">
                   <button
