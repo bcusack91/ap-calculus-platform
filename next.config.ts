@@ -237,6 +237,13 @@ const nextConfig: NextConfig = {
         destination: 'https://www.studymondo.com/:path*',
         permanent: true,
       },
+      // Video lessons moved from the instructor "brendan-cusack" to "brendan"
+      // (Dec 2026, owner: no full name in addresses). Old links keep working.
+      {
+        source: '/topics/:slug/video/brendan-cusack',
+        destination: '/topics/:slug/video/brendan',
+        permanent: true,
+      },
       // The project's default Vercel address serves the whole site as a second
       // copy. Googlebot was crawling and rendering pages there (Dec 2026 request
       // logs), which spends crawl on a duplicate host. Pages go to the real

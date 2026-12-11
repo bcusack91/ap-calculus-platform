@@ -48,12 +48,12 @@ export const LESSON: LessonSpec = {
   courseSlug: 'mcat-prep',
   title: 'Electrostatics Part 2: Electric Fields',
   instructor: {
-    slug: 'brendan-cusack',
-    name: 'Brendan Cusack',
+    slug: 'brendan',
+    name: 'Brendan C',
     headline: 'Physics & MCAT tutor',
     bio: 'Teaches MCAT physics and AP Physics in live StudyMondo classes and on the StudyMondo YouTube channel.',
     email: 'brendan@cusackprep.com',
-    photoUrl: '/instructors/brendan-cusack.png',
+    photoUrl: '/instructors/brendan.png',
     courses: ['mcat-prep'],
   },
   videos: [

@@ -120,9 +120,13 @@ export async function syncLesson(LESSON: LessonSpec) {
     isActive: true,
     ...(userId ? { userId } : {}),
   }
+  // An existing instructor keeps the name, headline and bio set on the site
+  // (owner, 2026-12-11: the display name is "Brendan C", never the full name);
+  // a lesson sync only adds its courses and the photo.
+  const { name: _name, headline: _headline, bio: _bio, ...instructorUpdate } = instructorData
   const instructor = await prisma.instructor.upsert({
     where: { slug: LESSON.instructor.slug },
-    update: instructorData,
+    update: instructorUpdate,
     create: { slug: LESSON.instructor.slug, ...instructorData },
     select: { id: true },
   })
