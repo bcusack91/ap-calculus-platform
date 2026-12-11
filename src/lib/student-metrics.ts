@@ -1,4 +1,5 @@
-import type { ActivitySurface, FlashcardRating, QuestionSource } from '@prisma/client'
+import type { ActivitySurface, ExamYield, FlashcardRating, QuestionSource } from '@prisma/client'
+import { DEFAULT_YIELD_PREFS, lowYieldHiddenByDefault, servedYields, type YieldPrefs } from '@/lib/flashcard-yield'
 import { prisma } from '@/lib/prisma'
 import { coursesContaining } from '@/lib/course-includes'
 import { studyCourseFor } from '@/lib/study-course-server'
@@ -445,15 +446,55 @@ async function reviewLogsInScope(userIds: string[], classroomId: string | null, 
   return logs.filter((l) => l.classroomId === classroomId || inDeck.has(`${l.userId}|${l.flashcardId}`))
 }
 
+/**
+ * Overdue cards per student, counted the way the student's own review queue
+ * sees them. Two rules (both learned from a triple-counted backlog, Dec 2026):
+ *
+ *  - A card lives in several decks at once (personal, course and class, see
+ *    flashcard-study-modes), and a review in any of them updates all of
+ *    them, so a card counts ONCE however many decks hold it.
+ *  - Only cards the student's exam-yield settings serve are counted; a hidden
+ *    medium- or low-yield card is never shown to them, so it is not overdue.
+ */
+export function countOverdueCards(
+  rows: { userId: string; flashcardId: string; examYield: ExamYield | null }[],
+  prefsByUser: Map<string, YieldPrefs>,
+): Map<string, number> {
+  const seen = new Map<string, Set<string>>()
+  for (const r of rows) {
+    if (r.examYield) {
+      const tiers = servedYields(prefsByUser.get(r.userId) ?? DEFAULT_YIELD_PREFS)
+      if (lowYieldHiddenByDefault() && !tiers.includes(r.examYield)) continue
+    }
+    let cards = seen.get(r.userId)
+    if (!cards) seen.set(r.userId, (cards = new Set()))
+    cards.add(r.flashcardId)
+  }
+  return new Map([...seen].map(([userId, cards]) => [userId, cards.size]))
+}
+
+async function overdueCounts(userIds: string[], classroomId: string | null, now: Date): Promise<Map<string, number>> {
+  const [rows, users] = await Promise.all([
+    prisma.flashcardProgress.findMany({
+      where: {
+        userId: { in: userIds },
+        reviewCount: { gt: 0 },
+        nextReview: { lt: now },
+        ...(classroomId ? { context: `class:${classroomId}` } : {}),
+      },
+      select: { userId: true, flashcardId: true, flashcard: { select: { examYield: true } } },
+    }),
+    prisma.user.findMany({
+      where: { id: { in: userIds } },
+      select: { id: true, flashcardIncludeMediumYield: true, flashcardIncludeLowYield: true },
+    }),
+  ])
+  const prefs = new Map(users.map((u) => [u.id, { includeMedium: u.flashcardIncludeMediumYield, includeLow: u.flashcardIncludeLowYield }]))
+  return countOverdueCards(rows.map((r) => ({ userId: r.userId, flashcardId: r.flashcardId, examYield: r.flashcard.examYield })), prefs)
+}
+
 async function overdueCount(userId: string, classroomId: string | null, now: Date): Promise<number> {
-  return prisma.flashcardProgress.count({
-    where: {
-      userId,
-      reviewCount: { gt: 0 },
-      nextReview: { lt: now },
-      ...(classroomId ? { context: `class:${classroomId}` } : {}),
-    },
-  })
+  return (await overdueCounts([userId], classroomId, now)).get(userId) ?? 0
 }
 
 export async function loadStudentMetrics(userId: string, opts: LoadOpts): Promise<StudentMetrics> {
@@ -629,16 +670,7 @@ export async function loadClassMetrics(
       where: { ...users, ...(since ? { completedAt: { gte: since } } : {}) },
       select: { userId: true, score: true, totalQuestions: true },
     }),
-    prisma.flashcardProgress.groupBy({
-      by: ['userId'],
-      where: {
-        ...users,
-        reviewCount: { gt: 0 },
-        nextReview: { lt: now },
-        ...(opts.classroomId ? { context: `class:${opts.classroomId}` } : {}),
-      },
-      _count: { _all: true },
-    }),
+    overdueCounts(userIds, opts.classroomId, now),
   ])
 
   const target = opts.targetCourseSlug ? WEEKLY_TARGETS[opts.targetCourseSlug] : undefined
@@ -655,7 +687,7 @@ export async function loadClassMetrics(
     const q = questions.find((r) => r.userId === userId)
     const answered = q?._sum.answered ?? 0
     const correct = q?._sum.correct ?? 0
-    const od = overdue.find((r) => r.userId === userId)?._count._all ?? 0
+    const od = overdue.get(userId) ?? 0
     const timedCount = timedRows.length
     const timedMs = timedRows.reduce((n, r) => n + (r.durationMs ?? 0), 0)
 

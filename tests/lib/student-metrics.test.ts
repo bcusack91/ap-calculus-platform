@@ -16,6 +16,7 @@ import {
   RUSHING_MIN_REVIEWS,
   type ReviewLogRow,
   type QuestionRowLite,
+  countOverdueCards,
 } from '@/lib/student-metrics'
 
 const D = (iso: string) => new Date(iso)
@@ -216,5 +217,27 @@ describe('weekly targets', () => {
     const now = D('2026-09-29T12:00:00Z')
     expect(rangeStart('7d', now)?.toISOString()).toBe('2026-09-22T12:00:00.000Z')
     expect(rangeStart('all', now)).toBeNull()
+  })
+})
+
+describe('countOverdueCards', () => {
+  const prefs = new Map([
+    ['a', { includeMedium: false, includeLow: false }],
+    ['b', { includeMedium: true, includeLow: false }],
+  ])
+  it('counts a card once however many decks hold it', () => {
+    const rows = ['personal', 'course', 'class'].map(() => ({ userId: 'a', flashcardId: 'c1', examYield: 'HIGH' as const }))
+    expect(countOverdueCards(rows, prefs).get('a')).toBe(1)
+  })
+  it("skips tiers the student's settings hide, keeps unlabeled cards", () => {
+    const rows = [
+      { userId: 'a', flashcardId: 'm', examYield: 'MEDIUM' as const },
+      { userId: 'a', flashcardId: 'n', examYield: null },
+      { userId: 'b', flashcardId: 'm', examYield: 'MEDIUM' as const },
+      { userId: 'b', flashcardId: 'l', examYield: 'LOW' as const },
+    ]
+    const out = countOverdueCards(rows, prefs)
+    expect(out.get('a')).toBe(1)
+    expect(out.get('b')).toBe(1)
   })
 })
