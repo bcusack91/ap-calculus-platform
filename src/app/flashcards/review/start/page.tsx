@@ -376,6 +376,10 @@ function FlashcardReviewSession() {
   const [nowTick, setNowTick] = useState(() => Date.now())
   useEffect(() => {
     if (!reviewComplete || !nextDueAt) return
+    // Set the clock the moment the screen appears: nowTick was last set when
+    // the page opened, so without this the first 20 s counted from the START
+    // of the session ("in 15 minutes" for a card due in 5).
+    setNowTick(Date.now())
     const interval = setInterval(() => setNowTick(Date.now()), 20000)
     return () => clearInterval(interval)
   }, [reviewComplete, nextDueAt])
