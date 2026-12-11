@@ -127,6 +127,42 @@ ${T(275, 232, 14, 'filtrate, to the tubule')}
 ${G('muted', T(320, 284, 14, 'one of about 2 × 10⁶ pathways arranged in parallel', 'middle'))}
 </svg>`
 
+/* ------------------------------------------------------------------ */
+/* Slot 2 (shown when a part is repeated)                              */
+/*                                                                    */
+/*  - mcat-fl1  pressure survey of a layered salt lake (field study)   */
+/*  - mcat-fl2  body density by underwater weighing (clinical method)  */
+/*  - mcat-fl3  a needle-free jet injector (device)                    */
+/*  - mcat-fl4  blood and saline in a tube viscometer (lab experiment) */
+/*                                                                    */
+/* Chart values follow the stated laws exactly:                        */
+/*  - fl1: 80 kPa at the surface, +10 kPa/m in fresh water to 4.0 m,   */
+/*         then +12 kPa/m in brine of specific gravity 1.2.            */
+/*  - fl2: reading = 700 N - (10 N/L)(body volume + lung air), with    */
+/*         body volumes of 66 L (subject A) and 67 L (subject B).      */
+/*  - fl3: P = (1/2) rho v^2 with rho = 1000 (saline) and 1600 kg/m^3. */
+/*  - fl4: blood 0.25 mL/min per mmHg; saline 1.0 mL/min per mmHg up   */
+/*         to 100 mmHg, then Q proportional to (pressure)^(4/7).       */
+/* ------------------------------------------------------------------ */
+
+const FL3B_INJECTOR_SVG = `${SVG_OPEN} viewBox="0 0 640 232">
+${BOX(50, 70, 412, 110, 6, 2.5, 0.1)}
+<polygon class="fig-bg" points="62,87 400,87 440,121 462,121 462,129 440,129 400,163 62,163" stroke="none"/>
+${liquid(`<polygon points="232,87 400,87 440,121 462,121 462,129 440,129 400,163 232,163" fill="currentColor" fill-opacity="0.2"/><defs>${ARROW('arr-fl3b-jet')}</defs>${ARR(462, 125, 554, 125, 'arr-fl3b-jet', 3)}`)}
+${PATH('M462 121 L440 121 L400 87 L62 87 L62 163 L400 163 L440 129 L462 129', 2.5)}
+${PATH('M62 125 L70 100 L84 150 L98 100 L112 150 L126 100 L140 150 L154 100 L168 150 L182 100 L196 150 L208 125', 2)}
+<rect x="208" y="88" width="24" height="74" fill="currentColor" fill-opacity="0.55" stroke="currentColor" stroke-width="2"/>
+${BOX(562, 50, 36, 150, 4, 2, 0.15)}
+${G('muted', `${LINE(135, 62, 135, 98, 1.5)}${LINE(220, 62, 220, 86, 1.5)}${LINE(452, 56, 452, 118, 1.5)}`)}
+${T(135, 54, 14, 'spring', 'middle')}
+${T(220, 54, 14, 'piston', 'middle')}
+${T(452, 30, 14, 'orifice,', 'middle')}${T(452, 47, 14, 'diameter 0.20 mm', 'middle')}
+${T(322, 121, 14, 'liquid at gauge', 'middle')}${T(322, 138, 14, 'pressure P', 'middle')}
+${T(256, 202, 14, 'chamber, inner diameter 4.0 mm', 'middle')}
+${T(510, 113, 14, 'jet', 'middle')}
+${T(580, 222, 14, 'skin', 'middle')}
+</svg>`
+
 export const FLUIDS_PART_PASSAGES: PartPassage[] = [
   /* ================================================================ */
   {
@@ -723,6 +759,622 @@ export const FLUIDS_PART_PASSAGES: PartPassage[] = [
           'Parallel vessels share the same pressure difference, not the same resistance as their combination.',
           'This is the square root of $N$; identical parallel resistances combine as $R/N$, with no square root.',
           'Correct: $N$ equal resistances in parallel combine to $R/N$, so one vessel has $N$ times the combined value.',
+        ],
+      },
+    ],
+  },
+
+  /* ================================================================ */
+  /* Slot 2                                                            */
+  /* ================================================================ */
+  {
+    id: 'pp-mcat-fl1-b',
+    lessonKey: 'mcat-fl1',
+    slot: 2,
+    title: 'A pressure survey of a layered salt lake',
+    blocks: [
+      {
+        text: 'Some salt lakes are permanently layered: fresh water from rain and snowmelt rests on dense brine, and because the two layers do not mix, the brine can remain sealed off from the air for centuries. To map the layers of one such mountain lake, researchers lowered a pressure logger on a marked cable from a boat anchored over the deepest part of the lake. The logger is a sealed cylinder with a thin steel diaphragm at one end. The space behind the diaphragm is evacuated, so the bending of the diaphragm reports the absolute pressure of whatever fluid touches its outer face.',
+      },
+      {
+        text: 'Before the survey, the logger was checked on a dead-weight tester. In this instrument, oil fills a closed chamber that is fitted with a threaded port and with a vertical cylinder in which a close-fitting piston slides freely. The logger was screwed into the port, and masses were placed on the piston, which then floated at rest on the oil. The piston has a cross-sectional area of 0.50 cm², and the piston and the masses on it had a total mass of 0.60 kg. Throughout the check, the port was kept at the same height as the lower face of the piston. For work at higher pressures, the tester is supplied with a second piston and cylinder of half the diameter.',
+      },
+      {
+        text: 'During the survey the air was still, and the logger was held at each depth until its reading was steady (Figure 1). The boundary between the two layers lay 4.0 m below the surface, and a sample drawn from the upper layer had a specific gravity of 1.00. A week later the survey was repeated in a second basin of the same lake. The same two liquids were present there, but the fresh layer was 6.0 m thick.',
+      },
+      {
+        figure: {
+          label: 'Figure 1',
+          caption: 'Reading of the pressure logger at each depth in the first basin',
+          chart: {
+            title: 'Figure 1. Reading of the pressure logger at each depth in the first basin',
+            kind: 'line',
+            xLabel: 'Depth below the lake surface',
+            xUnit: 'm',
+            yLabel: 'Logger reading',
+            yUnit: 'kPa',
+            xValues: [0, 2, 4, 6, 8, 10],
+            yValues: [80, 100, 120, 144, 168, 192],
+            seriesLabel: 'First basin',
+          },
+        },
+      },
+      {
+        text: '(Note: $g$ = 10 m/s²; 1 kPa = $10^{3}$ Pa.)',
+      },
+    ],
+    questions: [
+      {
+        kind: 'passage',
+        module: 1,
+        sirs: 4,
+        skill: 'Specific gravity (from a pressure-depth slope)',
+        question: 'Based on Figure 1, the specific gravity of the brine is closest to:',
+        options: ['0.83', '1.0', '1.2', '1.9'],
+        correctAnswer: 2,
+        explanation: 'Within one liquid the pressure rises by $\\rho g$ for each meter of depth, so the slope of each straight segment gives the density of that layer. Below 4.0 m the reading rises by 24 kPa for every 2.0 m, or $1.2 \\times 10^{4}$ Pa/m, so $\\rho = (1.2 \\times 10^{4})/10 = 1.2 \\times 10^{3}$ kg/m³, a specific gravity of 1.2. As a check, the upper segment rises by 10 kPa per meter, which gives the stated specific gravity of 1.00.',
+        optionExplanations: [
+          'This is the ratio of the two slopes taken upside down, 10/12; the brine has the steeper slope and so the larger density.',
+          'This comes from the slope above 4.0 m, 10 kPa per meter, which belongs to the fresh layer and not to the brine.',
+          'Correct: below 4.0 m the slope is 12 kPa per meter, so $\\rho = 1.2 \\times 10^{3}$ kg/m³, which is 1.2 times the density of water.',
+          'This divides the whole reading at 10 m, 192 kPa, by the 100 kPa that 10 m of water adds; it ignores the air and the fresh layer.',
+        ],
+      },
+      {
+        kind: 'passage',
+        module: 2,
+        sirs: 2,
+        skill: 'Pressure and depth (two layered liquids)',
+        question: 'During the second survey the logger again read 80 kPa at the surface. What reading is expected at a depth of 10 m in the second basin, which is deeper than 10 m?',
+        options: ['180 kPa', '188 kPa', '192 kPa', '200 kPa'],
+        correctAnswer: 1,
+        explanation: 'The reading is the pressure at the surface plus $\\rho g h$ for each layer above the logger. Figure 1 shows that fresh water adds 10 kPa per meter and brine adds 12 kPa per meter. With 6.0 m of fresh water over 4.0 m of brine, the reading is $80 + (6.0)(10) + (4.0)(12) = 188$ kPa.',
+        optionExplanations: [
+          'This adds 10 kPa per meter for all 10 m, as if the logger had passed through fresh water only.',
+          'Correct: $80 + 60 + 48 = 188$ kPa, with each layer adding its own $\\rho g h$.',
+          'This is the first-basin reading; it assumes that only the total depth matters, but less of the column is now brine.',
+          'This adds 12 kPa per meter for all 10 m, as if the logger had passed through brine only.',
+        ],
+      },
+      {
+        kind: 'passage',
+        module: 3,
+        sirs: 4,
+        skill: 'Gauge and absolute pressure (reading a graph)',
+        question: 'According to Figure 1, the gauge pressure at a depth of 6.0 m in the first basin was closest to:',
+        options: ['44 kPa', '60 kPa', '64 kPa', '144 kPa'],
+        correctAnswer: 2,
+        explanation: 'The logger reports absolute pressure, and its reading at the surface, 80 kPa, is the pressure of the atmosphere over this mountain lake. Gauge pressure is the absolute pressure minus the local atmospheric pressure: $144 - 80 = 64$ kPa. The same value follows from the liquid alone: 40 kPa from 4.0 m of fresh water plus 24 kPa from 2.0 m of brine.',
+        optionExplanations: [
+          'This subtracts a sea-level atmosphere of 100 kPa, but the surface reading shows that the air over the lake is at 80 kPa.',
+          'This is $\\rho g h$ for 6.0 m of fresh water; the lowest 2.0 m of the column is brine, which adds more per meter.',
+          'Correct: the absolute reading of 144 kPa less the 80 kPa of the atmosphere over the lake is 64 kPa.',
+          'This is the absolute pressure read from the graph; the gauge pressure leaves out the pressure of the atmosphere.',
+        ],
+      },
+      {
+        kind: 'passage',
+        module: 4,
+        sirs: 2,
+        skill: "Pascal's principle (a change in surface pressure at depth)",
+        question: 'Suppose that, while the logger was held at a fixed depth in the brine, the atmospheric pressure over the lake had fallen by 2.0 kPa and the layers had stayed undisturbed. The logger reading would have:',
+        options: [
+          'fallen by 2.0 kPa, just as it would at any other depth.',
+          'fallen by 2.4 kPa, in proportion to the density of the brine.',
+          'fallen by less than 2.0 kPa, by an amount that shrinks with depth.',
+          'stayed the same, because the brine is sealed off from the air.',
+        ],
+        correctAnswer: 0,
+        explanation: 'The pressure at the logger is the pressure on the lake surface plus $\\rho g h$ for each layer of liquid above it. The liquids are incompressible and at rest, so the $\\rho g h$ terms do not change, and a change in the pressure applied at the surface appears undiminished at every depth. The whole graph of Figure 1 would shift down by 2.0 kPa with its slopes unchanged.',
+        optionExplanations: [
+          'Correct: a pressure change applied at the surface is passed on in full to every point of a liquid at rest.',
+          'The density of a layer sets how much pressure that layer adds per meter; it does not scale a change applied at the surface.',
+          'A liquid at rest does not weaken a pressure change with distance; the change is the same at the bottom as at the top.',
+          'The fresh layer keeps air from reaching the brine, but it still presses on the brine and passes the change on.',
+        ],
+      },
+      {
+        kind: 'pseudo-discrete',
+        module: 2,
+        sirs: 3,
+        skill: 'Pressure and height in a connected liquid at rest',
+        question: 'Which statement best explains why the port of the dead-weight tester was kept at the same height as the lower face of the piston?',
+        options: [
+          'Oil at rest has a different pressure at a different height, so the logger would not be at the pressure under the piston.',
+          'Oil farther from the piston receives a smaller share of the pressure, so the logger would read less than the load applies.',
+          'Oil pushes only at right angles to the face of the piston, so a port away from that level would not sense the load.',
+          'Oil flows toward the lower of two connected points, so a piston above or below the port could not remain at rest.',
+        ],
+        correctAnswer: 0,
+        explanation: 'The load fixes the pressure of the oil at the lower face of the piston. In a connected liquid at rest, points at the same level share the same pressure, while a point lower by $h$ is at a pressure higher by $\\rho g h$. A port at the level of the piston face is therefore at exactly the pressure that the load produces, with no correction for a column of oil.',
+        optionExplanations: [
+          'Correct: pressure in a liquid at rest varies with height by $\\rho g h$, so only a port level with the piston face matches the pressure there.',
+          'A pressure applied to an enclosed liquid is transmitted undiminished; distance from the piston does not reduce it.',
+          'Pressure at a point in a fluid at rest acts equally in all directions, so a port at any orientation or position senses it.',
+          'A connected liquid at rest does not flow between heights; the pressure difference $\\rho g h$ is what keeps it in equilibrium.',
+        ],
+      },
+      {
+        kind: 'passage',
+        module: 4,
+        sirs: 2,
+        skill: "Pascal's principle (pressure from a loaded piston, diameter squared)",
+        question: 'If the narrower piston carried the same total mass of 0.60 kg, by how much would the pressure of the oil exceed atmospheric pressure?',
+        options: ['30 kPa', '60 kPa', '240 kPa', '480 kPa'],
+        correctAnswer: 3,
+        explanation: 'A piston floating at rest is pushed down by its load and by the air and pushed up by the oil, so the oil exceeds atmospheric pressure by the weight divided by the area. For the original piston this is $(0.60)(10)/(5.0 \\times 10^{-5} \\text{ m}^2) = 1.2 \\times 10^{5}$ Pa, or 120 kPa. Half the diameter means one-quarter of the area, so the same weight produces four times the pressure: 480 kPa.',
+        optionExplanations: [
+          'This divides 120 kPa by 4; a smaller area concentrates the same weight and raises the pressure.',
+          'This divides 120 kPa by 2, which both inverts the dependence on area and leaves the diameter ratio unsquared.',
+          'This doubles 120 kPa, using the diameter ratio as the area ratio; the area goes as the diameter squared.',
+          'Correct: $mg/A$ = 120 kPa for the original piston, and one-quarter of the area gives $4 \\times 120 = 480$ kPa.',
+        ],
+      },
+    ],
+  },
+
+  /* ================================================================ */
+  {
+    id: 'pp-mcat-fl2-b',
+    lessonKey: 'mcat-fl2',
+    slot: 2,
+    title: 'Body density by underwater weighing',
+    blocks: [
+      {
+        text: 'The fraction of the body that is fat can be estimated from the average density of the body, because fat (0.90 g/cm³) is less dense than the lean tissue that makes up the rest (1.10 g/cm³). In the underwater weighing method, a subject is first weighed in air and then sits on a light chair that hangs from a force sensor into a tank of water (density $1.0 \\times 10^{3}$ kg/m³). The subject bends forward until the whole body is below the surface and stays still while the sensor is read. The reading for the empty, submerged chair is subtracted, so the corrected reading is the upward force that the chair exerts on the subject.',
+      },
+      {
+        text: 'Air in the lungs displaces water just as tissue does, although its weight is negligible. Even after the fullest exhalation, more than a liter of air remains in the lungs. The volume of air present during each weighing must therefore be measured, here by a gas dilution method, and subtracted from the volume of water that the subject displaces. The remainder is taken as the volume of the body.',
+      },
+      {
+        text: 'Two subjects, A and B, each weighed 700 N in air. Each was weighed underwater several times while holding a different volume of air in the lungs (Figure 1). Before every weighing, the subjects swept their hands over their skin, hair and swimsuit to dislodge air bubbles. The water level in the tank was read from a wide, vertical glass sight tube joined to the tank near its base.',
+      },
+      {
+        figure: {
+          label: 'Figure 1',
+          caption: 'Corrected sensor reading for subjects A and B, fully submerged, as a function of the volume of air in the lungs',
+          chart: {
+            title: 'Figure 1. Corrected sensor reading for two fully submerged subjects',
+            kind: 'line',
+            xLabel: 'Volume of air in the lungs',
+            xUnit: 'L',
+            yLabel: 'Corrected sensor reading',
+            yUnit: 'N',
+            xValues: [1.0, 1.5, 2.0, 2.5, 3.0],
+            yValues: [30, 25, 20, 15, 10],
+            seriesLabel: 'Subject A',
+            comparisonSeries: [{ label: 'Subject B', yValues: [20, 15, 10, 5, 0] }],
+          },
+        },
+      },
+      {
+        text: 'In a separate test, subject A held 1.0 L of air in the lungs while the chair was lowered a further 1.0 m below the surface. The corrected reading rose by about 1 N. (Note: $g$ = 10 m/s²; 1 L = $10^{-3}$ m³ = 1000 cm³.)',
+      },
+    ],
+    questions: [
+      {
+        kind: 'passage',
+        module: 3,
+        sirs: 2,
+        skill: 'Apparent weight to volume to density (two weighings)',
+        question: 'Approximately what fraction of the volume of subject A’s body is fat?',
+        options: ['0.06', '0.20', '0.27', '0.80'],
+        correctAnswer: 1,
+        explanation: 'The buoyant force is the weight in air minus the corrected reading. With 1.0 L of lung air it is $700 - 30 = 670$ N, so the subject displaces $670/(1000 \\times 10) = 0.067$ m³ = 67 L, of which 66 L is body. The body has a mass of 70 kg, so its density is $70/66 \\approx 1.06$ g/cm³. If a fraction $x$ of the volume is fat, $0.90x + 1.10(1 - x) = 1.06$, which gives $x = 0.20$.',
+        optionExplanations: [
+          'This is the amount by which the body density, 1.06 g/cm³, exceeds the density of water; it is not a share of the volume.',
+          'Correct: a body volume of 66 L gives 1.06 g/cm³, and $0.90x + 1.10(1 - x) = 1.06$ gives $x = 0.20$.',
+          'This uses all 67 L of displaced water as body volume, giving 1.045 g/cm³; the 1.0 L of lung air must be subtracted first.',
+          'This is the lean fraction, $1 - x$; the question asks for the share of the volume that is fat.',
+        ],
+      },
+      {
+        kind: 'passage',
+        module: 2,
+        sirs: 4,
+        skill: 'Floating equilibrium (displaced volume equals weight)',
+        question: 'Subject A leaves the chair, inhales until the lungs hold 6.0 L of air and floats at rest at the surface. Based on Figure 1, what volume of the subject is above the water surface?',
+        options: ['2.0 L', '3.0 L', '4.0 L', '6.0 L'],
+        correctAnswer: 0,
+        explanation: 'The line for subject A falls by 10 N for each added liter of air and reaches zero at 4.0 L, where the body and its air displace 70 L of water, whose weight equals the 700 N weight of the subject. A floating body always displaces its own weight of water, so the submerged volume stays at 70 L. Each liter of air beyond 4.0 L therefore adds a liter that must sit above the surface: $6.0 - 4.0 = 2.0$ L.',
+        optionExplanations: [
+          'Correct: 70 L must stay submerged to support 700 N, and the body with 6.0 L of air has a volume of 72 L.',
+          'This takes the zero of the line for subject B, 3.0 L, as the point at which subject A just floats.',
+          'This is the lung volume at which subject A just floats fully submerged, not the volume above the surface.',
+          'This places all of the lung air above the surface, but 4.0 L of it is needed just to bring the reading to zero.',
+        ],
+      },
+      {
+        kind: 'passage',
+        module: 1,
+        sirs: 3,
+        skill: 'Buoyant force (submerged volume, not depth)',
+        question: 'Which explanation is most consistent with the result of the separate test on subject A?',
+        options: [
+          'The buoyant force on a fully submerged body becomes smaller as the body is moved deeper.',
+          'The pressure on the top of the body rose by more than the pressure on its underside.',
+          'The weight of the subject became greater under the higher pressure of the deeper water.',
+          'The air in the lungs was compressed, so the subject displaced a smaller volume of water.',
+        ],
+        correctAnswer: 3,
+        explanation: 'For a body of fixed volume the buoyant force, $\\rho_{\\text{fluid}} V g$, does not depend on depth, so the rise in the reading means that the displaced volume fell. The lung air is a gas, and the pressure 1.0 m deeper is higher by $\\rho g h = 10$ kPa, about one-tenth of an atmosphere. The 1.0 L of air shrinks by roughly a tenth, the buoyant force falls by about 1 N, and the chair must supply that much more force.',
+        optionExplanations: [
+          'Depth alone does not change the buoyant force; it changes only if the volume of water displaced changes.',
+          'Lowering a body raises the pressure at its top and at its underside by the same amount, so their difference is unchanged.',
+          'Weight is $mg$ and does not depend on the pressure of the surrounding water.',
+          'Correct: a gas is compressible, so the higher pressure shrinks the lung air and with it the displaced volume and the buoyant force.',
+        ],
+      },
+      {
+        kind: 'passage',
+        module: 1,
+        sirs: 3,
+        skill: 'Buoyant force (displaced volume) in an experimental error',
+        question: 'If air bubbles had still clung to a subject during a weighing, the body density calculated for that subject would have been:',
+        options: [
+          'too high, because the bubbles add weight that the sensor records.',
+          'too high, because the bubbles shield the skin from the push of the water.',
+          'too low, because the bubbles displace water while adding almost no weight.',
+          'too low, because the surface tension of the bubbles pulls the subject upward.',
+        ],
+        correctAnswer: 2,
+        explanation: 'A bubble that clings to the subject displaces its own volume of water, so it adds to the buoyant force, while the air in it weighs almost nothing. The corrected reading is therefore smaller, and the displaced volume computed from it is larger. Only the lung air is subtracted, so the bubble volume is counted as body volume, and the mass divided by this larger volume gives a density that is too low.',
+        optionExplanations: [
+          'The air in a bubble has almost no weight, and extra weight would in any case be measured in air as well.',
+          'A bubble does not remove the buoyant force; the water pushes on the bubble, which is attached to the subject.',
+          'Correct: the extra displaced water lowers the reading, the computed body volume is too large and the density is too low.',
+          'The density does come out too low, but the upward force is the weight of the water that the bubbles displace, not surface tension.',
+        ],
+      },
+      {
+        kind: 'pseudo-discrete',
+        module: 4,
+        sirs: 1,
+        skill: 'Capillary action (adhesion and cohesion)',
+        question: 'If the wide sight tube were replaced by a very narrow tube of clean glass, the water in the tube would stand:',
+        options: [
+          'below the level in the tank, because water coheres more strongly than it adheres to glass.',
+          'level with the water in the tank, because pressure depends on depth and not on tube width.',
+          'above the level in the tank, because water adheres to glass more strongly than it coheres.',
+          'above the level in the tank, because the pressure in a liquid is greater in a narrower tube.',
+        ],
+        correctAnswer: 2,
+        explanation: 'Water is attracted to clean glass more strongly than to itself, so adhesion wins: the water climbs the wall, its meniscus is concave, and the column stands above the level outside. The narrower the tube, the larger the rise. A wide tube is used so that this capillary rise is too small to affect the reading.',
+        optionExplanations: [
+          'This describes mercury in glass, where cohesion wins and the level is pushed down; water adheres strongly to clean glass.',
+          'This is true of a wide tube, but in a very narrow tube the attraction of the water to the glass raises the column.',
+          'Correct: adhesion to glass exceeds cohesion, so the water climbs, and it climbs farther in a narrower tube.',
+          'The column is higher, but pressure at a given depth does not depend on the width of a tube; adhesion raises the water.',
+        ],
+      },
+      {
+        kind: 'passage',
+        module: 2,
+        sirs: 4,
+        skill: 'Float, hover or sink (average density)',
+        question: 'Figure 1 shows a corrected reading of zero for subject B at a lung volume of 3.0 L. If the chair were removed at that moment, subject B would at first:',
+        options: [
+          'rise to the surface, because the buoyant force would then exceed the weight of the subject.',
+          'remain where released, because the body and its air together are as dense as the water.',
+          'sink to the bottom, because the tissues of the body are denser than the water around them.',
+          'sink to the bottom, because a reading of zero shows that no buoyant force is acting.',
+        ],
+        correctAnswer: 1,
+        explanation: 'The corrected reading is the force that the chair supplies, which is the weight minus the buoyant force. A reading of zero means that the buoyant force alone balances the 700 N weight, so no support is needed and the net force on the subject is zero. Equivalently, the average density of the body together with its 3.0 L of air equals the density of water, which is the condition for hovering.',
+        optionExplanations: [
+          'A zero reading means that the buoyant force equals the weight; it would exceed the weight only with more than 3.0 L of air.',
+          'Correct: with no force needed from the chair, the buoyant force balances the weight, and the subject neither rises nor sinks.',
+          'The tissues alone are denser than water, but the air in the lungs brings the average density down to that of water.',
+          'A zero reading means the chair exerts no force; the buoyant force is then 700 N, equal to the weight.',
+        ],
+      },
+    ],
+  },
+
+  /* ================================================================ */
+  {
+    id: 'pp-mcat-fl3-b',
+    lessonKey: 'mcat-fl3',
+    slot: 2,
+    title: 'A needle-free jet injector',
+    blocks: [
+      {
+        text: 'A jet injector delivers a drug through the skin without a needle. The dose is held in a cylindrical chamber that is closed at one end by a piston and at the other by a wall pierced by a single small orifice (Figure 1). When a compressed spring is released, it drives the piston forward, and the liquid leaves the orifice as a fine, fast jet that punctures the skin and spreads into the tissue beneath. In the injector studied, the chamber has an inner diameter of 4.0 mm and the orifice a diameter of 0.20 mm, with a short taper joining the two.',
+      },
+      {
+        figure: {
+          label: 'Figure 1',
+          caption: 'Section through the jet injector, with its orifice facing the skin (not to scale)',
+          svg: FL3B_INJECTOR_SVG,
+          alt: 'A horizontal cylinder seen in section. At the left, a coiled spring pushes on a piston. To the right of the piston the chamber, of inner diameter 4.0 mm, is filled with liquid at gauge pressure P. The chamber tapers to a narrow orifice of diameter 0.20 mm in the right-hand end, from which a thin jet travels through a short gap of air to a block labeled skin.',
+        },
+      },
+      {
+        text: 'Researchers modeled the liquid as an ideal fluid in steady flow. Because the piston moves far more slowly than the jet, the liquid in the chamber was treated as being at rest, at a gauge pressure $P$ set by the force on the piston. The jet emerges into air at atmospheric pressure.',
+      },
+      {
+        text: 'To test the model, the spring was replaced by a hydraulic drive that held $P$ at a chosen value for the whole of each shot. The injector was fired horizontally through air, and the speed of the jet close to the orifice was measured with a high-speed camera. Shots were made with saline (density $1.0 \\times 10^{3}$ kg/m³) and with a dense fluorocarbon liquid of low viscosity. Figure 2 shows the chamber pressure at which each jet speed was recorded; the points lay close to the predictions of the model for both liquids.',
+      },
+      {
+        figure: {
+          label: 'Figure 2',
+          caption: 'Chamber gauge pressure and the jet speed recorded at that pressure, for two liquids',
+          chart: {
+            title: 'Figure 2. Chamber gauge pressure and the jet speed recorded at that pressure',
+            kind: 'line',
+            xLabel: 'Jet speed',
+            xUnit: 'm/s',
+            yLabel: 'Chamber gauge pressure',
+            yUnit: 'MPa',
+            xValues: [0, 50, 100, 150, 200],
+            yValues: [0, 2, 8, 18, 32],
+            seriesLabel: 'Fluorocarbon liquid',
+            comparisonSeries: [{ label: 'Saline', yValues: [0, 1.25, 5, 11.25, 20] }],
+          },
+        },
+      },
+      {
+        text: 'In further tests on samples of excised skin, a saline jet penetrated only if the gauge pressure at the point where the jet was brought to rest against the skin surface exceeded about 15 MPa. Slower jets spread over the surface without entering it. (Note: $g$ = 10 m/s²; 1 MPa = $10^{6}$ Pa.)',
+      },
+    ],
+    questions: [
+      {
+        kind: 'passage',
+        module: 1,
+        sirs: 2,
+        skill: 'Continuity (diameter ratio squared)',
+        question: 'When the jet leaves the orifice at 200 m/s, the piston is advancing at approximately:',
+        options: ['0.50 m/s', '10 m/s', '$4.0 \\times 10^{3}$ m/s', '$8.0 \\times 10^{4}$ m/s'],
+        correctAnswer: 0,
+        explanation: 'The liquid is incompressible, so the same volume passes through the chamber and through the orifice each second: $A_1 v_1 = A_2 v_2$. The chamber has 20 times the diameter of the orifice and therefore $20^2 = 400$ times its area. The liquid in the chamber, and the piston that pushes it, move at $200/400 = 0.50$ m/s.',
+        optionExplanations: [
+          'Correct: the area ratio is $(4.0/0.20)^2 = 400$, so the piston speed is $200/400 = 0.50$ m/s.',
+          'This divides by the diameter ratio, 20, without squaring it; area goes as the diameter squared.',
+          'This multiplies by the diameter ratio; the liquid is slower, not faster, where the cross-section is wider.',
+          'This multiplies by the area ratio, 400, which gives the wide chamber the faster flow.',
+        ],
+      },
+      {
+        kind: 'passage',
+        module: 2,
+        sirs: 4,
+        skill: "Bernoulli's equation (pressure and kinetic energy per unit volume)",
+        question: 'Based on Figure 2 and the model, the density of the fluorocarbon liquid is closest to:',
+        options: ['$6.3 \\times 10^{2}$ kg/m³', '$1.3 \\times 10^{3}$ kg/m³', '$1.6 \\times 10^{3}$ kg/m³', '$2.6 \\times 10^{3}$ kg/m³'],
+        correctAnswer: 2,
+        explanation: 'Apply Bernoulli\'s equation between the chamber (at rest, gauge pressure $P$) and the jet (gauge pressure zero, speed $v$) at the same height: $P = \\frac{1}{2}\\rho v^2$. At a given jet speed the chamber pressure is therefore proportional to the density. At 200 m/s the fluorocarbon needs 32 MPa and saline needs 20 MPa, so its density is $32/20 = 1.6$ times that of saline. Directly, $\\rho = 2P/v^2 = 2(32 \\times 10^{6})/(200)^2 = 1.6 \\times 10^{3}$ kg/m³.',
+        optionExplanations: [
+          'This divides the density of saline by 1.6; the liquid that needs more pressure for the same speed is the denser one.',
+          'This takes the square root of the pressure ratio, but at a fixed speed the pressure is directly proportional to the density.',
+          'Correct: $P = \\frac{1}{2}\\rho v^2$, and at each speed the fluorocarbon needs 1.6 times the pressure that saline needs.',
+          'This squares the pressure ratio, $1.6^2$; the speed is squared in $\\frac{1}{2}\\rho v^2$, but the density is not.',
+        ],
+      },
+      {
+        kind: 'passage',
+        module: 2,
+        sirs: 3,
+        skill: "Bernoulli's equation (steady flow in an experimental design)",
+        question: 'Which statement best explains why the spring was replaced by the hydraulic drive for the measurements in Figure 2?',
+        options: [
+          'A spring compresses the liquid, and the model requires that the liquid be incompressible.',
+          'A spring pushes with less force as it extends, and the model requires that the flow be steady.',
+          'A spring cannot move the piston fast enough for the liquid to leave the orifice as a jet.',
+          'A spring stores energy, and the model requires that the energy of the liquid stay constant.',
+        ],
+        correctAnswer: 1,
+        explanation: 'The chamber pressure is the force on the piston divided by its area. The force of a spring falls as the spring extends, so with the spring the pressure, and with it the jet speed, would change during the shot, and no single pressure could be plotted against the measured speed. Holding $P$ fixed gives the steady flow that the model assumes and one well-defined point per shot.',
+        optionExplanations: [
+          'Any drive that pushes the piston raises the pressure in the same way, and the liquid stays very nearly incompressible.',
+          'Correct: a spring force that falls as the spring extends gives a falling chamber pressure, so the flow would not be steady.',
+          'The passage states that the spring-driven injector does produce a jet fast enough to puncture the skin.',
+          'The model conserves the energy of each parcel of liquid whatever supplies the push; a hydraulic drive also does work on it.',
+        ],
+      },
+      {
+        kind: 'passage',
+        module: 3,
+        sirs: 2,
+        skill: "Torricelli's theorem (why the density cancels)",
+        question: 'Figure 2 shows that, at a given chamber pressure, the denser liquid leaves the injector more slowly. Liquids of different densities, however, leave a hole at a given depth in an open tank at the same speed. Which statement best accounts for the difference?',
+        options: [
+          'In the injector, the denser liquid is more viscous, so more of its energy becomes heat.',
+          'In the injector, the orifice is far narrower, so continuity limits the speed of a denser liquid.',
+          'In the tank, the surface is open to the air, so the liquid there has no pressure to convert.',
+          'In the tank, the pressure that drives the liquid out is itself proportional to its density.',
+        ],
+        correctAnswer: 3,
+        explanation: 'In both cases the pressure that drives the liquid is converted to kinetic energy per unit volume, $\\frac{1}{2}\\rho v^2$. In the tank that driving pressure is $\\rho g h$, so the density appears on both sides and cancels, leaving $v = \\sqrt{2gh}$. In the injector the driving pressure $P$ is set by the drive and does not grow with the density, so $v = \\sqrt{2P/\\rho}$ and a denser liquid leaves more slowly.',
+        optionExplanations: [
+          'The fluorocarbon is described as having a low viscosity, and the measured speeds agree with a model that has no viscosity.',
+          'Continuity relates speeds to areas for any incompressible liquid and contains no density.',
+          'The liquid at the depth of the hole is at a pressure above atmospheric by $\\rho g h$, and this is what drives the jet.',
+          'Correct: with a driving pressure of $\\rho g h$ the density cancels from $\\rho g h = \\frac{1}{2}\\rho v^2$; a fixed $P$ leaves it in.',
+        ],
+      },
+      {
+        kind: 'passage',
+        module: 4,
+        sirs: 4,
+        skill: 'Stagnation pressure (reading a threshold from a graph)',
+        question: 'Based on Figure 2 and the skin tests, a saline jet would be expected to penetrate the skin samples only at speeds above approximately:',
+        options: ['55 m/s', '120 m/s', '150 m/s', '170 m/s'],
+        correctAnswer: 3,
+        explanation: 'Where the jet is brought to rest, its kinetic energy per unit volume becomes pressure, so the gauge pressure there is the stagnation value $\\frac{1}{2}\\rho v^2$, as at the tip of a pitot tube. In the model this equals the chamber gauge pressure plotted in Figure 2. The saline curve passes 11.25 MPa at 150 m/s and 20 MPa at 200 m/s, so it reaches 15 MPa at about 170 m/s: $v = \\sqrt{2(15 \\times 10^{6})/1000} \\approx 173$ m/s.',
+        optionExplanations: [
+          'This takes 1 MPa as $10^{5}$ Pa; with $10^{6}$ Pa the speed is larger by a factor of $\\sqrt{10}$.',
+          'This sets $\\rho v^2$ equal to 15 MPa, leaving out the factor of one-half in the kinetic term.',
+          'This scales the speed in direct proportion to the pressure, $(15/20)(200)$, but the pressure goes as the speed squared.',
+          'Correct: the pressure where the jet stops is $\\frac{1}{2}\\rho v^2$, which for saline reaches 15 MPa at about 170 m/s.',
+        ],
+      },
+      {
+        kind: 'pseudo-discrete',
+        module: 3,
+        sirs: 2,
+        skill: "Torricelli's theorem (depth for a given exit speed)",
+        question: 'For comparison with the injector, how far below the liquid surface of a wide, open tank would a small hole have to be for the liquid to leave it at 100 m/s?',
+        options: ['5.0 m', '500 m', '$1.0 \\times 10^{3}$ m', '$5.0 \\times 10^{3}$ m'],
+        correctAnswer: 1,
+        explanation: 'For a hole at depth $h$ below the surface of a wide, open tank, the exit speed is $v = \\sqrt{2gh}$, so $h = v^2/2g = (100)^2/(2 \\times 10) = 500$ m. No practical tank could supply such a speed, which is why the injector pressurizes the liquid with a piston.',
+        optionExplanations: [
+          'This divides the speed by $2g$ without squaring it; the depth is $v^2/2g$.',
+          'Correct: $h = v^2/2g = 10^{4}/20 = 500$ m.',
+          'This uses $v^2/g$, leaving out the factor of 2 that comes from the kinetic term $\\frac{1}{2}\\rho v^2$.',
+          'This uses $v^2/2$ and leaves out $g$, so it does not even have units of length.',
+        ],
+      },
+    ],
+  },
+
+  /* ================================================================ */
+  {
+    id: 'pp-mcat-fl4-b',
+    lessonKey: 'mcat-fl4',
+    slot: 2,
+    title: 'Blood and saline in a tube viscometer',
+    blocks: [
+      {
+        text: 'Before a transfusion, clinicians must judge how quickly a blood product will pass through narrow tubing, and the viscosity of the product is the main unknown. One laboratory measured it with a tube viscometer. The liquid under test filled a sealed reservoir, in which regulated compressed air held the pressure at a set value above atmospheric. From the reservoir the liquid passed through a straight, rigid, horizontal glass tube of inner radius 0.60 mm and length 40 cm, and it left the open end of the tube at atmospheric pressure. The flow rate was found from the volume collected in a graduated cylinder during a timed interval.',
+      },
+      {
+        text: 'The reservoir was much wider than the tube, so the pressure difference between the two ends of the tube was taken to equal the gauge pressure in the reservoir. The apparatus and the liquids were kept at one temperature throughout.',
+      },
+      {
+        text: 'Runs were made with saline and with a sample of donated whole blood of normal hematocrit that had been treated to prevent clotting. Each liquid was tested at several driving pressures (Figure 1). For the blood, the flow rate was proportional to the pressure difference over the whole range. For saline, the proportionality held only at the lower pressures.',
+      },
+      {
+        figure: {
+          label: 'Figure 1',
+          caption: 'Flow rate through the tube as a function of the pressure difference between its ends',
+          chart: {
+            title: 'Figure 1. Flow rate through the tube as a function of the pressure difference between its ends',
+            kind: 'line',
+            xLabel: 'Pressure difference',
+            xUnit: 'mmHg',
+            yLabel: 'Flow rate',
+            yUnit: 'mL/min',
+            xValues: [0, 50, 100, 150, 200],
+            yValues: [0, 50, 100, 126, 149],
+            seriesLabel: 'Saline',
+            comparisonSeries: [{ label: 'Blood sample', yValues: [0, 12.5, 25, 37.5, 50] }],
+          },
+        },
+      },
+      {
+        text: 'The researchers then joined a second glass tube, of inner radius 0.60 mm and length 20 cm, to the open end of the first, so that the liquid passed through one tube and then the other before it reached the cylinder. A side port at the junction allowed the pressure there to be measured. In reporting the viscosity of the blood sample, the researchers used only those runs in which the flow was steady and laminar.',
+      },
+    ],
+    questions: [
+      {
+        kind: 'passage',
+        module: 2,
+        sirs: 4,
+        skill: "Poiseuille's law (viscosity from flow at equal pressure)",
+        question: 'Based on Figure 1, the viscosity of the blood sample is approximately how many times the viscosity of saline?',
+        options: ['0.25', '3.0', '4.0', '16'],
+        correctAnswer: 2,
+        explanation: 'In laminar flow through one tube, $Q = \\pi r^4 \\Delta P/(8\\eta L)$, so at the same pressure difference the flow rate is inversely proportional to the viscosity. The comparison must use the range in which both liquids obey this law. At 50 mmHg, saline flows at 50 mL/min and the blood at 12.5 mL/min, one-quarter as fast, so the blood is 4.0 times as viscous. The same ratio holds at 100 mmHg.',
+        optionExplanations: [
+          'This is the ratio of the flow rates, blood to saline; the more viscous liquid is the one that flows more slowly.',
+          'This compares the liquids at 200 mmHg, 149/50, where the saline no longer follows the proportional law.',
+          'Correct: at 50 mmHg and at 100 mmHg the blood flows one-quarter as fast as saline, so it is 4.0 times as viscous.',
+          'This squares the flow ratio; the flow rate is inversely proportional to the first power of the viscosity.',
+        ],
+      },
+      {
+        kind: 'passage',
+        module: 1,
+        sirs: 4,
+        skill: 'Laminar and turbulent flow (Reynolds number)',
+        question: 'Which explanation best accounts for the fact that the flow rate of saline, but not that of the blood, fell below proportionality at the higher pressures?',
+        options: [
+          'Saline, being less viscous, reached a Reynolds number high enough for turbulence.',
+          'Saline, being less dense, was compressed in the tube at the higher driving pressures.',
+          'Blood, being more viscous, lost less of its mechanical energy to friction in the tube.',
+          'Blood, moving more slowly, was at a higher pressure, as Bernoulli\'s equation predicts.',
+        ],
+        correctAnswer: 0,
+        explanation: 'In laminar flow the flow rate is proportional to the pressure difference; turbulent flow wastes energy in eddies and needs more pressure for the same flow, so the curve bends below the straight line. The Reynolds number, $\\rho v d/\\eta$, rises with speed and falls with viscosity. In the same tube the saline moved several times faster than the blood and was one-quarter as viscous, so only the saline passed the critical value.',
+        optionExplanations: [
+          'Correct: a low viscosity and a high speed give saline the larger Reynolds number, and turbulent flow needs extra pressure.',
+          'Liquids are effectively incompressible at these pressures, and a small change in density would not bend the curve.',
+          'A more viscous liquid loses more energy to friction, not less; that is why the blood flows more slowly throughout.',
+          'Bernoulli\'s equation ignores friction and does not apply along a long, narrow tube, where friction sets the pressure.',
+        ],
+      },
+      {
+        kind: 'passage',
+        module: 4,
+        sirs: 2,
+        skill: 'Fixed pressure or fixed flow (speed in a wider tube)',
+        question: 'Suppose the original tube is replaced by one of inner radius 1.2 mm and the same length, and the blood sample is driven through it by a pressure difference of 50 mmHg. If the flow is laminar, the average speed of the blood is how many times its average speed in the original tube at 50 mmHg?',
+        options: ['1/4', '2', '4', '16'],
+        correctAnswer: 2,
+        explanation: 'Here the pressure difference is fixed, not the flow rate, so Poiseuille\'s law sets the flow: it goes as $r^4$, and doubling the radius gives 16 times the flow rate. The average speed is the flow rate divided by the area, and the area is 4 times as large, so the speed is $16/4 = 4$ times as great. Continuity would give a lower speed in a wider tube only if the flow rate were the same in both.',
+        optionExplanations: [
+          'This applies continuity as if the flow rate were unchanged; at a fixed pressure difference the flow rate rises 16 times.',
+          'This is the ratio of the radii; the flow rate goes as $r^4$ and the area as $r^2$, so the speed goes as $r^2$.',
+          'Correct: 16 times the flow rate through 4 times the area gives 4 times the average speed.',
+          'This is the factor by which the flow rate rises, not the speed; the larger flow passes through 4 times the area.',
+        ],
+      },
+      {
+        kind: 'passage',
+        module: 3,
+        sirs: 2,
+        skill: 'Resistances in series (pressure at a junction)',
+        question: 'With the second tube attached and the reservoir held at a gauge pressure of 150 mmHg, the blood sample flows steadily through both tubes. The gauge pressure at the junction is closest to:',
+        options: ['50 mmHg', '75 mmHg', '100 mmHg', '150 mmHg'],
+        correctAnswer: 0,
+        explanation: 'The tubes are in series, so the same flow passes through both and each pressure drop is $QR$. For the same liquid and radius the resistance is proportional to the length, so the 40 cm tube has twice the resistance of the 20 cm tube and takes two-thirds of the 150 mmHg, or 100 mmHg. The pressure at the junction is $150 - 100 = 50$ mmHg, which then falls to zero gauge along the second tube.',
+        optionExplanations: [
+          'Correct: the first tube has twice the resistance and takes 100 of the 150 mmHg, leaving 50 mmHg at the junction.',
+          'This divides the drop equally between the tubes, but the first tube is twice as long and has twice the resistance.',
+          'This is the pressure drop along the first tube, not the pressure that remains at the junction.',
+          'This assumes no pressure is lost along the first tube, but a viscous liquid needs a pressure drop to flow through it.',
+        ],
+      },
+      {
+        kind: 'pseudo-discrete',
+        module: 1,
+        sirs: 1,
+        skill: 'Velocity profile in laminar flow',
+        question: 'For laminar flow in the tube, dividing the flow rate by the cross-sectional area of the tube gives the speed of the liquid:',
+        options: [
+          'at every point of the cross-section, because the tube is uniform along its length.',
+          'averaged over the cross-section, with the liquid at the wall at rest.',
+          'at the center of the cross-section, where the liquid moves fastest.',
+          'next to the wall of the tube, where the liquid moves fastest.',
+        ],
+        correctAnswer: 1,
+        explanation: 'In laminar flow a viscous liquid moves in layers. The layer touching the wall is at rest, the speed rises toward the middle, and the center moves fastest, giving a parabolic profile. The speed in $Q = Av$ is the average over this profile, which is smaller than the speed at the center.',
+        optionExplanations: [
+          'A uniform tube keeps the profile the same along its length, but across the tube the speed varies from zero to a maximum.',
+          'Correct: $Q/A$ is the average speed; the liquid is at rest at the wall and fastest at the center.',
+          'The center does move fastest, but its speed is greater than the average that $Q/A$ gives.',
+          'The layer of liquid in contact with the wall does not move at all; the speed is greatest at the center.',
+        ],
+      },
+      {
+        kind: 'passage',
+        module: 2,
+        sirs: 3,
+        skill: "Poiseuille's law (testing the radius dependence)",
+        question: 'Which additional set of laminar-flow measurements on the blood sample would best test whether its flow rate is proportional to the fourth power of the tube radius?',
+        options: [
+          'Tubes of several radii, each with a length proportional to its radius, at one pressure',
+          'Tubes of a single radius, at driving pressures proportional to the fourth power of that radius',
+          'Tubes of several lengths and a single radius, each tested at the same driving pressure',
+          'Tubes of several radii and a single length, each tested at the same driving pressure',
+        ],
+        correctAnswer: 3,
+        explanation: 'To find how the flow rate depends on the radius, the radius must be the only quantity that changes. Poiseuille\'s law has the flow rate depending on the pressure difference, the viscosity and the length as well, so the same liquid must be driven by the same pressure difference through tubes of equal length and different radii. A plot of flow rate against $r^4$ should then be a straight line through the origin.',
+        optionExplanations: [
+          'Length also affects the flow rate, so changing it together with the radius would mix the two effects.',
+          'With a single radius there is nothing to compare; this would only repeat the test of flow rate against pressure.',
+          'This varies the length at a fixed radius, which tests the dependence on length and not on radius.',
+          'Correct: only the radius changes, so any change in the flow rate can be attributed to it and compared with $r^4$.',
         ],
       },
     ],

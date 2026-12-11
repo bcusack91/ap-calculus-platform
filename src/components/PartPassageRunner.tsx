@@ -4,11 +4,10 @@ import { useMemo, useRef, useState } from 'react'
 import Link from 'next/link'
 import { ArrowLeft, CheckCircle2 } from 'lucide-react'
 import type { PartPassageReview, PublicPartPassage } from '@/lib/part-passage'
-import MCATFigure from '@/components/MCATFigure'
-import { RichTextBlock, SafeSvgFigure } from '@/components/MCATDiagnosticVisuals'
+import { RichTextBlock } from '@/components/MCATDiagnosticVisuals'
+import { PartBlocks } from '@/components/PartBlocks'
 import { OptionList } from '@/components/AttemptReview'
 import StudyPlanNextUp from '@/components/StudyPlanNextUp'
-import { FIGURE_THEME_CLASSES } from '@/lib/lesson-figure'
 
 /**
  * The end-of-part practice passage: the passage on the left, its questions on
@@ -65,34 +64,7 @@ export default function PartPassageRunner({
     }
   }
 
-  const passagePane = useMemo(
-    () => (
-      <div className="space-y-4">
-        {passage.blocks.map((b, i) =>
-          'text' in b ? (
-            <RichTextBlock key={i} text={b.text} className="prose prose-sm max-w-none leading-relaxed text-gray-800 dark:prose-invert dark:text-gray-200" />
-          ) : b.figure.chart ? (
-            <figure key={i}>
-              <MCATFigure spec={{ ...b.figure.chart, title: `${b.figure.label}. ${b.figure.caption}` }} />
-            </figure>
-          ) : (
-            <figure key={i} className="rounded-xl border border-gray-200 bg-gray-50 p-3 dark:border-gray-700 dark:bg-gray-900/40">
-              {b.figure.svg && (
-                <div role="img" aria-label={b.figure.alt}>
-                  <SafeSvgFigure svg={b.figure.svg} className={`${FIGURE_THEME_CLASSES} overflow-x-auto rounded-lg p-2 [&>svg]:mx-auto [&>svg]:h-auto [&>svg]:w-full [&>svg]:max-w-xl`} />
-                </div>
-              )}
-              {b.figure.table && <RichTextBlock text={b.figure.table} className="prose prose-sm max-w-none overflow-x-auto dark:prose-invert" />}
-              <figcaption className="mt-2 text-sm text-gray-700 dark:text-gray-300">
-                <RichTextBlock text={`**${b.figure.label}.** ${b.figure.caption}`} />
-              </figcaption>
-            </figure>
-          ),
-        )}
-      </div>
-    ),
-    [passage],
-  )
+  const passagePane = useMemo(() => <PartBlocks blocks={passage.blocks} />, [passage])
 
   return (
     <main className="mx-auto max-w-7xl px-4 py-6">

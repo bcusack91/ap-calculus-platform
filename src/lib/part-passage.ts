@@ -44,30 +44,36 @@ export const partPassageHref = (topicSlug: string) => `/topics/${topicSlug}/pass
 export const partPassageAttemptId = (passageId: string, at: Date) => `${passageId}@${at.getTime()}`
 export const passageIdOfAttempt = (attemptId: string) => attemptId.split('@')[0]
 
-export type PartPassageChoice =
-  /** No passage for this topic. */
+/** One closing item of a part: a passage (MCAT) or a free-response question (AP). */
+export type PartItemChoice<T> =
+  /** Nothing for this topic. */
   | { state: 'none' }
   /** The exit quiz has not been passed yet. */
-  | { state: 'locked'; passage: PartPassage }
-  /** This passage is waiting to be answered. */
-  | { state: 'ready'; passage: PartPassage; repeat: boolean }
-  /** Nothing new: the last passage answered, to review. */
-  | { state: 'done'; passage: PartPassage; attemptId: string }
+  | { state: 'locked'; passage: T }
+  /** This one is waiting to be done. */
+  | { state: 'ready'; passage: T; repeat: boolean }
+  /** Nothing new: the last one finished, to review. */
+  | { state: 'done'; passage: T; attemptId: string }
+
+export type PartPassageChoice = PartItemChoice<PartPassage>
 
 /**
+ * Which of a part's items (in slot order) the student gets now. Shared by the
+ * MCAT passages and the AP free-response questions.
+ *
  * @param passes     when the student passed this topic's exit quiz (any order)
- * @param attempts   their finished passage sittings for this topic
+ * @param attempts   their finished sittings for this topic
  */
-export function choosePartPassage(
-  passages: readonly PartPassage[],
+export function choosePartPassage<T extends { id: string }>(
+  passages: readonly T[],
   passes: readonly Date[],
   attempts: readonly { passageId: string; attemptId: string; at: Date }[],
-): PartPassageChoice {
+): PartItemChoice<T> {
   if (!passages.length) return { state: 'none' }
   const first = passages[0]
   if (!passes.length) return { state: 'locked', passage: first }
   const sorted = [...attempts].sort((a, b) => a.at.getTime() - b.at.getTime())
-  let last: { passage: PartPassage; attemptId: string; at: Date } | null = null
+  let last: { passage: T; attemptId: string; at: Date } | null = null
   for (let i = 0; i < passages.length; i++) {
     const done = sorted.find((a) => a.passageId === passages[i].id)
     if (done) {
@@ -75,7 +81,7 @@ export function choosePartPassage(
       continue
     }
     if (i === 0) return { state: 'ready', passage: passages[i], repeat: false }
-    // A later slot opens only on a repeat: an exit-quiz pass after the previous passage was finished.
+    // A later slot opens only on a repeat: an exit-quiz pass after the previous one was finished.
     const prev = last
     if (prev && passes.some((p) => p.getTime() > prev.at.getTime())) return { state: 'ready', passage: passages[i], repeat: true }
     break
