@@ -97,3 +97,11 @@ describe('authContextCopy', () => {
     expect(authContextCopy('signup', 'diagnostic', '<b>x</b>')?.heading).toBe('Create a free account to take the diagnostic')
   })
 })
+
+describe('notes reason', () => {
+  it('asks a visitor to create an account to print the lesson notes', () => {
+    expect(authContextCopy('signup', 'notes', "Electrostatics Part 1: Charge & Coulomb's Law")?.heading)
+      .toBe("Create a free account to print the Electrostatics Part 1: Charge & Coulomb's Law notes")
+    expect(authContextCopy('signup', 'notes')?.heading).toBe('Create a free account to print the lesson notes')
+  })
+})

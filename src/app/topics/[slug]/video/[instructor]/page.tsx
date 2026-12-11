@@ -4,6 +4,7 @@ import Link from 'next/link'
 import type { Metadata } from 'next'
 import { ArrowRight, Lock, LogIn, UserPlus } from 'lucide-react'
 import { prisma } from '@/lib/prisma'
+import { signUpUrl } from '@/lib/auth-redirect'
 import { auth } from '@/lib/auth'
 import { loadStudentLesson, publishedLessonsForTopic } from '@/lib/video-lessons-server'
 import { PART_NOUN, isLessonComplete, lessonParts, lessonReviewCards, partIndexOf, partTitle, resumeIndex, studentSteps } from '@/lib/video-lesson-core'
@@ -124,7 +125,12 @@ export default async function VideoLessonPage(props: Props) {
               openCheckpointOnLoad={focusClip !== null}
               pickerHref={pickerHref}
               readHref={readHref}
-              notesHref={null}
+              // Signed-out visitors see "Print notes" too; it leads to a sign-up that
+              // returns them to the sheet (owner, 2026-12-11). The sheets themselves
+              // stay sign-in only.
+              notesHref={hasNoteSheets(topic.slug)
+                ? signUpUrl({ callbackUrl: `${lessonHref}/notes${parts.length > 1 ? '?part=1' : ''}`, reason: 'notes', label: topic.title })
+                : null}
               allReviewCards={[]}
               exitQuizHref={hasExitQuiz(topic.slug) ? `/topics/${topic.slug}/interactive?exitQuiz=1` : null}
               guest={{ signupHref: `/auth/signup?callbackUrl=${encodeURIComponent(lessonHref)}`, signinHref: `/auth/signin?callbackUrl=${encodeURIComponent(lessonHref)}` }}

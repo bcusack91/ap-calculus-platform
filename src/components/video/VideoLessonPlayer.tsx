@@ -836,7 +836,13 @@ export default function VideoLessonPlayer({
           </Link>
         )}
         {notesHref && (
-          <Link href={notesHref} target="_blank" className="inline-flex items-center gap-1 font-medium text-accent hover:text-accent-hover dark:text-accent-muted">
+          // A guest's link is the sign-up page (it returns them to the sheet), so it stays in this tab.
+          <Link
+            href={notesHref}
+            target={guest ? undefined : '_blank'}
+            title={guest ? 'Create a free account to print the notes' : undefined}
+            className="inline-flex items-center gap-1 font-medium text-accent hover:text-accent-hover dark:text-accent-muted"
+          >
             <Printer className="h-4 w-4" aria-hidden /> Print notes
           </Link>
         )}

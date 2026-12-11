@@ -11,9 +11,9 @@
  * Pure and dependency-free: used by client pages AND by the edge middleware.
  */
 
-export type AuthReason = 'diagnostic' | 'frq' | 'competitive' | 'generic'
+export type AuthReason = 'diagnostic' | 'frq' | 'competitive' | 'notes' | 'generic'
 
-const AUTH_REASONS: readonly AuthReason[] = ['diagnostic', 'frq', 'competitive', 'generic']
+const AUTH_REASONS: readonly AuthReason[] = ['diagnostic', 'frq', 'competitive', 'notes', 'generic']
 
 export interface AuthRedirectOptions {
   /** Same-origin path to return to after sign-up/sign-in (e.g. '/calcab-diagnostic'). */
@@ -104,6 +104,7 @@ export function authContextCopy(
     diagnostic: label ? `take the ${label} diagnostic` : 'take the diagnostic',
     frq: label ? `practice ${label} free-response questions` : 'practice free-response questions',
     competitive: 'play Competitive Mode',
+    notes: label ? `print the ${label} notes` : 'print the lesson notes',
     generic: 'continue',
   }
 
@@ -118,6 +119,7 @@ export function authContextCopy(
     diagnostic: 'Your results and study plan are saved to your account.',
     frq: 'Your answers and scores are saved to your account.',
     competitive: 'Your rating and match history are saved to your account.',
+    notes: "You'll go straight to the printable notes, and your lesson progress is saved.",
     generic: 'Your progress is saved to your account.',
   }
   return {
