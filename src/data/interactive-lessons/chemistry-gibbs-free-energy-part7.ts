@@ -31,6 +31,7 @@ This comprehensive review connects every concept from Parts 1–6 with AP-style 
 
 ### Core Equations
 > 🔑 **Key Concept:** These equations, plus the Q vs. K comparison, form the complete Gibbs free energy toolkit for AP Chemistry.
+
 | Equation | When to Use |
 |----------|-------------|
 | $\\Delta G = \\Delta H - T\\Delta S$ | Calculate ΔG from enthalpy and entropy |

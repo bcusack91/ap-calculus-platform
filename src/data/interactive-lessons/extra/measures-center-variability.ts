@@ -77,7 +77,7 @@ If they pooled all $40$ stickers and split them evenly, each would get $10$. ✓
         exercise: {
           questions: [
             {
-              question: 'What is the mean of $2, 4, 6, 8,$ and $10$?',
+              question: 'What is the mean of $2$, $4$, $6$, $8$, and $10$?',
               options: ['$5$', '$6$', '$8$', '$30$'],
               correctAnswer: 1,
               explanation: 'Sum $= 2+4+6+8+10 = 30$. There are $5$ values, so mean $= 30 \\div 5 = 6$.',
@@ -645,7 +645,7 @@ Answer all three to finish the lesson.`,
               explanation: 'Sort: $3, 3, 5, 7, 8, 9$. With $6$ values, average the two middle ones: $\\dfrac{5+7}{2} = 6$.',
             },
             {
-              question: 'What is the MAD of $2, 4, 6, 8$? *(the mean is $5$)*',
+              question: 'What is the MAD of $2, 4, 6, 8$? (the mean is $5$)',
               options: ['$2$', '$3$', '$5$', '$6$'],
               correctAnswer: 0,
               explanation: 'Distances from $5$: $\\lvert 2-5\\rvert=3$, $\\lvert 4-5\\rvert=1$, $\\lvert 6-5\\rvert=1$, $\\lvert 8-5\\rvert=3$. MAD $= \\dfrac{3+1+1+3}{4} = \\dfrac{8}{4} = 2$.',

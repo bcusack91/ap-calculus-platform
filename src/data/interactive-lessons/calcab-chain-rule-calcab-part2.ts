@@ -206,7 +206,7 @@ $$\\boxed{\\text{Step 1: Identify outermost operation. Step 2: Differentiate it.
           '$f\'(x) = e^{\\sin(2x)} \\cdot \\cos(2x) \\cdot 2 = 2\\cos(2x)\\,e^{\\sin(2x)}$.',
           'At $x=0$: $\\sin(0)=0$, $\\cos(0)=1$, $e^0=1$. So $f\'(0) = 2(1)(1)$.'
         ],
-        explanation: '$f\'(x) = e^{\\sin(2x)} \\cdot \\cos(2x) \\cdot 2 = 2\\cos(2x)\\,e^{\\sin(2x)}$.\\n\\nAt $x=0$: $f\'(0) = 2\\cos(0)\\,e^{\\sin(0)} = 2(1)(e^0) = 2(1)(1) = 2$.'
+        explanation: '$f\'(x) = e^{\\sin(2x)} \\cdot \\cos(2x) \\cdot 2 = 2\\cos(2x)\\,e^{\\sin(2x)}$.\n\nAt $x=0$: $f\'(0) = 2\\cos(0)\\,e^{\\sin(0)} = 2(1)(e^0) = 2(1)(1) = 2$.'
       }
     },
     {

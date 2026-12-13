@@ -9,6 +9,7 @@ import { escapeCurrencyMath } from '@/lib/escape-currency-math'
 import { protectTableMathPipes } from '@/lib/table-math-pipes'
 import remarkMath from 'remark-math'
 import remarkGfm from 'remark-gfm'
+import { remarkSoftBreaks } from '@/lib/remark-soft-breaks'
 import rehypeKatex from 'rehype-katex'
 import rehypeRaw from 'rehype-raw'
 import { useSearchParams, useRouter } from 'next/navigation'
@@ -3365,7 +3366,7 @@ function FadeInText({ content, onComplete }: { content: string; onComplete?: () 
             return (
               <ReactMarkdown
                 key={index}
-                remarkPlugins={[remarkMath, remarkGfm]}
+                remarkPlugins={[remarkMath, remarkGfm, remarkSoftBreaks]}
                 rehypePlugins={[rehypeKatex, rehypeRaw]}
                 components={{
                   h1: ({ children }) => <h1 className="text-4xl font-extrabold mb-6 mt-2 text-gray-900 dark:text-white leading-tight">{children}</h1>,
@@ -3405,7 +3406,7 @@ function FadeInText({ content, onComplete }: { content: string; onComplete?: () 
     return (
       <div className="animate-fade-in prose prose-lg max-w-none dark:prose-invert">
         <ReactMarkdown
-          remarkPlugins={[remarkMath, remarkGfm]}
+          remarkPlugins={[remarkMath, remarkGfm, remarkSoftBreaks]}
           rehypePlugins={[rehypeKatex, rehypeRaw]}
           components={{
             h1: ({ children }) => <h1 className="text-4xl font-extrabold mb-6 mt-2 text-gray-900 dark:text-white leading-tight">{children}</h1>,
@@ -3438,7 +3439,7 @@ function FadeInText({ content, onComplete }: { content: string; onComplete?: () 
     return (
       <div className="animate-fade-in prose prose-lg max-w-none dark:prose-invert">
         <ReactMarkdown
-          remarkPlugins={[remarkMath, remarkGfm]}
+          remarkPlugins={[remarkMath, remarkGfm, remarkSoftBreaks]}
           rehypePlugins={[rehypeKatex, rehypeRaw]}
           components={{
             h1: ({ children }) => <h1 className="text-4xl font-extrabold mb-6 mt-2 text-gray-900 dark:text-white leading-tight">{children}</h1>,
@@ -3477,7 +3478,7 @@ function FadeInText({ content, onComplete }: { content: string; onComplete?: () 
   return (
     <div className="animate-fade-in prose prose-lg max-w-none dark:prose-invert">
       <ReactMarkdown
-        remarkPlugins={[remarkGfm]}
+        remarkPlugins={[remarkGfm, remarkSoftBreaks]}
         rehypePlugins={[rehypeRaw]}
         components={{
           h1: ({ children }) => <h1 className="text-4xl font-extrabold mb-6 mt-2 text-gray-900 dark:text-white leading-tight">{children}</h1>,

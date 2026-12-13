@@ -504,7 +504,7 @@ $$\\dfrac{12}{f}\\ \\text{slices}$$
               question: 'A notebook costs \\$3. Let $b$ be the number of notebooks. Which expression gives the total cost in dollars?',
               options: ['$3b$', '$b + 3$', '$\\dfrac{3}{b}$', '$b - 3$'],
               correctAnswer: 0,
-              explanation: 'Cost per notebook (\\$3) times the number of notebooks ($b$) gives \\$3b$ dollars.',
+              explanation: 'Cost per notebook (\\$3) times the number of notebooks ($b$) gives $3b$ dollars.',
             },
             {
               question: 'Maria is 4 years older than Sam. If Sam is $s$ years old, how old is Maria?',
@@ -698,7 +698,7 @@ Answer all three to finish the lesson.`,
               question: 'A pencil costs \\$2. Let $p$ = number of pencils. The total cost is:',
               options: ['$2p$', '$p + 2$', '$\\dfrac{2}{p}$', '$p - 2$'],
               correctAnswer: 0,
-              explanation: 'Cost per pencil (\\$2) times the number of pencils ($p$) gives \\$2p$ dollars.',
+              explanation: 'Cost per pencil (\\$2) times the number of pencils ($p$) gives $2p$ dollars.',
             },
             {
               question: '"Triple the sum of a number and 4" is:',

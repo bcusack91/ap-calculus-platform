@@ -5,33 +5,33 @@ export const oChemCarboxylicAcidsPart4Data = {
       id: 'ochem-carboxylic-acids-derivatives-p4-s1-intro',
       type: 'text' as const,
       content: `
-      # Carboxylic Acids and Derivatives
-      
-      **Part 4 of 7 — Amide Formation and Cleavage**
-      
-      This part focuses on forming amides from activated carboxylic acids. The goal is to connect vocabulary, curved-arrow reasoning, and product prediction in one workflow.
-      
-      ### Mechanism vocabulary for this part
-      - **amide**: least reactive common derivative due to resonance donation
-      - **tetrahedral intermediate**: addition intermediate before elimination
-      - **nucleophilic acyl substitution**: addition-elimination at acyl carbon
-      - **Fischer esterification**: acid-catalyzed carboxylic acid + alcohol condensation
-      
-      ### Worked reaction example
-      A representative transformation uses **RCOCl + NH3**.
-      
-      1. Identify the governing mechanism: **amidation**.
-      2. Predict the dominant product pattern: **primary amide**.
-      3. Justify with a mechanistic note: requires base scavenging for HCl.
-      
-      Exam tip: state mechanism class before drawing product. It reduces avoidable regio- and stereochemistry errors.
+# Carboxylic Acids and Derivatives
+
+**Part 4 of 7 — Amide Formation and Cleavage**
+
+This part focuses on forming amides from activated carboxylic acids. The goal is to connect vocabulary, curved-arrow reasoning, and product prediction in one workflow.
+
+### Mechanism vocabulary for this part
+- **amide**: least reactive common derivative due to resonance donation
+- **tetrahedral intermediate**: addition intermediate before elimination
+- **nucleophilic acyl substitution**: addition-elimination at acyl carbon
+- **Fischer esterification**: acid-catalyzed carboxylic acid + alcohol condensation
+
+### Worked reaction example
+A representative transformation uses **RCOCl + NH3**.
+
+1. Identify the governing mechanism: **amidation**.
+2. Predict the dominant product pattern: **primary amide**.
+3. Justify with a mechanistic note: requires base scavenging for HCl.
+
+Exam tip: state mechanism class before drawing product. It reduces avoidable regio- and stereochemistry errors.
       `
     },
     {
       id: 'ochem-carboxylic-acids-derivatives-p4-s2-mcq-core',
       type: 'multiple-choice' as const,
       content: `
-      **Mechanism checkpoint (2 questions)**
+**Mechanism checkpoint (2 questions)**
       `,
       exercise: {
         questions: [
@@ -64,34 +64,34 @@ export const oChemCarboxylicAcidsPart4Data = {
       id: 'ochem-carboxylic-acids-derivatives-p4-s3-deep-dive',
       type: 'text' as const,
       content: `
-      ## Deep-Dive: Reaction Pattern Table
-      
-      Use this table as a rapid decision grid.
-      
-      | Reagents | Conditions / Mechanistic Trigger | Product Pattern | Why it works |
-      |---|---|---|---|
-      | RCOCl + NH3 | amidation | primary amide | requires base scavenging for HCl |
-      | amide + H3O+, heat | acidic hydrolysis | carboxylic acid + ammonium | harsh conditions required |
-      | LiAlH4 reduction | strong hydride delivery | alcohols/amines from derivatives | workup controls isolated form |
-      | RCOCl + ROH, pyridine | acyl substitution | ester | fast due to good chloride leaving group |
-      
-      ### Fast interpretation protocol
-      1. Map reagent set to mechanism family.
-      2. Apply regio- or stereochemical rule attached to that family.
-      3. Check whether rearrangement, equilibration, or reversibility changes the major product call.
+## Deep-Dive: Reaction Pattern Table
+
+Use this table as a rapid decision grid.
+
+| Reagents | Conditions / Mechanistic Trigger | Product Pattern | Why it works |
+|---|---|---|---|
+| RCOCl + NH3 | amidation | primary amide | requires base scavenging for HCl |
+| amide + H3O+, heat | acidic hydrolysis | carboxylic acid + ammonium | harsh conditions required |
+| LiAlH4 reduction | strong hydride delivery | alcohols/amines from derivatives | workup controls isolated form |
+| RCOCl + ROH, pyridine | acyl substitution | ester | fast due to good chloride leaving group |
+
+### Fast interpretation protocol
+1. Map reagent set to mechanism family.
+2. Apply regio- or stereochemical rule attached to that family.
+3. Check whether rearrangement, equilibration, or reversibility changes the major product call.
       `
     },
     {
       id: 'ochem-carboxylic-acids-derivatives-p4-s4-input',
       type: 'input-boxes' as const,
       content: `
-      **Input Practice — enter exact chemistry terms**
-      
-      1) Term for: least reactive common derivative due to resonance donation
+**Input Practice — enter exact chemistry terms**
 
-      2) Term for: addition intermediate before elimination
+1) Term for: least reactive common derivative due to resonance donation
 
-      3) Product pattern expected under RCOCl + NH3
+2) Term for: addition intermediate before elimination
+
+3) Product pattern expected under RCOCl + NH3
       `,
       exercise: {
         boxes: 3,
@@ -106,7 +106,7 @@ export const oChemCarboxylicAcidsPart4Data = {
       id: 'ochem-carboxylic-acids-derivatives-p4-s5-dropdown',
       type: 'dropdown-select' as const,
       content: `
-      **Dropdown matching (3 prompts)**
+**Dropdown matching (3 prompts)**
       `,
       exercise: {
         dropdowns: [
@@ -134,28 +134,28 @@ export const oChemCarboxylicAcidsPart4Data = {
       id: 'ochem-carboxylic-acids-derivatives-p4-s6-strategy',
       type: 'text' as const,
       content: `
-      ## Strategy: Prediction Traps and Exam Techniques
-      
-      ### Common traps in this part
-      - Saponification gives carboxylate until acidic workup protonates it.
-      - Derivative reactivity tracks leaving-group quality and resonance donation.
-      - Amides are difficult to hydrolyze under mild conditions.
-      
-      ### High-yield exam sequence
-      1. **Read reagents before substrate details** to classify mechanism class quickly.
-      2. **Mark the reactive site** (electrophilic carbon, acidic alpha-carbon, benzylic/allylic position, or aromatic position).
-      3. **Commit to one major-product logic path** before checking answer choices.
-      4. **Audit stereochemistry and regiochemistry last** so you do not lose points on orientation errors.
-      
-      ### Timing technique
-      If two options differ only by orientation or placement, spend 10 seconds restating the governing rule out loud (Markovnikov, anti addition, kinetic control, etc.) before selecting.
+## Strategy: Prediction Traps and Exam Techniques
+
+### Common traps in this part
+- Saponification gives carboxylate until acidic workup protonates it.
+- Derivative reactivity tracks leaving-group quality and resonance donation.
+- Amides are difficult to hydrolyze under mild conditions.
+
+### High-yield exam sequence
+1. **Read reagents before substrate details** to classify mechanism class quickly.
+2. **Mark the reactive site** (electrophilic carbon, acidic alpha-carbon, benzylic/allylic position, or aromatic position).
+3. **Commit to one major-product logic path** before checking answer choices.
+4. **Audit stereochemistry and regiochemistry last** so you do not lose points on orientation errors.
+
+### Timing technique
+If two options differ only by orientation or placement, spend 10 seconds restating the governing rule out loud (Markovnikov, anti addition, kinetic control, etc.) before selecting.
       `
     },
     {
       id: 'ochem-carboxylic-acids-derivatives-p4-s7-mcq-final',
       type: 'multiple-choice' as const,
       content: `
-      **Applied synthesis/mechanism check (2 questions)**
+**Applied synthesis/mechanism check (2 questions)**
       `,
       exercise: {
         questions: [

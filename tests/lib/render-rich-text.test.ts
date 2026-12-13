@@ -111,7 +111,9 @@ describe('renderRichText emphasis', () => {
   it('still renders an escaped dollar INSIDE math as KaTeX', () => {
     const html = renderRichText('If $5$ items cost $\\$12$, how much do $9$ items cost?')
     expect(html.match(/class="katex"/g)?.length).toBe(3)
-    expect(html).not.toContain('\\$')
+    // The hidden MathML annotation keeps the TeX source (`\$12`); the visible
+    // text must not show the backslash.
+    expect(html.replace(/<annotation[^>]*>[\s\S]*?<\/annotation>/g, '')).not.toContain('\\$')
   })
 
   it('keeps currency prose literal (existing guard) alongside bold', () => {
@@ -184,5 +186,80 @@ describe('currency prose vs math starting with a number', () => {
   it('still leaves real currency prose literal', () => {
     expect(text(renderRichText('Prices were $5 to $10 each.'))).toBe('Prices were $5 to $10 each.')
     expect(text(renderRichText('It cost $55. The next one cost $70.'))).toBe('It cost $55. The next one cost $70.')
+  })
+})
+
+describe('renderRichText multi-line display math', () => {
+  beforeAll(async () => {
+    await preloadKatex()
+  })
+
+  // Newlines become <br> before the $$ step; a multi-line block used to reach
+  // KaTeX with "<br>" inside and print "< br >" beside every row.
+  it('does not leak <br> into a multi-line $$ block', () => {
+    const html = renderRichText('**Solution:**\n\n$$\\begin{array}{r}\n25 \\\\\n5\\overline{)127}\n\\end{array}$$\n\n**Answer:** 25')
+    expect(html).not.toContain('katex-error')
+    expect(html).not.toMatch(/&lt;br|<mi>b<\/mi><mi>r<\/mi>/)
+    expect(html).toContain('katex-display')
+    expect(html).toContain('<strong>Answer:</strong>')
+  })
+})
+
+describe('renderRichText all-currency paragraphs', () => {
+  beforeAll(async () => {
+    await preloadKatex()
+  })
+
+  it('shows prose money literally', () => {
+    const html = renderRichText('To calculate tax on $50: $50 × 0.08 = $4.00 tax')
+    expect(html).toBe('To calculate tax on $50: $50 × 0.08 = $4.00 tax')
+  })
+})
+
+describe('renderRichText prose that looks like a tag', () => {
+  beforeAll(async () => {
+    await preloadKatex()
+  })
+
+  // The output is set as innerHTML: an unescaped "<Integer>" became an empty
+  // element and the type vanished, so two AP CSA answer choices read the same.
+  it('keeps Java generics visible', () => {
+    expect(renderRichText('ArrayList<Integer> list = new ArrayList<>();')).toBe(
+      'ArrayList&lt;Integer> list = new ArrayList<>();',
+    )
+    expect(renderRichText('ArrayList<int> nums')).toBe('ArrayList&lt;int> nums')
+    expect(renderRichText('List<Object> xs')).toBe('List&lt;Object> xs')
+  })
+
+  it('keeps a comparison glued to a letter visible', () => {
+    expect(renderRichText('Memory: Q<K need more products')).toBe('Memory: Q&lt;K need more products')
+  })
+
+  it('leaves real markup and math alone', () => {
+    expect(renderRichText('H<sub>2</sub>O and <details><summary><b>Show</b></summary>x</details>')).toBe(
+      'H<sub>2</sub>O and <details><summary><b>Show</b></summary>x</details>',
+    )
+    expect(renderRichText('**bold** and *it*')).toBe('<strong>bold</strong> and <em>it</em>')
+    const math = renderRichText('when $x<y$ holds')
+    expect(math).toContain('class="katex"')
+    expect(math).not.toContain('&lt;span')
+  })
+})
+
+describe('renderRichText escaped dollar inside display math', () => {
+  beforeAll(async () => {
+    await preloadKatex()
+  })
+
+  // KaTeX output holds literal `$` (the glyph and the annotation source); the
+  // inline step used to pair those and typeset the HTML itself as math.
+  it('renders a unit-price card cleanly', () => {
+    const html = renderRichText(
+      '**Store A:**\n$$\\frac{\\$4.50}{6} = \\$0.75 \\text{ per apple}$$\n\nCompare: $\\$0.70 < \\$0.75$',
+    )
+    expect(html).not.toContain('katex-error')
+    expect(html).not.toContain('&lt;span')
+    expect(html).not.toContain('mathnormal">mi<')
+    expect(html.match(/class="katex"/g)?.length).toBe(2)
   })
 })

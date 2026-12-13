@@ -5,29 +5,29 @@ export const psychClassicalPart1Data = {
       id: 'class1-s1-intro',
       type: 'text' as const,
       content: `
-      # 🧠 Classical Conditioning
+# 🧠 Classical Conditioning
 
-      **Part 1 of 7 — Pavlov's Discovery**
+**Part 1 of 7 — Pavlov's Discovery**
 
-      In this part, you will learn how Ivan Pavlov accidentally discovered one of the most fundamental forms of learning while studying digestion in dogs. Focus on the mechanism of learning by association.
+In this part, you will learn how Ivan Pavlov accidentally discovered one of the most fundamental forms of learning while studying digestion in dogs. Focus on the mechanism of learning by association.
 
-      ### Core Definitions
-      - **Ivan Pavlov**: Russian physiologist who discovered classical conditioning while studying digestion in dogs
-      - **learning**: a relatively permanent change in behavior due to experience
-      - **classical conditioning**: a type of learning in which an organism comes to associate two stimuli (learning by association)
+### Core Definitions
+- **Ivan Pavlov**: Russian physiologist who discovered classical conditioning while studying digestion in dogs
+- **learning**: a relatively permanent change in behavior due to experience
+- **classical conditioning**: a type of learning in which an organism comes to associate two stimuli (learning by association)
 
-      ### Concrete Real-World Example
-      A child visits the dentist and receives a painful injection. Over repeated visits, the child begins to feel anxious just seeing the dentist's white coat. The coat (originally neutral) has become associated with pain — this is classical conditioning in action.
+### Concrete Real-World Example
+A child visits the dentist and receives a painful injection. Over repeated visits, the child begins to feel anxious just seeing the dentist's white coat. The coat (originally neutral) has become associated with pain — this is classical conditioning in action.
 
-      ### Why This Matters
-      Classical conditioning appears on nearly every AP Psychology exam. You must be able to identify examples, label the components, and distinguish it from operant conditioning.
+### Why This Matters
+Classical conditioning appears on nearly every AP Psychology exam. You must be able to identify examples, label the components, and distinguish it from operant conditioning.
       `
     },
     {
       id: 'class1-s2-check',
       type: 'multiple-choice' as const,
       content: `
-      **Concept Check** 🎯
+**Concept Check** 🎯
       `,
       exercise: {
         questions: [
@@ -60,43 +60,43 @@ export const psychClassicalPart1Data = {
       id: 'class1-s3-deep',
       type: 'text' as const,
       content: `
-      ## Deep Dive: Pavlov's Experiment Step by Step
+## Deep Dive: Pavlov's Experiment Step by Step
 
-      Understanding the exact sequence of Pavlov's experiment is essential for AP exam scenarios.
+Understanding the exact sequence of Pavlov's experiment is essential for AP exam scenarios.
 
-      | Phase | What Happened | Result |
-      |---|---|---|
-      | Before conditioning | Bell rings (neutral stimulus) | No salivation |
-      | Before conditioning | Food presented (UCS) | Salivation (UCR) |
-      | During conditioning | Bell + food paired repeatedly | Salivation occurs |
-      | After conditioning | Bell rings alone (now a CS) | Salivation (now a CR) |
+| Phase | What Happened | Result |
+|---|---|---|
+| Before conditioning | Bell rings (neutral stimulus) | No salivation |
+| Before conditioning | Food presented (UCS) | Salivation (UCR) |
+| During conditioning | Bell + food paired repeatedly | Salivation occurs |
+| After conditioning | Bell rings alone (now a CS) | Salivation (now a CR) |
 
-      ### Key Insight
-      The bell started as a **neutral stimulus** — it produced no salivation. After repeated pairing with food, it became a **conditioned stimulus** that triggered a **conditioned response**.
+### Key Insight
+The bell started as a **neutral stimulus** — it produced no salivation. After repeated pairing with food, it became a **conditioned stimulus** that triggered a **conditioned response**.
 
-      | Term | Meaning | Example in Pavlov's Study |
-      |---|---|---|
-      | Neutral stimulus | A stimulus that initially produces no relevant response | Bell before conditioning |
-      | Associative learning | Learning that two events occur together | Bell predicts food |
-      | Involuntary response | A response not under conscious control | Salivation |
+| Term | Meaning | Example in Pavlov's Study |
+|---|---|---|
+| Neutral stimulus | A stimulus that initially produces no relevant response | Bell before conditioning |
+| Associative learning | Learning that two events occur together | Bell predicts food |
+| Involuntary response | A response not under conscious control | Salivation |
 
-      ### Classical vs. Operant (Preview)
-      Classical conditioning involves **involuntary, automatic** responses. Operant conditioning (Part 5+) involves **voluntary behaviors** shaped by consequences. The AP exam frequently asks you to distinguish between them.
+### Classical vs. Operant (Preview)
+Classical conditioning involves **involuntary, automatic** responses. Operant conditioning (Part 5+) involves **voluntary behaviors** shaped by consequences. The AP exam frequently asks you to distinguish between them.
       `
     },
     {
       id: 'class1-s4-input',
       type: 'input-boxes' as const,
       content: `
-      **Applied Recall (exact term answers)** ✍️
+**Applied Recall (exact term answers)** ✍️
 
-      1) What type of learning involves associating two stimuli so that one comes to trigger a response?
+1) What type of learning involves associating two stimuli so that one comes to trigger a response?
 
-      2) Who discovered classical conditioning while studying digestion in dogs?
+2) Who discovered classical conditioning while studying digestion in dogs?
 
-      3) What is the psychological term for a relatively permanent change in behavior due to experience?
+3) What is the psychological term for a relatively permanent change in behavior due to experience?
 
-      Use the exact vocabulary term from this part.
+Use the exact vocabulary term from this part.
       `,
       exercise: {
         boxes: 3,
@@ -111,7 +111,7 @@ export const psychClassicalPart1Data = {
       id: 'class1-s5-dropdown',
       type: 'dropdown-select' as const,
       content: `
-      **Model Matching** 🔎
+**Model Matching** 🔎
       `,
       exercise: {
         dropdowns: [
@@ -139,26 +139,26 @@ export const psychClassicalPart1Data = {
       id: 'class1-s6-strategy',
       type: 'text' as const,
       content: `
-      ## Common Misconceptions and Exam Strategy
+## Common Misconceptions and Exam Strategy
 
-      ### Misconceptions to Avoid
-      - Pavlov did NOT set out to study learning — his discovery was accidental while researching digestion.
-      - Classical conditioning is NOT about rewards and punishments — that is operant conditioning.
-      - The conditioned response (CR) is often similar to the UCR but not always identical in strength or form.
-      - Learning does NOT require awareness — classical conditioning can occur without conscious knowledge.
+### Misconceptions to Avoid
+- Pavlov did NOT set out to study learning — his discovery was accidental while researching digestion.
+- Classical conditioning is NOT about rewards and punishments — that is operant conditioning.
+- The conditioned response (CR) is often similar to the UCR but not always identical in strength or form.
+- Learning does NOT require awareness — classical conditioning can occur without conscious knowledge.
 
-      ### AP Strategy Moves
-      - When a scenario describes an involuntary response (fear, salivation, nausea) triggered by a previously neutral stimulus, think classical conditioning.
-      - Always identify all four components: UCS, UCR, CS, CR (covered in Part 2).
-      - Be ready to distinguish classical from operant conditioning — the AP exam tests this distinction frequently.
-      - When you use a conditioning concept to explain a source on the EBQ, tie it to the source's specific evidence (name the stimulus and the response from the source), not just a definition.
+### AP Strategy Moves
+- When a scenario describes an involuntary response (fear, salivation, nausea) triggered by a previously neutral stimulus, think classical conditioning.
+- Always identify all four components: UCS, UCR, CS, CR (covered in Part 2).
+- Be ready to distinguish classical from operant conditioning — the AP exam tests this distinction frequently.
+- When you use a conditioning concept to explain a source on the EBQ, tie it to the source's specific evidence (name the stimulus and the response from the source), not just a definition.
       `
     },
     {
       id: 'class1-s7-applied',
       type: 'multiple-choice' as const,
       content: `
-      **Applied Scenarios** 🎯
+**Applied Scenarios** 🎯
       `,
       exercise: {
         questions: [

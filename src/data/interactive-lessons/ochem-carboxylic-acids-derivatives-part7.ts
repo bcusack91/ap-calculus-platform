@@ -5,33 +5,33 @@ export const oChemCarboxylicAcidsPart7Data = {
       id: 'ochem-carboxylic-acids-derivatives-p7-s1-intro',
       type: 'text' as const,
       content: `
-      # Carboxylic Acids and Derivatives
-      
-      **Part 7 of 7 — Exam-Level Carbonyl Strategy Review**
-      
-      This part focuses on solving mechanism-heavy carbonyl exam sets. The goal is to connect vocabulary, curved-arrow reasoning, and product prediction in one workflow.
-      
-      ### Mechanism vocabulary for this part
-      - **Fischer esterification**: acid-catalyzed carboxylic acid + alcohol condensation
-      - **saponification**: base-promoted irreversible ester hydrolysis
-      - **leaving-group ability**: stability of departing group controls rate
-      - **acyl chloride**: most reactive common carboxylic acid derivative
-      
-      ### Worked reaction example
-      A representative transformation uses **RCOCl + ROH, pyridine**.
-      
-      1. Identify the governing mechanism: **acyl substitution**.
-      2. Predict the dominant product pattern: **ester**.
-      3. Justify with a mechanistic note: fast due to good chloride leaving group.
-      
-      Exam tip: state mechanism class before drawing product. It reduces avoidable regio- and stereochemistry errors.
+# Carboxylic Acids and Derivatives
+
+**Part 7 of 7 — Exam-Level Carbonyl Strategy Review**
+
+This part focuses on solving mechanism-heavy carbonyl exam sets. The goal is to connect vocabulary, curved-arrow reasoning, and product prediction in one workflow.
+
+### Mechanism vocabulary for this part
+- **Fischer esterification**: acid-catalyzed carboxylic acid + alcohol condensation
+- **saponification**: base-promoted irreversible ester hydrolysis
+- **leaving-group ability**: stability of departing group controls rate
+- **acyl chloride**: most reactive common carboxylic acid derivative
+
+### Worked reaction example
+A representative transformation uses **RCOCl + ROH, pyridine**.
+
+1. Identify the governing mechanism: **acyl substitution**.
+2. Predict the dominant product pattern: **ester**.
+3. Justify with a mechanistic note: fast due to good chloride leaving group.
+
+Exam tip: state mechanism class before drawing product. It reduces avoidable regio- and stereochemistry errors.
       `
     },
     {
       id: 'ochem-carboxylic-acids-derivatives-p7-s2-mcq-core',
       type: 'multiple-choice' as const,
       content: `
-      **Mechanism checkpoint (2 questions)**
+**Mechanism checkpoint (2 questions)**
       `,
       exercise: {
         questions: [
@@ -64,34 +64,34 @@ export const oChemCarboxylicAcidsPart7Data = {
       id: 'ochem-carboxylic-acids-derivatives-p7-s3-deep-dive',
       type: 'text' as const,
       content: `
-      ## Deep-Dive: Reaction Pattern Table
-      
-      Use this table as a rapid decision grid.
-      
-      | Reagents | Conditions / Mechanistic Trigger | Product Pattern | Why it works |
-      |---|---|---|---|
-      | RCOCl + ROH, pyridine | acyl substitution | ester | fast due to good chloride leaving group |
-      | RCO2H + ROH, H+ | Fischer esterification | equilibrium ester product | remove water to drive conversion |
-      | ester + NaOH, heat | saponification | carboxylate + alcohol | irreversible under basic conditions |
-      | RCOCl + NH3 | amidation | primary amide | requires base scavenging for HCl |
-      
-      ### Fast interpretation protocol
-      1. Map reagent set to mechanism family.
-      2. Apply regio- or stereochemical rule attached to that family.
-      3. Check whether rearrangement, equilibration, or reversibility changes the major product call.
+## Deep-Dive: Reaction Pattern Table
+
+Use this table as a rapid decision grid.
+
+| Reagents | Conditions / Mechanistic Trigger | Product Pattern | Why it works |
+|---|---|---|---|
+| RCOCl + ROH, pyridine | acyl substitution | ester | fast due to good chloride leaving group |
+| RCO2H + ROH, H+ | Fischer esterification | equilibrium ester product | remove water to drive conversion |
+| ester + NaOH, heat | saponification | carboxylate + alcohol | irreversible under basic conditions |
+| RCOCl + NH3 | amidation | primary amide | requires base scavenging for HCl |
+
+### Fast interpretation protocol
+1. Map reagent set to mechanism family.
+2. Apply regio- or stereochemical rule attached to that family.
+3. Check whether rearrangement, equilibration, or reversibility changes the major product call.
       `
     },
     {
       id: 'ochem-carboxylic-acids-derivatives-p7-s4-input',
       type: 'input-boxes' as const,
       content: `
-      **Input Practice — enter exact chemistry terms**
-      
-      1) Term for: acid-catalyzed carboxylic acid + alcohol condensation
+**Input Practice — enter exact chemistry terms**
 
-      2) Term for: base-promoted irreversible ester hydrolysis
+1) Term for: acid-catalyzed carboxylic acid + alcohol condensation
 
-      3) Product pattern expected under RCOCl + ROH, pyridine
+2) Term for: base-promoted irreversible ester hydrolysis
+
+3) Product pattern expected under RCOCl + ROH, pyridine
       `,
       exercise: {
         boxes: 3,
@@ -106,7 +106,7 @@ export const oChemCarboxylicAcidsPart7Data = {
       id: 'ochem-carboxylic-acids-derivatives-p7-s5-dropdown',
       type: 'dropdown-select' as const,
       content: `
-      **Dropdown matching (3 prompts)**
+**Dropdown matching (3 prompts)**
       `,
       exercise: {
         dropdowns: [
@@ -134,28 +134,28 @@ export const oChemCarboxylicAcidsPart7Data = {
       id: 'ochem-carboxylic-acids-derivatives-p7-s6-strategy',
       type: 'text' as const,
       content: `
-      ## Strategy: Prediction Traps and Exam Techniques
-      
-      ### Common traps in this part
-      - Fischer esterification is reversible; equilibrium control matters.
-      - Saponification gives carboxylate until acidic workup protonates it.
-      - Derivative reactivity tracks leaving-group quality and resonance donation.
-      
-      ### High-yield exam sequence
-      1. **Read reagents before substrate details** to classify mechanism class quickly.
-      2. **Mark the reactive site** (electrophilic carbon, acidic alpha-carbon, benzylic/allylic position, or aromatic position).
-      3. **Commit to one major-product logic path** before checking answer choices.
-      4. **Audit stereochemistry and regiochemistry last** so you do not lose points on orientation errors.
-      
-      ### Timing technique
-      If two options differ only by orientation or placement, spend 10 seconds restating the governing rule out loud (Markovnikov, anti addition, kinetic control, etc.) before selecting.
+## Strategy: Prediction Traps and Exam Techniques
+
+### Common traps in this part
+- Fischer esterification is reversible; equilibrium control matters.
+- Saponification gives carboxylate until acidic workup protonates it.
+- Derivative reactivity tracks leaving-group quality and resonance donation.
+
+### High-yield exam sequence
+1. **Read reagents before substrate details** to classify mechanism class quickly.
+2. **Mark the reactive site** (electrophilic carbon, acidic alpha-carbon, benzylic/allylic position, or aromatic position).
+3. **Commit to one major-product logic path** before checking answer choices.
+4. **Audit stereochemistry and regiochemistry last** so you do not lose points on orientation errors.
+
+### Timing technique
+If two options differ only by orientation or placement, spend 10 seconds restating the governing rule out loud (Markovnikov, anti addition, kinetic control, etc.) before selecting.
       `
     },
     {
       id: 'ochem-carboxylic-acids-derivatives-p7-s7-mcq-final',
       type: 'multiple-choice' as const,
       content: `
-      **Applied synthesis/mechanism check (2 questions)**
+**Applied synthesis/mechanism check (2 questions)**
       `,
       exercise: {
         questions: [

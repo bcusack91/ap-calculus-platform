@@ -165,13 +165,13 @@ Light travels from air into water at an angle of 45° from the normal. Find the 
 
 **Step 1: Set up the coordinate system**
 \`\`\`
-        Air ($n_{1}$ = 1.0)
+        Air (n₁ = 1.0)
     ────┼────  45° from normal
         │
 ────────┴────────  ← water surface
-        │ $\\theta_{2}$ = ?
+        │ θ₂ = ?
         ┼────
-    Water ($n_{2}$ = 1.33)
+    Water (n₂ = 1.33)
 \`\`\`
 
 Light travels downward, from air into water.
@@ -222,13 +222,13 @@ Light travels from water to air at 30° from the normal. Find the refraction ang
 
 **Step 1: Set up the coordinate system**
 \`\`\`
-    Water ($n_{1}$ = 1.33)
+    Water (n₁ = 1.33)
         ┼────  30° from normal
         │
 ────────┴────────  ← water surface
         │
-    ────┼────  $\\theta_{2}$ = ?
-        Air ($n_{2}$ = 1.0)
+    ────┼────  θ₂ = ?
+        Air (n₂ = 1.0)
 \`\`\`
 
 Light travels upward, from water into air.

@@ -67,7 +67,7 @@ Phosphorus (P) is essential for **DNA**, **RNA**, **ATP**, **phospholipids** (ce
     <h3 class="mt-0 mb-2 text-xl font-extrabold text-stone-900 dark:text-stone-100">1) Weathering of Phosphate Rocks</h3>
     <ul class="my-0 space-y-1.5 text-stone-900 dark:text-stone-100">
       <li>Phosphorus begins in apatite-rich rocks</li>
-      <li>Weathering releases $PO_{4}^{3-}$ into soil and water</li>
+      <li>Weathering releases PO₄³⁻ into soil and water</li>
       <li>This is the rate-limiting step on geologic time scales</li>
     </ul>
   </div>
@@ -75,7 +75,7 @@ Phosphorus (P) is essential for **DNA**, **RNA**, **ATP**, **phospholipids** (ce
   <div class="rounded-2xl border border-lime-200 dark:border-lime-700/60 bg-gradient-to-br from-lime-50 to-green-50 dark:from-lime-950/30 dark:to-green-950/30 p-5 shadow-md">
     <h3 class="mt-0 mb-2 text-xl font-extrabold text-lime-900 dark:text-lime-100">2) Soil Absorption and Plant Uptake</h3>
     <ul class="my-0 space-y-1.5 text-lime-900 dark:text-lime-100">
-      <li>Plants absorb dissolved $PO_{4}^{3-}$ through roots</li>
+      <li>Plants absorb dissolved PO₄³⁻ through roots</li>
       <li>Availability depends strongly on soil pH</li>
       <li>pH 6-7 generally maximizes uptake</li>
     </ul>
@@ -93,7 +93,7 @@ Phosphorus (P) is essential for **DNA**, **RNA**, **ATP**, **phospholipids** (ce
   <div class="rounded-2xl border border-emerald-200 dark:border-emerald-700/60 bg-gradient-to-br from-emerald-50 to-teal-50 dark:from-emerald-950/30 dark:to-teal-950/30 p-5 shadow-md">
     <h3 class="mt-0 mb-2 text-xl font-extrabold text-emerald-900 dark:text-emerald-100">4) Decomposition and Return</h3>
     <ul class="my-0 space-y-1.5 text-emerald-900 dark:text-emerald-100">
-      <li>Decomposers return $PO_{4}^{3-}$ to soils and waters</li>
+      <li>Decomposers return PO₄³⁻ to soils and waters</li>
       <li>Waste products (including guano) are phosphorus-rich</li>
     </ul>
   </div>

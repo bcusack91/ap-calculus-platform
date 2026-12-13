@@ -194,7 +194,7 @@ This relies on the special limits: $\\lim_{h \\to 0}\\frac{\\sin h}{h} = 1$ and 
           'At $x = 0$: $\\cos(0) = 1$ and $\\sec(0) = 1$.',
           '$f\'(0) = 1 + 1^2 = ?$'
         ],
-        explanation: '$f\'(x) = \\cos x + \\sec^2 x$.\\n\\nAt $x = 0$: $\\cos(0) + \\sec^2(0) = 1 + 1 = 2$.'
+        explanation: '$f\'(x) = \\cos x + \\sec^2 x$.\n\nAt $x = 0$: $\\cos(0) + \\sec^2(0) = 1 + 1 = 2$.'
       }
     },
     {

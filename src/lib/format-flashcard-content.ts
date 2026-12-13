@@ -95,6 +95,50 @@ function wrapEquation(part: string, display: boolean): string {
   return open + convertToLatex(flattenMath(part)) + close
 }
 
+/** Words that only ever appear in a sentence, never in a formula. */
+const SENTENCE_WORD = /(?<![A-Za-z_\\{])(?:and|or|so|then|is|are|the|of|to|for|with|if|when|means|each|as|has|have|from|than|but|not|use|your|you|it|its|this|that|by|on|at|into|after|before|because|while|where|which)(?![A-Za-z}])/i
+
+/**
+ * Did the formatter damage this sentence? Three failure shapes, all found on
+ * live cards:
+ *  - a sentence typeset as math ("$6 Ω and 3 Ω → 18 ÷ 9 = 2 Ω.$" prints as
+ *    run-together italics with the spaces eaten);
+ *  - a span opened in the middle of an expression ("x^m · x^ $n = x^(m+n).$",
+ *    "e^(−$t/RC$)"), which splits one formula into half text, half math;
+ *  - an unpaired `$`.
+ * Plain text is always readable, so the caller falls back to it.
+ */
+function isMangled(out: string): boolean {
+  const dollars = out.match(/(?<!\\)\$/g) || []
+  const flat = out.replace(/\$\$/g, '$')
+  if (((flat.match(/(?<!\\)\$/g) || []).length) % 2 === 1 || dollars.length % 2 === 1) return true
+  const pieces = flat.split(/(?<!\\)\$/)
+  for (let i = 1; i < pieces.length; i += 2) {
+    let math = pieces[i]
+    for (let k = 0; k < 4; k++) math = math.replace(/\\(?:text|mathrm|operatorname|textbf)\s*\{[^{}]*\}/g, ' ')
+    const bare = math.replace(/\\[A-Za-z]+/g, ' ')
+    if (SENTENCE_WORD.test(bare)) return true
+    // Two plain lowercase words in a row ("opposite sign", "in film") is a
+    // phrase, not a product of variables.
+    if (/(?<![A-Za-z_])[a-z]{2,}\s+[a-z]{2,}(?![A-Za-z])/.test(bare)) return true
+    // "up/down", "anterior/posterior": a slash between two words is not a fraction.
+    if (/^\s*[A-Za-z]{2,}\/[A-Za-z]{2,}\s*$/.test(math)) return true
+    // Half an equation: the span starts on a sub/superscript or ends on "=".
+    if (/^\s*[_^]/.test(math) || /=\s*$/.test(math)) return true
+    // The fraction rule cut a number or a subscript in half: "0.693/k" became
+    // "0.\frac{693}{k}", "1/R₁" became "\frac{1}{R}_{1}", "t₁/₂" became "t_{1}/_{2}".
+    if (/\d\.\\frac|\\frac\{[^{}]*\}\{[^{}]*\}[_^]|\/[_^]/.test(math)) return true
+    // A span that opens a bracket it never closes (or the reverse) was cut mid-expression.
+    const depth = (open: string, close: string) => math.split(open).length - math.split(close).length
+    if (depth('(', ')') !== 0 || depth('[', ']') !== 0) return true
+    const before = pieces[i - 1].replace(/\s+$/, '')
+    const after = pieces[i + 1] ?? ''
+    if (/[\^_(\[−\-+=/×÷·*]$/.test(before) && !/(?:^|\s)[−\-]$/.test(before)) return true
+    if (/^[)\]^_]/.test(after)) return true
+  }
+  return false
+}
+
 function formatBlock(content: string): string {
   if (!content.trim()) return content
 
@@ -102,6 +146,21 @@ function formatBlock(content: string): string {
   // This prevents equations from being broken across sentence boundaries
   const parts = content.split(/(?<=\.)\s+/)
   const processed = parts.map(part => {
+    const out = formatPart(part)
+    if (out === part) return out
+    if (isMangled(out)) return part
+    // `R_total` typesets as R with a subscript "t" followed by "otal". A
+    // multi-letter subscript is a label: brace it and set it upright.
+    return out.replace(/(\$\$?)([^$]+)\1/g, (_m, d: string, math: string) =>
+      d + math.replace(/_([A-Za-z][A-Za-z0-9]+)(?![A-Za-z0-9{])/g, '_{\\text{$1}}') + d,
+    )
+  })
+
+  return processed.join(' ')
+}
+
+function formatPart(part: string): string {
+  {
     // Detect chemistry/math equation patterns:
     // - Contains = with math operators AND brackets/parens/fractions (e.g. Rate = -(1/a)Δ[A]/Δt = ...)
     // - Contains = with Greek letters (Δ, etc.)
@@ -157,9 +216,7 @@ function formatBlock(content: string): string {
 
     // Fallback: use the regex-based approach for simpler patterns
     return formatSimplePatterns(part)
-  })
-
-  return processed.join(' ')
+  }
 }
 
 /**

@@ -194,7 +194,7 @@ $$\\boxed{\\text{Closest points: } \\left(\\pm\\frac{1}{\\sqrt{2}},\\, \\frac{1}
           '$P\' = 2 - \\frac{3600}{x^2} = 0$ gives $x^2 = 1800$.',
           '$x = \\sqrt{1800} = 30\\sqrt{2}$, and the perimeter is $P = 4 \\cdot 30\\sqrt{2}$.'
         ],
-        explanation: '$xy = 1800$, $y = 1800/x$. $P = 2x + 3600/x$.\\n$P\' = 2 - 3600/x^2 = 0 \\Rightarrow x^2 = 1800 \\Rightarrow x = 30\\sqrt{2}$.\\nThen $y = 1800/(30\\sqrt{2}) = 30\\sqrt{2}$ (a square!).\\n$P = 4 \\cdot 30\\sqrt{2} = 120\\sqrt{2} \\approx 169.706$ m.'
+        explanation: '$xy = 1800$, $y = 1800/x$. $P = 2x + 3600/x$.\n$P\' = 2 - 3600/x^2 = 0 \\Rightarrow x^2 = 1800 \\Rightarrow x = 30\\sqrt{2}$.\nThen $y = 1800/(30\\sqrt{2}) = 30\\sqrt{2}$ (a square!).\n$P = 4 \\cdot 30\\sqrt{2} = 120\\sqrt{2} \\approx 169.706$ m.'
       }
     },
     {

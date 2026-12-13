@@ -40,3 +40,36 @@ describe('formatFlashcardContent — slashes in prose', () => {
     expect(formatFlashcardContent(prose)).toBe(prose)
   })
 })
+
+/**
+ * Safety net: when the guess at "this is an equation" damages a sentence, the
+ * card falls back to its original plain text. Every case below is a live card
+ * that printed as run-together italics or as half a formula.
+ */
+describe('formatFlashcardContent — falls back to plain text rather than mangle', () => {
+  it.each([
+    '3.0 or 3 (5 × 6 = 30, then place 1 decimal: 3.0)',
+    'Product over sum: (R1 × R2) ÷ (R1 + R2). 6 Ω and 3 Ω → 18 ÷ 9 = 2 Ω.',
+    'x^m · x^n = x^(m+n). When multiplying with the same base, add exponents.',
+    'Q(t) = Cε(1 − e^(−t/RC)), I(t) = (ε/R)e^(−t/RC). Time constant τ = RC.',
+    'How do you interpret R² = 0.64?',
+    'b² = 13² − 5² = 169 − 25 = 144, so b = 12. Subtract when the hypotenuse is known.',
+    '15. Negative × negative = positive.',
+    'What does 4 × 1/3 mean?',
+  ])('leaves %j as written', (card) => {
+    expect(formatFlashcardContent(card)).toBe(card)
+  })
+
+  it('never leaves an unpaired dollar sign', () => {
+    const out = formatFlashcardContent('Each step = 10×, so pH 3 is 100× as acidic as pH 5.')
+    expect((out.match(/\$/g) || []).length % 2).toBe(0)
+  })
+
+  it('still typesets a clean standalone equation', () => {
+    expect(formatFlashcardContent('a² - b² = (a + b)(a - b)')).toContain('$')
+  })
+
+  it('sets a multi-letter subscript upright as one label', () => {
+    expect(formatFlashcardContent('In series: R_total = 4 + 4 + 4 = 12 Ω.')).toContain('R_{\\text{total}}')
+  })
+})

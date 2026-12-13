@@ -191,7 +191,7 @@ $$= e^x(2x\\sin x + x^2 \\cos x + x^2 \\sin x)$$
           'Simplify: $h\'(x) = 2x\\ln x + x$.',
           'Evaluate at $x = e$: $h\'(e) = 2e\\ln e + e = 2e(1) + e$.'
         ],
-        explanation: '$h\'(x) = 2x\\ln x + x^2 \\cdot \\frac{1}{x} = 2x\\ln x + x$.\\n\\nAt $x = e$: $h\'(e) = 2e \\ln e + e = 2e + e = 3e$.\\n\\nThe coefficient is $3$.'
+        explanation: '$h\'(x) = 2x\\ln x + x^2 \\cdot \\frac{1}{x} = 2x\\ln x + x$.\n\nAt $x = e$: $h\'(e) = 2e \\ln e + e = 2e + e = 3e$.\n\nThe coefficient is $3$.'
       }
     },
     {

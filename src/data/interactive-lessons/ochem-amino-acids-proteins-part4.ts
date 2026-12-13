@@ -5,33 +5,33 @@ export const oChemAminoAcidsPart4Data = {
       id: 'ochem-amino-acids-proteins-p4-s1-intro',
       type: 'text' as const,
       content: `
-      # Amino Acids and Proteins
-      
-      **Part 4 of 7 — Protein Levels of Structure**
-      
-      This part focuses on linking noncovalent forces to folding outcomes. The goal is to connect vocabulary, curved-arrow reasoning, and product prediction in one workflow.
-      
-      ### Mechanism vocabulary for this part
-      - **primary structure**: linear amino acid sequence
-      - **secondary structure**: local alpha-helix and beta-sheet motifs
-      - **tertiary structure**: 3D fold from side-chain interactions
-      - **disulfide bond**: covalent S-S linkage between cysteine residues
-      
-      ### Worked reaction example
-      A representative transformation uses **oxidative cysteine coupling**.
-      
-      1. Identify the governing mechanism: **thiol oxidation**.
-      2. Predict the dominant product pattern: **disulfide bridge**.
-      3. Justify with a mechanistic note: stabilizes extracellular proteins.
-      
-      Exam tip: state mechanism class before drawing product. It reduces avoidable regio- and stereochemistry errors.
+# Amino Acids and Proteins
+
+**Part 4 of 7 — Protein Levels of Structure**
+
+This part focuses on linking noncovalent forces to folding outcomes. The goal is to connect vocabulary, curved-arrow reasoning, and product prediction in one workflow.
+
+### Mechanism vocabulary for this part
+- **primary structure**: linear amino acid sequence
+- **secondary structure**: local alpha-helix and beta-sheet motifs
+- **tertiary structure**: 3D fold from side-chain interactions
+- **disulfide bond**: covalent S-S linkage between cysteine residues
+
+### Worked reaction example
+A representative transformation uses **oxidative cysteine coupling**.
+
+1. Identify the governing mechanism: **thiol oxidation**.
+2. Predict the dominant product pattern: **disulfide bridge**.
+3. Justify with a mechanistic note: stabilizes extracellular proteins.
+
+Exam tip: state mechanism class before drawing product. It reduces avoidable regio- and stereochemistry errors.
       `
     },
     {
       id: 'ochem-amino-acids-proteins-p4-s2-mcq-core',
       type: 'multiple-choice' as const,
       content: `
-      **Mechanism checkpoint (2 questions)**
+**Mechanism checkpoint (2 questions)**
       `,
       exercise: {
         questions: [
@@ -64,34 +64,34 @@ export const oChemAminoAcidsPart4Data = {
       id: 'ochem-amino-acids-proteins-p4-s3-deep-dive',
       type: 'text' as const,
       content: `
-      ## Deep-Dive: Reaction Pattern Table
-      
-      Use this table as a rapid decision grid.
-      
-      | Reagents | Conditions / Mechanistic Trigger | Product Pattern | Why it works |
-      |---|---|---|---|
-      | oxidative cysteine coupling | thiol oxidation | disulfide bridge | stabilizes extracellular proteins |
-      | ninhydrin test | amine detection | colored complex | used in amino acid analysis |
-      | electrophoresis at chosen pH | charge-based migration | separation by net charge | relative to pI values |
-      | amino acid + amino acid, coupling reagent | condensation | peptide bond formed | protecting groups often required |
-      
-      ### Fast interpretation protocol
-      1. Map reagent set to mechanism family.
-      2. Apply regio- or stereochemical rule attached to that family.
-      3. Check whether rearrangement, equilibration, or reversibility changes the major product call.
+## Deep-Dive: Reaction Pattern Table
+
+Use this table as a rapid decision grid.
+
+| Reagents | Conditions / Mechanistic Trigger | Product Pattern | Why it works |
+|---|---|---|---|
+| oxidative cysteine coupling | thiol oxidation | disulfide bridge | stabilizes extracellular proteins |
+| ninhydrin test | amine detection | colored complex | used in amino acid analysis |
+| electrophoresis at chosen pH | charge-based migration | separation by net charge | relative to pI values |
+| amino acid + amino acid, coupling reagent | condensation | peptide bond formed | protecting groups often required |
+
+### Fast interpretation protocol
+1. Map reagent set to mechanism family.
+2. Apply regio- or stereochemical rule attached to that family.
+3. Check whether rearrangement, equilibration, or reversibility changes the major product call.
       `
     },
     {
       id: 'ochem-amino-acids-proteins-p4-s4-input',
       type: 'input-boxes' as const,
       content: `
-      **Input Practice — enter exact chemistry terms**
-      
-      1) Term for: linear amino acid sequence
+**Input Practice — enter exact chemistry terms**
 
-      2) Term for: local alpha-helix and beta-sheet motifs
+1) Term for: linear amino acid sequence
 
-      3) Product pattern expected under oxidative cysteine coupling
+2) Term for: local alpha-helix and beta-sheet motifs
+
+3) Product pattern expected under oxidative cysteine coupling
       `,
       exercise: {
         boxes: 3,
@@ -106,7 +106,7 @@ export const oChemAminoAcidsPart4Data = {
       id: 'ochem-amino-acids-proteins-p4-s5-dropdown',
       type: 'dropdown-select' as const,
       content: `
-      **Dropdown matching (3 prompts)**
+**Dropdown matching (3 prompts)**
       `,
       exercise: {
         dropdowns: [
@@ -134,28 +134,28 @@ export const oChemAminoAcidsPart4Data = {
       id: 'ochem-amino-acids-proteins-p4-s6-strategy',
       type: 'text' as const,
       content: `
-      ## Strategy: Prediction Traps and Exam Techniques
-      
-      ### Common traps in this part
-      - Peptide bond rotation is restricted by partial double-bond character.
-      - At pH = pI, amino acids are not uncharged molecules; they are zwitterionic on average.
-      - Denaturation changes folding but does not normally hydrolyze peptide bonds.
-      
-      ### High-yield exam sequence
-      1. **Read reagents before substrate details** to classify mechanism class quickly.
-      2. **Mark the reactive site** (electrophilic carbon, acidic alpha-carbon, benzylic/allylic position, or aromatic position).
-      3. **Commit to one major-product logic path** before checking answer choices.
-      4. **Audit stereochemistry and regiochemistry last** so you do not lose points on orientation errors.
-      
-      ### Timing technique
-      If two options differ only by orientation or placement, spend 10 seconds restating the governing rule out loud (Markovnikov, anti addition, kinetic control, etc.) before selecting.
+## Strategy: Prediction Traps and Exam Techniques
+
+### Common traps in this part
+- Peptide bond rotation is restricted by partial double-bond character.
+- At pH = pI, amino acids are not uncharged molecules; they are zwitterionic on average.
+- Denaturation changes folding but does not normally hydrolyze peptide bonds.
+
+### High-yield exam sequence
+1. **Read reagents before substrate details** to classify mechanism class quickly.
+2. **Mark the reactive site** (electrophilic carbon, acidic alpha-carbon, benzylic/allylic position, or aromatic position).
+3. **Commit to one major-product logic path** before checking answer choices.
+4. **Audit stereochemistry and regiochemistry last** so you do not lose points on orientation errors.
+
+### Timing technique
+If two options differ only by orientation or placement, spend 10 seconds restating the governing rule out loud (Markovnikov, anti addition, kinetic control, etc.) before selecting.
       `
     },
     {
       id: 'ochem-amino-acids-proteins-p4-s7-mcq-final',
       type: 'multiple-choice' as const,
       content: `
-      **Applied synthesis/mechanism check (2 questions)**
+**Applied synthesis/mechanism check (2 questions)**
       `,
       exercise: {
         questions: [

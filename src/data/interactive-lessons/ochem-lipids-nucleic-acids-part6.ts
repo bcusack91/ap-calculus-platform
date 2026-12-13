@@ -5,33 +5,33 @@ export const oChemLipidsPart6Data = {
       id: 'ochem-lipids-nucleic-acids-p6-s1-intro',
       type: 'text' as const,
       content: `
-      # Lipids and Nucleic Acids
-      
-      **Part 6 of 7 — Biochemical Mechanism Integration**
-      
-      This part focuses on mapping reactivity to biochemical processing steps. The goal is to connect vocabulary, curved-arrow reasoning, and product prediction in one workflow.
-      
-      ### Mechanism vocabulary for this part
-      - **phosphodiester bond**: linkage joining nucleotides in nucleic acids
-      - **hydrogen bonding**: noncovalent pairing interactions between nucleobases
-      - **amphiphile**: molecule with both hydrophilic and hydrophobic regions
-      - **hydrolytic stability**: resistance of linkage to cleavage in given conditions
-      
-      ### Worked reaction example
-      A representative transformation uses **amide coupling in lipid-modified molecules**.
-      
-      1. Identify the governing mechanism: **acyl transfer**.
-      2. Predict the dominant product pattern: **amide-linked lipid conjugate**.
-      3. Justify with a mechanistic note: seen in signaling molecules.
-      
-      Exam tip: state mechanism class before drawing product. It reduces avoidable regio- and stereochemistry errors.
+# Lipids and Nucleic Acids
+
+**Part 6 of 7 — Biochemical Mechanism Integration**
+
+This part focuses on mapping reactivity to biochemical processing steps. The goal is to connect vocabulary, curved-arrow reasoning, and product prediction in one workflow.
+
+### Mechanism vocabulary for this part
+- **phosphodiester bond**: linkage joining nucleotides in nucleic acids
+- **hydrogen bonding**: noncovalent pairing interactions between nucleobases
+- **amphiphile**: molecule with both hydrophilic and hydrophobic regions
+- **hydrolytic stability**: resistance of linkage to cleavage in given conditions
+
+### Worked reaction example
+A representative transformation uses **amide coupling in lipid-modified molecules**.
+
+1. Identify the governing mechanism: **acyl transfer**.
+2. Predict the dominant product pattern: **amide-linked lipid conjugate**.
+3. Justify with a mechanistic note: seen in signaling molecules.
+
+Exam tip: state mechanism class before drawing product. It reduces avoidable regio- and stereochemistry errors.
       `
     },
     {
       id: 'ochem-lipids-nucleic-acids-p6-s2-mcq-core',
       type: 'multiple-choice' as const,
       content: `
-      **Mechanism checkpoint (2 questions)**
+**Mechanism checkpoint (2 questions)**
       `,
       exercise: {
         questions: [
@@ -64,34 +64,34 @@ export const oChemLipidsPart6Data = {
       id: 'ochem-lipids-nucleic-acids-p6-s3-deep-dive',
       type: 'text' as const,
       content: `
-      ## Deep-Dive: Reaction Pattern Table
-      
-      Use this table as a rapid decision grid.
-      
-      | Reagents | Conditions / Mechanistic Trigger | Product Pattern | Why it works |
-      |---|---|---|---|
-      | amide coupling in lipid-modified molecules | acyl transfer | amide-linked lipid conjugate | seen in signaling molecules |
-      | triacylglycerol + NaOH, heat | ester hydrolysis | glycerol + fatty acid salts | soap formation |
-      | acid-catalyzed esterification | fatty acid coupling | re-formed ester | equilibrium-driven process |
-      | H2, Pd/C on unsaturated lipid | hydrogenation | more saturated chain | raises melting behavior |
-      
-      ### Fast interpretation protocol
-      1. Map reagent set to mechanism family.
-      2. Apply regio- or stereochemical rule attached to that family.
-      3. Check whether rearrangement, equilibration, or reversibility changes the major product call.
+## Deep-Dive: Reaction Pattern Table
+
+Use this table as a rapid decision grid.
+
+| Reagents | Conditions / Mechanistic Trigger | Product Pattern | Why it works |
+|---|---|---|---|
+| amide coupling in lipid-modified molecules | acyl transfer | amide-linked lipid conjugate | seen in signaling molecules |
+| triacylglycerol + NaOH, heat | ester hydrolysis | glycerol + fatty acid salts | soap formation |
+| acid-catalyzed esterification | fatty acid coupling | re-formed ester | equilibrium-driven process |
+| H2, Pd/C on unsaturated lipid | hydrogenation | more saturated chain | raises melting behavior |
+
+### Fast interpretation protocol
+1. Map reagent set to mechanism family.
+2. Apply regio- or stereochemical rule attached to that family.
+3. Check whether rearrangement, equilibration, or reversibility changes the major product call.
       `
     },
     {
       id: 'ochem-lipids-nucleic-acids-p6-s4-input',
       type: 'input-boxes' as const,
       content: `
-      **Input Practice — enter exact chemistry terms**
-      
-      1) Term for: linkage joining nucleotides in nucleic acids
+**Input Practice — enter exact chemistry terms**
 
-      2) Term for: noncovalent pairing interactions between nucleobases
+1) Term for: linkage joining nucleotides in nucleic acids
 
-      3) Product pattern expected under amide coupling in lipid-modified molecules
+2) Term for: noncovalent pairing interactions between nucleobases
+
+3) Product pattern expected under amide coupling in lipid-modified molecules
       `,
       exercise: {
         boxes: 3,
@@ -106,7 +106,7 @@ export const oChemLipidsPart6Data = {
       id: 'ochem-lipids-nucleic-acids-p6-s5-dropdown',
       type: 'dropdown-select' as const,
       content: `
-      **Dropdown matching (3 prompts)**
+**Dropdown matching (3 prompts)**
       `,
       exercise: {
         dropdowns: [
@@ -134,28 +134,28 @@ export const oChemLipidsPart6Data = {
       id: 'ochem-lipids-nucleic-acids-p6-s6-strategy',
       type: 'text' as const,
       content: `
-      ## Strategy: Prediction Traps and Exam Techniques
-      
-      ### Common traps in this part
-      - Phosphodiester bonds are covalent; base pairing is noncovalent.
-      - Saponification under base gives carboxylate salts until acidified.
-      - Membrane behavior depends on both headgroup and tail composition.
-      
-      ### High-yield exam sequence
-      1. **Read reagents before substrate details** to classify mechanism class quickly.
-      2. **Mark the reactive site** (electrophilic carbon, acidic alpha-carbon, benzylic/allylic position, or aromatic position).
-      3. **Commit to one major-product logic path** before checking answer choices.
-      4. **Audit stereochemistry and regiochemistry last** so you do not lose points on orientation errors.
-      
-      ### Timing technique
-      If two options differ only by orientation or placement, spend 10 seconds restating the governing rule out loud (Markovnikov, anti addition, kinetic control, etc.) before selecting.
+## Strategy: Prediction Traps and Exam Techniques
+
+### Common traps in this part
+- Phosphodiester bonds are covalent; base pairing is noncovalent.
+- Saponification under base gives carboxylate salts until acidified.
+- Membrane behavior depends on both headgroup and tail composition.
+
+### High-yield exam sequence
+1. **Read reagents before substrate details** to classify mechanism class quickly.
+2. **Mark the reactive site** (electrophilic carbon, acidic alpha-carbon, benzylic/allylic position, or aromatic position).
+3. **Commit to one major-product logic path** before checking answer choices.
+4. **Audit stereochemistry and regiochemistry last** so you do not lose points on orientation errors.
+
+### Timing technique
+If two options differ only by orientation or placement, spend 10 seconds restating the governing rule out loud (Markovnikov, anti addition, kinetic control, etc.) before selecting.
       `
     },
     {
       id: 'ochem-lipids-nucleic-acids-p6-s7-mcq-final',
       type: 'multiple-choice' as const,
       content: `
-      **Applied synthesis/mechanism check (2 questions)**
+**Applied synthesis/mechanism check (2 questions)**
       `,
       exercise: {
         questions: [

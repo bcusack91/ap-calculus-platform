@@ -105,15 +105,15 @@ Erikson proposed eight stages spanning the entire lifespan. Each stage involves 
       id: 'adol2-s4-input',
       type: 'input-boxes' as const,
       content: `
-      **Applied Recall** ✍️
+**Applied Recall** ✍️
 
-      1) In Erikson's framework, the adolescent crisis is identity vs. role ___. (one word)
+1) In Erikson's framework, the adolescent crisis is identity vs. role ___. (one word)
 
-      2) In Marcia's model, commitment WITHOUT exploration is called identity ___. (one word)
+2) In Marcia's model, commitment WITHOUT exploration is called identity ___. (one word)
 
-      3) Active exploration WITHOUT commitment yet is called identity ___. (one word)
+3) Active exploration WITHOUT commitment yet is called identity ___. (one word)
 
-      Type the exact term.
+Type the exact term.
       `,
       exercise: {
         boxes: 3,
@@ -128,7 +128,7 @@ Erikson proposed eight stages spanning the entire lifespan. Each stage involves 
       id: 'adol2-s5-dropdown',
       type: 'dropdown-select' as const,
       content: `
-      **Match the Concepts** 🔍
+**Match the Concepts** 🔍
       `,
       exercise: {
         dropdowns: [
@@ -175,7 +175,7 @@ Erikson proposed eight stages spanning the entire lifespan. Each stage involves 
       id: 'adol2-s7-applied',
       type: 'multiple-choice' as const,
       content: `
-      **Applied Scenarios** 🎯
+**Applied Scenarios** 🎯
       `,
       exercise: {
         questions: [

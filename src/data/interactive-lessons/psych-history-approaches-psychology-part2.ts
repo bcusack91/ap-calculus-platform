@@ -91,15 +91,15 @@ The perspectives are not competitors that must be ranked. Each explains part of 
       id: 'histo2-input',
       type: 'input-boxes' as const,
       content: `
-      **Applied Recall (exact term answers)** ✍️
+**Applied Recall (exact term answers)** ✍️
 
-      1) Which perspective focuses on unconscious thoughts and conflicts rooted in childhood?
+1) Which perspective focuses on unconscious thoughts and conflicts rooted in childhood?
 
-      2) Which approach combines biological, psychological, and social-cultural levels of analysis?
+2) Which approach combines biological, psychological, and social-cultural levels of analysis?
 
-      3) Which perspective emphasizes free will, personal growth, and fulfilling one's potential?
+3) Which perspective emphasizes free will, personal growth, and fulfilling one's potential?
 
-      Use the exact term from this part.
+Use the exact term from this part.
       `,
       exercise: {
         boxes: 3,
@@ -133,7 +133,7 @@ The perspectives are not competitors that must be ranked. Each explains part of 
       id: 'histo2-dropdown',
       type: 'dropdown-select' as const,
       content: `
-      **Fill in the Blanks** 🔍
+**Fill in the Blanks** 🔍
       `,
       exercise: {
         dropdowns: [
@@ -179,7 +179,7 @@ The perspectives are not competitors that must be ranked. Each explains part of 
       id: 'histo2-applied',
       type: 'multiple-choice' as const,
       content: `
-      **Applied Scenarios** 🎯
+**Applied Scenarios** 🎯
       `,
       exercise: {
         questions: [

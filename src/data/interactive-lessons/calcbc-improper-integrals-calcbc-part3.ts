@@ -137,7 +137,7 @@ $$\\boxed{\\text{Every verdict comes from an antiderivative and a limit}}$$
         correctAnswer: '4',
         acceptableAnswers: ['4', '4.0'],
         hints: ['$\\frac{1}{p-1} = \\frac{1}{3}$ means $p - 1 = 3$.', 'So $p = 4$.'],
-        explanation: '$\\frac{1}{p-1} = \\frac{1}{3} \\implies p - 1 = 3 \\implies p = 4$. Check: $\\int_1^{\\infty} x^{-4}\\,dx = [-\\frac{1}{3}x^{-3}]_1^{\\infty} = 0 + \\frac{1}{3} = \\frac{1}{3}$. \\checkmark'
+        explanation: '$\\frac{1}{p-1} = \\frac{1}{3} \\implies p - 1 = 3 \\implies p = 4$. Check: $\\int_1^{\\infty} x^{-4}\\,dx = [-\\frac{1}{3}x^{-3}]_1^{\\infty} = 0 + \\frac{1}{3} = \\frac{1}{3}$. ✓'
       }
     },
     {

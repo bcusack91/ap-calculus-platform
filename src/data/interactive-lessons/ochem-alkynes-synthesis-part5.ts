@@ -5,33 +5,33 @@ export const oChemAlkynesPart5Data = {
       id: 'ochem-alkynes-synthesis-p5-s1-intro',
       type: 'text' as const,
       content: `
-      # Alkyne Synthesis and Reactions
-      
-      **Part 5 of 7 — Oxidative Cleavage of Alkynes**
-      
-      This part focuses on interpreting cleavage fragments for structure assignment. The goal is to connect vocabulary, curved-arrow reasoning, and product prediction in one workflow.
-      
-      ### Mechanism vocabulary for this part
-      - **dissolving metal reduction**: Na/NH3 gives trans alkene from alkyne
-      - **tautomerization**: enol rearranges to carbonyl form
-      - **hydration**: adds water equivalent across triple bond
-      - **hydroboration-oxidation**: anti-Markovnikov hydration path for terminal alkynes
-      
-      ### Worked reaction example
-      A representative transformation uses **HgSO4, H2SO4, H2O**.
-      
-      1. Identify the governing mechanism: **Markovnikov hydration**.
-      2. Predict the dominant product pattern: **ketone after tautomerization**.
-      3. Justify with a mechanistic note: enol not isolated.
-      
-      Exam tip: state mechanism class before drawing product. It reduces avoidable regio- and stereochemistry errors.
+# Alkyne Synthesis and Reactions
+
+**Part 5 of 7 — Oxidative Cleavage of Alkynes**
+
+This part focuses on interpreting cleavage fragments for structure assignment. The goal is to connect vocabulary, curved-arrow reasoning, and product prediction in one workflow.
+
+### Mechanism vocabulary for this part
+- **dissolving metal reduction**: Na/NH3 gives trans alkene from alkyne
+- **tautomerization**: enol rearranges to carbonyl form
+- **hydration**: adds water equivalent across triple bond
+- **hydroboration-oxidation**: anti-Markovnikov hydration path for terminal alkynes
+
+### Worked reaction example
+A representative transformation uses **HgSO4, H2SO4, H2O**.
+
+1. Identify the governing mechanism: **Markovnikov hydration**.
+2. Predict the dominant product pattern: **ketone after tautomerization**.
+3. Justify with a mechanistic note: enol not isolated.
+
+Exam tip: state mechanism class before drawing product. It reduces avoidable regio- and stereochemistry errors.
       `
     },
     {
       id: 'ochem-alkynes-synthesis-p5-s2-mcq-core',
       type: 'multiple-choice' as const,
       content: `
-      **Mechanism checkpoint (2 questions)**
+**Mechanism checkpoint (2 questions)**
       `,
       exercise: {
         questions: [
@@ -64,34 +64,34 @@ export const oChemAlkynesPart5Data = {
       id: 'ochem-alkynes-synthesis-p5-s3-deep-dive',
       type: 'text' as const,
       content: `
-      ## Deep-Dive: Reaction Pattern Table
-      
-      Use this table as a rapid decision grid.
-      
-      | Reagents | Conditions / Mechanistic Trigger | Product Pattern | Why it works |
-      |---|---|---|---|
-      | HgSO4, H2SO4, H2O | Markovnikov hydration | ketone after tautomerization | enol not isolated |
-      | BH3 then H2O2/NaOH | anti-Markovnikov hydration | aldehyde from terminal alkyne | via enol tautomerization |
-      | NaNH2, liquid NH3 | deprotonates terminal alkyne | acetylide nucleophile formed | requires terminal C-H |
-      | acetylide + 1° alkyl bromide | SN2 C-C bond formation | chain-extended alkyne | avoid 2°/3° substrates |
-      
-      ### Fast interpretation protocol
-      1. Map reagent set to mechanism family.
-      2. Apply regio- or stereochemical rule attached to that family.
-      3. Check whether rearrangement, equilibration, or reversibility changes the major product call.
+## Deep-Dive: Reaction Pattern Table
+
+Use this table as a rapid decision grid.
+
+| Reagents | Conditions / Mechanistic Trigger | Product Pattern | Why it works |
+|---|---|---|---|
+| HgSO4, H2SO4, H2O | Markovnikov hydration | ketone after tautomerization | enol not isolated |
+| BH3 then H2O2/NaOH | anti-Markovnikov hydration | aldehyde from terminal alkyne | via enol tautomerization |
+| NaNH2, liquid NH3 | deprotonates terminal alkyne | acetylide nucleophile formed | requires terminal C-H |
+| acetylide + 1° alkyl bromide | SN2 C-C bond formation | chain-extended alkyne | avoid 2°/3° substrates |
+
+### Fast interpretation protocol
+1. Map reagent set to mechanism family.
+2. Apply regio- or stereochemical rule attached to that family.
+3. Check whether rearrangement, equilibration, or reversibility changes the major product call.
       `
     },
     {
       id: 'ochem-alkynes-synthesis-p5-s4-input',
       type: 'input-boxes' as const,
       content: `
-      **Input Practice — enter exact chemistry terms**
-      
-      1) Term for: Na/NH3 gives trans alkene from alkyne
+**Input Practice — enter exact chemistry terms**
 
-      2) Term for: enol rearranges to carbonyl form
+1) Term for: Na/NH3 gives trans alkene from alkyne
 
-      3) Product pattern expected under HgSO4, H2SO4, H2O
+2) Term for: enol rearranges to carbonyl form
+
+3) Product pattern expected under HgSO4, H2SO4, H2O
       `,
       exercise: {
         boxes: 3,
@@ -106,7 +106,7 @@ export const oChemAlkynesPart5Data = {
       id: 'ochem-alkynes-synthesis-p5-s5-dropdown',
       type: 'dropdown-select' as const,
       content: `
-      **Dropdown matching (3 prompts)**
+**Dropdown matching (3 prompts)**
       `,
       exercise: {
         dropdowns: [
@@ -134,28 +134,28 @@ export const oChemAlkynesPart5Data = {
       id: 'ochem-alkynes-synthesis-p5-s6-strategy',
       type: 'text' as const,
       content: `
-      ## Strategy: Prediction Traps and Exam Techniques
-      
-      ### Common traps in this part
-      - Acetylide alkylation works best with primary halides due to SN2 constraints.
-      - Hydration products are usually carbonyls after tautomerization, not stable enols.
-      - Lindlar and dissolving metal reductions give opposite alkene stereochemistry.
-      
-      ### High-yield exam sequence
-      1. **Read reagents before substrate details** to classify mechanism class quickly.
-      2. **Mark the reactive site** (electrophilic carbon, acidic alpha-carbon, benzylic/allylic position, or aromatic position).
-      3. **Commit to one major-product logic path** before checking answer choices.
-      4. **Audit stereochemistry and regiochemistry last** so you do not lose points on orientation errors.
-      
-      ### Timing technique
-      If two options differ only by orientation or placement, spend 10 seconds restating the governing rule out loud (Markovnikov, anti addition, kinetic control, etc.) before selecting.
+## Strategy: Prediction Traps and Exam Techniques
+
+### Common traps in this part
+- Acetylide alkylation works best with primary halides due to SN2 constraints.
+- Hydration products are usually carbonyls after tautomerization, not stable enols.
+- Lindlar and dissolving metal reductions give opposite alkene stereochemistry.
+
+### High-yield exam sequence
+1. **Read reagents before substrate details** to classify mechanism class quickly.
+2. **Mark the reactive site** (electrophilic carbon, acidic alpha-carbon, benzylic/allylic position, or aromatic position).
+3. **Commit to one major-product logic path** before checking answer choices.
+4. **Audit stereochemistry and regiochemistry last** so you do not lose points on orientation errors.
+
+### Timing technique
+If two options differ only by orientation or placement, spend 10 seconds restating the governing rule out loud (Markovnikov, anti addition, kinetic control, etc.) before selecting.
       `
     },
     {
       id: 'ochem-alkynes-synthesis-p5-s7-mcq-final',
       type: 'multiple-choice' as const,
       content: `
-      **Applied synthesis/mechanism check (2 questions)**
+**Applied synthesis/mechanism check (2 questions)**
       `,
       exercise: {
         questions: [

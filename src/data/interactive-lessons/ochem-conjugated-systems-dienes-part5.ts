@@ -5,33 +5,33 @@ export const oChemConjugatedPart5Data = {
       id: 'ochem-conjugated-systems-dienes-p5-s1-intro',
       type: 'text' as const,
       content: `
-      # Conjugated Systems and Dienes
-      
-      **Part 5 of 7 — Diels-Alder Fundamentals**
-      
-      This part focuses on assigning regio- and stereochemistry in cycloadditions. The goal is to connect vocabulary, curved-arrow reasoning, and product prediction in one workflow.
-      
-      ### Mechanism vocabulary for this part
-      - **kinetic product**: forms faster via lower activation barrier
-      - **thermodynamic product**: more stable product favored at equilibrium
-      - **Diels-Alder reaction**: [4+2] cycloaddition of diene and dienophile
-      - **s-cis conformation**: required diene geometry for Diels-Alder
-      
-      ### Worked reaction example
-      A representative transformation uses **UV isomerization**.
-      
-      1. Identify the governing mechanism: **double-bond geometry change**.
-      2. Predict the dominant product pattern: **conjugated isomer distribution**.
-      3. Justify with a mechanistic note: photochemical pathway.
-      
-      Exam tip: state mechanism class before drawing product. It reduces avoidable regio- and stereochemistry errors.
+# Conjugated Systems and Dienes
+
+**Part 5 of 7 — Diels-Alder Fundamentals**
+
+This part focuses on assigning regio- and stereochemistry in cycloadditions. The goal is to connect vocabulary, curved-arrow reasoning, and product prediction in one workflow.
+
+### Mechanism vocabulary for this part
+- **kinetic product**: forms faster via lower activation barrier
+- **thermodynamic product**: more stable product favored at equilibrium
+- **Diels-Alder reaction**: [4+2] cycloaddition of diene and dienophile
+- **s-cis conformation**: required diene geometry for Diels-Alder
+
+### Worked reaction example
+A representative transformation uses **UV isomerization**.
+
+1. Identify the governing mechanism: **double-bond geometry change**.
+2. Predict the dominant product pattern: **conjugated isomer distribution**.
+3. Justify with a mechanistic note: photochemical pathway.
+
+Exam tip: state mechanism class before drawing product. It reduces avoidable regio- and stereochemistry errors.
       `
     },
     {
       id: 'ochem-conjugated-systems-dienes-p5-s2-mcq-core',
       type: 'multiple-choice' as const,
       content: `
-      **Mechanism checkpoint (2 questions)**
+**Mechanism checkpoint (2 questions)**
       `,
       exercise: {
         questions: [
@@ -64,34 +64,34 @@ export const oChemConjugatedPart5Data = {
       id: 'ochem-conjugated-systems-dienes-p5-s3-deep-dive',
       type: 'text' as const,
       content: `
-      ## Deep-Dive: Reaction Pattern Table
-      
-      Use this table as a rapid decision grid.
-      
-      | Reagents | Conditions / Mechanistic Trigger | Product Pattern | Why it works |
-      |---|---|---|---|
-      | UV isomerization | double-bond geometry change | conjugated isomer distribution | photochemical pathway |
-      | Pd-catalyzed coupling of allylic substrates | allylic substitution | rearranged conjugated product | regioselective catalyst control |
-      | HBr, low temperature | electrophilic addition to conjugated diene | 1,2-product favored | kinetic control |
-      | HBr, higher temperature | reversible addition | 1,4-product favored | thermodynamic control |
-      
-      ### Fast interpretation protocol
-      1. Map reagent set to mechanism family.
-      2. Apply regio- or stereochemical rule attached to that family.
-      3. Check whether rearrangement, equilibration, or reversibility changes the major product call.
+## Deep-Dive: Reaction Pattern Table
+
+Use this table as a rapid decision grid.
+
+| Reagents | Conditions / Mechanistic Trigger | Product Pattern | Why it works |
+|---|---|---|---|
+| UV isomerization | double-bond geometry change | conjugated isomer distribution | photochemical pathway |
+| Pd-catalyzed coupling of allylic substrates | allylic substitution | rearranged conjugated product | regioselective catalyst control |
+| HBr, low temperature | electrophilic addition to conjugated diene | 1,2-product favored | kinetic control |
+| HBr, higher temperature | reversible addition | 1,4-product favored | thermodynamic control |
+
+### Fast interpretation protocol
+1. Map reagent set to mechanism family.
+2. Apply regio- or stereochemical rule attached to that family.
+3. Check whether rearrangement, equilibration, or reversibility changes the major product call.
       `
     },
     {
       id: 'ochem-conjugated-systems-dienes-p5-s4-input',
       type: 'input-boxes' as const,
       content: `
-      **Input Practice — enter exact chemistry terms**
-      
-      1) Term for: forms faster via lower activation barrier
+**Input Practice — enter exact chemistry terms**
 
-      2) Term for: more stable product favored at equilibrium
+1) Term for: forms faster via lower activation barrier
 
-      3) Product pattern expected under UV isomerization
+2) Term for: more stable product favored at equilibrium
+
+3) Product pattern expected under UV isomerization
       `,
       exercise: {
         boxes: 3,
@@ -106,7 +106,7 @@ export const oChemConjugatedPart5Data = {
       id: 'ochem-conjugated-systems-dienes-p5-s5-dropdown',
       type: 'dropdown-select' as const,
       content: `
-      **Dropdown matching (3 prompts)**
+**Dropdown matching (3 prompts)**
       `,
       exercise: {
         dropdowns: [
@@ -134,28 +134,28 @@ export const oChemConjugatedPart5Data = {
       id: 'ochem-conjugated-systems-dienes-p5-s6-strategy',
       type: 'text' as const,
       content: `
-      ## Strategy: Prediction Traps and Exam Techniques
-      
-      ### Common traps in this part
-      - 1,2 and 1,4 products can both form from the same allylic intermediate.
-      - Temperature can switch dominant product by kinetic vs thermodynamic control.
-      - Diels-Alder requires diene in s-cis conformation.
-      
-      ### High-yield exam sequence
-      1. **Read reagents before substrate details** to classify mechanism class quickly.
-      2. **Mark the reactive site** (electrophilic carbon, acidic alpha-carbon, benzylic/allylic position, or aromatic position).
-      3. **Commit to one major-product logic path** before checking answer choices.
-      4. **Audit stereochemistry and regiochemistry last** so you do not lose points on orientation errors.
-      
-      ### Timing technique
-      If two options differ only by orientation or placement, spend 10 seconds restating the governing rule out loud (Markovnikov, anti addition, kinetic control, etc.) before selecting.
+## Strategy: Prediction Traps and Exam Techniques
+
+### Common traps in this part
+- 1,2 and 1,4 products can both form from the same allylic intermediate.
+- Temperature can switch dominant product by kinetic vs thermodynamic control.
+- Diels-Alder requires diene in s-cis conformation.
+
+### High-yield exam sequence
+1. **Read reagents before substrate details** to classify mechanism class quickly.
+2. **Mark the reactive site** (electrophilic carbon, acidic alpha-carbon, benzylic/allylic position, or aromatic position).
+3. **Commit to one major-product logic path** before checking answer choices.
+4. **Audit stereochemistry and regiochemistry last** so you do not lose points on orientation errors.
+
+### Timing technique
+If two options differ only by orientation or placement, spend 10 seconds restating the governing rule out loud (Markovnikov, anti addition, kinetic control, etc.) before selecting.
       `
     },
     {
       id: 'ochem-conjugated-systems-dienes-p5-s7-mcq-final',
       type: 'multiple-choice' as const,
       content: `
-      **Applied synthesis/mechanism check (2 questions)**
+**Applied synthesis/mechanism check (2 questions)**
       `,
       exercise: {
         questions: [

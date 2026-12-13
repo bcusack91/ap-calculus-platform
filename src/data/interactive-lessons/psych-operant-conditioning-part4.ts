@@ -97,15 +97,15 @@ Best strategy: start with continuous reinforcement to teach a new behavior, then
       id: 'oper4-s4-input',
       type: 'input-boxes' as const,
       content: `
-      **Applied Recall** ✍️
+**Applied Recall** ✍️
 
-      1) Which schedule produces the highest resistance to extinction? (two words, abbreviation accepted)
+1) Which schedule produces the highest resistance to extinction? (two words, abbreviation accepted)
 
-      2) "Ratio" schedules are based on ___ of responses. (one word)
+2) "Ratio" schedules are based on ___ of responses. (one word)
 
-      3) What pattern does a fixed-interval schedule produce? (one word — sounds like a seashell shape)
+3) What pattern does a fixed-interval schedule produce? (one word — sounds like a seashell shape)
 
-      Type the exact term.
+Type the exact term.
       `,
       exercise: {
         boxes: 3,
@@ -120,7 +120,7 @@ Best strategy: start with continuous reinforcement to teach a new behavior, then
       id: 'oper4-s5-dropdown',
       type: 'dropdown-select' as const,
       content: `
-      **Match the Concepts** 🔍
+**Match the Concepts** 🔍
       `,
       exercise: {
         dropdowns: [
@@ -168,7 +168,7 @@ Best strategy: start with continuous reinforcement to teach a new behavior, then
       id: 'oper4-s7-applied',
       type: 'multiple-choice' as const,
       content: `
-      **Applied Scenarios** 🎯
+**Applied Scenarios** 🎯
       `,
       exercise: {
         questions: [

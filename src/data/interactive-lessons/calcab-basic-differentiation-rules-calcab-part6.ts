@@ -170,7 +170,7 @@ Speed is always non-negative. The particle speeds up when $v(t) \\cdot a(t) > 0$
           'Set $a(t) = 0$: $6t = 0$, so $t = 0$.',
           'Speed $= |v(0)| = |3(0)^2 - 12| = |-12| = ?$'
         ],
-        explanation: '$v(t) = 3t^2 - 12$, $a(t) = 6t$.\\n\\n$a(t) = 0$ when $t = 0$.\\n\\n$v(0) = 3(0)^2 - 12 = -12$.\\n\\nSpeed $= |v(0)| = |-12| = 12$.'
+        explanation: '$v(t) = 3t^2 - 12$, $a(t) = 6t$.\n\n$a(t) = 0$ when $t = 0$.\n\n$v(0) = 3(0)^2 - 12 = -12$.\n\nSpeed $= |v(0)| = |-12| = 12$.'
       }
     },
     {

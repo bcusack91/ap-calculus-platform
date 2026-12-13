@@ -197,7 +197,7 @@ Similar triangles: $\\frac{r}{h} = \\frac{3}{6} = \\frac{1}{2}$, so $r = \\frac{
           '$\\frac{dA}{dt} = 2\\pi r \\cdot \\frac{dr}{dt}$.',
           'Substitute $r = 5$ and $\\frac{dr}{dt} = 3$: $\\frac{dA}{dt} = 2\\pi(5)(3)$.'
         ],
-        explanation: '$\\frac{dA}{dt} = 2\\pi r \\frac{dr}{dt} = 2\\pi(5)(3) = 30\\pi$.\\n\\nThe coefficient of $\\pi$ is $30$.'
+        explanation: '$\\frac{dA}{dt} = 2\\pi r \\frac{dr}{dt} = 2\\pi(5)(3) = 30\\pi$.\n\nThe coefficient of $\\pi$ is $30$.'
       }
     },
     {

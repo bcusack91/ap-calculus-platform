@@ -90,7 +90,7 @@ export const calcabExpModelsPart6Data = {
             options: ['$dy/dt = ky$', '$dy/dt = k(40 - y)$', '$dy/dt = 40 - kt$', '$dy/dt = ky(40 - y)$'],
             correctAnswers: ['$dy/dt = k(40 - y)$'],
             hints: ['"How far below 40 mg" is the gap $40 - y$.'],
-            explanation: 'The rate is proportional to the gap $40 - y$, so $dy/dt = k(40 - y)$ with $k > 0$. $ky$ ignores the 40 mg limit, $40 - kt$ depends on time instead of the gap, and $ky(40 - y)$ is jointly proportional to $y$ and the gap, which the statement does not say.'
+            explanation: 'The rate is proportional to the gap $40 - y$, so $dy/dt = k(40 - y)$ with $k > 0$. $ky$ ignores the 40 mg limit, $dy/dt = 40 - kt$ depends on time instead of the gap, and $ky(40 - y)$ is jointly proportional to $y$ and the gap, which the statement does not say.'
           },
           {
             label: '"A hot pizza cools toward room temperature." The rate of cooling _____ over time.',

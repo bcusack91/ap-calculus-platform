@@ -180,7 +180,7 @@ For $f(x) = x^4 - 4x^3$: $f'(x) = 4x^2(x-3)$
           '$f\'(x) = 6x^2 - 18x + 12 = 6(x^2 - 3x + 2)$.',
           'Factor: $6(x-1)(x-2) = 0$.'
         ],
-        explanation: '$f\'(x) = 6x^2 - 18x + 12 = 6(x-1)(x-2) = 0$.\\n\\nCritical points at $x = 1$ and $x = 2$. That is 2 critical points.'
+        explanation: '$f\'(x) = 6x^2 - 18x + 12 = 6(x-1)(x-2) = 0$.\n\nCritical points at $x = 1$ and $x = 2$. That is 2 critical points.'
       }
     },
     {

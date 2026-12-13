@@ -5,33 +5,33 @@ export const oChemStereoPart2Data = {
       id: 'ochem-stereochemistry-chirality-p2-s1-intro',
       type: 'text' as const,
       content: `
-      # Stereochemistry and Chirality
-      
-      **Part 2 of 7 — R/S Assignment**
-      
-      This part focuses on assigning absolute configuration quickly under exam timing. The goal is to connect vocabulary, curved-arrow reasoning, and product prediction in one workflow.
-      
-      ### Mechanism vocabulary for this part
-      - **R/S configuration**: absolute stereochemical descriptor from CIP ranking
-      - **enantiomers**: non-superimposable mirror-image stereoisomers
-      - **diastereomers**: stereoisomers that are not mirror images
-      - **meso compound**: achiral molecule containing stereocenters and internal symmetry
-      
-      ### Worked reaction example
-      A representative transformation uses **SN1 at stereocenter**.
-      
-      1. Identify the governing mechanism: **carbocation pathway**.
-      2. Predict the dominant product pattern: **partial racemization**.
-      3. Justify with a mechanistic note: both faces can be attacked.
-      
-      Exam tip: state mechanism class before drawing product. It reduces avoidable regio- and stereochemistry errors.
+# Stereochemistry and Chirality
+
+**Part 2 of 7 — R/S Assignment**
+
+This part focuses on assigning absolute configuration quickly under exam timing. The goal is to connect vocabulary, curved-arrow reasoning, and product prediction in one workflow.
+
+### Mechanism vocabulary for this part
+- **R/S configuration**: absolute stereochemical descriptor from CIP ranking
+- **enantiomers**: non-superimposable mirror-image stereoisomers
+- **diastereomers**: stereoisomers that are not mirror images
+- **meso compound**: achiral molecule containing stereocenters and internal symmetry
+
+### Worked reaction example
+A representative transformation uses **SN1 at stereocenter**.
+
+1. Identify the governing mechanism: **carbocation pathway**.
+2. Predict the dominant product pattern: **partial racemization**.
+3. Justify with a mechanistic note: both faces can be attacked.
+
+Exam tip: state mechanism class before drawing product. It reduces avoidable regio- and stereochemistry errors.
       `
     },
     {
       id: 'ochem-stereochemistry-chirality-p2-s2-mcq-core',
       type: 'multiple-choice' as const,
       content: `
-      **Mechanism checkpoint (2 questions)**
+**Mechanism checkpoint (2 questions)**
       `,
       exercise: {
         questions: [
@@ -64,34 +64,34 @@ export const oChemStereoPart2Data = {
       id: 'ochem-stereochemistry-chirality-p2-s3-deep-dive',
       type: 'text' as const,
       content: `
-      ## Deep-Dive: Reaction Pattern Table
-      
-      Use this table as a rapid decision grid.
-      
-      | Reagents | Conditions / Mechanistic Trigger | Product Pattern | Why it works |
-      |---|---|---|---|
-      | SN1 at stereocenter | carbocation pathway | partial racemization | both faces can be attacked |
-      | Br2 addition to alkene | anti addition via halonium | trans vicinal dibromide | stereospecific anti outcome |
-      | OsO4 dihydroxylation | syn addition | cis vicinal diol | concerted oxygen delivery |
-      | epoxidation then acid opening | stereochemical relay | anti diol after opening | regioselective protonated epoxide attack |
-      
-      ### Fast interpretation protocol
-      1. Map reagent set to mechanism family.
-      2. Apply regio- or stereochemical rule attached to that family.
-      3. Check whether rearrangement, equilibration, or reversibility changes the major product call.
+## Deep-Dive: Reaction Pattern Table
+
+Use this table as a rapid decision grid.
+
+| Reagents | Conditions / Mechanistic Trigger | Product Pattern | Why it works |
+|---|---|---|---|
+| SN1 at stereocenter | carbocation pathway | partial racemization | both faces can be attacked |
+| Br2 addition to alkene | anti addition via halonium | trans vicinal dibromide | stereospecific anti outcome |
+| OsO4 dihydroxylation | syn addition | cis vicinal diol | concerted oxygen delivery |
+| epoxidation then acid opening | stereochemical relay | anti diol after opening | regioselective protonated epoxide attack |
+
+### Fast interpretation protocol
+1. Map reagent set to mechanism family.
+2. Apply regio- or stereochemical rule attached to that family.
+3. Check whether rearrangement, equilibration, or reversibility changes the major product call.
       `
     },
     {
       id: 'ochem-stereochemistry-chirality-p2-s4-input',
       type: 'input-boxes' as const,
       content: `
-      **Input Practice — enter exact chemistry terms**
-      
-      1) Term for: absolute stereochemical descriptor from CIP ranking
+**Input Practice — enter exact chemistry terms**
 
-      2) Term for: non-superimposable mirror-image stereoisomers
+1) Term for: absolute stereochemical descriptor from CIP ranking
 
-      3) Product pattern expected under SN1 at stereocenter
+2) Term for: non-superimposable mirror-image stereoisomers
+
+3) Product pattern expected under SN1 at stereocenter
       `,
       exercise: {
         boxes: 3,
@@ -106,7 +106,7 @@ export const oChemStereoPart2Data = {
       id: 'ochem-stereochemistry-chirality-p2-s5-dropdown',
       type: 'dropdown-select' as const,
       content: `
-      **Dropdown matching (3 prompts)**
+**Dropdown matching (3 prompts)**
       `,
       exercise: {
         dropdowns: [
@@ -134,28 +134,28 @@ export const oChemStereoPart2Data = {
       id: 'ochem-stereochemistry-chirality-p2-s6-strategy',
       type: 'text' as const,
       content: `
-      ## Strategy: Prediction Traps and Exam Techniques
-      
-      ### Common traps in this part
-      - Meso compounds are optically inactive despite stereocenters.
-      - Stereoselective and stereospecific are related but not identical terms.
-      - Conformational preference can dominate observed stereochemical product ratio.
-      
-      ### High-yield exam sequence
-      1. **Read reagents before substrate details** to classify mechanism class quickly.
-      2. **Mark the reactive site** (electrophilic carbon, acidic alpha-carbon, benzylic/allylic position, or aromatic position).
-      3. **Commit to one major-product logic path** before checking answer choices.
-      4. **Audit stereochemistry and regiochemistry last** so you do not lose points on orientation errors.
-      
-      ### Timing technique
-      If two options differ only by orientation or placement, spend 10 seconds restating the governing rule out loud (Markovnikov, anti addition, kinetic control, etc.) before selecting.
+## Strategy: Prediction Traps and Exam Techniques
+
+### Common traps in this part
+- Meso compounds are optically inactive despite stereocenters.
+- Stereoselective and stereospecific are related but not identical terms.
+- Conformational preference can dominate observed stereochemical product ratio.
+
+### High-yield exam sequence
+1. **Read reagents before substrate details** to classify mechanism class quickly.
+2. **Mark the reactive site** (electrophilic carbon, acidic alpha-carbon, benzylic/allylic position, or aromatic position).
+3. **Commit to one major-product logic path** before checking answer choices.
+4. **Audit stereochemistry and regiochemistry last** so you do not lose points on orientation errors.
+
+### Timing technique
+If two options differ only by orientation or placement, spend 10 seconds restating the governing rule out loud (Markovnikov, anti addition, kinetic control, etc.) before selecting.
       `
     },
     {
       id: 'ochem-stereochemistry-chirality-p2-s7-mcq-final',
       type: 'multiple-choice' as const,
       content: `
-      **Applied synthesis/mechanism check (2 questions)**
+**Applied synthesis/mechanism check (2 questions)**
       `,
       exercise: {
         questions: [

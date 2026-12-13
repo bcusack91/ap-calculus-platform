@@ -152,7 +152,7 @@ $$\\boxed{f' > 0: \\uparrow \\quad f' < 0: \\downarrow \\quad f'' > 0: \\cup \\q
           'Set $f\'(x) = 0$: $x^2 = 4$, $x = 2$ (since $x > 0$).',
           'Evaluate: $f(2) = 2 + \\frac{4}{2}$.'
         ],
-        explanation: '$f\'(x) = 1 - 4/x^2 = 0 \\Rightarrow x = 2$.\\n\\n$f\'\'(x) = 8/x^3$. $f\'\'(2) = 1 > 0$: confirmed minimum.\\n\\n$f(2) = 2 + 2 = 4$.'
+        explanation: '$f\'(x) = 1 - 4/x^2 = 0 \\Rightarrow x = 2$.\n\n$f\'\'(x) = 8/x^3$. $f\'\'(2) = 1 > 0$: confirmed minimum.\n\n$f(2) = 2 + 2 = 4$.'
       }
     },
     {

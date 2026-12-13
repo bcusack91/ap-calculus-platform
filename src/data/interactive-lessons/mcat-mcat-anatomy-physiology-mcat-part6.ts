@@ -138,7 +138,7 @@ Normal ~45%. ↑ in dehydration or polycythemia (more EPO at altitude); ↓ in a
 </details>
 
 <details>
-<summary><b>Example 3: Track $CO_{2}$ in the blood</b></summary>
+<summary><b>Example 3: Track CO₂ in the blood</b></summary>
 
 **Question:** In a systemic capillary, $CO_{2}$ produced by tissue enters an RBC. Trace the chemistry and name the ion movement that follows.
 

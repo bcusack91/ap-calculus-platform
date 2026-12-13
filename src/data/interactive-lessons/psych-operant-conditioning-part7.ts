@@ -100,15 +100,15 @@ Not all behaviors are equally easy to condition:
       id: 'oper7-s4-input',
       type: 'input-boxes' as const,
       content: `
-      **Applied Recall** ✍️
+**Applied Recall** ✍️
 
-      1) Tolman demonstrated that rats form ___ ___ of maze layouts. (two words)
+1) Tolman demonstrated that rats form ___ ___ of maze layouts. (two words)
 
-      2) Learning that occurs without observable behavior change is called ___ learning. (one word)
+2) Learning that occurs without observable behavior change is called ___ learning. (one word)
 
-      3) When animals revert to instinctive behaviors despite training, this is called instinctive ___. (one word)
+3) When animals revert to instinctive behaviors despite training, this is called instinctive ___. (one word)
 
-      Type the exact term.
+Type the exact term.
       `,
       exercise: {
         boxes: 3,
@@ -123,7 +123,7 @@ Not all behaviors are equally easy to condition:
       id: 'oper7-s5-dropdown',
       type: 'dropdown-select' as const,
       content: `
-      **Match the Concepts** 🔍
+**Match the Concepts** 🔍
       `,
       exercise: {
         dropdowns: [
@@ -171,7 +171,7 @@ Not all behaviors are equally easy to condition:
       id: 'oper7-s7-applied',
       type: 'multiple-choice' as const,
       content: `
-      **Applied Scenarios** 🎯
+**Applied Scenarios** 🎯
       `,
       exercise: {
         questions: [

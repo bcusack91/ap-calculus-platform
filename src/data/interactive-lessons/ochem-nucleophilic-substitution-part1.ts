@@ -5,33 +5,33 @@ export const oChemSNPart1Data = {
       id: 'ochem-nucleophilic-substitution-p1-s1-intro',
       type: 'text' as const,
       content: `
-      # Nucleophilic Substitution
-      
-      **Part 1 of 7 — SN1 and SN2 Foundations**
-      
-      This part focuses on choosing between concerted and stepwise substitution pathways. The goal is to connect vocabulary, curved-arrow reasoning, and product prediction in one workflow.
-      
-      ### Mechanism vocabulary for this part
-      - **SN2**: one-step backside attack with inversion
-      - **SN1**: two-step substitution through carbocation intermediate
-      - **leaving group**: group that departs with electron pair
-      - **nucleophile strength**: reactivity of electron pair donor toward electrophile
-      
-      ### Worked reaction example
-      A representative transformation uses **1° alkyl bromide + NaCN in DMSO**.
-      
-      1. Identify the governing mechanism: **SN2**.
-      2. Predict the dominant product pattern: **nitrile substitution product**.
-      3. Justify with a mechanistic note: strong nucleophile + aprotic solvent.
-      
-      Exam tip: state mechanism class before drawing product. It reduces avoidable regio- and stereochemistry errors.
+# Nucleophilic Substitution
+
+**Part 1 of 7 — SN1 and SN2 Foundations**
+
+This part focuses on choosing between concerted and stepwise substitution pathways. The goal is to connect vocabulary, curved-arrow reasoning, and product prediction in one workflow.
+
+### Mechanism vocabulary for this part
+- **SN2**: one-step backside attack with inversion
+- **SN1**: two-step substitution through carbocation intermediate
+- **leaving group**: group that departs with electron pair
+- **nucleophile strength**: reactivity of electron pair donor toward electrophile
+
+### Worked reaction example
+A representative transformation uses **1° alkyl bromide + NaCN in DMSO**.
+
+1. Identify the governing mechanism: **SN2**.
+2. Predict the dominant product pattern: **nitrile substitution product**.
+3. Justify with a mechanistic note: strong nucleophile + aprotic solvent.
+
+Exam tip: state mechanism class before drawing product. It reduces avoidable regio- and stereochemistry errors.
       `
     },
     {
       id: 'ochem-nucleophilic-substitution-p1-s2-mcq-core',
       type: 'multiple-choice' as const,
       content: `
-      **Mechanism checkpoint (2 questions)**
+**Mechanism checkpoint (2 questions)**
       `,
       exercise: {
         questions: [
@@ -64,34 +64,34 @@ export const oChemSNPart1Data = {
       id: 'ochem-nucleophilic-substitution-p1-s3-deep-dive',
       type: 'text' as const,
       content: `
-      ## Deep-Dive: Reaction Pattern Table
-      
-      Use this table as a rapid decision grid.
-      
-      | Reagents | Conditions / Mechanistic Trigger | Product Pattern | Why it works |
-      |---|---|---|---|
-      | 1° alkyl bromide + NaCN in DMSO | SN2 | nitrile substitution product | strong nucleophile + aprotic solvent |
-      | 3° alkyl chloride in H2O | SN1 solvolysis | tertiary alcohol substitution | carbocation intermediate |
-      | 2° substrate + NaI in acetone | Finkelstein-type substitution | alkyl iodide | driven by precipitation |
-      | benzyl halide + methanol | substitution at benzylic center | ether product | resonance stabilizes intermediate |
-      
-      ### Fast interpretation protocol
-      1. Map reagent set to mechanism family.
-      2. Apply regio- or stereochemical rule attached to that family.
-      3. Check whether rearrangement, equilibration, or reversibility changes the major product call.
+## Deep-Dive: Reaction Pattern Table
+
+Use this table as a rapid decision grid.
+
+| Reagents | Conditions / Mechanistic Trigger | Product Pattern | Why it works |
+|---|---|---|---|
+| 1° alkyl bromide + NaCN in DMSO | SN2 | nitrile substitution product | strong nucleophile + aprotic solvent |
+| 3° alkyl chloride in H2O | SN1 solvolysis | tertiary alcohol substitution | carbocation intermediate |
+| 2° substrate + NaI in acetone | Finkelstein-type substitution | alkyl iodide | driven by precipitation |
+| benzyl halide + methanol | substitution at benzylic center | ether product | resonance stabilizes intermediate |
+
+### Fast interpretation protocol
+1. Map reagent set to mechanism family.
+2. Apply regio- or stereochemical rule attached to that family.
+3. Check whether rearrangement, equilibration, or reversibility changes the major product call.
       `
     },
     {
       id: 'ochem-nucleophilic-substitution-p1-s4-input',
       type: 'input-boxes' as const,
       content: `
-      **Input Practice — enter exact chemistry terms**
-      
-      1) Term for: one-step backside attack with inversion
+**Input Practice — enter exact chemistry terms**
 
-      2) Term for: two-step substitution through carbocation intermediate
+1) Term for: one-step backside attack with inversion
 
-      3) Product pattern expected under 1° alkyl bromide + NaCN in DMSO
+2) Term for: two-step substitution through carbocation intermediate
+
+3) Product pattern expected under 1° alkyl bromide + NaCN in DMSO
       `,
       exercise: {
         boxes: 3,
@@ -106,7 +106,7 @@ export const oChemSNPart1Data = {
       id: 'ochem-nucleophilic-substitution-p1-s5-dropdown',
       type: 'dropdown-select' as const,
       content: `
-      **Dropdown matching (3 prompts)**
+**Dropdown matching (3 prompts)**
       `,
       exercise: {
         dropdowns: [
@@ -134,28 +134,28 @@ export const oChemSNPart1Data = {
       id: 'ochem-nucleophilic-substitution-p1-s6-strategy',
       type: 'text' as const,
       content: `
-      ## Strategy: Prediction Traps and Exam Techniques
-      
-      ### Common traps in this part
-      - Strong nucleophile does not guarantee SN2 on heavily hindered substrates.
-      - SN1 stereochemistry often trends toward racemization, not full inversion.
-      - Solvent effects can reverse expected nucleophile ordering.
-      
-      ### High-yield exam sequence
-      1. **Read reagents before substrate details** to classify mechanism class quickly.
-      2. **Mark the reactive site** (electrophilic carbon, acidic alpha-carbon, benzylic/allylic position, or aromatic position).
-      3. **Commit to one major-product logic path** before checking answer choices.
-      4. **Audit stereochemistry and regiochemistry last** so you do not lose points on orientation errors.
-      
-      ### Timing technique
-      If two options differ only by orientation or placement, spend 10 seconds restating the governing rule out loud (Markovnikov, anti addition, kinetic control, etc.) before selecting.
+## Strategy: Prediction Traps and Exam Techniques
+
+### Common traps in this part
+- Strong nucleophile does not guarantee SN2 on heavily hindered substrates.
+- SN1 stereochemistry often trends toward racemization, not full inversion.
+- Solvent effects can reverse expected nucleophile ordering.
+
+### High-yield exam sequence
+1. **Read reagents before substrate details** to classify mechanism class quickly.
+2. **Mark the reactive site** (electrophilic carbon, acidic alpha-carbon, benzylic/allylic position, or aromatic position).
+3. **Commit to one major-product logic path** before checking answer choices.
+4. **Audit stereochemistry and regiochemistry last** so you do not lose points on orientation errors.
+
+### Timing technique
+If two options differ only by orientation or placement, spend 10 seconds restating the governing rule out loud (Markovnikov, anti addition, kinetic control, etc.) before selecting.
       `
     },
     {
       id: 'ochem-nucleophilic-substitution-p1-s7-mcq-final',
       type: 'multiple-choice' as const,
       content: `
-      **Applied synthesis/mechanism check (2 questions)**
+**Applied synthesis/mechanism check (2 questions)**
       `,
       exercise: {
         questions: [

@@ -200,7 +200,7 @@ Given a GRAPH of $f'(x)$, determine features of $f(x)$:
           'Substitute $x = 1$ into $f(x) = x^3 - 3x^2 - 9x + 5$.',
           '$f(1) = 1 - 3 - 9 + 5$.'
         ],
-        explanation: '$f(1) = 1 - 3 - 9 + 5 = -6$.\\n\\nThe inflection point is at $(1, -6)$.'
+        explanation: '$f(1) = 1 - 3 - 9 + 5 = -6$.\n\nThe inflection point is at $(1, -6)$.'
       }
     },
     {

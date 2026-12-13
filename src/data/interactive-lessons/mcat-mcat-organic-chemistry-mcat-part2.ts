@@ -97,11 +97,11 @@ export const mcatOrgChemPart2Data = {
 
 **Question:** Predict the main product(s) when 2-bromopropane is treated with potassium ethoxide (KOEt) in ethanol at 75°C:
 <pre>
-       $CH_{3}$
+       CH₃
        |
     H-C-Br  + KOEt (excess) → ?
        |
-       $CH_{3}$
+       CH₃
 </pre>
 
 **Solution:**
@@ -125,7 +125,7 @@ export const mcatOrgChemPart2Data = {
 <pre>
      Br
      |
-  $(ring)-C-CH_{3}$
+  (ring)-C-CH₃
      |
      H
 </pre>
@@ -153,7 +153,7 @@ export const mcatOrgChemPart2Data = {
 <pre>
          |Br       4-step:
       /  \         1. Identify chiral center at C1 (2° carbon bearing Br)
-      \  /         2. $CN^{-}$ is strong, DMSO is polar aprotic
+      \  /         2. CN⁻ is strong, DMSO is polar aprotic
       (ring)       3. BUT the cyclohexane ring creates steric hindrance
                    4. SN2 still wins: backside attack occurs
 </pre>

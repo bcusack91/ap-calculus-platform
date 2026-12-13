@@ -5,33 +5,33 @@ export const psychClassicalPart6Data = {
       id: 'class6-s1-intro',
       type: 'text' as const,
       content: `
-      # 🧠 Classical Conditioning
+# 🧠 Classical Conditioning
 
-      **Part 6 of 7 — Problem-Solving Workshop**
+**Part 6 of 7 — Problem-Solving Workshop**
 
-      This part trains you to analyze novel scenarios like the AP exam requires. You'll practice identifying conditioning components, reading conditioning studies, and predicting outcomes.
+This part trains you to analyze novel scenarios like the AP exam requires. You'll practice identifying conditioning components, reading conditioning studies, and predicting outcomes.
 
-      ### Core Skills
-      - **Identifying UCS, UCR, CS, CR in novel scenarios**: the most common AP question type for this topic
-      - **Evaluating classical conditioning experiments**: recognizing the controls and variables a sound study includes
-      - **Predicting generalization and discrimination**: determining how a conditioned response will spread or narrow
-      - **Analyzing real-world conditioning**: applying concepts to everyday situations like advertising, phobias, and therapy
+### Core Skills
+- **Identifying UCS, UCR, CS, CR in novel scenarios**: the most common AP question type for this topic
+- **Evaluating classical conditioning experiments**: recognizing the controls and variables a sound study includes
+- **Predicting generalization and discrimination**: determining how a conditioned response will spread or narrow
+- **Analyzing real-world conditioning**: applying concepts to everyday situations like advertising, phobias, and therapy
 
-      ### The AP Question Formula
-      Most AP classical conditioning questions follow this pattern:
-      1. A scenario describes a stimulus paired with another stimulus
-      2. An organism develops a new response to the first stimulus
-      3. You must label the components and/or predict what happens next
+### The AP Question Formula
+Most AP classical conditioning questions follow this pattern:
+1. A scenario describes a stimulus paired with another stimulus
+2. An organism develops a new response to the first stimulus
+3. You must label the components and/or predict what happens next
 
-      ### Why This Matters
-      The AP exam rarely asks you to simply define terms — it asks you to APPLY them. This workshop builds that skill.
+### Why This Matters
+The AP exam rarely asks you to simply define terms — it asks you to APPLY them. This workshop builds that skill.
       `
     },
     {
       id: 'class6-s2-check',
       type: 'multiple-choice' as const,
       content: `
-      **Concept Check** 🎯
+**Concept Check** 🎯
       `,
       exercise: {
         questions: [
@@ -64,54 +64,54 @@ export const psychClassicalPart6Data = {
       id: 'class6-s3-deep',
       type: 'text' as const,
       content: `
-      ## Deep Dive: Scenario Analysis Practice
+## Deep Dive: Scenario Analysis Practice
 
-      ### Worked Example: The Dentist Scenario
+### Worked Example: The Dentist Scenario
 
-      "Every time 5-year-old Sam visits the dentist, the drill makes a loud, painful noise. Now Sam feels anxious just walking into the dentist's waiting room."
+"Every time 5-year-old Sam visits the dentist, the drill makes a loud, painful noise. Now Sam feels anxious just walking into the dentist's waiting room."
 
-      | Component | Identification | Reasoning |
-      |---|---|---|
-      | UCS | Loud, painful drill noise | Naturally causes distress — no learning needed |
-      | UCR | Pain/fear from drill | Natural response to the painful noise |
-      | NS → CS | Dentist's waiting room | Was neutral, now triggers anxiety after association |
-      | CR | Anxiety in waiting room | Learned response to the previously neutral room |
+| Component | Identification | Reasoning |
+|---|---|---|
+| UCS | Loud, painful drill noise | Naturally causes distress — no learning needed |
+| UCR | Pain/fear from drill | Natural response to the painful noise |
+| NS → CS | Dentist's waiting room | Was neutral, now triggers anxiety after association |
+| CR | Anxiety in waiting room | Learned response to the previously neutral room |
 
-      ### Predicting What Happens Next
+### Predicting What Happens Next
 
-      | Scenario | Prediction | Concept |
-      |---|---|---|
-      | Sam visits dentist 10 times with no drill | Anxiety gradually fades | Extinction |
-      | After 6 months, Sam returns to dentist | Brief anxiety returns | Spontaneous recovery |
-      | Sam feels anxious in ANY doctor's office | Anxiety spreads to similar settings | Generalization |
-      | Sam is anxious at dentist but NOT at pediatrician | He distinguishes the two | Discrimination |
+| Scenario | Prediction | Concept |
+|---|---|---|
+| Sam visits dentist 10 times with no drill | Anxiety gradually fades | Extinction |
+| After 6 months, Sam returns to dentist | Brief anxiety returns | Spontaneous recovery |
+| Sam feels anxious in ANY doctor's office | Anxiety spreads to similar settings | Generalization |
+| Sam is anxious at dentist but NOT at pediatrician | He distinguishes the two | Discrimination |
 
-      ### Evaluating a Conditioning Experiment
+### Evaluating a Conditioning Experiment
 
-      | Element | What a sound study includes |
-      |---|---|
-      | Independent variable | The CS-UCS pairing (present or absent) |
-      | Dependent variable | The strength/presence of the CR |
-      | Control group | Group that receives CS without UCS pairing |
-      | Random assignment | Participants randomly assigned to groups |
-      | Operational definition | How you measure the CR (e.g., salivation volume, galvanic skin response) |
+| Element | What a sound study includes |
+|---|---|
+| Independent variable | The CS-UCS pairing (present or absent) |
+| Dependent variable | The strength/presence of the CR |
+| Control group | Group that receives CS without UCS pairing |
+| Random assignment | Participants randomly assigned to groups |
+| Operational definition | How you measure the CR (e.g., salivation volume, galvanic skin response) |
       `
     },
     {
       id: 'class6-s4-input',
       type: 'input-boxes' as const,
       content: `
-      **Applied Recall (exact term answers)** ✍️
+**Applied Recall (exact term answers)** ✍️
 
-      Scenario: "A child who was stung by a bee now cries when seeing any flying insect."
+Scenario: "A child who was stung by a bee now cries when seeing any flying insect."
 
-      1) The bee sting is the _____ (abbreviation)
+1) The bee sting is the _____ (abbreviation)
 
-      2) Crying at the sight of any flying insect demonstrates _____
+2) Crying at the sight of any flying insect demonstrates _____
 
-      3) If the child learns to fear bees but NOT butterflies, this shows _____
+3) If the child learns to fear bees but NOT butterflies, this shows _____
 
-      Use the exact vocabulary term from this topic.
+Use the exact vocabulary term from this topic.
       `,
       exercise: {
         boxes: 3,
@@ -127,7 +127,7 @@ export const psychClassicalPart6Data = {
       id: 'class6-s5-dropdown',
       type: 'dropdown-select' as const,
       content: `
-      **Model Matching** 🔎
+**Model Matching** 🔎
       `,
       exercise: {
         dropdowns: [
@@ -155,26 +155,26 @@ export const psychClassicalPart6Data = {
       id: 'class6-s6-strategy',
       type: 'text' as const,
       content: `
-      ## Common Misconceptions and Exam Strategy
+## Common Misconceptions and Exam Strategy
 
-      ### Misconceptions to Avoid
-      - The UCS is NOT always food — it can be any stimulus that naturally triggers a response (loud noise, pain, drug, etc.).
-      - The CR doesn't have to be identical to the UCR — for drug conditioning, the CR is often the OPPOSITE of the drug effect (compensatory response).
-      - "Neutral stimulus" is used BEFORE conditioning; "CS" is used AFTER conditioning — they're the same stimulus at different timepoints.
-      - Classical conditioning can occur unconsciously — the organism doesn't need to be aware of the association.
+### Misconceptions to Avoid
+- The UCS is NOT always food — it can be any stimulus that naturally triggers a response (loud noise, pain, drug, etc.).
+- The CR doesn't have to be identical to the UCR — for drug conditioning, the CR is often the OPPOSITE of the drug effect (compensatory response).
+- "Neutral stimulus" is used BEFORE conditioning; "CS" is used AFTER conditioning — they're the same stimulus at different timepoints.
+- Classical conditioning can occur unconsciously — the organism doesn't need to be aware of the association.
 
-      ### AP Strategy Moves
-      - For scenario analysis: (1) Find what's natural/unlearned → UCS/UCR. (2) Find the new trigger → CS. (3) Find the learned response → CR.
-      - When reading a conditioning study (as on the AAQ): identify the method, the IV and DV, how the DV was operationally defined, and whether random assignment was used.
-      - Prediction questions: ask "What would happen if the CS is presented alone repeatedly?" → extinction. "After a rest period?" → spontaneous recovery.
-      - Written-explanation tip: Always explicitly label each component AND explain WHY it fits that label.
+### AP Strategy Moves
+- For scenario analysis: (1) Find what's natural/unlearned → UCS/UCR. (2) Find the new trigger → CS. (3) Find the learned response → CR.
+- When reading a conditioning study (as on the AAQ): identify the method, the IV and DV, how the DV was operationally defined, and whether random assignment was used.
+- Prediction questions: ask "What would happen if the CS is presented alone repeatedly?" → extinction. "After a rest period?" → spontaneous recovery.
+- Written-explanation tip: Always explicitly label each component AND explain WHY it fits that label.
       `
     },
     {
       id: 'class6-s7-applied',
       type: 'multiple-choice' as const,
       content: `
-      **Applied Scenarios** 🎯
+**Applied Scenarios** 🎯
       `,
       exercise: {
         questions: [

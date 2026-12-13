@@ -124,7 +124,7 @@ Measure $y$ from this hanging position. A further displacement $y$ changes the s
           },
           {
             question: 'Turning a horizontal spring–block oscillator so the block hangs vertically changes its period by a factor of:',
-            options: ['$1$', '$\\sqrt{2}$', '$1 + mg/k$', '$\\sqrt{1 + mg/k}$'],
+            options: ['$1$', '$\\sqrt{2}$', '${1 + mg/k}$', '$\\sqrt{1 + mg/k}$'],
             correctAnswer: 0,
             explanation: 'Gravity is constant, so it only shifts the equilibrium; the restoring force about the new equilibrium is still $-ky$, and $T = 2\\pi\\sqrt{m/k}$ is unchanged.'
           }

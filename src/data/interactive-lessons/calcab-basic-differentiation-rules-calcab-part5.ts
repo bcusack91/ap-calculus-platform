@@ -212,7 +212,7 @@ So $f$ is concave up on $(0, \\infty)$ and concave down on $(-\\infty, 0)$ with 
           'Divide 99 by 4: $99 = 4(24) + 3$. So the 99th derivative matches the 3rd.',
           'The 3rd derivative of $\\cos x$ is $\\sin x$. What is $\\sin(0)$?'
         ],
-        explanation: 'The derivatives of $\\cos x$ cycle with period 4: $\\cos x, -\\sin x, -\\cos x, \\sin x, ...$.\\n\\n$99 = 4(24) + 3$, so $f^{(99)}(x) = \\sin x$ (same as the 3rd derivative).\\n\\n$f^{(99)}(0) = \\sin(0) = 0$.'
+        explanation: 'The derivatives of $\\cos x$ cycle with period 4: $\\cos x, -\\sin x, -\\cos x, \\sin x, ...$.\n\n$99 = 4(24) + 3$, so $f^{(99)}(x) = \\sin x$ (same as the 3rd derivative).\n\n$f^{(99)}(0) = \\sin(0) = 0$.'
       }
     },
     {

@@ -5,33 +5,33 @@ export const oChemAminesPart1Data = {
       id: 'ochem-amines-nitrogen-compounds-p1-s1-intro',
       type: 'text' as const,
       content: `
-      # Amines and Nitrogen Compounds
-      
-      **Part 1 of 7 — Amine Classification and Basicity**
-      
-      This part focuses on ranking amine basicity in different solvents. The goal is to connect vocabulary, curved-arrow reasoning, and product prediction in one workflow.
-      
-      ### Mechanism vocabulary for this part
-      - **amine basicity**: depends on lone-pair availability and stabilization
-      - **nucleophilic amine**: nitrogen lone pair attacks electrophilic centers
-      - **over-alkylation**: successive alkylation can push to quaternary ammonium
-      - **reductive amination**: carbonyl + amine then reduction to C-N single bond
-      
-      ### Worked reaction example
-      A representative transformation uses **R-X + NH3 (excess)**.
-      
-      1. Identify the governing mechanism: **alkylation pathway**.
-      2. Predict the dominant product pattern: **primary amine major product**.
-      3. Justify with a mechanistic note: excess ammonia suppresses over-alkylation.
-      
-      Exam tip: state mechanism class before drawing product. It reduces avoidable regio- and stereochemistry errors.
+# Amines and Nitrogen Compounds
+
+**Part 1 of 7 — Amine Classification and Basicity**
+
+This part focuses on ranking amine basicity in different solvents. The goal is to connect vocabulary, curved-arrow reasoning, and product prediction in one workflow.
+
+### Mechanism vocabulary for this part
+- **amine basicity**: depends on lone-pair availability and stabilization
+- **nucleophilic amine**: nitrogen lone pair attacks electrophilic centers
+- **over-alkylation**: successive alkylation can push to quaternary ammonium
+- **reductive amination**: carbonyl + amine then reduction to C-N single bond
+
+### Worked reaction example
+A representative transformation uses **R-X + NH3 (excess)**.
+
+1. Identify the governing mechanism: **alkylation pathway**.
+2. Predict the dominant product pattern: **primary amine major product**.
+3. Justify with a mechanistic note: excess ammonia suppresses over-alkylation.
+
+Exam tip: state mechanism class before drawing product. It reduces avoidable regio- and stereochemistry errors.
       `
     },
     {
       id: 'ochem-amines-nitrogen-compounds-p1-s2-mcq-core',
       type: 'multiple-choice' as const,
       content: `
-      **Mechanism checkpoint (2 questions)**
+**Mechanism checkpoint (2 questions)**
       `,
       exercise: {
         questions: [
@@ -64,34 +64,34 @@ export const oChemAminesPart1Data = {
       id: 'ochem-amines-nitrogen-compounds-p1-s3-deep-dive',
       type: 'text' as const,
       content: `
-      ## Deep-Dive: Reaction Pattern Table
-      
-      Use this table as a rapid decision grid.
-      
-      | Reagents | Conditions / Mechanistic Trigger | Product Pattern | Why it works |
-      |---|---|---|---|
-      | R-X + NH3 (excess) | alkylation pathway | primary amine major product | excess ammonia suppresses over-alkylation |
-      | R-CHO + R'NH2, then NaBH3CN | reductive amination | secondary amine | mild reducing agent keeps carbonyl control |
-      | R-COCl + R'NH2 | acyl substitution | amide | amine acts as nucleophile and base |
-      | ArNH2 + NaNO2/HCl (0-5 °C) | diazotization | aryl diazonium salt | temperature control is critical |
-      
-      ### Fast interpretation protocol
-      1. Map reagent set to mechanism family.
-      2. Apply regio- or stereochemical rule attached to that family.
-      3. Check whether rearrangement, equilibration, or reversibility changes the major product call.
+## Deep-Dive: Reaction Pattern Table
+
+Use this table as a rapid decision grid.
+
+| Reagents | Conditions / Mechanistic Trigger | Product Pattern | Why it works |
+|---|---|---|---|
+| R-X + NH3 (excess) | alkylation pathway | primary amine major product | excess ammonia suppresses over-alkylation |
+| R-CHO + R'NH2, then NaBH3CN | reductive amination | secondary amine | mild reducing agent keeps carbonyl control |
+| R-COCl + R'NH2 | acyl substitution | amide | amine acts as nucleophile and base |
+| ArNH2 + NaNO2/HCl (0-5 °C) | diazotization | aryl diazonium salt | temperature control is critical |
+
+### Fast interpretation protocol
+1. Map reagent set to mechanism family.
+2. Apply regio- or stereochemical rule attached to that family.
+3. Check whether rearrangement, equilibration, or reversibility changes the major product call.
       `
     },
     {
       id: 'ochem-amines-nitrogen-compounds-p1-s4-input',
       type: 'input-boxes' as const,
       content: `
-      **Input Practice — enter exact chemistry terms**
-      
-      1) Term for: depends on lone-pair availability and stabilization
+**Input Practice — enter exact chemistry terms**
 
-      2) Term for: nitrogen lone pair attacks electrophilic centers
+1) Term for: depends on lone-pair availability and stabilization
 
-      3) Product pattern expected under R-X + NH3 (excess)
+2) Term for: nitrogen lone pair attacks electrophilic centers
+
+3) Product pattern expected under R-X + NH3 (excess)
       `,
       exercise: {
         boxes: 3,
@@ -106,7 +106,7 @@ export const oChemAminesPart1Data = {
       id: 'ochem-amines-nitrogen-compounds-p1-s5-dropdown',
       type: 'dropdown-select' as const,
       content: `
-      **Dropdown matching (3 prompts)**
+**Dropdown matching (3 prompts)**
       `,
       exercise: {
         dropdowns: [
@@ -134,28 +134,28 @@ export const oChemAminesPart1Data = {
       id: 'ochem-amines-nitrogen-compounds-p1-s6-strategy',
       type: 'text' as const,
       content: `
-      ## Strategy: Prediction Traps and Exam Techniques
-      
-      ### Common traps in this part
-      - Amides are far less basic than amines because lone pair is resonance-delocalized.
-      - Reductive amination is not simple direct SN2 on carbonyl carbon.
-      - Diazonium salts require cold conditions to avoid decomposition.
-      
-      ### High-yield exam sequence
-      1. **Read reagents before substrate details** to classify mechanism class quickly.
-      2. **Mark the reactive site** (electrophilic carbon, acidic alpha-carbon, benzylic/allylic position, or aromatic position).
-      3. **Commit to one major-product logic path** before checking answer choices.
-      4. **Audit stereochemistry and regiochemistry last** so you do not lose points on orientation errors.
-      
-      ### Timing technique
-      If two options differ only by orientation or placement, spend 10 seconds restating the governing rule out loud (Markovnikov, anti addition, kinetic control, etc.) before selecting.
+## Strategy: Prediction Traps and Exam Techniques
+
+### Common traps in this part
+- Amides are far less basic than amines because lone pair is resonance-delocalized.
+- Reductive amination is not simple direct SN2 on carbonyl carbon.
+- Diazonium salts require cold conditions to avoid decomposition.
+
+### High-yield exam sequence
+1. **Read reagents before substrate details** to classify mechanism class quickly.
+2. **Mark the reactive site** (electrophilic carbon, acidic alpha-carbon, benzylic/allylic position, or aromatic position).
+3. **Commit to one major-product logic path** before checking answer choices.
+4. **Audit stereochemistry and regiochemistry last** so you do not lose points on orientation errors.
+
+### Timing technique
+If two options differ only by orientation or placement, spend 10 seconds restating the governing rule out loud (Markovnikov, anti addition, kinetic control, etc.) before selecting.
       `
     },
     {
       id: 'ochem-amines-nitrogen-compounds-p1-s7-mcq-final',
       type: 'multiple-choice' as const,
       content: `
-      **Applied synthesis/mechanism check (2 questions)**
+**Applied synthesis/mechanism check (2 questions)**
       `,
       exercise: {
         questions: [

@@ -9,9 +9,11 @@ import { CardCheckBanner } from '@/components/CardCheckBanner'
 import { FLASHCARD_UNLOCK_RULE, topicFlashcardBrowseHref } from '@/lib/flashcard-links'
 import ReactMarkdown from 'react-markdown'
 import { escapeCurrencyMath } from '@/lib/escape-currency-math'
+import { remarkSoftBreaks } from '@/lib/remark-soft-breaks'
 import { formatIntervalShort } from '@/lib/spaced-repetition'
 import { parseSchedulerPrefs, previewSchedule, STANDARD_SCHEDULER, type SchedulerPrefs } from '@/lib/flashcard-scheduler'
 import remarkMath from 'remark-math'
+import remarkGfm from 'remark-gfm'
 import rehypeKatex from 'rehype-katex'
 import 'katex/dist/katex.min.css'
 import { formatFlashcardContent } from '@/lib/format-flashcard-content'
@@ -45,6 +47,10 @@ import {
   updatePackCard,
   warmOfflineShell,
 } from '@/lib/flashcard-offline-store'
+
+// GFM for pipe tables in card text. singleTilde off: cards write
+// approximations like "~70%", which single-tilde strikethrough would eat.
+const CARD_REMARK_PLUGINS = [remarkMath, [remarkGfm, { singleTilde: false }], remarkSoftBreaks] as NonNullable<Parameters<typeof ReactMarkdown>[0]['remarkPlugins']>
 
 const cardId = (c: FlashcardProgress) => c.flashcard.id
 
@@ -864,7 +870,7 @@ function FlashcardReviewSession() {
                     <div className="border-2 border-accent-muted rounded-xl p-10 bg-gradient-to-br from-accent-subtle to-blue-50 dark:from-accent-light/20 dark:to-blue-900/20 min-h-[350px] h-full flex flex-col justify-center">
                       <div className="text-sm text-accent-dark font-semibold mb-4">QUESTION{currentCard.own ? ' · MY CARD' : ''}</div>
                       <div className="text-xl prose dark:prose-invert prose-purple max-w-none text-foreground">
-                        <ReactMarkdown remarkPlugins={[remarkMath]} rehypePlugins={[rehypeKatex]}>
+                        <ReactMarkdown remarkPlugins={CARD_REMARK_PLUGINS} rehypePlugins={[rehypeKatex]}>
                           {escapeCurrencyMath(formatFlashcardContent(currentCard.flashcard.front))}
                         </ReactMarkdown>
                       </div>
@@ -884,7 +890,7 @@ function FlashcardReviewSession() {
                 <div className="border-2 border-green-300 dark:border-green-700 rounded-xl p-10 bg-gradient-to-br from-green-50 to-emerald-50 dark:from-green-950/40 dark:to-emerald-950/40 min-h-[350px] h-full flex flex-col justify-center">
                   <div className="text-sm text-green-900 dark:text-green-300 font-semibold mb-4">ANSWER</div>
                   <div className="text-xl prose dark:prose-invert prose-green max-w-none text-foreground">
-                    <ReactMarkdown remarkPlugins={[remarkMath]} rehypePlugins={[rehypeKatex]}>
+                    <ReactMarkdown remarkPlugins={CARD_REMARK_PLUGINS} rehypePlugins={[rehypeKatex]}>
                       {escapeCurrencyMath(formatFlashcardContent(currentCard.flashcard.back))}
                     </ReactMarkdown>
                   </div>
@@ -910,7 +916,7 @@ function FlashcardReviewSession() {
                 <div className="p-4 bg-yellow-50 dark:bg-yellow-950/40 border border-yellow-200 dark:border-yellow-800 rounded-lg">
                   <div className="text-sm text-yellow-900 dark:text-yellow-200 font-semibold mb-2">💡 HINT</div>
                   <div className="text-sm prose dark:prose-invert prose-yellow max-w-none text-foreground">
-                    <ReactMarkdown remarkPlugins={[remarkMath]} rehypePlugins={[rehypeKatex]}>
+                    <ReactMarkdown remarkPlugins={CARD_REMARK_PLUGINS} rehypePlugins={[rehypeKatex]}>
                       {escapeCurrencyMath(formatFlashcardContent(currentCard.flashcard.hint || ''))}
                     </ReactMarkdown>
                   </div>

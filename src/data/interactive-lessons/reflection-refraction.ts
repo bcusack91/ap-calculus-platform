@@ -281,13 +281,13 @@ where:
 ## Refraction Diagram:
 
 \`\`\`
-        Air $(n_{1})$
+        Air (n₁)
     ────┼────  ← incident ray
-     $\\theta_{1}$ │
+     θ₁ │
 ────────┴────────  ← boundary
-        │ $\\theta_{2}$
+        │ θ₂
         ┼────  ← refracted ray
-      Water $(n_{2})$
+      Water (n₂)
 \`\`\`
 
 ## Critical Points:
@@ -336,13 +336,13 @@ Light travels from air into water at an angle of 45° from the normal. Find the 
 
 **Step 1: Set up the coordinate system**
 \`\`\`
-        Air ($n_{1}$ = 1.0)
+        Air (n₁ = 1.0)
     ────┼────  45° from normal
         │
 ────────┴────────  ← water surface
-        │ $\\theta_{2}$ = ?
+        │ θ₂ = ?
         ┼────
-    Water ($n_{2}$ = 1.33)
+    Water (n₂ = 1.33)
 \`\`\`
 
 Light direction: downward into water (positive direction)
@@ -402,13 +402,13 @@ Light travels from water to air at 30° from the normal. Find the refraction ang
 
 **Step 1: Set up the coordinate system**
 \`\`\`
-    Water ($n_{1}$ = 1.33)
+    Water (n₁ = 1.33)
         ┼────  30° from normal
         │
 ────────┴────────  ← water surface
         │
-    ────┼────  $\\theta_{2}$ = ?
-        Air ($n_{2}$ = 1.0)
+    ────┼────  θ₂ = ?
+        Air (n₂ = 1.0)
 \`\`\`
 
 Light direction: upward into air (positive direction)

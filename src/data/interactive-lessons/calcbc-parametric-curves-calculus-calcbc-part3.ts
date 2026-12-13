@@ -38,7 +38,7 @@ $$\\boxed{\\text{Arc length} = \\int_a^b \\text{speed}\\,dt}$$
 | Speed | $\\sqrt{9\\sin^2 t + 9\\cos^2 t} = 3$ |
 | Arc length | $\\int_0^{2\\pi} 3\\,dt = 6\\pi$ |
 
-This confirms: circumference of circle with radius $3$ is $2\\pi(3) = 6\\pi$. \\checkmark
+This confirms: circumference of circle with radius $3$ is $2\\pi(3) = 6\\pi$. ✓
 
 ### Example: $x = t^2$, $y = t^3$, $0 \\le t \\le 1$
 
@@ -62,7 +62,7 @@ Let $u = 4 + 9t^2$: $L = \\frac{1}{18}\\cdot\\frac{2}{3}[u^{3/2}]_4^{13} = \\fra
             question: 'For $x = 3t$, $y = 4t$, $0 \\le t \\le 2$, the arc length is:',
             options: ['$10$', '$14$', '$5$', '$7$'],
             correctAnswer: 0,
-            explanation: 'Speed $= \\sqrt{9+16} = 5$. $L = \\int_0^2 5\\,dt = 10$. This is a line from $(0,0)$ to $(6,8)$: $\\sqrt{36+64} = 10$. \\checkmark'
+            explanation: 'Speed $= \\sqrt{9+16} = 5$. $L = \\int_0^2 5\\,dt = 10$. This is a line from $(0,0)$ to $(6,8)$: $\\sqrt{36+64} = 10$. ✓'
           }
         ]
       }

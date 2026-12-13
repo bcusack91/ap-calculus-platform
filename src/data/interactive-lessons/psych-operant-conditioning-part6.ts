@@ -115,15 +115,15 @@ This last example shows how the same scenario involves different consequences fo
       id: 'oper6-s4-input',
       type: 'input-boxes' as const,
       content: `
-      **Applied Recall** ✍️
+**Applied Recall** ✍️
 
-      1) Operant conditioning involves ___ behavior, while classical involves involuntary. (one word)
+1) Operant conditioning involves ___ behavior, while classical involves involuntary. (one word)
 
-      2) If behavior INCREASES and something is REMOVED, the classification is ___ reinforcement. (one word)
+2) If behavior INCREASES and something is REMOVED, the classification is ___ reinforcement. (one word)
 
-      3) In operant conditioning, the organism is ___ (active or passive)?
+3) In operant conditioning, the organism is ___ (active or passive)?
 
-      Type the exact term.
+Type the exact term.
       `,
       exercise: {
         boxes: 3,
@@ -138,7 +138,7 @@ This last example shows how the same scenario involves different consequences fo
       id: 'oper6-s5-dropdown',
       type: 'dropdown-select' as const,
       content: `
-      **Classify These Scenarios** 🔍
+**Classify These Scenarios** 🔍
       `,
       exercise: {
         dropdowns: [
@@ -185,7 +185,7 @@ This last example shows how the same scenario involves different consequences fo
       id: 'oper6-s7-applied',
       type: 'multiple-choice' as const,
       content: `
-      **Applied Scenarios** 🎯
+**Applied Scenarios** 🎯
       `,
       exercise: {
         questions: [

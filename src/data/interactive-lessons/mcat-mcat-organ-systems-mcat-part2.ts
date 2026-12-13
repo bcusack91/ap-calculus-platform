@@ -113,7 +113,7 @@ $$\\uparrow P_{CO_2} \\to \\uparrow \\text{H}^+ \\text{ in CSF} \\to \\text{cent
       content: `### Worked Examples — Respiratory Physiology
 
 <details>
-<summary><b>Example 1: Compute alveolar $P_{O_2}$ with the alveolar gas equation</b></summary>
+<summary><b>Example 1: Compute alveolar P<sub>O₂</sub> with the alveolar gas equation</b></summary>
 
 **Question:** At sea level, $P_{atm} = 760$ mmHg, water vapor pressure = 47 mmHg, $F_{IO_2} = 0.21$, arterial $P_{CO_2} = 40$ mmHg, respiratory quotient $R = 0.8$. Estimate alveolar $P_{O_2}$.
 
@@ -125,7 +125,7 @@ $$\\uparrow P_{CO_2} \\to \\uparrow \\text{H}^+ \\text{ in CSF} \\to \\text{cent
 </details>
 
 <details>
-<summary><b>Example 2: Calculate $O_{2}$ delivered per minute</b></summary>
+<summary><b>Example 2: Calculate O₂ delivered per minute</b></summary>
 
 **Question:** Hb = 15 g/dL, each gram of Hb carries 1.34 mL $O_{2}$ at full saturation, arterial saturation = 98%, cardiac output = 5 L/min. Approximate $O_{2}$ delivery to tissues (ignore dissolved $O_{2}$).
 

@@ -222,7 +222,7 @@ $$\\boxed{\\frac{d^2y}{dx^2} = -\\frac{25}{y^3}}$$
           'Solve: $\\frac{dy}{dx} = -\\frac{x}{y}$.',
           'Plug in $x=3$ and $y=4$.'
         ],
-        explanation: '$2x + 2y\\frac{dy}{dx} = 0 \\Rightarrow \\frac{dy}{dx} = -\\frac{x}{y}$.\\n\\nAt $(3,4)$: $\\frac{dy}{dx} = -\\frac{3}{4}$.'
+        explanation: '$2x + 2y\\frac{dy}{dx} = 0 \\Rightarrow \\frac{dy}{dx} = -\\frac{x}{y}$.\n\nAt $(3,4)$: $\\frac{dy}{dx} = -\\frac{3}{4}$.'
       }
     },
     {

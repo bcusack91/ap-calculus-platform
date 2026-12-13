@@ -126,7 +126,7 @@ Glucose/galactose enter enterocytes via **SGLT1** (secondary active transport po
 </details>
 
 <details>
-<summary><b>Example 3: Reason about $Na^{+}$-coupled glucose uptake</b></summary>
+<summary><b>Example 3: Reason about Na⁺-coupled glucose uptake</b></summary>
 
 **Question:** A drug blocks the basolateral $Na^{+}/K^{+}$ ATPase in enterocytes. Predict the effect on intestinal glucose absorption via SGLT1.
 

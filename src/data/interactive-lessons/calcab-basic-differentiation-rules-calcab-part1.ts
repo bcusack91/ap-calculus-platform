@@ -218,7 +218,7 @@ $$\\boxed{\\frac{d}{dx}[a^x] = a^x \\ln a \\qquad \\frac{d}{dx}[\\log_a x] = \\f
           '$f\'(x) = 6x^2 + 6x^{-2} + 2x^{-1/2}$.',
           'Evaluate each term at $x = 1$: $6(1) + 6(1) + 2(1) = ?$'
         ],
-        explanation: 'Rewrite: $f(x) = 2x^3 - 6x^{-1} + 4x^{1/2}$.\\n\\nDifferentiate: $f\'(x) = 6x^2 + 6x^{-2} + 2x^{-1/2}$.\\n\\nEvaluate: $f\'(1) = 6(1)^2 + 6(1)^{-2} + 2(1)^{-1/2} = 6 + 6 + 2 = 14$.'
+        explanation: 'Rewrite: $f(x) = 2x^3 - 6x^{-1} + 4x^{1/2}$.\n\nDifferentiate: $f\'(x) = 6x^2 + 6x^{-2} + 2x^{-1/2}$.\n\nEvaluate: $f\'(1) = 6(1)^2 + 6(1)^{-2} + 2(1)^{-1/2} = 6 + 6 + 2 = 14$.'
       }
     },
     {

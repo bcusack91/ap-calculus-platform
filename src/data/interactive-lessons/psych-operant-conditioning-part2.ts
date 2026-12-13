@@ -105,15 +105,15 @@ The distinction matters because secondary reinforcers are **learned** and can va
       id: 'oper2-s4-input',
       type: 'input-boxes' as const,
       content: `
-      **Applied Recall** ✍️
+**Applied Recall** ✍️
 
-      1) What does "positive" mean in operant conditioning terminology? (one word)
+1) What does "positive" mean in operant conditioning terminology? (one word)
 
-      2) Both positive and negative reinforcement do what to behavior? (one word)
+2) Both positive and negative reinforcement do what to behavior? (one word)
 
-      3) Money and grades are examples of what type of reinforcer?
+3) Money and grades are examples of what type of reinforcer?
 
-      Type the exact term.
+Type the exact term.
       `,
       exercise: {
         boxes: 3,
@@ -128,7 +128,7 @@ The distinction matters because secondary reinforcers are **learned** and can va
       id: 'oper2-s5-dropdown',
       type: 'dropdown-select' as const,
       content: `
-      **Match the Concepts** 🔍
+**Match the Concepts** 🔍
       `,
       exercise: {
         dropdowns: [
@@ -175,7 +175,7 @@ The distinction matters because secondary reinforcers are **learned** and can va
       id: 'oper2-s7-applied',
       type: 'multiple-choice' as const,
       content: `
-      **Applied Scenarios** 🎯
+**Applied Scenarios** 🎯
       `,
       exercise: {
         questions: [

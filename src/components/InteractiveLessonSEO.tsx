@@ -13,6 +13,7 @@
 import ReactMarkdown from 'react-markdown'
 import remarkMath from 'remark-math'
 import remarkGfm from 'remark-gfm'
+import { remarkSoftBreaks } from '@/lib/remark-soft-breaks'
 import rehypeKatex from 'rehype-katex'
 import { getInteractiveLessonSEOContent } from '@/data/interactive-lessons/seo-content-loader'
 import { escapeCurrencyMath } from '@/lib/escape-currency-math'
@@ -112,7 +113,7 @@ export default async function InteractiveLessonSEO({ topicSlug, topicTitle }: In
             {part.sections.map((section) => (
               <div key={section.id}>
                 <ReactMarkdown
-                  remarkPlugins={[remarkMath, remarkGfm]}
+                  remarkPlugins={[remarkMath, remarkGfm, remarkSoftBreaks]}
                   rehypePlugins={[rehypeKatex]}
                   components={SEOMarkdownComponents}
                 >

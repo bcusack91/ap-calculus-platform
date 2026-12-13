@@ -106,7 +106,7 @@ Use the rule $(x, y) \\to (-y, x)$. Enter each image coordinate.
         exercise: {
           boxes: 4,
           correctAnswers: ['-5', '3', '-6', '-1'],
-          hint1: 'The rule is $(x, y) \\to (-y, x)$: the new $x$ is the *negative of the old $y$*, and the new $y$ is the *old $x$*.',
+          hint1: 'The rule is $(x, y) \\to (-y, x)$: the new $x$ is the negative of the old $y$, and the new $y$ is the old $x$.',
           hint2: 'For $P(3, 5)$: new $x = -5$, new $y = 3$, giving $P\'(-5, 3)$.',
           hint3: 'For $Q(-1, 6)$: new $x = -(6) = -6$, new $y = -1$, giving $Q\'(-6, -1)$.',
           explanation: '1) $P(3,5) \\to (-5, 3)$.  2) $Q(-1,6) \\to (-6, -1)$. In each case the new $x$ is $-y$ and the new $y$ is $x$.',
@@ -225,7 +225,7 @@ Rotate each point **$270°$ counterclockwise** about the origin using $(x, y) \\
         exercise: {
           boxes: 4,
           correctAnswers: ['7', '-2', '3', '4'],
-          hint1: 'The rule $(x, y) \\to (y, -x)$ puts the old $y$ first and the *negative of the old $x$* second.',
+          hint1: 'The rule $(x, y) \\to (y, -x)$ puts the old $y$ first and the negative of the old $x$ second.',
           hint2: 'For $M(2, 7)$: new $x = 7$, new $y = -2$, so $M\'(7, -2)$.',
           hint3: 'For $N(-4, 3)$: new $x = 3$, new $y = -(-4) = 4$, so $N\'(3, 4)$.',
           explanation: '1) $M(2,7) \\to (7, -2)$.  2) $N(-4,3) \\to (3, 4)$. Old $y$ becomes the new $x$; the negated old $x$ becomes the new $y$.',

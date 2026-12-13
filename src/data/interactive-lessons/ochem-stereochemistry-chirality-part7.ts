@@ -5,33 +5,33 @@ export const oChemStereoPart7Data = {
       id: 'ochem-stereochemistry-chirality-p7-s1-intro',
       type: 'text' as const,
       content: `
-      # Stereochemistry and Chirality
-      
-      **Part 7 of 7 — Cumulative Stereochemistry Review**
-      
-      This part focuses on integrating stereochemistry across substitution and addition reactions. The goal is to connect vocabulary, curved-arrow reasoning, and product prediction in one workflow.
-      
-      ### Mechanism vocabulary for this part
-      - **racemic mixture**: 1:1 enantiomer mixture with zero net rotation
-      - **stereospecific reaction**: mechanism dictates one stereochemical relation
-      - **conformational analysis**: chair/rotamer populations influence reaction trajectory
-      - **chiral center**: tetrahedral atom bonded to four different substituents
-      
-      ### Worked reaction example
-      A representative transformation uses **SN2 at stereocenter**.
-      
-      1. Identify the governing mechanism: **backside displacement**.
-      2. Predict the dominant product pattern: **inverted configuration product**.
-      3. Justify with a mechanistic note: Walden inversion observed.
-      
-      Exam tip: state mechanism class before drawing product. It reduces avoidable regio- and stereochemistry errors.
+# Stereochemistry and Chirality
+
+**Part 7 of 7 — Cumulative Stereochemistry Review**
+
+This part focuses on integrating stereochemistry across substitution and addition reactions. The goal is to connect vocabulary, curved-arrow reasoning, and product prediction in one workflow.
+
+### Mechanism vocabulary for this part
+- **racemic mixture**: 1:1 enantiomer mixture with zero net rotation
+- **stereospecific reaction**: mechanism dictates one stereochemical relation
+- **conformational analysis**: chair/rotamer populations influence reaction trajectory
+- **chiral center**: tetrahedral atom bonded to four different substituents
+
+### Worked reaction example
+A representative transformation uses **SN2 at stereocenter**.
+
+1. Identify the governing mechanism: **backside displacement**.
+2. Predict the dominant product pattern: **inverted configuration product**.
+3. Justify with a mechanistic note: Walden inversion observed.
+
+Exam tip: state mechanism class before drawing product. It reduces avoidable regio- and stereochemistry errors.
       `
     },
     {
       id: 'ochem-stereochemistry-chirality-p7-s2-mcq-core',
       type: 'multiple-choice' as const,
       content: `
-      **Mechanism checkpoint (2 questions)**
+**Mechanism checkpoint (2 questions)**
       `,
       exercise: {
         questions: [
@@ -64,34 +64,34 @@ export const oChemStereoPart7Data = {
       id: 'ochem-stereochemistry-chirality-p7-s3-deep-dive',
       type: 'text' as const,
       content: `
-      ## Deep-Dive: Reaction Pattern Table
-      
-      Use this table as a rapid decision grid.
-      
-      | Reagents | Conditions / Mechanistic Trigger | Product Pattern | Why it works |
-      |---|---|---|---|
-      | SN2 at stereocenter | backside displacement | inverted configuration product | Walden inversion observed |
-      | SN1 at stereocenter | carbocation pathway | partial racemization | both faces can be attacked |
-      | Br2 addition to alkene | anti addition via halonium | trans vicinal dibromide | stereospecific anti outcome |
-      | OsO4 dihydroxylation | syn addition | cis vicinal diol | concerted oxygen delivery |
-      
-      ### Fast interpretation protocol
-      1. Map reagent set to mechanism family.
-      2. Apply regio- or stereochemical rule attached to that family.
-      3. Check whether rearrangement, equilibration, or reversibility changes the major product call.
+## Deep-Dive: Reaction Pattern Table
+
+Use this table as a rapid decision grid.
+
+| Reagents | Conditions / Mechanistic Trigger | Product Pattern | Why it works |
+|---|---|---|---|
+| SN2 at stereocenter | backside displacement | inverted configuration product | Walden inversion observed |
+| SN1 at stereocenter | carbocation pathway | partial racemization | both faces can be attacked |
+| Br2 addition to alkene | anti addition via halonium | trans vicinal dibromide | stereospecific anti outcome |
+| OsO4 dihydroxylation | syn addition | cis vicinal diol | concerted oxygen delivery |
+
+### Fast interpretation protocol
+1. Map reagent set to mechanism family.
+2. Apply regio- or stereochemical rule attached to that family.
+3. Check whether rearrangement, equilibration, or reversibility changes the major product call.
       `
     },
     {
       id: 'ochem-stereochemistry-chirality-p7-s4-input',
       type: 'input-boxes' as const,
       content: `
-      **Input Practice — enter exact chemistry terms**
-      
-      1) Term for: 1:1 enantiomer mixture with zero net rotation
+**Input Practice — enter exact chemistry terms**
 
-      2) Term for: mechanism dictates one stereochemical relation
+1) Term for: 1:1 enantiomer mixture with zero net rotation
 
-      3) Product pattern expected under SN2 at stereocenter
+2) Term for: mechanism dictates one stereochemical relation
+
+3) Product pattern expected under SN2 at stereocenter
       `,
       exercise: {
         boxes: 3,
@@ -106,7 +106,7 @@ export const oChemStereoPart7Data = {
       id: 'ochem-stereochemistry-chirality-p7-s5-dropdown',
       type: 'dropdown-select' as const,
       content: `
-      **Dropdown matching (3 prompts)**
+**Dropdown matching (3 prompts)**
       `,
       exercise: {
         dropdowns: [
@@ -134,28 +134,28 @@ export const oChemStereoPart7Data = {
       id: 'ochem-stereochemistry-chirality-p7-s6-strategy',
       type: 'text' as const,
       content: `
-      ## Strategy: Prediction Traps and Exam Techniques
-      
-      ### Common traps in this part
-      - Stereoselective and stereospecific are related but not identical terms.
-      - Conformational preference can dominate observed stereochemical product ratio.
-      - R/S assignment depends on CIP priority and viewing orientation simultaneously.
-      
-      ### High-yield exam sequence
-      1. **Read reagents before substrate details** to classify mechanism class quickly.
-      2. **Mark the reactive site** (electrophilic carbon, acidic alpha-carbon, benzylic/allylic position, or aromatic position).
-      3. **Commit to one major-product logic path** before checking answer choices.
-      4. **Audit stereochemistry and regiochemistry last** so you do not lose points on orientation errors.
-      
-      ### Timing technique
-      If two options differ only by orientation or placement, spend 10 seconds restating the governing rule out loud (Markovnikov, anti addition, kinetic control, etc.) before selecting.
+## Strategy: Prediction Traps and Exam Techniques
+
+### Common traps in this part
+- Stereoselective and stereospecific are related but not identical terms.
+- Conformational preference can dominate observed stereochemical product ratio.
+- R/S assignment depends on CIP priority and viewing orientation simultaneously.
+
+### High-yield exam sequence
+1. **Read reagents before substrate details** to classify mechanism class quickly.
+2. **Mark the reactive site** (electrophilic carbon, acidic alpha-carbon, benzylic/allylic position, or aromatic position).
+3. **Commit to one major-product logic path** before checking answer choices.
+4. **Audit stereochemistry and regiochemistry last** so you do not lose points on orientation errors.
+
+### Timing technique
+If two options differ only by orientation or placement, spend 10 seconds restating the governing rule out loud (Markovnikov, anti addition, kinetic control, etc.) before selecting.
       `
     },
     {
       id: 'ochem-stereochemistry-chirality-p7-s7-mcq-final',
       type: 'multiple-choice' as const,
       content: `
-      **Applied synthesis/mechanism check (2 questions)**
+**Applied synthesis/mechanism check (2 questions)**
       `,
       exercise: {
         questions: [

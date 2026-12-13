@@ -7,6 +7,7 @@ import ReactMarkdown from 'react-markdown'
 import Image from 'next/image'
 import remarkMath from 'remark-math'
 import remarkGfm from 'remark-gfm'
+import { remarkSoftBreaks } from '@/lib/remark-soft-breaks'
 import rehypeKatex from 'rehype-katex'
 import rehypeRaw from 'rehype-raw'
 import { useSession } from 'next-auth/react'
@@ -733,7 +734,7 @@ export default function DynamicInteractiveLessonRenderer({
         >
           {/* Lesson content */}
           <ReactMarkdown
-            remarkPlugins={[remarkMath, remarkGfm]}
+            remarkPlugins={[remarkMath, remarkGfm, remarkSoftBreaks]}
             rehypePlugins={[rehypeKatex, rehypeRaw]}
             components={markdownComponents}
           >

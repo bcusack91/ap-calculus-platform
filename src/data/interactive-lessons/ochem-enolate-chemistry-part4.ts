@@ -5,33 +5,33 @@ export const oChemEnolatePart4Data = {
       id: 'ochem-enolate-chemistry-p4-s1-intro',
       type: 'text' as const,
       content: `
-      # Enolate Chemistry
-      
-      **Part 4 of 7 — Claisen and Dieckmann Reactions**
-      
-      This part focuses on forming beta-keto esters through acyl substitution. The goal is to connect vocabulary, curved-arrow reasoning, and product prediction in one workflow.
-      
-      ### Mechanism vocabulary for this part
-      - **thermodynamic enolate**: more substituted enolate formed at equilibrium
-      - **aldol addition**: enolate adds to carbonyl giving beta-hydroxy product
-      - **aldol condensation**: dehydration of aldol product to enone
-      - **Claisen condensation**: ester enolate acylation yielding beta-keto ester
-      
-      ### Worked reaction example
-      A representative transformation uses **aldol product, heat**.
-      
-      1. Identify the governing mechanism: **dehydration**.
-      2. Predict the dominant product pattern: **alpha,beta-unsaturated carbonyl**.
-      3. Justify with a mechanistic note: conjugation drives elimination.
-      
-      Exam tip: state mechanism class before drawing product. It reduces avoidable regio- and stereochemistry errors.
+# Enolate Chemistry
+
+**Part 4 of 7 — Claisen and Dieckmann Reactions**
+
+This part focuses on forming beta-keto esters through acyl substitution. The goal is to connect vocabulary, curved-arrow reasoning, and product prediction in one workflow.
+
+### Mechanism vocabulary for this part
+- **thermodynamic enolate**: more substituted enolate formed at equilibrium
+- **aldol addition**: enolate adds to carbonyl giving beta-hydroxy product
+- **aldol condensation**: dehydration of aldol product to enone
+- **Claisen condensation**: ester enolate acylation yielding beta-keto ester
+
+### Worked reaction example
+A representative transformation uses **aldol product, heat**.
+
+1. Identify the governing mechanism: **dehydration**.
+2. Predict the dominant product pattern: **alpha,beta-unsaturated carbonyl**.
+3. Justify with a mechanistic note: conjugation drives elimination.
+
+Exam tip: state mechanism class before drawing product. It reduces avoidable regio- and stereochemistry errors.
       `
     },
     {
       id: 'ochem-enolate-chemistry-p4-s2-mcq-core',
       type: 'multiple-choice' as const,
       content: `
-      **Mechanism checkpoint (2 questions)**
+**Mechanism checkpoint (2 questions)**
       `,
       exercise: {
         questions: [
@@ -64,34 +64,34 @@ export const oChemEnolatePart4Data = {
       id: 'ochem-enolate-chemistry-p4-s3-deep-dive',
       type: 'text' as const,
       content: `
-      ## Deep-Dive: Reaction Pattern Table
-      
-      Use this table as a rapid decision grid.
-      
-      | Reagents | Conditions / Mechanistic Trigger | Product Pattern | Why it works |
-      |---|---|---|---|
-      | aldol product, heat | dehydration | alpha,beta-unsaturated carbonyl | conjugation drives elimination |
-      | ester + alkoxide base | Claisen condensation | beta-keto ester | requires matching alkoxide |
-      | enolate + enone | Michael addition | 1,4-adduct | soft nucleophile pathway |
-      | LDA, THF, -78 °C | kinetic enolate generation | less substituted enolate | irreversible deprotonation |
-      
-      ### Fast interpretation protocol
-      1. Map reagent set to mechanism family.
-      2. Apply regio- or stereochemical rule attached to that family.
-      3. Check whether rearrangement, equilibration, or reversibility changes the major product call.
+## Deep-Dive: Reaction Pattern Table
+
+Use this table as a rapid decision grid.
+
+| Reagents | Conditions / Mechanistic Trigger | Product Pattern | Why it works |
+|---|---|---|---|
+| aldol product, heat | dehydration | alpha,beta-unsaturated carbonyl | conjugation drives elimination |
+| ester + alkoxide base | Claisen condensation | beta-keto ester | requires matching alkoxide |
+| enolate + enone | Michael addition | 1,4-adduct | soft nucleophile pathway |
+| LDA, THF, -78 °C | kinetic enolate generation | less substituted enolate | irreversible deprotonation |
+
+### Fast interpretation protocol
+1. Map reagent set to mechanism family.
+2. Apply regio- or stereochemical rule attached to that family.
+3. Check whether rearrangement, equilibration, or reversibility changes the major product call.
       `
     },
     {
       id: 'ochem-enolate-chemistry-p4-s4-input',
       type: 'input-boxes' as const,
       content: `
-      **Input Practice — enter exact chemistry terms**
-      
-      1) Term for: more substituted enolate formed at equilibrium
+**Input Practice — enter exact chemistry terms**
 
-      2) Term for: enolate adds to carbonyl giving beta-hydroxy product
+1) Term for: more substituted enolate formed at equilibrium
 
-      3) Product pattern expected under aldol product, heat
+2) Term for: enolate adds to carbonyl giving beta-hydroxy product
+
+3) Product pattern expected under aldol product, heat
       `,
       exercise: {
         boxes: 3,
@@ -106,7 +106,7 @@ export const oChemEnolatePart4Data = {
       id: 'ochem-enolate-chemistry-p4-s5-dropdown',
       type: 'dropdown-select' as const,
       content: `
-      **Dropdown matching (3 prompts)**
+**Dropdown matching (3 prompts)**
       `,
       exercise: {
         dropdowns: [
@@ -134,28 +134,28 @@ export const oChemEnolatePart4Data = {
       id: 'ochem-enolate-chemistry-p4-s6-strategy',
       type: 'text' as const,
       content: `
-      ## Strategy: Prediction Traps and Exam Techniques
-      
-      ### Common traps in this part
-      - Conjugate (1,4) and direct (1,2) addition give different bond placements.
-      - Not every base gives kinetic enolate control; conditions matter.
-      - Aldol addition and condensation are distinct steps.
-      
-      ### High-yield exam sequence
-      1. **Read reagents before substrate details** to classify mechanism class quickly.
-      2. **Mark the reactive site** (electrophilic carbon, acidic alpha-carbon, benzylic/allylic position, or aromatic position).
-      3. **Commit to one major-product logic path** before checking answer choices.
-      4. **Audit stereochemistry and regiochemistry last** so you do not lose points on orientation errors.
-      
-      ### Timing technique
-      If two options differ only by orientation or placement, spend 10 seconds restating the governing rule out loud (Markovnikov, anti addition, kinetic control, etc.) before selecting.
+## Strategy: Prediction Traps and Exam Techniques
+
+### Common traps in this part
+- Conjugate (1,4) and direct (1,2) addition give different bond placements.
+- Not every base gives kinetic enolate control; conditions matter.
+- Aldol addition and condensation are distinct steps.
+
+### High-yield exam sequence
+1. **Read reagents before substrate details** to classify mechanism class quickly.
+2. **Mark the reactive site** (electrophilic carbon, acidic alpha-carbon, benzylic/allylic position, or aromatic position).
+3. **Commit to one major-product logic path** before checking answer choices.
+4. **Audit stereochemistry and regiochemistry last** so you do not lose points on orientation errors.
+
+### Timing technique
+If two options differ only by orientation or placement, spend 10 seconds restating the governing rule out loud (Markovnikov, anti addition, kinetic control, etc.) before selecting.
       `
     },
     {
       id: 'ochem-enolate-chemistry-p4-s7-mcq-final',
       type: 'multiple-choice' as const,
       content: `
-      **Applied synthesis/mechanism check (2 questions)**
+**Applied synthesis/mechanism check (2 questions)**
       `,
       exercise: {
         questions: [

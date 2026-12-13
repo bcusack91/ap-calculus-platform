@@ -5,33 +5,33 @@ export const oChemAminoAcidsPart7Data = {
       id: 'ochem-amino-acids-proteins-p7-s1-intro',
       type: 'text' as const,
       content: `
-      # Amino Acids and Proteins
-      
-      **Part 7 of 7 — Comprehensive Amino Acid Review**
-      
-      This part focuses on integrating acid-base and stereochemistry in biopolymer prompts. The goal is to connect vocabulary, curved-arrow reasoning, and product prediction in one workflow.
-      
-      ### Mechanism vocabulary for this part
-      - **disulfide bond**: covalent S-S linkage between cysteine residues
-      - **denaturation**: loss of higher-order structure without peptide cleavage
-      - **buffer region**: pH range where conjugate acid/base pair resists change
-      - **zwitterion**: species containing both positive and negative charges
-      
-      ### Worked reaction example
-      A representative transformation uses **amino acid + amino acid, coupling reagent**.
-      
-      1. Identify the governing mechanism: **condensation**.
-      2. Predict the dominant product pattern: **peptide bond formed**.
-      3. Justify with a mechanistic note: protecting groups often required.
-      
-      Exam tip: state mechanism class before drawing product. It reduces avoidable regio- and stereochemistry errors.
+# Amino Acids and Proteins
+
+**Part 7 of 7 — Comprehensive Amino Acid Review**
+
+This part focuses on integrating acid-base and stereochemistry in biopolymer prompts. The goal is to connect vocabulary, curved-arrow reasoning, and product prediction in one workflow.
+
+### Mechanism vocabulary for this part
+- **disulfide bond**: covalent S-S linkage between cysteine residues
+- **denaturation**: loss of higher-order structure without peptide cleavage
+- **buffer region**: pH range where conjugate acid/base pair resists change
+- **zwitterion**: species containing both positive and negative charges
+
+### Worked reaction example
+A representative transformation uses **amino acid + amino acid, coupling reagent**.
+
+1. Identify the governing mechanism: **condensation**.
+2. Predict the dominant product pattern: **peptide bond formed**.
+3. Justify with a mechanistic note: protecting groups often required.
+
+Exam tip: state mechanism class before drawing product. It reduces avoidable regio- and stereochemistry errors.
       `
     },
     {
       id: 'ochem-amino-acids-proteins-p7-s2-mcq-core',
       type: 'multiple-choice' as const,
       content: `
-      **Mechanism checkpoint (2 questions)**
+**Mechanism checkpoint (2 questions)**
       `,
       exercise: {
         questions: [
@@ -64,34 +64,34 @@ export const oChemAminoAcidsPart7Data = {
       id: 'ochem-amino-acids-proteins-p7-s3-deep-dive',
       type: 'text' as const,
       content: `
-      ## Deep-Dive: Reaction Pattern Table
-      
-      Use this table as a rapid decision grid.
-      
-      | Reagents | Conditions / Mechanistic Trigger | Product Pattern | Why it works |
-      |---|---|---|---|
-      | amino acid + amino acid, coupling reagent | condensation | peptide bond formed | protecting groups often required |
-      | acidic hydrolysis | amide cleavage | free amino acids from peptide | breaks peptide backbone |
-      | base-promoted hydrolysis | amide cleavage under basic conditions | carboxylate products | irreversible in strong base |
-      | oxidative cysteine coupling | thiol oxidation | disulfide bridge | stabilizes extracellular proteins |
-      
-      ### Fast interpretation protocol
-      1. Map reagent set to mechanism family.
-      2. Apply regio- or stereochemical rule attached to that family.
-      3. Check whether rearrangement, equilibration, or reversibility changes the major product call.
+## Deep-Dive: Reaction Pattern Table
+
+Use this table as a rapid decision grid.
+
+| Reagents | Conditions / Mechanistic Trigger | Product Pattern | Why it works |
+|---|---|---|---|
+| amino acid + amino acid, coupling reagent | condensation | peptide bond formed | protecting groups often required |
+| acidic hydrolysis | amide cleavage | free amino acids from peptide | breaks peptide backbone |
+| base-promoted hydrolysis | amide cleavage under basic conditions | carboxylate products | irreversible in strong base |
+| oxidative cysteine coupling | thiol oxidation | disulfide bridge | stabilizes extracellular proteins |
+
+### Fast interpretation protocol
+1. Map reagent set to mechanism family.
+2. Apply regio- or stereochemical rule attached to that family.
+3. Check whether rearrangement, equilibration, or reversibility changes the major product call.
       `
     },
     {
       id: 'ochem-amino-acids-proteins-p7-s4-input',
       type: 'input-boxes' as const,
       content: `
-      **Input Practice — enter exact chemistry terms**
-      
-      1) Term for: covalent S-S linkage between cysteine residues
+**Input Practice — enter exact chemistry terms**
 
-      2) Term for: loss of higher-order structure without peptide cleavage
+1) Term for: covalent S-S linkage between cysteine residues
 
-      3) Product pattern expected under amino acid + amino acid, coupling reagent
+2) Term for: loss of higher-order structure without peptide cleavage
+
+3) Product pattern expected under amino acid + amino acid, coupling reagent
       `,
       exercise: {
         boxes: 3,
@@ -106,7 +106,7 @@ export const oChemAminoAcidsPart7Data = {
       id: 'ochem-amino-acids-proteins-p7-s5-dropdown',
       type: 'dropdown-select' as const,
       content: `
-      **Dropdown matching (3 prompts)**
+**Dropdown matching (3 prompts)**
       `,
       exercise: {
         dropdowns: [
@@ -134,28 +134,28 @@ export const oChemAminoAcidsPart7Data = {
       id: 'ochem-amino-acids-proteins-p7-s6-strategy',
       type: 'text' as const,
       content: `
-      ## Strategy: Prediction Traps and Exam Techniques
-      
-      ### Common traps in this part
-      - Side-chain pKa values shift in proteins due to local environment.
-      - Peptide bond rotation is restricted by partial double-bond character.
-      - At pH = pI, amino acids are not uncharged molecules; they are zwitterionic on average.
-      
-      ### High-yield exam sequence
-      1. **Read reagents before substrate details** to classify mechanism class quickly.
-      2. **Mark the reactive site** (electrophilic carbon, acidic alpha-carbon, benzylic/allylic position, or aromatic position).
-      3. **Commit to one major-product logic path** before checking answer choices.
-      4. **Audit stereochemistry and regiochemistry last** so you do not lose points on orientation errors.
-      
-      ### Timing technique
-      If two options differ only by orientation or placement, spend 10 seconds restating the governing rule out loud (Markovnikov, anti addition, kinetic control, etc.) before selecting.
+## Strategy: Prediction Traps and Exam Techniques
+
+### Common traps in this part
+- Side-chain pKa values shift in proteins due to local environment.
+- Peptide bond rotation is restricted by partial double-bond character.
+- At pH = pI, amino acids are not uncharged molecules; they are zwitterionic on average.
+
+### High-yield exam sequence
+1. **Read reagents before substrate details** to classify mechanism class quickly.
+2. **Mark the reactive site** (electrophilic carbon, acidic alpha-carbon, benzylic/allylic position, or aromatic position).
+3. **Commit to one major-product logic path** before checking answer choices.
+4. **Audit stereochemistry and regiochemistry last** so you do not lose points on orientation errors.
+
+### Timing technique
+If two options differ only by orientation or placement, spend 10 seconds restating the governing rule out loud (Markovnikov, anti addition, kinetic control, etc.) before selecting.
       `
     },
     {
       id: 'ochem-amino-acids-proteins-p7-s7-mcq-final',
       type: 'multiple-choice' as const,
       content: `
-      **Applied synthesis/mechanism check (2 questions)**
+**Applied synthesis/mechanism check (2 questions)**
       `,
       exercise: {
         questions: [

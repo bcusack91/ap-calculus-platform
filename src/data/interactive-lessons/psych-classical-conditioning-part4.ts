@@ -5,30 +5,30 @@ export const psychClassicalPart4Data = {
       id: 'class4-s1-intro',
       type: 'text' as const,
       content: `
-      # 🧠 Classical Conditioning
+# 🧠 Classical Conditioning
 
-      **Part 4 of 7 — Generalization & Discrimination**
+**Part 4 of 7 — Generalization & Discrimination**
 
-      After conditioning, organisms don't just respond to the exact CS — they often respond to similar stimuli too. This part covers how conditioned responses spread and how they can be narrowed down.
+After conditioning, organisms don't just respond to the exact CS — they often respond to similar stimuli too. This part covers how conditioned responses spread and how they can be narrowed down.
 
-      ### Core Definitions
-      - **stimulus generalization**: the tendency to respond to stimuli similar to the CS (e.g., a dog conditioned to a 1000 Hz tone also salivates to an 800 Hz tone)
-      - **stimulus discrimination**: the learned ability to distinguish between the CS and similar stimuli that do not signal the UCS
-      - **Little Albert experiment**: John B. Watson's 1920 study conditioning a baby to fear a white rat, demonstrating both conditioning and generalization
-      - **generalization gradient**: the pattern showing that responses are strongest to the CS and weaken as stimuli become less similar
+### Core Definitions
+- **stimulus generalization**: the tendency to respond to stimuli similar to the CS (e.g., a dog conditioned to a 1000 Hz tone also salivates to an 800 Hz tone)
+- **stimulus discrimination**: the learned ability to distinguish between the CS and similar stimuli that do not signal the UCS
+- **Little Albert experiment**: John B. Watson's 1920 study conditioning a baby to fear a white rat, demonstrating both conditioning and generalization
+- **generalization gradient**: the pattern showing that responses are strongest to the CS and weaken as stimuli become less similar
 
-      ### Concrete Real-World Example
-      A child bitten by a German Shepherd (UCS → fear UCR) may generalize fear to all dogs (generalization). Over time, positive experiences with friendly small dogs teach the child to discriminate — fearing only large dogs resembling the original (discrimination).
+### Concrete Real-World Example
+A child bitten by a German Shepherd (UCS → fear UCR) may generalize fear to all dogs (generalization). Over time, positive experiences with friendly small dogs teach the child to discriminate — fearing only large dogs resembling the original (discrimination).
 
-      ### Why This Matters
-      The AP exam often presents scenarios involving phobias and asks you to identify generalization vs. discrimination. The Little Albert experiment is one of AP Psychology's most frequently tested studies.
+### Why This Matters
+The AP exam often presents scenarios involving phobias and asks you to identify generalization vs. discrimination. The Little Albert experiment is one of AP Psychology's most frequently tested studies.
       `
     },
     {
       id: 'class4-s2-check',
       type: 'multiple-choice' as const,
       content: `
-      **Concept Check** 🎯
+**Concept Check** 🎯
       `,
       exercise: {
         questions: [
@@ -61,45 +61,45 @@ export const psychClassicalPart4Data = {
       id: 'class4-s3-deep',
       type: 'text' as const,
       content: `
-      ## Deep Dive: Generalization vs. Discrimination
+## Deep Dive: Generalization vs. Discrimination
 
-      | Concept | Definition | Example | Adaptive Value |
-      |---|---|---|---|
-      | Generalization | Responding to stimuli similar to the CS | Fear of all dogs after one bite | Protects against similar threats |
-      | Discrimination | Responding only to the specific CS | Fearing only German Shepherds | Prevents unnecessary fear responses |
-      | Generalization gradient | Response strength decreases as similarity to CS decreases | Most fear for German Shepherd, less for Labrador, none for Chihuahua | Nature's "better safe than sorry" |
+| Concept | Definition | Example | Adaptive Value |
+|---|---|---|---|
+| Generalization | Responding to stimuli similar to the CS | Fear of all dogs after one bite | Protects against similar threats |
+| Discrimination | Responding only to the specific CS | Fearing only German Shepherds | Prevents unnecessary fear responses |
+| Generalization gradient | Response strength decreases as similarity to CS decreases | Most fear for German Shepherd, less for Labrador, none for Chihuahua | Nature's "better safe than sorry" |
 
-      ### The Little Albert Experiment: Key Details for AP
+### The Little Albert Experiment: Key Details for AP
 
-      | Element | Detail |
-      |---|---|
-      | Researcher | John B. Watson (and Rosalie Rayner) |
-      | Year | 1920 |
-      | Subject | 9-month-old "Albert B." |
-      | UCS | Loud noise (striking steel bar with hammer) |
-      | UCR | Fear/crying to loud noise |
-      | CS | White rat (originally neutral — Albert played with it) |
-      | CR | Fear/crying at sight of white rat |
-      | Generalization | Fear spread to rabbit, fur coat, Santa Claus mask, dog |
-      | Ethical issues | No informed consent, no debriefing, fear was never extinguished |
+| Element | Detail |
+|---|---|
+| Researcher | John B. Watson (and Rosalie Rayner) |
+| Year | 1920 |
+| Subject | 9-month-old "Albert B." |
+| UCS | Loud noise (striking steel bar with hammer) |
+| UCR | Fear/crying to loud noise |
+| CS | White rat (originally neutral — Albert played with it) |
+| CR | Fear/crying at sight of white rat |
+| Generalization | Fear spread to rabbit, fur coat, Santa Claus mask, dog |
+| Ethical issues | No informed consent, no debriefing, fear was never extinguished |
 
-      ### Why the Experiment Matters
-      Watson demonstrated that emotional responses (fear) can be classically conditioned and that they generalize. This supported behaviorism's claim that most behavior is learned, not innate.
+### Why the Experiment Matters
+Watson demonstrated that emotional responses (fear) can be classically conditioned and that they generalize. This supported behaviorism's claim that most behavior is learned, not innate.
       `
     },
     {
       id: 'class4-s4-input',
       type: 'input-boxes' as const,
       content: `
-      **Applied Recall (exact term answers)** ✍️
+**Applied Recall (exact term answers)** ✍️
 
-      1) What is the tendency to respond to stimuli similar to the CS called?
+1) What is the tendency to respond to stimuli similar to the CS called?
 
-      2) What is the learned ability to respond only to the specific CS and not to similar stimuli?
+2) What is the learned ability to respond only to the specific CS and not to similar stimuli?
 
-      3) Who conducted the Little Albert experiment?
+3) Who conducted the Little Albert experiment?
 
-      Use the exact vocabulary term or name from this part.
+Use the exact vocabulary term or name from this part.
       `,
       exercise: {
         boxes: 3,
@@ -114,7 +114,7 @@ export const psychClassicalPart4Data = {
       id: 'class4-s5-dropdown',
       type: 'dropdown-select' as const,
       content: `
-      **Model Matching** 🔎
+**Model Matching** 🔎
       `,
       exercise: {
         dropdowns: [
@@ -142,26 +142,26 @@ export const psychClassicalPart4Data = {
       id: 'class4-s6-strategy',
       type: 'text' as const,
       content: `
-      ## Common Misconceptions and Exam Strategy
+## Common Misconceptions and Exam Strategy
 
-      ### Misconceptions to Avoid
-      - Generalization is NOT the same as higher-order conditioning — generalization involves similar stimuli, while higher-order conditioning involves pairing a CS with a new neutral stimulus.
-      - Discrimination does NOT require extinction — the organism learns to respond to the CS but not similar stimuli through differential reinforcement.
-      - Little Albert's fear was never extinguished — Watson and Rayner did not complete the study, which raises major ethical concerns.
-      - Generalization is biologically adaptive — it's better to fear all snakes after one snake bite than to fear only the exact snake.
+### Misconceptions to Avoid
+- Generalization is NOT the same as higher-order conditioning — generalization involves similar stimuli, while higher-order conditioning involves pairing a CS with a new neutral stimulus.
+- Discrimination does NOT require extinction — the organism learns to respond to the CS but not similar stimuli through differential reinforcement.
+- Little Albert's fear was never extinguished — Watson and Rayner did not complete the study, which raises major ethical concerns.
+- Generalization is biologically adaptive — it's better to fear all snakes after one snake bite than to fear only the exact snake.
 
-      ### AP Strategy Moves
-      - If a question describes fear/response spreading to similar objects, it's generalization.
-      - If a question describes responding to one stimulus but NOT a similar one, it's discrimination.
-      - Know the Little Albert details cold: UCS (loud noise), CS (white rat), CR (fear), and that fear generalized to other furry/white objects.
-      - Be ready to discuss the ethical problems with the Little Albert study (no consent, no debriefing, permanent harm).
+### AP Strategy Moves
+- If a question describes fear/response spreading to similar objects, it's generalization.
+- If a question describes responding to one stimulus but NOT a similar one, it's discrimination.
+- Know the Little Albert details cold: UCS (loud noise), CS (white rat), CR (fear), and that fear generalized to other furry/white objects.
+- Be ready to discuss the ethical problems with the Little Albert study (no consent, no debriefing, permanent harm).
       `
     },
     {
       id: 'class4-s7-applied',
       type: 'multiple-choice' as const,
       content: `
-      **Applied Scenarios** 🎯
+**Applied Scenarios** 🎯
       `,
       exercise: {
         questions: [

@@ -3,9 +3,15 @@
 import dynamic from 'next/dynamic'
 import ReactMarkdown from 'react-markdown'
 import { escapeCurrencyMath } from '@/lib/escape-currency-math'
+import { remarkSoftBreaks } from '@/lib/remark-soft-breaks'
 import rehypeKatex from 'rehype-katex'
 import remarkMath from 'remark-math'
+import remarkGfm from 'remark-gfm'
 import type { ReactNode } from 'react'
+
+// GFM for pipe tables in card text. singleTilde off: cards write
+// approximations like "~70%", which single-tilde strikethrough would eat.
+const CARD_REMARK_PLUGINS = [remarkMath, [remarkGfm, { singleTilde: false }], remarkSoftBreaks] as NonNullable<Parameters<typeof ReactMarkdown>[0]['remarkPlugins']>
 
 // Dynamically import animation components with no SSR
 const MultiplicationAnimation = dynamic(() => import('./MultiplicationAnimation'), { ssr: false })
@@ -102,7 +108,7 @@ export default function TopicContentRenderer({ content }: TopicContentRendererPr
       parts.push(
         <ReactMarkdown
           key={key++}
-          remarkPlugins={[remarkMath]}
+          remarkPlugins={CARD_REMARK_PLUGINS}
           rehypePlugins={[rehypeKatex]}
           components={MarkdownComponents}
         >

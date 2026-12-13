@@ -21,7 +21,9 @@ function TopicBottomAd() {
 }
 import ReactMarkdown from 'react-markdown'
 import { escapeCurrencyMath } from '@/lib/escape-currency-math'
+import { remarkSoftBreaks } from '@/lib/remark-soft-breaks'
 import rehypeKatex from 'rehype-katex'
+import rehypeRaw from 'rehype-raw'
 import remarkMath from 'remark-math'
 import remarkGfm from 'remark-gfm'
 import 'katex/dist/katex.min.css'
@@ -598,8 +600,13 @@ export default async function TopicPage(props: TopicPageProps) {
                   <TopicContentRenderer content={topic.textContent} />
                 ) : (
                   <ReactMarkdown
-                    remarkPlugins={[remarkMath, remarkGfm]}
-                    rehypePlugins={[rehypeKatex]}
+                    remarkPlugins={[remarkMath, remarkGfm, remarkSoftBreaks]}
+                    // rehypeRaw: authored notes use <details>/<summary> for
+                    // worked examples with a hidden answer (the ACT topics).
+                    // Without it the tags printed as literal text. Same
+                    // trust level as the interactive lessons, which already
+                    // render raw HTML.
+                    rehypePlugins={[rehypeKatex, rehypeRaw]}
                     components={MarkdownComponents}
                   >
                     {escapeCurrencyMath(topic.textContent)}
@@ -662,7 +669,7 @@ export default async function TopicPage(props: TopicPageProps) {
                           <span>❓</span> Question:
                         </h4>
                         <div className="prose dark:prose-invert max-w-none">
-                          <ReactMarkdown remarkPlugins={[remarkMath, remarkGfm]} rehypePlugins={[rehypeKatex]} components={MarkdownComponents}>
+                          <ReactMarkdown remarkPlugins={[remarkMath, remarkGfm, remarkSoftBreaks]} rehypePlugins={[rehypeKatex]} components={MarkdownComponents}>
                             {escapeCurrencyMath(problem.question)}
                           </ReactMarkdown>
                         </div>
@@ -674,7 +681,7 @@ export default async function TopicPage(props: TopicPageProps) {
                           💡 Show Solution
                         </summary>
                         <div className="mt-4 prose dark:prose-invert max-w-none bg-accent-subtle dark:bg-accent-light/20 p-4 rounded border-l-4 border-accent">
-                          <ReactMarkdown remarkPlugins={[remarkMath, remarkGfm]} rehypePlugins={[rehypeKatex]} components={MarkdownComponents}>
+                          <ReactMarkdown remarkPlugins={[remarkMath, remarkGfm, remarkSoftBreaks]} rehypePlugins={[rehypeKatex]} components={MarkdownComponents}>
                             {escapeCurrencyMath(problem.solution)}
                           </ReactMarkdown>
                         </div>

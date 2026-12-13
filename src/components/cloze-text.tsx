@@ -2,10 +2,16 @@
 
 import ReactMarkdown from 'react-markdown'
 import remarkMath from 'remark-math'
+import remarkGfm from 'remark-gfm'
 import rehypeKatex from 'rehype-katex'
 import { escapeCurrencyMath } from '@/lib/escape-currency-math'
+import { remarkSoftBreaks } from '@/lib/remark-soft-breaks'
 import { formatFlashcardContent } from '@/lib/format-flashcard-content'
 import { detectCloze, mathizeClozeAnswer } from '@/lib/cloze-utils'
+
+// GFM for pipe tables in card text. singleTilde off: cards write
+// approximations like "~70%", which single-tilde strikethrough would eat.
+const CARD_REMARK_PLUGINS = [remarkMath, [remarkGfm, { singleTilde: false }], remarkSoftBreaks] as NonNullable<Parameters<typeof ReactMarkdown>[0]['remarkPlugins']>
 
 // `prose` sets its own text color (slate-700), which beats the parent's
 // text-foreground. In dark mode that left cloze sentences dark gray on dark
@@ -15,7 +21,7 @@ import { detectCloze, mathizeClozeAnswer } from '@/lib/cloze-utils'
 function InlineMarkdown({ text }: { text: string }) {
   return (
     <span className="prose prose-purple dark:prose-invert dark:text-foreground max-w-none inline [&_p]:inline [&_p]:m-0">
-      <ReactMarkdown remarkPlugins={[remarkMath]} rehypePlugins={[rehypeKatex]}>
+      <ReactMarkdown remarkPlugins={CARD_REMARK_PLUGINS} rehypePlugins={[rehypeKatex]}>
         {escapeCurrencyMath(formatFlashcardContent(text))}
       </ReactMarkdown>
     </span>

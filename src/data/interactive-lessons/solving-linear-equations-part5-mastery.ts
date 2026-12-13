@@ -210,7 +210,7 @@ These test deeper understanding — not just mechanics.
               '$85h = 225$'
             ],
             correctAnswer: 1,
-            explanation: 'The \\$50 fee is fixed (added once), and the \\$35 rate multiplies the hours: \\$35h + 50 = 225$. Solving: \\$35h = 175$, $h = 5$ hours.'
+            explanation: 'The \\$50 fee is fixed (added once), and the \\$35 rate multiplies the hours: $35h + 50 = 225$. Solving: $35h = 175$, $h = 5$ hours.'
           }
         ]
       }

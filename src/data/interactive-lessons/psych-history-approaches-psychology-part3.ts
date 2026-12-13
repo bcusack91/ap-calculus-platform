@@ -110,15 +110,15 @@ Research question: Does caffeine improve test performance?
       id: 'histo3-input',
       type: 'input-boxes' as const,
       content: `
-      **Applied Recall (exact term answers)** ✍️
+**Applied Recall (exact term answers)** ✍️
 
-      1) What type of research method is the ONLY one that can establish cause and effect?
+1) What type of research method is the ONLY one that can establish cause and effect?
 
-      2) What is the term for the variable that the researcher manipulates? (two words)
+2) What is the term for the variable that the researcher manipulates? (two words)
 
-      3) What process gives each participant an equal chance of being in any group? (two words)
+3) What process gives each participant an equal chance of being in any group? (two words)
 
-      Use the exact term from this part.
+Use the exact term from this part.
       `,
       exercise: {
         boxes: 3,
@@ -133,7 +133,7 @@ Research question: Does caffeine improve test performance?
       id: 'histo3-dropdown',
       type: 'dropdown-select' as const,
       content: `
-      **Fill in the Blanks** 🔍
+**Fill in the Blanks** 🔍
       `,
       exercise: {
         dropdowns: [
@@ -179,7 +179,7 @@ Research question: Does caffeine improve test performance?
       id: 'histo3-applied',
       type: 'multiple-choice' as const,
       content: `
-      **Applied Scenarios** 🎯
+**Applied Scenarios** 🎯
       `,
       exercise: {
         questions: [

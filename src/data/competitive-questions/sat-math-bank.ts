@@ -2859,7 +2859,7 @@ const allQuestions: SatMathQuestion[] = [
   },
   {
     "id": 190,
-    "question": "The mean of five numbers is $14$. Four of the numbers are $10, 12, 16,$ and $18$. What is the fifth number?",
+    "question": "The mean of five numbers is $14$. Four of the numbers are $10$, $12$, $16$, and $18$. What is the fifth number?",
     "options": [
       "$16$",
       "$12$",

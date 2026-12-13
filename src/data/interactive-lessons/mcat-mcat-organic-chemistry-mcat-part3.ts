@@ -107,7 +107,7 @@ Recognizing whether a leaving group is present is often enough to choose the mec
 <pre>
        O           O
        ‖           ‖
-   $CH_{3}-C-CH_{2}-C-OCH_{3}$
+   CH₃-C-CH₂-C-OCH₃
 </pre>
 Which reagent should you use?
 
@@ -131,7 +131,7 @@ Which reagent should you use?
 
 **Question:** Start with 1-pentanol. You want to make pentanal (not pentanoic acid). Which oxidizing agent is correct?
 <pre>
-$CH_{3}CH_{2}CH_{2}CH_{2}-CH_{2}-OH$  →  $CH_{3}CH_{2}CH_{2}CH_{2}-CHO$
+CH₃CH₂CH₂CH₂-CH₂-OH  →  CH₃CH₂CH₂CH₂-CHO
    1-pentanol            pentanal
 </pre>
 
@@ -158,7 +158,7 @@ $CH_{3}CH_{2}CH_{2}CH_{2}-CH_{2}-OH$  →  $CH_{3}CH_{2}CH_{2}CH_{2}-CHO$
 <pre>
        O                    O
        ‖                    ‖
-    $CH_{3}-C-H$  (aldehyde with α-H's on the methyl)
+    CH₃-C-H  (aldehyde with α-H's on the methyl)
 </pre>
 
 **Solution**:
@@ -166,7 +166,7 @@ $CH_{3}CH_{2}CH_{2}CH_{2}-CH_{2}-OH$  →  $CH_{3}CH_{2}CH_{2}CH_{2}-CHO$
 2. **Nucleophilic attack**: Enolate attacks the carbonyl carbon of a second acetaldehyde molecule
 3. **Aldol adduct**: 
    <pre>
-   $CH_{3}-CHOH-CH_{2}-CHO$
+   CH₃-CHOH-CH₂-CHO
    (3-hydroxybutanal / aldol adduct)
    </pre>
 4. **Dehydration** (heat + acid): Water leaves from aldol adduct
@@ -196,9 +196,9 @@ $CH_{3}CH_{2}CH_{2}CH_{2}-CH_{2}-OH$  →  $CH_{3}CH_{2}CH_{2}CH_{2}-CHO$
 
 **Compare to acyl substitution**:
 <pre>
-If you had: $CH_{3}-C$(=O)$-OCH_{3}$  (methyl ester — HAS leaving group $OCH_{3}$)
+If you had: CH₃-C(=O)-OCH₃  (methyl ester — HAS leaving group OCH₃)
 Then: Nucleophilic ACYL substitution occurs
-Product: $CH_{3}-C$(=O)$-NHCH_{3}$ (amide, with $OCH_{3}$ leaving as methoxide)
+Product: CH₃-C(=O)-NHCH₃ (amide, with OCH₃ leaving as methoxide)
 </pre>
 
 **MCAT Strategy**: Ketones/aldehydes → NA (no leaving group). Esters/acid halides/anhydrides → NAS (leaving group present). This is a fundamental distinction tested every year.

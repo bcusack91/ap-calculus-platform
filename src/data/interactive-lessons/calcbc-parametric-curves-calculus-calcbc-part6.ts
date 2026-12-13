@@ -51,7 +51,7 @@ A particle moves with $x(t) = t^3 - 3t$, $y(t) = 3t^2 - 9$ for $-2 \\le t \\le 2
 
 **(a)** Find all times when the particle has a horizontal tangent.
 
-$dy/dt = 6t = 0 \\implies t = 0$. Check: $dx/dt = 3(0)^2 - 3 = -3 \\ne 0$. \\checkmark
+$dy/dt = 6t = 0 \\implies t = 0$. Check: $dx/dt = 3(0)^2 - 3 = -3 \\ne 0$. ✓
 
 Horizontal tangent at $t = 0$: point $(0, -9)$.
 
@@ -59,8 +59,8 @@ Horizontal tangent at $t = 0$: point $(0, -9)$.
 
 $dx/dt = 3t^2 - 3 = 3(t-1)(t+1) = 0 \\implies t = \\pm 1$
 
-At $t = 1$: $dy/dt = 6 \\ne 0$. Point: $(-2, -6)$. \\checkmark
-At $t = -1$: $dy/dt = -6 \\ne 0$. Point: $(2, -6)$. \\checkmark
+At $t = 1$: $dy/dt = 6 \\ne 0$. Point: $(-2, -6)$. ✓
+At $t = -1$: $dy/dt = -6 \\ne 0$. Point: $(2, -6)$. ✓
 
 **(c)** Find $dy/dx$ at $t = 2$.
 

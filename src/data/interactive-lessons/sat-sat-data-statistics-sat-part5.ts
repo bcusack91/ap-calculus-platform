@@ -8,9 +8,7 @@ export const satDataStatsPart5Data = {
 
 **Part 5 of 7 — Probability, the SAT Way**
 
-The digital SAT tests probability as **relative frequency** — a count divided
-by a total, almost always read from a table or described in words. You will
-NOT see formal notation like P(A|B) or unions/intersections on the test.
+The digital SAT tests probability as **relative frequency** — a count divided by a total, almost always read from a table or described in words. You will NOT see formal notation like P(A|B) or unions/intersections on the test.
 
 ### Probability as a fraction
 
@@ -22,14 +20,11 @@ Always between 0 (impossible) and 1 (certain).
 
 The probability an event does NOT happen is 1 minus the probability it does.
 
-**Example:** If the probability a customer orders coffee is $\\frac{7}{20}$,
-the probability a customer does NOT order coffee is $1 - \\frac{7}{20} = \\frac{13}{20}$.
+**Example:** If the probability a customer orders coffee is $\\frac{7}{20}$, the probability a customer does NOT order coffee is $1 - \\frac{7}{20} = \\frac{13}{20}$.
 
 ### The SAT's favorite setup: "selected at random from…"
 
-Most SAT probability questions give you a **two-way table** and ask about a
-person "selected at random" — sometimes from everyone, sometimes from just
-one row or column. The entire skill is choosing the right denominator.`
+Most SAT probability questions give you a **two-way table** and ask about a person "selected at random" — sometimes from everyone, sometimes from just one row or column. The entire skill is choosing the right denominator.`
     },
     {
       id: 'ds5-quiz1',
@@ -71,21 +66,17 @@ one row or column. The entire skill is choosing the right denominator.`
 | Seniors | 70 | 40 | 110 |
 | Total | 130 | 70 | 200 |
 
-**If a student is selected at random, what is the probability the student is
-a junior who chose pizza?**
+**If a student is selected at random, what is the probability the student is a junior who chose pizza?**
 
 One cell over the grand total: $\\frac{60}{200} = \\frac{3}{10}$.
 
 ### Worked Example 2 — Selected From One Group (the key SAT move)
 
-**If a student is selected at random from those who chose salad, what is the
-probability the student is a senior?**
+**If a student is selected at random from those who chose salad, what is the probability the student is a senior?**
 
-The words "from those who chose salad" shrink your world to the Salad
-column: $\\frac{40}{70} = \\frac{4}{7}$.
+The words "from those who chose salad" shrink your world to the Salad column: $\\frac{40}{70} = \\frac{4}{7}$.
 
-**Rule:** the group named after "from" becomes your denominator. This is how
-the SAT asks conditional probability — in words, never with notation.
+**Rule:** the group named after "from" becomes your denominator. This is how the SAT asks conditional probability — in words, never with notation.
 
 ### Worked Example 3 — Comparing Groups
 

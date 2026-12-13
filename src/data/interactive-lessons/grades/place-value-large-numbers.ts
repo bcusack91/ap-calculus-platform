@@ -208,7 +208,7 @@ For each number, choose the correct place that the **bold** digit sits in.`,
         exercise: {
           dropdowns: [
             {
-              label: 'In $1{,}**7**00{,}000$, the digit 7 is in the',
+              label: 'In 1,**7**00,000, the digit 7 is in the',
               options: [
                 'ten thousands place',
                 'hundred thousands place',
@@ -216,7 +216,7 @@ For each number, choose the correct place that the **bold** digit sits in.`,
               ],
             },
             {
-              label: 'In $**8**{,}050{,}000$, the digit 8 is in the',
+              label: 'In **8**,050,000, the digit 8 is in the',
               options: [
                 'hundred thousands place',
                 'millions place',

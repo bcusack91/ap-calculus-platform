@@ -5,33 +5,33 @@ export const oChemCarbsPart6Data = {
       id: 'ochem-carbohydrates-biochemistry-p6-s1-intro',
       type: 'text' as const,
       content: `
-      # Carbohydrates in Organic Chemistry
-      
-      **Part 6 of 7 — Problem-Solving with Sugar Mechanisms**
-      
-      This part focuses on linking carbohydrate reactions to biochemical pathways. The goal is to connect vocabulary, curved-arrow reasoning, and product prediction in one workflow.
-      
-      ### Mechanism vocabulary for this part
-      - **hemiacetal**: functional group from alcohol addition to aldehyde
-      - **acetal**: double-alkoxy carbon stable to base
-      - **glycosidic bond**: acetal linkage connecting sugar units
-      - **reducing sugar**: sugar that can open to an oxidizable carbonyl form
-      
-      ### Worked reaction example
-      A representative transformation uses **glycosyl donor + acceptor OH**.
-      
-      1. Identify the governing mechanism: **glycosidic coupling**.
-      2. Predict the dominant product pattern: **disaccharide linkage**.
-      3. Justify with a mechanistic note: stereochemistry controlled by protecting groups.
-      
-      Exam tip: state mechanism class before drawing product. It reduces avoidable regio- and stereochemistry errors.
+# Carbohydrates in Organic Chemistry
+
+**Part 6 of 7 — Problem-Solving with Sugar Mechanisms**
+
+This part focuses on linking carbohydrate reactions to biochemical pathways. The goal is to connect vocabulary, curved-arrow reasoning, and product prediction in one workflow.
+
+### Mechanism vocabulary for this part
+- **hemiacetal**: functional group from alcohol addition to aldehyde
+- **acetal**: double-alkoxy carbon stable to base
+- **glycosidic bond**: acetal linkage connecting sugar units
+- **reducing sugar**: sugar that can open to an oxidizable carbonyl form
+
+### Worked reaction example
+A representative transformation uses **glycosyl donor + acceptor OH**.
+
+1. Identify the governing mechanism: **glycosidic coupling**.
+2. Predict the dominant product pattern: **disaccharide linkage**.
+3. Justify with a mechanistic note: stereochemistry controlled by protecting groups.
+
+Exam tip: state mechanism class before drawing product. It reduces avoidable regio- and stereochemistry errors.
       `
     },
     {
       id: 'ochem-carbohydrates-biochemistry-p6-s2-mcq-core',
       type: 'multiple-choice' as const,
       content: `
-      **Mechanism checkpoint (2 questions)**
+**Mechanism checkpoint (2 questions)**
       `,
       exercise: {
         questions: [
@@ -64,34 +64,34 @@ export const oChemCarbsPart6Data = {
       id: 'ochem-carbohydrates-biochemistry-p6-s3-deep-dive',
       type: 'text' as const,
       content: `
-      ## Deep-Dive: Reaction Pattern Table
-      
-      Use this table as a rapid decision grid.
-      
-      | Reagents | Conditions / Mechanistic Trigger | Product Pattern | Why it works |
-      |---|---|---|---|
-      | glycosyl donor + acceptor OH | glycosidic coupling | disaccharide linkage | stereochemistry controlled by protecting groups |
-      | ROH, acid catalyst | acetal formation | glycoside/acetal at anomeric carbon | locks anomeric configuration |
-      | H2O, acid | acetal hydrolysis | returns hemiacetal + alcohol | reversible under acidic conditions |
-      | NaBH4 | carbonyl reduction | alditol formation | reduces open-chain carbonyl |
-      
-      ### Fast interpretation protocol
-      1. Map reagent set to mechanism family.
-      2. Apply regio- or stereochemical rule attached to that family.
-      3. Check whether rearrangement, equilibration, or reversibility changes the major product call.
+## Deep-Dive: Reaction Pattern Table
+
+Use this table as a rapid decision grid.
+
+| Reagents | Conditions / Mechanistic Trigger | Product Pattern | Why it works |
+|---|---|---|---|
+| glycosyl donor + acceptor OH | glycosidic coupling | disaccharide linkage | stereochemistry controlled by protecting groups |
+| ROH, acid catalyst | acetal formation | glycoside/acetal at anomeric carbon | locks anomeric configuration |
+| H2O, acid | acetal hydrolysis | returns hemiacetal + alcohol | reversible under acidic conditions |
+| NaBH4 | carbonyl reduction | alditol formation | reduces open-chain carbonyl |
+
+### Fast interpretation protocol
+1. Map reagent set to mechanism family.
+2. Apply regio- or stereochemical rule attached to that family.
+3. Check whether rearrangement, equilibration, or reversibility changes the major product call.
       `
     },
     {
       id: 'ochem-carbohydrates-biochemistry-p6-s4-input',
       type: 'input-boxes' as const,
       content: `
-      **Input Practice — enter exact chemistry terms**
-      
-      1) Term for: functional group from alcohol addition to aldehyde
+**Input Practice — enter exact chemistry terms**
 
-      2) Term for: double-alkoxy carbon stable to base
+1) Term for: functional group from alcohol addition to aldehyde
 
-      3) Product pattern expected under glycosyl donor + acceptor OH
+2) Term for: double-alkoxy carbon stable to base
+
+3) Product pattern expected under glycosyl donor + acceptor OH
       `,
       exercise: {
         boxes: 3,
@@ -106,7 +106,7 @@ export const oChemCarbsPart6Data = {
       id: 'ochem-carbohydrates-biochemistry-p6-s5-dropdown',
       type: 'dropdown-select' as const,
       content: `
-      **Dropdown matching (3 prompts)**
+**Dropdown matching (3 prompts)**
       `,
       exercise: {
         dropdowns: [
@@ -134,28 +134,28 @@ export const oChemCarbsPart6Data = {
       id: 'ochem-carbohydrates-biochemistry-p6-s6-strategy',
       type: 'text' as const,
       content: `
-      ## Strategy: Prediction Traps and Exam Techniques
-      
-      ### Common traps in this part
-      - Acetals are stable in base but hydrolyze in acid.
-      - A nonreducing sugar lacks a free anomeric hemiacetal.
-      - Haworth orientation must be tied back to D/L assignment carefully.
-      
-      ### High-yield exam sequence
-      1. **Read reagents before substrate details** to classify mechanism class quickly.
-      2. **Mark the reactive site** (electrophilic carbon, acidic alpha-carbon, benzylic/allylic position, or aromatic position).
-      3. **Commit to one major-product logic path** before checking answer choices.
-      4. **Audit stereochemistry and regiochemistry last** so you do not lose points on orientation errors.
-      
-      ### Timing technique
-      If two options differ only by orientation or placement, spend 10 seconds restating the governing rule out loud (Markovnikov, anti addition, kinetic control, etc.) before selecting.
+## Strategy: Prediction Traps and Exam Techniques
+
+### Common traps in this part
+- Acetals are stable in base but hydrolyze in acid.
+- A nonreducing sugar lacks a free anomeric hemiacetal.
+- Haworth orientation must be tied back to D/L assignment carefully.
+
+### High-yield exam sequence
+1. **Read reagents before substrate details** to classify mechanism class quickly.
+2. **Mark the reactive site** (electrophilic carbon, acidic alpha-carbon, benzylic/allylic position, or aromatic position).
+3. **Commit to one major-product logic path** before checking answer choices.
+4. **Audit stereochemistry and regiochemistry last** so you do not lose points on orientation errors.
+
+### Timing technique
+If two options differ only by orientation or placement, spend 10 seconds restating the governing rule out loud (Markovnikov, anti addition, kinetic control, etc.) before selecting.
       `
     },
     {
       id: 'ochem-carbohydrates-biochemistry-p6-s7-mcq-final',
       type: 'multiple-choice' as const,
       content: `
-      **Applied synthesis/mechanism check (2 questions)**
+**Applied synthesis/mechanism check (2 questions)**
       `,
       exercise: {
         questions: [

@@ -5,30 +5,30 @@ export const psychClassicalPart2Data = {
       id: 'class2-s1-intro',
       type: 'text' as const,
       content: `
-      # 🧠 Classical Conditioning
+# 🧠 Classical Conditioning
 
-      **Part 2 of 7 — Key Terminology: UCS, UCR, CS, CR**
+**Part 2 of 7 — Key Terminology: UCS, UCR, CS, CR**
 
-      Mastering these four terms is essential — nearly every classical conditioning question on the AP exam asks you to identify them in a novel scenario.
+Mastering these four terms is essential — nearly every classical conditioning question on the AP exam asks you to identify them in a novel scenario.
 
-      ### Core Definitions
-      - **UCS (unconditioned stimulus)**: a stimulus that naturally and automatically triggers a response without prior learning (e.g., food)
-      - **UCR (unconditioned response)**: the unlearned, natural response to the UCS (e.g., salivation to food)
-      - **CS (conditioned stimulus)**: a previously neutral stimulus that, after pairing with the UCS, triggers a conditioned response (e.g., bell)
-      - **CR (conditioned response)**: the learned response to the CS (e.g., salivation to bell)
+### Core Definitions
+- **UCS (unconditioned stimulus)**: a stimulus that naturally and automatically triggers a response without prior learning (e.g., food)
+- **UCR (unconditioned response)**: the unlearned, natural response to the UCS (e.g., salivation to food)
+- **CS (conditioned stimulus)**: a previously neutral stimulus that, after pairing with the UCS, triggers a conditioned response (e.g., bell)
+- **CR (conditioned response)**: the learned response to the CS (e.g., salivation to bell)
 
-      ### Concrete Real-World Example
-      A dog hears a can opener (neutral stimulus) before receiving food (UCS) every day. Eventually, the can opener sound alone (now CS) causes the dog to salivate (CR). The salivation to food was the UCR; the salivation to the can opener is the CR.
+### Concrete Real-World Example
+A dog hears a can opener (neutral stimulus) before receiving food (UCS) every day. Eventually, the can opener sound alone (now CS) causes the dog to salivate (CR). The salivation to food was the UCR; the salivation to the can opener is the CR.
 
-      ### Why This Matters
-      The AP exam will give you a scenario and ask you to label the UCS, UCR, CS, and CR. Getting these right is worth easy points — but confusing them is a common mistake.
+### Why This Matters
+The AP exam will give you a scenario and ask you to label the UCS, UCR, CS, and CR. Getting these right is worth easy points — but confusing them is a common mistake.
       `
     },
     {
       id: 'class2-s2-check',
       type: 'multiple-choice' as const,
       content: `
-      **Concept Check** 🎯
+**Concept Check** 🎯
       `,
       exercise: {
         questions: [
@@ -61,43 +61,43 @@ export const psychClassicalPart2Data = {
       id: 'class2-s3-deep',
       type: 'text' as const,
       content: `
-      ## Deep Dive: Identifying Components in Any Scenario
+## Deep Dive: Identifying Components in Any Scenario
 
-      The key to labeling components correctly is asking two questions: **(1) Was learning required?** and **(2) Is this a stimulus or a response?**
+The key to labeling components correctly is asking two questions: **(1) Was learning required?** and **(2) Is this a stimulus or a response?**
 
-      | Term | Stimulus or Response? | Learned or Natural? | How to Identify It |
-      |---|---|---|---|
-      | UCS | Stimulus | Natural (unlearned) | What naturally causes the response? |
-      | UCR | Response | Natural (unlearned) | What is the automatic reaction to the UCS? |
-      | CS | Stimulus | Learned (conditioned) | What new stimulus triggers the response after pairing? |
-      | CR | Response | Learned (conditioned) | What is the response to the CS? |
+| Term | Stimulus or Response? | Learned or Natural? | How to Identify It |
+|---|---|---|---|
+| UCS | Stimulus | Natural (unlearned) | What naturally causes the response? |
+| UCR | Response | Natural (unlearned) | What is the automatic reaction to the UCS? |
+| CS | Stimulus | Learned (conditioned) | What new stimulus triggers the response after pairing? |
+| CR | Response | Learned (conditioned) | What is the response to the CS? |
 
-      ### Worked Example: Thunder and Lightning
+### Worked Example: Thunder and Lightning
 
-      | Component | In This Scenario |
-      |---|---|
-      | UCS | Loud thunder (naturally startling) |
-      | UCR | Flinching/fear in response to thunder |
-      | Neutral stimulus → CS | Lightning flash (originally no fear response; after pairing, causes fear) |
-      | CR | Flinching/fear in response to lightning alone |
+| Component | In This Scenario |
+|---|---|
+| UCS | Loud thunder (naturally startling) |
+| UCR | Flinching/fear in response to thunder |
+| Neutral stimulus → CS | Lightning flash (originally no fear response; after pairing, causes fear) |
+| CR | Flinching/fear in response to lightning alone |
 
-      ### Common Confusion: UCR vs. CR
-      The UCR and CR are often the same physical response (e.g., salivation, fear), but they differ in what triggers them. The UCR is triggered by the UCS (natural); the CR is triggered by the CS (learned).
+### Common Confusion: UCR vs. CR
+The UCR and CR are often the same physical response (e.g., salivation, fear), but they differ in what triggers them. The UCR is triggered by the UCS (natural); the CR is triggered by the CS (learned).
       `
     },
     {
       id: 'class2-s4-input',
       type: 'input-boxes' as const,
       content: `
-      **Applied Recall (exact term answers)** ✍️
+**Applied Recall (exact term answers)** ✍️
 
-      1) What is the term for a stimulus that naturally triggers a response without learning? (abbreviation)
+1) What is the term for a stimulus that naturally triggers a response without learning? (abbreviation)
 
-      2) What is the term for a learned response to a previously neutral stimulus? (abbreviation)
+2) What is the term for a learned response to a previously neutral stimulus? (abbreviation)
 
-      3) What does a neutral stimulus become after repeated pairing with the UCS? (abbreviation)
+3) What does a neutral stimulus become after repeated pairing with the UCS? (abbreviation)
 
-      Use the exact abbreviation from this part.
+Use the exact abbreviation from this part.
       `,
       exercise: {
         boxes: 3,
@@ -112,7 +112,7 @@ export const psychClassicalPart2Data = {
       id: 'class2-s5-dropdown',
       type: 'dropdown-select' as const,
       content: `
-      **Model Matching** 🔎
+**Model Matching** 🔎
       `,
       exercise: {
         dropdowns: [
@@ -140,26 +140,26 @@ export const psychClassicalPart2Data = {
       id: 'class2-s6-strategy',
       type: 'text' as const,
       content: `
-      ## Common Misconceptions and Exam Strategy
+## Common Misconceptions and Exam Strategy
 
-      ### Misconceptions to Avoid
-      - The CR and UCR are often the same behavior (e.g., salivation), but they are NOT the same thing — the trigger is different.
-      - The CS was not always a conditioned stimulus — it started as a neutral stimulus and only became a CS after pairing.
-      - "Unconditioned" does NOT mean "without conditions" — it means "without conditioning/learning."
-      - Students often confuse stimulus and response — remember: stimuli are things in the environment; responses are what the organism does.
+### Misconceptions to Avoid
+- The CR and UCR are often the same behavior (e.g., salivation), but they are NOT the same thing — the trigger is different.
+- The CS was not always a conditioned stimulus — it started as a neutral stimulus and only became a CS after pairing.
+- "Unconditioned" does NOT mean "without conditions" — it means "without conditioning/learning."
+- Students often confuse stimulus and response — remember: stimuli are things in the environment; responses are what the organism does.
 
-      ### AP Strategy Moves
-      - For any scenario, first identify what is natural/unlearned (UCS → UCR), then identify what was learned (CS → CR).
-      - Use the "before and after" test: Before conditioning, did this stimulus cause this response? If no → it's a CS/CR pair.
-      - In any written explanation, label all four components explicitly and connect each to the scenario.
-      - Watch for the word "neutral" — it signals the stimulus that will become the CS.
+### AP Strategy Moves
+- For any scenario, first identify what is natural/unlearned (UCS → UCR), then identify what was learned (CS → CR).
+- Use the "before and after" test: Before conditioning, did this stimulus cause this response? If no → it's a CS/CR pair.
+- In any written explanation, label all four components explicitly and connect each to the scenario.
+- Watch for the word "neutral" — it signals the stimulus that will become the CS.
       `
     },
     {
       id: 'class2-s7-applied',
       type: 'multiple-choice' as const,
       content: `
-      **Applied Scenarios** 🎯
+**Applied Scenarios** 🎯
       `,
       exercise: {
         questions: [

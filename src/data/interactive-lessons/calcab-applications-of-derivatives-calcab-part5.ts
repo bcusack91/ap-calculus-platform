@@ -165,7 +165,7 @@ MVT guarantees $f'(c) = \\frac{3}{2}$ for some $c \\in (0, 12)$.
           'Set $\\frac{1}{c} = \\frac{2}{e^2-1}$.',
           'Solve: $c = \\frac{e^2-1}{2}$.'
         ],
-        explanation: 'Average rate = $\\frac{\\ln(e^2)-\\ln(1)}{e^2-1} = \\frac{2}{e^2-1}$.\\n\\n$f\'(c) = \\frac{1}{c} = \\frac{2}{e^2-1}$, so $c = \\frac{e^2-1}{2} \\approx 3.195$.\\n\\nSince $1 < 3.195 < e^2 \\approx 7.39$: valid. ✓'
+        explanation: 'Average rate = $\\frac{\\ln(e^2)-\\ln(1)}{e^2-1} = \\frac{2}{e^2-1}$.\n\n$f\'(c) = \\frac{1}{c} = \\frac{2}{e^2-1}$, so $c = \\frac{e^2-1}{2} \\approx 3.195$.\n\nSince $1 < 3.195 < e^2 \\approx 7.39$: valid. ✓'
       }
     },
     {

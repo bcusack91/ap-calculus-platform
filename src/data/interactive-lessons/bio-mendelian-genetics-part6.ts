@@ -138,7 +138,7 @@ $P(\\text{child has CF}) = \\underbrace{\\frac{2}{3}}_{\\text{Maria is } Ff}\\ti
 
 **(a) What is the probability that a single child is affected by at least one of the two disorders?**
 
-Use the complement on a single child. "No disorder" means dominant for both genes (*A_ B_ *):
+Use the complement on a single child. "No disorder" means dominant for both genes (A_ B_):
 $P(\\text{healthy}) = P(A\\_)\\times P(B\\_) = \\frac{3}{4}\\times\\frac{3}{4} = \\frac{9}{16}$
 $P(\\text{at least one disorder}) = 1 - \\frac{9}{16} = \\frac{7}{16}$
 

@@ -46,7 +46,7 @@ The velocity vector $(x'(t), y'(t))$ points in the direction the particle is mov
 - No common solution \u2192 **never at rest**
 
 **When does it move purely horizontally?** $y'(t) = 0$ and $x'(t) \\ne 0$:
-- $t = \\sqrt{2}$: $x'(\\sqrt{2}) = 2\\sqrt{2} - 4 \\ne 0$ \\checkmark`
+- $t = \\sqrt{2}$: $x'(\\sqrt{2}) = 2\\sqrt{2} - 4 \\ne 0$ ✓`
     },
     {
       id: 'pd3-mc1',

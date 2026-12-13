@@ -5,33 +5,33 @@ export const oChemAromaticPart3Data = {
       id: 'ochem-aromatic-compounds-benzene-p3-s1-intro',
       type: 'text' as const,
       content: `
-      # Aromatic Compounds and Benzene
-      
-      **Part 3 of 7 — Substituent Effects on Ring Reactivity**
-      
-      This part focuses on predicting ring activation and deactivation trends. The goal is to connect vocabulary, curved-arrow reasoning, and product prediction in one workflow.
-      
-      ### Mechanism vocabulary for this part
-      - **nonaromatic**: fails planarity or conjugation requirement
-      - **Huckel rule**: 4n+2 pi electron count predicts aromatic stabilization
-      - **ring current**: magnetic anisotropy signature of aromatic systems
-      - **resonance contributor**: valid Lewis structure sharing electron delocalization
-      
-      ### Worked reaction example
-      A representative transformation uses **SO3, H2SO4**.
-      
-      1. Identify the governing mechanism: **sulfonation**.
-      2. Predict the dominant product pattern: **aryl sulfonic acid**.
-      3. Justify with a mechanistic note: reversible under steam/acid.
-      
-      Exam tip: state mechanism class before drawing product. It reduces avoidable regio- and stereochemistry errors.
+# Aromatic Compounds and Benzene
+
+**Part 3 of 7 — Substituent Effects on Ring Reactivity**
+
+This part focuses on predicting ring activation and deactivation trends. The goal is to connect vocabulary, curved-arrow reasoning, and product prediction in one workflow.
+
+### Mechanism vocabulary for this part
+- **nonaromatic**: fails planarity or conjugation requirement
+- **Huckel rule**: 4n+2 pi electron count predicts aromatic stabilization
+- **ring current**: magnetic anisotropy signature of aromatic systems
+- **resonance contributor**: valid Lewis structure sharing electron delocalization
+
+### Worked reaction example
+A representative transformation uses **SO3, H2SO4**.
+
+1. Identify the governing mechanism: **sulfonation**.
+2. Predict the dominant product pattern: **aryl sulfonic acid**.
+3. Justify with a mechanistic note: reversible under steam/acid.
+
+Exam tip: state mechanism class before drawing product. It reduces avoidable regio- and stereochemistry errors.
       `
     },
     {
       id: 'ochem-aromatic-compounds-benzene-p3-s2-mcq-core',
       type: 'multiple-choice' as const,
       content: `
-      **Mechanism checkpoint (2 questions)**
+**Mechanism checkpoint (2 questions)**
       `,
       exercise: {
         questions: [
@@ -64,34 +64,34 @@ export const oChemAromaticPart3Data = {
       id: 'ochem-aromatic-compounds-benzene-p3-s3-deep-dive',
       type: 'text' as const,
       content: `
-      ## Deep-Dive: Reaction Pattern Table
-      
-      Use this table as a rapid decision grid.
-      
-      | Reagents | Conditions / Mechanistic Trigger | Product Pattern | Why it works |
-      |---|---|---|---|
-      | SO3, H2SO4 | sulfonation | aryl sulfonic acid | reversible under steam/acid |
-      | RCl, AlCl3 | Friedel-Crafts alkylation | alkylbenzene | carbocation rearrangement possible |
-      | RCOCl, AlCl3 | Friedel-Crafts acylation | aryl ketone | no acylium rearrangement |
-      | KMnO4, heat | benzylic oxidation | benzoic acid derivative | requires benzylic C-H |
-      
-      ### Fast interpretation protocol
-      1. Map reagent set to mechanism family.
-      2. Apply regio- or stereochemical rule attached to that family.
-      3. Check whether rearrangement, equilibration, or reversibility changes the major product call.
+## Deep-Dive: Reaction Pattern Table
+
+Use this table as a rapid decision grid.
+
+| Reagents | Conditions / Mechanistic Trigger | Product Pattern | Why it works |
+|---|---|---|---|
+| SO3, H2SO4 | sulfonation | aryl sulfonic acid | reversible under steam/acid |
+| RCl, AlCl3 | Friedel-Crafts alkylation | alkylbenzene | carbocation rearrangement possible |
+| RCOCl, AlCl3 | Friedel-Crafts acylation | aryl ketone | no acylium rearrangement |
+| KMnO4, heat | benzylic oxidation | benzoic acid derivative | requires benzylic C-H |
+
+### Fast interpretation protocol
+1. Map reagent set to mechanism family.
+2. Apply regio- or stereochemical rule attached to that family.
+3. Check whether rearrangement, equilibration, or reversibility changes the major product call.
       `
     },
     {
       id: 'ochem-aromatic-compounds-benzene-p3-s4-input',
       type: 'input-boxes' as const,
       content: `
-      **Input Practice — enter exact chemistry terms**
-      
-      1) Term for: fails planarity or conjugation requirement
+**Input Practice — enter exact chemistry terms**
 
-      2) Term for: 4n+2 pi electron count predicts aromatic stabilization
+1) Term for: fails planarity or conjugation requirement
 
-      3) Product pattern expected under SO3, H2SO4
+2) Term for: 4n+2 pi electron count predicts aromatic stabilization
+
+3) Product pattern expected under SO3, H2SO4
       `,
       exercise: {
         boxes: 3,
@@ -106,7 +106,7 @@ export const oChemAromaticPart3Data = {
       id: 'ochem-aromatic-compounds-benzene-p3-s5-dropdown',
       type: 'dropdown-select' as const,
       content: `
-      **Dropdown matching (3 prompts)**
+**Dropdown matching (3 prompts)**
       `,
       exercise: {
         dropdowns: [
@@ -134,28 +134,28 @@ export const oChemAromaticPart3Data = {
       id: 'ochem-aromatic-compounds-benzene-p3-s6-strategy',
       type: 'text' as const,
       content: `
-      ## Strategy: Prediction Traps and Exam Techniques
-      
-      ### Common traps in this part
-      - Not every resonance drawing represents equivalent contributor weight.
-      - Benzylic oxidation needs at least one benzylic hydrogen.
-      - Aromatic classification depends on electron count and geometry simultaneously.
-      
-      ### High-yield exam sequence
-      1. **Read reagents before substrate details** to classify mechanism class quickly.
-      2. **Mark the reactive site** (electrophilic carbon, acidic alpha-carbon, benzylic/allylic position, or aromatic position).
-      3. **Commit to one major-product logic path** before checking answer choices.
-      4. **Audit stereochemistry and regiochemistry last** so you do not lose points on orientation errors.
-      
-      ### Timing technique
-      If two options differ only by orientation or placement, spend 10 seconds restating the governing rule out loud (Markovnikov, anti addition, kinetic control, etc.) before selecting.
+## Strategy: Prediction Traps and Exam Techniques
+
+### Common traps in this part
+- Not every resonance drawing represents equivalent contributor weight.
+- Benzylic oxidation needs at least one benzylic hydrogen.
+- Aromatic classification depends on electron count and geometry simultaneously.
+
+### High-yield exam sequence
+1. **Read reagents before substrate details** to classify mechanism class quickly.
+2. **Mark the reactive site** (electrophilic carbon, acidic alpha-carbon, benzylic/allylic position, or aromatic position).
+3. **Commit to one major-product logic path** before checking answer choices.
+4. **Audit stereochemistry and regiochemistry last** so you do not lose points on orientation errors.
+
+### Timing technique
+If two options differ only by orientation or placement, spend 10 seconds restating the governing rule out loud (Markovnikov, anti addition, kinetic control, etc.) before selecting.
       `
     },
     {
       id: 'ochem-aromatic-compounds-benzene-p3-s7-mcq-final',
       type: 'multiple-choice' as const,
       content: `
-      **Applied synthesis/mechanism check (2 questions)**
+**Applied synthesis/mechanism check (2 questions)**
       `,
       exercise: {
         questions: [

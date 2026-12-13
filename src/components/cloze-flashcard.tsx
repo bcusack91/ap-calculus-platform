@@ -3,11 +3,17 @@
 import { useEffect, useState } from 'react'
 import ReactMarkdown from 'react-markdown'
 import { escapeCurrencyMath } from '@/lib/escape-currency-math'
+import { remarkSoftBreaks } from '@/lib/remark-soft-breaks'
 import remarkMath from 'remark-math'
+import remarkGfm from 'remark-gfm'
 import rehypeKatex from 'rehype-katex'
 import { formatFlashcardContent } from '@/lib/format-flashcard-content'
 import { clozeRevealOrder, detectCloze } from '@/lib/cloze-utils'
 import { ClozeText } from '@/components/cloze-text'
+
+// GFM for pipe tables in card text. singleTilde off: cards write
+// approximations like "~70%", which single-tilde strikethrough would eat.
+const CARD_REMARK_PLUGINS = [remarkMath, [remarkGfm, { singleTilde: false }], remarkSoftBreaks] as NonNullable<Parameters<typeof ReactMarkdown>[0]['remarkPlugins']>
 
 type Rating = 'again' | 'hard' | 'good' | 'easy'
 
@@ -134,7 +140,7 @@ export function ClozeFlashcard({ front, back, hint, topicTitle, onRate, reviewin
             <div className="mt-8 p-4 bg-card border border-green-300 dark:border-green-700 rounded-lg">
               <div className="text-sm text-green-900 dark:text-green-300 font-semibold mb-2">EXPLANATION</div>
               <div className="text-sm prose dark:prose-invert prose-green max-w-none text-foreground">
-                <ReactMarkdown remarkPlugins={[remarkMath]} rehypePlugins={[rehypeKatex]}>
+                <ReactMarkdown remarkPlugins={CARD_REMARK_PLUGINS} rehypePlugins={[rehypeKatex]}>
                   {escapeCurrencyMath(formatFlashcardContent(back))}
                 </ReactMarkdown>
               </div>
@@ -161,7 +167,7 @@ export function ClozeFlashcard({ front, back, hint, topicTitle, onRate, reviewin
             <div className="p-4 bg-yellow-50 dark:bg-yellow-950/40 border border-yellow-200 dark:border-yellow-800 rounded-lg">
               <div className="text-sm text-yellow-900 dark:text-yellow-200 font-semibold mb-2">💡 HINT</div>
               <div className="text-sm prose dark:prose-invert prose-yellow max-w-none text-foreground">
-                <ReactMarkdown remarkPlugins={[remarkMath]} rehypePlugins={[rehypeKatex]}>
+                <ReactMarkdown remarkPlugins={CARD_REMARK_PLUGINS} rehypePlugins={[rehypeKatex]}>
                   {escapeCurrencyMath(formatFlashcardContent(hint))}
                 </ReactMarkdown>
               </div>

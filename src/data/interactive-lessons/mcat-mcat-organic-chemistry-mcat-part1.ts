@@ -131,7 +131,7 @@ Where: 1=Cl, 2=$CH_{3}$, 3=OH, 4=H
 </details>
 
 <details>
-<summary><b>Example 2: Count stereoisomers using the $2^{n}$ rule</b></summary>
+<summary><b>Example 2: Count stereoisomers using the 2<sup>n</sup> rule</b></summary>
 
 **Question:** How many stereoisomers exist for 2,3,4-trihydroxybutanal?
 <pre>
@@ -141,7 +141,7 @@ CHOH  ← chiral center 1
 |
 CHOH  ← chiral center 2
 |
-$CH_{2}OH$ ← NOT chiral (two H atoms)
+CH₂OH ← NOT chiral (two H atoms)
 </pre>
 
 **Solution:**
@@ -176,7 +176,7 @@ $CH_{2}OH$ ← NOT chiral (two H atoms)
       |
  Br-C-H
      |
- $CH_{3}-C-CH_{3}$
+ CH₃-C-CH₃
       |
       Br
 </pre>

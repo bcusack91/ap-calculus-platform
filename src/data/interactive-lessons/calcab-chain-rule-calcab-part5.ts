@@ -172,7 +172,7 @@ The inverse trig derivatives all require the Chain Rule when the argument is a c
           'Evaluate at $x = 1$: $\\frac{1}{1+1^2}$.',
           'What is $\\frac{1}{2}$?'
         ],
-        explanation: '$\\frac{d}{dx}[\\arctan(x)] = \\frac{1}{1+x^2}$.\\n\\nAt $x = 1$: $\\frac{1}{1+1} = \\frac{1}{2}$.'
+        explanation: '$\\frac{d}{dx}[\\arctan(x)] = \\frac{1}{1+x^2}$.\n\nAt $x = 1$: $\\frac{1}{1+1} = \\frac{1}{2}$.'
       }
     },
     {

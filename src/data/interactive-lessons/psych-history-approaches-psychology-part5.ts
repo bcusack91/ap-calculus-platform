@@ -104,15 +104,15 @@ On the AAQ, you will **identify one guideline described in the study** and **des
       id: 'histo5-input',
       type: 'input-boxes' as const,
       content: `
-      **Applied Recall (exact term answers)** ✍️
+**Applied Recall (exact term answers)** ✍️
 
-      1) What board reviews research proposals involving human participants? (abbreviation)
+1) What board reviews research proposals involving human participants? (abbreviation)
 
-      2) What procedure explains the true purpose of a study to participants after it ends?
+2) What procedure explains the true purpose of a study to participants after it ends?
 
-      3) What term describes a person who secretly works with the researcher while posing as a participant?
+3) What term describes a person who secretly works with the researcher while posing as a participant?
 
-      Use the exact abbreviation or term from this part.
+Use the exact abbreviation or term from this part.
       `,
       exercise: {
         boxes: 3,
@@ -127,7 +127,7 @@ On the AAQ, you will **identify one guideline described in the study** and **des
       id: 'histo5-dropdown',
       type: 'dropdown-select' as const,
       content: `
-      **Fill in the Blanks** 🔍
+**Fill in the Blanks** 🔍
       `,
       exercise: {
         dropdowns: [
@@ -174,7 +174,7 @@ On the AAQ, you will **identify one guideline described in the study** and **des
       id: 'histo5-applied',
       type: 'multiple-choice' as const,
       content: `
-      **Applied Scenarios** 🎯
+**Applied Scenarios** 🎯
       `,
       exercise: {
         questions: [

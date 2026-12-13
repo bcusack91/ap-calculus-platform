@@ -104,15 +104,15 @@ Both decline as the prefrontal cortex matures and perspective-taking improves.
       id: 'adol1-s4-input',
       type: 'input-boxes' as const,
       content: `
-      **Applied Recall** ✍️
+**Applied Recall** ✍️
 
-      1) What brain region responsible for impulse control isn't fully mature until ~25?
+1) What brain region responsible for impulse control isn't fully mature until ~25?
 
-      2) The belief that "everyone is watching me" is called the imaginary ___. (one word)
+2) The belief that "everyone is watching me" is called the imaginary ___. (one word)
 
-      3) The belief that "I am invulnerable — it won't happen to me" is the personal ___. (one word)
+3) The belief that "I am invulnerable — it won't happen to me" is the personal ___. (one word)
 
-      Type the exact term.
+Type the exact term.
       `,
       exercise: {
         boxes: 3,
@@ -127,7 +127,7 @@ Both decline as the prefrontal cortex matures and perspective-taking improves.
       id: 'adol1-s5-dropdown',
       type: 'dropdown-select' as const,
       content: `
-      **Match the Concepts** 🔍
+**Match the Concepts** 🔍
       `,
       exercise: {
         dropdowns: [
@@ -174,7 +174,7 @@ Both decline as the prefrontal cortex matures and perspective-taking improves.
       id: 'adol1-s7-applied',
       type: 'multiple-choice' as const,
       content: `
-      **Applied Scenarios** 🎯
+**Applied Scenarios** 🎯
       `,
       exercise: {
         questions: [

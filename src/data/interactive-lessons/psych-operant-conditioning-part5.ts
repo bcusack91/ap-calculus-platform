@@ -102,15 +102,15 @@ Token economies work because they bridge the gap between behavior and delayed re
       id: 'oper5-s4-input',
       type: 'input-boxes' as const,
       content: `
-      **Applied Recall** ✍️
+**Applied Recall** ✍️
 
-      1) What term describes the closer-and-closer attempts reinforced during shaping? (two words)
+1) What term describes the closer-and-closer attempts reinforced during shaping? (two words)
 
-      2) In a token economy, tokens are what type of reinforcer? (one word)
+2) In a token economy, tokens are what type of reinforcer? (one word)
 
-      3) Trained behaviors that slide back toward an animal's innate behaviors show instinctive ___. (one word)
+3) Trained behaviors that slide back toward an animal's innate behaviors show instinctive ___. (one word)
 
-      Type the exact term.
+Type the exact term.
       `,
       exercise: {
         boxes: 3,
@@ -125,7 +125,7 @@ Token economies work because they bridge the gap between behavior and delayed re
       id: 'oper5-s5-dropdown',
       type: 'dropdown-select' as const,
       content: `
-      **Match the Concepts** 🔍
+**Match the Concepts** 🔍
       `,
       exercise: {
         dropdowns: [
@@ -171,7 +171,7 @@ Token economies work because they bridge the gap between behavior and delayed re
       id: 'oper5-s7-applied',
       type: 'multiple-choice' as const,
       content: `
-      **Applied Scenarios** 🎯
+**Applied Scenarios** 🎯
       `,
       exercise: {
         questions: [

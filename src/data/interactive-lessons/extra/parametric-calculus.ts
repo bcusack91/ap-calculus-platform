@@ -648,7 +648,7 @@ Match each quantity to how you compute it.`,
         exercise: {
           dropdowns: [
             { label: 'Total distance traveled on $[a,b]$:', options: ['$\\int_a^b \\sqrt{(x\')^2 + (y\')^2}\\, dt$', '$\\int_a^b (x\' + y\')\\, dt$', '$\\sqrt{(x(b)-x(a))^2 + (y(b)-y(a))^2}$', '$x(b) - x(a)$'] },
-            { label: 'Speed at a single instant $t$:', options: ['$\\sqrt{(x\')^2 + (y\')^2}$', '$x\'(t)$', '$\\frac{y\'}{x\'}$', '$x\'\' + y\'\''] },
+            { label: 'Speed at a single instant $t$:', options: ['$\\sqrt{(x\')^2 + (y\')^2}$', '$x\'(t)$', '$\\frac{y\'}{x\'}$', '$x\'\' + y\'\'$'] },
             { label: 'Net horizontal displacement on $[a,b]$:', options: ['$x(b) - x(a)$', '$\\int_a^b x\'\\, dt$ only if positive', '$|x(b)| - |x(a)|$', '$\\frac{x(b)}{x(a)}$'] },
           ],
           correctAnswers: ['$\\int_a^b \\sqrt{(x\')^2 + (y\')^2}\\, dt$', '$\\sqrt{(x\')^2 + (y\')^2}$', '$x(b) - x(a)$'],

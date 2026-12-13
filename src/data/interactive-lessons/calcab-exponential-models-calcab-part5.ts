@@ -45,7 +45,7 @@ AP questions often describe a rate in words and expect you to write the DE. "Rat
             question: 'The amount $A$ of a medication in the blood rises toward $50$ mg at a rate proportional to $50 - A$. With $k > 0$, which equation models $A$?',
             options: ['$\\frac{dA}{dt} = k(50 - A)$', '$\\frac{dA}{dt} = kA$', '$\\frac{dA}{dt} = k(A - 50)$', '$\\frac{dA}{dt} = 50 - kt$'],
             correctAnswer: 0,
-            explanation: 'While $A < 50$ the gap $50 - A$ is positive, so $k(50 - A) > 0$ and $A$ rises toward $50$. With $k > 0$, $k(A - 50)$ is negative below $50$ and pushes $A$ away from $50$; $kA$ grows without any limit; $50 - kt$ makes the rate depend on time, not on the gap.'
+            explanation: 'While $A < 50$ the gap $50 - A$ is positive, so $k(50 - A) > 0$ and $A$ rises toward $50$. With $k > 0$, $k(A - 50)$ is negative below $50$ and pushes $A$ away from $50$; $kA$ grows without any limit; ${50 - kt}$ makes the rate depend on time, not on the gap.'
           },
           {
             question: 'The function $y = 30 - 20e^{-0.4t}$ solves which initial value problem?',

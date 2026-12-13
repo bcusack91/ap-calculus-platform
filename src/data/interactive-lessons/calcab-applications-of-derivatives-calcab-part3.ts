@@ -167,7 +167,7 @@ $f''(0) = e^0 + e^0 = 2 > 0$: local min. Only one critical point → **absolute 
           'Evaluate $f$ at $x = -2, -1, 3, 4$.',
           '$f(-2) = -8 - 12 + 18 + 5 = 3$, $f(-1) = -1 - 3 + 9 + 5 = 10$, $f(3) = 27 - 27 - 27 + 5 = -22$, $f(4) = 64 - 48 - 36 + 5 = -15$.'
         ],
-        explanation: 'Candidates: $f(-2) = 3$, $f(-1) = 10$, $f(3) = -22$, $f(4) = -15$.\\n\\nThe smallest value is $f(3) = -22$.'
+        explanation: 'Candidates: $f(-2) = 3$, $f(-1) = 10$, $f(3) = -22$, $f(4) = -15$.\n\nThe smallest value is $f(3) = -22$.'
       }
     },
     {

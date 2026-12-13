@@ -89,15 +89,15 @@ The Evidence-Based Question gives three short sources and asks for an argument (
       id: 'histo7-input',
       type: 'input-boxes' as const,
       content: `
-      **Applied Recall (exact term answers)** ✍️
+**Applied Recall (exact term answers)** ✍️
 
-      1) What one-word term describes a hypothesis that some possible result could prove wrong?
+1) What one-word term describes a hypothesis that some possible result could prove wrong?
 
-      2) Which perspective focuses on unconscious thoughts and conflicts rooted in childhood?
+2) Which perspective focuses on unconscious thoughts and conflicts rooted in childhood?
 
-      3) What does the abbreviation "DV" stand for in an experiment?
+3) What does the abbreviation "DV" stand for in an experiment?
 
-      Use the exact term from this topic.
+Use the exact term from this topic.
       `,
       exercise: {
         boxes: 3,
@@ -112,7 +112,7 @@ The Evidence-Based Question gives three short sources and asks for an argument (
       id: 'histo7-dropdown',
       type: 'dropdown-select' as const,
       content: `
-      **Fill in the Blanks** 🔍
+**Fill in the Blanks** 🔍
       `,
       exercise: {
         dropdowns: [
@@ -160,7 +160,7 @@ The Evidence-Based Question gives three short sources and asks for an argument (
       id: 'histo7-applied',
       type: 'multiple-choice' as const,
       content: `
-      **Applied Scenarios** 🎯
+**Applied Scenarios** 🎯
       `,
       exercise: {
         questions: [

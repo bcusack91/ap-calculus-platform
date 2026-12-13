@@ -1,5 +1,6 @@
 import { renderKatexSync } from '@/lib/katex-lazy'
 import { protectTableMathPipes } from '@/lib/table-math-pipes'
+import { escapeAllCurrencyParagraphs } from '@/lib/escape-currency-math'
 
 /** An emphasis tag this renderer injected in step 1. */
 const EMPHASIS_TAG = /<\/?(?:strong|em)>/
@@ -238,7 +239,7 @@ const INLINE_MATH = /(?<!\\)\$((?:[^$\\]|\\.)+)\$/g
  * (A regex `replace` that returned the match consumed both dollars, so
  * "(in $1000s) … | $h$ | $0.05$ |" left every later span paired wrong.)
  */
-function renderInlineMath(text: string): string {
+function renderInlineMath(text: string, stash: (html: string) => string): string {
   let out = ''
   let i = 0
   while (i < text.length) {
@@ -259,7 +260,7 @@ function renderInlineMath(text: string): string {
       continue
     }
     let rendered: string
-    try { rendered = renderKatexSync(latex.trim(), { displayMode: false }) }
+    try { rendered = stash(renderKatexSync(latex.trim(), { displayMode: false })) }
     catch { rendered = latex }
     out += text.slice(i, m.index) + rendered
     i = m.index + m[0].length
@@ -282,6 +283,20 @@ function renderPipeline(text: string, emphasis: boolean): string {
   // taken as a cell boundary in step 2; rewrite it to `\vert` first.
   text = protectTableMathPipes(text)
 
+  // Step 0a: a paragraph whose every `$` is followed by a digit is all money
+  // (see escapeAllCurrencyParagraphs); escape it so no amount pairs as math.
+  // Step 5 turns the escapes back into plain dollar signs.
+  text = escapeAllCurrencyParagraphs(text)
+
+  // Step 0b: multi-line display math. Step 3 turns every newline into `<br>`,
+  // and the `$$…$$` step runs after it, so a block written over several lines
+  // (`$$\begin{array}…\\` newline `…\end{array}$$`) reached KaTeX with `<br>`
+  // inside and printed "< br >" down the left of every row. A newline inside
+  // TeX is plain whitespace (rows break on `\\`), so fold it to a space here.
+  text = text.replace(/(?<!\\)\$\$((?:[^$\\]|\\.)+)\$\$/g, (match, latex: string) =>
+    latex.includes('\n') ? `$$${latex.replace(/[ \t]*\n[ \t]*/g, ' ')}$$` : match,
+  )
+
   // Step 1: Markdown emphasis (bold/italic) — on raw text, before any markup
   let result = emphasis ? renderEmphasis(text, TABLE_SEPARATOR.test(text)) : text
 
@@ -292,15 +307,23 @@ function renderPipeline(text: string, emphasis: boolean): string {
   result = result.replace(/\n/g, '<br>')
 
   // Step 4: Render LaTeX
+  // Each rendered span is parked behind a placeholder until the end. KaTeX
+  // output holds literal `$` characters (the glyph for `\$`, and the source
+  // TeX in its MathML annotation), so `$$\frac{\$4.50}{6}$$` left dollars in
+  // the HTML that the inline step then paired and typeset as math, printing
+  // a wall of escaped markup on the grade 6 unit-price cards. Parked, the
+  // later steps never see KaTeX's HTML at all.
+  const rendered: string[] = []
+  const stash = (html: string) => `\uE000${rendered.push(html) - 1}\uE001`
   // An escaped `\$` is currency, never an opening delimiter: without the
   // lookbehind, "fee of \$25 plus \$15 a month" opened a math span at the first
   // `\$` and typeset the whole sentence as KaTeX.
   result = result.replace(/(?<!\\)\$\$((?:[^$\\]|\\.)+)\$\$/g, (match, latex) => {
     if (EMPHASIS_TAG.test(latex) || TABLE_MARKUP.test(latex)) return match
-    try { return renderKatexSync(latex.trim(), { displayMode: true }) }
+    try { return stash(renderKatexSync(latex.trim(), { displayMode: true })) }
     catch { return latex }
   })
-  result = renderInlineMath(result)
+  result = renderInlineMath(result, stash)
 
   // Step 5: honor the CommonMark `\$` escape, the way remark does on the
   // ReactMarkdown surfaces. Authors escape prose currency (`\$40,000`) because
@@ -310,5 +333,31 @@ function renderPipeline(text: string, emphasis: boolean): string {
   // remaining `\$` is outside a math span by construction.
   result = result.replace(/\\\$/g, '$')
 
-  return result
+  // Step 6: the result is set as innerHTML, so prose that merely looks like a
+  // tag became one and vanished: Java generics (`ArrayList<Integer> list`
+  // showed as "ArrayList list" in AP CSA, making two answer choices
+  // identical) and comparisons glued to letters ("Q<K"). Escape any `<` whose
+  // tag name is not real markup. Math is still parked, so every remaining `<`
+  // is either a tag (ours or authored HTML) or prose.
+  result = escapeNonMarkupTags(result)
+
+  // Step 7: put the rendered math back.
+  return result.replace(/\uE000(\d+)\uE001/g, (_, i: string) => rendered[Number(i)])
+}
+
+/**
+ * Element names that may legitimately appear in rendered rich text: the tags
+ * this renderer and KaTeX emit (HTML, MathML, SVG) plus the HTML authors write
+ * by hand. Matched case-sensitively and lowercase-first, so a capitalised name
+ * (`<Integer>`, `<String>`, `<Object>`) is always prose even when it spells a
+ * real element.
+ */
+const MARKUP_TAG =
+  /^(?:a|abbr|annotation|b|big|blockquote|br|caption|center|circle|cite|code|col|colgroup|dd|defs|del|details|div|dl|dt|ellipse|em|figcaption|figure|font|g|h[1-6]|hr|i|iframe|img|ins|kbd|li|line|linearGradient|maction|marker|mask|mark|math|menclose|merror|mglyph|mlabeledtr|mmultiscripts|mprescripts|none|mfrac|mi|mn|mo|mover|mpadded|mphantom|mroot|mrow|ms|msqrt|mspace|mstyle|msub|msubsup|msup|mtable|mtd|mtext|mtr|munder|munderover|ol|p|path|pattern|polygon|polyline|pre|q|radialGradient|rect|s|samp|semantics|small|span|stop|strike|strong|sub|summary|sup|svg|symbol|table|tbody|td|text|tfoot|th|thead|title|tr|tspan|tt|u|ul|use|var|clipPath|foreignObject)$/
+
+function escapeNonMarkupTags(html: string): string {
+  if (!html.includes('<')) return html
+  return html.replace(/<(\/?)([A-Za-z][\w-]*)/g, (match, slash: string, name: string) =>
+    MARKUP_TAG.test(name) ? match : `&lt;${slash}${name}`,
+  )
 }

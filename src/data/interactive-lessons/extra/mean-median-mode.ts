@@ -657,7 +657,7 @@ Run through this mental checklist on any "find the center" problem:
               explanation: 'Sum $= 12+5+12+8+18 = 55$, $n = 5$, so mean $= \\frac{55}{5} = 11$. The value $12$ appears twice, so the mode is $12$.',
             },
             {
-              question: 'Four numbers have a mean of $25$. Three of them are $20, 30,$ and $28$. The fourth number is:',
+              question: 'Four numbers have a mean of $25$. Three of them are $20$, $30$, and $28$. The fourth number is:',
               options: ['$22$', '$25$', '$18$', '$78$'],
               correctAnswer: 0,
               explanation: 'Total needed $= 25 \\times 4 = 100$. The three known values sum to $20+30+28 = 78$, so the fourth is $100 - 78 = 22$.',

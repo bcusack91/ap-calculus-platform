@@ -248,7 +248,7 @@ A video game originally costs **$60**. During a holiday sale it is marked down t
         exercise: {
           boxes: 3,
           correctAnswers: ['15', '0.25', '25'],
-          hint1: 'The price dropped from \\$60 to \\$45, so the amount of change is \\$60 - 45$.',
+          hint1: 'The price dropped from \\$60 to \\$45, so the amount of change is $60 - 45$.',
           hint2: 'Divide the change by the original price: $\\frac{15}{60} = 0.25$, then multiply by 100 to get a percent.',
           explanation: 'The change is $60 - 45 = 15$ dollars. Then $\\frac{15}{60} = 0.25$, and $0.25 \\times 100\\% = 25\\%$. The game is **25% off**.'
         }

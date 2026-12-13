@@ -101,15 +101,15 @@ Skinner identified four types of consequences that shape behavior. You'll study 
       id: 'oper1-s4-input',
       type: 'input-boxes' as const,
       content: `
-      **Applied Recall** ✍️
+**Applied Recall** ✍️
 
-      1) What is the name of Thorndike's principle that behaviors followed by satisfying consequences are repeated?
+1) What is the name of Thorndike's principle that behaviors followed by satisfying consequences are repeated?
 
-      2) What type of behavior does operant conditioning involve — voluntary or involuntary?
+2) What type of behavior does operant conditioning involve — voluntary or involuntary?
 
-      3) What apparatus did Skinner use to study operant conditioning in animals?
+3) What apparatus did Skinner use to study operant conditioning in animals?
 
-      Type the exact term.
+Type the exact term.
       `,
       exercise: {
         boxes: 3,
@@ -124,7 +124,7 @@ Skinner identified four types of consequences that shape behavior. You'll study 
       id: 'oper1-s5-dropdown',
       type: 'dropdown-select' as const,
       content: `
-      **Match the Concepts** 🔍
+**Match the Concepts** 🔍
       `,
       exercise: {
         dropdowns: [
@@ -171,7 +171,7 @@ Skinner identified four types of consequences that shape behavior. You'll study 
       id: 'oper1-s7-applied',
       type: 'multiple-choice' as const,
       content: `
-      **Applied Scenarios** 🎯
+**Applied Scenarios** 🎯
       `,
       exercise: {
         questions: [

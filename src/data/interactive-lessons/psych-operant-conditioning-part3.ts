@@ -101,15 +101,15 @@ Despite limitations, punishment is most effective when it is:
       id: 'oper3-s4-input',
       type: 'input-boxes' as const,
       content: `
-      **Applied Recall** ✍️
+**Applied Recall** ✍️
 
-      1) In operant conditioning, "positive" means ___ a stimulus. (one word)
+1) In operant conditioning, "positive" means ___ a stimulus. (one word)
 
-      2) Punishment always does what to behavior? (one word — starts with D)
+2) Punishment always does what to behavior? (one word — starts with D)
 
-      3) What is a major limitation of punishment — it ___ behavior but doesn't eliminate it. (one word)
+3) What is a major limitation of punishment — it ___ behavior but doesn't eliminate it. (one word)
 
-      Type the exact term.
+Type the exact term.
       `,
       exercise: {
         boxes: 3,
@@ -124,7 +124,7 @@ Despite limitations, punishment is most effective when it is:
       id: 'oper3-s5-dropdown',
       type: 'dropdown-select' as const,
       content: `
-      **Match the Concepts** 🔍
+**Match the Concepts** 🔍
       `,
       exercise: {
         dropdowns: [
@@ -171,7 +171,7 @@ Despite limitations, punishment is most effective when it is:
       id: 'oper3-s7-applied',
       type: 'multiple-choice' as const,
       content: `
-      **Applied Scenarios** 🎯
+**Applied Scenarios** 🎯
       `,
       exercise: {
         questions: [

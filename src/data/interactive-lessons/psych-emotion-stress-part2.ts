@@ -115,15 +115,15 @@ Display rules and elicitors differ **among cultures** and also **within a cultur
       id: 'emot2-s4-input',
       type: 'input-boxes' as const,
       content: `
-      **Applied Recall** ✍️
+**Applied Recall** ✍️
 
-      1) The researcher who identified six universal basic emotions through cross-cultural facial expression studies was ___. (last name)
+1) The researcher who identified six universal basic emotions through cross-cultural facial expression studies was ___. (last name)
 
-      2) Culturally learned norms about when and how to express emotions are called ___ rules. (one word)
+2) Culturally learned norms about when and how to express emotions are called ___ rules. (one word)
 
-      3) The hypothesis that facial expressions can actually influence our emotional experience (not just reflect it) is the facial ___ hypothesis. (one word)
+3) The hypothesis that facial expressions can actually influence our emotional experience (not just reflect it) is the facial ___ hypothesis. (one word)
 
-      Type the exact term.
+Type the exact term.
       `,
       exercise: {
         boxes: 3,
@@ -138,7 +138,7 @@ Display rules and elicitors differ **among cultures** and also **within a cultur
       id: 'emot2-s5-dropdown',
       type: 'dropdown-select' as const,
       content: `
-      **Match the Concepts** 🔍
+**Match the Concepts** 🔍
       `,
       exercise: {
         dropdowns: [
@@ -186,7 +186,7 @@ Display rules and elicitors differ **among cultures** and also **within a cultur
       id: 'emot2-s7-applied',
       type: 'multiple-choice' as const,
       content: `
-      **Applied Scenarios** 🎯
+**Applied Scenarios** 🎯
       `,
       exercise: {
         questions: [

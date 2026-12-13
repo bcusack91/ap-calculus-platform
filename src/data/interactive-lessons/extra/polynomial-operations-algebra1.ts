@@ -111,7 +111,7 @@ We name polynomials two ways — by their **number of terms** and by their **deg
               question: 'What is the degree of the polynomial $5x^3 - 8x^2 + 2x - 1$?',
               options: ['$3$', '$2$', '$4$', '$1$'],
               correctAnswer: 0,
-              explanation: 'The degree is the largest exponent that appears. Here the exponents are $3, 2, 1,$ and $0$, so the degree is $3$.',
+              explanation: 'The degree is the largest exponent that appears. Here the exponents are $3$, $2$, $1$, and $0$, so the degree is $3$.',
             },
             {
               question: 'How would you classify $x^2 - 9$?',

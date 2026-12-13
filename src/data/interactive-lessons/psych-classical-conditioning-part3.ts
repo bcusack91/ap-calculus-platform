@@ -5,30 +5,30 @@ export const psychClassicalPart3Data = {
       id: 'class3-s1-intro',
       type: 'text' as const,
       content: `
-      # 🧠 Classical Conditioning
+# 🧠 Classical Conditioning
 
-      **Part 3 of 7 — Acquisition & Extinction**
+**Part 3 of 7 — Acquisition & Extinction**
 
-      Now that you know the four components, this part covers how associations are built and broken — and why they sometimes come back.
+Now that you know the four components, this part covers how associations are built and broken — and why they sometimes come back.
 
-      ### Core Definitions
-      - **acquisition**: the initial learning phase when the CS-UCS pairing builds the association
-      - **extinction**: the gradual weakening of the CR when the CS is presented repeatedly without the UCS
-      - **spontaneous recovery**: the reappearance of an extinguished CR after a rest period
-      - **higher-order (second-order) conditioning**: when a CS is paired with a new neutral stimulus, turning it into a second CS
+### Core Definitions
+- **acquisition**: the initial learning phase when the CS-UCS pairing builds the association
+- **extinction**: the gradual weakening of the CR when the CS is presented repeatedly without the UCS
+- **spontaneous recovery**: the reappearance of an extinguished CR after a rest period
+- **higher-order (second-order) conditioning**: when a CS is paired with a new neutral stimulus, turning it into a second CS
 
-      ### Concrete Real-World Example
-      A dog learns to salivate at a bell paired with food (acquisition). If the bell rings many times without food, salivation fades (extinction). After a break, the dog hears the bell again and briefly salivates (spontaneous recovery) — showing the association was suppressed, not erased.
+### Concrete Real-World Example
+A dog learns to salivate at a bell paired with food (acquisition). If the bell rings many times without food, salivation fades (extinction). After a break, the dog hears the bell again and briefly salivates (spontaneous recovery) — showing the association was suppressed, not erased.
 
-      ### Why This Matters
-      AP questions often test whether you understand that extinction does NOT erase learning — it only suppresses the response. Spontaneous recovery proves the original association still exists.
+### Why This Matters
+AP questions often test whether you understand that extinction does NOT erase learning — it only suppresses the response. Spontaneous recovery proves the original association still exists.
       `
     },
     {
       id: 'class3-s2-check',
       type: 'multiple-choice' as const,
       content: `
-      **Concept Check** 🎯
+**Concept Check** 🎯
       `,
       exercise: {
         questions: [
@@ -61,41 +61,41 @@ export const psychClassicalPart3Data = {
       id: 'class3-s3-deep',
       type: 'text' as const,
       content: `
-      ## Deep Dive: The Timeline of Classical Conditioning
+## Deep Dive: The Timeline of Classical Conditioning
 
-      | Phase | What Happens | CR Strength |
-      |---|---|---|
-      | **Acquisition** | CS + UCS paired repeatedly | ↑ Increasing |
-      | **Extinction** | CS presented alone (no UCS) | ↓ Decreasing |
-      | **Rest period** | No CS or UCS presented | — Stable |
-      | **Spontaneous recovery** | CS presented again after rest | ↑ Brief return (weaker than original) |
-      | **Re-extinction** | CS alone again | ↓ Faster decrease than first extinction |
+| Phase | What Happens | CR Strength |
+|---|---|---|
+| **Acquisition** | CS + UCS paired repeatedly | ↑ Increasing |
+| **Extinction** | CS presented alone (no UCS) | ↓ Decreasing |
+| **Rest period** | No CS or UCS presented | — Stable |
+| **Spontaneous recovery** | CS presented again after rest | ↑ Brief return (weaker than original) |
+| **Re-extinction** | CS alone again | ↓ Faster decrease than first extinction |
 
-      ### Higher-Order Conditioning Explained
+### Higher-Order Conditioning Explained
 
-      | Step | What Happens | Example |
-      |---|---|---|
-      | 1st order | Bell $(CS_{1})$ + Food (UCS) → Salivation | Dog salivates to bell |
-      | 2nd order | Light (NS) + Bell $(CS_{1})$ → Salivation | Dog salivates to light |
-      | Result | Light becomes $CS_{2}$ | No food was ever paired with the light |
+| Step | What Happens | Example |
+|---|---|---|
+| 1st order | Bell $(CS_{1})$ + Food (UCS) → Salivation | Dog salivates to bell |
+| 2nd order | Light (NS) + Bell $(CS_{1})$ → Salivation | Dog salivates to light |
+| Result | Light becomes $CS_{2}$ | No food was ever paired with the light |
 
-      ### Key Insight
-      Higher-order conditioning is weaker and extinguishes faster than first-order conditioning. The AP exam may ask you to explain why — the answer is that $CS_{2}$ was never directly paired with the UCS.
+### Key Insight
+Higher-order conditioning is weaker and extinguishes faster than first-order conditioning. The AP exam may ask you to explain why — the answer is that $CS_{2}$ was never directly paired with the UCS.
       `
     },
     {
       id: 'class3-s4-input',
       type: 'input-boxes' as const,
       content: `
-      **Applied Recall (exact term answers)** ✍️
+**Applied Recall (exact term answers)** ✍️
 
-      1) What is the process of the CR gradually weakening when the CS is presented without the UCS?
+1) What is the process of the CR gradually weakening when the CS is presented without the UCS?
 
-      2) What is it called when an extinguished CR reappears after a rest period?
+2) What is it called when an extinguished CR reappears after a rest period?
 
-      3) What is the initial learning phase called when the CS-UCS pairing is first established?
+3) What is the initial learning phase called when the CS-UCS pairing is first established?
 
-      Use the exact vocabulary term from this part.
+Use the exact vocabulary term from this part.
       `,
       exercise: {
         boxes: 3,
@@ -110,7 +110,7 @@ export const psychClassicalPart3Data = {
       id: 'class3-s5-dropdown',
       type: 'dropdown-select' as const,
       content: `
-      **Model Matching** 🔎
+**Model Matching** 🔎
       `,
       exercise: {
         dropdowns: [
@@ -138,26 +138,26 @@ export const psychClassicalPart3Data = {
       id: 'class3-s6-strategy',
       type: 'text' as const,
       content: `
-      ## Common Misconceptions and Exam Strategy
+## Common Misconceptions and Exam Strategy
 
-      ### Misconceptions to Avoid
-      - Extinction does NOT erase the learning — it suppresses the response. Spontaneous recovery proves the association still exists in memory.
-      - Spontaneous recovery is typically weaker than the original CR and fades quickly if the UCS is not reintroduced.
-      - Higher-order conditioning does NOT require the UCS to be present — only an established $CS_{1}$ is needed.
-      - Re-acquisition after extinction is faster than the original learning, further proving extinction doesn't erase the association.
+### Misconceptions to Avoid
+- Extinction does NOT erase the learning — it suppresses the response. Spontaneous recovery proves the association still exists in memory.
+- Spontaneous recovery is typically weaker than the original CR and fades quickly if the UCS is not reintroduced.
+- Higher-order conditioning does NOT require the UCS to be present — only an established $CS_{1}$ is needed.
+- Re-acquisition after extinction is faster than the original learning, further proving extinction doesn't erase the association.
 
-      ### AP Strategy Moves
-      - If a question describes a response that "comes back" after a break, think spontaneous recovery.
-      - If a question describes response fading without reinforcement, think extinction.
-      - Timeline-based questions are common: be ready to sketch acquisition → extinction → spontaneous recovery.
-      - Higher-order conditioning is a less common but high-value AP topic — know the chain of associations.
+### AP Strategy Moves
+- If a question describes a response that "comes back" after a break, think spontaneous recovery.
+- If a question describes response fading without reinforcement, think extinction.
+- Timeline-based questions are common: be ready to sketch acquisition → extinction → spontaneous recovery.
+- Higher-order conditioning is a less common but high-value AP topic — know the chain of associations.
       `
     },
     {
       id: 'class3-s7-applied',
       type: 'multiple-choice' as const,
       content: `
-      **Applied Scenarios** 🎯
+**Applied Scenarios** 🎯
       `,
       exercise: {
         questions: [

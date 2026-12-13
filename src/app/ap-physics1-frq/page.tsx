@@ -8,6 +8,7 @@ import ReactMarkdown from 'react-markdown'
 import { escapeCurrencyMath } from '@/lib/escape-currency-math'
 import remarkMath from 'remark-math'
 import remarkGfm from 'remark-gfm'
+import { remarkSoftBreaks } from '@/lib/remark-soft-breaks'
 import rehypeKatex from 'rehype-katex'
 import {
   getPhysics1FRQs,
@@ -489,7 +490,7 @@ function APPhysics1FRQPageInner() {
           <div className="px-6 py-5">
             <div className="bg-orange-50 dark:bg-orange-900/20 rounded-xl p-5 mb-6 border border-orange-200 dark:border-orange-700">
               <div className="prose prose-sm max-w-none dark:prose-invert">
-                <ReactMarkdown remarkPlugins={[remarkMath, remarkGfm]} rehypePlugins={[rehypeKatex]}>
+                <ReactMarkdown remarkPlugins={[remarkMath, remarkGfm, remarkSoftBreaks]} rehypePlugins={[rehypeKatex]}>
                   {escapeCurrencyMath(currentFRQ.prompt)}
                 </ReactMarkdown>
               </div>
@@ -530,7 +531,7 @@ function APPhysics1FRQPageInner() {
                     </div>
 
                     <div className="mb-3 prose prose-sm max-w-none dark:prose-invert">
-                      <ReactMarkdown remarkPlugins={[remarkMath, remarkGfm]} rehypePlugins={[rehypeKatex]}>
+                      <ReactMarkdown remarkPlugins={[remarkMath, remarkGfm, remarkSoftBreaks]} rehypePlugins={[rehypeKatex]}>
                         {escapeCurrencyMath(part.prompt)}
                       </ReactMarkdown>
                     </div>
@@ -623,7 +624,7 @@ function APPhysics1FRQPageInner() {
                             </h5>
                             <div className="prose prose-sm max-w-none dark:prose-invert text-xs">
                               <ReactMarkdown
-                                remarkPlugins={[remarkMath, remarkGfm]}
+                                remarkPlugins={[remarkMath, remarkGfm, remarkSoftBreaks]}
                                 rehypePlugins={[rehypeKatex]}
                               >
                                 {escapeCurrencyMath(part.sampleAnswer)}

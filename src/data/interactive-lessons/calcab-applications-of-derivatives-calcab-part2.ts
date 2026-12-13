@@ -171,7 +171,7 @@ $f(x) = x^3 - 6x^2 + 9x + 1$
           '$f\'\'(x) = 6x - 12 = 0$.',
           'Verify that $f\'\'$ changes sign at this value.'
         ],
-        explanation: '$f\'\'(x) = 6x - 12 = 0 \\Rightarrow x = 2$.\\n\\nFor $x < 2$: $f\'\'(x) < 0$. For $x > 2$: $f\'\'(x) > 0$. Sign change confirmed: inflection at $x = 2$.'
+        explanation: '$f\'\'(x) = 6x - 12 = 0 \\Rightarrow x = 2$.\n\nFor $x < 2$: $f\'\'(x) < 0$. For $x > 2$: $f\'\'(x) > 0$. Sign change confirmed: inflection at $x = 2$.'
       }
     },
     {

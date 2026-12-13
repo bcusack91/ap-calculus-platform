@@ -30,7 +30,7 @@ Sometimes you can convert a parametric curve to Cartesian form and differentiate
 
 **Cartesian approach:** $dy/dx = 2x = 2t^2$
 
-**Parametric approach:** $dy/dx = \\frac{4t^3}{2t} = 2t^2$ \\checkmark Same result!
+**Parametric approach:** $dy/dx = \\frac{4t^3}{2t} = 2t^2$ ✓ Same result!
 
 **When to stay parametric:**
 - Multiple loops or self-intersections

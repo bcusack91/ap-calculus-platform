@@ -220,7 +220,7 @@ Replace the inner function with "stuff":
           'Evaluate at $x = 0$: $f\'(0) = 3e^{3(0)} = 3e^0$.',
           'What is $e^0$?'
         ],
-        explanation: '$f\'(x) = e^{3x} \\cdot 3 = 3e^{3x}$.\\n\\nAt $x = 0$: $f\'(0) = 3e^0 = 3(1) = 3$.'
+        explanation: '$f\'(x) = e^{3x} \\cdot 3 = 3e^{3x}$.\n\nAt $x = 0$: $f\'(0) = 3e^0 = 3(1) = 3$.'
       }
     },
     {

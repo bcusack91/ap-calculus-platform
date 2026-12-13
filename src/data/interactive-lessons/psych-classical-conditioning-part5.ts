@@ -5,30 +5,30 @@ export const psychClassicalPart5Data = {
       id: 'class5-s1-intro',
       type: 'text' as const,
       content: `
-      # 🧠 Classical Conditioning
+# 🧠 Classical Conditioning
 
-      **Part 5 of 7 — Applications**
+**Part 5 of 7 — Applications**
 
-      Classical conditioning isn't just a lab phenomenon — it explains phobias, taste aversions, advertising strategies, and therapeutic techniques. Understanding real-world applications is critical for AP free-response questions.
+Classical conditioning isn't just a lab phenomenon — it explains phobias, taste aversions, advertising strategies, and therapeutic techniques. Understanding real-world applications is critical for AP free-response questions.
 
-      ### Core Definitions
-      - **phobias**: intense, irrational fears that can be learned through classical conditioning
-      - **taste aversion (Garcia effect)**: a conditioned dislike of a food associated with illness, often learned in a single trial
-      - **systematic desensitization**: a therapeutic technique that uses counterconditioning to reduce phobias by pairing relaxation with feared stimuli
-      - **counterconditioning**: pairing a CS that triggers an unwanted response with a new UCS that triggers a competing response
+### Core Definitions
+- **phobias**: intense, irrational fears that can be learned through classical conditioning
+- **taste aversion (Garcia effect)**: a conditioned dislike of a food associated with illness, often learned in a single trial
+- **systematic desensitization**: a therapeutic technique that uses counterconditioning to reduce phobias by pairing relaxation with feared stimuli
+- **counterconditioning**: pairing a CS that triggers an unwanted response with a new UCS that triggers a competing response
 
-      ### Concrete Real-World Example
-      A person who got food poisoning from sushi (UCS → nausea UCR) develops an aversion to sushi (CS → nausea CR). Remarkably, this happened after just one pairing — and the nausea occurred hours after eating. This violates the usual rule that CS-UCS pairings must be close in time.
+### Concrete Real-World Example
+A person who got food poisoning from sushi (UCS → nausea UCR) develops an aversion to sushi (CS → nausea CR). Remarkably, this happened after just one pairing — and the nausea occurred hours after eating. This violates the usual rule that CS-UCS pairings must be close in time.
 
-      ### Why This Matters
-      Taste aversion and biological preparedness are frequently tested on the AP exam because they show the biological limits of conditioning — not all associations are equally easy to learn.
+### Why This Matters
+Taste aversion and biological preparedness are frequently tested on the AP exam because they show the biological limits of conditioning — not all associations are equally easy to learn.
       `
     },
     {
       id: 'class5-s2-check',
       type: 'multiple-choice' as const,
       content: `
-      **Concept Check** 🎯
+**Concept Check** 🎯
       `,
       exercise: {
         questions: [
@@ -61,47 +61,47 @@ export const psychClassicalPart5Data = {
       id: 'class5-s3-deep',
       type: 'text' as const,
       content: `
-      ## Deep Dive: Classical Conditioning in the Real World
+## Deep Dive: Classical Conditioning in the Real World
 
-      | Application | How It Works | CS | UCS | CR |
-      |---|---|---|---|---|
-      | Phobias | Fear conditioned to a neutral object | Spider, heights, etc. | Traumatic experience | Fear/anxiety |
-      | Taste aversion | Food associated with illness | Specific food | Nausea/illness | Disgust/avoidance |
-      | Advertising | Product paired with pleasant stimuli | Product/brand | Attractive model, music | Positive feelings |
-      | Drug tolerance | Environmental cues predict drug effects | Room, needle, people | Drug effects | Compensatory response |
-      | Immune conditioning | Flavor paired with immune suppression | Novel flavor | Immunosuppressant drug | Immune suppression |
+| Application | How It Works | CS | UCS | CR |
+|---|---|---|---|---|
+| Phobias | Fear conditioned to a neutral object | Spider, heights, etc. | Traumatic experience | Fear/anxiety |
+| Taste aversion | Food associated with illness | Specific food | Nausea/illness | Disgust/avoidance |
+| Advertising | Product paired with pleasant stimuli | Product/brand | Attractive model, music | Positive feelings |
+| Drug tolerance | Environmental cues predict drug effects | Room, needle, people | Drug effects | Compensatory response |
+| Immune conditioning | Flavor paired with immune suppression | Novel flavor | Immunosuppressant drug | Immune suppression |
 
-      ### Systematic Desensitization: Step by Step
+### Systematic Desensitization: Step by Step
 
-      | Step | Description | Example |
-      |---|---|---|
-      | 1. Relaxation training | Learn deep breathing, progressive muscle relaxation | Practice daily for a week |
-      | 2. Build anxiety hierarchy | Rank feared situations from least to most anxiety-provoking | 1) Photo of spider → 10) Holding a spider |
-      | 3. Gradual exposure | Pair each level with relaxation, moving up only when calm | View photo while deeply relaxed |
-      | 4. Result | Relaxation replaces fear (counterconditioning) | Client can encounter spiders without panic |
+| Step | Description | Example |
+|---|---|---|
+| 1. Relaxation training | Learn deep breathing, progressive muscle relaxation | Practice daily for a week |
+| 2. Build anxiety hierarchy | Rank feared situations from least to most anxiety-provoking | 1) Photo of spider → 10) Holding a spider |
+| 3. Gradual exposure | Pair each level with relaxation, moving up only when calm | View photo while deeply relaxed |
+| 4. Result | Relaxation replaces fear (counterconditioning) | Client can encounter spiders without panic |
 
-      ### Taste Aversion: Why It Breaks the Rules
+### Taste Aversion: Why It Breaks the Rules
 
-      | Typical Conditioning Rule | How Taste Aversion Violates It |
-      |---|---|
-      | CS-UCS must be paired many times | Taste aversion often forms in ONE trial |
-      | CS-UCS must be close in time | Nausea can occur HOURS after eating |
-      | Any CS can be paired with any UCS | Taste (not lights/sounds) associates with nausea |
+| Typical Conditioning Rule | How Taste Aversion Violates It |
+|---|---|
+| CS-UCS must be paired many times | Taste aversion often forms in ONE trial |
+| CS-UCS must be close in time | Nausea can occur HOURS after eating |
+| Any CS can be paired with any UCS | Taste (not lights/sounds) associates with nausea |
       `
     },
     {
       id: 'class5-s4-input',
       type: 'input-boxes' as const,
       content: `
-      **Applied Recall (exact term answers)** ✍️
+**Applied Recall (exact term answers)** ✍️
 
-      1) What therapeutic technique pairs relaxation with a feared stimulus to reduce phobias?
+1) What therapeutic technique pairs relaxation with a feared stimulus to reduce phobias?
 
-      2) What is the term for a conditioned food aversion that often occurs after a single pairing? (two-word answer)
+2) What is the term for a conditioned food aversion that often occurs after a single pairing? (two-word answer)
 
-      3) What process involves pairing a CS with a new UCS to replace the original CR with a different response?
+3) What process involves pairing a CS with a new UCS to replace the original CR with a different response?
 
-      Use the exact vocabulary term from this part.
+Use the exact vocabulary term from this part.
       `,
       exercise: {
         boxes: 3,
@@ -116,7 +116,7 @@ export const psychClassicalPart5Data = {
       id: 'class5-s5-dropdown',
       type: 'dropdown-select' as const,
       content: `
-      **Model Matching** 🔎
+**Model Matching** 🔎
       `,
       exercise: {
         dropdowns: [
@@ -144,26 +144,26 @@ export const psychClassicalPart5Data = {
       id: 'class5-s6-strategy',
       type: 'text' as const,
       content: `
-      ## Common Misconceptions and Exam Strategy
+## Common Misconceptions and Exam Strategy
 
-      ### Misconceptions to Avoid
-      - Systematic desensitization is NOT flooding — desensitization is gradual; flooding involves immediate, intense exposure.
-      - Taste aversion is NOT the same as a food preference — it's a conditioned avoidance based on illness, not just dislike.
-      - Counterconditioning doesn't erase the original association — it creates a new, competing response.
-      - Not all phobias are classically conditioned — some develop through observational learning or even language (being told something is dangerous).
+### Misconceptions to Avoid
+- Systematic desensitization is NOT flooding — desensitization is gradual; flooding involves immediate, intense exposure.
+- Taste aversion is NOT the same as a food preference — it's a conditioned avoidance based on illness, not just dislike.
+- Counterconditioning doesn't erase the original association — it creates a new, competing response.
+- Not all phobias are classically conditioned — some develop through observational learning or even language (being told something is dangerous).
 
-      ### AP Strategy Moves
-      - Taste aversion questions often focus on what makes it UNIQUE: one-trial learning, long CS-UCS delay, and biological preparedness.
-      - Know the difference between systematic desensitization (gradual + relaxation) and flooding (immediate full exposure).
-      - Advertising questions: identify the product as the NS/CS and the pleasant imagery as the UCS.
-      - Be ready to explain why Garcia's research challenged strict behaviorism (not all associations are equally learnable).
+### AP Strategy Moves
+- Taste aversion questions often focus on what makes it UNIQUE: one-trial learning, long CS-UCS delay, and biological preparedness.
+- Know the difference between systematic desensitization (gradual + relaxation) and flooding (immediate full exposure).
+- Advertising questions: identify the product as the NS/CS and the pleasant imagery as the UCS.
+- Be ready to explain why Garcia's research challenged strict behaviorism (not all associations are equally learnable).
       `
     },
     {
       id: 'class5-s7-applied',
       type: 'multiple-choice' as const,
       content: `
-      **Applied Scenarios** 🎯
+**Applied Scenarios** 🎯
       `,
       exercise: {
         questions: [

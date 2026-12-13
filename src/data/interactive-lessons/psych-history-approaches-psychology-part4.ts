@@ -117,15 +117,15 @@ Extreme scores tend to be followed by scores closer to the average, and as more 
       id: 'histo4-input',
       type: 'input-boxes' as const,
       content: `
-      **Applied Recall (exact term answers)** ✍️
+**Applied Recall (exact term answers)** ✍️
 
-      1) Which measure of central tendency is best for skewed distributions?
+1) Which measure of central tendency is best for skewed distributions?
 
-      2) What is the common cutoff for statistical significance? (type the full decimal, as in p < ____)
+2) What is the common cutoff for statistical significance? (type the full decimal, as in p < ____)
 
-      3) What statistic tells you how LARGE a difference or relationship is? (two words)
+3) What statistic tells you how LARGE a difference or relationship is? (two words)
 
-      Use the exact term from this part.
+Use the exact term from this part.
       `,
       exercise: {
         boxes: 3,
@@ -140,7 +140,7 @@ Extreme scores tend to be followed by scores closer to the average, and as more 
       id: 'histo4-dropdown',
       type: 'dropdown-select' as const,
       content: `
-      **Fill in the Blanks** 🔍
+**Fill in the Blanks** 🔍
       `,
       exercise: {
         dropdowns: [
@@ -188,7 +188,7 @@ Extreme scores tend to be followed by scores closer to the average, and as more 
       id: 'histo4-applied',
       type: 'multiple-choice' as const,
       content: `
-      **Applied Scenarios** 🎯
+**Applied Scenarios** 🎯
       `,
       exercise: {
         questions: [

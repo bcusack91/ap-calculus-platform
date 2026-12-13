@@ -5,33 +5,33 @@ export const oChemEASPart7Data = {
       id: 'ochem-electrophilic-aromatic-substitution-p7-s1-intro',
       type: 'text' as const,
       content: `
-      # Electrophilic Aromatic Substitution
-      
-      **Part 7 of 7 — Comprehensive EAS Review**
-      
-      This part focuses on solving mixed directing-effect problem sets. The goal is to connect vocabulary, curved-arrow reasoning, and product prediction in one workflow.
-      
-      ### Mechanism vocabulary for this part
-      - **electrophile generation**: acid/Lewis acid forms strongly reactive species
-      - **polyalkylation**: multiple alkyl substitutions after activation
-      - **blocking group strategy**: temporary substituent controls orientation
-      - **sigma complex**: arenium ion intermediate after electrophile attack
-      
-      ### Worked reaction example
-      A representative transformation uses **HNO3/H2SO4**.
-      
-      1. Identify the governing mechanism: **nitration**.
-      2. Predict the dominant product pattern: **nitro-substituted aromatic**.
-      3. Justify with a mechanistic note: forms NO2+ electrophile.
-      
-      Exam tip: state mechanism class before drawing product. It reduces avoidable regio- and stereochemistry errors.
+# Electrophilic Aromatic Substitution
+
+**Part 7 of 7 — Comprehensive EAS Review**
+
+This part focuses on solving mixed directing-effect problem sets. The goal is to connect vocabulary, curved-arrow reasoning, and product prediction in one workflow.
+
+### Mechanism vocabulary for this part
+- **electrophile generation**: acid/Lewis acid forms strongly reactive species
+- **polyalkylation**: multiple alkyl substitutions after activation
+- **blocking group strategy**: temporary substituent controls orientation
+- **sigma complex**: arenium ion intermediate after electrophile attack
+
+### Worked reaction example
+A representative transformation uses **HNO3/H2SO4**.
+
+1. Identify the governing mechanism: **nitration**.
+2. Predict the dominant product pattern: **nitro-substituted aromatic**.
+3. Justify with a mechanistic note: forms NO2+ electrophile.
+
+Exam tip: state mechanism class before drawing product. It reduces avoidable regio- and stereochemistry errors.
       `
     },
     {
       id: 'ochem-electrophilic-aromatic-substitution-p7-s2-mcq-core',
       type: 'multiple-choice' as const,
       content: `
-      **Mechanism checkpoint (2 questions)**
+**Mechanism checkpoint (2 questions)**
       `,
       exercise: {
         questions: [
@@ -64,34 +64,34 @@ export const oChemEASPart7Data = {
       id: 'ochem-electrophilic-aromatic-substitution-p7-s3-deep-dive',
       type: 'text' as const,
       content: `
-      ## Deep-Dive: Reaction Pattern Table
-      
-      Use this table as a rapid decision grid.
-      
-      | Reagents | Conditions / Mechanistic Trigger | Product Pattern | Why it works |
-      |---|---|---|---|
-      | HNO3/H2SO4 | nitration | nitro-substituted aromatic | forms NO2+ electrophile |
-      | Br2/FeBr3 | halogenation | aryl bromide | sigma complex then deprotonation |
-      | SO3/H2SO4 | sulfonation | aryl sulfonic acid | reversible under steam |
-      | RCl/AlCl3 | Friedel-Crafts alkylation | alkylbenzene | rearrangement and overreaction risk |
-      
-      ### Fast interpretation protocol
-      1. Map reagent set to mechanism family.
-      2. Apply regio- or stereochemical rule attached to that family.
-      3. Check whether rearrangement, equilibration, or reversibility changes the major product call.
+## Deep-Dive: Reaction Pattern Table
+
+Use this table as a rapid decision grid.
+
+| Reagents | Conditions / Mechanistic Trigger | Product Pattern | Why it works |
+|---|---|---|---|
+| HNO3/H2SO4 | nitration | nitro-substituted aromatic | forms NO2+ electrophile |
+| Br2/FeBr3 | halogenation | aryl bromide | sigma complex then deprotonation |
+| SO3/H2SO4 | sulfonation | aryl sulfonic acid | reversible under steam |
+| RCl/AlCl3 | Friedel-Crafts alkylation | alkylbenzene | rearrangement and overreaction risk |
+
+### Fast interpretation protocol
+1. Map reagent set to mechanism family.
+2. Apply regio- or stereochemical rule attached to that family.
+3. Check whether rearrangement, equilibration, or reversibility changes the major product call.
       `
     },
     {
       id: 'ochem-electrophilic-aromatic-substitution-p7-s4-input',
       type: 'input-boxes' as const,
       content: `
-      **Input Practice — enter exact chemistry terms**
-      
-      1) Term for: acid/Lewis acid forms strongly reactive species
+**Input Practice — enter exact chemistry terms**
 
-      2) Term for: multiple alkyl substitutions after activation
+1) Term for: acid/Lewis acid forms strongly reactive species
 
-      3) Product pattern expected under HNO3/H2SO4
+2) Term for: multiple alkyl substitutions after activation
+
+3) Product pattern expected under HNO3/H2SO4
       `,
       exercise: {
         boxes: 3,
@@ -106,7 +106,7 @@ export const oChemEASPart7Data = {
       id: 'ochem-electrophilic-aromatic-substitution-p7-s5-dropdown',
       type: 'dropdown-select' as const,
       content: `
-      **Dropdown matching (3 prompts)**
+**Dropdown matching (3 prompts)**
       `,
       exercise: {
         dropdowns: [
@@ -134,28 +134,28 @@ export const oChemEASPart7Data = {
       id: 'ochem-electrophilic-aromatic-substitution-p7-s6-strategy',
       type: 'text' as const,
       content: `
-      ## Strategy: Prediction Traps and Exam Techniques
-      
-      ### Common traps in this part
-      - Friedel-Crafts often fails on strongly deactivated rings.
-      - Order of substitution can determine whether route is feasible.
-      - Directing effects come from substituent electronics in sigma-complex resonance forms.
-      
-      ### High-yield exam sequence
-      1. **Read reagents before substrate details** to classify mechanism class quickly.
-      2. **Mark the reactive site** (electrophilic carbon, acidic alpha-carbon, benzylic/allylic position, or aromatic position).
-      3. **Commit to one major-product logic path** before checking answer choices.
-      4. **Audit stereochemistry and regiochemistry last** so you do not lose points on orientation errors.
-      
-      ### Timing technique
-      If two options differ only by orientation or placement, spend 10 seconds restating the governing rule out loud (Markovnikov, anti addition, kinetic control, etc.) before selecting.
+## Strategy: Prediction Traps and Exam Techniques
+
+### Common traps in this part
+- Friedel-Crafts often fails on strongly deactivated rings.
+- Order of substitution can determine whether route is feasible.
+- Directing effects come from substituent electronics in sigma-complex resonance forms.
+
+### High-yield exam sequence
+1. **Read reagents before substrate details** to classify mechanism class quickly.
+2. **Mark the reactive site** (electrophilic carbon, acidic alpha-carbon, benzylic/allylic position, or aromatic position).
+3. **Commit to one major-product logic path** before checking answer choices.
+4. **Audit stereochemistry and regiochemistry last** so you do not lose points on orientation errors.
+
+### Timing technique
+If two options differ only by orientation or placement, spend 10 seconds restating the governing rule out loud (Markovnikov, anti addition, kinetic control, etc.) before selecting.
       `
     },
     {
       id: 'ochem-electrophilic-aromatic-substitution-p7-s7-mcq-final',
       type: 'multiple-choice' as const,
       content: `
-      **Applied synthesis/mechanism check (2 questions)**
+**Applied synthesis/mechanism check (2 questions)**
       `,
       exercise: {
         questions: [

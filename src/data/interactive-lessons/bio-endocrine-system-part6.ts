@@ -137,12 +137,12 @@ Blood calcium levels are regulated by two **antagonistic hormones** — a patter
 
 ### Calcium Homeostasis Summary
 \`\`\`
-Blood $Ca^{2+}$ LOW → PTH released → $Ca^{2+}$ released from bone,
+Blood Ca²⁺ LOW → PTH released → Ca²⁺ released from bone,
                                    reabsorbed in kidneys,
-                                   absorbed in intestines → $Ca^{2+}$ rises
+                                   absorbed in intestines → Ca²⁺ rises
 
-Blood $Ca^{2+}$ HIGH → Calcitonin released → $Ca^{2+}$ deposited in bone,
-                                          excreted by kidneys → $Ca^{2+}$ falls
+Blood Ca²⁺ HIGH → Calcitonin released → Ca²⁺ deposited in bone,
+                                          excreted by kidneys → Ca²⁺ falls
 \`\`\`
 
 > 🔑 **PTH is the dominant regulator** of blood calcium in humans. Calcitonin plays a more significant role in other vertebrates (like fish and rodents) and is less critical in adult humans, but it is still tested on the AP exam as the antagonistic partner of PTH.

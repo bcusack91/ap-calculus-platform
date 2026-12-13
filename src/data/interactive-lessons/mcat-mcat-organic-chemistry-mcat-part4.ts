@@ -104,10 +104,10 @@ The best leaving group generally determines the direction and feasibility of int
 
 **Question:** Compare the reactivity of these compounds toward nucleophilic attack:
 <pre>
-(A) $CH_{3}-C$(=O)-Cl        (Acid chloride)
-(B) $CH_{3}-C$(=O)-O-C(=O)$-CH_{3}$  (Acetic anhydride)
-(C) $CH_{3}-C$(=O)$-OCH_{3}$       (Methyl ester)
-(D) $CH_{3}-C$(=O)$-NH_{2}$        (Primary amide)
+(A) CH₃-C(=O)-Cl        (Acid chloride)
+(B) CH₃-C(=O)-O-C(=O)-CH₃  (Acetic anhydride)
+(C) CH₃-C(=O)-OCH₃       (Methyl ester)
+(D) CH₃-C(=O)-NH₂        (Primary amide)
 </pre>
 
 **Solution**:
@@ -131,7 +131,7 @@ The best leaving group generally determines the direction and feasibility of int
 
 **Question:** Methyl acetate $(CH_{3}COOCH_{3})$ reacts with excess aniline $(C_{6}H_{5}NH_{2})$ to form an amide. Show the product and explain why the ester is displaced:
 <pre>
-$CH_{3}-C$(=O)$-OCH_{3}$  +  $C_{6}H_{5}NH_{2}$  →  ?
+CH₃-C(=O)-OCH₃  +  C₆H₅NH₂  →  ?
 </pre>
 
 **Solution**:
@@ -162,7 +162,7 @@ $CH_{3}-C$(=O)$-OCH_{3}$  +  $C_{6}H_{5}NH_{2}$  →  ?
 
 **Question:** A triglyceride (fat with 3 ester groups) is treated with excess NaOH in ethanol (soap-making process). What happens?
 <pre>
-(Fat structure simplified as R-C(=O)$-O-CH_{2}-CH(OH)-CH_{2}-O-C$(=O)-R')
+(Fat structure simplified as R-C(=O)-O-CH₂-CH(OH)-CH₂-O-C(=O)-R')
         (ester arms on triglyceride backbone)
 </pre>
 

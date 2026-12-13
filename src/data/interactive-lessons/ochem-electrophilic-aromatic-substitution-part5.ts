@@ -5,33 +5,33 @@ export const oChemEASPart5Data = {
       id: 'ochem-electrophilic-aromatic-substitution-p5-s1-intro',
       type: 'text' as const,
       content: `
-      # Electrophilic Aromatic Substitution
-      
-      **Part 5 of 7 — Friedel-Crafts Strategies**
-      
-      This part focuses on avoiding rearrangement and polyalkylation issues. The goal is to connect vocabulary, curved-arrow reasoning, and product prediction in one workflow.
-      
-      ### Mechanism vocabulary for this part
-      - **deactivating group**: substituent decreasing ring reactivity
-      - **halogen exception**: halogens direct ortho/para but deactivate overall
-      - **electrophile generation**: acid/Lewis acid forms strongly reactive species
-      - **polyalkylation**: multiple alkyl substitutions after activation
-      
-      ### Worked reaction example
-      A representative transformation uses **RCOCl/AlCl3**.
-      
-      1. Identify the governing mechanism: **Friedel-Crafts acylation**.
-      2. Predict the dominant product pattern: **aryl ketone**.
-      3. Justify with a mechanistic note: single acylation is typical.
-      
-      Exam tip: state mechanism class before drawing product. It reduces avoidable regio- and stereochemistry errors.
+# Electrophilic Aromatic Substitution
+
+**Part 5 of 7 — Friedel-Crafts Strategies**
+
+This part focuses on avoiding rearrangement and polyalkylation issues. The goal is to connect vocabulary, curved-arrow reasoning, and product prediction in one workflow.
+
+### Mechanism vocabulary for this part
+- **deactivating group**: substituent decreasing ring reactivity
+- **halogen exception**: halogens direct ortho/para but deactivate overall
+- **electrophile generation**: acid/Lewis acid forms strongly reactive species
+- **polyalkylation**: multiple alkyl substitutions after activation
+
+### Worked reaction example
+A representative transformation uses **RCOCl/AlCl3**.
+
+1. Identify the governing mechanism: **Friedel-Crafts acylation**.
+2. Predict the dominant product pattern: **aryl ketone**.
+3. Justify with a mechanistic note: single acylation is typical.
+
+Exam tip: state mechanism class before drawing product. It reduces avoidable regio- and stereochemistry errors.
       `
     },
     {
       id: 'ochem-electrophilic-aromatic-substitution-p5-s2-mcq-core',
       type: 'multiple-choice' as const,
       content: `
-      **Mechanism checkpoint (2 questions)**
+**Mechanism checkpoint (2 questions)**
       `,
       exercise: {
         questions: [
@@ -64,34 +64,34 @@ export const oChemEASPart5Data = {
       id: 'ochem-electrophilic-aromatic-substitution-p5-s3-deep-dive',
       type: 'text' as const,
       content: `
-      ## Deep-Dive: Reaction Pattern Table
-      
-      Use this table as a rapid decision grid.
-      
-      | Reagents | Conditions / Mechanistic Trigger | Product Pattern | Why it works |
-      |---|---|---|---|
-      | RCOCl/AlCl3 | Friedel-Crafts acylation | aryl ketone | single acylation is typical |
-      | desulfonation (H3O+, heat) | removal of SO3H blocker | regio-controlled aromatic product | used in sequence design |
-      | HNO3/H2SO4 | nitration | nitro-substituted aromatic | forms NO2+ electrophile |
-      | Br2/FeBr3 | halogenation | aryl bromide | sigma complex then deprotonation |
-      
-      ### Fast interpretation protocol
-      1. Map reagent set to mechanism family.
-      2. Apply regio- or stereochemical rule attached to that family.
-      3. Check whether rearrangement, equilibration, or reversibility changes the major product call.
+## Deep-Dive: Reaction Pattern Table
+
+Use this table as a rapid decision grid.
+
+| Reagents | Conditions / Mechanistic Trigger | Product Pattern | Why it works |
+|---|---|---|---|
+| RCOCl/AlCl3 | Friedel-Crafts acylation | aryl ketone | single acylation is typical |
+| desulfonation (H3O+, heat) | removal of SO3H blocker | regio-controlled aromatic product | used in sequence design |
+| HNO3/H2SO4 | nitration | nitro-substituted aromatic | forms NO2+ electrophile |
+| Br2/FeBr3 | halogenation | aryl bromide | sigma complex then deprotonation |
+
+### Fast interpretation protocol
+1. Map reagent set to mechanism family.
+2. Apply regio- or stereochemical rule attached to that family.
+3. Check whether rearrangement, equilibration, or reversibility changes the major product call.
       `
     },
     {
       id: 'ochem-electrophilic-aromatic-substitution-p5-s4-input',
       type: 'input-boxes' as const,
       content: `
-      **Input Practice — enter exact chemistry terms**
-      
-      1) Term for: substituent decreasing ring reactivity
+**Input Practice — enter exact chemistry terms**
 
-      2) Term for: halogens direct ortho/para but deactivate overall
+1) Term for: substituent decreasing ring reactivity
 
-      3) Product pattern expected under RCOCl/AlCl3
+2) Term for: halogens direct ortho/para but deactivate overall
+
+3) Product pattern expected under RCOCl/AlCl3
       `,
       exercise: {
         boxes: 3,
@@ -106,7 +106,7 @@ export const oChemEASPart5Data = {
       id: 'ochem-electrophilic-aromatic-substitution-p5-s5-dropdown',
       type: 'dropdown-select' as const,
       content: `
-      **Dropdown matching (3 prompts)**
+**Dropdown matching (3 prompts)**
       `,
       exercise: {
         dropdowns: [
@@ -134,28 +134,28 @@ export const oChemEASPart5Data = {
       id: 'ochem-electrophilic-aromatic-substitution-p5-s6-strategy',
       type: 'text' as const,
       content: `
-      ## Strategy: Prediction Traps and Exam Techniques
-      
-      ### Common traps in this part
-      - Directing effects come from substituent electronics in sigma-complex resonance forms.
-      - Halogens are deactivating despite ortho/para direction.
-      - Friedel-Crafts often fails on strongly deactivated rings.
-      
-      ### High-yield exam sequence
-      1. **Read reagents before substrate details** to classify mechanism class quickly.
-      2. **Mark the reactive site** (electrophilic carbon, acidic alpha-carbon, benzylic/allylic position, or aromatic position).
-      3. **Commit to one major-product logic path** before checking answer choices.
-      4. **Audit stereochemistry and regiochemistry last** so you do not lose points on orientation errors.
-      
-      ### Timing technique
-      If two options differ only by orientation or placement, spend 10 seconds restating the governing rule out loud (Markovnikov, anti addition, kinetic control, etc.) before selecting.
+## Strategy: Prediction Traps and Exam Techniques
+
+### Common traps in this part
+- Directing effects come from substituent electronics in sigma-complex resonance forms.
+- Halogens are deactivating despite ortho/para direction.
+- Friedel-Crafts often fails on strongly deactivated rings.
+
+### High-yield exam sequence
+1. **Read reagents before substrate details** to classify mechanism class quickly.
+2. **Mark the reactive site** (electrophilic carbon, acidic alpha-carbon, benzylic/allylic position, or aromatic position).
+3. **Commit to one major-product logic path** before checking answer choices.
+4. **Audit stereochemistry and regiochemistry last** so you do not lose points on orientation errors.
+
+### Timing technique
+If two options differ only by orientation or placement, spend 10 seconds restating the governing rule out loud (Markovnikov, anti addition, kinetic control, etc.) before selecting.
       `
     },
     {
       id: 'ochem-electrophilic-aromatic-substitution-p5-s7-mcq-final',
       type: 'multiple-choice' as const,
       content: `
-      **Applied synthesis/mechanism check (2 questions)**
+**Applied synthesis/mechanism check (2 questions)**
       `,
       exercise: {
         questions: [
