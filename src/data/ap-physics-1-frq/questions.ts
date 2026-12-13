@@ -2,7 +2,8 @@
 // Built to the 2025+ exam: four typed FRQs per exam, 95 minutes, 40 points.
 //   Mathematical Routines (MR) 10 · Translation Between Representations (TBR) 12
 //   Experimental Design and Analysis (LAB) 10 · Qualitative/Quantitative Translation (QQT) 8
-// Two questions per type (two complete exams). Units follow the 2024-25 CED:
+// Four questions per type (four complete exams) and two questions per unit.
+// Units follow the 2024-25 CED:
 // 1 Kinematics, 2 Force and Translational Dynamics, 3 Work, Energy, and Power,
 // 4 Linear Momentum, 5 Torque and Rotational Dynamics, 6 Energy and Momentum of
 // Rotating Systems, 7 Oscillations, 8 Fluids.
@@ -941,6 +942,898 @@ const physics1FRQs: Physics1FRQ[] = [
         ],
         sampleAnswer:
           'In $v = \\sqrt{2gh/(1 + \\beta)}$, $\\beta$ is in the denominator, so a larger $\\beta$ means a smaller speed. The hoop ($\\beta = 1$) reaches $v = \\sqrt{gh}$ and the sphere ($\\beta = 2/5$) reaches $v = \\sqrt{10gh/7} \\approx 1.2\\sqrt{gh}$. The sphere is faster, consistent with part (a). The mass and radius cancel, so the result depends only on how the mass is distributed.',
+      },
+    ],
+  },
+
+  // =========================================================================
+  // MR 3 — Ramp, rough patch, and spring (Unit 3: Work, Energy, and Power)
+  // =========================================================================
+  {
+    id: 'phys1-frq-mr-3',
+    type: 'mr',
+    unit: 3,
+    title: 'Mathematical Routines: A Block, a Rough Patch, and a Spring',
+    prompt:
+      'A block of mass $m = 2.0$ kg is released from rest at the top of a frictionless ramp, at a height $h = 1.0$ m above a horizontal track. At the bottom of the ramp the block slides smoothly onto the track. The first $d = 1.5$ m of the track is rough, with a coefficient of kinetic friction $\\mu_k = 0.20$ between the block and the track. The rest of the track is frictionless and ends at an ideal spring of spring constant $k = 686$ N/m that is fixed to a wall. Use $g = 9.8$ m/s².',
+    totalPoints: 10,
+    timeRecommendation: '~20 minutes',
+    calculatorAllowed: true,
+    parts: [
+      {
+        label: '(a)',
+        prompt: 'Calculate the speed of the block at the bottom of the ramp, just before it reaches the rough section.',
+        maxPoints: 2,
+        rubric: [
+          {
+            points: 1,
+            description:
+              'Uses conservation of mechanical energy on the frictionless ramp: $mgh = \\tfrac{1}{2}mv_1^2$.',
+            keywords: ['conservation of energy', 'mgh', '1/2mv', '1/2 mv', '19.6'],
+          },
+          {
+            points: 1,
+            description: 'Correct answer with units: $v_1 = \\sqrt{2(9.8)(1.0)} \\approx 4.4$ m/s.',
+            keywords: ['4.4 m/s', '4.43', 'sqrt(19.6)'],
+          },
+        ],
+        sampleAnswer:
+          'The ramp is frictionless, so mechanical energy is conserved for the block-Earth system:\n\n$mgh = \\tfrac{1}{2}mv_1^2 \\Rightarrow v_1 = \\sqrt{2gh} = \\sqrt{2(9.8)(1.0)} \\approx 4.4$ m/s.\n\n(The block has $mgh = 19.6$ J of kinetic energy at the bottom.)',
+      },
+      {
+        label: '(b)',
+        prompt: 'Calculate the speed of the block just after it leaves the rough section for the first time.',
+        maxPoints: 3,
+        rubric: [
+          {
+            points: 1,
+            description:
+              'Determines the friction force using $F_N = mg$ on the level track: $f_k = \\mu_k mg = (0.20)(2.0)(9.8) = 3.92$ N.',
+            keywords: ['3.92', '3.9 n', 'mu_k mg', 'μmg', 'friction force'],
+          },
+          {
+            points: 1,
+            description:
+              'Applies the work-energy theorem (or energy conservation with energy dissipated by friction): $\\tfrac{1}{2}mv_2^2 = \\tfrac{1}{2}mv_1^2 - f_k d$, with $f_k d = 5.88$ J.',
+            keywords: ['work-energy', 'work energy', '5.88', '5.9 j', '13.72', '13.7'],
+          },
+          {
+            points: 1,
+            description: 'Correct answer with units: $v_2 = \\sqrt{2(13.72)/2.0} \\approx 3.7$ m/s.',
+            keywords: ['3.7 m/s', '3.70'],
+          },
+        ],
+        sampleAnswer:
+          'On the level track $F_N = mg$, so $f_k = \\mu_k mg = (0.20)(2.0)(9.8) = 3.92$ N.\n\nFriction does work $-f_k d = -(3.92)(1.5) = -5.88$ J on the block.\n\n$\\tfrac{1}{2}mv_2^2 = 19.6 - 5.88 = 13.72$ J, so $v_2 = \\sqrt{2(13.72)/2.0} \\approx 3.7$ m/s.',
+      },
+      {
+        label: '(c)',
+        prompt:
+          'Derive an expression for the maximum compression $x$ of the spring in terms of $m$, $g$, $h$, $\\mu_k$, $d$, and $k$. Then calculate its value.',
+        maxPoints: 2,
+        rubric: [
+          {
+            points: 1,
+            description:
+              'Writes an energy equation from the release point to maximum compression that includes the energy dissipated by friction, $mgh - \\mu_k mgd = \\tfrac{1}{2}kx^2$, and solves it: $x = \\sqrt{2mg(h - \\mu_k d)/k}$.',
+            keywords: ['1/2kx', '1/2 kx', 'mgh', 'mu_k mgd', '2mg(h', 'sqrt(2mg'],
+          },
+          {
+            points: 1,
+            description: 'Correct answer with units: $x = \\sqrt{2(13.72)/686} = 0.20$ m.',
+            keywords: ['0.20 m', '0.2 m', '20 cm'],
+          },
+        ],
+        sampleAnswer:
+          'From the release point to maximum compression, the block starts and ends at rest, and friction dissipates $\\mu_k mgd$ on the rough section:\n\n$mgh - \\mu_k mgd = \\tfrac{1}{2}kx^2 \\Rightarrow x = \\sqrt{\\dfrac{2mg(h - \\mu_k d)}{k}}$.\n\n$x = \\sqrt{\\dfrac{2(2.0)(9.8)(1.0 - 0.30)}{686}} = \\sqrt{0.040} = 0.20$ m.',
+      },
+      {
+        label: '(d)',
+        prompt:
+          'The spring pushes the block back, and the block continues to move back and forth until it comes to rest. Determine where the block finally comes to rest. Give the location as a distance from the bottom of the ramp.',
+        maxPoints: 3,
+        rubric: [
+          {
+            points: 1,
+            description:
+              'Recognizes that mechanical energy is removed only on the rough section, so all 19.6 J is eventually dissipated there: $f_k s_{total} = mgh$.',
+            keywords: ['all of the energy', 'dissipated', 'only on the rough', '19.6', 'total distance'],
+          },
+          {
+            points: 1,
+            description: 'Calculates the total distance traveled on the rough section: $s_{total} = 19.6/3.92 = 5.0$ m.',
+            keywords: ['5.0 m', '5 m', '19.6/3.92'],
+          },
+          {
+            points: 1,
+            description:
+              'Converts the total distance into a location: three full crossings (4.5 m) plus 0.50 m of a fourth crossing, which is toward the ramp, so the block stops 1.0 m from the bottom of the ramp.',
+            keywords: ['1.0 m from', '1 m from', 'three crossings', '3 crossings', '0.5 m', '0.50 m'],
+          },
+        ],
+        sampleAnswer:
+          'The ramp, the spring, and the rest of the track are frictionless, so the block loses mechanical energy only while it is on the rough section. It stops when all 19.6 J has been dissipated:\n\n$f_k s_{total} = mgh \\Rightarrow s_{total} = \\dfrac{19.6}{3.92} = 5.0$ m.\n\nEach crossing is 1.5 m, so the block makes three full crossings (4.5 m) and stops 0.50 m into its fourth crossing. Crossings 1 and 3 are toward the spring and crossings 2 and 4 are toward the ramp, so on the fourth crossing the block enters from the spring side and stops 0.50 m in. That point is $1.5 - 0.50 = 1.0$ m from the bottom of the ramp.',
+      },
+    ],
+  },
+
+  // =========================================================================
+  // MR 4 — Child lands on a rotating platform (Unit 6)
+  // =========================================================================
+  {
+    id: 'phys1-frq-mr-4',
+    type: 'mr',
+    unit: 6,
+    title: 'Mathematical Routines: Stepping Onto a Rotating Platform',
+    prompt:
+      'A playground platform is a uniform horizontal disk of mass $M = 120$ kg and radius $R = 2.0$ m that rotates about a frictionless vertical axle through its center. The platform is rotating freely at $\\omega_0 = 1.5$ rad/s. A child of mass $m = 30$ kg, who is standing still on the ground next to the platform, steps straight onto the rim and holds on. Treat the child as a point mass. The rotational inertia of a uniform disk about its center is $\\tfrac{1}{2}MR^2$.',
+    totalPoints: 10,
+    timeRecommendation: '~20 minutes',
+    calculatorAllowed: true,
+    parts: [
+      {
+        label: '(a)',
+        prompt: 'Calculate the angular speed of the platform after the child is standing on the rim.',
+        maxPoints: 2,
+        rubric: [
+          {
+            points: 1,
+            description:
+              'Uses conservation of angular momentum for the platform-child system about the axle, with the child adding rotational inertia $mR^2$: $I_0\\omega_0 = (I_0 + mR^2)\\omega_1$.',
+            keywords: ['angular momentum', 'conserved', 'i_0 omega', 'mr^2', '360'],
+          },
+          {
+            points: 1,
+            description: 'Correct answer with units: $\\omega_1 = 360/360 = 1.0$ rad/s.',
+            keywords: ['1.0 rad/s', '1 rad/s'],
+          },
+        ],
+        sampleAnswer:
+          'The axle is frictionless and the child has no angular momentum about the axle before stepping on, so the angular momentum of the platform-child system is conserved.\n\n$I_0 = \\tfrac{1}{2}MR^2 = \\tfrac{1}{2}(120)(2.0)^2 = 240$ kg·m². The child at the rim adds $mR^2 = (30)(2.0)^2 = 120$ kg·m².\n\n$I_0\\omega_0 = (I_0 + mR^2)\\omega_1 \\Rightarrow (240)(1.5) = (360)\\omega_1 \\Rightarrow \\omega_1 = 1.0$ rad/s.',
+      },
+      {
+        label: '(b)',
+        prompt:
+          'Calculate the change in the rotational kinetic energy of the platform-child system from just before the child steps on to just after. Explain what accounts for the change.',
+        maxPoints: 3,
+        rubric: [
+          {
+            points: 1,
+            description: 'Correct initial rotational kinetic energy: $K_0 = \\tfrac{1}{2}(240)(1.5)^2 = 270$ J.',
+            keywords: ['270 j', '270'],
+          },
+          {
+            points: 1,
+            description:
+              'Correct final kinetic energy and change: $K_1 = \\tfrac{1}{2}(360)(1.0)^2 = 180$ J, so $\\Delta K = -90$ J.',
+            keywords: ['180 j', '-90', '90 j', 'decrease'],
+          },
+          {
+            points: 1,
+            description:
+              'Explains that the child and platform slide against each other until they move together (an inelastic interaction), so friction between them dissipates the 90 J as thermal energy.',
+            keywords: ['friction', 'inelastic', 'thermal', 'dissipated', 'heat'],
+          },
+        ],
+        sampleAnswer:
+          '$K_0 = \\tfrac{1}{2}I_0\\omega_0^2 = \\tfrac{1}{2}(240)(1.5)^2 = 270$ J.\n\n$K_1 = \\tfrac{1}{2}(360)(1.0)^2 = 180$ J.\n\n$\\Delta K = 180 - 270 = -90$ J.\n\nThe child starts at rest and the rim is moving, so the child\u2019s shoes and hands slide against the platform until the two move together. This is like a perfectly inelastic collision: friction between the child and the platform converts 90 J of kinetic energy into thermal energy.',
+      },
+      {
+        label: '(c)',
+        prompt:
+          'The child now walks slowly toward the center and stops at a distance of $1.0$ m from the axle. Calculate the new angular speed of the platform.',
+        maxPoints: 3,
+        rubric: [
+          {
+            points: 1,
+            description: 'Calculates the new rotational inertia of the system: $240 + (30)(1.0)^2 = 270$ kg·m².',
+            keywords: ['270 kg', '270', '30(1', 'mr^2'],
+          },
+          {
+            points: 1,
+            description:
+              'Applies conservation of angular momentum again, because the forces between the child and the platform are internal to the system: $360 = 270\\,\\omega_2$.',
+            keywords: ['angular momentum', 'conserved', 'internal', '360 ='],
+          },
+          {
+            points: 1,
+            description: 'Correct answer with units: $\\omega_2 \\approx 1.3$ rad/s.',
+            keywords: ['1.3 rad/s', '1.33', '4/3'],
+          },
+        ],
+        sampleAnswer:
+          'The forces the child and platform exert on each other are internal to the system and the axle is frictionless, so angular momentum is still conserved: $L = 360$ kg·m²/s.\n\n$I_2 = 240 + (30)(1.0)^2 = 270$ kg·m².\n\n$\\omega_2 = \\dfrac{L}{I_2} = \\dfrac{360}{270} \\approx 1.3$ rad/s.',
+      },
+      {
+        label: '(d)',
+        prompt:
+          'Indicate whether the rotational kinetic energy of the system with the child at $1.0$ m from the axle is greater than, less than, or equal to the rotational kinetic energy with the child at the rim. Justify your answer.',
+        maxPoints: 2,
+        rubric: [
+          {
+            points: 1,
+            description: 'Indicates that the rotational kinetic energy is greater with the child closer to the axle.',
+            keywords: ['greater', 'increase', 'larger', '240 j'],
+          },
+          {
+            points: 1,
+            description:
+              'Justifies with $K = L^2/(2I)$ at constant $L$ and smaller $I$ (240 J compared with 180 J), or by stating that the child does positive work on the system by pulling inward while walking toward the center.',
+            keywords: ['l^2/2i', 'l²/(2i)', 'smaller rotational inertia', 'does work', 'positive work', '240'],
+          },
+        ],
+        sampleAnswer:
+          'Greater. Angular momentum is the same in both cases, and $K = \\tfrac{1}{2}I\\omega^2 = \\dfrac{L^2}{2I}$. A smaller rotational inertia gives a larger kinetic energy: $K_2 = \\dfrac{(360)^2}{2(270)} = 240$ J, compared with 180 J at the rim. The extra 60 J comes from the child, whose muscles do positive work pulling the child inward against the tendency to keep moving in a straight line.',
+      },
+    ],
+  },
+
+  // =========================================================================
+  // TBR 3 — Three-stage motion of a cart (Unit 1: Kinematics)
+  // =========================================================================
+  {
+    id: 'phys1-frq-tbr-3',
+    type: 'tbr',
+    unit: 1,
+    title: 'Translation Between Representations: A Cart That Speeds Up, Cruises, and Stops',
+    prompt:
+      'Cart 1 moves along a straight, level track in the $+x$ direction. It starts from rest at $x = 0$ at time $t = 0$. From $t = 0$ to $t = 2.0$ s it has a constant acceleration of $+3.0$ m/s². From $t = 2.0$ s to $t = 5.0$ s it moves at constant velocity. From $t = 5.0$ s to $t = 8.0$ s it has a constant acceleration of $-2.0$ m/s².',
+    totalPoints: 12,
+    timeRecommendation: '~25 minutes',
+    calculatorAllowed: true,
+    parts: [
+      {
+        label: '(a)',
+        prompt:
+          'Describe the graph of the velocity of cart 1 as a function of time from $t = 0$ to $t = 8.0$ s. Give the shape of the graph in each of the three intervals and the value of the velocity at $t = 2.0$ s, $5.0$ s, and $8.0$ s.',
+        maxPoints: 3,
+        rubric: [
+          {
+            points: 1,
+            description:
+              'First interval: a straight line from the origin with positive slope, reaching $v = (3.0)(2.0) = 6.0$ m/s at $t = 2.0$ s.',
+            keywords: ['6.0 m/s', '6 m/s', 'straight line', 'positive slope', 'linear'],
+          },
+          {
+            points: 1,
+            description: 'Second interval: a horizontal line at 6.0 m/s from 2.0 s to 5.0 s.',
+            keywords: ['horizontal', 'constant', 'flat'],
+          },
+          {
+            points: 1,
+            description:
+              'Third interval: a straight line with negative slope that reaches $v = 6.0 - (2.0)(3.0) = 0$ at $t = 8.0$ s, less steep than the first segment.',
+            keywords: ['negative slope', 'zero at', 'v = 0', 'comes to rest', 'less steep'],
+          },
+        ],
+        sampleAnswer:
+          'From 0 to 2.0 s the graph is a straight line from $(0, 0)$ up to $(2.0\\text{ s}, 6.0\\text{ m/s})$, because $v = at = (3.0)(2.0) = 6.0$ m/s.\n\nFrom 2.0 s to 5.0 s the graph is a horizontal line at 6.0 m/s.\n\nFrom 5.0 s to 8.0 s the graph is a straight line that slopes downward to $(8.0\\text{ s}, 0)$, because $v = 6.0 - (2.0)(3.0) = 0$. This segment is less steep than the first one because the magnitude of the acceleration is smaller (2.0 m/s² compared with 3.0 m/s²).',
+      },
+      {
+        label: '(b)',
+        prompt:
+          'Calculate the position of cart 1 at $t = 8.0$ s. Explain how your calculation is related to the velocity-time graph.',
+        maxPoints: 3,
+        rubric: [
+          {
+            points: 1,
+            description: 'States that the displacement equals the area under the velocity-time graph (or applies kinematics equations to each interval).',
+            keywords: ['area under', 'area', 'displacement'],
+          },
+          {
+            points: 1,
+            description: 'Correct displacements for the three intervals: 6.0 m, 18 m, and 9.0 m.',
+            keywords: ['6.0 m', '18 m', '9.0 m', '6 + 18 + 9'],
+          },
+          {
+            points: 1,
+            description: 'Correct answer with units: $x = 33$ m.',
+            keywords: ['33 m', 'x = 33'],
+          },
+        ],
+        sampleAnswer:
+          'The displacement is the area between the velocity-time graph and the time axis.\n\n- 0 to 2.0 s (triangle): $\\tfrac{1}{2}(2.0)(6.0) = 6.0$ m\n- 2.0 s to 5.0 s (rectangle): $(3.0)(6.0) = 18$ m\n- 5.0 s to 8.0 s (triangle): $\\tfrac{1}{2}(3.0)(6.0) = 9.0$ m\n\nThe cart starts at $x = 0$, so at 8.0 s it is at $x = 6.0 + 18 + 9.0 = 33$ m.',
+      },
+      {
+        label: '(c)',
+        prompt:
+          'Describe the graph of the position of cart 1 as a function of time from $t = 0$ to $t = 8.0$ s. Give the shape of the graph in each interval and the position at $t = 2.0$ s, $5.0$ s, and $8.0$ s.',
+        maxPoints: 3,
+        rubric: [
+          {
+            points: 1,
+            description:
+              'First interval: a curve that is concave up (slope increasing from zero), reaching $x = 6.0$ m at 2.0 s.',
+            keywords: ['concave up', 'curves upward', 'parabola', 'slope increases', '6.0 m', '6 m'],
+          },
+          {
+            points: 1,
+            description: 'Second interval: a straight line with constant positive slope, reaching $x = 24$ m at 5.0 s.',
+            keywords: ['straight line', 'linear', 'constant slope', '24 m'],
+          },
+          {
+            points: 1,
+            description:
+              'Third interval: a curve that is concave down, with the slope decreasing to zero at 8.0 s, where $x = 33$ m.',
+            keywords: ['concave down', 'slope decreases', 'levels off', 'slope is zero', '33 m'],
+          },
+        ],
+        sampleAnswer:
+          'From 0 to 2.0 s the graph is a parabola that is concave up. It starts at the origin with zero slope and gets steeper, reaching $x = 6.0$ m at 2.0 s.\n\nFrom 2.0 s to 5.0 s the graph is a straight line with a slope of 6.0 m/s, rising from 6.0 m to 24 m.\n\nFrom 5.0 s to 8.0 s the graph is concave down. Its slope decreases from 6.0 m/s to zero, so the curve levels off at $x = 33$ m at 8.0 s. The graph has no corners, because the velocity never changes suddenly.',
+      },
+      {
+        label: '(d)',
+        prompt:
+          'Cart 2 moves on a parallel track at a constant velocity of $+4.0$ m/s and is also at $x = 0$ at $t = 0$. Determine the time between $t = 0$ and $t = 8.0$ s (not including $t = 0$) at which the two carts are at the same position, and determine that position. Describe how this event appears on a position-time graph that shows both carts.',
+        maxPoints: 3,
+        rubric: [
+          {
+            points: 1,
+            description:
+              'Shows that the carts do not meet during the first interval: at 2.0 s cart 2 is at 8.0 m and cart 1 is at 6.0 m, so cart 2 is still ahead.',
+            keywords: ['8.0 m', '8 m', 'cart 2 is ahead', 'still ahead', 'not in the first'],
+          },
+          {
+            points: 1,
+            description:
+              'Sets the positions equal during the constant-velocity interval: $6.0 + 6.0(t - 2.0) = 4.0t$.',
+            keywords: ['6 + 6(t', '6t - 6', '4t', '4.0t'],
+          },
+          {
+            points: 1,
+            description:
+              'Correct answer, $t = 3.0$ s at $x = 12$ m, described as the point where the two position-time graphs intersect. (The solution $t = 2.7$ s of $1.5t^2 = 4.0t$ lies outside the first interval and earns no credit.)',
+            keywords: ['3.0 s', 't = 3', '12 m', 'intersect', 'cross'],
+          },
+        ],
+        sampleAnswer:
+          'Cart 2: $x_2 = 4.0t$. At 2.0 s cart 2 is at 8.0 m and cart 1 is only at 6.0 m, so cart 2 is ahead for the whole first interval. (Setting $1.5t^2 = 4.0t$ gives $t = 2.7$ s, which is outside that interval.)\n\nFor 2.0 s to 5.0 s, $x_1 = 6.0 + 6.0(t - 2.0) = 6.0t - 6.0$. Setting $x_1 = x_2$:\n\n$6.0t - 6.0 = 4.0t \\Rightarrow t = 3.0$ s, and $x = (4.0)(3.0) = 12$ m.\n\nOn a position-time graph, cart 2 is a straight line through the origin with slope 4.0 m/s. It lies above the cart 1 curve until the two graphs intersect at $(3.0\\text{ s}, 12\\text{ m})$. After that cart 1 stays ahead: at 8.0 s cart 1 is at 33 m and cart 2 is at 32 m.',
+      },
+    ],
+  },
+
+  // =========================================================================
+  // TBR 4 — Cart and force sensor collision (Unit 4: Linear Momentum)
+  // =========================================================================
+  {
+    id: 'phys1-frq-tbr-4',
+    type: 'tbr',
+    unit: 4,
+    title: 'Translation Between Representations: A Cart Bouncing Off a Force Sensor',
+    prompt:
+      'A cart of mass $m = 0.50$ kg moves in the $+x$ direction at $2.0$ m/s on a level, frictionless track and collides with a rubber bumper mounted on a fixed force sensor. The cart is in contact with the bumper from $t = 0$ to $t = 0.050$ s. During that time the magnitude of the force exerted on the cart by the bumper increases linearly from zero to a maximum of $60$ N at $t = 0.025$ s and then decreases linearly back to zero at $t = 0.050$ s. The force on the cart is in the $-x$ direction.',
+    totalPoints: 12,
+    timeRecommendation: '~25 minutes',
+    calculatorAllowed: true,
+    parts: [
+      {
+        label: '(a)',
+        prompt:
+          'Calculate the impulse exerted on the cart by the bumper, including its direction. Explain how the impulse is related to the force-time graph.',
+        maxPoints: 3,
+        rubric: [
+          {
+            points: 1,
+            description: 'States that the impulse is the area under the force-time graph.',
+            keywords: ['area under', 'area', 'force-time', 'force vs time'],
+          },
+          {
+            points: 1,
+            description: 'Calculates the area of the triangle: $\\tfrac{1}{2}(0.050)(60) = 1.5$ N·s.',
+            keywords: ['1.5 n', '1.5 kg', '1/2(0.05', '1/2 (0.05'],
+          },
+          {
+            points: 1,
+            description: 'Gives the direction: the impulse is in the $-x$ direction ($J_x = -1.5$ N·s).',
+            keywords: ['-1.5', 'negative', '-x', 'to the left', 'opposite'],
+          },
+        ],
+        sampleAnswer:
+          'The impulse is the area under the force-time graph. The graph is a triangle with a base of 0.050 s and a height of 60 N:\n\n$J = \\tfrac{1}{2}(0.050\\text{ s})(60\\text{ N}) = 1.5$ N·s.\n\nThe force on the cart is in the $-x$ direction, so $J_x = -1.5$ N·s.',
+      },
+      {
+        label: '(b)',
+        prompt:
+          'Describe a momentum bar chart for the cart with three bars: the initial momentum, the impulse, and the final momentum. Give the value and sign of each bar, and calculate the velocity of the cart after the collision.',
+        maxPoints: 3,
+        rubric: [
+          {
+            points: 1,
+            description: 'Correct initial momentum bar: $p_i = (0.50)(2.0) = +1.0$ kg·m/s.',
+            keywords: ['+1.0', '1.0 kg', 'p_i = 1'],
+          },
+          {
+            points: 1,
+            description:
+              'Applies the impulse-momentum theorem so that the bars satisfy $p_i + J = p_f$: $p_f = 1.0 - 1.5 = -0.50$ kg·m/s.',
+            keywords: ['-0.50', '-0.5 kg', 'impulse-momentum', 'p_i + j'],
+          },
+          {
+            points: 1,
+            description: 'Correct final velocity with direction: $v_f = -1.0$ m/s (1.0 m/s in the $-x$ direction).',
+            keywords: ['-1.0 m/s', '-1 m/s', '1.0 m/s in the -x', '1 m/s to the left'],
+          },
+        ],
+        sampleAnswer:
+          'Initial momentum: $p_i = mv_i = (0.50)(2.0) = +1.0$ kg·m/s, a bar one unit tall above the axis.\n\nImpulse: $J = -1.5$ N·s, a bar 1.5 units tall below the axis.\n\nFinal momentum: $p_f = p_i + J = 1.0 - 1.5 = -0.50$ kg·m/s, a bar half a unit tall below the axis.\n\n$v_f = \\dfrac{p_f}{m} = \\dfrac{-0.50}{0.50} = -1.0$ m/s. The cart rebounds at 1.0 m/s in the $-x$ direction.',
+      },
+      {
+        label: '(c)',
+        prompt:
+          'Describe the graph of the velocity of the cart as a function of time from $t = 0$ to $t = 0.050$ s. Give the velocity at $t = 0$, $t = 0.025$ s, and $t = 0.050$ s, and state where the graph is steepest.',
+        maxPoints: 3,
+        rubric: [
+          {
+            points: 1,
+            description: 'Correct endpoints: the velocity decreases from $+2.0$ m/s at $t = 0$ to $-1.0$ m/s at $t = 0.050$ s.',
+            keywords: ['2.0 m/s', '-1.0 m/s', 'decreases'],
+          },
+          {
+            points: 1,
+            description:
+              'Correct midpoint value: half of the impulse ($-0.75$ N·s) has been delivered by 0.025 s, so $v = 2.0 - 0.75/0.50 = +0.50$ m/s (the cart is still moving forward at the instant of maximum force).',
+            keywords: ['0.50 m/s', '0.5 m/s', '0.75', 'half the impulse', 'half of the impulse'],
+          },
+          {
+            points: 1,
+            description:
+              'Relates the slope to the force: the slope of the graph is the acceleration $F/m$, so the graph is flat at the start and end and steepest at 0.025 s, when the force is largest (a curve, not a straight line).',
+            keywords: ['steepest', 'slope', 'acceleration', 'f/m', 'curve', 'not a straight line'],
+          },
+        ],
+        sampleAnswer:
+          'The slope of a velocity-time graph is the acceleration, $a_x = F_x/m$, and the force is always in the $-x$ direction, so the velocity decreases the whole time.\n\nThe graph starts at $+2.0$ m/s with zero slope, because the force is zero at $t = 0$. It gets steeper as the force grows and is steepest at 0.025 s, where the acceleration is $-60/0.50 = -120$ m/s². By then half of the impulse has been delivered, so $v = 2.0 - \\dfrac{0.75}{0.50} = +0.50$ m/s.\n\nAfter 0.025 s the slope becomes less steep. The velocity passes through zero shortly after 0.025 s and levels off at $-1.0$ m/s at 0.050 s, where the slope is zero again. The graph is a smooth S-shaped curve, not a straight line.',
+      },
+      {
+        label: '(d)',
+        prompt:
+          'The rubber bumper is replaced by a softer one. The cart again arrives at $2.0$ m/s and leaves with the same velocity as in the original collision, but the collision now lasts $0.100$ s, and the force-time graph is again a triangle. Determine the new maximum force, and justify your answer by referring to the force-time graphs.',
+        maxPoints: 3,
+        rubric: [
+          {
+            points: 1,
+            description: 'Recognizes that the change in momentum of the cart is the same, so the impulse is the same, 1.5 N·s.',
+            keywords: ['same impulse', 'same change in momentum', 'impulse is the same', '1.5'],
+          },
+          {
+            points: 1,
+            description: 'Relates equal impulses to equal areas under the two force-time graphs.',
+            keywords: ['same area', 'equal area', 'area under'],
+          },
+          {
+            points: 1,
+            description: 'Correct answer with units: doubling the base of the triangle halves its height, so $F_{max} = 30$ N.',
+            keywords: ['30 n', 'half', 'halved'],
+          },
+        ],
+        sampleAnswer:
+          'The cart has the same initial and final velocities, so its change in momentum is the same, and the impulse is still 1.5 N·s. The two force-time graphs must therefore enclose the same area.\n\nThe new triangle has a base twice as long, so its height must be half as large:\n\n$\\tfrac{1}{2}(0.100)F_{max} = 1.5 \\Rightarrow F_{max} = 30$ N.',
+      },
+    ],
+  },
+
+  // =========================================================================
+  // LAB 3 — Free-fall acceleration from drop times (Unit 1: Kinematics)
+  // =========================================================================
+  {
+    id: 'phys1-frq-lab-3',
+    type: 'lab',
+    unit: 1,
+    title: 'Experimental Design and Analysis: Measuring the Acceleration of a Falling Ball',
+    prompt:
+      'Students want to determine the acceleration of a small steel ball in free fall, $a_g$. They have an electromagnet on an adjustable stand that can hold the ball and release it from rest, a pad on the floor that stops an electronic timer when the ball lands, and a meterstick. The timer starts at the instant the electromagnet releases the ball. Air resistance is negligible.',
+    totalPoints: 10,
+    timeRecommendation: '~30 minutes',
+    calculatorAllowed: true,
+    dataTableHtml:
+      '<table><tr><th>Drop height h (m)</th><td>0.20</td><td>0.40</td><td>0.60</td><td>0.80</td><td>1.00</td></tr><tr><th>Average fall time t (s)</th><td>0.204</td><td>0.287</td><td>0.352</td><td>0.401</td><td>0.455</td></tr></table>',
+    parts: [
+      {
+        label: '(a)',
+        prompt:
+          'Describe a procedure the students could use to collect data that would allow them to determine $a_g$. Include the quantities to be measured, the equipment used to measure each, and a way to reduce experimental uncertainty.',
+        maxPoints: 2,
+        rubric: [
+          {
+            points: 1,
+            description:
+              'Describes measuring the drop height (from the bottom of the ball to the pad, with the meterstick) and the fall time (with the timer) for several different heights.',
+            keywords: ['height', 'meterstick', 'timer', 'fall time', 'several heights', 'different heights'],
+          },
+          {
+            points: 1,
+            description: 'Includes a valid way to reduce uncertainty, such as repeating the drop several times at each height and averaging the times.',
+            keywords: ['repeat', 'average', 'multiple trials', 'several trials'],
+          },
+        ],
+        sampleAnswer:
+          '1. Hold the ball with the electromagnet. Use the meterstick to measure the height $h$ from the bottom of the ball to the top of the landing pad.\n2. Release the ball and record the fall time $t$ from the timer.\n3. Repeat the drop five times at this height and average the times.\n4. Move the electromagnet to change $h$, and repeat steps 1 to 3 for at least five heights between 0.20 m and 1.00 m.',
+      },
+      {
+        label: '(b)',
+        prompt:
+          'Starting from an equation for motion with constant acceleration, derive a relationship between $h$, $t$, and $a_g$. Then indicate which quantities should be graphed to produce a straight line, and state how $a_g$ could be found from that graph.',
+        maxPoints: 2,
+        rubric: [
+          {
+            points: 1,
+            description: 'Derives $h = \\tfrac{1}{2}a_g t^2$ from $\\Delta x = v_0 t + \\tfrac{1}{2}at^2$ with $v_0 = 0$.',
+            keywords: ['1/2 a', '1/2a', 'h = ', 'v_0 = 0', 'from rest'],
+          },
+          {
+            points: 1,
+            description:
+              'Identifies a linear graph and its slope, such as $h$ versus $t^2$ with slope $\\tfrac{1}{2}a_g$, so $a_g = 2 \\times \\text{slope}$.',
+            keywords: ['t^2', 't²', 't squared', 'slope', '2 x slope', 'twice the slope', '2(slope)'],
+          },
+        ],
+        sampleAnswer:
+          'The ball starts from rest, so $\\Delta x = v_0 t + \\tfrac{1}{2}at^2$ becomes $h = \\tfrac{1}{2}a_g t^2$.\n\nA graph of $h$ (vertical) versus $t^2$ (horizontal) is a straight line through the origin with slope $\\tfrac{1}{2}a_g$. So $a_g = 2 \\times \\text{slope}$.',
+      },
+      {
+        label: '(c)',
+        prompt:
+          'The table shows the students\u2019 averaged data. Using the quantities from part (b), calculate the values that need to be plotted, describe the graph and the best-fit line, and calculate the slope of the best-fit line using points on the line rather than data points.',
+        maxPoints: 4,
+        rubric: [
+          {
+            points: 1,
+            description:
+              'Calculates the values of $t^2$: about 0.042, 0.082, 0.124, 0.161, and 0.207 s².',
+            keywords: ['0.042', '0.082', '0.124', '0.161', '0.207'],
+          },
+          {
+            points: 1,
+            description: 'Describes axes labeled with quantities and units ($h$ in m, $t^2$ in s²) and linear scales that spread the data over most of the grid.',
+            keywords: ['axes', 'units', 's^2', 's²', 'scale', 'vertical axis', 'horizontal axis'],
+          },
+          {
+            points: 1,
+            description: 'Describes a straight best-fit line that follows the trend of all five points, with points scattered on both sides.',
+            keywords: ['best-fit', 'best fit', 'straight line', 'trend'],
+          },
+          {
+            points: 1,
+            description:
+              'Calculates the slope from two points on the line that are far apart, with units: about 4.9 m/s² (accept 4.7 to 5.1).',
+            keywords: ['4.9', '4.93', '4.88', 'm/s^2', 'm/s²'],
+          },
+        ],
+        sampleAnswer:
+          'Values of $t^2$: 0.042, 0.082, 0.124, 0.161, and 0.207 s².\n\nPlot $h$ (m) on the vertical axis from 0 to 1.0 m and $t^2$ (s²) on the horizontal axis from 0 to 0.22 s². The five points lie close to a straight line that passes near the origin.\n\nA best-fit line passes through about $(0.050\\text{ s}^2, 0.24\\text{ m})$ and $(0.200\\text{ s}^2, 0.98\\text{ m})$:\n\n$\\text{slope} = \\dfrac{0.98 - 0.24}{0.200 - 0.050} = \\dfrac{0.74}{0.150} \\approx 4.9$ m/s².',
+      },
+      {
+        label: '(d)',
+        prompt: 'Use your slope to calculate the experimental value of $a_g$.',
+        maxPoints: 1,
+        rubric: [
+          {
+            points: 1,
+            description: 'Correct value with units, consistent with the slope: $a_g = 2(4.9) \\approx 9.9$ m/s² (accept 9.4 to 10.2).',
+            keywords: ['9.9', '9.8', '9.76', '9.86', '2(4.9', '2 x 4.9'],
+          },
+        ],
+        sampleAnswer: '$a_g = 2 \\times \\text{slope} = 2(4.93) \\approx 9.9$ m/s².',
+      },
+      {
+        label: '(e)',
+        prompt:
+          'A student later discovers that the electromagnet actually lets go of the ball a short, constant time after the timer starts. Indicate whether this delay makes the experimental value of $a_g$ greater than, less than, or equal to the actual value. Briefly justify your answer.',
+        maxPoints: 1,
+        rubric: [
+          {
+            points: 1,
+            description:
+              'Indicates less than, because every recorded time is longer than the actual fall time, and $a_g = 2h/t^2$ decreases when $t$ is too large.',
+            keywords: ['less', 'smaller', 'too long', 'longer than', 'overestimate'],
+          },
+        ],
+        sampleAnswer:
+          'Less than the actual value. Each recorded time is longer than the real fall time, so every value of $t^2$ is too large for its height. Since $a_g = 2h/t^2$, times that are too long give a value of $a_g$ that is too small.',
+      },
+    ],
+  },
+
+  // =========================================================================
+  // LAB 4 — Spring constant from oscillation periods (Unit 7: Oscillations)
+  // =========================================================================
+  {
+    id: 'phys1-frq-lab-4',
+    type: 'lab',
+    unit: 7,
+    title: 'Experimental Design and Analysis: Spring Constant From Oscillation Periods',
+    prompt:
+      'Students want to determine the spring constant $k$ of a spring by using oscillations, without measuring how far the spring stretches. They have the spring hanging vertically from a clamp, a set of objects of known mass that can be hung from the spring, and a stopwatch.',
+    totalPoints: 10,
+    timeRecommendation: '~30 minutes',
+    calculatorAllowed: true,
+    dataTableHtml:
+      '<table><tr><th>Hanging mass m (kg)</th><td>0.10</td><td>0.20</td><td>0.30</td><td>0.40</td><td>0.50</td></tr><tr><th>Time for 10 oscillations (s)</th><td>4.7</td><td>6.4</td><td>7.8</td><td>9.0</td><td>10.0</td></tr></table>',
+    parts: [
+      {
+        label: '(a)',
+        prompt:
+          'Describe a procedure the students could use to collect data that would allow them to determine $k$. Include a way to reduce the uncertainty in the measured period.',
+        maxPoints: 2,
+        rubric: [
+          {
+            points: 1,
+            description:
+              'Describes hanging a known mass, setting it into small vertical oscillations, measuring the period, and repeating for several different masses.',
+            keywords: ['hang', 'oscillat', 'period', 'different masses', 'several masses'],
+          },
+          {
+            points: 1,
+            description:
+              'Reduces the uncertainty in the period by timing many oscillations (for example 10) and dividing by the number of oscillations, or by repeating and averaging.',
+            keywords: ['10 oscillations', 'ten oscillations', 'divide by', 'many oscillations', 'average', 'repeat'],
+          },
+        ],
+        sampleAnswer:
+          '1. Hang a 0.10 kg object from the spring and let it come to rest.\n2. Pull the object down a few centimeters and release it so that it oscillates vertically.\n3. Use the stopwatch to time 10 complete oscillations. Divide by 10 to get the period $T$. Timing 10 oscillations makes the reaction-time error a much smaller fraction of the measurement.\n4. Repeat steps 1 to 3 for masses of 0.20, 0.30, 0.40, and 0.50 kg. Repeat each measurement three times and average.',
+      },
+      {
+        label: '(b)',
+        prompt:
+          'Indicate which quantities should be graphed to produce a straight line whose slope can be used to find $k$. Justify your choice with an equation, and state how $k$ is found from the slope.',
+        maxPoints: 2,
+        rubric: [
+          {
+            points: 1,
+            description: 'Starts from $T = 2\\pi\\sqrt{m/k}$ and rewrites it in a linear form, such as $T^2 = \\dfrac{4\\pi^2}{k}m$.',
+            keywords: ['2pi', '2π', 't^2', 't²', '4pi^2', '4π²'],
+          },
+          {
+            points: 1,
+            description:
+              'Identifies the graph and the slope: $T^2$ versus $m$ has slope $4\\pi^2/k$, so $k = 4\\pi^2/\\text{slope}$.',
+            keywords: ['slope', '4pi^2/k', '4π²/k', 't^2 versus m', 't² versus m', 't^2 vs m'],
+          },
+        ],
+        sampleAnswer:
+          'For an object on a spring, $T = 2\\pi\\sqrt{m/k}$. Squaring both sides gives $T^2 = \\dfrac{4\\pi^2}{k}m$.\n\nA graph of $T^2$ (vertical) versus $m$ (horizontal) is a straight line with slope $\\dfrac{4\\pi^2}{k}$, so $k = \\dfrac{4\\pi^2}{\\text{slope}}$.',
+      },
+      {
+        label: '(c)',
+        prompt:
+          'The table shows the students\u2019 data. Calculate the values that need to be plotted, describe the graph and the best-fit line, and calculate the slope of the best-fit line using points on the line rather than data points.',
+        maxPoints: 4,
+        rubric: [
+          {
+            points: 1,
+            description:
+              'Calculates the periods (0.47, 0.64, 0.78, 0.90, 1.00 s) and the values of $T^2$: about 0.22, 0.41, 0.61, 0.81, and 1.00 s².',
+            keywords: ['0.22', '0.41', '0.61', '0.81', '1.00'],
+          },
+          {
+            points: 1,
+            description: 'Describes axes labeled with quantities and units ($T^2$ in s², $m$ in kg) and linear scales that spread the data over most of the grid.',
+            keywords: ['axes', 'units', 's^2', 's²', 'kg', 'scale'],
+          },
+          {
+            points: 1,
+            description: 'Describes a straight best-fit line that follows the trend of all five points.',
+            keywords: ['best-fit', 'best fit', 'straight line', 'trend'],
+          },
+          {
+            points: 1,
+            description:
+              'Calculates the slope from two points on the line that are far apart, with units: about 1.9 to 2.0 s²/kg.',
+            keywords: ['1.9', '1.93', '1.96', '2.0', 's^2/kg', 's²/kg'],
+          },
+        ],
+        sampleAnswer:
+          'Periods: 0.47, 0.64, 0.78, 0.90, and 1.00 s. Values of $T^2$: 0.22, 0.41, 0.61, 0.81, and 1.00 s².\n\nPlot $T^2$ (s²) on the vertical axis from 0 to 1.0 s² and $m$ (kg) on the horizontal axis from 0 to 0.50 kg. The points lie close to a straight line.\n\nA best-fit line passes through about $(0.15\\text{ kg}, 0.32\\text{ s}^2)$ and $(0.45\\text{ kg}, 0.90\\text{ s}^2)$:\n\n$\\text{slope} = \\dfrac{0.90 - 0.32}{0.45 - 0.15} = \\dfrac{0.58}{0.30} \\approx 1.9$ s²/kg.',
+      },
+      {
+        label: '(d)',
+        prompt: 'Use your slope to calculate the spring constant.',
+        maxPoints: 1,
+        rubric: [
+          {
+            points: 1,
+            description: 'Correct value with units, consistent with the slope: $k = 4\\pi^2/1.93 \\approx 20$ N/m (accept 19 to 21).',
+            keywords: ['20 n/m', '20.4', '20.5', '20.2', '20.1'],
+          },
+        ],
+        sampleAnswer: '$k = \\dfrac{4\\pi^2}{\\text{slope}} = \\dfrac{39.5}{1.93} \\approx 20$ N/m.',
+      },
+      {
+        label: '(e)',
+        prompt:
+          'The best-fit line of the students\u2019 linear graph does not pass through the origin. It has a small positive vertical intercept. Give a physical reason for this intercept.',
+        maxPoints: 1,
+        rubric: [
+          {
+            points: 1,
+            description:
+              'Attributes the intercept to the mass of the spring itself (or of a hanger): part of the spring oscillates along with the object, so the oscillating mass is larger than the hanging mass $m$, and the period is not zero when $m = 0$.',
+            keywords: ['mass of the spring', 'spring has mass', 'spring itself', 'hanger', 'effective mass'],
+          },
+        ],
+        sampleAnswer:
+          'The spring is not massless. Part of the spring moves up and down with the object, so the mass that is oscillating is a little larger than the hanging mass $m$. Even with nothing attached ($m = 0$), the spring would still oscillate with a period greater than zero, which gives a positive vertical intercept on the graph of $T^2$ versus $m$.',
+      },
+    ],
+  },
+
+  // =========================================================================
+  // QQT 3 — Same force, same distance, different masses (Unit 3)
+  // =========================================================================
+  {
+    id: 'phys1-frq-qqt-3',
+    type: 'qqt',
+    unit: 3,
+    title: 'Qualitative/Quantitative Translation: Pushing Two Sleds the Same Distance',
+    prompt:
+      'Sled 1 has mass $m$ and sled 2 has mass $2m$. Both start at rest on level, frictionless ice. Each sled is pushed with the same constant horizontal force of magnitude $F$ across the same distance $d$, and then the force is removed.',
+    totalPoints: 8,
+    timeRecommendation: '~20 minutes',
+    calculatorAllowed: true,
+    parts: [
+      {
+        label: '(a)',
+        prompt:
+          'Indicate whether the kinetic energy of sled 2 at the end of the push is greater than, less than, or equal to the kinetic energy of sled 1. Then indicate which sled, if either, is moving faster at the end of the push. Justify your answers without deriving or manipulating equations.',
+        maxPoints: 3,
+        rubric: [
+          {
+            points: 1,
+            description: 'Indicates that the kinetic energies are equal.',
+            keywords: ['equal', 'same kinetic energy', 'the same'],
+          },
+          {
+            points: 1,
+            description:
+              'Justifies with work: the same force acts through the same displacement, so the same work is done on each sled, and each sled starts with zero kinetic energy.',
+            keywords: ['same work', 'work', 'same force', 'same distance', 'same displacement'],
+          },
+          {
+            points: 1,
+            description:
+              'Indicates that sled 1 is faster, because with equal kinetic energies the sled with less mass must have the greater speed.',
+            keywords: ['sled 1 is faster', 'sled 1 moves faster', 'less mass', 'smaller mass', 'lighter'],
+          },
+        ],
+        sampleAnswer:
+          'The kinetic energies are equal. The work done on a sled depends only on the force and on the distance the sled moves while the force acts. Both are the same for the two sleds, so the same amount of energy is transferred to each one. Both sleds start with no kinetic energy, so they end with the same kinetic energy.\n\nSled 1 is moving faster. The two sleds have the same kinetic energy, and sled 1 has less mass, so it needs a greater speed to have that same energy.',
+      },
+      {
+        label: '(b)',
+        prompt:
+          'Derive expressions for the kinetic energy $K$ and the speed $v$ of a sled of mass $M$ at the end of the push, in terms of $F$, $d$, and $M$ as needed.',
+        maxPoints: 3,
+        rubric: [
+          {
+            points: 1,
+            description: 'Applies the work-energy theorem with the sled starting from rest: $W = \\Delta K$, so $Fd = K - 0$.',
+            keywords: ['work-energy', 'work energy', 'fd = ', 'w = ', 'delta k', 'Δk'],
+          },
+          {
+            points: 1,
+            description: 'Correct kinetic energy: $K = Fd$.',
+            keywords: ['k = fd', 'fd'],
+          },
+          {
+            points: 1,
+            description: 'Correct speed: $v = \\sqrt{2Fd/M}$.',
+            keywords: ['sqrt(2fd/m)', '√(2fd/m)', '2fd/m'],
+          },
+        ],
+        sampleAnswer:
+          'The push is the only force that does work on the sled, and it is parallel to the displacement:\n\n$W = Fd = \\Delta K = K - 0 \\Rightarrow K = Fd$.\n\nThen $\\tfrac{1}{2}Mv^2 = Fd \\Rightarrow v = \\sqrt{\\dfrac{2Fd}{M}}$.\n\n(Kinematics gives the same result: $a = F/M$ and $v^2 = 2ad$.)',
+      },
+      {
+        label: '(c)',
+        prompt: 'Explain how your expressions from part (b) are or are not consistent with your answers to part (a).',
+        maxPoints: 2,
+        rubric: [
+          {
+            points: 1,
+            description:
+              'Kinetic energy: $K = Fd$ does not contain the mass, which is consistent with the claim that the kinetic energies are equal.',
+            keywords: ['does not depend on mass', 'independent of mass', 'no mass', 'does not contain'],
+          },
+          {
+            points: 1,
+            description:
+              'Speed: $v = \\sqrt{2Fd/M}$ decreases as $M$ increases (sled 2 has $1/\\sqrt{2}$ of the speed of sled 1), consistent with sled 1 being faster.',
+            keywords: ['inversely', 'decreases', 'sqrt(2)', '√2', 'denominator', 'smaller speed'],
+          },
+        ],
+        sampleAnswer:
+          'The expression $K = Fd$ has no mass in it, so both sleds end with the same kinetic energy, which matches my answer in part (a).\n\nIn $v = \\sqrt{2Fd/M}$ the mass is in the denominator, so the sled with more mass ends with less speed. Sled 2 has twice the mass, so its speed is $1/\\sqrt{2} \\approx 0.71$ of the speed of sled 1. That also matches part (a), where I reasoned that sled 1 is faster.',
+      },
+    ],
+  },
+
+  // =========================================================================
+  // QQT 4 — Hinged rods released from horizontal (Unit 5)
+  // =========================================================================
+  {
+    id: 'phys1-frq-qqt-4',
+    type: 'qqt',
+    unit: 5,
+    title: 'Qualitative/Quantitative Translation: Two Hinged Rods Released From Rest',
+    prompt:
+      'Rod A and rod B are uniform rods of the same mass $M$. Rod A has length $L$ and rod B has length $2L$. Each rod is attached at one end to a frictionless hinge on a wall and is held horizontal. Both rods are released from rest at the same instant. The rotational inertia of a uniform rod of mass $M$ and length $\\ell$ about one end is $\\tfrac{1}{3}M\\ell^2$.',
+    totalPoints: 8,
+    timeRecommendation: '~20 minutes',
+    calculatorAllowed: true,
+    parts: [
+      {
+        label: '(a)',
+        prompt:
+          'Indicate whether the magnitude of the angular acceleration of rod B immediately after release is greater than, less than, or equal to that of rod A. Justify your answer without deriving or manipulating equations.',
+        maxPoints: 3,
+        rubric: [
+          {
+            points: 1,
+            description: 'Indicates that the angular acceleration of rod B is less than that of rod A.',
+            keywords: ['less', 'smaller', 'rod a is greater', 'rod a has the greater'],
+          },
+          {
+            points: 1,
+            description:
+              'Torque reasoning: the gravitational force is the same on both rods, but it acts at the center of rod B, which is twice as far from the hinge, so the torque on rod B is twice as large.',
+            keywords: ['torque', 'twice as far', 'center of mass', 'lever arm', 'twice the torque', 'doubles'],
+          },
+          {
+            points: 1,
+            description:
+              'Rotational inertia reasoning: the mass of rod B is spread twice as far from the hinge, and rotational inertia depends on the square of the distance, so it is four times as large, which more than offsets the doubled torque.',
+            keywords: ['rotational inertia', 'four times', 'square of the distance', 'distance squared', 'harder to rotate'],
+          },
+        ],
+        sampleAnswer:
+          'The angular acceleration of rod B is less than that of rod A.\n\nGravity pulls on both rods with the same force, because they have the same mass. That force acts at the center of each rod. The center of rod B is twice as far from the hinge, so the torque on rod B is twice as large.\n\nBut the mass of rod B is also spread out twice as far from the hinge, and rotational inertia depends on the square of the distance from the axis. Rod B therefore has four times the rotational inertia. Twice the torque acting on four times the rotational inertia gives a smaller angular acceleration.',
+      },
+      {
+        label: '(b)',
+        prompt:
+          'Derive an expression for the magnitude of the angular acceleration immediately after release for a uniform rod of mass $M$ and length $\\ell$, in terms of $M$, $\\ell$, and $g$ as needed.',
+        maxPoints: 3,
+        rubric: [
+          {
+            points: 1,
+            description:
+              'Writes the torque about the hinge due to the gravitational force acting at the center of the rod: $\\tau = Mg\\,\\dfrac{\\ell}{2}$.',
+            keywords: ['mg(l/2)', 'mgl/2', 'mg l/2', 'torque'],
+          },
+          {
+            points: 1,
+            description: 'Applies the rotational form of Newton\u2019s second law about the hinge: $\\tau = I\\alpha$ with $I = \\tfrac{1}{3}M\\ell^2$.',
+            keywords: ['tau = i', 'τ = i', 'i alpha', 'iα', '1/3 m'],
+          },
+          {
+            points: 1,
+            description: 'Correct expression: $\\alpha = \\dfrac{3g}{2\\ell}$.',
+            keywords: ['3g/2l', '3g/(2l)', '3g / 2l', '3g/2ℓ'],
+          },
+        ],
+        sampleAnswer:
+          'Take torques about the hinge. The hinge force exerts no torque about that point, and the gravitational force $Mg$ acts at the center of the rod, a distance $\\ell/2$ from the hinge and perpendicular to the horizontal rod:\n\n$\\tau = Mg\\,\\dfrac{\\ell}{2}$.\n\n$\\tau = I\\alpha \\Rightarrow Mg\\,\\dfrac{\\ell}{2} = \\tfrac{1}{3}M\\ell^2\\,\\alpha \\Rightarrow \\alpha = \\dfrac{3g}{2\\ell}$.',
+      },
+      {
+        label: '(c)',
+        prompt: 'Explain how your expression from part (b) is or is not consistent with your answer to part (a).',
+        maxPoints: 2,
+        rubric: [
+          {
+            points: 1,
+            description:
+              'States that $\\alpha = 3g/(2\\ell)$ is inversely proportional to the length, so the longer rod has the smaller angular acceleration (rod B has half that of rod A).',
+            keywords: ['inversely', 'half', 'denominator', '1/l', 'longer rod'],
+          },
+          {
+            points: 1,
+            description:
+              'Connects the expression to the reasoning in part (a): the torque is proportional to $\\ell$ and the rotational inertia to $\\ell^2$, so their ratio is proportional to $1/\\ell$, which agrees with part (a).',
+            keywords: ['consistent', 'agrees', 'l^2', 'ℓ²', 'ratio', 'torque is proportional'],
+          },
+        ],
+        sampleAnswer:
+          'The expression $\\alpha = \\dfrac{3g}{2\\ell}$ has the length in the denominator, so doubling the length cuts the angular acceleration in half. Rod B has $\\alpha_B = \\dfrac{3g}{4L}$, which is half of $\\alpha_A = \\dfrac{3g}{2L}$.\n\nThis is consistent with part (a). In the derivation the torque is proportional to $\\ell$ and the rotational inertia is proportional to $\\ell^2$, so their ratio is proportional to $1/\\ell$. That is the same argument I made in words: twice the torque on four times the rotational inertia.',
       },
     ],
   },

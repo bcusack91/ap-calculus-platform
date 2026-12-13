@@ -2,7 +2,7 @@
 // Built to the 2025+ exam: four typed FRQs per exam, 95 minutes, 40 points.
 //   Mathematical Routines (MR) 10 · Translation Between Representations (TBR) 12
 //   Experimental Design and Analysis (LAB) 10 · Qualitative/Quantitative Translation (QQT) 8
-// Two questions per type (two complete exams), calculus-based. Units follow the
+// Three or four questions per type and two questions per unit, calculus-based. Units follow the
 // 2024-25 CED: 8 Electric Charges, Fields, and Gauss's Law, 9 Electric Potential,
 // 10 Conductors and Capacitors, 11 Electric Circuits, 12 Magnetic Fields and
 // Electromagnetism, 13 Electromagnetic Induction.
@@ -922,6 +922,526 @@ const emFRQs: PhysicsCEMFRQ[] = [
         ],
         sampleAnswer:
           'With the charge fixed, $U = \\dfrac{Q^2}{2C}$ is inversely proportional to the capacitance. The slab doubles the capacitance, so the stored energy is halved: $U\' = U_0/2 < U_0$. This is consistent with part (a), where the energy decreased because the field filled only half the volume (and the field-energy picture gives the same factor of one half).',
+      },
+    ],
+  },
+  // =========================================================================
+  // MR 3 — Potential and field of a charged rod (Unit 9: Electric Potential)
+  // =========================================================================
+  {
+    id: 'em-frq-mr-3',
+    type: 'mr',
+    unit: 9,
+    title: 'Mathematical Routines: Potential on the Axis of a Charged Rod',
+    prompt:
+      'A thin insulating rod of length $L = 0.20$ m lies along the $x$-axis from $x = 0$ to $x = L$ and carries a total charge $Q = +4.0$ nC distributed uniformly along its length. Point P is on the $x$-axis at a distance $d = 0.10$ m beyond the end of the rod, at $x = L + d$. The electric potential is zero at infinity. Use $k = \\dfrac{1}{4\\pi\\varepsilon_0} = 8.99 \\times 10^{9}$ N·m²/C².',
+    totalPoints: 10,
+    timeRecommendation: 20,
+    calculatorAllowed: true,
+    parts: [
+      {
+        label: '(a)',
+        prompt: 'Derive an expression for the electric potential at point P in terms of $k$, $Q$, $L$, and $d$.',
+        maxPoints: 3,
+        rubric: [
+          {
+            points: 1,
+            description: 'Writes the charge on an element of the rod, $dq = \\dfrac{Q}{L}\\,dx$, and its contribution to the potential, $dV = \\dfrac{k\\,dq}{r}$.',
+            keywords: ['dq', 'q/l dx', 'lambda dx', 'λ dx', 'dv = k dq/r'],
+          },
+          {
+            points: 1,
+            description: 'Uses the correct distance from the element at $x$ to P, $r = L + d - x$, and integrates over the rod from $x = 0$ to $x = L$.',
+            keywords: ['l + d - x', 'from 0 to l', 'integral', 'integrate'],
+          },
+          {
+            points: 1,
+            description: 'Correct expression: $V = \\dfrac{kQ}{L}\\ln\\!\\left(\\dfrac{L + d}{d}\\right)$.',
+            keywords: ['ln', 'ln((l + d)/d)', 'kq/l', 'natural log'],
+          },
+        ],
+        sampleAnswer:
+          'An element of the rod at position $x$ has charge $dq = \\dfrac{Q}{L}\\,dx$ and is a distance $r = L + d - x$ from P.\n\n$V = \\displaystyle\\int \\dfrac{k\\,dq}{r} = \\dfrac{kQ}{L}\\int_0^L \\dfrac{dx}{L + d - x} = \\dfrac{kQ}{L}\\Big[-\\ln(L + d - x)\\Big]_0^L = \\dfrac{kQ}{L}\\ln\\!\\left(\\dfrac{L + d}{d}\\right)$.',
+      },
+      {
+        label: '(b)',
+        prompt: 'Calculate the electric potential at point P.',
+        maxPoints: 2,
+        rubric: [
+          {
+            points: 1,
+            description: 'Substitutes correctly: $\\dfrac{kQ}{L} = \\dfrac{(8.99 \\times 10^{9})(4.0 \\times 10^{-9})}{0.20} = 180$ V and $\\ln(0.30/0.10) = \\ln 3$.',
+            keywords: ['180', '179.8', 'ln 3', 'ln(3)', '1.10'],
+          },
+          {
+            points: 1,
+            description: 'Correct answer with units: $V \\approx 2.0 \\times 10^{2}$ V (198 V).',
+            keywords: ['198 v', '197', '2.0 x 10^2', '200 v'],
+          },
+        ],
+        sampleAnswer:
+          '$V = \\dfrac{(8.99 \\times 10^{9})(4.0 \\times 10^{-9})}{0.20}\\ln\\!\\left(\\dfrac{0.30}{0.10}\\right) = (180)(1.099) \\approx 198$ V.',
+      },
+      {
+        label: '(c)',
+        prompt:
+          'Use the relationship between electric field and electric potential, treating the distance $d$ as a variable, to derive an expression for the magnitude of the electric field at point P. Then calculate its value. State the direction of the field.',
+        maxPoints: 3,
+        rubric: [
+          {
+            points: 1,
+            description: 'Uses $E_x = -\\dfrac{dV}{dx}$ along the axis, which here is $E = -\\dfrac{dV}{dd}$ because moving P along the axis changes $d$.',
+            keywords: ['-dv/dx', '-dv/dd', 'negative derivative', 'gradient'],
+          },
+          {
+            points: 1,
+            description: 'Correct expression: $E = \\dfrac{kQ}{d(L + d)}$.',
+            keywords: ['kq/(d(l + d))', 'kq/d(l+d)', 'd(l + d)'],
+          },
+          {
+            points: 1,
+            description: 'Correct value and direction: $E \\approx 1.2 \\times 10^{3}$ N/C, in the $+x$ direction (away from the positively charged rod).',
+            keywords: ['1.2 x 10^3', '1200', '1199', '+x', 'away from the rod'],
+          },
+        ],
+        sampleAnswer:
+          'Along the axis, $E = -\\dfrac{dV}{dd}$:\n\n$E = -\\dfrac{kQ}{L}\\,\\dfrac{d}{dd}\\Big[\\ln(L + d) - \\ln d\\Big] = -\\dfrac{kQ}{L}\\left(\\dfrac{1}{L + d} - \\dfrac{1}{d}\\right) = \\dfrac{kQ}{d(L + d)}$.\n\n$E = \\dfrac{(8.99 \\times 10^{9})(4.0 \\times 10^{-9})}{(0.10)(0.30)} \\approx 1.2 \\times 10^{3}$ N/C.\n\nThe potential decreases as $d$ increases, so the field points in the $+x$ direction, away from the positively charged rod.',
+      },
+      {
+        label: '(d)',
+        prompt:
+          'A proton (mass $1.67 \\times 10^{-27}$ kg, charge $+1.60 \\times 10^{-19}$ C) is released from rest at point P. Calculate its speed when it is very far from the rod.',
+        maxPoints: 2,
+        rubric: [
+          {
+            points: 1,
+            description: 'Uses conservation of energy with zero potential at infinity: $qV_P = \\tfrac{1}{2}mv^2$.',
+            keywords: ['conservation of energy', 'qv = 1/2', 'qv', '1/2mv', '1/2 mv'],
+          },
+          {
+            points: 1,
+            description: 'Correct answer with units: $v \\approx 1.9 \\times 10^{5}$ m/s.',
+            keywords: ['1.9 x 10^5', '1.95', '1.9e5', '1.94'],
+          },
+        ],
+        sampleAnswer:
+          'The electric force is conservative, and the potential is zero far from the rod:\n\n$qV_P = \\tfrac{1}{2}mv^2 \\Rightarrow v = \\sqrt{\\dfrac{2qV_P}{m}} = \\sqrt{\\dfrac{2(1.60 \\times 10^{-19})(198)}{1.67 \\times 10^{-27}}} \\approx 1.9 \\times 10^{5}$ m/s.',
+      },
+    ],
+  },
+
+  // =========================================================================
+  // TBR 3 — A potential function along the x-axis (Unit 9)
+  // =========================================================================
+  {
+    id: 'em-frq-tbr-3',
+    type: 'tbr',
+    unit: 9,
+    title: 'Translation Between Representations: Potential, Field, and Motion Along an Axis',
+    prompt:
+      'In a region of space the electric potential along the $x$-axis is $V(x) = 60 - 15x^2$ for $-2.0\\text{ m} \\le x \\le 2.0\\text{ m}$, where $V$ is in volts and $x$ is in meters. Charged particles in this region are free to move only along the $x$-axis, and the electric force is the only force that acts on them.',
+    totalPoints: 12,
+    timeRecommendation: 25,
+    calculatorAllowed: true,
+    parts: [
+      {
+        label: '(a)',
+        prompt: 'Describe the graph of $V$ as a function of $x$ over the region. Give its shape, its maximum value and where that occurs, and its values at $x = \\pm 2.0$ m.',
+        maxPoints: 3,
+        rubric: [
+          {
+            points: 1,
+            description: 'Shape: a parabola that opens downward and is symmetric about $x = 0$.',
+            keywords: ['parabola', 'opens downward', 'concave down', 'symmetric'],
+          },
+          {
+            points: 1,
+            description: 'Maximum of 60 V at $x = 0$.',
+            keywords: ['60 v', 'x = 0', 'maximum'],
+          },
+          {
+            points: 1,
+            description: 'Value of 0 V at $x = +2.0$ m and at $x = -2.0$ m.',
+            keywords: ['0 v', 'zero at', '±2', 'x = 2'],
+          },
+        ],
+        sampleAnswer:
+          'The graph is a parabola that opens downward and is symmetric about $x = 0$. Its maximum is 60 V at $x = 0$. It falls to $60 - 15(2.0)^2 = 0$ V at both $x = +2.0$ m and $x = -2.0$ m.',
+      },
+      {
+        label: '(b)',
+        prompt:
+          'Derive an expression for the $x$-component of the electric field, $E_x$, as a function of $x$. Then describe the graph of $E_x$ versus $x$ and state the direction of the field on each side of the origin.',
+        maxPoints: 3,
+        rubric: [
+          {
+            points: 1,
+            description: 'Uses $E_x = -\\dfrac{dV}{dx}$ to obtain $E_x = 30x$ (in V/m with $x$ in meters).',
+            keywords: ['-dv/dx', '30x', 'e_x = 30'],
+          },
+          {
+            points: 1,
+            description: 'Graph: a straight line through the origin with positive slope, from $-60$ V/m at $x = -2.0$ m to $+60$ V/m at $x = +2.0$ m.',
+            keywords: ['straight line', 'through the origin', '60 v/m', 'linear', 'positive slope'],
+          },
+          {
+            points: 1,
+            description: 'Direction: the field points away from the origin on both sides ($+x$ for $x > 0$, $-x$ for $x < 0$) and is zero at $x = 0$.',
+            keywords: ['away from the origin', '+x for', '-x for', 'zero at the origin', 'zero at x = 0'],
+          },
+        ],
+        sampleAnswer:
+          '$E_x = -\\dfrac{dV}{dx} = -(-30x) = 30x$, in V/m.\n\nThe graph of $E_x$ versus $x$ is a straight line through the origin with a slope of 30 V/m². It runs from $-60$ V/m at $x = -2.0$ m to $+60$ V/m at $x = +2.0$ m.\n\nThe field is zero at the origin and points away from the origin on both sides: in the $+x$ direction where $x > 0$ and in the $-x$ direction where $x < 0$. That is the direction in which the potential decreases.',
+      },
+      {
+        label: '(c)',
+        prompt:
+          'A particle of mass $1.0 \\times 10^{-6}$ kg and charge $+2.0\\ \\mu$C is released from rest at $x = 0.50$ m. State the direction in which it moves, and calculate its speed when it reaches $x = 2.0$ m.',
+        maxPoints: 3,
+        rubric: [
+          {
+            points: 1,
+            description: 'Direction: the particle moves in the $+x$ direction, because the force on a positive charge is in the direction of the field (toward lower potential).',
+            keywords: ['+x', 'away from the origin', 'positive x', 'lower potential', 'direction of the field'],
+          },
+          {
+            points: 1,
+            description: 'Correct potential difference: $V(0.50) = 56.25$ V and $V(2.0) = 0$, so the particle gains $K = q\\,\\Delta V = 1.1 \\times 10^{-4}$ J.',
+            keywords: ['56.25', '56.3', '1.1 x 10^-4', '1.125', '1.13 x 10^-4'],
+          },
+          {
+            points: 1,
+            description: 'Correct answer with units: $v = \\sqrt{2K/m} = 15$ m/s.',
+            keywords: ['15 m/s', 'v = 15'],
+          },
+        ],
+        sampleAnswer:
+          'At $x = 0.50$ m the field is $E_x = +15$ V/m. The charge is positive, so the force is in the $+x$ direction and the particle moves away from the origin.\n\n$V(0.50) = 60 - 15(0.50)^2 = 56.25$ V and $V(2.0) = 0$.\n\nEnergy conservation: $K = q\\big[V(0.50) - V(2.0)\\big] = (2.0 \\times 10^{-6})(56.25) = 1.125 \\times 10^{-4}$ J.\n\n$v = \\sqrt{\\dfrac{2K}{m}} = \\sqrt{\\dfrac{2(1.125 \\times 10^{-4})}{1.0 \\times 10^{-6}}} = \\sqrt{225} = 15$ m/s.',
+      },
+      {
+        label: '(d)',
+        prompt:
+          'The particle is replaced by one with the same mass and a charge of $-2.0\\ \\mu$C, also released from rest at $x = 0.50$ m. Derive the electric potential energy $U(x)$ of this particle, describe the graph of $U$ versus $x$, and describe the motion of the particle.',
+        maxPoints: 3,
+        rubric: [
+          {
+            points: 1,
+            description: 'Correct potential energy: $U = qV = -1.2 \\times 10^{-4} + 3.0 \\times 10^{-5}x^2$ (in joules).',
+            keywords: ['u = qv', '-1.2 x 10^-4', '3.0 x 10^-5', '-120', '30x^2'],
+          },
+          {
+            points: 1,
+            description: 'Graph: a parabola that opens upward, with a minimum of $-1.2 \\times 10^{-4}$ J at $x = 0$ (a potential energy well).',
+            keywords: ['opens upward', 'concave up', 'minimum', 'well'],
+          },
+          {
+            points: 1,
+            description:
+              'Motion: the force $F_x = -\\dfrac{dU}{dx} = -(6.0 \\times 10^{-5})x$ is a restoring force, so the particle oscillates in simple harmonic motion between $x = +0.50$ m and $x = -0.50$ m.',
+            keywords: ['oscillates', 'simple harmonic', 'restoring', 'between', '-0.50', 'back and forth'],
+          },
+        ],
+        sampleAnswer:
+          '$U = qV = (-2.0 \\times 10^{-6})(60 - 15x^2) = -1.2 \\times 10^{-4} + 3.0 \\times 10^{-5}x^2$ J.\n\nThe graph is a parabola that opens upward, with its minimum, $-1.2 \\times 10^{-4}$ J, at $x = 0$. The particle sits in a potential energy well.\n\nThe force is $F_x = -\\dfrac{dU}{dx} = -(6.0 \\times 10^{-5})x$, which always points toward the origin and is proportional to the displacement. This is a restoring force like that of a spring with $k_{eff} = 6.0 \\times 10^{-5}$ N/m. The particle oscillates in simple harmonic motion between its release point at $x = +0.50$ m and $x = -0.50$ m, where $U$ has the same value. Its period is $2\\pi\\sqrt{m/k_{eff}} \\approx 0.81$ s.',
+      },
+    ],
+  },
+
+  // =========================================================================
+  // LAB 3 — Capacitance from a discharge curve (Unit 11: Electric Circuits)
+  // =========================================================================
+  {
+    id: 'em-frq-lab-3',
+    type: 'lab',
+    unit: 11,
+    title: 'Experimental Design and Analysis: Capacitance From a Discharging Capacitor',
+    prompt:
+      'Students want to determine the capacitance $C$ of an unlabeled capacitor. They have the capacitor, a 9 V battery, a resistor of known resistance $R = 5.0 \\times 10^{4}\\ \\Omega$, a switch, connecting wires, a voltmeter, and a stopwatch.',
+    totalPoints: 10,
+    timeRecommendation: 30,
+    calculatorAllowed: true,
+    dataTableHtml:
+      '<table><tr><th>Time t (s)</th><td>0</td><td>10</td><td>20</td><td>30</td><td>40</td></tr><tr><th>Potential difference across the capacitor V (V)</th><td>9.00</td><td>6.05</td><td>4.02</td><td>2.73</td><td>1.80</td></tr></table>',
+    parts: [
+      {
+        label: '(a)',
+        prompt:
+          'Describe a procedure the students could use to collect data that would allow them to determine $C$. Describe how the circuit is connected and what is measured.',
+        maxPoints: 2,
+        rubric: [
+          {
+            points: 1,
+            description:
+              'Charges the capacitor with the battery, then disconnects the battery and lets the capacitor discharge through the resistor, with the voltmeter connected across the capacitor.',
+            keywords: ['charge', 'discharge', 'through the resistor', 'voltmeter across', 'disconnect'],
+          },
+          {
+            points: 1,
+            description: 'Records the potential difference across the capacitor at regular, known times during the discharge (and repeats to reduce uncertainty).',
+            keywords: ['stopwatch', 'every 10', 'regular', 'time intervals', 'record', 'repeat'],
+          },
+        ],
+        sampleAnswer:
+          '1. Connect the voltmeter across the capacitor. Connect the battery across the capacitor until the voltmeter reads a steady 9.0 V.\n2. Use the switch to disconnect the battery and connect the resistor across the capacitor, and start the stopwatch at the same instant.\n3. Record the voltmeter reading every 10 s for 40 s.\n4. Recharge the capacitor and repeat the run twice more. Average the readings at each time.',
+      },
+      {
+        label: '(b)',
+        prompt:
+          'Starting from Kirchhoff\u2019s loop rule for the discharging circuit, derive an expression for the potential difference $V$ across the capacitor as a function of time. Then indicate which quantities should be graphed to produce a straight line, and state how $C$ is found from that graph.',
+        maxPoints: 2,
+        rubric: [
+          {
+            points: 1,
+            description:
+              'Applies the loop rule, $\\dfrac{q}{C} - IR = 0$ with $I = -\\dfrac{dq}{dt}$, and solves the differential equation to obtain $V = V_0 e^{-t/RC}$.',
+            keywords: ['loop rule', 'dq/dt', 'e^(-t/rc)', 'e^{-t/rc}', 'exponential', 'q/c'],
+          },
+          {
+            points: 1,
+            description: 'Linearizes: $\\ln V = \\ln V_0 - \\dfrac{t}{RC}$, so a graph of $\\ln V$ versus $t$ has slope $-\\dfrac{1}{RC}$ and $C = -\\dfrac{1}{R \\times \\text{slope}}$.',
+            keywords: ['ln v', 'ln(v)', 'natural log', '-1/rc', 'slope'],
+          },
+        ],
+        sampleAnswer:
+          'Loop rule for the capacitor and resistor: $\\dfrac{q}{C} - IR = 0$. The charge on the capacitor is decreasing, so $I = -\\dfrac{dq}{dt}$:\n\n$\\dfrac{dq}{dt} = -\\dfrac{q}{RC} \\Rightarrow \\displaystyle\\int_{q_0}^{q}\\dfrac{dq}{q} = -\\int_0^t\\dfrac{dt}{RC} \\Rightarrow q = q_0 e^{-t/RC}$.\n\nSince $V = q/C$, $V = V_0 e^{-t/RC}$.\n\nTaking the natural logarithm: $\\ln V = \\ln V_0 - \\dfrac{t}{RC}$. A graph of $\\ln V$ (vertical) versus $t$ (horizontal) is a straight line with slope $-\\dfrac{1}{RC}$, so $C = -\\dfrac{1}{R \\times \\text{slope}}$.',
+      },
+      {
+        label: '(c)',
+        prompt:
+          'The table shows the students\u2019 averaged data. Calculate the values that need to be plotted, describe the graph and the best-fit line, and calculate the slope of the best-fit line using points on the line rather than data points.',
+        maxPoints: 4,
+        rubric: [
+          {
+            points: 1,
+            description: 'Calculates $\\ln V$: 2.20, 1.80, 1.39, 1.00, and 0.59.',
+            keywords: ['2.20', '1.80', '1.39', '1.00', '0.59'],
+          },
+          {
+            points: 1,
+            description: 'Describes labeled axes ($\\ln V$ on the vertical axis, $t$ in seconds on the horizontal axis) with linear scales that spread the data over most of the grid.',
+            keywords: ['axes', 'seconds', 'scale', 'vertical axis', 'horizontal axis'],
+          },
+          {
+            points: 1,
+            description: 'Describes a straight best-fit line with negative slope that follows the trend of all five points.',
+            keywords: ['best-fit', 'best fit', 'straight line', 'negative slope', 'trend'],
+          },
+          {
+            points: 1,
+            description: 'Calculates the slope from two points on the line that are far apart, with units: about $-0.040$ s⁻¹ (accept $-0.038$ to $-0.042$).',
+            keywords: ['-0.040', '-0.0402', '-0.04', 's^-1', 's⁻¹', '1/s'],
+          },
+        ],
+        sampleAnswer:
+          '$\\ln V$: 2.20, 1.80, 1.39, 1.00, 0.59.\n\nPlot $\\ln V$ on the vertical axis from 0 to 2.4 and $t$ (s) on the horizontal axis from 0 to 40 s. The five points lie close to a straight line with negative slope.\n\nA best-fit line passes through about $(5\\text{ s}, 2.00)$ and $(35\\text{ s}, 0.79)$:\n\n$\\text{slope} = \\dfrac{0.79 - 2.00}{35 - 5} = \\dfrac{-1.21}{30} \\approx -0.040$ s⁻¹.',
+      },
+      {
+        label: '(d)',
+        prompt: 'Use your slope to calculate the capacitance.',
+        maxPoints: 1,
+        rubric: [
+          {
+            points: 1,
+            description:
+              'Correct value with units, consistent with the slope: $RC = 25$ s, so $C = \\dfrac{25}{5.0 \\times 10^{4}} = 5.0 \\times 10^{-4}$ F (500 μF; accept 4.7 to 5.3 ×10⁻⁴ F).',
+            keywords: ['5.0 x 10^-4', '500', '5.0e-4', '4.98', '25 s'],
+          },
+        ],
+        sampleAnswer:
+          '$RC = -\\dfrac{1}{\\text{slope}} = \\dfrac{1}{0.040} = 25$ s.\n\n$C = \\dfrac{25\\text{ s}}{5.0 \\times 10^{4}\\ \\Omega} = 5.0 \\times 10^{-4}$ F, or 500 μF.',
+      },
+      {
+        label: '(e)',
+        prompt:
+          'The voltmeter is not ideal: it has a large but finite resistance. Indicate whether the value of $C$ calculated in part (d) is greater than, less than, or equal to the actual capacitance. Briefly justify your answer.',
+        maxPoints: 1,
+        rubric: [
+          {
+            points: 1,
+            description:
+              'Indicates less than, because the voltmeter is in parallel with the resistor, so the actual discharge resistance is smaller than $R$, and dividing the measured time constant by the larger value $R$ gives a capacitance that is too small.',
+            keywords: ['less', 'smaller', 'parallel', 'too small', 'underestimate', 'lower resistance'],
+          },
+        ],
+        sampleAnswer:
+          'Less than the actual capacitance. The voltmeter is connected in parallel with the resistor, so the capacitor really discharges through an equivalent resistance that is smaller than $R$. The measured time constant equals $R_{eq}C$. Dividing it by $R$, which is larger than $R_{eq}$, gives a value of $C$ that is too small.',
+      },
+    ],
+  },
+
+  // =========================================================================
+  // QQT 3 — Field on the axis of a charged ring (Unit 8)
+  // =========================================================================
+  {
+    id: 'em-frq-qqt-3',
+    type: 'qqt',
+    unit: 8,
+    title: 'Qualitative/Quantitative Translation: The Field on the Axis of a Charged Ring',
+    prompt:
+      'A thin ring of radius $R$ carries a total charge $+Q$ distributed uniformly around it. The ring lies in the $yz$-plane with its center at the origin, so the $x$-axis is the axis of the ring. Point P is on the $x$-axis at position $x > 0$.',
+    totalPoints: 8,
+    timeRecommendation: 20,
+    calculatorAllowed: true,
+    parts: [
+      {
+        label: '(a)',
+        prompt:
+          'A student claims that the magnitude of the electric field on the axis is greatest at the center of the ring, because that point is closest to the charge, and decreases steadily as $x$ increases. Indicate whether the claim is correct. Justify your answer by describing the field at the center of the ring, at points very far from the ring, and in between, without deriving or manipulating equations.',
+        maxPoints: 3,
+        rubric: [
+          {
+            points: 1,
+            description: 'Indicates that the claim is incorrect and that the field at the center of the ring is zero, because the contributions of charge elements on opposite sides of the ring cancel.',
+            keywords: ['incorrect', 'not correct', 'zero at the center', 'cancel', 'symmetry', 'opposite sides'],
+          },
+          {
+            points: 1,
+            description: 'States that very far from the ring the field also approaches zero (the ring looks like a point charge, whose field decreases with distance).',
+            keywords: ['far away', 'point charge', 'approaches zero', 'decreases with distance'],
+          },
+          {
+            points: 1,
+            description:
+              'Concludes that the field is not zero in between (the components along the axis add while the perpendicular components cancel), so its magnitude must reach a maximum at some point on the axis away from the center.',
+            keywords: ['maximum', 'in between', 'components along the axis', 'axial components add', 'perpendicular components cancel'],
+          },
+        ],
+        sampleAnswer:
+          'The claim is not correct.\n\nAt the center of the ring, every small piece of charge has a matching piece directly across the ring. Their fields at the center are equal in magnitude and opposite in direction, so they cancel in pairs. The field at the center is zero.\n\nVery far from the ring, the ring looks like a point charge $+Q$, and the field of a point charge gets weaker with distance, so the field approaches zero there too.\n\nAt a point on the axis in between, the fields from opposite pieces no longer cancel completely. Their components perpendicular to the axis cancel, but their components along the axis add, so the field is not zero and points along $+x$. A quantity that is zero at the center, nonzero in between, and zero again far away must have a maximum somewhere along the axis, not at the center.',
+      },
+      {
+        label: '(b)',
+        prompt: 'Derive an expression for the magnitude of the electric field at point P in terms of $Q$, $R$, $x$, and $k = \\dfrac{1}{4\\pi\\varepsilon_0}$.',
+        maxPoints: 3,
+        rubric: [
+          {
+            points: 1,
+            description: 'Writes the field of a charge element: $dE = \\dfrac{k\\,dq}{x^2 + R^2}$, since every element is the same distance $\\sqrt{x^2 + R^2}$ from P.',
+            keywords: ['k dq', 'x^2 + r^2', 'de =', 'same distance'],
+          },
+          {
+            points: 1,
+            description: 'Uses symmetry to keep only the axial component: $dE_x = dE\\cos\\theta$ with $\\cos\\theta = \\dfrac{x}{\\sqrt{x^2 + R^2}}$.',
+            keywords: ['cos', 'axial component', 'x-component', 'x/sqrt(x^2 + r^2)', 'symmetry'],
+          },
+          {
+            points: 1,
+            description: 'Integrates over the ring to obtain $E = \\dfrac{kQx}{(x^2 + R^2)^{3/2}}$.',
+            keywords: ['kqx', '(x^2 + r^2)^(3/2)', '3/2', 'kqx/(x^2'],
+          },
+        ],
+        sampleAnswer:
+          'A charge element $dq$ on the ring is a distance $r = \\sqrt{x^2 + R^2}$ from P and produces a field $dE = \\dfrac{k\\,dq}{x^2 + R^2}$.\n\nBy symmetry the components perpendicular to the axis cancel around the ring. The component along the axis is $dE_x = dE\\cos\\theta$, where $\\cos\\theta = \\dfrac{x}{\\sqrt{x^2 + R^2}}$.\n\n$E = \\displaystyle\\int dE_x = \\dfrac{kx}{(x^2 + R^2)^{3/2}}\\int dq = \\dfrac{kQx}{(x^2 + R^2)^{3/2}}$.\n\n(The factor multiplying $dq$ is the same for every element, so it comes out of the integral.)',
+      },
+      {
+        label: '(c)',
+        prompt: 'Explain how your expression from part (b) is or is not consistent with your answer to part (a).',
+        maxPoints: 2,
+        rubric: [
+          {
+            points: 1,
+            description: 'Checks the center: at $x = 0$ the numerator is zero, so $E = 0$, consistent with part (a).',
+            keywords: ['x = 0', 'numerator', 'e = 0', 'zero at the center'],
+          },
+          {
+            points: 1,
+            description:
+              'Checks the far limit: for $x \\gg R$ the expression becomes $\\dfrac{kQ}{x^2}$, the field of a point charge, which approaches zero, so the field must have a maximum in between (at $x = R/\\sqrt{2}$).',
+            keywords: ['kq/x^2', 'point charge', 'x >> r', 'much greater', 'r/sqrt(2)', 'maximum'],
+          },
+        ],
+        sampleAnswer:
+          'At $x = 0$ the numerator is zero, so $E = 0$ at the center, as I argued in part (a).\n\nFor $x$ much greater than $R$, $(x^2 + R^2)^{3/2} \\approx x^3$, so $E \\approx \\dfrac{kQ}{x^2}$. That is the field of a point charge, which goes to zero as $x$ increases, also as in part (a).\n\nThe expression is positive for every $x > 0$ and is zero at both ends, so it has a maximum in between. Setting $\\dfrac{dE}{dx} = 0$ gives $x = \\dfrac{R}{\\sqrt{2}}$, which confirms that the largest field is not at the center.',
+      },
+    ],
+  },
+
+  // =========================================================================
+  // QQT 4 — Magnetic field inside and outside a thick wire (Unit 12)
+  // =========================================================================
+  {
+    id: 'em-frq-qqt-4',
+    type: 'qqt',
+    unit: 12,
+    title: 'Qualitative/Quantitative Translation: The Magnetic Field Inside a Thick Wire',
+    prompt:
+      'A long, straight, solid cylindrical wire of radius $a$ carries a total current $I$ that is distributed uniformly over its cross section. Point 1 is inside the wire at a distance $a/2$ from its central axis. Point 2 is on the surface of the wire, at a distance $a$ from the axis.',
+    totalPoints: 8,
+    timeRecommendation: 20,
+    calculatorAllowed: true,
+    parts: [
+      {
+        label: '(a)',
+        prompt:
+          'Indicate whether the magnitude of the magnetic field at point 1 is greater than, less than, or equal to the magnitude at point 2. Justify your answer by comparing circular Amperian loops through the two points, without deriving or manipulating equations.',
+        maxPoints: 3,
+        rubric: [
+          {
+            points: 1,
+            description: 'Indicates that the magnetic field at point 1 is less than at point 2.',
+            keywords: ['less', 'smaller', 'weaker', 'point 2 is greater'],
+          },
+          {
+            points: 1,
+            description:
+              'Current enclosed: the loop through point 1 has half the radius, so it encloses one fourth of the cross-sectional area and therefore one fourth of the current.',
+            keywords: ['one fourth', 'quarter', '1/4', 'enclosed current', 'area'],
+          },
+          {
+            points: 1,
+            description:
+              'Path length: the loop through point 1 is half as long, which by itself would double the field for a given enclosed current, so the net effect is a field half as large.',
+            keywords: ['circumference', 'half as long', 'path length', 'half as large', 'half the field'],
+          },
+        ],
+        sampleAnswer:
+          'The magnetic field at point 1 is less than at point 2.\n\nBy Ampère’s law, the field around a circular loop centered on the axis depends on the current that passes through the loop and on the length of the loop. The loop through point 2 encloses all of the current. The loop through point 1 has half the radius, so it has one fourth of the area, and because the current is spread uniformly it encloses only one fourth of the current.\n\nThe loop through point 1 is also half as long, and a shorter loop means a stronger field for a given enclosed current. But one fourth of the current around a loop half as long still gives only half the field.',
+      },
+      {
+        label: '(b)',
+        prompt:
+          'Use Ampère’s law to derive expressions for the magnitude of the magnetic field as a function of the distance $r$ from the axis, for $r < a$ and for $r > a$, in terms of $I$, $a$, $r$, and $\\mu_0$.',
+        maxPoints: 3,
+        rubric: [
+          {
+            points: 1,
+            description: 'Applies Ampère’s law to a circular loop of radius $r$ centered on the axis: $\\oint \\vec{B}\\cdot d\\vec{\\ell} = B(2\\pi r) = \\mu_0 I_{enc}$.',
+            keywords: ['b(2 pi r)', 'b(2πr)', 'mu_0 i_enc', 'μ₀i', 'ampere'],
+          },
+          {
+            points: 1,
+            description: 'Inside: $I_{enc} = I\\dfrac{r^2}{a^2}$, so $B = \\dfrac{\\mu_0 I r}{2\\pi a^2}$.',
+            keywords: ['r^2/a^2', 'mu_0 i r/(2 pi a^2)', 'μ₀ir/(2πa²)', 'i r^2'],
+          },
+          {
+            points: 1,
+            description: 'Outside: $I_{enc} = I$, so $B = \\dfrac{\\mu_0 I}{2\\pi r}$.',
+            keywords: ['mu_0 i/(2 pi r)', 'μ₀i/(2πr)', 'i_enc = i'],
+          },
+        ],
+        sampleAnswer:
+          'By symmetry the field is tangent to a circle centered on the axis and has the same magnitude everywhere on that circle, so $\\oint \\vec{B}\\cdot d\\vec{\\ell} = B(2\\pi r) = \\mu_0 I_{enc}$.\n\nInside ($r < a$): the current density is $J = \\dfrac{I}{\\pi a^2}$, so $I_{enc} = J\\pi r^2 = I\\dfrac{r^2}{a^2}$.\n\n$B(2\\pi r) = \\mu_0 I\\dfrac{r^2}{a^2} \\Rightarrow B = \\dfrac{\\mu_0 I r}{2\\pi a^2}$.\n\nOutside ($r > a$): $I_{enc} = I$, so $B = \\dfrac{\\mu_0 I}{2\\pi r}$.',
+      },
+      {
+        label: '(c)',
+        prompt:
+          'Explain how your expressions from part (b) are or are not consistent with your answer to part (a). Then use them to find the distance from the axis, outside the wire, at which the field has the same magnitude as at point 1.',
+        maxPoints: 2,
+        rubric: [
+          {
+            points: 1,
+            description:
+              'Inside the wire $B$ is directly proportional to $r$, so $B(a/2) = \\dfrac{\\mu_0 I}{4\\pi a}$ is half of $B(a) = \\dfrac{\\mu_0 I}{2\\pi a}$, consistent with part (a).',
+            keywords: ['proportional to r', 'half', 'mu_0 i/(4 pi a)', 'μ₀i/(4πa)', 'consistent'],
+          },
+          {
+            points: 1,
+            description: 'Sets the outside expression equal to $\\dfrac{\\mu_0 I}{4\\pi a}$ to find $r = 2a$.',
+            keywords: ['r = 2a', '2a', 'twice the radius'],
+          },
+        ],
+        sampleAnswer:
+          'Inside the wire $B = \\dfrac{\\mu_0 I r}{2\\pi a^2}$ is directly proportional to $r$. At $r = a/2$ it gives $\\dfrac{\\mu_0 I}{4\\pi a}$, and at $r = a$ it gives $\\dfrac{\\mu_0 I}{2\\pi a}$. The field at point 1 is half the field at point 2, which matches part (a). The factor $r^2/a^2$ in the derivation is the fraction of the current enclosed, and the $2\\pi r$ is the path length, the same two effects I compared in words.\n\nOutside the wire, $\\dfrac{\\mu_0 I}{2\\pi r} = \\dfrac{\\mu_0 I}{4\\pi a}$ when $r = 2a$. The field at a distance $2a$ from the axis has the same magnitude as at point 1.',
       },
     ],
   },

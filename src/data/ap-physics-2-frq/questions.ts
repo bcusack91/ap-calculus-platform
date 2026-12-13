@@ -2,7 +2,7 @@
 // Built to the 2025+ exam: four typed FRQs per exam, 95 minutes, 40 points.
 //   Mathematical Routines (MR) 10 · Translation Between Representations (TBR) 12
 //   Experimental Design and Analysis (LAB) 10 · Qualitative/Quantitative Translation (QQT) 8
-// Two questions per type (two complete exams). Units follow the 2024-25 CED:
+// Three or four questions per type and two questions per unit. Units follow the 2024-25 CED:
 // 9 Thermodynamics, 10 Electric Force, Field, and Potential, 11 Electric Circuits,
 // 12 Magnetism and Electromagnetism, 13 Geometric Optics, 14 Waves, Sound, and
 // Physical Optics, 15 Modern Physics. (Fluids moved to Physics 1 in 2024-25.)
@@ -907,6 +907,648 @@ const allQuestions: Physics2FRQ[] = [
         ],
         sampleAnswer:
           'In $v_T = \\dfrac{mgR}{B^2L^2}$, $R$ is in the numerator, so $v_T$ is directly proportional to the resistance. Loop 2 has the greater resistance and the same $m$, $B$, and $L$, so it has the greater terminal speed, consistent with part (a).',
+      },
+    ],
+  },
+  // =========================================================================
+  // MR 3 — Velocity selector and mass spectrometer (Unit 12)
+  // =========================================================================
+  {
+    id: 'phys2-frq-mr-3',
+    type: 'mr',
+    unit: 12,
+    title: 'Mathematical Routines: A Velocity Selector and a Mass Spectrometer',
+    prompt:
+      'Singly charged positive ions ($q = +1.6 \\times 10^{-19}$ C), each of mass $m = 4.0 \\times 10^{-26}$ kg, enter a velocity selector, a region with a uniform electric field of magnitude $E = 6.0 \\times 10^{4}$ N/C and a uniform magnetic field of magnitude $B_1 = 0.20$ T. The two fields are perpendicular to each other and to the velocity of the ions. Ions that pass straight through the selector then enter a second region that contains only a uniform magnetic field of magnitude $B_2 = 0.50$ T, perpendicular to their velocity, where they move in a semicircle and strike a detector that lies in the plane through which they entered the region. Gravitational forces are negligible.',
+    totalPoints: 10,
+    timeRecommendation: '~20 minutes',
+    calculatorAllowed: true,
+    parts: [
+      {
+        label: '(a)',
+        prompt: 'Derive an expression for the speed of the ions that pass through the selector without being deflected, and calculate its value.',
+        maxPoints: 2,
+        rubric: [
+          {
+            points: 1,
+            description:
+              'Sets the magnitudes of the electric and magnetic forces equal for an undeflected ion: $qE = qvB_1$, so $v = E/B_1$.',
+            keywords: ['qe = qvb', 'e/b', 'forces balance', 'net force is zero', 'equal and opposite'],
+          },
+          {
+            points: 1,
+            description: 'Correct answer with units: $v = 3.0 \\times 10^{5}$ m/s.',
+            keywords: ['3.0 x 10^5', '3.0e5', '3 x 10^5', '300,000', '300000'],
+          },
+        ],
+        sampleAnswer:
+          'An ion travels in a straight line only if the net force on it is zero, so the electric force and the magnetic force must be equal in magnitude and opposite in direction:\n\n$qE = qvB_1 \\Rightarrow v = \\dfrac{E}{B_1} = \\dfrac{6.0 \\times 10^{4}}{0.20} = 3.0 \\times 10^{5}$ m/s.',
+      },
+      {
+        label: '(b)',
+        prompt: 'Calculate the radius of the path of the ions in the second region.',
+        maxPoints: 3,
+        rubric: [
+          {
+            points: 1,
+            description: 'States that the magnetic force is the net force and is directed toward the center of the circle (it provides the centripetal force).',
+            keywords: ['centripetal', 'toward the center', 'net force', 'perpendicular to the velocity'],
+          },
+          {
+            points: 1,
+            description: 'Writes $qvB_2 = \\dfrac{mv^2}{r}$ and solves for $r = \\dfrac{mv}{qB_2}$.',
+            keywords: ['qvb = mv^2/r', 'mv/qb', 'mv/(qb)', 'mv^2/r'],
+          },
+          {
+            points: 1,
+            description: 'Correct answer with units: $r = 0.15$ m.',
+            keywords: ['0.15 m', '15 cm'],
+          },
+        ],
+        sampleAnswer:
+          'The magnetic force is always perpendicular to the velocity, so it changes only the direction of the velocity and acts as the centripetal force:\n\n$qvB_2 = \\dfrac{mv^2}{r} \\Rightarrow r = \\dfrac{mv}{qB_2} = \\dfrac{(4.0 \\times 10^{-26})(3.0 \\times 10^{5})}{(1.6 \\times 10^{-19})(0.50)} = 0.15$ m.',
+      },
+      {
+        label: '(c)',
+        prompt: 'Calculate the time an ion spends in the second region before it strikes the detector.',
+        maxPoints: 2,
+        rubric: [
+          {
+            points: 1,
+            description: 'Uses the length of a semicircle and the constant speed: $t = \\dfrac{\\pi r}{v}$ (or half of the period $2\\pi m/(qB_2)$).',
+            keywords: ['pi r', 'πr', 'half', 'semicircle', 'period'],
+          },
+          {
+            points: 1,
+            description: 'Correct answer with units: $t \\approx 1.6 \\times 10^{-6}$ s.',
+            keywords: ['1.6 x 10^-6', '1.57', '1.6e-6', '1.6 μs', '1.6 microseconds'],
+          },
+        ],
+        sampleAnswer:
+          'The magnetic force does no work, so the speed stays at $3.0 \\times 10^{5}$ m/s. The ion travels half of a circle, a distance $\\pi r$:\n\n$t = \\dfrac{\\pi r}{v} = \\dfrac{\\pi(0.15)}{3.0 \\times 10^{5}} \\approx 1.6 \\times 10^{-6}$ s.',
+      },
+      {
+        label: '(d)',
+        prompt:
+          'The beam also contains singly charged ions of a second isotope with mass $4.2 \\times 10^{-26}$ kg. Explain why these ions leave the selector with the same speed, and calculate the distance between the points where the two kinds of ions strike the detector.',
+        maxPoints: 3,
+        rubric: [
+          {
+            points: 1,
+            description: 'Explains that the selector speed $v = E/B_1$ does not depend on the mass (both forces depend only on the charge and the speed).',
+            keywords: ['does not depend on mass', 'independent of mass', 'e/b', 'same charge'],
+          },
+          {
+            points: 1,
+            description: 'Calculates the radius for the heavier ions: $r_2 = 0.1575$ m (about 0.16 m).',
+            keywords: ['0.1575', '0.158', '0.16 m', '15.75'],
+          },
+          {
+            points: 1,
+            description: 'Recognizes that each ion lands one diameter from the entry point, so the separation is $2(r_2 - r_1) = 0.015$ m.',
+            keywords: ['diameter', '2(r', '0.015 m', '1.5 cm', '15 mm'],
+          },
+        ],
+        sampleAnswer:
+          'In the selector the electric force $qE$ and the magnetic force $qvB_1$ depend on the charge and the speed but not on the mass, so the balance speed $v = E/B_1$ is the same for both isotopes.\n\n$r_2 = \\dfrac{(4.2 \\times 10^{-26})(3.0 \\times 10^{5})}{(1.6 \\times 10^{-19})(0.50)} = 0.1575$ m.\n\nEach ion travels a semicircle, so it strikes the detector one diameter away from the point where it entered. The separation is $2r_2 - 2r_1 = 2(0.1575 - 0.150) = 0.015$ m, or 1.5 cm.',
+      },
+    ],
+  },
+
+  // =========================================================================
+  // TBR 3 — Parallel plates: field, potential, and energy (Unit 10)
+  // =========================================================================
+  {
+    id: 'phys2-frq-tbr-3',
+    type: 'tbr',
+    unit: 10,
+    title: 'Translation Between Representations: An Electron Between Charged Plates',
+    prompt:
+      'Two large parallel metal plates are separated by $d = 0.040$ m and connected to a battery. The left plate, at $x = 0$, is held at an electric potential of $+120$ V. The right plate, at $x = 0.040$ m, is held at $0$ V. The region between the plates is a vacuum. An electron (mass $9.11 \\times 10^{-31}$ kg, charge $-1.6 \\times 10^{-19}$ C) is released from rest at the surface of the right plate.',
+    totalPoints: 12,
+    timeRecommendation: '~25 minutes',
+    calculatorAllowed: true,
+    parts: [
+      {
+        label: '(a)',
+        prompt:
+          'Describe a diagram of the electric field lines and of the equipotential lines for $90$ V, $60$ V, and $30$ V in the region between the plates. Include the direction and spacing of the field lines and the location of each equipotential line.',
+        maxPoints: 3,
+        rubric: [
+          {
+            points: 1,
+            description: 'Field lines are straight, parallel, and evenly spaced, and point from the left ($+120$ V) plate toward the right ($0$ V) plate.',
+            keywords: ['evenly spaced', 'uniform', 'parallel', 'left to right', 'toward the right', 'high to low'],
+          },
+          {
+            points: 1,
+            description: 'Equipotential lines are parallel to the plates and perpendicular to the field lines.',
+            keywords: ['parallel to the plates', 'perpendicular', 'vertical lines'],
+          },
+          {
+            points: 1,
+            description: 'Equipotentials are evenly spaced: 90 V at $x = 0.010$ m, 60 V at $x = 0.020$ m, and 30 V at $x = 0.030$ m.',
+            keywords: ['0.010', '0.020', '0.030', '1.0 cm', '2.0 cm', '3.0 cm', 'evenly'],
+          },
+        ],
+        sampleAnswer:
+          'The field between large parallel plates is uniform. The field lines are straight, parallel, evenly spaced lines that leave the left plate ($+120$ V) and end on the right plate ($0$ V). They point in the $+x$ direction, from higher potential to lower potential.\n\nThe equipotential lines are perpendicular to the field lines, so they are lines parallel to the plates. Because the field is uniform, the potential drops by the same amount in each centimeter: 90 V at $x = 0.010$ m, 60 V at $x = 0.020$ m, and 30 V at $x = 0.030$ m.',
+      },
+      {
+        label: '(b)',
+        prompt:
+          'Calculate the magnitude of the electric field between the plates, and calculate the magnitude and direction of the electric force on the electron.',
+        maxPoints: 3,
+        rubric: [
+          {
+            points: 1,
+            description: 'Correct field magnitude: $E = \\dfrac{\\Delta V}{d} = \\dfrac{120}{0.040} = 3.0 \\times 10^{3}$ V/m.',
+            keywords: ['3000', '3.0 x 10^3', '3.0e3', 'v/d'],
+          },
+          {
+            points: 1,
+            description: 'Correct force magnitude: $F = |q|E = 4.8 \\times 10^{-16}$ N.',
+            keywords: ['4.8 x 10^-16', '4.8e-16'],
+          },
+          {
+            points: 1,
+            description: 'Correct direction: toward the left ($+120$ V) plate, in the $-x$ direction, opposite to the field because the charge is negative.',
+            keywords: ['left', '-x', 'opposite', 'toward the positive', 'toward the +120'],
+          },
+        ],
+        sampleAnswer:
+          '$E = \\dfrac{\\Delta V}{d} = \\dfrac{120\\text{ V}}{0.040\\text{ m}} = 3.0 \\times 10^{3}$ V/m, in the $+x$ direction.\n\n$F = |q|E = (1.6 \\times 10^{-19})(3.0 \\times 10^{3}) = 4.8 \\times 10^{-16}$ N.\n\nThe electron has negative charge, so the force on it is opposite to the field: in the $-x$ direction, toward the left ($+120$ V) plate.',
+      },
+      {
+        label: '(c)',
+        prompt:
+          'Describe graphs, as functions of position $x$ from $x = 0$ to $x = 0.040$ m, of (i) the electric potential $V$ and (ii) the electric potential energy $U$ of the electron-plates system. Give the values at both plates, with $U$ in electron volts. Then calculate the speed of the electron when it reaches the left plate.',
+        maxPoints: 3,
+        rubric: [
+          {
+            points: 1,
+            description: 'Potential graph: a straight line that decreases from 120 V at $x = 0$ to 0 V at $x = 0.040$ m.',
+            keywords: ['straight line', 'linear', 'decreases', '120 v', 'negative slope'],
+          },
+          {
+            points: 1,
+            description:
+              'Potential energy graph: $U = qV$ with negative $q$, a straight line that rises from $-120$ eV at $x = 0$ to $0$ at $x = 0.040$ m (positive slope).',
+            keywords: ['-120 ev', 'positive slope', 'increases', 'u = qv', 'rises'],
+          },
+          {
+            points: 1,
+            description: 'Uses energy conservation, $\\tfrac{1}{2}mv^2 = 120$ eV $= 1.92 \\times 10^{-17}$ J, to get $v \\approx 6.5 \\times 10^{6}$ m/s.',
+            keywords: ['6.5 x 10^6', '6.49', '6.5e6', '1.92 x 10^-17', '120 ev'],
+          },
+        ],
+        sampleAnswer:
+          '(i) $V$ is a straight line with negative slope, from 120 V at $x = 0$ down to 0 V at $x = 0.040$ m. Its slope is $-3000$ V/m, which is $-E_x$.\n\n(ii) $U = qV$, and $q$ is negative, so the graph of $U$ is a straight line with positive slope: $U = -120$ eV at $x = 0$ and $U = 0$ at $x = 0.040$ m.\n\nThe electron starts at $x = 0.040$ m with $U = 0$ and $K = 0$ and moves toward lower potential energy. At the left plate $U = -120$ eV, so $K = 120$ eV $= (120)(1.6 \\times 10^{-19}) = 1.92 \\times 10^{-17}$ J.\n\n$v = \\sqrt{\\dfrac{2K}{m}} = \\sqrt{\\dfrac{2(1.92 \\times 10^{-17})}{9.11 \\times 10^{-31}}} \\approx 6.5 \\times 10^{6}$ m/s.',
+      },
+      {
+        label: '(d)',
+        prompt:
+          'The plates are moved apart until their separation is $0.080$ m while they remain connected to the battery, and the electron is again released from rest at the $0$ V plate. Indicate how the electric field between the plates and the speed of the electron when it reaches the $+120$ V plate each compare with the original values. Justify your answers.',
+        maxPoints: 3,
+        rubric: [
+          {
+            points: 1,
+            description: 'Field: the potential difference is unchanged (the battery stays connected) and the separation doubles, so $E = \\Delta V/d$ is halved to 1500 V/m.',
+            keywords: ['half', 'halved', '1500', 'same potential difference', 'battery'],
+          },
+          {
+            points: 1,
+            description: 'Speed: indicates that the final speed is the same as before.',
+            keywords: ['same speed', 'equal', 'unchanged', 'the same'],
+          },
+          {
+            points: 1,
+            description:
+              'Justifies the speed with energy: the electron moves through the same potential difference, so it gains the same kinetic energy, $|q|\\Delta V = 120$ eV (half the force acts over twice the distance).',
+            keywords: ['same potential difference', '120 ev', 'same kinetic energy', 'twice the distance', 'same work'],
+          },
+        ],
+        sampleAnswer:
+          'Field: the battery keeps the potential difference at 120 V. With twice the separation, $E = \\Delta V/d = 120/0.080 = 1500$ V/m, half of the original value.\n\nSpeed: the same as before, about $6.5 \\times 10^{6}$ m/s. The electron still moves through a potential difference of 120 V, so it still gains $|q|\\Delta V = 120$ eV of kinetic energy. In terms of force, the force is half as large but acts over twice the distance, so the work done on the electron is unchanged.',
+      },
+    ],
+  },
+
+  // =========================================================================
+  // QQT 3 — Heating a gas at constant volume and at constant pressure (Unit 9)
+  // =========================================================================
+  {
+    id: 'phys2-frq-qqt-3',
+    type: 'qqt',
+    unit: 9,
+    title: 'Qualitative/Quantitative Translation: Heating a Gas Two Ways',
+    prompt:
+      'Two identical samples of a monatomic ideal gas, each containing $n$ moles, start at the same pressure, volume, and temperature. Sample 1 is in a rigid sealed container. Sample 2 is in a cylinder with a piston that moves freely, so its pressure stays constant. The same amount of energy $Q$ is transferred to each sample by heating.',
+    totalPoints: 8,
+    timeRecommendation: '~20 minutes',
+    calculatorAllowed: true,
+    parts: [
+      {
+        label: '(a)',
+        prompt:
+          'Indicate whether the temperature change of sample 2 is greater than, less than, or equal to the temperature change of sample 1. Justify your answer without deriving or manipulating equations.',
+        maxPoints: 3,
+        rubric: [
+          {
+            points: 1,
+            description: 'Indicates that the temperature change of sample 2 is less than that of sample 1.',
+            keywords: ['less', 'smaller', 'sample 1 is greater', 'sample 1 has the greater'],
+          },
+          {
+            points: 1,
+            description: 'Sample 1: the volume cannot change, so no work is done and all of the energy transferred by heating becomes internal energy.',
+            keywords: ['no work', 'rigid', 'all of the energy', 'internal energy'],
+          },
+          {
+            points: 1,
+            description:
+              'Sample 2: the gas expands and does work on the piston, so only part of the energy transferred by heating increases the internal energy, and temperature depends on internal energy.',
+            keywords: ['does work', 'expands', 'piston', 'only part', 'some of the energy'],
+          },
+        ],
+        sampleAnswer:
+          'The temperature change of sample 2 is less.\n\nThe temperature of an ideal gas depends only on its internal energy. Sample 1 is in a rigid container, so it cannot do any work. All of the energy transferred to it by heating stays in the gas as internal energy.\n\nSample 2 expands as it is heated and pushes the piston outward, so it does work on its surroundings. Some of the energy that was transferred by heating leaves the gas as work, and only the rest increases the internal energy. Less added internal energy means a smaller temperature rise.',
+      },
+      {
+        label: '(b)',
+        prompt:
+          'Derive expressions for the temperature change of sample 1, $\\Delta T_1$, and of sample 2, $\\Delta T_2$, in terms of $Q$, $n$, and physical constants.',
+        maxPoints: 3,
+        rubric: [
+          {
+            points: 1,
+            description: 'Uses the first law of thermodynamics with $\\Delta U = \\tfrac{3}{2}nR\\,\\Delta T$ for a monatomic ideal gas.',
+            keywords: ['first law', '3/2 nr', '3/2nr', 'delta u', 'Δu'],
+          },
+          {
+            points: 1,
+            description: 'Sample 1 (no work): $Q = \\tfrac{3}{2}nR\\,\\Delta T_1$, so $\\Delta T_1 = \\dfrac{2Q}{3nR}$.',
+            keywords: ['2q/3nr', '2q/(3nr)', '2q / 3nr'],
+          },
+          {
+            points: 1,
+            description:
+              'Sample 2: the work done by the gas is $P\\,\\Delta V = nR\\,\\Delta T_2$, so $Q = \\tfrac{3}{2}nR\\,\\Delta T_2 + nR\\,\\Delta T_2$ and $\\Delta T_2 = \\dfrac{2Q}{5nR}$.',
+            keywords: ['2q/5nr', '2q/(5nr)', '5/2 nr', '5/2nr', 'p delta v', 'pΔv'],
+          },
+        ],
+        sampleAnswer:
+          'First law: $\\Delta U = Q + W$, where $W$ is the work done on the gas, and $\\Delta U = \\tfrac{3}{2}nR\\,\\Delta T$ for a monatomic ideal gas.\n\nSample 1: the volume is constant, so $W = 0$.\n\n$Q = \\tfrac{3}{2}nR\\,\\Delta T_1 \\Rightarrow \\Delta T_1 = \\dfrac{2Q}{3nR}$.\n\nSample 2: the pressure is constant, so $W = -P\\,\\Delta V$, and from $PV = nRT$, $P\\,\\Delta V = nR\\,\\Delta T_2$.\n\n$\\tfrac{3}{2}nR\\,\\Delta T_2 = Q - nR\\,\\Delta T_2 \\Rightarrow Q = \\tfrac{5}{2}nR\\,\\Delta T_2 \\Rightarrow \\Delta T_2 = \\dfrac{2Q}{5nR}$.',
+      },
+      {
+        label: '(c)',
+        prompt: 'Explain how your expressions from part (b) are or are not consistent with your answer to part (a).',
+        maxPoints: 2,
+        rubric: [
+          {
+            points: 1,
+            description: 'Compares the expressions: $\\Delta T_2 = \\tfrac{3}{5}\\Delta T_1$, so sample 2 has the smaller temperature change, consistent with part (a).',
+            keywords: ['3/5', '0.6', 'smaller', 'consistent', 'larger denominator'],
+          },
+          {
+            points: 1,
+            description:
+              'Connects the difference to the work term: the extra $nR\\,\\Delta T_2$ in the equation for sample 2 is the work done by the gas, which is the energy that does not go into internal energy.',
+            keywords: ['work', 'nr delta t', 'extra term', 'p delta v', 'pΔv'],
+          },
+        ],
+        sampleAnswer:
+          'Dividing the expressions gives $\\dfrac{\\Delta T_2}{\\Delta T_1} = \\dfrac{3}{5}$, so sample 2 warms up by only 60% as much as sample 1. That agrees with part (a).\n\nThe expressions differ because the equation for sample 2 contains the extra term $nR\\,\\Delta T_2$, which is the work $P\\,\\Delta V$ done by the gas on the piston. That is the same energy I identified in part (a) as leaving the gas instead of raising its internal energy: two fifths of $Q$ goes to work and three fifths to internal energy.',
+      },
+    ],
+  },
+
+  // =========================================================================
+  // LAB 3 — Index of refraction of an acrylic block (Unit 13)
+  // =========================================================================
+  {
+    id: 'phys2-frq-lab-3',
+    type: 'lab',
+    unit: 13,
+    title: 'Experimental Design and Analysis: Index of Refraction of an Acrylic Block',
+    prompt:
+      'Students want to determine the index of refraction $n$ of a rectangular acrylic block. They have the block, a laser pointer, a sheet of paper, a ruler, a pencil, and a protractor. The index of refraction of air is 1.00.',
+    totalPoints: 10,
+    timeRecommendation: '~30 minutes',
+    calculatorAllowed: true,
+    dataTableHtml:
+      '<table><tr><th>Angle of incidence in air θ₁ (°)</th><td>10.0</td><td>20.0</td><td>30.0</td><td>40.0</td><td>50.0</td><td>60.0</td></tr><tr><th>Angle of refraction in acrylic θ₂ (°)</th><td>6.5</td><td>13.5</td><td>19.5</td><td>25.5</td><td>31.0</td><td>35.5</td></tr></table>',
+    parts: [
+      {
+        label: '(a)',
+        prompt:
+          'Describe a procedure the students could use to collect data that would allow them to determine $n$. State clearly how each angle is measured.',
+        maxPoints: 2,
+        rubric: [
+          {
+            points: 1,
+            description:
+              'Describes sending the laser beam into one face of the block at several different angles of incidence and marking the path of the beam in air and inside the block (for example by marking the entry and exit points and connecting them).',
+            keywords: ['laser', 'trace', 'mark', 'entry', 'exit', 'several angles', 'different angles'],
+          },
+          {
+            points: 1,
+            description: 'States that both angles are measured with the protractor from the normal to the surface (not from the surface itself).',
+            keywords: ['normal', 'protractor', 'perpendicular'],
+          },
+        ],
+        sampleAnswer:
+          '1. Place the block on the paper and trace its outline. Draw a line perpendicular to one long face (the normal) at the point where the beam will enter.\n2. Aim the laser along the paper so that the beam enters the block at that point. Mark two points on the incoming beam and the point where the beam leaves the far face.\n3. Remove the block. Use the ruler to draw the incoming ray and the ray inside the block (from the entry point to the exit point).\n4. Use the protractor to measure the angle of incidence $\\theta_1$ and the angle of refraction $\\theta_2$, each from the normal.\n5. Repeat for at least six angles of incidence between 10° and 60°.',
+      },
+      {
+        label: '(b)',
+        prompt:
+          'Indicate which quantities should be graphed to produce a straight line whose slope can be used to find $n$. Justify your choice with an equation, and state how $n$ is related to the slope.',
+        maxPoints: 2,
+        rubric: [
+          {
+            points: 1,
+            description: 'Uses Snell\u2019s law with air as the first medium: $(1.00)\\sin\\theta_1 = n\\sin\\theta_2$.',
+            keywords: ['snell', 'sin', 'n sin', 'n1 sin', 'n_1 sin'],
+          },
+          {
+            points: 1,
+            description:
+              'Identifies a linear graph and its slope, such as $\\sin\\theta_1$ (vertical) versus $\\sin\\theta_2$ (horizontal), whose slope is $n$.',
+            keywords: ['slope', 'sin theta_1 versus sin theta_2', 'sinθ₁', 'sin θ1 vs sin θ2', 'slope is n', 'slope = n'],
+          },
+        ],
+        sampleAnswer:
+          'Snell\u2019s law: $n_1\\sin\\theta_1 = n_2\\sin\\theta_2$. With air ($n_1 = 1.00$) and acrylic ($n_2 = n$), $\\sin\\theta_1 = n\\sin\\theta_2$.\n\nA graph of $\\sin\\theta_1$ (vertical) versus $\\sin\\theta_2$ (horizontal) is a straight line through the origin with slope $n$.',
+      },
+      {
+        label: '(c)',
+        prompt:
+          'The table shows the students\u2019 data. Calculate the values that need to be plotted, describe the graph and the best-fit line, and calculate the slope of the best-fit line using points on the line rather than data points.',
+        maxPoints: 4,
+        rubric: [
+          {
+            points: 1,
+            description:
+              'Calculates the sines: $\\sin\\theta_1$ = 0.174, 0.342, 0.500, 0.643, 0.766, 0.866 and $\\sin\\theta_2$ = 0.113, 0.233, 0.334, 0.431, 0.515, 0.581.',
+            keywords: ['0.174', '0.342', '0.500', '0.113', '0.233', '0.581'],
+          },
+          {
+            points: 1,
+            description: 'Describes labeled axes (the sines have no units) with linear scales that spread the data over most of the grid.',
+            keywords: ['axes', 'no units', 'unitless', 'scale', 'vertical axis', 'horizontal axis'],
+          },
+          {
+            points: 1,
+            description: 'Describes a straight best-fit line that follows the trend of all six points and passes near the origin.',
+            keywords: ['best-fit', 'best fit', 'straight line', 'origin', 'trend'],
+          },
+          {
+            points: 1,
+            description: 'Calculates the slope from two points on the line that are far apart: about 1.5 (accept 1.45 to 1.53).',
+            keywords: ['1.49', '1.48', '1.5', '1.50'],
+          },
+        ],
+        sampleAnswer:
+          '$\\sin\\theta_1$: 0.174, 0.342, 0.500, 0.643, 0.766, 0.866.\n\n$\\sin\\theta_2$: 0.113, 0.233, 0.334, 0.431, 0.515, 0.581.\n\nPlot $\\sin\\theta_1$ on the vertical axis from 0 to 1.0 and $\\sin\\theta_2$ on the horizontal axis from 0 to 0.60. Neither quantity has units. The six points lie close to a straight line that passes through the origin.\n\nA best-fit line passes through about $(0.15, 0.225)$ and $(0.55, 0.819)$:\n\n$\\text{slope} = \\dfrac{0.819 - 0.225}{0.55 - 0.15} = \\dfrac{0.594}{0.40} \\approx 1.49$.',
+      },
+      {
+        label: '(d)',
+        prompt: 'Use your slope to determine the index of refraction of the acrylic.',
+        maxPoints: 1,
+        rubric: [
+          {
+            points: 1,
+            description: 'States $n$ equal to the slope, with no units: $n \\approx 1.5$ (accept 1.45 to 1.53).',
+            keywords: ['1.49', '1.48', '1.5', '1.50', 'n = '],
+          },
+        ],
+        sampleAnswer: 'The slope of $\\sin\\theta_1$ versus $\\sin\\theta_2$ is the index of refraction, so $n \\approx 1.49$, or about 1.5. It has no units.',
+      },
+      {
+        label: '(e)',
+        prompt:
+          'Light inside the block strikes one of its faces from the inside. Use your value of $n$ to calculate the smallest angle of incidence, measured from the normal, for which no light leaves the block through that face.',
+        maxPoints: 1,
+        rubric: [
+          {
+            points: 1,
+            description:
+              'Applies the critical angle condition, $n\\sin\\theta_c = (1.00)\\sin 90^\\circ$, to get $\\theta_c = \\sin^{-1}(1/1.49) \\approx 42^\\circ$ (accept 41° to 44°, consistent with the student\u2019s $n$).',
+            keywords: ['42', '41.8', '42.2', 'critical angle', 'total internal reflection', 'sin^-1(1/'],
+          },
+        ],
+        sampleAnswer:
+          'This is the critical angle for total internal reflection, where the refracted ray in air would be at 90°:\n\n$n\\sin\\theta_c = (1.00)\\sin 90^\\circ \\Rightarrow \\theta_c = \\sin^{-1}\\!\\left(\\dfrac{1}{1.49}\\right) \\approx 42^\\circ$.',
+      },
+    ],
+  },
+
+  // =========================================================================
+  // LAB 4 — Planck's constant from the photoelectric effect (Unit 15)
+  // =========================================================================
+  {
+    id: 'phys2-frq-lab-4',
+    type: 'lab',
+    unit: 15,
+    title: 'Experimental Design and Analysis: The Photoelectric Effect and Planck\u2019s Constant',
+    prompt:
+      'Students use a photoelectric tube to determine Planck\u2019s constant $h$. They have the tube, whose metal surface emits electrons when light shines on it, a set of light sources of known frequency, a variable power supply that can apply a reverse (stopping) potential difference across the tube, a voltmeter, and a sensitive ammeter. The magnitude of the charge of an electron is $e = 1.60 \\times 10^{-19}$ C.',
+    totalPoints: 10,
+    timeRecommendation: '~30 minutes',
+    calculatorAllowed: true,
+    dataTableHtml:
+      '<table><tr><th>Frequency of light f (×10¹⁴ Hz)</th><td>6.0</td><td>7.0</td><td>8.0</td><td>9.0</td><td>10.0</td></tr><tr><th>Stopping potential V<sub>s</sub> (V)</th><td>0.20</td><td>0.58</td><td>1.02</td><td>1.40</td><td>1.85</td></tr></table>',
+    parts: [
+      {
+        label: '(a)',
+        prompt:
+          'Describe a procedure the students could use to collect data that would allow them to determine $h$. State what is adjusted and what is recorded for each light source.',
+        maxPoints: 2,
+        rubric: [
+          {
+            points: 1,
+            description:
+              'For a light source of known frequency, increases the reverse potential difference until the ammeter reading just drops to zero, and records that stopping potential from the voltmeter.',
+            keywords: ['stopping potential', 'current is zero', 'drops to zero', 'ammeter', 'voltmeter', 'reverse'],
+          },
+          {
+            points: 1,
+            description: 'Repeats for several different frequencies (and repeats each measurement to reduce uncertainty).',
+            keywords: ['different frequencies', 'several frequencies', 'each light source', 'repeat', 'average'],
+          },
+        ],
+        sampleAnswer:
+          '1. Shine the first light source on the metal surface, with the power supply set to zero. The ammeter shows a current of emitted electrons.\n2. Slowly increase the reverse potential difference until the ammeter reading just reaches zero. Record that potential difference from the voltmeter. This is the stopping potential $V_s$.\n3. Repeat step 2 three times and average the values.\n4. Repeat steps 1 to 3 for each of the other light sources, so that $V_s$ is known for at least five frequencies.',
+      },
+      {
+        label: '(b)',
+        prompt:
+          'Starting from conservation of energy for an emitted electron, derive an equation that relates $V_s$ to $f$, where $\\phi$ is the work function of the metal. Then state how $h$ can be found from a graph of $V_s$ versus $f$.',
+        maxPoints: 2,
+        rubric: [
+          {
+            points: 1,
+            description:
+              'Combines $K_{max} = hf - \\phi$ with $K_{max} = eV_s$ to get $V_s = \\dfrac{h}{e}f - \\dfrac{\\phi}{e}$.',
+            keywords: ['hf - ', 'ev_s', 'e v_s', 'k_max', 'kmax', 'h/e'],
+          },
+          {
+            points: 1,
+            description: 'Identifies the slope of $V_s$ versus $f$ as $h/e$, so $h = e \\times \\text{slope}$.',
+            keywords: ['slope', 'h/e', 'e x slope', 'e times the slope', 'e(slope)'],
+          },
+        ],
+        sampleAnswer:
+          'A photon of energy $hf$ is absorbed by one electron. The most energetic electrons leave the metal with $K_{max} = hf - \\phi$.\n\nThe stopping potential is the potential difference that just brings those electrons to rest: $eV_s = K_{max}$.\n\n$eV_s = hf - \\phi \\Rightarrow V_s = \\dfrac{h}{e}f - \\dfrac{\\phi}{e}$.\n\nA graph of $V_s$ (vertical) versus $f$ (horizontal) is a straight line with slope $\\dfrac{h}{e}$, so $h = e \\times \\text{slope}$.',
+      },
+      {
+        label: '(c)',
+        prompt:
+          'The table shows the students\u2019 data. Describe the graph of the data and the best-fit line, and calculate the slope of the best-fit line using points on the line rather than data points.',
+        maxPoints: 4,
+        rubric: [
+          {
+            points: 1,
+            description: 'Describes axes labeled with quantities and units: $V_s$ in volts on the vertical axis and $f$ in hertz (×10¹⁴ Hz) on the horizontal axis.',
+            keywords: ['volts', 'hz', 'hertz', 'vertical axis', 'horizontal axis', 'axes'],
+          },
+          {
+            points: 1,
+            description: 'Uses linear scales that spread the data over most of the grid (for example 5 to 10 ×10¹⁴ Hz and 0 to 2.0 V).',
+            keywords: ['scale', 'linear', '0 to 2', '5 to 10'],
+          },
+          {
+            points: 1,
+            description: 'Describes a straight best-fit line with positive slope that follows the trend of all five points.',
+            keywords: ['best-fit', 'best fit', 'straight line', 'positive slope', 'trend'],
+          },
+          {
+            points: 1,
+            description:
+              'Calculates the slope from two points on the line that are far apart, with units: about $4.1 \\times 10^{-15}$ V·s (accept 3.9 to 4.3).',
+            keywords: ['4.1 x 10^-15', '4.13', '4.12', '4.1e-15', 'v·s', 'v s', 'v/hz'],
+          },
+        ],
+        sampleAnswer:
+          'Plot $V_s$ (V) on the vertical axis from 0 to 2.0 V and $f$ (×10¹⁴ Hz) on the horizontal axis from 5.0 to 10.0. The five points lie close to a straight line with positive slope.\n\nA best-fit line passes through about $(6.5 \\times 10^{14}\\text{ Hz}, 0.39\\text{ V})$ and $(9.5 \\times 10^{14}\\text{ Hz}, 1.63\\text{ V})$:\n\n$\\text{slope} = \\dfrac{1.63 - 0.39}{(9.5 - 6.5) \\times 10^{14}} = \\dfrac{1.24}{3.0 \\times 10^{14}} \\approx 4.1 \\times 10^{-15}$ V·s.',
+      },
+      {
+        label: '(d)',
+        prompt: 'Use your slope to calculate the experimental value of Planck\u2019s constant.',
+        maxPoints: 1,
+        rubric: [
+          {
+            points: 1,
+            description:
+              'Correct value with units, consistent with the slope: $h = (1.60 \\times 10^{-19})(4.13 \\times 10^{-15}) \\approx 6.6 \\times 10^{-34}$ J·s (accept 6.2 to 6.9).',
+            keywords: ['6.6 x 10^-34', '6.6e-34', '6.61', '6.59', 'j·s', 'j s'],
+          },
+        ],
+        sampleAnswer: '$h = e \\times \\text{slope} = (1.60 \\times 10^{-19}\\text{ C})(4.13 \\times 10^{-15}\\text{ V·s}) \\approx 6.6 \\times 10^{-34}$ J·s.',
+      },
+      {
+        label: '(e)',
+        prompt:
+          'When the best-fit line is extended, it crosses the frequency axis ($V_s = 0$) at about $5.5 \\times 10^{14}$ Hz. State the physical meaning of this frequency, and use it with your value of $h$ to estimate the work function of the metal in electron volts.',
+        maxPoints: 1,
+        rubric: [
+          {
+            points: 1,
+            description:
+              'Identifies the threshold frequency (below it no electrons are emitted) and calculates $\\phi = hf_0 \\approx 3.6 \\times 10^{-19}$ J $\\approx 2.3$ eV (accept 2.1 to 2.4 eV).',
+            keywords: ['threshold', 'cutoff', 'no electrons', '2.3 ev', '2.27', '3.6 x 10^-19'],
+          },
+        ],
+        sampleAnswer:
+          'This is the threshold frequency $f_0$. A photon of this frequency has just enough energy to free an electron, so $K_{max} = 0$. Light of lower frequency ejects no electrons, however bright it is.\n\n$\\phi = hf_0 = (6.6 \\times 10^{-34})(5.5 \\times 10^{14}) \\approx 3.6 \\times 10^{-19}$ J, which is $\\dfrac{3.6 \\times 10^{-19}}{1.60 \\times 10^{-19}} \\approx 2.3$ eV.',
+      },
+    ],
+  },
+
+  // =========================================================================
+  // QQT 4 — Double-slit fringe spacing (Unit 14)
+  // =========================================================================
+  {
+    id: 'phys2-frq-qqt-4',
+    type: 'qqt',
+    unit: 14,
+    title: 'Qualitative/Quantitative Translation: Changing the Slits in a Double-Slit Experiment',
+    prompt:
+      'Light of wavelength $\\lambda$ from a laser passes through two narrow slits whose centers are a distance $d$ apart. An interference pattern of bright and dark fringes appears on a screen a distance $L$ from the slits, where $L$ is much greater than $d$. The slits are then replaced by a pair whose centers are a distance $2d$ apart. Nothing else is changed.',
+    totalPoints: 8,
+    timeRecommendation: '~20 minutes',
+    calculatorAllowed: true,
+    parts: [
+      {
+        label: '(a)',
+        prompt:
+          'Indicate whether the distance between adjacent bright fringes on the screen with the new slits is greater than, less than, or equal to the distance with the original slits. Justify your answer in terms of path length difference, without deriving or manipulating equations.',
+        maxPoints: 3,
+        rubric: [
+          {
+            points: 1,
+            description: 'Indicates that the distance between adjacent bright fringes is less with the new slits.',
+            keywords: ['less', 'smaller', 'closer together', 'decreases'],
+          },
+          {
+            points: 1,
+            description: 'States that a bright fringe occurs where the path length difference from the two slits is a whole number of wavelengths.',
+            keywords: ['path length difference', 'path difference', 'whole number', 'integer', 'one wavelength', 'constructive'],
+          },
+          {
+            points: 1,
+            description:
+              'Explains that with the slits farther apart, the path length difference grows more quickly with angle, so a difference of one wavelength is reached at a smaller angle (a point closer to the center).',
+            keywords: ['smaller angle', 'grows more quickly', 'closer to the center', 'farther apart', 'more quickly'],
+          },
+        ],
+        sampleAnswer:
+          'The fringes are closer together with the new slits.\n\nA bright fringe appears at each point on the screen where the waves from the two slits arrive in phase, which happens when the difference in their path lengths is a whole number of wavelengths. The central fringe has zero path difference, and the next bright fringe is where the path difference equals one wavelength.\n\nWhen the slits are farther apart, the two paths to an off-center point differ by more. So moving away from the center, the path difference reaches one full wavelength at a smaller angle. The first bright fringe, and every fringe after it, is closer to the center, so the fringes are closer together.',
+      },
+      {
+        label: '(b)',
+        prompt:
+          'Derive an expression for the distance $\\Delta y$ between adjacent bright fringes near the center of the pattern, in terms of $\\lambda$, $L$, and a general slit separation $s$ (so that $s = d$ for the original slits and $s = 2d$ for the new ones). State any approximation you use.',
+        maxPoints: 3,
+        rubric: [
+          {
+            points: 1,
+            description: 'Writes the condition for bright fringes: $s\\sin\\theta = m\\lambda$.',
+            keywords: ['sin', 'm lambda', 'mλ', 'd sin'],
+          },
+          {
+            points: 1,
+            description: 'Uses the small-angle approximation with the geometry of the screen: $\\sin\\theta \\approx \\tan\\theta = y/L$.',
+            keywords: ['small angle', 'tan', 'y/l', 'approximation'],
+          },
+          {
+            points: 1,
+            description: 'Correct expression: $y_m = \\dfrac{m\\lambda L}{s}$, so $\\Delta y = \\dfrac{\\lambda L}{s}$.',
+            keywords: ['lambda l/s', 'λl/s', 'lambda l / d', 'λl/d', 'm lambda l'],
+          },
+        ],
+        sampleAnswer:
+          'Bright fringes: the path length difference is $s\\sin\\theta = m\\lambda$, where $m = 0, 1, 2, \\ldots$\n\nBecause $L$ is much greater than the fringe positions, the angles are small, so $\\sin\\theta \\approx \\tan\\theta = \\dfrac{y}{L}$.\n\n$s\\,\\dfrac{y_m}{L} = m\\lambda \\Rightarrow y_m = \\dfrac{m\\lambda L}{s}$.\n\nThe spacing between adjacent bright fringes is $\\Delta y = y_{m+1} - y_m = \\dfrac{\\lambda L}{s}$.',
+      },
+      {
+        label: '(c)',
+        prompt: 'Explain how your expression from part (b) is or is not consistent with your answer to part (a).',
+        maxPoints: 2,
+        rubric: [
+          {
+            points: 1,
+            description: 'States that $\\Delta y$ is inversely proportional to the slit separation, so doubling the separation halves the fringe spacing.',
+            keywords: ['inversely', 'half', 'halves', 'denominator'],
+          },
+          {
+            points: 1,
+            description: 'States that this agrees with the reasoning in part (a) that the fringes are closer together when the slits are farther apart.',
+            keywords: ['consistent', 'agrees', 'closer together', 'matches'],
+          },
+        ],
+        sampleAnswer:
+          'In $\\Delta y = \\dfrac{\\lambda L}{s}$ the slit separation is in the denominator. Replacing $s = d$ with $s = 2d$ gives $\\Delta y = \\dfrac{\\lambda L}{2d}$, half of the original spacing.\n\nThat is consistent with part (a): with the slits farther apart, a path difference of one wavelength is reached at half the angle, so the bright fringes are half as far apart.',
       },
     ],
   },

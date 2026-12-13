@@ -2,7 +2,7 @@
 // Built to the 2025+ exam: four typed FRQs per exam, 95 minutes, 40 points.
 //   Mathematical Routines (MR) 10 · Translation Between Representations (TBR) 12
 //   Experimental Design and Analysis (LAB) 10 · Qualitative/Quantitative Translation (QQT) 8
-// Two questions per type (two complete exams), calculus-based. Units follow the
+// Three or four questions per type and two questions per unit, calculus-based. Units follow the
 // 2024-25 CED: 1 Kinematics, 2 Force and Translational Dynamics, 3 Work, Energy,
 // and Power, 4 Linear Momentum, 5 Torque and Rotational Dynamics, 6 Energy and
 // Momentum of Rotating Systems, 7 Oscillations.
@@ -925,6 +925,643 @@ const mechFRQs: PhysicsCMechFRQ[] = [
         ],
         sampleAnswer:
           'In $D = v_0/\\sqrt{\\gamma g}$, the stopping distance is directly proportional to $v_0$, and the mass cancels. Doubling $v_0$ therefore doubles $D$, giving exactly $2D$. This is consistent with part (a): four times the kinetic energy requires twice the distance because the work done by friction grows as the square of the distance.',
+      },
+    ],
+  },
+  // =========================================================================
+  // MR 3 — Motion from a velocity function (Unit 1: Kinematics)
+  // =========================================================================
+  {
+    id: 'mech-frq-mr-3',
+    type: 'mr',
+    unit: 1,
+    title: 'Mathematical Routines: Motion Described by a Velocity Function',
+    prompt:
+      'A particle moves along the $x$-axis. Its velocity as a function of time is $v(t) = 12 - 3t^2$, where $v$ is in meters per second and $t$ is in seconds. At $t = 0$ the particle is at $x = 2.0$ m.',
+    totalPoints: 10,
+    timeRecommendation: 20,
+    calculatorAllowed: true,
+    parts: [
+      {
+        label: '(a)',
+        prompt: 'Derive an expression for the acceleration of the particle as a function of time, and calculate the acceleration at $t = 1.0$ s.',
+        maxPoints: 2,
+        rubric: [
+          {
+            points: 1,
+            description: 'Differentiates the velocity: $a(t) = \\dfrac{dv}{dt} = -6t$.',
+            keywords: ['dv/dt', '-6t', 'derivative'],
+          },
+          {
+            points: 1,
+            description: 'Correct value with units: $a(1.0) = -6.0$ m/s².',
+            keywords: ['-6.0 m/s', '-6 m/s', 'a = -6'],
+          },
+        ],
+        sampleAnswer: '$a(t) = \\dfrac{dv}{dt} = \\dfrac{d}{dt}(12 - 3t^2) = -6t$.\n\nAt $t = 1.0$ s, $a = -6.0$ m/s².',
+      },
+      {
+        label: '(b)',
+        prompt:
+          'Derive an expression for the position of the particle as a function of time. Then determine the time $t > 0$ at which the particle is momentarily at rest and its position at that time.',
+        maxPoints: 3,
+        rubric: [
+          {
+            points: 1,
+            description: 'Integrates the velocity and applies the initial condition: $x(t) = 2.0 + 12t - t^3$.',
+            keywords: ['integral', 'integrate', '12t - t^3', '2 + 12t', '+ c'],
+          },
+          {
+            points: 1,
+            description: 'Sets $v = 0$: $12 - 3t^2 = 0$, so $t = 2.0$ s.',
+            keywords: ['v = 0', 't = 2', '2.0 s', 't^2 = 4'],
+          },
+          {
+            points: 1,
+            description: 'Correct position with units: $x(2.0) = 2.0 + 24 - 8.0 = 18$ m.',
+            keywords: ['18 m', 'x = 18'],
+          },
+        ],
+        sampleAnswer:
+          '$x(t) = x_0 + \\displaystyle\\int_0^t v\\,dt\' = 2.0 + 12t - t^3$.\n\nThe particle is at rest when $v = 0$: $12 - 3t^2 = 0 \\Rightarrow t^2 = 4 \\Rightarrow t = 2.0$ s.\n\n$x(2.0) = 2.0 + 12(2.0) - (2.0)^3 = 2.0 + 24 - 8.0 = 18$ m.',
+      },
+      {
+        label: '(c)',
+        prompt: 'Calculate the total distance traveled by the particle from $t = 0$ to $t = 3.0$ s.',
+        maxPoints: 3,
+        rubric: [
+          {
+            points: 1,
+            description: 'Recognizes that the particle reverses direction at $t = 2.0$ s, so the distance must be found in two pieces (or by integrating $|v|$).',
+            keywords: ['reverses', 'changes direction', 'turns around', 'two parts', '|v|', 'absolute value'],
+          },
+          {
+            points: 1,
+            description: 'Correct position at 3.0 s: $x(3.0) = 2.0 + 36 - 27 = 11$ m.',
+            keywords: ['11 m', 'x(3) = 11', 'x = 11'],
+          },
+          {
+            points: 1,
+            description: 'Correct total distance: $(18 - 2.0) + (18 - 11) = 16 + 7.0 = 23$ m.',
+            keywords: ['23 m', '16 + 7'],
+          },
+        ],
+        sampleAnswer:
+          'The velocity is positive for $t < 2.0$ s and negative afterward, so the particle moves in the $+x$ direction, stops at $x = 18$ m, and then moves back.\n\n$x(3.0) = 2.0 + 12(3.0) - (3.0)^3 = 2.0 + 36 - 27 = 11$ m.\n\nDistance from 0 to 2.0 s: $18 - 2.0 = 16$ m. Distance from 2.0 s to 3.0 s: $18 - 11 = 7.0$ m.\n\nTotal distance $= 16 + 7.0 = 23$ m.',
+      },
+      {
+        label: '(d)',
+        prompt:
+          'Calculate the average velocity and the average speed of the particle from $t = 0$ to $t = 3.0$ s, and explain why they are different.',
+        maxPoints: 2,
+        rubric: [
+          {
+            points: 1,
+            description: 'Correct average velocity: $\\dfrac{\\Delta x}{\\Delta t} = \\dfrac{11 - 2.0}{3.0} = 3.0$ m/s.',
+            keywords: ['3.0 m/s', '3 m/s', '9/3', 'displacement'],
+          },
+          {
+            points: 1,
+            description:
+              'Correct average speed, $\\dfrac{23}{3.0} \\approx 7.7$ m/s, with the explanation that distance exceeds the magnitude of the displacement because the particle reverses direction.',
+            keywords: ['7.7 m/s', '7.67', '23/3', 'reverses', 'distance'],
+          },
+        ],
+        sampleAnswer:
+          'Average velocity $= \\dfrac{\\Delta x}{\\Delta t} = \\dfrac{11 - 2.0}{3.0} = 3.0$ m/s.\n\nAverage speed $= \\dfrac{\\text{distance}}{\\Delta t} = \\dfrac{23}{3.0} \\approx 7.7$ m/s.\n\nThey differ because the particle reverses direction at 2.0 s. The displacement counts only the net change in position (9.0 m), while the distance counts the whole path (23 m).',
+      },
+    ],
+  },
+
+  // =========================================================================
+  // TBR 3 — Projectile launched from a cliff (Unit 1: Kinematics)
+  // =========================================================================
+  {
+    id: 'mech-frq-tbr-3',
+    type: 'tbr',
+    unit: 1,
+    title: 'Translation Between Representations: A Ball Launched From a Cliff',
+    prompt:
+      'A ball is launched from the edge of a cliff with an initial speed $v_0 = 20$ m/s at an angle $\\theta = 30^\\circ$ above the horizontal. The launch point is $15$ m above level ground. Take the launch point as the origin, with $+x$ horizontal in the direction of the launch and $+y$ upward. Air resistance is negligible. Use $g = 9.8$ m/s².',
+    totalPoints: 12,
+    timeRecommendation: 25,
+    calculatorAllowed: true,
+    parts: [
+      {
+        label: '(a)',
+        prompt:
+          'Describe the graphs of the velocity components $v_x$ and $v_y$ as functions of time, from launch until just before the ball lands. Give the initial value of each component and the time at which $v_y = 0$.',
+        maxPoints: 3,
+        rubric: [
+          {
+            points: 1,
+            description: 'The $v_x$ graph is a horizontal line at $v_0\\cos\\theta \\approx 17$ m/s (17.3 m/s).',
+            keywords: ['horizontal line', 'constant', '17.3', '17 m/s'],
+          },
+          {
+            points: 1,
+            description: 'The $v_y$ graph is a straight line that starts at $v_0\\sin\\theta = +10$ m/s and has a slope of $-9.8$ m/s², continuing below zero.',
+            keywords: ['10 m/s', 'straight line', '-9.8', 'negative slope', 'linear'],
+          },
+          {
+            points: 1,
+            description: 'The $v_y$ graph crosses zero at $t = 10/9.8 \\approx 1.0$ s (1.02 s), the top of the path.',
+            keywords: ['1.02', '1.0 s', '10/9.8', 'top of the path', 'maximum height'],
+          },
+        ],
+        sampleAnswer:
+          '$v_x$: there is no horizontal force, so $v_x$ is constant. The graph is a horizontal line at $v_0\\cos\\theta = 20\\cos 30^\\circ \\approx 17.3$ m/s.\n\n$v_y$: the graph is a straight line with slope $-g = -9.8$ m/s². It starts at $v_0\\sin\\theta = 20\\sin 30^\\circ = +10$ m/s, crosses zero at $t = 10/9.8 \\approx 1.02$ s (the top of the path), and keeps decreasing to about $-20$ m/s just before landing.',
+      },
+      {
+        label: '(b)',
+        prompt:
+          'Derive an equation for the path of the ball, $y$ as a function of $x$, in terms of $v_0$, $\\theta$, and $g$. Then write the equation with numerical coefficients.',
+        maxPoints: 3,
+        rubric: [
+          {
+            points: 1,
+            description: 'Writes both position equations: $x = v_0\\cos\\theta\\,t$ and $y = v_0\\sin\\theta\\,t - \\tfrac{1}{2}gt^2$.',
+            keywords: ['v_0 cos', 'v0 cos', 'v_0 sin', '1/2 g t', '1/2gt'],
+          },
+          {
+            points: 1,
+            description: 'Eliminates the time to obtain $y = x\\tan\\theta - \\dfrac{g x^2}{2v_0^2\\cos^2\\theta}$.',
+            keywords: ['tan', 'x tan', 'gx^2', 'g x^2', '2v_0^2 cos^2', 'eliminate'],
+          },
+          {
+            points: 1,
+            description: 'Correct numerical form: $y = 0.577x - 0.0163x^2$ (with $x$ and $y$ in meters).',
+            keywords: ['0.577', '0.58', '0.0163', '0.016'],
+          },
+        ],
+        sampleAnswer:
+          '$x = v_0\\cos\\theta\\,t \\Rightarrow t = \\dfrac{x}{v_0\\cos\\theta}$.\n\n$y = v_0\\sin\\theta\\,t - \\tfrac{1}{2}gt^2 = x\\tan\\theta - \\dfrac{g x^2}{2v_0^2\\cos^2\\theta}$.\n\nWith numbers: $\\tan 30^\\circ = 0.577$ and $\\dfrac{9.8}{2(20)^2\\cos^2 30^\\circ} = \\dfrac{9.8}{600} = 0.0163$ m⁻¹, so\n\n$y = 0.577x - 0.0163x^2$, a parabola that opens downward.',
+      },
+      {
+        label: '(c)',
+        prompt: 'Calculate the time at which the ball strikes the ground and the horizontal distance from the launch point to the landing point.',
+        maxPoints: 3,
+        rubric: [
+          {
+            points: 1,
+            description: 'Sets $y = -15$ m in the vertical position equation: $-15 = 10t - 4.9t^2$.',
+            keywords: ['-15', '4.9t^2', '10t - 4.9', 'quadratic'],
+          },
+          {
+            points: 1,
+            description: 'Correct time (the positive root): $t \\approx 3.0$ s (3.05 s).',
+            keywords: ['3.05', '3.0 s', '3.04', '3.1 s'],
+          },
+          {
+            points: 1,
+            description: 'Correct horizontal distance: $x = (17.3)(3.05) \\approx 53$ m.',
+            keywords: ['53 m', '52.8', '52.7', '52.9'],
+          },
+        ],
+        sampleAnswer:
+          'The ground is at $y = -15$ m:\n\n$-15 = 10t - 4.9t^2 \\Rightarrow 4.9t^2 - 10t - 15 = 0$\n\n$t = \\dfrac{10 + \\sqrt{(10)^2 + 4(4.9)(15)}}{2(4.9)} = \\dfrac{10 + 19.85}{9.8} \\approx 3.05$ s (the negative root is discarded).\n\n$x = v_0\\cos\\theta\\,t = (17.3)(3.05) \\approx 53$ m.',
+      },
+      {
+        label: '(d)',
+        prompt:
+          'Describe the graph of the speed of the ball as a function of time, from launch until just before it lands. Give the speed at launch, the minimum speed and when it occurs, and the speed just before landing.',
+        maxPoints: 3,
+        rubric: [
+          {
+            points: 1,
+            description: 'The speed starts at 20 m/s and decreases to a minimum of 17.3 m/s (it never reaches zero, because $v_x$ is never zero).',
+            keywords: ['20 m/s', '17.3', '17 m/s', 'minimum', 'never zero'],
+          },
+          {
+            points: 1,
+            description: 'The minimum occurs at the top of the path, $t \\approx 1.0$ s, where $v_y = 0$.',
+            keywords: ['1.02', '1.0 s', 'top of the path', 'v_y = 0', 'maximum height'],
+          },
+          {
+            points: 1,
+            description:
+              'The speed then increases to about 26 m/s just before landing, from $\\sqrt{v_x^2 + v_y^2}$ or from energy conservation, $\\sqrt{v_0^2 + 2g(15)}$.',
+            keywords: ['26 m/s', '26.3', 'sqrt(694)', 'energy'],
+          },
+        ],
+        sampleAnswer:
+          'Speed is $\\sqrt{v_x^2 + v_y^2}$. It starts at 20 m/s and decreases as $v_y$ shrinks. The minimum is at the top of the path, at $t \\approx 1.02$ s, where $v_y = 0$ and the speed equals $v_x = 17.3$ m/s. The speed never reaches zero.\n\nAfter that the speed increases. Just before landing, $v_y = 10 - (9.8)(3.05) \\approx -19.9$ m/s, so the speed is $\\sqrt{(17.3)^2 + (19.9)^2} \\approx 26$ m/s. Energy conservation gives the same value: $\\sqrt{v_0^2 + 2g(15)} = \\sqrt{400 + 294} \\approx 26.3$ m/s.\n\nThe graph is a smooth curve with a rounded minimum at 1.02 s, not two straight lines.',
+      },
+    ],
+  },
+
+  // =========================================================================
+  // TBR 4 — Time-dependent force on a block (Unit 4: Linear Momentum)
+  // =========================================================================
+  {
+    id: 'mech-frq-tbr-4',
+    type: 'tbr',
+    unit: 4,
+    title: 'Translation Between Representations: A Time-Dependent Force on a Block',
+    prompt:
+      'A block of mass $m = 4.0$ kg slides on a level, frictionless surface. At $t = 0$ its velocity is $-4.0$ m/s (it is moving in the $-x$ direction). From $t = 0$ to $t = 4.0$ s a single horizontal force acts on the block, with $x$-component $F(t) = 12t - 3t^2$, where $F$ is in newtons and $t$ is in seconds. No horizontal force acts after $t = 4.0$ s.',
+    totalPoints: 12,
+    timeRecommendation: 25,
+    calculatorAllowed: true,
+    parts: [
+      {
+        label: '(a)',
+        prompt:
+          'Describe the graph of $F$ as a function of time from $t = 0$ to $t = 4.0$ s. Give its shape, the times at which $F = 0$, and the maximum value of $F$ and the time at which it occurs.',
+        maxPoints: 3,
+        rubric: [
+          {
+            points: 1,
+            description: 'Shape: a parabola that opens downward and is positive throughout the interval.',
+            keywords: ['parabola', 'opens downward', 'concave down', 'positive'],
+          },
+          {
+            points: 1,
+            description: 'Zeros at $t = 0$ and $t = 4.0$ s, from $3t(4 - t) = 0$.',
+            keywords: ['t = 0', 't = 4', '4.0 s', '3t(4 - t)'],
+          },
+          {
+            points: 1,
+            description: 'Maximum from $dF/dt = 12 - 6t = 0$: $F = 12$ N at $t = 2.0$ s.',
+            keywords: ['12 n', 't = 2', '2.0 s', 'df/dt', '12 - 6t'],
+          },
+        ],
+        sampleAnswer:
+          '$F(t) = 3t(4 - t)$ is a parabola that opens downward. It is zero at $t = 0$ and at $t = 4.0$ s and positive in between.\n\nThe maximum is where $\\dfrac{dF}{dt} = 12 - 6t = 0$, at $t = 2.0$ s: $F = 12(2.0) - 3(2.0)^2 = 12$ N. The graph is symmetric about $t = 2.0$ s.',
+      },
+      {
+        label: '(b)',
+        prompt: 'Calculate the impulse delivered to the block from $t = 0$ to $t = 4.0$ s and the velocity of the block at $t = 4.0$ s.',
+        maxPoints: 3,
+        rubric: [
+          {
+            points: 1,
+            description: 'Writes the impulse as the integral of the force (the area under the force-time graph): $J = \\displaystyle\\int_0^{4.0}(12t - 3t^2)\\,dt$.',
+            keywords: ['integral', 'integrate', 'area under', '6t^2 - t^3'],
+          },
+          {
+            points: 1,
+            description: 'Correct impulse: $J = [6t^2 - t^3]_0^{4.0} = 96 - 64 = 32$ N·s.',
+            keywords: ['32 n', '32 kg', '96 - 64', 'j = 32'],
+          },
+          {
+            points: 1,
+            description: 'Applies the impulse-momentum theorem: $v_f = v_i + J/m = -4.0 + 32/4.0 = +4.0$ m/s.',
+            keywords: ['4.0 m/s', '+4', 'impulse-momentum', '32/4'],
+          },
+        ],
+        sampleAnswer:
+          '$J = \\displaystyle\\int_0^{4.0}(12t - 3t^2)\\,dt = \\left[6t^2 - t^3\\right]_0^{4.0} = 96 - 64 = 32$ N·s, in the $+x$ direction.\n\n$J = m(v_f - v_i) \\Rightarrow v_f = v_i + \\dfrac{J}{m} = -4.0 + \\dfrac{32}{4.0} = +4.0$ m/s. The block ends up moving in the $+x$ direction at the same speed it started with.',
+      },
+      {
+        label: '(c)',
+        prompt:
+          'Derive an expression for the velocity of the block as a function of time for $0 \\le t \\le 4.0$ s. Then describe the velocity-time graph: give the velocity at $t = 0$ and $t = 4.0$ s, state where the graph is steepest, and determine the time at which the block is momentarily at rest.',
+        maxPoints: 3,
+        rubric: [
+          {
+            points: 1,
+            description: 'Correct expression: $v(t) = -4.0 + \\dfrac{1}{m}\\displaystyle\\int_0^t F\\,dt\' = -4.0 + 1.5t^2 - 0.25t^3$.',
+            keywords: ['1.5t^2', '0.25t^3', '-4 + ', '(6t^2 - t^3)/4'],
+          },
+          {
+            points: 1,
+            description:
+              'Correct values and shape: $-4.0$ m/s at $t = 0$ and $+4.0$ m/s at 4.0 s, with zero slope at $t = 0$ and $t = 4.0$ s and the steepest slope (3.0 m/s²) at 2.0 s.',
+            keywords: ['-4.0 m/s', '4.0 m/s', 'steepest', 'zero slope', '3.0 m/s'],
+          },
+          {
+            points: 1,
+            description: 'Sets $v = 0$, $1.5t^2 - 0.25t^3 = 4.0$, and finds that the block is at rest at $t = 2.0$ s, the instant of maximum force.',
+            keywords: ['t = 2', '2.0 s', 'v = 0', 'v(2'],
+          },
+        ],
+        sampleAnswer:
+          '$v(t) = v_i + \\dfrac{1}{m}\\displaystyle\\int_0^t F\\,dt\' = -4.0 + \\dfrac{6t^2 - t^3}{4.0} = -4.0 + 1.5t^2 - 0.25t^3$.\n\nValues: $v(0) = -4.0$ m/s and $v(4.0) = -4.0 + 24 - 16 = +4.0$ m/s.\n\nThe slope of the graph is the acceleration, $F/m$. It is zero at $t = 0$ and at $t = 4.0$ s, where the force is zero, and largest at $t = 2.0$ s, where $a = 12/4.0 = 3.0$ m/s². The graph is an S-shaped curve that always rises.\n\nThe block is momentarily at rest when $1.5t^2 - 0.25t^3 = 4.0$. Testing $t = 2.0$ s: $1.5(4.0) - 0.25(8.0) = 6.0 - 2.0 = 4.0$, so the block is at rest at $t = 2.0$ s, the same instant the force is largest. By the symmetry of the force-time graph, half of the impulse has been delivered by then, and half of 32 N·s is exactly enough to cancel the initial momentum.',
+      },
+      {
+        label: '(d)',
+        prompt:
+          'Describe a momentum bar chart for the block with three bars: the initial momentum, the impulse, and the momentum at $t = 4.0$ s. Then calculate the average force on the block during the interval and compare it with the maximum force.',
+        maxPoints: 3,
+        rubric: [
+          {
+            points: 1,
+            description: 'Correct initial momentum and impulse bars: $p_i = -16$ kg·m/s (below the axis) and $J = +32$ N·s (above the axis).',
+            keywords: ['-16', '+32', '32'],
+          },
+          {
+            points: 1,
+            description: 'Correct final momentum bar, consistent with $p_i + J = p_f$: $p_f = +16$ kg·m/s.',
+            keywords: ['+16', '16 kg', 'p_i + j'],
+          },
+          {
+            points: 1,
+            description: 'Correct average force, $F_{avg} = J/\\Delta t = 32/4.0 = 8.0$ N, which is two thirds of the 12 N maximum.',
+            keywords: ['8.0 n', '8 n', '32/4', 'two thirds', '2/3'],
+          },
+        ],
+        sampleAnswer:
+          'Initial momentum: $p_i = (4.0)(-4.0) = -16$ kg·m/s, a bar 16 units below the axis.\n\nImpulse: $J = +32$ N·s, a bar 32 units above the axis.\n\nFinal momentum: $p_f = p_i + J = +16$ kg·m/s, a bar 16 units above the axis. (Check: $(4.0)(4.0) = 16$.)\n\n$F_{avg} = \\dfrac{J}{\\Delta t} = \\dfrac{32}{4.0} = 8.0$ N. That is two thirds of the 12 N maximum. A constant 8.0 N force for 4.0 s has the same area under its force-time graph as the parabola.',
+      },
+    ],
+  },
+
+  // =========================================================================
+  // LAB 3 — Rotational inertia of a wheel (Unit 5)
+  // =========================================================================
+  {
+    id: 'mech-frq-lab-3',
+    type: 'lab',
+    unit: 5,
+    title: 'Experimental Design and Analysis: Rotational Inertia of a Wheel',
+    prompt:
+      'Students want to determine the rotational inertia $I$ of a wheel that rotates about a fixed horizontal axle. A light string is wrapped around a hub of radius $r$ on the wheel, passes over a light, low-friction pulley at the edge of the table, and supports a hanging object of mass $m$. When the object is released, the wheel turns with constant angular acceleration $\\alpha$, which is measured by a rotary motion sensor on the axle. The students also have a set of hanging objects of known mass and a caliper. The axle exerts a small, constant frictional torque $\\tau_f$ on the wheel.',
+    totalPoints: 10,
+    timeRecommendation: 30,
+    calculatorAllowed: true,
+    dataTableHtml:
+      '<table><tr><th>Angular acceleration α (rad/s²)</th><td>1.0</td><td>2.0</td><td>3.0</td><td>4.0</td><td>5.0</td></tr><tr><th>Torque exerted by the string τ (N·m)</th><td>0.031</td><td>0.049</td><td>0.071</td><td>0.089</td><td>0.111</td></tr></table>',
+    parts: [
+      {
+        label: '(a)',
+        prompt:
+          'Describe a procedure the students could use to collect data that would allow them to determine $I$. Include the quantities to be measured and the equipment used for each.',
+        maxPoints: 2,
+        rubric: [
+          {
+            points: 1,
+            description:
+              'Measures the hub radius with the caliper, and for a known hanging mass releases the object from rest and records the angular acceleration from the rotary motion sensor.',
+            keywords: ['radius', 'caliper', 'rotary', 'angular acceleration', 'hanging mass', 'release'],
+          },
+          {
+            points: 1,
+            description: 'Repeats for several different hanging masses (and repeats trials to reduce uncertainty).',
+            keywords: ['different masses', 'several masses', 'repeat', 'average', 'multiple trials'],
+          },
+        ],
+        sampleAnswer:
+          '1. Measure the diameter of the hub with the caliper and divide by 2 to get $r$.\n2. Wrap the string around the hub and attach a hanging object of known mass $m$.\n3. Release the object from rest and use the rotary motion sensor to record the angular velocity as a function of time. The slope of that graph is $\\alpha$.\n4. Repeat three times and average the values of $\\alpha$.\n5. Repeat steps 2 to 4 for at least five different hanging masses.',
+      },
+      {
+        label: '(b)',
+        prompt:
+          'Derive an expression for the torque $\\tau$ exerted on the wheel by the string in terms of $m$, $g$, $r$, and $\\alpha$. Then write an equation relating $\\tau$, $\\alpha$, $I$, and $\\tau_f$, and state how $I$ can be found from a graph of $\\tau$ versus $\\alpha$.',
+        maxPoints: 2,
+        rubric: [
+          {
+            points: 1,
+            description:
+              'Applies Newton\u2019s second law to the hanging object with $a = r\\alpha$: $mg - T = mr\\alpha$, so $\\tau = Tr = m(g - r\\alpha)r$.',
+            keywords: ['mg - t', 'm(g - r', 'a = r alpha', 'a = rα', 'tr'],
+          },
+          {
+            points: 1,
+            description:
+              'Applies the rotational form of Newton\u2019s second law to the wheel, $\\tau - \\tau_f = I\\alpha$, so $\\tau = I\\alpha + \\tau_f$ and the slope of $\\tau$ versus $\\alpha$ is $I$.',
+            keywords: ['tau - tau_f', 'τ - τ_f', 'i alpha', 'iα', 'slope is i', 'slope = i', 'slope'],
+          },
+        ],
+        sampleAnswer:
+          'Hanging object (down is positive): $mg - T = ma$, and the string does not slip on the hub, so $a = r\\alpha$. Then $T = m(g - r\\alpha)$ and\n\n$\\tau = Tr = m(g - r\\alpha)r$.\n\nWheel: $\\tau - \\tau_f = I\\alpha \\Rightarrow \\tau = I\\alpha + \\tau_f$.\n\nA graph of $\\tau$ (vertical) versus $\\alpha$ (horizontal) is a straight line with slope $I$ and vertical intercept $\\tau_f$.',
+      },
+      {
+        label: '(c)',
+        prompt:
+          'The table shows the torque values the students calculated from their measurements. Describe the graph of the data and the best-fit line, and calculate the slope of the best-fit line using points on the line rather than data points.',
+        maxPoints: 4,
+        rubric: [
+          {
+            points: 1,
+            description: 'Describes axes labeled with quantities and units: $\\tau$ in N·m on the vertical axis and $\\alpha$ in rad/s² on the horizontal axis.',
+            keywords: ['n·m', 'n m', 'rad/s', 'vertical axis', 'horizontal axis', 'axes'],
+          },
+          {
+            points: 1,
+            description: 'Uses linear scales that spread the data over most of the grid (for example 0 to 0.12 N·m and 0 to 5 rad/s²).',
+            keywords: ['scale', 'linear', '0 to 0.12', '0 to 5'],
+          },
+          {
+            points: 1,
+            description: 'Describes a straight best-fit line that follows the trend of all five points and does not pass through the origin.',
+            keywords: ['best-fit', 'best fit', 'straight line', 'trend', 'not through the origin', 'intercept'],
+          },
+          {
+            points: 1,
+            description:
+              'Calculates the slope from two points on the line that are far apart, with units: about 0.020 N·m·s² (kg·m²), accept 0.019 to 0.021.',
+            keywords: ['0.020', '0.02', 'kg·m', 'kg m^2', 'n·m·s'],
+          },
+        ],
+        sampleAnswer:
+          'Plot $\\tau$ (N·m) on the vertical axis from 0 to 0.12 N·m and $\\alpha$ (rad/s²) on the horizontal axis from 0 to 5.0 rad/s². The five points lie close to a straight line that does not pass through the origin.\n\nA best-fit line passes through about $(1.5\\text{ rad/s}^2, 0.040\\text{ N·m})$ and $(4.5\\text{ rad/s}^2, 0.100\\text{ N·m})$:\n\n$\\text{slope} = \\dfrac{0.100 - 0.040}{4.5 - 1.5} = \\dfrac{0.060}{3.0} = 0.020$ N·m·s².',
+      },
+      {
+        label: '(d)',
+        prompt: 'Use your slope to determine the rotational inertia of the wheel.',
+        maxPoints: 1,
+        rubric: [
+          {
+            points: 1,
+            description: 'States $I$ equal to the slope with correct units: $I = 0.020$ kg·m².',
+            keywords: ['0.020 kg', '0.02 kg', 'kg·m²', 'kg m^2', 'i = 0.02'],
+          },
+        ],
+        sampleAnswer: 'The slope of $\\tau$ versus $\\alpha$ is the rotational inertia: $I = 0.020$ kg·m².',
+      },
+      {
+        label: '(e)',
+        prompt: 'Identify the physical quantity represented by the vertical intercept of the best-fit line, and give its approximate value.',
+        maxPoints: 1,
+        rubric: [
+          {
+            points: 1,
+            description:
+              'Identifies the intercept as the frictional torque of the axle, $\\tau_f \\approx 0.010$ N·m (the string torque needed just to keep the wheel turning with $\\alpha = 0$).',
+            keywords: ['frictional torque', 'friction', '0.010', '0.01 n', 'tau_f', 'τ_f'],
+          },
+        ],
+        sampleAnswer:
+          'From $\\tau = I\\alpha + \\tau_f$, the intercept is the frictional torque exerted by the axle. Using the line, $\\tau_f = 0.040 - (0.020)(1.5) = 0.010$ N·m. The string must exert this much torque just to keep the wheel turning at constant angular velocity.',
+      },
+    ],
+  },
+
+  // =========================================================================
+  // QQT 3 — Doubling both masses on an Atwood machine (Unit 2)
+  // =========================================================================
+  {
+    id: 'mech-frq-qqt-3',
+    type: 'qqt',
+    unit: 2,
+    title: 'Qualitative/Quantitative Translation: Doubling Both Masses on an Atwood Machine',
+    prompt:
+      'In arrangement 1, blocks of mass $m$ and $2m$ hang from the two ends of a light string that passes over a pulley of negligible mass and negligible friction. In arrangement 2, the blocks are replaced by blocks of mass $2m$ and $4m$ on an identical string and pulley. Each system is released from rest.',
+    totalPoints: 8,
+    timeRecommendation: 20,
+    calculatorAllowed: true,
+    parts: [
+      {
+        label: '(a)',
+        prompt:
+          'Indicate whether the magnitude of the acceleration of the blocks in arrangement 2 is greater than, less than, or equal to that in arrangement 1. Then indicate how the tension in the string in arrangement 2 compares with the tension in arrangement 1. Justify your answers without deriving or manipulating equations.',
+        maxPoints: 3,
+        rubric: [
+          {
+            points: 1,
+            description: 'Indicates that the accelerations are equal.',
+            keywords: ['equal', 'same acceleration', 'the same'],
+          },
+          {
+            points: 1,
+            description:
+              'Justifies: the net force driving the system (the difference between the two weights) doubles, and the total mass being accelerated also doubles, so the acceleration is unchanged.',
+            keywords: ['difference in weight', 'net force doubles', 'total mass doubles', 'both double', 'doubles'],
+          },
+          {
+            points: 1,
+            description:
+              'Indicates that the tension in arrangement 2 is greater (twice as large), because each block has twice the mass and the same acceleration, so every force on it must be twice as large.',
+            keywords: ['greater', 'twice', 'double', 'larger tension'],
+          },
+        ],
+        sampleAnswer:
+          'The accelerations are equal. What drives each system is the difference between the weights of its two blocks, and what resists is the total mass that has to be accelerated. In arrangement 2 the difference between the weights is twice as large, but the total mass is also twice as large, so the acceleration is the same.\n\nThe tension is greater in arrangement 2. Each block there has twice the mass of the corresponding block in arrangement 1 and the same acceleration, so the net force on it must be twice as large. Its weight is twice as large, so the tension must be twice as large too.',
+      },
+      {
+        label: '(b)',
+        prompt:
+          'For an Atwood machine with blocks of mass $M_1$ and $M_2$, where $M_2 > M_1$, derive expressions for the magnitude of the acceleration of the blocks and for the tension in the string, in terms of $M_1$, $M_2$, and $g$.',
+        maxPoints: 3,
+        rubric: [
+          {
+            points: 1,
+            description: 'Writes Newton\u2019s second law for each block with a consistent sign convention: $T - M_1 g = M_1 a$ and $M_2 g - T = M_2 a$.',
+            keywords: ['t - m_1 g', 'm_2 g - t', 't - m1g', 'm2g - t', 'second law'],
+          },
+          {
+            points: 1,
+            description: 'Correct acceleration: $a = \\dfrac{(M_2 - M_1)g}{M_1 + M_2}$.',
+            keywords: ['(m_2 - m_1)g', '(m2 - m1)g', 'm_1 + m_2', 'm1 + m2'],
+          },
+          {
+            points: 1,
+            description: 'Correct tension: $T = \\dfrac{2M_1 M_2 g}{M_1 + M_2}$.',
+            keywords: ['2m_1 m_2', '2m1m2', '2 m_1 m_2 g'],
+          },
+        ],
+        sampleAnswer:
+          'The lighter block accelerates upward and the heavier block downward, with the same magnitude $a$:\n\n$T - M_1 g = M_1 a$ and $M_2 g - T = M_2 a$.\n\nAdding the equations: $(M_2 - M_1)g = (M_1 + M_2)a \\Rightarrow a = \\dfrac{(M_2 - M_1)g}{M_1 + M_2}$.\n\nSubstituting into the first equation: $T = M_1(g + a) = \\dfrac{2M_1 M_2 g}{M_1 + M_2}$.',
+      },
+      {
+        label: '(c)',
+        prompt: 'Explain how your expressions from part (b) are or are not consistent with your answers to part (a).',
+        maxPoints: 2,
+        rubric: [
+          {
+            points: 1,
+            description:
+              'Acceleration: doubling both masses doubles the numerator and the denominator, so $a$ is unchanged ($g/3$ in both arrangements), consistent with part (a).',
+            keywords: ['g/3', 'cancels', 'numerator and denominator', 'unchanged', 'ratio'],
+          },
+          {
+            points: 1,
+            description:
+              'Tension: doubling both masses multiplies the numerator by 4 and the denominator by 2, so $T$ doubles ($\\tfrac{4}{3}mg$ to $\\tfrac{8}{3}mg$), consistent with part (a).',
+            keywords: ['4/3', '8/3', 'doubles', 'twice', 'factor of 4'],
+          },
+        ],
+        sampleAnswer:
+          'Acceleration: arrangement 1 gives $a = \\dfrac{(2m - m)g}{3m} = \\dfrac{g}{3}$ and arrangement 2 gives $a = \\dfrac{(4m - 2m)g}{6m} = \\dfrac{g}{3}$. Doubling both masses doubles the numerator and the denominator, so the acceleration does not change, as I reasoned in part (a).\n\nTension: arrangement 1 gives $T = \\dfrac{2(m)(2m)g}{3m} = \\tfrac{4}{3}mg$ and arrangement 2 gives $T = \\dfrac{2(2m)(4m)g}{6m} = \\tfrac{8}{3}mg$. The numerator grows by a factor of 4 and the denominator by 2, so the tension doubles, which also matches part (a).',
+      },
+    ],
+  },
+
+  // =========================================================================
+  // QQT 4 — Doubling the amplitude of a block-spring oscillator (Unit 7)
+  // =========================================================================
+  {
+    id: 'mech-frq-qqt-4',
+    type: 'qqt',
+    unit: 7,
+    title: 'Qualitative/Quantitative Translation: Doubling the Amplitude of an Oscillator',
+    prompt:
+      'A block of mass $m$ on a level, frictionless surface is attached to an ideal spring of spring constant $k$. In trial 1 the block is pulled a distance $A$ from equilibrium and released from rest. In trial 2 the same block is pulled a distance $2A$ from equilibrium and released from rest.',
+    totalPoints: 8,
+    timeRecommendation: 20,
+    calculatorAllowed: true,
+    parts: [
+      {
+        label: '(a)',
+        prompt:
+          'Indicate whether the period of the motion in trial 2 is greater than, less than, or equal to the period in trial 1. Then indicate how the maximum speed of the block in trial 2 compares with that in trial 1. Justify your answers without deriving or manipulating equations.',
+        maxPoints: 3,
+        rubric: [
+          {
+            points: 1,
+            description: 'Indicates that the periods are equal.',
+            keywords: ['equal', 'same period', 'the same'],
+          },
+          {
+            points: 1,
+            description:
+              'Justifies: at every corresponding point of the motion the displacement, and so the spring force and the acceleration, is twice as large in trial 2, so the block moves twice as fast over twice the distance and takes the same time.',
+            keywords: ['twice the force', 'twice the acceleration', 'twice the distance', 'twice as fast', 'proportional'],
+          },
+          {
+            points: 1,
+            description: 'Indicates that the maximum speed in trial 2 is greater (twice as large).',
+            keywords: ['greater', 'twice', 'double', 'larger'],
+          },
+        ],
+        sampleAnswer:
+          'The periods are equal. The spring force is proportional to the displacement from equilibrium. In trial 2 the block is, at each stage of the motion, twice as far from equilibrium as in trial 1, so the force on it, and therefore its acceleration, is twice as large. With twice the acceleration at every stage, the block reaches twice the speed. It has twice as far to go, but it travels twice as fast the whole way, so each part of the cycle takes the same time.\n\nThe maximum speed in trial 2 is greater. By the same reasoning it is twice as large.',
+      },
+      {
+        label: '(b)',
+        prompt:
+          'Starting from Newton\u2019s second law, write a differential equation for the position $x(t)$ of the block. Show that $x(t) = x_{max}\\cos(\\omega t)$, where $x_{max}$ is the amplitude, is a solution, and derive expressions for the period and for the maximum speed in terms of $m$, $k$, and $x_{max}$.',
+        maxPoints: 3,
+        rubric: [
+          {
+            points: 1,
+            description: 'Writes the differential equation: $m\\dfrac{d^2x}{dt^2} = -kx$.',
+            keywords: ['d^2x/dt^2', 'd²x/dt²', '-kx', 'differential'],
+          },
+          {
+            points: 1,
+            description:
+              'Substitutes the trial solution to show that it works when $\\omega = \\sqrt{k/m}$, giving $T = \\dfrac{2\\pi}{\\omega} = 2\\pi\\sqrt{\\dfrac{m}{k}}$.',
+            keywords: ['sqrt(k/m)', '√(k/m)', '2pi sqrt(m/k)', '2π√(m/k)', 'omega^2 = k/m', 'ω² = k/m'],
+          },
+          {
+            points: 1,
+            description: 'Differentiates to find the velocity and its maximum: $v = -\\omega x_{max}\\sin(\\omega t)$, so $v_{max} = x_{max}\\sqrt{\\dfrac{k}{m}}$.',
+            keywords: ['v_max', 'vmax', 'x_max sqrt(k/m)', 'omega x_max', 'ωx_max', 'dx/dt'],
+          },
+        ],
+        sampleAnswer:
+          'The spring force is the only horizontal force: $m\\dfrac{d^2x}{dt^2} = -kx$.\n\nTry $x = x_{max}\\cos(\\omega t)$. Then $\\dfrac{d^2x}{dt^2} = -\\omega^2 x_{max}\\cos(\\omega t) = -\\omega^2 x$. Substituting: $-m\\omega^2 x = -kx$, which holds at all times if $\\omega = \\sqrt{k/m}$. This solution also has $x = x_{max}$ and $v = 0$ at $t = 0$, as required.\n\nPeriod: $T = \\dfrac{2\\pi}{\\omega} = 2\\pi\\sqrt{\\dfrac{m}{k}}$.\n\nVelocity: $v = \\dfrac{dx}{dt} = -\\omega x_{max}\\sin(\\omega t)$, so $v_{max} = \\omega x_{max} = x_{max}\\sqrt{\\dfrac{k}{m}}$.',
+      },
+      {
+        label: '(c)',
+        prompt: 'Explain how your expressions from part (b) are or are not consistent with your answers to part (a).',
+        maxPoints: 2,
+        rubric: [
+          {
+            points: 1,
+            description: 'Period: $T = 2\\pi\\sqrt{m/k}$ does not contain the amplitude, so the periods are equal, consistent with part (a).',
+            keywords: ['does not depend on amplitude', 'independent of amplitude', 'no amplitude', 'does not contain'],
+          },
+          {
+            points: 1,
+            description: 'Maximum speed: $v_{max}$ is directly proportional to $x_{max}$, so doubling the amplitude doubles the maximum speed, consistent with part (a).',
+            keywords: ['proportional', 'doubles', 'twice', 'linear in'],
+          },
+        ],
+        sampleAnswer:
+          'The period $T = 2\\pi\\sqrt{m/k}$ depends only on $m$ and $k$. The amplitude does not appear, so both trials have the same period, as I argued in part (a).\n\nThe maximum speed $v_{max} = x_{max}\\sqrt{k/m}$ is directly proportional to the amplitude. Doubling the amplitude from $A$ to $2A$ doubles the maximum speed, which also agrees with part (a).',
       },
     ],
   },
