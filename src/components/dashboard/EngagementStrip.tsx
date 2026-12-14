@@ -50,7 +50,7 @@ export default function EngagementStrip({ streak, studyTimeCourse }: { streak: n
         <span aria-hidden>🔥</span> {streak}-day streak
       </span>
       {weeklyXp !== null && (
-        <Link href="/dashboard?tab=practice" className="inline-flex items-center gap-1.5 font-medium text-gray-700 dark:text-gray-300 hover:text-accent transition-colors" title="XP earned from this week's challenges">
+        <Link href="/tools" className="inline-flex items-center gap-1.5 font-medium text-gray-700 dark:text-gray-300 hover:text-accent transition-colors" title="XP earned from this week's challenges">
           <Zap className="w-4 h-4 text-accent" aria-hidden /> {weeklyXp} XP this week
         </Link>
       )}

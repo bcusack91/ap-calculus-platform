@@ -146,7 +146,7 @@ export default function GroupsPanel({
   const deleteGroup = (group: Group) => {
     setConfirmReq({
       title: 'Delete group?',
-      message: `"${group.name}" will be deleted. Students stay in the class — only the grouping goes away.`,
+      message: `"${group.name}" will be deleted. Students stay in the class; only the grouping goes away.`,
       confirmLabel: 'Delete group',
       danger: true,
       onConfirm: async () => {
@@ -206,7 +206,7 @@ export default function GroupsPanel({
   if (!available) {
     return (
       <div id="groups" className="scroll-mt-24 bg-white dark:bg-gray-800 rounded-2xl shadow-lg p-6 mt-6">
-        <div className="flex items-center gap-2 text-gray-400 dark:text-gray-500 text-sm">
+        <div className="flex items-center gap-2 text-gray-600 dark:text-gray-400 text-sm">
           <Users className="w-4 h-4" aria-hidden="true" />
           Groups aren&apos;t available yet on this server.
         </div>
@@ -223,7 +223,7 @@ export default function GroupsPanel({
         </h2>
       </div>
       <p className="text-xs text-gray-500 dark:text-gray-400 mb-4">
-        Split the class into named groups — table groups, lab partners, reading circles. Students
+        Split the class into named groups: table groups, lab partners, reading circles. Students
         see their group name on their assignments page.
       </p>
 
@@ -255,10 +255,10 @@ export default function GroupsPanel({
       </form>
 
       {groups === null ? (
-        <p className="text-sm text-gray-400 py-4">Loading groups…</p>
+        <p className="text-sm text-gray-600 dark:text-gray-400 py-4">Loading groups…</p>
       ) : groups.length === 0 ? (
         <p className="text-sm text-gray-500 dark:text-gray-400 py-2">
-          No groups yet — add one above, then assign students to it.
+          No groups yet. Add one above, then assign students to it.
         </p>
       ) : (
         <div className="space-y-3">
@@ -296,7 +296,7 @@ export default function GroupsPanel({
                       <button
                         type="button"
                         onClick={() => setRenamingId(null)}
-                        className="p-1.5 rounded-lg text-gray-400 hover:bg-gray-200 dark:hover:bg-gray-600"
+                        className="p-1.5 rounded-lg text-gray-500 dark:text-gray-400 hover:bg-gray-200 dark:hover:bg-gray-600"
                         title="Cancel rename"
                       >
                         <X className="w-4 h-4" aria-hidden="true" />
@@ -305,7 +305,7 @@ export default function GroupsPanel({
                   ) : (
                     <h3 className="font-semibold text-gray-900 dark:text-white truncate">
                       {g.name}
-                      <span className="ml-2 text-xs font-normal text-gray-400">
+                      <span className="ml-2 text-xs font-normal text-gray-600 dark:text-gray-400">
                         {g.members.length} student{g.members.length !== 1 ? 's' : ''}
                       </span>
                     </h3>
@@ -327,14 +327,14 @@ export default function GroupsPanel({
                         setRenamingId(g.id)
                         setRenameValue(g.name)
                       }}
-                      className="p-1.5 rounded-lg text-gray-400 hover:text-accent hover:bg-accent-subtle dark:hover:bg-accent-light/20 transition-colors"
+                      className="p-1.5 rounded-lg text-gray-500 dark:text-gray-400 hover:text-accent hover:bg-accent-subtle dark:hover:bg-accent-light/20 transition-colors"
                       title="Rename group"
                     >
                       <Pencil className="w-4 h-4" aria-hidden="true" />
                     </button>
                     <button
                       onClick={() => deleteGroup(g)}
-                      className="p-1.5 rounded-lg text-gray-400 hover:text-red-500 hover:bg-red-50 dark:hover:bg-red-900/20 transition-colors"
+                      className="p-1.5 rounded-lg text-gray-500 dark:text-gray-400 hover:text-red-500 hover:bg-red-50 dark:hover:bg-red-900/20 transition-colors"
                       title="Delete group"
                     >
                       <Trash2 className="w-4 h-4" aria-hidden="true" />

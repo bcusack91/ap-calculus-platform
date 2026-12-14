@@ -33,7 +33,7 @@ export const parseScope = (v: string | null | undefined): StudyScope => (v === '
 /** Active time, flashcard ratings and in-lesson answers were first recorded on this day. */
 export const TRACKING_START = '2026-09-29'
 export const TRACKING_START_LABEL = 'Sept 29, 2026'
-export const NO_DATA_COPY = `No data yet — tracking began ${TRACKING_START_LABEL}`
+export const NO_DATA_COPY = `No data yet. Tracking began ${TRACKING_START_LABEL}`
 
 /** "1h 05m", "42m", "<1m" — for durations a teacher reads at a glance. */
 export function fmtDuration(seconds: number): string {
@@ -99,7 +99,7 @@ export function StudyFilters({
 type Flag = ClassStudentRow['flags'][number]
 
 export const FLAG_META: Record<Flag, { label: string; hint: string; tone: 'warn' | 'bad' | 'muted'; Icon: typeof AlertTriangle }> = {
-  rushing: { label: 'Rushing', hint: 'Rating flashcards in under 2 s on average — may be tapping through', tone: 'warn', Icon: AlertTriangle },
+  rushing: { label: 'Rushing', hint: 'Rating flashcards in under 2 s on average; may be tapping through', tone: 'warn', Icon: AlertTriangle },
   backlog: { label: 'Backlog', hint: '100+ flashcards overdue', tone: 'warn', Icon: Layers },
   'below-target': { label: 'Below target', hint: 'Active time is under the weekly study target for this range', tone: 'bad', Icon: TrendingDown },
   inactive: { label: 'Inactive', hint: 'No study time, flashcard reviews or answered questions in this range', tone: 'muted', Icon: Moon },

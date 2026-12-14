@@ -4,8 +4,6 @@ import { Suspense, useState } from 'react'
 import { useRouter, useSearchParams } from 'next/navigation'
 import Link from 'next/link'
 import { signIn } from 'next-auth/react'
-import AvatarDisplay from '@/components/AvatarDisplay'
-import { PRESET_AVATARS, AvatarData } from '@/types/avatar'
 import { trackSignUp } from '@/lib/analytics'
 import { pendingJoinUrl } from '@/lib/pending-join'
 import { authContextCopy, parseAuthReason, safeCallbackUrl, signInUrl } from '@/lib/auth-redirect'
@@ -52,13 +50,14 @@ function SignUpForm() {
     return pendingJoinUrl()
   }
 
-  const [step, setStep] = useState(1) // 1: account details, 2: avatar selection
+  // One screen. The avatar picker moved to the dashboard, after the first
+  // study session (Plan F): sign-up to first question is two screens.
+  const step: number = 1
   const [name, setName] = useState('')
   const [email, setEmail] = useState('')
   const [birthYear, setBirthYear] = useState('')
   const [password, setPassword] = useState('')
   const [confirmPassword, setConfirmPassword] = useState('')
-  const [selectedAvatar, setSelectedAvatar] = useState<AvatarData | null>(null)
   const [error, setError] = useState('')
   const [isLoading, setIsLoading] = useState(false)
 
@@ -114,32 +113,16 @@ function SignUpForm() {
         return
       }
 
-      if (teacherMode) {
-        if (!attestTeacher) {
-          setError('Please confirm you are a teacher or educator.')
-          return
-        }
-        // Teachers skip the avatar step.
-        await createAccount(null)
+      if (teacherMode && !attestTeacher) {
+        setError('Please confirm you are a teacher or educator.')
         return
       }
 
-      // Move to avatar selection
-      setStep(2)
-      return
+      await createAccount()
     }
-
-    // Step 2: Create account with avatar
-    if (!selectedAvatar) {
-      setError('Please select an avatar')
-      return
-    }
-    await createAccount(selectedAvatar)
   }
 
-  // Creates the account (avatar optional — the "skip" path passes null so
-  // skipping no longer navigates away and destroys the signup).
-  const createAccount = async (avatar: AvatarData | null) => {
+  const createAccount = async () => {
     setError('')
     setIsLoading(true)
 
@@ -153,7 +136,6 @@ function SignUpForm() {
           password,
           name,
           birthYear,
-          avatarData: avatar ?? undefined
         }),
       })
 
@@ -224,18 +206,14 @@ function SignUpForm() {
       <div className="max-w-2xl w-full space-y-8 bg-white dark:bg-gray-800 p-8 rounded-2xl shadow-2xl">
         <div className="text-center">
           <h1
-            className={`${step === 1 && (context || teacherMode) ? 'text-2xl sm:text-3xl' : 'text-4xl'} font-bold bg-gradient-to-r from-accent to-accent-secondary bg-clip-text text-transparent`}
+            className={`${context || teacherMode ? 'text-2xl sm:text-3xl' : 'text-4xl'} font-bold bg-gradient-to-r from-accent to-accent-secondary bg-clip-text text-transparent`}
           >
-            {step === 1
-              ? (teacherMode ? 'Create your free teacher account' : (context?.heading ?? 'Create Account'))
-              : 'Choose Your Avatar'}
+            {teacherMode ? 'Create your free teacher account' : (context?.heading ?? 'Create Account')}
           </h1>
           <p className="mt-2 text-gray-600 dark:text-gray-400">
-            {step === 1
-              ? (teacherMode
-                  ? 'Teacher tools are free. Next you create a class and get a join code for your students.'
-                  : (context?.subheading ?? 'Start your learning journey today'))
-              : 'Pick an avatar that represents you'}
+            {teacherMode
+              ? 'Teacher tools are free. Next you create a class and get a join code for your students.'
+              : (context?.subheading ?? 'Next you pick a course and start with your first question.')}
           </p>
           {step === 1 && (context || teacherMode) && (
             <p className="mt-2 text-sm text-gray-600 dark:text-gray-400">
@@ -270,13 +248,6 @@ function SignUpForm() {
             </div>
           )}
 
-          {/* Step indicator (students pick an avatar next; teachers don't) */}
-          {!teacherMode && (
-            <div className="flex justify-center gap-2 mt-4">
-              <div className={`h-2 w-20 rounded-full ${step === 1 ? 'bg-accent' : 'bg-accent-light dark:bg-accent-light'}`} />
-              <div className={`h-2 w-20 rounded-full ${step === 2 ? 'bg-accent' : 'bg-accent-light dark:bg-accent-light'}`} />
-            </div>
-          )}
         </div>
 
         <form noValidate onSubmit={(e) => { e.preventDefault(); handleContinue() }} className="mt-8 space-y-6">
@@ -388,42 +359,7 @@ function SignUpForm() {
                 </label>
               )}
             </div>
-          ) : (
-            // Step 2: Avatar Selection
-            <div className="space-y-6">
-              <div className="grid grid-cols-2 sm:grid-cols-3 gap-4">
-                {PRESET_AVATARS.map((preset) => (
-                  <button
-                    key={preset.id}
-                    type="button"
-                    onClick={() => setSelectedAvatar({ ...preset.data, isPreset: true, preset: preset.id })}
-                    className={`p-4 rounded-xl border-4 transition-all hover:scale-105 ${
-                      selectedAvatar?.preset === preset.id
-                        ? 'border-accent bg-accent-subtle dark:bg-accent-light/30'
-                        : 'border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800'
-                    }`}
-                  >
-                    <AvatarDisplay avatarData={{ ...preset.data, isPreset: true, preset: preset.id }} size={80} className="mx-auto mb-2" />
-                    <p className="text-2xl text-center mb-1">{preset.emoji}</p>
-                    <p className="text-sm font-semibold text-gray-900 dark:text-white text-center">
-                      {preset.name}
-                    </p>
-                  </button>
-                ))}
-              </div>
-
-              <div className="text-center">
-                <button
-                  type="button"
-                  onClick={() => createAccount(null)}
-                  disabled={isLoading}
-                  className="text-accent dark:text-accent-muted hover:underline text-sm disabled:opacity-50"
-                >
-                  Skip for now — create my account →
-                </button>
-              </div>
-            </div>
-          )}
+          ) : null}
 
           {error && (
             <div className="bg-red-50 dark:bg-red-900/30 border border-red-200 dark:border-red-800 text-red-600 dark:text-red-400 px-4 py-3 rounded-lg">
@@ -432,15 +368,6 @@ function SignUpForm() {
           )}
 
           <div className="flex gap-4">
-            {step === 2 && (
-              <button
-                type="button"
-                onClick={() => setStep(1)}
-                className="flex-1 px-6 py-3 border-2 border-accent text-accent font-bold rounded-lg hover:bg-accent-subtle dark:hover:bg-accent-light/20 transition-all"
-              >
-                Back
-              </button>
-            )}
             <button
               type="submit"
               disabled={isLoading}
@@ -450,7 +377,7 @@ function SignUpForm() {
                 ? 'Creating account...'
                 : teacherMode
                 ? 'Create teacher account'
-                : step === 1 ? 'Next' : 'Create Account'}
+                : 'Create account'}
             </button>
           </div>
 

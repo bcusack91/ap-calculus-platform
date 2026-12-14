@@ -4,7 +4,7 @@ import { useState, useRef, useEffect, useCallback, useMemo, createContext, useCo
 import DesmosCalculatorLink from '@/components/DesmosCalculatorLink'
 import { isSatMathTopic } from '@/lib/sat-math-topics'
 import type { PreloadedLessonPart } from '@/data/interactive-lessons/server-loader'
-import ReactMarkdown from 'react-markdown'
+import ReactMarkdown, { type Components } from 'react-markdown'
 import { escapeCurrencyMath } from '@/lib/escape-currency-math'
 import { protectTableMathPipes } from '@/lib/table-math-pipes'
 import remarkMath from 'remark-math'
@@ -64,6 +64,39 @@ import { useLessonProgressSaver } from '@/hooks/useLessonProgressSaver'
 import { useActivitySurface } from '@/hooks/useActivitySurface'
 import { useStudyCourse } from '@/lib/use-study-course'
 import { PreferVideoToggle } from '@/components/video/PreferVideoToggle'
+import ModuleNavigator from '@/components/lesson/ModuleNavigator'
+import { useKatexReady } from '@/lib/use-katex-ready'
+import {
+  dropdownMatch,
+  inputRevealAfter,
+  isCheckSectionType,
+  isMcqSectionType,
+  normalizeDropdownExercise,
+  normalizeInputExercise,
+  normalizeMcqSection,
+  progressiveHints,
+  type NormalizedMcq,
+  type SolutionPart,
+} from '@/lib/lesson-section-schema'
+import {
+  MCQ_OPEN,
+  answerMcq,
+  clearSectionProgress,
+  loadSectionProgress,
+  mcqSettled,
+  navStates,
+  pickWarmupQuestions,
+  prepareSectionForDisplay,
+  rereadTarget,
+  resumeIndex,
+  saveSectionProgress,
+  sectionKeys,
+  sectionLabel,
+  sectionMinutes,
+  sectionProgressKey,
+  sectionSpeechText,
+  type McqCheckState,
+} from '@/lib/lesson-engine'
 const ReferenceSheetModal = dynamic(() => import('@/components/ReferenceSheetModal'), { ssr: false })
 
 // Detects a markdown pipe-table (a row containing "|" immediately followed by a
@@ -100,13 +133,17 @@ function formatInlineMarkers(text: string): React.ReactNode {
 
 // Parses $...$ and $$...$$ delimiters and renders via KaTeX
 function InlineLatex({ text, className }: { text: string; className?: string }) {
+  // KaTeX loads lazily; until it does renderKatexSync echoes the raw TeX.
+  // Subscribing re-renders this text once KaTeX is ready (site review Plan D).
+  useKatexReady()
   // Markdown pipe-tables can't be tokenized by the inline LaTeX splitter below,
   // so delegate table-containing text to the shared rich-text pipeline (which
-  // handles markdown tables + $...$ math) and render the resulting HTML.
+  // handles markdown tables + $...$ math) and render the resulting HTML, in a
+  // horizontal-scroll wrapper so a wide table never widens the page on a phone.
   if (text && containsMarkdownTable(text)) {
     return (
       <span
-        className={className}
+        className={`block max-w-full overflow-x-auto ${className ?? ''}`}
         dangerouslySetInnerHTML={{ __html: renderRichText(text) }}
       />
     )
@@ -202,10 +239,15 @@ function FormatElectronConfig({ text }: { text: string }): React.ReactElement {
 
 // Compare arrays of answers using smart numeric matching
 
+// Section shapes are defined (and validated for every lesson file) in
+// src/lib/lesson-section-schema.ts; this is the renderer's loose view of them.
 interface Section {
   id: string
-  type: 'text' | 'figure' | 'input-boxes' | 'input-box' | 'dropdown-select' | 'multiple-choice' | 'quiz' | 'reference-angle-quiz' | 'factoring-practice' | 'mini-boss'
+  type: 'text' | 'figure' | 'input-boxes' | 'input-box' | 'dropdown-select' | 'multiple-choice' | 'quiz' | 'mcq' | 'reference-angle-quiz' | 'factoring-practice' | 'mini-boss'
   content: string
+  title?: string
+  /** Per-part worked-example solutions, each behind its own toggle. */
+  solutionParts?: SolutionPart[]
   /** Authored SVG figure(s), drawn above the section — shape in src/lib/lesson-figure.ts. */
   figure?: LessonFigureSpec | LessonFigureSpec[]
   exercise?: LessonExercise
@@ -281,17 +323,15 @@ interface FactoringProblem {
   hint?: string
 }
 
-type WindowWithKatex = Window & {
-  katex?: {
-    renderToString: (input: string, options?: { throwOnError?: boolean; displayMode?: boolean }) => string
-  }
-}
-
-function renderWindowKatex(input: string, fallback: string, displayMode = false): string {
-  if (typeof window === 'undefined') return fallback
-  const windowKatex = (window as WindowWithKatex).katex
-  if (!windowKatex) return fallback
-  return windowKatex.renderToString(input, { throwOnError: false, displayMode })
+/**
+ * KaTeX HTML for `input` from the npm module (lazy, src/lib/katex-lazy.ts),
+ * or `fallback` while it is still loading. Replaces the old window.katex CDN
+ * global (katex@0.16.9, loaded beforeInteractive on every lesson page). The
+ * callers subscribe with useKatexReady(), so they redraw once it loads.
+ */
+function renderMathOr(input: string, fallback: string, displayMode = false): string {
+  const html = renderKatexSync(input, { throwOnError: false, displayMode })
+  return html === input ? fallback : html
 }
 
 function extractTextContent(node: unknown): string {
@@ -938,9 +978,42 @@ export default function InteractiveLessonRenderer({ topicSlug, courseSlug, cours
 
   const currentSection = sections?.[currentSectionIndex]
   const progress = sections?.length > 0 ? ((completedSections.size) / sections.length) * 100 : 0
+
+  // ── Lessons v2 (site review Dec 2026, Plan B) ──────────────────────────
+  // Section-level resume: finished sections are kept in localStorage per
+  // topic, part and variant (src/lib/lesson-engine.ts), and a part reopens at
+  // its first unfinished section. Server progress stays part-level.
+  const resumeKey = sectionProgressKey(topicSlug, lessonPart, variant)
+  const resumeKeys = useMemo(() => sectionKeys(sections as never[]), [sections])
+  const restoredKeyRef = useRef<string | null>(null)
+  useEffect(() => {
+    if (!progressLoaded || sections.length === 0 || restoredKeyRef.current === resumeKey) return
+    restoredKeyRef.current = resumeKey
+    const saved = new Set(loadSectionProgress(resumeKey))
+    const done = new Set<number>()
+    resumeKeys.forEach((k, i) => { if (saved.has(k)) done.add(i) })
+    if (done.size === 0) return
+    // Restoring from localStorage (an external store) once per part: the
+    // effect is the right place, and it runs once per resumeKey.
+    // eslint-disable-next-line react-hooks/set-state-in-effect
+    setCompletedSections((prev) => new Set([...prev, ...done]))
+    setCurrentSectionIndex(resumeIndex(sections.length, done))
+  }, [progressLoaded, resumeKey, resumeKeys, sections.length])
+  useEffect(() => {
+    if (restoredKeyRef.current !== resumeKey) return
+    saveSectionProgress(resumeKey, [...completedSections].map((i) => resumeKeys[i]).filter(Boolean))
+  }, [completedSections, resumeKey, resumeKeys])
+
+  // Set by "Reread this section": the check to return to.
+  const [rereadReturn, setRereadReturn] = useState<number | null>(null)
+
   
   const handleNext = async () => {
     if (checkpointPart !== null) setCheckpointPart(null)
+    setRereadReturn(null)
+    // Section-level resume: record the section being left before any part
+    // switch below clears completedSections.
+    saveSectionProgress(resumeKey, [...completedSections, currentSectionIndex].map((i) => resumeKeys[i]).filter(Boolean))
     // Mark current section as complete when moving to next
     if (!completedSections.has(currentSectionIndex)) {
       setCompletedSections(prev => new Set([...prev, currentSectionIndex]))
@@ -1049,6 +1122,7 @@ export default function InteractiveLessonRenderer({ topicSlug, courseSlug, cours
   }
 
   const handlePrevious = () => {
+    setRereadReturn(null)
     if (currentSectionIndex > 0) {
       setCurrentSectionIndex(currentSectionIndex - 1)
       window.scrollTo({ top: 0, behavior: 'smooth' })
@@ -1060,14 +1134,7 @@ export default function InteractiveLessonRenderer({ topicSlug, courseSlug, cours
     setCompletedSections(prev => new Set([...prev, currentSectionIndex]))
     
     // Trigger celebration animation for exercise completions
-    const isExercise = 
-      currentSection.type === 'input-boxes' || 
-      currentSection.type === 'input-box' || 
-      currentSection.type === 'dropdown-select' ||
-      currentSection.type === 'multiple-choice' ||
-      currentSection.type === 'quiz' ||
-      currentSection.type === 'reference-angle-quiz' ||
-      currentSection.type === 'factoring-practice'
+    const isExercise = isCheckSectionType(currentSection.type)
     if (isExercise) {
       setCelebrationScore(score)
       setCelebrationTotal(total)
@@ -1076,6 +1143,8 @@ export default function InteractiveLessonRenderer({ topicSlug, courseSlug, cours
     }
 
     // Record the section's score for the teacher's report (fire-and-forget).
+    // Checks report FIRST-TRY results: `score` is the number right on the
+    // first attempt (lessons v2 check loop), not after hints or a retry.
     if (session?.user && typeof score === 'number' && typeof total === 'number' && total > 0) {
       const answered = Math.min(Math.round(total), 50)
       postQuestionActivity([{
@@ -1141,6 +1210,8 @@ export default function InteractiveLessonRenderer({ topicSlug, courseSlug, cours
       const placed = (wrongPartNumbers ?? []).filter((p) => p >= 1 && p <= totalParts)
       const partsToRedo = placed.length > 0 ? placed : Array.from({ length: totalParts }, (_, i) => i + 1)
 
+      // The review starts each part from its first section.
+      clearSectionProgress(topicSlug)
       setVariant(nextVariant)
       setFailedExitParts(partsToRedo)
       setLessonPart(partsToRedo[0] as LessonPart)
@@ -1329,6 +1400,69 @@ export default function InteractiveLessonRenderer({ topicSlug, courseSlug, cours
   const [retryCounts, setRetryCounts] = useState<Record<number, number>>({})
   const isCurrentSectionComplete = completedSections.has(currentSectionIndex)
 
+  // ── Lessons v2 (site review Dec 2026, Plan B), continued ──────────
+  // Check loop: a check's answers survive a trip back to the reading
+  // ("Reread this section"), keyed by part, variant, section and retry.
+  const [checkMemory] = useState(() => new Map<string, unknown>())
+  const rereadFrom = currentSection ? rereadTarget(sections as never[], currentSectionIndex) : null
+  const handleReread = useCallback(() => {
+    if (rereadFrom === null) return
+    setRereadReturn(currentSectionIndex)
+    setCurrentSectionIndex(rereadFrom)
+    window.scrollTo({ top: 0, behavior: 'smooth' })
+  }, [rereadFrom, currentSectionIndex])
+  const checkContext = useMemo(
+    () => ({
+      memory: checkMemory,
+      memoryKey: `${lessonPart}:${variant}:${currentSection?.id ?? currentSectionIndex}:${retryCounts[currentSectionIndex] || 0}`,
+      onReread: rereadFrom === null ? null : handleReread,
+    }),
+    [checkMemory, lessonPart, variant, currentSection?.id, currentSectionIndex, retryCounts, rereadFrom, handleReread],
+  )
+
+  // Warm-up: at the start of Part N > 1, two retrieval questions from Part
+  // N-1's own checks. Optional, never required for completion.
+  const [warmupDone, setWarmupDone] = useState<Set<string>>(new Set())
+  const warmupKey = `${lessonPart}:${variant}`
+  const previousPartSections = activePreloadedParts[lessonPart - 2]?.data?.sections
+  const warmupQuestions = useMemo(
+    () =>
+      lessonPart > 1 && previousPartSections
+        ? pickWarmupQuestions(filterSectionsForYield(previousPartSections, includeLowYield) as never[], `${topicSlug}:${lessonPart}:${variant}`)
+        : [],
+    [lessonPart, previousPartSections, includeLowYield, topicSlug, variant],
+  )
+  const showWarmup =
+    warmupQuestions.length > 0 && currentSectionIndex === 0 && !completedSections.has(0) && !warmupDone.has(warmupKey)
+
+  // Module navigator: every section of this part, with state and minutes.
+  const navItems = useMemo(() => {
+    const states = navStates(sections as never[], completedSections, currentSectionIndex)
+    return sections.map((sec, i) => ({
+      label: sectionLabel(sec as never, i),
+      minutes: sectionMinutes(sec as never),
+      state: states[i],
+      isCheck: isCheckSectionType((sec as { type?: unknown }).type),
+    }))
+  }, [sections, completedSections, currentSectionIndex])
+  const goToSection = (index: number) => {
+    if (index === currentSectionIndex) return
+    // Leaving a reading step forward counts it as read, as Next does.
+    if (index > currentSectionIndex && !isCheckSectionType(currentSection?.type) && !completedSections.has(currentSectionIndex)) {
+      setCompletedSections((prev) => new Set([...prev, currentSectionIndex]))
+    }
+    setRereadReturn(null)
+    setCurrentSectionIndex(index)
+    window.scrollTo({ top: 0, behavior: 'smooth' })
+  }
+
+  // Render-time display fixes (duplicated opener, "Exit Quiz" block titles,
+  // try-first worked examples); the lesson data itself is unchanged.
+  const displayed = useMemo(
+    () => (currentSection ? prepareSectionForDisplay(currentSection as { id?: string; type?: string; content?: string; title?: string; [key: string]: unknown }) : null),
+    [currentSection],
+  )
+
   const handleRetrySection = useCallback(() => {
     setCompletedSections(prev => {
       const next = new Set(prev)
@@ -1338,16 +1472,12 @@ export default function InteractiveLessonRenderer({ topicSlug, courseSlug, cours
     setRetryCounts(prev => ({ ...prev, [currentSectionIndex]: (prev[currentSectionIndex] || 0) + 1 }))
   }, [currentSectionIndex])
   
-  // Check if current section requires completion before proceeding
+  // Check if current section requires completion before proceeding: every
+  // check type (src/lib/lesson-section-schema.ts CHECK_SECTION_TYPES, which
+  // includes Physics C's 'mcq') plus the unit-circle games.
   const currentSectionRequiresCompletion = 
     !!currentSection && (
-      currentSection.type === 'input-boxes' || 
-      currentSection.type === 'input-box' || 
-      currentSection.type === 'dropdown-select' ||
-      currentSection.type === 'multiple-choice' ||
-      currentSection.type === 'quiz' ||
-      currentSection.type === 'reference-angle-quiz' ||
-      currentSection.type === 'factoring-practice' ||
+      isCheckSectionType(currentSection.type) ||
       (currentSection.type === 'text' && currentSection.content?.includes('[UNIT_CIRCLE_GAME]')) ||
       (currentSection.type === 'text' && currentSection.content?.includes('[FULL_UNIT_CIRCLE_GAME]'))
     )
@@ -1619,7 +1749,7 @@ export default function InteractiveLessonRenderer({ topicSlug, courseSlug, cours
             🔭 Beyond the AP exam
           </p>
           <p className="mt-1 text-sm text-amber-800 dark:text-amber-300">
-            This topic goes beyond what the current AP exam tests — it&apos;s optional
+            This topic goes beyond what the current AP exam tests. It&apos;s optional
             enrichment for students who want to dig deeper. You won&apos;t need it on
             test day.
           </p>
@@ -1725,9 +1855,18 @@ export default function InteractiveLessonRenderer({ topicSlug, courseSlug, cours
         </div>
       </div>
 
+      {/* Module navigator: this part's sections, done / skipped / locked, minutes. */}
+      {sections.length > 1 && (
+        <ModuleNavigator
+          items={navItems}
+          partLabel={totalParts > 1 ? `Part ${lessonPart} of ${totalParts}` : null}
+          onSelect={goToSection}
+        />
+      )}
+
       {/* Lesson Toolbar */}
       <div className="flex items-center justify-end gap-2 flex-wrap">
-        <TextToSpeech text={currentSection.content || ''} />
+        <TextToSpeech text={sectionSpeechText((displayed?.section ?? currentSection) as never)} />
         <MarkForReview cardId={`${topicSlug}-part${lessonPart}-section${currentSectionIndex}`} />
         <ScratchPad storageKey={`${topicSlug}-part${lessonPart}`} />
         {isSatMathTopic(topicSlug) && <DesmosCalculatorLink />}
@@ -1745,16 +1884,56 @@ export default function InteractiveLessonRenderer({ topicSlug, courseSlug, cours
 
       {courseSlug && <ReferenceSheetModal open={showReference} onClose={() => setShowReference(false)} courseSlug={courseSlug} />}
 
-      {/* Current Section Content */}
-      <div className="bg-white/95 dark:bg-gray-800/95 backdrop-blur-sm rounded-2xl shadow-2xl p-10 border-2 border-accent-light/50 dark:border-accent/20 min-h-[500px] transition-all duration-300 hover:shadow-3xl hover:border-accent-light/70 dark:hover:border-accent-muted/30" style={{ zoom: 'var(--content-zoom, 1)' }}>
-        <SectionRenderer 
-          key={`${currentSection.id}-retry${retryCounts[currentSectionIndex] || 0}`}
-          section={currentSection as unknown as Section} 
-          onComplete={handleSectionComplete}
-          isComplete={isCurrentSectionComplete}
-          isLastSection={currentSectionIndex === sections.length - 1}
-          onStartPractice={practiceModeParts.includes(lessonPart) ? () => setShowPracticeMode(true) : undefined}
+      {/* Back from "Reread this section" to the question that sent the student here. */}
+      {rereadReturn !== null && rereadReturn > currentSectionIndex && (
+        <div className="flex flex-col gap-3 rounded-2xl border border-amber-200 bg-amber-50 px-4 py-3 sm:flex-row sm:items-center sm:justify-between dark:border-amber-700/60 dark:bg-amber-900/20">
+          <p className="text-sm text-amber-900 dark:text-amber-200">Reread this section, then go back and try the question again.</p>
+          <button
+            type="button"
+            onClick={() => { const back = rereadReturn; setRereadReturn(null); setCurrentSectionIndex(back); window.scrollTo({ top: 0, behavior: 'smooth' }) }}
+            className="shrink-0 rounded-lg bg-accent px-4 py-2 text-sm font-semibold text-white hover:bg-accent-hover"
+          >
+            Back to the question
+          </button>
+        </div>
+      )}
+
+      {/* Warm-up: two quick questions from the previous part (optional). */}
+      {showWarmup && (
+        <LessonWarmup
+          key={warmupKey}
+          questions={warmupQuestions}
+          previousPart={lessonPart - 1}
+          onDone={() => setWarmupDone((prev) => new Set([...prev, warmupKey]))}
         />
+      )}
+
+      {/* Current Section Content */}
+      <div className="bg-white/95 dark:bg-gray-800/95 backdrop-blur-sm rounded-2xl shadow-2xl p-4 sm:p-10 border-2 border-accent-light/50 dark:border-accent/20 sm:min-h-[500px] transition-all duration-300 hover:shadow-3xl hover:border-accent-light/70 dark:hover:border-accent-muted/30" style={{ zoom: 'var(--content-zoom, 1)' }}>
+        {/* The part's opener ("# Topic" + "**Part N of M: subtitle**") is shown
+            compactly: the page hero already carries the topic title. */}
+        {displayed?.opener && (
+          <div className="mb-4 sm:mb-6">
+            {totalParts > 1 && (
+              <p className="text-xs font-semibold uppercase tracking-wide text-accent dark:text-accent-muted">
+                Part {lessonPart} of {totalParts}
+              </p>
+            )}
+            <h2 className="mt-1 text-2xl font-bold leading-snug text-gray-900 sm:text-3xl dark:text-white">
+              <InlineLatex text={displayed.opener.subtitle ?? lessonTitle} />
+            </h2>
+          </div>
+        )}
+        <LessonCheckContext.Provider value={checkContext}>
+          <SectionRenderer 
+            key={`${currentSection.id}-retry${retryCounts[currentSectionIndex] || 0}`}
+            section={(displayed?.section ?? currentSection) as unknown as Section} 
+            onComplete={handleSectionComplete}
+            isComplete={isCurrentSectionComplete}
+            isLastSection={currentSectionIndex === sections.length - 1}
+            onStartPractice={practiceModeParts.includes(lessonPart) ? () => setShowPracticeMode(true) : undefined}
+          />
+        </LessonCheckContext.Provider>
         {isCurrentSectionComplete && currentSectionRequiresCompletion && (
           <div className="mt-6 text-center">
             <button
@@ -1957,6 +2136,9 @@ function SectionRenderer({
           }
         `}</style>
         <FadeInText content={section.content} onComplete={onComplete} />
+        {Array.isArray(section.solutionParts) && section.solutionParts.length > 0 && (
+          <SolutionPartToggles parts={section.solutionParts} />
+        )}
       </div>
     )
   }
@@ -2001,35 +2183,16 @@ function SectionRenderer({
     )
   }
 
-  if (section.type === 'multiple-choice') {
+  // The three MCQ shapes ('multiple-choice' with exercise.questions, and the
+  // single-question 'quiz' (SAT) and 'mcq' (AP Physics C)) are normalized
+  // into one internal shape (src/lib/lesson-section-schema.ts).
+  if (isMcqSectionType(section.type)) {
+    const mcq = normalizeMcqSection(section) ?? { content: '', questions: [] }
     return (
-      <MultipleChoiceQuiz 
-        section={section} 
+      <MultipleChoiceQuiz
+        content={mcq.content}
+        questions={mcq.questions}
         onComplete={onComplete}
-        isComplete={isComplete}
-      />
-    )
-  }
-
-  if (section.type === 'quiz') {
-    // Adapt section-level quiz data to the exercise.questions format
-    const adapted = {
-      ...section,
-      type: 'multiple-choice' as const,
-      exercise: {
-        questions: [{
-          question: (section as unknown as { question: string }).question || '',
-          options: (section as unknown as { options: string[] }).options || [],
-          correctAnswer: (section as unknown as { correctAnswer: number }).correctAnswer ?? 0,
-          explanation: (section as unknown as { explanation: string }).explanation || '',
-        }]
-      }
-    }
-    return (
-      <MultipleChoiceQuiz 
-        section={adapted as unknown as Section} 
-        onComplete={onComplete}
-        isComplete={isComplete}
       />
     )
   }
@@ -2300,6 +2463,8 @@ function ReferenceAngleQuiz({ section, onComplete, isComplete }: { section: Sect
 
 // Sine Table Component
 function SineTable() {
+  // Redraw the math once the lazily loaded KaTeX module arrives.
+  useKatexReady()
   const data = [
     { angle: '0', value: '0' },
     { angle: 'π/6', value: '\\frac{1}{2}' },
@@ -2352,6 +2517,8 @@ function SineTable() {
 
 // Cosine Table Component
 function CosineTable() {
+  // Redraw the math once the lazily loaded KaTeX module arrives.
+  useKatexReady()
   const data = [
     { angle: '0', value: '1' },
     { angle: 'π/6', value: '\\frac{\\sqrt{3}}{2}' },
@@ -2516,6 +2683,8 @@ function UnitCircleAnimation() {
 
 // Interactive Unit Circle Game Component
 function UnitCircleGame({ onComplete }: { onComplete?: () => void }) {
+  // Redraw the math once the lazily loaded KaTeX module arrives.
+  useKatexReady()
   const [answers, setAnswers] = useState<Record<string, string>>({
     angle0: '',
     angle30: '',
@@ -2849,6 +3018,8 @@ function UnitCircleGame({ onComplete }: { onComplete?: () => void }) {
 
 // Full Unit Circle Game Component (All 4 Quadrants)
 function FullUnitCircleGame({ onComplete }: { onComplete?: () => void }) {
+  // Redraw the math once the lazily loaded KaTeX module arrives.
+  useKatexReady()
   // 16 angles total (0, 30, 45, 60, 90, 120, 135, 150, 180, 210, 225, 240, 270, 300, 315, 330)
   // 32 coordinates (x and y for each angle)
   // Total: 48 inputs
@@ -3307,6 +3478,61 @@ function FullUnitCircleGame({ onComplete }: { onComplete?: () => void }) {
 /** Whether the student has opted in to low-yield detail (lesson-yield.ts). */
 const LessonYieldContext = createContext(false)
 
+// Markdown elements for lesson text (one map for every FadeInText path).
+// Tables: tighter cells on phones, in a horizontal-scroll wrapper. <details>:
+// a styled collapsible (try-first worked examples, src/lib/lesson-engine.ts).
+const LESSON_MD_COMPONENTS: Components = {
+  h1: ({ children }) => <h1 className="text-3xl sm:text-4xl font-extrabold mb-6 mt-2 text-gray-900 dark:text-white leading-tight">{children}</h1>,
+  h2: ({ children }) => <h2 className="text-2xl sm:text-3xl font-bold mb-4 mt-8 text-gray-900 dark:text-white leading-snug">{children}</h2>,
+  h3: renderMarkdownH3,
+  p: ({ children }) => <p className="text-lg leading-relaxed mb-4">{children}</p>,
+  strong: ({ children }) => <strong className="font-bold text-accent-hover dark:text-accent-muted">{children}</strong>,
+  ul: ({ children }) => <ul className="space-y-3 text-lg ml-6">{children}</ul>,
+  li: ({ children }) => <li className="text-lg">{children}</li>,
+  blockquote: ({ children }) => (
+    <blockquote className="border-l-4 border-accent pl-6 py-3 bg-accent-subtle dark:bg-accent-light/20 rounded-r-lg text-lg font-semibold">
+      {children}
+    </blockquote>
+  ),
+  hr: () => <hr className="my-8 border-t-2 border-accent-light dark:border-accent-light/50" />,
+  table: ({ children }) => <div className="my-6 max-w-full overflow-x-auto"><table className="min-w-full border-collapse border-2 border-accent-muted dark:border-accent-hover">{children}</table></div>,
+  thead: ({ children }) => <thead className="bg-accent-light dark:bg-accent-light/40">{children}</thead>,
+  tbody: ({ children }) => <tbody>{children}</tbody>,
+  tr: ({ children }) => <tr className="border-b border-accent-light dark:border-accent-light">{children}</tr>,
+  th: ({ children }) => <th className="px-2 py-2 sm:px-4 sm:py-3 text-left text-base sm:text-lg font-bold text-accent-dark dark:text-accent-dark border border-accent-muted dark:border-accent-hover">{children}</th>,
+  td: ({ children }) => <td className="px-2 py-2 sm:px-4 sm:py-3 text-base sm:text-lg border border-accent-light dark:border-accent-light">{children}</td>,
+  img: ({ src, alt }) => {
+    const source = typeof src === 'string' ? src : ''
+    const altText = alt || (source ? source.split('/').pop()?.replace(/[-_]/g, ' ').replace(/\.[^.]+$/, '') || 'Lesson image' : 'Lesson image')
+    const isSvg = source.endsWith('.svg')
+    return <Image src={source} alt={altText} width={800} height={450} className="max-w-full h-auto my-6 rounded-lg" sizes="(max-width: 768px) 100vw, 800px" unoptimized={isSvg} />
+  },
+  iframe: ({ src, width, height, node: _node, ...props }) => <iframe src={src} width={width || '100%'} height={height || '600'} className="w-full rounded-lg my-6" {...props} />,
+  details: ({ children, className }) => (
+    <details
+      className={`group my-4 rounded-xl border not-prose ${
+        className?.includes('lesson-solution')
+          ? 'border-emerald-200 bg-emerald-50/60 dark:border-emerald-800 dark:bg-emerald-900/15'
+          : 'border-gray-200 bg-gray-50 dark:border-gray-700 dark:bg-gray-900/40'
+      } [&>*:not(summary)]:px-4 [&>*:not(summary)]:text-gray-800 dark:[&>*:not(summary)]:text-gray-200`}
+    >
+      {children}
+    </details>
+  ),
+  summary: ({ children }) => (
+    <summary className="cursor-pointer select-none list-none rounded-xl px-4 py-3 font-semibold text-accent-hover hover:bg-black/5 dark:text-accent-muted dark:hover:bg-white/5 [&::-webkit-details-marker]:hidden">
+      <span aria-hidden className="mr-2 inline-block transition-transform group-open:rotate-90">›</span>
+      {children}
+    </summary>
+  ),
+  div: ({ children, className, node: _node, ...rest }) =>
+    className?.includes('lesson-worked-example') ? (
+      <div className="my-6 rounded-xl border border-accent-light/70 bg-white/70 p-4 dark:border-accent/30 dark:bg-gray-900/40">{children}</div>
+    ) : (
+      <div className={className} {...rest}>{children}</div>
+    ),
+}
+
 // Fade-in Text Component with LaTeX support
 function FadeInText({ content, onComplete }: { content: string; onComplete?: () => void }) {
   // Low-yield passages: removed by default; shown in place, in a labelled box,
@@ -3322,7 +3548,7 @@ function FadeInText({ content, onComplete }: { content: string; onComplete?: () 
           {splitYieldBlocks(content).map((block, i) =>
             block.low ? (
               <div key={i} className="my-4 rounded-xl border border-dashed border-gray-300 bg-gray-50 px-4 pb-1 pt-3 dark:border-gray-600 dark:bg-gray-800/60">
-                <p className="mb-2 text-xs font-semibold uppercase tracking-wide text-gray-500 dark:text-gray-400">Low yield — beyond core MCAT</p>
+                <p className="mb-2 text-xs font-semibold uppercase tracking-wide text-gray-500 dark:text-gray-400">Low yield: beyond core MCAT</p>
                 <FadeInText content={block.text} onComplete={onComplete} />
               </div>
             ) : (
@@ -3371,27 +3597,7 @@ function FadeInText({ content, onComplete }: { content: string; onComplete?: () 
                 key={index}
                 remarkPlugins={[remarkMath, remarkGfm, remarkSoftBreaks]}
                 rehypePlugins={[rehypeKatex, rehypeRaw]}
-                components={{
-                  h1: ({ children }) => <h1 className="text-4xl font-extrabold mb-6 mt-2 text-gray-900 dark:text-white leading-tight">{children}</h1>,
-                  h2: ({ children }) => <h2 className="text-3xl font-bold mb-4 mt-8 text-gray-900 dark:text-white leading-snug">{children}</h2>,
-                  h3: renderMarkdownH3,
-                  p: ({ children }) => <p className="text-lg leading-relaxed mb-4">{children}</p>,
-                  strong: ({ children }) => <strong className="font-bold text-accent-hover dark:text-accent-muted">{children}</strong>,
-                  ul: ({ children }) => <ul className="space-y-3 text-lg ml-6">{children}</ul>,
-                  li: ({ children }) => <li className="text-lg">{children}</li>,
-                  table: ({ children }) => <div className="overflow-x-auto my-6"><table className="min-w-full border-collapse border-2 border-accent-muted dark:border-accent-hover">{children}</table></div>,
-                  thead: ({ children }) => <thead className="bg-accent-light dark:bg-accent-light/40">{children}</thead>,
-                  tbody: ({ children }) => <tbody>{children}</tbody>,
-                  tr: ({ children }) => <tr className="border-b border-accent-light dark:border-accent-light">{children}</tr>,
-                  th: ({ children }) => <th className="px-6 py-3 text-left text-lg font-bold text-accent-dark dark:text-accent-dark border border-accent-muted dark:border-accent-hover">{children}</th>,
-                  td: ({ children }) => <td className="px-6 py-4 text-lg border border-accent-light dark:border-accent-light">{children}</td>,
-                  img: ({ src, alt }) => {
-                    const altText = alt || (src ? src.split('/').pop()?.replace(/[-_]/g, ' ').replace(/\.[^.]+$/, '') || 'Lesson image' : 'Lesson image')
-                    const isSvg = src?.endsWith('.svg')
-                    return <Image src={src || ''} alt={altText} width={800} height={450} className="max-w-full h-auto my-6 rounded-lg" sizes="(max-width: 768px) 100vw, 800px" unoptimized={isSvg} />
-                  },
-                  iframe: ({ src, width, height, ...props }) => <iframe src={src} width={width || '100%'} height={height || '600'} className="w-full rounded-lg my-6" {...props} />,
-                }}
+                components={LESSON_MD_COMPONENTS}
               >
                 {part}
               </ReactMarkdown>
@@ -3411,26 +3617,7 @@ function FadeInText({ content, onComplete }: { content: string; onComplete?: () 
         <ReactMarkdown
           remarkPlugins={[remarkMath, remarkGfm, remarkSoftBreaks]}
           rehypePlugins={[rehypeKatex, rehypeRaw]}
-          components={{
-            h1: ({ children }) => <h1 className="text-4xl font-extrabold mb-6 mt-2 text-gray-900 dark:text-white leading-tight">{children}</h1>,
-            h2: ({ children }) => <h2 className="text-3xl font-bold mb-4 mt-8 text-gray-900 dark:text-white leading-snug">{children}</h2>,
-            h3: renderMarkdownH3,
-            p: ({ children }) => <p className="text-lg leading-relaxed mb-4">{children}</p>,
-            strong: ({ children }) => <strong className="font-bold text-accent-hover dark:text-accent-muted">{children}</strong>,
-            ul: ({ children }) => <ul className="space-y-3 text-lg ml-6">{children}</ul>,
-            li: ({ children }) => <li className="text-lg">{children}</li>,
-            blockquote: ({ children }) => (
-              <blockquote className="border-l-4 border-accent pl-6 py-3 bg-accent-subtle dark:bg-accent-light/20 rounded-r-lg text-lg font-semibold">
-                {children}
-              </blockquote>
-            ),
-            table: ({ children }) => <div className="overflow-x-auto my-6"><table className="min-w-full border-collapse border-2 border-accent-muted dark:border-accent-hover">{children}</table></div>,
-            thead: ({ children }) => <thead className="bg-accent-light dark:bg-accent-light/40">{children}</thead>,
-            tbody: ({ children }) => <tbody>{children}</tbody>,
-            tr: ({ children }) => <tr className="border-b border-accent-light dark:border-accent-light">{children}</tr>,
-            th: ({ children }) => <th className="px-6 py-3 text-left text-lg font-bold text-accent-dark dark:text-accent-dark border border-accent-muted dark:border-accent-hover">{children}</th>,
-            td: ({ children }) => <td className="px-6 py-4 text-lg border border-accent-light dark:border-accent-light">{children}</td>,
-          }}
+          components={LESSON_MD_COMPONENTS}
         >
           {content}
         </ReactMarkdown>
@@ -3444,33 +3631,7 @@ function FadeInText({ content, onComplete }: { content: string; onComplete?: () 
         <ReactMarkdown
           remarkPlugins={[remarkMath, remarkGfm, remarkSoftBreaks]}
           rehypePlugins={[rehypeKatex, rehypeRaw]}
-          components={{
-            h1: ({ children }) => <h1 className="text-4xl font-extrabold mb-6 mt-2 text-gray-900 dark:text-white leading-tight">{children}</h1>,
-            h2: ({ children }) => <h2 className="text-3xl font-bold mb-4 mt-8 text-gray-900 dark:text-white leading-snug">{children}</h2>,
-            h3: renderMarkdownH3,
-            p: ({ children }) => <p className="text-lg leading-relaxed mb-4">{children}</p>,
-            strong: ({ children }) => <strong className="font-bold text-accent-hover dark:text-accent-muted">{children}</strong>,
-            ul: ({ children }) => <ul className="space-y-3 text-lg ml-6">{children}</ul>,
-            li: ({ children }) => <li className="text-lg">{children}</li>,
-            blockquote: ({ children }) => (
-              <blockquote className="border-l-4 border-accent pl-6 py-3 bg-accent-subtle dark:bg-accent-light/20 rounded-r-lg text-lg font-semibold">
-                {children}
-              </blockquote>
-            ),
-            hr: () => <hr className="my-8 border-t-2 border-accent-light dark:border-accent-light/50" />,
-            table: ({ children }) => <div className="overflow-x-auto my-6"><table className="min-w-full border-collapse border-2 border-accent-muted dark:border-accent-hover">{children}</table></div>,
-            thead: ({ children }) => <thead className="bg-accent-light dark:bg-accent-light/40">{children}</thead>,
-            tbody: ({ children }) => <tbody>{children}</tbody>,
-            tr: ({ children }) => <tr className="border-b border-accent-light dark:border-accent-light">{children}</tr>,
-            th: ({ children }) => <th className="px-6 py-3 text-left text-lg font-bold text-accent-dark dark:text-accent-dark border border-accent-muted dark:border-accent-hover">{children}</th>,
-            td: ({ children }) => <td className="px-6 py-4 text-lg border border-accent-light dark:border-accent-light">{children}</td>,
-            img: ({ src, alt }) => {
-              const altText = alt || (src ? src.split('/').pop()?.replace(/[-_]/g, ' ').replace(/\.[^.]+$/, '') || 'Lesson image' : 'Lesson image')
-              const isSvg = src?.endsWith('.svg')
-              return <Image src={src || ''} alt={altText} width={800} height={450} className="max-w-full h-auto my-6 rounded-lg" sizes="(max-width: 768px) 100vw, 800px" unoptimized={isSvg} />
-            },
-            iframe: ({ src, width, height, ...props }) => <iframe src={src} width={width || '100%'} height={height || '600'} className="w-full rounded-lg my-6" {...props} />,
-          }}
+          components={LESSON_MD_COMPONENTS}
         >
           {content}
         </ReactMarkdown>
@@ -3483,27 +3644,7 @@ function FadeInText({ content, onComplete }: { content: string; onComplete?: () 
       <ReactMarkdown
         remarkPlugins={[remarkGfm, remarkSoftBreaks]}
         rehypePlugins={[rehypeRaw]}
-        components={{
-          h1: ({ children }) => <h1 className="text-4xl font-extrabold mb-6 mt-2 text-gray-900 dark:text-white leading-tight">{children}</h1>,
-          h2: ({ children }) => <h2 className="text-3xl font-bold mb-4 mt-8 text-gray-900 dark:text-white leading-snug">{children}</h2>,
-          h3: renderMarkdownH3,
-          p: ({ children }) => <p className="text-lg leading-relaxed mb-4">{children}</p>,
-          strong: ({ children }) => <strong className="font-bold text-accent-hover dark:text-accent-muted">{children}</strong>,
-          ul: ({ children }) => <ul className="space-y-3 text-lg ml-6">{children}</ul>,
-          li: ({ children }) => <li className="text-lg">{children}</li>,
-          blockquote: ({ children }) => (
-            <blockquote className="border-l-4 border-accent pl-6 py-3 bg-accent-subtle dark:bg-accent-light/20 rounded-r-lg text-lg font-semibold">
-              {children}
-            </blockquote>
-          ),
-          hr: () => <hr className="my-8 border-t-2 border-accent-light dark:border-accent-light/50" />,
-          table: ({ children }) => <div className="overflow-x-auto my-6"><table className="min-w-full border-collapse border-2 border-accent-muted dark:border-accent-hover">{children}</table></div>,
-          thead: ({ children }) => <thead className="bg-accent-light dark:bg-accent-light/40">{children}</thead>,
-          tbody: ({ children }) => <tbody>{children}</tbody>,
-          tr: ({ children }) => <tr className="border-b border-accent-light dark:border-accent-light">{children}</tr>,
-          th: ({ children }) => <th className="px-6 py-3 text-left text-lg font-bold text-accent-dark dark:text-accent-dark border border-accent-muted dark:border-accent-hover">{children}</th>,
-          td: ({ children }) => <td className="px-6 py-4 text-lg border border-accent-light dark:border-accent-light">{children}</td>,
-        }}
+        components={LESSON_MD_COMPONENTS}
       >
         {content}
       </ReactMarkdown>
@@ -3511,196 +3652,244 @@ function FadeInText({ content, onComplete }: { content: string; onComplete?: () 
   )
 }
 
-// Multiple Choice Quiz Component
-function MultipleChoiceQuiz({ 
-  section, 
-  onComplete
-}: { 
-  section: Section
+/**
+ * The check loop's link to the lesson: where a check keeps its answers while
+ * the student rereads (so coming back resumes the same attempt), and the
+ * "Reread this section" action (null when there is no reading before it).
+ */
+const LessonCheckContext = createContext<{
+  memory: Map<string, unknown>
+  memoryKey: string
+  onReread: (() => void) | null
+} | null>(null)
+
+/**
+ * Per-part worked-example solutions (`solutionParts` on a section): the
+ * problem stays in view and each part's solution opens on its own, so a
+ * student can try (b) before reading it.
+ */
+function SolutionPartToggles({ parts }: { parts: SolutionPart[] }) {
+  const [open, setOpen] = useState<Set<number>>(new Set())
+  const toggle = (i: number) =>
+    setOpen((prev) => {
+      const next = new Set(prev)
+      if (next.has(i)) next.delete(i)
+      else next.add(i)
+      return next
+    })
+  return (
+    <div className="not-prose mt-6 space-y-3">
+      <p className="text-sm text-gray-600 dark:text-gray-400">Try each part first, then check its solution.</p>
+      {parts.map((part, i) => (
+        <div key={i} className="rounded-xl border border-gray-200 bg-gray-50 dark:border-gray-700 dark:bg-gray-900/40">
+          <button
+            type="button"
+            onClick={() => toggle(i)}
+            aria-expanded={open.has(i)}
+            className="flex w-full items-center justify-between gap-3 rounded-xl px-4 py-3 text-left text-sm font-semibold text-accent-hover hover:bg-gray-100 dark:text-accent-muted dark:hover:bg-gray-800"
+          >
+            <span>
+              {open.has(i) ? 'Hide' : 'Show'} solution for <InlineLatex text={part.label} />
+            </span>
+            <span aria-hidden className={`transition-transform ${open.has(i) ? 'rotate-90' : ''}`}>›</span>
+          </button>
+          {open.has(i) && (
+            <div className="border-t border-gray-200 px-4 pb-2 pt-3 dark:border-gray-700">
+              <FadeInText content={part.content} />
+            </div>
+          )}
+        </div>
+      ))}
+    </div>
+  )
+}
+
+type McqRunState = { index: number; states: McqCheckState[]; finished: boolean }
+
+// Multiple Choice Quiz Component: the check loop from the video player.
+// A first miss offers "Reread this section" and a second try (the wrong pick
+// is crossed out); a second miss reveals the answer and explanation. The
+// answer is shown only once the question is right or revealed, and the
+// section completes only when every question is. Reports FIRST-TRY results.
+function MultipleChoiceQuiz({
+  content,
+  questions,
+  onComplete,
+}: {
+  content: string
+  questions: NormalizedMcq[]
   onComplete: (score?: number, total?: number) => void
-  isComplete: boolean
 }) {
-  const [currentQuestionIndex, setCurrentQuestionIndex] = useState<number>(0)
-  const [selectedAnswers, setSelectedAnswers] = useState<(number | null)[]>(
-    Array(section.exercise?.questions?.length || 0).fill(null)
-  )
-  const [showFeedback, setShowFeedback] = useState<boolean[]>(
-    Array(section.exercise?.questions?.length || 0).fill(false)
-  )
-  const [quizComplete, setQuizComplete] = useState<boolean>(false)
+  const check = useContext(LessonCheckContext)
+  const memoryKey = check ? `mcq:${check.memoryKey}` : null
+  const initial = (): McqRunState => {
+    const saved = memoryKey ? (check!.memory.get(memoryKey) as McqRunState | undefined) : undefined
+    if (saved && saved.states.length === questions.length) return saved
+    return { index: 0, states: questions.map(() => MCQ_OPEN), finished: false }
+  }
+  const [run, setRunState] = useState<McqRunState>(initial)
+  const setRun = (next: McqRunState) => {
+    if (memoryKey) check!.memory.set(memoryKey, next)
+    setRunState(next)
+  }
   const [eliminatedOptions, setEliminatedOptions] = useState<Set<number>[]>(
-    Array.from({ length: section.exercise?.questions?.length || 0 }, () => new Set<number>())
+    () => Array.from({ length: questions.length }, () => new Set<number>()),
   )
 
-  const questions = useMemo(() => section.exercise?.questions || [], [section.exercise?.questions])
+  const currentQuestionIndex = run.index
   const currentQuestion = questions[currentQuestionIndex]
+  const state = run.states[currentQuestionIndex] ?? MCQ_OPEN
 
   // Pre-compute shuffled options for all questions (stable per question content)
   const shuffledQuestions = useMemo(
-    () => questions.map((q: { options: string[]; correctAnswer: number; question?: string; text?: string }) => {
-      const seed = (q.question || q.text || '') + JSON.stringify(q.options)
-      return shuffleOptions(q.options, q.correctAnswer, seed)
-    }),
-    [questions]
+    () => questions.map((q) => shuffleOptions(q.options, q.correctIndex, q.question + JSON.stringify(q.options))),
+    [questions],
   )
   const currentShuffled = shuffledQuestions[currentQuestionIndex]
+  const firstTryScore = run.states.filter((st) => st.firstTry).length
+  const settledCount = run.states.filter(mcqSettled).length
 
-  const handleAnswerSelect = (questionIndex: number, answerIndex: number) => {
-    if (eliminatedOptions[questionIndex]?.has(answerIndex)) return
-    const newSelectedAnswers = [...selectedAnswers]
-    newSelectedAnswers[questionIndex] = answerIndex
-    setSelectedAnswers(newSelectedAnswers)
-
-    const newShowFeedback = [...showFeedback]
-    newShowFeedback[questionIndex] = true
-    setShowFeedback(newShowFeedback)
+  const handleAnswerSelect = (optionIndex: number) => {
+    if (!currentShuffled || eliminatedOptions[currentQuestionIndex]?.has(optionIndex)) return
+    const nextState = answerMcq(state, optionIndex, currentShuffled.correctIndex)
+    if (nextState === state) return
+    const states = run.states.slice()
+    states[currentQuestionIndex] = nextState
+    setRun({ ...run, states })
   }
 
-  const toggleEliminate = (questionIndex: number, optionIndex: number) => {
-    if (showFeedback[questionIndex]) return
-    setEliminatedOptions(prev => {
-      const next = prev.map(set => new Set(set))
-      const qSet = new Set(next[questionIndex] ?? [])
-      if (qSet.has(optionIndex)) {
-        qSet.delete(optionIndex)
-      } else {
-        qSet.add(optionIndex)
-        if (selectedAnswers[questionIndex] === optionIndex) {
-          const updated = [...selectedAnswers]
-          updated[questionIndex] = null
-          setSelectedAnswers(updated)
-        }
-      }
-      next[questionIndex] = qSet
+  const toggleEliminate = (optionIndex: number) => {
+    if (mcqSettled(state)) return
+    setEliminatedOptions((prev) => {
+      const next = prev.map((set) => new Set(set))
+      const qSet = new Set(next[currentQuestionIndex] ?? [])
+      if (qSet.has(optionIndex)) qSet.delete(optionIndex)
+      else qSet.add(optionIndex)
+      next[currentQuestionIndex] = qSet
       return next
     })
   }
 
   const handleNext = () => {
     if (currentQuestionIndex < questions.length - 1) {
-      setCurrentQuestionIndex(currentQuestionIndex + 1)
+      setRun({ ...run, index: currentQuestionIndex + 1 })
     } else {
-      // All questions answered, complete the quiz
-      setQuizComplete(true)
-      const finalScore = selectedAnswers.filter(
-        (answer, index) => answer === shuffledQuestions[index]?.correctIndex
-      ).length
-      onComplete(finalScore, questions.length)
+      setRun({ ...run, finished: true })
+      onComplete(firstTryScore, questions.length)
     }
   }
 
-  const score = selectedAnswers.filter(
-    (answer, index) => answer === shuffledQuestions[index]?.correctIndex
-  ).length
-
-  if (!questions || questions.length === 0) {
+  if (!questions || questions.length === 0 || !currentShuffled) {
     return (
-      <div className="bg-red-50 border border-red-200 rounded-lg p-6">
-        <p className="text-red-800">No questions available for this quiz.</p>
+      <div className="rounded-lg border border-red-200 bg-red-50 p-6 dark:border-red-800 dark:bg-red-900/20">
+        <p className="text-red-800 dark:text-red-200">No questions available for this check.</p>
       </div>
     )
   }
 
-  if (quizComplete) {
+  if (run.finished) {
+    const score = firstTryScore
     const ratio = questions.length > 0 ? score / questions.length : 0
     const isPerfect = score === questions.length
     const isGood = ratio > 0.5
-    
+
     return (
-      <div className={`border-2 rounded-lg p-8 text-center ${
-        isPerfect 
-          ? 'bg-gradient-to-br from-green-50 to-emerald-50 border-green-300' 
+      <div className={`rounded-lg border-2 p-6 text-center sm:p-8 ${
+        isPerfect
+          ? 'border-green-300 bg-gradient-to-br from-green-50 to-emerald-50 dark:border-green-700 dark:from-green-900/30 dark:to-emerald-900/20'
           : isGood
-          ? 'bg-gradient-to-br from-blue-50 to-cyan-50 border-blue-300'
-          : 'bg-gradient-to-br from-amber-50 to-orange-50 border-amber-300'
+          ? 'border-blue-300 bg-gradient-to-br from-blue-50 to-cyan-50 dark:border-blue-700 dark:from-blue-900/30 dark:to-cyan-900/20'
+          : 'border-amber-300 bg-gradient-to-br from-amber-50 to-orange-50 dark:border-amber-700 dark:from-amber-900/30 dark:to-orange-900/20'
       }`}>
-        <div className="text-4xl sm:text-6xl mb-4">{isPerfect ? '🎉' : isGood ? '👍' : '📚'}</div>
-        <h3 className="text-2xl font-bold text-gray-800 mb-2">Quiz Complete!</h3>
-        <p className="text-lg text-gray-700 mb-4">
-          You scored {score} out of {questions.length}
+        <div className="mb-4 text-4xl sm:text-6xl">{isPerfect ? '🎉' : isGood ? '👍' : '📚'}</div>
+        <h3 className="mb-2 text-2xl font-bold text-gray-800 dark:text-gray-100">Check complete</h3>
+        <p className="mb-4 text-lg text-gray-700 dark:text-gray-300">
+          {score} of {questions.length} right on the first try
         </p>
         {isPerfect && (
-          <p className="text-green-600 font-semibold">Perfect score! Excellent work!</p>
+          <p className="font-semibold text-green-700 dark:text-green-300">Every one on the first try. Excellent work!</p>
         )}
         {!isPerfect && isGood && (
-          <p className="text-blue-600 font-semibold">Good effort! Review the ones you missed and keep practicing.</p>
+          <p className="font-semibold text-blue-700 dark:text-blue-300">Good effort! Look back over the ones you missed.</p>
         )}
-        {!isPerfect && !isGood && score > 0 && (
-          <p className="text-amber-600 font-semibold">Keep studying! Review the explanations above and try again to strengthen your understanding.</p>
-        )}
-        {score === 0 && (
-          <p className="text-amber-600 font-semibold">No worries — this is a learning opportunity! Take another look at the material above and try the &quot;Try Again&quot; button below.</p>
+        {!isPerfect && !isGood && (
+          <p className="font-semibold text-amber-700 dark:text-amber-300">
+            This is a learning opportunity. Reread the section, then use &quot;Try Again&quot; below.
+          </p>
         )}
       </div>
     )
   }
+
+  const settled = mcqSettled(state)
+  const isRight = state.status === 'correct'
 
   return (
     <div className="space-y-6">
       {/* Section content (problem context) */}
-      {section.content && <FadeInText content={section.content} onComplete={() => {}} />}
+      {content && <FadeInText content={content} onComplete={() => {}} />}
 
       {/* Progress indicator */}
-      <div className="flex items-center justify-between text-sm text-gray-600 dark:text-gray-400 mb-4">
-        <span>Question {currentQuestionIndex + 1} of {questions.length}</span>
-        <span>{score} correct so far</span>
-      </div>
+      {questions.length > 1 && (
+        <div className="mb-4 flex items-center justify-between text-sm text-gray-600 dark:text-gray-400">
+          <span>Question {currentQuestionIndex + 1} of {questions.length}</span>
+          <span>{settledCount} of {questions.length} done</span>
+        </div>
+      )}
 
       {/* Current Question */}
-      <div className="bg-white border border-gray-200 rounded-lg p-4 sm:p-6">
-        <h3 className="text-base sm:text-lg font-semibold text-gray-800 mb-4 break-words overflow-x-auto">
-          <InlineLatex text={currentQuestion.question || currentQuestion.text || ''} />
+      <div className="rounded-lg border border-gray-200 bg-white p-4 sm:p-6 dark:border-gray-700 dark:bg-gray-900/60">
+        <h3 className="mb-4 break-words overflow-x-auto text-base font-semibold text-gray-800 sm:text-lg dark:text-gray-100">
+          <InlineLatex text={currentQuestion.question} />
         </h3>
 
         <div className="space-y-3">
           {currentShuffled.options.map((option: string, optionIndex: number) => {
-            const isSelected = selectedAnswers[currentQuestionIndex] === optionIndex
+            const isPicked = state.picked === optionIndex
             const isCorrect = optionIndex === currentShuffled.correctIndex
-            const showingFeedback = showFeedback[currentQuestionIndex]
+            const wasWrong = state.wrong.includes(optionIndex)
             const isEliminated = eliminatedOptions[currentQuestionIndex]?.has(optionIndex) ?? false
+            const locked = settled || wasWrong
 
-            let buttonStyle = "w-full text-left p-3 sm:p-4 rounded-lg border-2 transition-all "
-            
-            if (!showingFeedback) {
-              buttonStyle += isSelected 
-                ? "border-blue-500 bg-blue-50" 
-                : "border-gray-300 hover:border-blue-300 hover:bg-gray-50"
+            let buttonStyle = 'w-full text-left p-3 sm:p-4 rounded-lg border-2 transition-all '
+            if (settled && isCorrect) {
+              buttonStyle += 'border-green-500 bg-green-50 dark:border-green-500 dark:bg-green-900/30'
+            } else if (wasWrong) {
+              buttonStyle += 'border-red-400 bg-red-50 dark:border-red-600 dark:bg-red-900/20'
+            } else if (settled) {
+              buttonStyle += 'border-gray-300 bg-gray-50 dark:border-gray-700 dark:bg-gray-800/60'
             } else {
-              if (isCorrect) {
-                buttonStyle += "border-green-500 bg-green-50"
-              } else if (isSelected && !isCorrect) {
-                buttonStyle += "border-red-500 bg-red-50"
-              } else {
-                buttonStyle += "border-gray-300 bg-gray-50"
-              }
+              buttonStyle += isPicked
+                ? 'border-blue-500 bg-blue-50 dark:border-blue-400 dark:bg-blue-900/30'
+                : 'border-gray-300 hover:border-blue-300 hover:bg-gray-50 dark:border-gray-600 dark:hover:border-blue-500 dark:hover:bg-gray-800'
             }
 
             return (
               // The eliminate control is a sibling of the option button (not nested
-              // inside it — that would be invalid nested interactive content) and is
+              // inside it, which would be invalid nested interactive content) and is
               // revealed on hover or keyboard focus-within of this group.
               <div key={optionIndex} className="group relative">
                 <button
-                  onClick={() => !showingFeedback && handleAnswerSelect(currentQuestionIndex, optionIndex)}
-                  disabled={showingFeedback}
+                  onClick={() => !locked && handleAnswerSelect(optionIndex)}
+                  disabled={locked}
                   className={buttonStyle}
                 >
-                  <div className="flex items-start justify-between gap-2 min-w-0">
-                    <span className={`text-gray-800 min-w-0 flex-1 break-words ${isEliminated ? 'line-through opacity-50 decoration-2 decoration-gray-400 dark:decoration-gray-500' : ''}`}>
+                  <div className="flex min-w-0 items-start justify-between gap-2">
+                    <span className={`min-w-0 flex-1 break-words text-gray-800 dark:text-gray-100 ${isEliminated || wasWrong ? 'line-through opacity-60 decoration-2 decoration-gray-400 dark:decoration-gray-500' : ''}`}>
                       <InlineLatex text={option} />
                     </span>
-                    <div className="flex items-center gap-2 shrink-0">
+                    <div className="flex shrink-0 items-center gap-2">
                       {/* Spacer reserves room for the absolutely-positioned eliminate control */}
-                      {!showingFeedback && <span className="inline-block h-6 w-6" aria-hidden="true" />}
-                      {showingFeedback && isCorrect && <span className="text-green-600">✓</span>}
-                      {showingFeedback && isSelected && !isCorrect && <span className="text-red-600">✗</span>}
+                      {!locked && <span className="inline-block h-6 w-6" aria-hidden="true" />}
+                      {settled && isCorrect && <span className="text-green-600 dark:text-green-400">✓</span>}
+                      {wasWrong && <span className="text-red-600 dark:text-red-400">✗</span>}
                     </div>
                   </div>
                 </button>
-                {!showingFeedback && (
+                {!locked && (
                   <button
                     type="button"
-                    onClick={() => toggleEliminate(currentQuestionIndex, optionIndex)}
+                    onClick={() => toggleEliminate(optionIndex)}
                     className={`absolute right-3 sm:right-4 top-1/2 -translate-y-1/2 inline-flex h-6 w-6 items-center justify-center rounded-full text-xs font-bold transition focus:opacity-100 ${
                       isEliminated
                         ? 'bg-gray-300 dark:bg-gray-600 text-gray-600 dark:text-gray-300 opacity-100'
@@ -3717,39 +3906,151 @@ function MultipleChoiceQuiz({
           })}
         </div>
 
-        {/* Feedback */}
-        {showFeedback[currentQuestionIndex] && (
-          <div className={`mt-4 p-4 rounded-lg ${
-            selectedAnswers[currentQuestionIndex] === currentShuffled.correctIndex
-              ? 'bg-green-50 border border-green-200'
-              : 'bg-red-50 border border-red-200'
-          }`}>
-            <p className={`font-semibold mb-2 ${
-              selectedAnswers[currentQuestionIndex] === currentShuffled.correctIndex
-                ? 'text-green-800'
-                : 'text-red-800'
-            }`}>
-              {selectedAnswers[currentQuestionIndex] === currentShuffled.correctIndex
-                ? '✓ Correct!'
-                : '✗ Incorrect'}
+        {/* First miss: no answer yet. Reread, then one more try. */}
+        {state.status === 'retry' && (
+          <div role="status" className="mt-4 rounded-lg border border-amber-200 bg-amber-50 p-4 dark:border-amber-700/60 dark:bg-amber-900/20">
+            <p className="font-semibold text-amber-900 dark:text-amber-200">Not quite. You have one more try.</p>
+            <p className="mt-1 text-sm text-amber-800 dark:text-amber-300">
+              {check?.onReread ? 'Reread the section if you need to, then pick again.' : 'Think it through again, then pick another answer.'}
             </p>
-            <p className="text-gray-700"><InlineLatex text={currentQuestion.explanation} /></p>
+            {check?.onReread && (
+              <button
+                type="button"
+                onClick={check.onReread}
+                className="mt-3 rounded-lg border border-amber-300 bg-white px-4 py-2 text-sm font-semibold text-amber-900 hover:bg-amber-100 dark:border-amber-600 dark:bg-gray-900 dark:text-amber-200 dark:hover:bg-gray-800"
+              >
+                Reread this section
+              </button>
+            )}
+          </div>
+        )}
+
+        {/* Right, or revealed after the second miss: answer + explanation. */}
+        {settled && (
+          <div className={`mt-4 rounded-lg p-4 ${
+            isRight
+              ? 'border border-green-200 bg-green-50 dark:border-green-800 dark:bg-green-900/20'
+              : 'border border-red-200 bg-red-50 dark:border-red-800 dark:bg-red-900/20'
+          }`}>
+            <p className={`mb-2 font-semibold ${isRight ? 'text-green-800 dark:text-green-300' : 'text-red-800 dark:text-red-300'}`}>
+              {isRight ? (state.firstTry ? '✓ Correct!' : '✓ Correct on the second try.') : '✗ Not this time. The correct answer is marked.'}
+            </p>
+            {currentQuestion.explanation && (
+              <p className="text-gray-700 dark:text-gray-300"><InlineLatex text={currentQuestion.explanation} /></p>
+            )}
           </div>
         )}
 
         {/* Next button */}
-        {showFeedback[currentQuestionIndex] && (
+        {settled && (
           <div className="mt-6 flex justify-end">
             <button
               onClick={handleNext}
-              className="px-6 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors"
+              className="rounded-lg bg-accent px-6 py-2 text-white transition-colors hover:bg-accent-hover"
             >
-              {currentQuestionIndex < questions.length - 1 ? 'Next Question' : 'Finish Quiz'}
+              {currentQuestionIndex < questions.length - 1 ? 'Next Question' : 'Finish'}
             </button>
           </div>
         )}
       </div>
     </div>
+  )
+}
+
+/**
+ * Warm-up at the start of Part N > 1 (spaced retrieval): two questions from
+ * Part N-1's own checks. One try each, then the answer. Skippable, and never
+ * required: it sits above the part and does not touch section completion.
+ */
+function LessonWarmup({ questions, previousPart, onDone }: { questions: NormalizedMcq[]; previousPart: number; onDone: () => void }) {
+  const [index, setIndex] = useState(0)
+  const [picks, setPicks] = useState<(number | null)[]>(() => questions.map(() => null))
+  const shuffled = useMemo(
+    () => questions.map((q) => shuffleOptions(q.options, q.correctIndex, `warmup:${q.question}`)),
+    [questions],
+  )
+  const q = questions[index]
+  const sh = shuffled[index]
+  const pick = picks[index]
+  const done = index >= questions.length
+  const right = picks.filter((p, i) => p !== null && p === shuffled[i]?.correctIndex).length
+
+  return (
+    <section aria-label="Warm-up" className="rounded-2xl border border-sky-200 bg-sky-50/70 p-4 sm:p-6 dark:border-sky-800 dark:bg-sky-900/20">
+      <div className="flex items-start justify-between gap-3">
+        <div>
+          <p className="text-xs font-semibold uppercase tracking-wide text-sky-700 dark:text-sky-300">Warm-up</p>
+          <p className="text-sm text-gray-700 dark:text-gray-300">
+            {questions.length === 1 ? 'One quick question' : `${questions.length} quick questions`} from Part {previousPart}. Optional.
+          </p>
+        </div>
+        {!done && (
+          <button type="button" onClick={onDone} className="shrink-0 text-sm font-semibold text-sky-700 hover:underline dark:text-sky-300">
+            Skip warm-up
+          </button>
+        )}
+      </div>
+
+      {done ? (
+        <div className="mt-3 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+          <p className="text-sm font-semibold text-gray-800 dark:text-gray-100">
+            Warm-up done: {right} of {questions.length} right.
+          </p>
+          <button type="button" onClick={onDone} className="rounded-lg bg-accent px-4 py-2 text-sm font-semibold text-white hover:bg-accent-hover">
+            Start Part {previousPart + 1}
+          </button>
+        </div>
+      ) : (
+        q && sh && (
+          <div className="mt-3">
+            <p className="mb-3 font-medium text-gray-900 dark:text-gray-100">
+              <InlineLatex text={q.question} />
+            </p>
+            <div className="space-y-2">
+              {sh.options.map((opt, i) => {
+                const answered = pick !== null
+                const isCorrect = i === sh.correctIndex
+                const cls = !answered
+                  ? 'border-gray-300 bg-white hover:border-sky-400 dark:border-gray-600 dark:bg-gray-900 dark:hover:border-sky-500'
+                  : isCorrect
+                    ? 'border-green-500 bg-green-50 dark:bg-green-900/30'
+                    : i === pick
+                      ? 'border-red-400 bg-red-50 dark:border-red-600 dark:bg-red-900/20'
+                      : 'border-gray-200 bg-white opacity-70 dark:border-gray-700 dark:bg-gray-900'
+                return (
+                  <button
+                    key={i}
+                    type="button"
+                    disabled={answered}
+                    onClick={() => setPicks((prev) => prev.map((p, j) => (j === index ? i : p)))}
+                    className={`w-full rounded-lg border-2 p-3 text-left text-gray-800 dark:text-gray-100 ${cls}`}
+                  >
+                    <InlineLatex text={opt} />
+                  </button>
+                )
+              })}
+            </div>
+            {pick !== null && (
+              <div className="mt-3 space-y-3">
+                <p className="text-sm text-gray-700 dark:text-gray-300">
+                  <strong className={pick === sh.correctIndex ? 'text-green-700 dark:text-green-300' : 'text-red-700 dark:text-red-300'}>
+                    {pick === sh.correctIndex ? 'Correct. ' : 'Not quite. '}
+                  </strong>
+                  {q.explanation && <InlineLatex text={q.explanation} />}
+                </p>
+                <button
+                  type="button"
+                  onClick={() => setIndex(index + 1)}
+                  className="rounded-lg bg-sky-600 px-4 py-2 text-sm font-semibold text-white hover:bg-sky-700"
+                >
+                  {index < questions.length - 1 ? 'Next warm-up question' : 'Finish warm-up'}
+                </button>
+              </div>
+            )}
+          </div>
+        )
+      )}
+    </section>
   )
 }
 
@@ -3762,6 +4063,8 @@ function MiniBossBattle({
   onComplete: (score?: number, total?: number) => void
   isComplete: boolean
 }) {
+  // Redraw the math once the lazily loaded KaTeX module arrives.
+  useKatexReady()
   const [gameState, setGameState] = useState<'entrance' | 'battle' | 'victory' | 'defeat'>('entrance')
   const [playerScore, setPlayerScore] = useState<number>(0)
   const [aiScore, setAiScore] = useState<number>(0)
@@ -4215,6 +4518,8 @@ function FactoringPractice({
   onComplete: (score?: number, total?: number) => void
   isComplete: boolean
 }) {
+  // Redraw the math once the lazily loaded KaTeX module arrives.
+  useKatexReady()
   const [currentProblem, setCurrentProblem] = useState<FactoringProblem | null>(null)
   const [userAnswer, setUserAnswer] = useState<string>('')
   const [correctStreak, setCorrectStreak] = useState<number>(0)
@@ -4488,6 +4793,16 @@ function FactoringPractice({
 }
 
 // Input Box Exercise Component
+//
+// Typed answers in Formats A to D, normalized by normalizeInputExercise
+// (src/lib/lesson-section-schema.ts). Hints: one per box on a multi-box
+// exercise with exactly that many hints (shown beside the boxes still
+// wrong); otherwise progressive (hint 1 after the first miss, hint 2 after the
+// second, ...). Format D's per-question `hint` shows under its own row. The
+// answers are revealed after four misses (or one more than the progressive
+// hints). Reports the number right on the FIRST submission.
+type InputRunState = { answers: string[]; misses: number; firstTry: number | null; submitted: boolean; revealed: boolean }
+
 function InputBoxExercise({ 
   section, 
   onComplete, 
@@ -4497,104 +4812,55 @@ function InputBoxExercise({
   onComplete: (score?: number, total?: number) => void
   isComplete: boolean
 }) {
+  const check = useContext(LessonCheckContext)
   const exercise: LessonExercise = section.exercise ?? {}
+  const norm = useMemo(() => normalizeInputExercise(section.exercise ?? {}), [section.exercise])
+  const boxes = norm?.boxes && norm.boxes.length > 0 ? norm.boxes : [{ label: '', answer: '', accepted: [] as string[] }]
+  const numBoxes = boxes.length
+  const hasInputsFormat = !!norm && !norm.grid
+  const hints = norm?.hints ?? []
+  const hintMode = norm?.hintMode ?? 'progressive'
+  const revealAfter = norm ? inputRevealAfter(norm) : 4
+  const correctAnswersList = boxes.map((b) => b.answer)
 
-  // Normalize between THREE exercise formats:
-  // Format A: { boxes, correctAnswers, hint1, hint2, hint3, explanation }
-  // Format B: { inputs: [{ label, correctAnswer, explanation }] }
-  // Format C: { question, correctAnswer, acceptableAnswers, hints, explanation }
-  //   — a single free-response question. Many lessons use this; without handling
-  //   it the question never rendered and the learner saw just a blank box.
-  const singleQ = exercise as LessonExercise & { question?: string; correctAnswer?: string; acceptableAnswers?: string[] }
-  // Format D: { questions: [{ question|prompt, answer|correctAnswer, acceptableAnswers }] }
-  //   — used by many bio/chem lessons; like Format B but with per-question
-  //   acceptable-answer alternatives. Normalized into the inputs shape below.
-  //   AP Gov and APUSH lessons label the item `prompt`; without the alias the
-  //   label rendered blank.
-  const questionsFmt = (exercise as { questions?: Array<{ question?: string; prompt?: string; answer?: string; correctAnswer?: string; acceptableAnswers?: string[]; explanation?: string }> }).questions
-  const hasQuestionsArray = Array.isArray(questionsFmt) && questionsFmt.length > 0
-  const isSingleQuestionFormat =
-    (!exercise.inputs || exercise.inputs.length === 0) &&
-    !hasQuestionsArray &&
-    !exercise.correctAnswers &&
-    (typeof singleQ.correctAnswer === 'string' || typeof singleQ.question === 'string')
-
-  // Treat Formats C and D as inputs rows so the question renders as the
-  // (KaTeX-capable) label and the existing inputs UI/feedback is reused.
-  const exerciseInputs: ExerciseInput[] = (exercise.inputs && exercise.inputs.length > 0)
-    ? exercise.inputs.map((input) => ({ ...input, correctAnswer: input.correctAnswer ?? input.answer ?? '' }))
-    : hasQuestionsArray
-      ? questionsFmt!.map((q) => ({ label: q.question ?? q.prompt ?? '', correctAnswer: q.answer ?? q.correctAnswer ?? '', explanation: q.explanation }))
-      : isSingleQuestionFormat
-        ? [{ label: singleQ.question ?? '', correctAnswer: singleQ.correctAnswer ?? '', explanation: exercise.explanation }]
-        : []
-
-  const hasInputsFormat = exerciseInputs.length > 0
-  const numBoxes = hasInputsFormat ? exerciseInputs.length : (exercise.boxes || 1)
-  const rawCorrectAnswers: string[] = hasInputsFormat
-    ? exerciseInputs.map((input: ExerciseInput) => input.correctAnswer)
-    : (exercise.correctAnswers || [])
-  const correctAnswersList: string[] = rawCorrectAnswers.slice(0, numBoxes)
-  const inputExplanations: string[] | null = hasInputsFormat
-    ? exerciseInputs.map((input: ExerciseInput) => input.explanation || '')
-    : null
-
-  // Per-box list of ALL accepted answers: the primary plus any explicit
-  // alternatives (e.g. ['-3/4','-0.75'] — fraction/decimal pairs the numeric
-  // matcher can't equate on its own, or word synonyms like 'qualifier'/'modifier').
-  // Format A: optional `exercise.acceptableAnswers[i]` (one list per box).
-  // Format B: optional `inputs[i].acceptableAnswers`.
-  const formatAAlts = (exercise as { acceptableAnswers?: unknown }).acceptableAnswers
-  const acceptedByBox: string[][] = Array.from({ length: numBoxes }).map((_, i) => {
-    const alts: unknown[] = hasQuestionsArray
-      ? (questionsFmt![i]?.acceptableAnswers ?? [])
-      : isSingleQuestionFormat
-        ? (i === 0 && Array.isArray(singleQ.acceptableAnswers) ? singleQ.acceptableAnswers : [])
-        : exercise.inputs && exercise.inputs.length > 0
-          ? ((exercise.inputs[i] as ExerciseInput & { acceptableAnswers?: string[] })?.acceptableAnswers ?? [])
-          : (Array.isArray(formatAAlts) && Array.isArray(formatAAlts[i]) ? (formatAAlts[i] as unknown[]) : [])
-    return [correctAnswersList[i], ...alts].filter((a): a is string => typeof a === 'string' && a.length > 0)
-  })
   const isBoxCorrect = (index: number, answer: string): boolean =>
-    (acceptedByBox[index] ?? []).some((a) => isAnswerMatch(answer, a))
+    (boxes[index]?.accepted ?? []).some((a) => isAnswerMatch(answer, a))
   const areAllCorrect = (studentAnswers: string[]): boolean =>
-    studentAnswers.length === numBoxes && acceptedByBox.length === numBoxes && studentAnswers.every((a, i) => isBoxCorrect(i, a))
+    studentAnswers.length === numBoxes && studentAnswers.every((a, i) => isBoxCorrect(i, a))
 
-  const [answers, setAnswers] = useState<string[]>(Array(numBoxes).fill(''))
-  const [attempts, setAttempts] = useState(0)
-  const [showHint, setShowHint] = useState(false)
-  const [showAnswer, setShowAnswer] = useState(false)
-  const [hasSubmitted, setHasSubmitted] = useState(false)
+  const memoryKey = check ? `input:${check.memoryKey}` : null
+  const [run, setRunState] = useState<InputRunState>(() => {
+    const saved = memoryKey ? (check!.memory.get(memoryKey) as InputRunState | undefined) : undefined
+    return saved && saved.answers.length === numBoxes
+      ? saved
+      : { answers: Array(numBoxes).fill(''), misses: 0, firstTry: null, submitted: false, revealed: false }
+  })
+  const setRun = (next: InputRunState) => {
+    if (memoryKey) check!.memory.set(memoryKey, next)
+    setRunState(next)
+  }
+  const { answers, misses, submitted: hasSubmitted, revealed: showAnswer } = run
   const inputRefs = useRef<(HTMLInputElement | null)[]>([])
 
   const handleSubmit = () => {
-    setHasSubmitted(true)
-    const isCorrect = areAllCorrect(answers)
-
-    if (isCorrect && !isComplete) {
-      setTimeout(() => {
-        onComplete(numBoxes, numBoxes)
-      }, 1000)
-    } else if (!isCorrect) {
-      const newAttempts = attempts + 1
-      setAttempts(newAttempts)
-      setShowHint(true)
-
-      if (newAttempts >= 4) {
-        setShowAnswer(true)
-        // Mark as complete after showing answer — count how many were correct
-        const correctCount = answers.filter((answer, index) => isBoxCorrect(index, answer)).length
-        setTimeout(() => {
-          onComplete(correctCount, numBoxes)
-        }, 500)
-      }
+    const allRight = areAllCorrect(answers)
+    const rightNow = answers.filter((a, i) => isBoxCorrect(i, a)).length
+    const firstTry = run.firstTry ?? rightNow
+    if (allRight) {
+      setRun({ ...run, submitted: true, firstTry })
+      if (!isComplete) setTimeout(() => onComplete(firstTry, numBoxes), 1000)
+      return
     }
+    const newMisses = misses + 1
+    const reveal = newMisses >= revealAfter
+    setRun({ ...run, submitted: true, firstTry, misses: newMisses, revealed: reveal })
+    if (reveal) setTimeout(() => onComplete(firstTry, numBoxes), 500)
   }
 
   const handleInputChange = (index: number, value: string) => {
     const newAnswers = [...answers]
     newAnswers[index] = value
-    setAnswers(newAnswers)
+    setRun({ ...run, answers: newAnswers })
     
     // Auto-advance to next input only if all correct answers are single-digit
     const hasMultiDigitAnswers = correctAnswersList.some((ans: string) => ans.length > 1)
@@ -4605,11 +4871,13 @@ function InputBoxExercise({
 
   const isCorrect = areAllCorrect(answers)
 
-  // Detect if any correct answer looks like electron configuration notation
-  const _hasElectronConfigAnswers = correctAnswersList.some(a => looksLikeElectronConfig(a))
-
   // Add Q-labels to numbered questions so they match the answer boxes (Q1, Q2, etc.)
   const labeledContent = (section.content || '').replace(/^(\d+)\)/gm, (_, num) => `**Q${num}.**`)
+
+  const wrongIndices = Array.from({ length: numBoxes })
+    .map((_, i) => (isBoxCorrect(i, answers[i]) ? null : i))
+    .filter((i): i is number => i !== null)
+  const showHints = misses > 0 && !isCorrect && !showAnswer
 
   return (
     <div className="space-y-6">
@@ -4618,13 +4886,14 @@ function InputBoxExercise({
       {/* Inputs format: labeled input fields with descriptions */}
       {hasInputsFormat ? (
         <div className="space-y-4">
-          {exerciseInputs.map((input: ExerciseInput, index: number) => {
-            const isEConfig = looksLikeElectronConfig(input.correctAnswer)
+          {boxes.map((box, index: number) => {
+            const isEConfig = looksLikeElectronConfig(box.answer)
+            const boxWrong = hasSubmitted && !isBoxCorrect(index, answers[index])
             return (
             <div key={index} className="p-3 bg-gray-50 dark:bg-gray-800 rounded-lg">
               <div className="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-4">
                 <label className="flex-1 text-base font-medium text-gray-700 dark:text-gray-300">
-                  <InlineLatex text={input.label} />
+                  <InlineLatex text={box.label} />
                 </label>
                 <input
                   ref={(el) => { inputRefs.current[index] = el }}
@@ -4633,7 +4902,8 @@ function InputBoxExercise({
                   onChange={(e) => handleInputChange(index, e.target.value)}
                   className={`${isEConfig ? 'w-full sm:w-64' : 'w-full sm:w-32'} px-3 py-2 text-lg text-center border-2 border-gray-300 dark:border-gray-600 rounded-lg focus:border-accent focus:ring-2 focus:ring-accent-light bg-white dark:bg-gray-700 text-gray-900 dark:text-white`}
                   disabled={isComplete || showAnswer}
-                  placeholder={isEConfig ? 'e.g. [Ne]3s23p5' : '?'}
+                  placeholder={isEConfig ? 'e.g. [Ne]3s23p5' : (box as { placeholder?: string }).placeholder || '?'}
+                  aria-label={box.label ? undefined : `Answer ${index + 1}`}
                 />
                 {/* Per-input feedback */}
                 {hasSubmitted && (
@@ -4648,6 +4918,12 @@ function InputBoxExercise({
                   <span>Preview:</span>
                   <FormatElectronConfig text={normalizeSuperscripts(answers[index])} />
                 </div>
+              )}
+              {/* Format D: this question's own hint, after a miss on it */}
+              {showHints && boxWrong && (box as { hint?: string }).hint && (
+                <p className="mt-2 rounded-md bg-blue-50 px-3 py-2 text-sm text-blue-900 dark:bg-blue-900/30 dark:text-blue-200">
+                  💡 <InlineLatex text={(box as { hint?: string }).hint!} />
+                </p>
               )}
             </div>
             )
@@ -4667,12 +4943,13 @@ function InputBoxExercise({
                   type="text"
                   value={answers[index]}
                   onChange={(e) => handleInputChange(index, e.target.value)}
-                  className={`${needsWideBox ? 'w-36 h-14 text-lg' : 'w-20 h-20 text-3xl'} text-center border-2 rounded-lg focus:border-accent focus:ring-2 focus:ring-accent-light ${
+                  aria-label={`Answer ${index + 1}`}
+                  className={`${needsWideBox ? 'w-36 h-14 text-lg' : 'w-20 h-20 text-3xl'} text-center border-2 rounded-lg focus:border-accent focus:ring-2 focus:ring-accent-light bg-white text-gray-900 dark:bg-gray-700 dark:text-white ${
                     boxCorrect === true
                       ? 'border-green-500 bg-green-50 dark:bg-green-900/30'
                       : boxCorrect === false
                         ? 'border-red-500 bg-red-50 dark:bg-red-900/30'
-                        : 'border-gray-300'
+                        : 'border-gray-300 dark:border-gray-600'
                   }`}
                   disabled={isComplete || showAnswer}
                   placeholder="?"
@@ -4694,56 +4971,68 @@ function InputBoxExercise({
         </button>
       )}
 
-      {showHint && !isCorrect && !showAnswer && (() => {
-        const hintsArr = (exercise as { hints?: string[] }).hints
-        const hintMap: Record<number, string | undefined> = {
-          0: exercise.hint1 ?? hintsArr?.[0],
-          1: exercise.hint2 ?? hintsArr?.[1],
-          2: exercise.hint3 ?? hintsArr?.[2],
-        }
-        const wrongIndices = Array.from({ length: numBoxes })
-          .map((_, i) => isBoxCorrect(i, answers[i]) ? null : i)
-          .filter((i): i is number => i !== null)
-        return wrongIndices.length > 0 ? (
-          <div className="space-y-3">
-            {wrongIndices.map((i) => {
-              const hint = hintMap[i]
-              if (!hint) return null
-              return (
+      {showHints && hints.length > 0 && (
+        <div className="space-y-3">
+          {hintMode === 'per-box'
+            ? wrongIndices.map((i) =>
+                hints[i] ? (
+                  <div key={i} className="bg-blue-100 dark:bg-blue-900/30 border-l-4 border-blue-500 p-4 rounded-r-lg">
+                    <p className="text-lg font-semibold text-blue-900 dark:text-blue-200">
+                      💡 Hint for ({i + 1}): <InlineLatex text={hints[i]} />
+                    </p>
+                  </div>
+                ) : null,
+              )
+            : progressiveHints(hints, misses).map((hint, i) => (
                 <div key={i} className="bg-blue-100 dark:bg-blue-900/30 border-l-4 border-blue-500 p-4 rounded-r-lg">
                   <p className="text-lg font-semibold text-blue-900 dark:text-blue-200">
-                    💡 Hint for ({i + 1}): <InlineLatex text={hint} />
+                    💡 {hints.length > 1 ? `Hint ${i + 1}: ` : 'Hint: '}<InlineLatex text={hint} />
                   </p>
                 </div>
-              )
-            })}
-          </div>
-        ) : null
-      })()}
+              ))}
+        </div>
+      )}
+
+      {showHints && check?.onReread && (
+        <div className="text-center">
+          <button
+            type="button"
+            onClick={check.onReread}
+            className="text-sm font-semibold text-accent-hover underline-offset-2 hover:underline dark:text-accent-muted"
+          >
+            Reread this section
+          </button>
+        </div>
+      )}
 
       {showAnswer && (
         <div className="bg-green-100 dark:bg-green-900/30 border-l-4 border-green-500 p-6 rounded-r-lg">
           {/* Inputs format: show each answer with its explanation */}
-          {hasInputsFormat && inputExplanations ? (
+          {hasInputsFormat ? (
             <div className="space-y-3">
               <p className="text-lg font-semibold text-green-900 dark:text-green-200 mb-2">✓ Answers:</p>
-              {exerciseInputs.map((input: ExerciseInput, index: number) => (
+              {boxes.map((box, index: number) => (
                 <div key={index} className="pl-4 border-l-2 border-green-400">
                   <p className="font-medium text-green-900 dark:text-green-200">
-                    <InlineLatex text={input.label} />:{' '}
-                    {looksLikeElectronConfig(input.correctAnswer) ? (
-                      <strong><FormatElectronConfig text={input.correctAnswer} /></strong>
+                    <InlineLatex text={box.label} />:{' '}
+                    {looksLikeElectronConfig(box.answer) ? (
+                      <strong><FormatElectronConfig text={box.answer} /></strong>
                     ) : (
-                      <strong>{input.correctAnswer}</strong>
+                      <strong>{box.answer}</strong>
                     )}
                   </p>
-                  {input.explanation && (
+                  {box.explanation && (
                     <p className="text-sm text-green-800 dark:text-green-300 mt-1">
-                      <InlineLatex text={input.explanation} />
+                      <InlineLatex text={box.explanation} />
                     </p>
                   )}
                 </div>
               ))}
+              {norm?.format !== 'C' && exercise.explanation && (
+                <p className="text-base text-green-800 dark:text-green-300 mt-2">
+                  <InlineLatex text={exercise.explanation} />
+                </p>
+              )}
             </div>
           ) : (
             /* Original format: show combined answer and explanation */
@@ -4769,6 +5058,11 @@ function InputBoxExercise({
 }
 
 // Dropdown Exercise Component
+//
+// Every authored dropdown shape (objects, 'Prompt → [a|b|c]' strings, or a
+// `questions` list; answers top-level or per dropdown) is normalized by
+// normalizeDropdownExercise (src/lib/lesson-section-schema.ts). Reports the
+// number right on the FIRST check.
 function DropdownExercise({ 
   section, 
   onComplete, 
@@ -4778,53 +5072,16 @@ function DropdownExercise({
   onComplete: (score?: number, total?: number) => void
   isComplete: boolean
 }) {
+  const check = useContext(LessonCheckContext)
   const exercise: LessonExercise = section.exercise ?? {}
-  // Some lessons author dropdowns as a `questions` array of
-  // { question, options, correctAnswer } instead of `dropdowns`. Normalize that
-  // into the dropdowns shape (label = question; the per-dropdown correctAnswer
-  // is then picked up by the correctAnswersList logic below).
-  const questionFmtDropdowns = (exercise as { questions?: Array<{ question?: string; options?: string[]; correctAnswer?: string }> }).questions
-  const rawDropdowns: unknown[] = (exercise.dropdowns && exercise.dropdowns.length > 0)
-    ? exercise.dropdowns
-    : Array.isArray(questionFmtDropdowns)
-      ? questionFmtDropdowns
-          .filter((q) => Array.isArray(q.options))
-          .map((q) => ({ label: q.question, options: q.options as string[], correctAnswer: q.correctAnswer } as unknown as ExerciseDropdown))
-      : []
-  // Some lessons author each dropdown as a STRING with inline pipe-separated
-  // options, e.g. 'Label text → [opt1|opt2|opt3]'. Parse those into the object
-  // shape (label + options); the answer still comes from top-level correctAnswers.
-  const dropdowns: ExerciseDropdown[] = rawDropdowns.map((dd) => {
-    if (typeof dd === 'string') {
-      const m = dd.match(/\[([^[\]]*\|[^[\]]*)\]/)
-      if (m) {
-        const options = m[1].split('|').map((o) => o.trim()).filter(Boolean)
-        const label = dd.replace(m[0], '').replace(/[\s:>→-]+$/, '').trim()
-        return { label, options } as unknown as ExerciseDropdown
-      }
-      return { label: dd, options: [] } as unknown as ExerciseDropdown
-    }
-    return dd as ExerciseDropdown
-  })
-
-  // Normalize between two data formats:
-  // Format A: top-level correctAnswers: ['answer1', 'answer2', ...]
-  // Format B: per-dropdown correctIndex: N (index into options array)
-  const correctAnswersList: string[] = exercise.correctAnswers
-    ? exercise.correctAnswers
-    : dropdowns.map((dd: ExerciseDropdown) => {
-        // Some lessons specify the answer per-dropdown rather than via a
-        // top-level exercise.correctAnswers. Support every shape used in the
-        // content: correctAnswers: ['...'] (array), correctAnswer: '...'
-        // (string), or correctIndex: N (index into options). Without this, the
-        // per-dropdown `correctAnswers` lessons resolved to undefined and could
-        // never be marked correct.
-        const perDd = dd as ExerciseDropdown & { correctAnswers?: string[]; correctAnswer?: string }
-        if (Array.isArray(perDd.correctAnswers) && perDd.correctAnswers.length > 0) return perDd.correctAnswers[0]
-        if (typeof perDd.correctAnswer === 'string') return perDd.correctAnswer
-        if (typeof dd.correctIndex === 'number') return dd.options[dd.correctIndex]
-        return ''
-      })
+  const norm = useMemo(() => normalizeDropdownExercise(section.exercise ?? {}), [section.exercise])
+  const dropdowns: ExerciseDropdown[] = useMemo(
+    () => (norm?.dropdowns ?? []).map((dd) => ({ label: dd.label, options: dd.options, correctIndex: -1, explanation: dd.explanation })),
+    [norm],
+  )
+  const correctAnswersList: string[] = (norm?.dropdowns ?? []).map((dd) => dd.answer)
+  // Hints 1 to 3 show after misses 1 to 3; a fourth authored hint gets its own miss.
+  const dropdownRevealAfter = Math.max(4, (norm?.hints.length ?? 0) + 1)
 
   const [answers, setAnswers] = useState<string[]>(Array(dropdowns.length).fill(''))
   const [randomizedOptions] = useState(() => 
@@ -4836,44 +5093,34 @@ function DropdownExercise({
   const [validated, setValidated] = useState(false)
   const [showHint, setShowHint] = useState(false)
   const [showAnswer, setShowAnswer] = useState(false)
+  const [firstTry, setFirstTry] = useState<number | null>(null)
 
-  // Compare a selected option against the keyed answer. The selected value is
-  // always one of the (raw) options, so exact equality is the common path. But
-  // some lessons key the answer with slightly different formatting than the
-  // option — e.g. correctAnswer "$-5 < x < 5$" vs option "-5 < x < 5", or extra
-  // whitespace/case. Fall back to a format-insensitive compare (strip $, collapse
-  // whitespace, lowercase) so those resolve. This only ever equates strings that
-  // are the same content modulo formatting, so it can't accept a different option.
-  const ddMatch = (selected: string, correct: string): boolean => {
-    if (selected === correct) return true
-    if (typeof selected !== 'string' || typeof correct !== 'string') return false
-    const norm = (s: string) => s.replace(/\$/g, '').replace(/\s+/g, ' ').trim().toLowerCase()
-    return norm(selected) === norm(correct)
-  }
+  // Compare a selected option against the keyed answer (format-insensitive:
+  // see dropdownMatch in src/lib/lesson-section-schema.ts).
+  const ddMatch = dropdownMatch
 
   const handleSubmit = () => {
     setValidated(true)
     const isCorrect = correctAnswersList.every((correctAnswer: string, index: number) =>
       ddMatch(answers[index], correctAnswer)
     )
+    const rightNow = correctAnswersList.filter((correctAnswer: string, index: number) => ddMatch(answers[index], correctAnswer)).length
+    const first = firstTry ?? rightNow
+    if (firstTry === null) setFirstTry(rightNow)
     
     if (isCorrect && !isComplete) {
       setTimeout(() => {
-        onComplete(dropdowns.length, dropdowns.length)
+        onComplete(first, dropdowns.length)
       }, 1000)
     } else if (!isCorrect) {
       const newAttempts = attempts + 1
       setAttempts(newAttempts)
       setShowHint(true)
       
-      if (newAttempts >= 4) {
+      if (newAttempts >= dropdownRevealAfter) {
         setShowAnswer(true)
-        // Mark as complete after showing answer — count correct answers
-        const correctCount = correctAnswersList.filter((correctAnswer: string, index: number) =>
-          ddMatch(answers[index], correctAnswer)
-        ).length
         setTimeout(() => {
-          onComplete(correctCount, dropdowns.length)
+          onComplete(first, dropdowns.length)
         }, 500)
       }
     }
@@ -5022,10 +5269,22 @@ function DropdownExercise({
         </div>
       )}
 
+      {showHint && !isFullyCorrect && !showAnswer && check?.onReread && (
+        <div className="text-center">
+          <button
+            type="button"
+            onClick={check.onReread}
+            className="text-sm font-semibold text-accent-hover underline-offset-2 hover:underline dark:text-accent-muted"
+          >
+            Reread this section
+          </button>
+        </div>
+      )}
+
       {showHint && attempts === 1 && !isFullyCorrect && (
         <div className="bg-blue-100 dark:bg-blue-900/30 border-l-4 border-blue-500 p-6 rounded-r-lg">
           <p className="text-lg font-semibold text-blue-900 dark:text-blue-200">
-            💡 Hint: <InlineLatex text={exercise.hint1 || 'Try matching each statement to its core rule before choosing.'} />
+            💡 Hint: <InlineLatex text={norm?.hints[0] || 'Try matching each statement to its core rule before choosing.'} />
           </p>
         </div>
       )}
@@ -5033,7 +5292,7 @@ function DropdownExercise({
       {showHint && attempts === 2 && !isFullyCorrect && (
         <div className="bg-yellow-100 dark:bg-yellow-900/30 border-l-4 border-yellow-500 p-6 rounded-r-lg">
           <p className="text-lg font-semibold text-yellow-900 dark:text-yellow-200">
-            💡 Hint: <InlineLatex text={exercise.hint2 || 'Eliminate obviously wrong options first, then compare the remaining two carefully.'} />
+            💡 Hint: <InlineLatex text={norm?.hints[1] || 'Eliminate obviously wrong options first, then compare the remaining two carefully.'} />
           </p>
         </div>
       )}
@@ -5041,7 +5300,15 @@ function DropdownExercise({
       {showHint && attempts === 3 && !isFullyCorrect && !showAnswer && (
         <div className="bg-orange-100 dark:bg-orange-900/30 border-l-4 border-orange-500 p-6 rounded-r-lg">
           <p className="text-lg font-semibold text-orange-900 dark:text-orange-200">
-            💡 Hint: <InlineLatex text={exercise.hint3 || 'Final hint: look for keywords in each prompt (direction, sign, relation) and match exactly.'} />
+            💡 Hint: <InlineLatex text={norm?.hints[2] || 'Final hint: look for keywords in each prompt (direction, sign, relation) and match exactly.'} />
+          </p>
+        </div>
+      )}
+
+      {showHint && attempts === 4 && !isFullyCorrect && !showAnswer && norm?.hints[3] && (
+        <div className="bg-orange-100 dark:bg-orange-900/30 border-l-4 border-orange-500 p-6 rounded-r-lg">
+          <p className="text-lg font-semibold text-orange-900 dark:text-orange-200">
+            💡 Hint: <InlineLatex text={norm.hints[3]} />
           </p>
         </div>
       )}
@@ -5053,7 +5320,7 @@ function DropdownExercise({
           </p>
           <ul className="space-y-2 text-lg text-green-800 dark:text-green-300">
             {dropdowns.map((dropdown: ExerciseDropdown, index: number) => {
-              const rawLabel = dropdown.label || dropdown.text || ''
+              const rawLabel = dropdown.label || ''
               const cleanLabel = rawLabel
                 .replace(/[\s:]*_{2,}\s*$/g, '')
                 .replace(/[\s:]+$/g, '')
@@ -5081,7 +5348,7 @@ function DropdownExercise({
       {isFullyCorrect && (
         <div className="flex items-center justify-center gap-3 rounded-xl bg-gradient-to-r from-green-50 to-emerald-50 px-6 py-4 text-2xl font-bold text-green-700 shadow-sm dark:from-green-900/30 dark:to-emerald-900/30 dark:text-green-300">
           <span className="animate-bounce">🎉</span>
-          <span>Excellent work — all correct!</span>
+          <span>Excellent work, all correct!</span>
         </div>
       )}
     </div>
@@ -5104,6 +5371,8 @@ function SquareRootInput({
   inputRef?: (el: HTMLInputElement | null) => void
   hint?: string
 }) {
+  // Redraw the math once the lazily loaded KaTeX module arrives.
+  useKatexReady()
   // Convert internal format (√n) to display format (sqrt(n))
   const displayValue = value.replace(/√(\d+)/g, 'sqrt($1)')
   
@@ -5131,7 +5400,7 @@ function SquareRootInput({
           <span 
             className="katex-display text-2xl"
             dangerouslySetInnerHTML={{ 
-              __html: renderWindowKatex(getLatex(), value)
+              __html: renderMathOr(getLatex(), value)
             }}
           />
         ) : (
@@ -5167,6 +5436,8 @@ function FractionInput({
   className?: string
   inputRef?: (el: HTMLInputElement | null) => void
 }) {
+  // Redraw the math once the lazily loaded KaTeX module arrives.
+  useKatexReady()
   // Convert display format: √2/2 -> sqrt(2)/2
   const displayValue = value.replace(/√(\d+)/g, 'sqrt($1)')
   
@@ -5203,7 +5474,7 @@ function FractionInput({
           <span 
             className="katex-display text-2xl"
             dangerouslySetInnerHTML={{ 
-              __html: renderWindowKatex(getLatex(), value)
+              __html: renderMathOr(getLatex(), value)
             }}
           />
         ) : (
@@ -5228,6 +5499,8 @@ function FractionInput({
 
 // Independent Practice Mode Component
 function IndependentPracticeMode({ onBack, onComplete }: { onBack: () => void, onComplete?: () => void }) {
+  // Redraw the math once the lazily loaded KaTeX module arrives.
+  useKatexReady()
   const [currentStep, setCurrentStep] = useState(0)
   const [step0Answers, setStep0Answers] = useState(['', '', '', '', ''])
   const [step1Answers, setStep1Answers] = useState(['', '', '', '', ''])
@@ -5460,7 +5733,7 @@ function IndependentPracticeMode({ onBack, onComplete }: { onBack: () => void, o
                   <div className="text-lg text-gray-600 dark:text-gray-400 mb-2 flex items-center gap-2">
                     <span 
                       dangerouslySetInnerHTML={{ 
-                        __html: renderWindowKatex(getLatex(step1Answers[i]), step1Answers[i])
+                        __html: renderMathOr(getLatex(step1Answers[i]), step1Answers[i])
                       }}
                     />
                     <span>=</span>
@@ -5649,6 +5922,8 @@ function IndependentPracticeMode({ onBack, onComplete }: { onBack: () => void, o
 
 // Part 2 Independent Practice Mode - Fill in the table row by row
 function Part2PracticeMode({ onBack, onComplete }: { onBack: () => void, onComplete?: () => void }) {
+  // Redraw the math once the lazily loaded KaTeX module arrives.
+  useKatexReady()
   const [currentRow, setCurrentRow] = useState<'theta' | 'sine' | 'cosine' | 'complete'>('theta')
   const [thetaAnswers, setThetaAnswers] = useState(['', '', '', '', ''])
   const [sineAnswers, setSineAnswers] = useState(['', '', '', '', ''])
@@ -5822,7 +6097,7 @@ function Part2PracticeMode({ onBack, onComplete }: { onBack: () => void, onCompl
             Fill in each row of the table for the first quadrant angles (angles in radians: type π/6 or pi/6)
           </p>
           <p className="mt-2 text-sm text-muted-foreground">
-            Tip: tap the <span className="font-semibold text-accent-hover dark:text-accent-muted">√</span> button to enter a square root — e.g. <span className="font-mono">√2/2</span>.
+            Tip: tap the <span className="font-semibold text-accent-hover dark:text-accent-muted">√</span> button to enter a square root, e.g. <span className="font-mono">√2/2</span>.
           </p>
         </div>
 
@@ -5900,7 +6175,7 @@ function Part2PracticeMode({ onBack, onComplete }: { onBack: () => void, onCompl
                                     : 'text-red-700 dark:text-red-400'
                               }`}
                               dangerouslySetInnerHTML={{
-                                __html: renderWindowKatex(toLatex(sineAnswers[i]), sineAnswers[i])
+                                __html: renderMathOr(toLatex(sineAnswers[i]), sineAnswers[i])
                               }}
                             />
                           ) : (
@@ -5939,7 +6214,7 @@ function Part2PracticeMode({ onBack, onComplete }: { onBack: () => void, onCompl
                       <div className="w-24 h-16 mx-auto flex items-center justify-center text-lg font-bold text-green-700 dark:text-green-400 bg-green-100 dark:bg-green-900/30 rounded-lg border-2 border-green-500">
                         <span
                           dangerouslySetInnerHTML={{
-                            __html: renderWindowKatex(toLatex(sineCorrect[i]), sineCorrect[i])
+                            __html: renderMathOr(toLatex(sineCorrect[i]), sineCorrect[i])
                           }}
                         />
                       </div>
@@ -5977,7 +6252,7 @@ function Part2PracticeMode({ onBack, onComplete }: { onBack: () => void, onCompl
                                     : 'text-red-700 dark:text-red-400'
                               }`}
                               dangerouslySetInnerHTML={{
-                                __html: renderWindowKatex(toLatex(cosineAnswers[i]), cosineAnswers[i])
+                                __html: renderMathOr(toLatex(cosineAnswers[i]), cosineAnswers[i])
                               }}
                             />
                           ) : (
@@ -6015,7 +6290,7 @@ function Part2PracticeMode({ onBack, onComplete }: { onBack: () => void, onCompl
                       <div className="w-24 h-16 mx-auto flex items-center justify-center text-lg font-bold text-green-700 dark:text-green-400 bg-green-100 dark:bg-green-900/30 rounded-lg border-2 border-green-500">
                         <span
                           dangerouslySetInnerHTML={{
-                            __html: renderWindowKatex(toLatex(cosineCorrect[i]), cosineCorrect[i])
+                            __html: renderMathOr(toLatex(cosineCorrect[i]), cosineCorrect[i])
                           }}
                         />
                       </div>

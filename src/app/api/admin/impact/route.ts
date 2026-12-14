@@ -20,11 +20,13 @@ export async function GET() {
     const twelveWeeksAgo = new Date(Date.now() - 12 * 7 * 24 * 60 * 60 * 1000)
 
     const [statusGroups, weeklyRaw, diags, perUser] = await Promise.all([
-      prisma.topicProgress.groupBy({ by: ['status'], _count: true }),
+      // isDemo: demo-class sample students (src/lib/demo-class) are not real users.
+      prisma.topicProgress.groupBy({ by: ['status'], where: { user: { isDemo: false } }, _count: true }),
       prisma.$queryRaw<{ week: Date; n: number }[]>`
         SELECT date_trunc('week', "completedAt") AS week, count(*)::int AS n
         FROM "TopicProgress"
         WHERE "completedAt" IS NOT NULL AND "completedAt" >= ${twelveWeeksAgo}
+          AND "userId" NOT IN (SELECT id FROM "User" WHERE "isDemo")
         GROUP BY 1 ORDER BY 1
       `,
       prisma.diagnosticTest.findMany({
@@ -35,6 +37,7 @@ export async function GET() {
       }),
       prisma.topicProgress.groupBy({
         by: ['userId'],
+        where: { user: { isDemo: false } },
         _count: { topicId: true },
         _avg: { masteryLevel: true },
       }),

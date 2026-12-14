@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from 'next/server'
 import { auth } from '@/lib/auth'
 import { prisma } from '@/lib/prisma'
 import { normalizeLobbyCode } from '@/lib/lobby-codes'
+import { studentPublicName, PUBLIC_NAME_SELECT } from '@/lib/display-name'
 
 // GET lobby state (poll endpoint) — both players + current match summary
 export async function GET(
@@ -21,8 +22,8 @@ export async function GET(
   const lobby = await prisma.competitiveLobby.findUnique({
     where: { code },
     include: {
-      host: { select: { id: true, name: true, image: true } },
-      guest: { select: { id: true, name: true, image: true } },
+      host: { select: { id: true, ...PUBLIC_NAME_SELECT } },
+      guest: { select: { id: true, ...PUBLIC_NAME_SELECT } },
     },
   })
   if (!lobby) return NextResponse.json({ error: 'Lobby not found' }, { status: 404 })
@@ -85,8 +86,9 @@ export async function GET(
     gameMode: lobby.gameMode,
     difficulty: lobby.difficulty,
     youAreHost: lobby.hostId === userId,
-    host: lobby.host,
-    guest: lobby.guest,
+    // Alias or first name only, never a last name; no profile photos (W3).
+    host: lobby.host ? { id: lobby.host.id, name: studentPublicName(lobby.host), image: null } : null,
+    guest: lobby.guest ? { id: lobby.guest.id, name: studentPublicName(lobby.guest), image: null } : null,
     currentMatch,
     lastMatchId: lobby.lastMatchId,
     closedAt: lobby.closedAt,

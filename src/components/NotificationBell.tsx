@@ -2,7 +2,7 @@
 
 import Link from 'next/link'
 import { useEffect, useRef, useState, useCallback } from 'react'
-import { Megaphone } from 'lucide-react'
+import { Megaphone, Users, TrendingUp, Award, Swords } from 'lucide-react'
 import AvatarDisplay from './AvatarDisplay'
 import type { AvatarData } from '@/types/avatar'
 import { publicDisplayName } from '@/lib/display-name'
@@ -47,11 +47,90 @@ interface AnnouncementItem {
   unread: boolean
 }
 
+/** W11 (plan E7): guest-played | friend-passed | season-reward. Names are public names. */
+interface SocialItem {
+  kind: 'social'
+  id: string
+  type: string
+  refId: string
+  payload: Record<string, unknown>
+  timestamp: string
+}
+
 interface NotificationPayload {
   incoming: IncomingItem[]
   completed: CompletedItem[]
   announcements?: AnnouncementItem[]
+  social?: SocialItem[]
   latestTimestamp: number
+}
+
+function socialView(item: SocialItem): { href: string; icon: React.ReactNode; text: React.ReactNode; badge?: string } | null {
+  const p = item.payload
+  const num = (v: unknown) => (typeof v === 'number' ? v : null)
+  const str = (v: unknown) => (typeof v === 'string' ? v : null)
+  if (item.type === 'guest-played') {
+    const plays = num(p.plays) ?? 1
+    return {
+      href: `/competitive/async/${item.refId}`,
+      icon: <Users className="w-4 h-4 text-accent" aria-hidden />,
+      text: (
+        <>
+          {plays > 1 ? `${plays} guests played` : 'A guest played'} your challenge
+          {num(p.guestScore) != null && num(p.total) != null ? ` (latest: ${num(p.guestScore)}/${num(p.total)})` : ''}
+        </>
+      ),
+    }
+  }
+  if (item.type === 'friend-passed') {
+    return {
+      href: '/competitive',
+      icon: <TrendingUp className="w-4 h-4 text-accent" aria-hidden />,
+      text: (
+        <>
+          <span className="font-semibold">{str(p.friendName) ?? 'A friend'}</span> passed your score this week
+          {num(p.theirs) != null && num(p.mine) != null ? ` (${num(p.theirs)} to ${num(p.mine)})` : ''}
+        </>
+      ),
+      badge: 'Play',
+    }
+  }
+  if (item.type === 'season-reward') {
+    return {
+      href: '/competitive',
+      icon: <Award className="w-4 h-4 text-accent" aria-hidden />,
+      text: <>You earned the {str(p.rewardName) ?? 'season'} reward for {str(p.seasonName) ?? 'the season'}</>,
+    }
+  }
+  // W19 squad challenges (src/lib/squad-challenges). Names are public names.
+  if (item.type === 'squad-challenge' && str(p.squadId)) {
+    return {
+      href: `/squads/${str(p.squadId)}/challenges/${item.refId}`,
+      icon: <Swords className="w-4 h-4 text-accent" aria-hidden />,
+      text: (
+        <>
+          <span className="font-semibold">{str(p.fromName) ?? 'A squadmate'}</span> challenged {str(p.squadName) ?? 'your squad'}
+          {num(p.score) != null && num(p.total) != null ? ` (${num(p.score)}/${num(p.total)} to beat)` : ''}
+        </>
+      ),
+      badge: 'Play',
+    }
+  }
+  if (item.type === 'squad-challenge-result' && str(p.squadId)) {
+    const plays = num(p.plays) ?? 1
+    return {
+      href: `/squads/${str(p.squadId)}/challenges/${item.refId}`,
+      icon: <Swords className="w-4 h-4 text-accent" aria-hidden />,
+      text: (
+        <>
+          <span className="font-semibold">{str(p.playerName) ?? 'A squadmate'}</span> played your squad challenge
+          {num(p.score) != null && num(p.total) != null ? ` (${num(p.score)}/${num(p.total)})` : ''}
+          {plays > 1 ? `. ${plays} have played` : ''}
+        </>
+      ),
+    }
+  }
+  return null
 }
 
 const SEEN_KEY = 'challenge-notifications-last-seen'
@@ -126,8 +205,8 @@ export function NotificationBell() {
     }
   }, [])
 
-  const items: Array<IncomingItem | CompletedItem | AnnouncementItem> = data
-    ? [...data.incoming, ...data.completed, ...(data.announcements ?? [])].sort(
+  const items: Array<IncomingItem | CompletedItem | AnnouncementItem | SocialItem> = data
+    ? [...data.incoming, ...data.completed, ...(data.announcements ?? []), ...(data.social ?? [])].sort(
         (a, b) => new Date(b.timestamp).getTime() - new Date(a.timestamp).getTime()
       )
     : []
@@ -196,6 +275,28 @@ export function NotificationBell() {
           ) : (
             <ul className="divide-y divide-gray-100 dark:divide-gray-800">
               {items.slice(0, 15).map(item => {
+                if (item.kind === 'social') {
+                  const v = socialView(item)
+                  if (!v) return null
+                  return (
+                    <li key={`s-${item.id}`}>
+                      <Link
+                        href={v.href}
+                        onClick={() => setOpen(false)}
+                        className="flex items-start gap-3 px-4 py-3 hover:bg-gray-50 dark:hover:bg-gray-800/50 transition-colors"
+                      >
+                        <div className="w-9 h-9 shrink-0 rounded-full bg-accent-subtle dark:bg-accent-light/20 flex items-center justify-center">{v.icon}</div>
+                        <div className="flex-1 min-w-0">
+                          <p className="text-sm text-gray-900 dark:text-white">{v.text}</p>
+                          <p className="text-xs text-gray-500 dark:text-gray-400">{relativeTime(item.timestamp)}</p>
+                        </div>
+                        {v.badge && (
+                          <span className="shrink-0 text-xs font-semibold px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-700 dark:bg-emerald-900/40 dark:text-emerald-300">{v.badge}</span>
+                        )}
+                      </Link>
+                    </li>
+                  )
+                }
                 if (item.kind === 'announcement') {
                   return (
                     <li key={`a-${item.id}`}>

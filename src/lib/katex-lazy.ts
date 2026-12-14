@@ -7,6 +7,21 @@
  */
 
 let katexModule: typeof import('katex') | null = null
+let loading: Promise<void> | null = null
+
+/** Load the npm KaTeX module once (concurrent callers share one import). */
+function ensureKatex(): Promise<void> {
+  if (katexModule) return Promise.resolve()
+  if (!loading) {
+    loading = import('katex').then((mod) => {
+      katexModule = mod
+    }).catch((err) => {
+      loading = null
+      throw err
+    })
+  }
+  return loading
+}
 
 interface KatexOptions {
   displayMode?: boolean
@@ -23,10 +38,8 @@ export async function renderKatex(
   expression: string,
   options?: KatexOptions,
 ): Promise<string> {
-  if (!katexModule) {
-    katexModule = await import('katex')
-  }
-  return katexModule.default.renderToString(expression, {
+  await ensureKatex()
+  return katexModule!.default.renderToString(expression, {
     throwOnError: false,
     ...options,
   })
@@ -52,7 +65,5 @@ export function renderKatexSync(
  * Useful to eagerly warm the cache in a useEffect.
  */
 export async function preloadKatex(): Promise<void> {
-  if (!katexModule) {
-    katexModule = await import('katex')
-  }
+  await ensureKatex()
 }

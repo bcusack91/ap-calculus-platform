@@ -63,7 +63,7 @@ export default function AssignmentResults({
   const [feedbackFor, setFeedbackFor] = useState<SubmissionRow | null>(null)
 
   if (!stats) {
-    return <p className="text-xs text-gray-400 mt-3">Loading results…</p>
+    return <p className="text-xs text-gray-600 dark:text-gray-400 mt-3">Loading results…</p>
   }
 
   const total = stats.notStarted + stats.inProgress + stats.completed
@@ -141,7 +141,7 @@ export default function AssignmentResults({
                         <p className="font-medium text-gray-900 dark:text-white">
                           {s.student.name || 'Unnamed student'}
                         </p>
-                        <p className="text-xs text-gray-400">{s.student.email}</p>
+                        <p className="text-xs text-gray-600 dark:text-gray-400">{s.student.email}</p>
                       </td>
                       <td className="text-center py-2 px-3">
                         <span className={`inline-flex px-2 py-0.5 rounded-full text-xs font-medium ${chip.cls}`}>

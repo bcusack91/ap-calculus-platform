@@ -5,6 +5,8 @@ import { generateMatchQuestions, matchQuestionCount, SPEED_RACE_POOL_SIZE, type 
 import { paceMatchQuestions } from '@/lib/bot-pacing-server'
 import type { Prisma } from '@prisma/client'
 import { classroomRole } from '@/lib/class-pool-server'
+import { PRACTICE_BOT_ACCOUNTS } from '@/lib/ai-opponent'
+import { requirePlayableNameByEmail } from '@/lib/name-gate-server'
 
 /**
  * Create a practice match against an AI opponent
@@ -19,6 +21,9 @@ export async function POST(req: NextRequest) {
     if (!session?.user?.email) {
       return NextResponse.json({ error: 'Unauthorized' }, { status: 401 })
     }
+    // W3: a flagged/inappropriate public name must be changed before playing.
+    const nameGate = await requirePlayableNameByEmail(session.user.email)
+    if (nameGate) return nameGate
 
     const body = await req.json()
     let { topicSlug, gameMode } = body
@@ -62,29 +67,40 @@ export async function POST(req: NextRequest) {
       gameMode = pool.gameMode
     }
 
-    // Helper to get or create an AI bot user
-    async function getOrCreateAIBot(email: string, name: string) {
-      let bot = await prisma.user.findUnique({
-        where: { email },
-        include: { competitiveProfile: true }
+    // Get or create a practice-bot account. Bots are flagged at the data level
+    // (isBot + hideFromRankings) so no ranking, league or stat ever counts
+    // them, and their stored names are labelled ("Practice bot · Sam") so the
+    // 2v2 screens never show a bot as a student. Older rows self-heal here.
+    async function getOrCreateAIBot(account: { email: string; name: string }) {
+      const existing = await prisma.user.findUnique({
+        where: { email: account.email },
+        include: { competitiveProfile: true },
       })
-      if (!bot) {
-        bot = await prisma.user.create({
-          data: {
-            email,
-            name,
-            role: 'FREE',
-            competitiveProfile: {
-              create: {
-                competitiveModeUnlocked: true,
-                overallMMR: 1000,
-              }
-            }
-          },
-          include: { competitiveProfile: true }
-        })
+      if (existing) {
+        if (!existing.isBot || !existing.hideFromRankings || existing.name !== account.name) {
+          await prisma.user.update({
+            where: { id: existing.id },
+            data: { isBot: true, hideFromRankings: true, name: account.name },
+          })
+        }
+        return existing
       }
-      return bot
+      return prisma.user.create({
+        data: {
+          email: account.email,
+          name: account.name,
+          role: 'FREE',
+          isBot: true,
+          hideFromRankings: true,
+          competitiveProfile: {
+            create: {
+              competitiveModeUnlocked: true,
+              overallMMR: 1000,
+            },
+          },
+        },
+        include: { competitiveProfile: true },
+      })
     }
 
     // Calculate AI MMR based on difficulty
@@ -108,9 +124,9 @@ export async function POST(req: NextRequest) {
     // ---- TEAM BATTLE: create 3 AI bots + team match ----
     if (gameMode === 'TEAM_BATTLE') {
       const [aiTeammate, aiOpp1, aiOpp2] = await Promise.all([
-        getOrCreateAIBot('ai-teammate@studyai.com', 'AI Teammate'),
-        getOrCreateAIBot('ai-opponent@studyai.com', 'AI Opponent 1'),
-        getOrCreateAIBot('ai-opponent-2@studyai.com', 'AI Opponent 2'),
+        getOrCreateAIBot(PRACTICE_BOT_ACCOUNTS.teammate),
+        getOrCreateAIBot(PRACTICE_BOT_ACCOUNTS.opponent),
+        getOrCreateAIBot(PRACTICE_BOT_ACCOUNTS.opponent2),
       ])
 
       // AI team battle uses the same team-match route (modulo cycling, first-to-15),
@@ -175,16 +191,16 @@ export async function POST(req: NextRequest) {
     }
 
     // ---- Standard 1v1 match ----
-    const aiOpponent = await getOrCreateAIBot('ai-opponent@studyai.com', 'AI Practice Bot')
+    const aiOpponent = await getOrCreateAIBot(PRACTICE_BOT_ACCOUNTS.opponent)
     const questionCount = matchQuestionCount(gameMode)
     const drawn = await generateMatchQuestions(questionCount, topicSlug, completedTopicSlugs, tier)
     // The bot paces itself off these numbers (bot-pacing.ts): the course's
     // exam pacing × item difficulty × item length, stored once here.
     const { questions, pacing } = await paceMatchQuestions(drawn, topicSlug || 'the-unit-circle', gameMode || 'SPEED_RACE')
 
-    // Give the bot a fresh name + avatar for THIS match so it reads as a new
-    // opponent. Stored in gameData (not on the shared bot user) and swapped in
-    // by the match GET for the bot's slot.
+    // Give the bot a fresh labelled name ("Practice bot · Alex") + avatar for
+    // THIS match. Stored in gameData (not on the shared bot user) and swapped
+    // in by the match GET for the bot's slot.
     const { makeRandomAIIdentity } = await import('@/lib/ai-opponent-identity')
     const aiIdentity = await makeRandomAIIdentity()
 

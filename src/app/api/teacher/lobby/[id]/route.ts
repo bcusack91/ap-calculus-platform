@@ -3,6 +3,7 @@ import { auth } from '@/lib/auth'
 import { prisma } from '@/lib/prisma'
 import { requireTeacher, requireLobbyHost } from '@/lib/teacher-auth'
 import { closeIfTimeIsUp } from '@/lib/lobby-expiry'
+import { isStaffRole, studentPublicName, PUBLIC_NAME_SELECT } from '@/lib/display-name'
 
 interface Ctx { params: Promise<{ id: string }> }
 
@@ -15,11 +16,11 @@ export async function GET(_req: NextRequest, { params }: Ctx) {
   const stored = await prisma.teacherLobby.findUnique({
     where: { id },
     include: {
-      teacher: { select: { id: true, name: true, email: true } },
+      teacher: { select: { id: true, email: true, ...PUBLIC_NAME_SELECT } },
       classroom: { select: { id: true, name: true } },
       participants: {
         orderBy: { joinedAt: 'asc' },
-        include: { user: { select: { id: true, name: true, email: true, image: true } } },
+        include: { user: { select: { id: true, email: true, image: true, ...PUBLIC_NAME_SELECT } } },
       },
     },
   })
@@ -49,8 +50,23 @@ export async function GET(_req: NextRequest, { params }: Ctx) {
 
   // Never leak questionPool (contains correctAnswer indices) over this endpoint —
   // students fetch the safe version from /play.
-  const { questionPool: _omit, ...safeLobby } = lobby
+  const { questionPool: _omit, ...rawLobby } = lobby
   void _omit
+  // Names (W3, owner rule 2026-12-14): the class's own adult teacher sees full
+  // names and emails; everyone else (classmates, and student hosts of open
+  // lobbies) sees alias / first names only, with no emails or photos.
+  const fullView = isTeacher && !lobby.studentHosted && isStaffRole(lobby.teacher.role)
+  const userView = (u: typeof lobby.teacher & { image?: string | null }) =>
+    fullView
+      ? { id: u.id, name: u.name, email: u.email, image: u.image ?? null }
+      : { id: u.id, name: studentPublicName(u), email: null, image: null }
+  const safeLobby = {
+    ...rawLobby,
+    teacher: isStaffRole(lobby.teacher.role) || lobby.teacher.id === session.user.id
+      ? { id: lobby.teacher.id, name: lobby.teacher.name, email: fullView ? lobby.teacher.email : null }
+      : { id: lobby.teacher.id, name: studentPublicName(lobby.teacher), email: null },
+    participants: lobby.participants.map((p) => ({ ...p, user: userView(p.user) })),
+  }
   return NextResponse.json({ lobby: safeLobby, isTeacher })
 }
 

@@ -57,7 +57,7 @@ const features = [
       </svg>
     ),
     color: 'from-red-500 to-rose-500',
-    stats: '6 units · 4 variations',
+    stats: '9 periods · 4 variations',
   },
   {
     title: 'Flashcards',
@@ -191,6 +191,7 @@ export default function ApUsHistoryHub() {
         accentFrom="red"
         accentTo="rose"
       />
+      <CourseToolGrid courseSlug="ap-us-history" />
 
       {/* Features Grid */}
       <section className="container pb-12">
@@ -206,7 +207,7 @@ export default function ApUsHistoryHub() {
                   <div className={`flex h-12 w-12 items-center justify-center rounded-xl bg-gradient-to-r text-white ${f.color}`}>
                     {f.icon}
                   </div>
-                  <span className="text-xs font-medium text-gray-400">{f.stats}</span>
+                  <span className="text-xs font-medium text-gray-600 dark:text-gray-400">{f.stats}</span>
                 </div>
                 <h3 className="mb-1 text-lg font-bold text-gray-900 group-hover:text-red-600 dark:text-white dark:group-hover:text-red-400">
                   {f.title}
@@ -287,7 +288,6 @@ export default function ApUsHistoryHub() {
           </div>
         </div>
       </section>
-      <CourseToolGrid courseSlug="ap-us-history" />
     </div>
   )
 }

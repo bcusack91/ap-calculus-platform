@@ -5,6 +5,7 @@ import { pruneEffects } from '@/lib/chaos-powerups'
 import { emptyLobbyChaos, type LobbyPlayerChaos } from '@/lib/lobby-chaos'
 import { closeIfTimeIsUp } from '@/lib/lobby-expiry'
 import { isFreeForAll, rankPlayers, teamTotals } from '@/lib/lobby-standings'
+import { isStaffRole, studentPublicName, PUBLIC_NAME_SELECT } from '@/lib/display-name'
 
 interface Ctx { params: Promise<{ id: string }> }
 
@@ -40,7 +41,7 @@ export async function GET(req: NextRequest, { params }: Ctx) {
           questionsAnswered: true,
           questionsCorrect: true,
           lastQuestionIndex: true,
-          user: { select: { name: true } },
+          user: { select: PUBLIC_NAME_SELECT },
         },
       },
     },
@@ -96,9 +97,11 @@ export async function GET(req: NextRequest, { params }: Ctx) {
     }
   }
 
+  const fullNames = isTeacher && !lobby.studentHosted && isStaffRole(session.user.role)
   const roster = lobby.participants.map((p) => ({
     id: p.id,
-    name: p.user.name || 'Student',
+    // Full names only for the class's own adult teacher (W3); others see alias / first name.
+    name: fullNames ? p.user.name || 'Student' : studentPublicName(p.user),
     team: p.team,
     score: p.score,
     questionsCorrect: p.questionsCorrect,

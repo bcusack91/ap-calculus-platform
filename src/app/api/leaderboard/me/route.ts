@@ -1,5 +1,5 @@
 import { NextResponse } from 'next/server'
-import { REAL_PLAYER_PROFILE } from '@/lib/ai-opponent'
+import { isPubliclyRankable, publicRankedProfileWhere } from '@/lib/ai-opponent'
 import { prisma } from '@/lib/prisma'
 import { auth } from '@/lib/auth'
 
@@ -16,21 +16,35 @@ export async function GET() {
       return NextResponse.json({ ranked: false })
     }
 
-    const profile = await prisma.competitiveProfile.findUnique({
-      where: { userId: session.user.id },
-      select: { overallMMR: true, rank: true, totalMatches: true },
+    const user = await prisma.user.findUnique({
+      where: { id: session.user.id },
+      select: {
+        id: true,
+        email: true,
+        isBot: true,
+        hideFromRankings: true,
+        isDemo: true,
+        birthYear: true,
+        competitiveProfile: { select: { overallMMR: true, rank: true, totalMatches: true } },
+      },
     })
+    const profile = user?.competitiveProfile
 
-    // Mirror the leaderboard page's query: only profiles with >= 1 match are
-    // ranked, ordered by overallMMR desc.
-    if (!profile || profile.totalMatches < 1) {
+    // Mirror the leaderboard query: only public players with >= 1 match are
+    // ranked, ordered by overallMMR desc. Hidden and under-13 accounts are
+    // never on the public list, so they get no position (the page shows
+    // them their own progress privately instead).
+    if (!user || !profile || profile.totalMatches < 1) {
       return NextResponse.json({ ranked: false })
+    }
+    if (!isPubliclyRankable(user)) {
+      return NextResponse.json({ ranked: false, private: true, mmr: profile.overallMMR, rank: profile.rank })
     }
 
     // Position = players strictly above this MMR + 1 (ties share a position,
     // which is the friendliest reading for the viewer).
     const higher = await prisma.competitiveProfile.count({
-      where: { totalMatches: { gte: 1 }, overallMMR: { gt: profile.overallMMR }, ...REAL_PLAYER_PROFILE },
+      where: { totalMatches: { gte: 1 }, overallMMR: { gt: profile.overallMMR }, ...publicRankedProfileWhere() },
     })
 
     return NextResponse.json({

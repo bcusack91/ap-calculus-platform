@@ -184,6 +184,7 @@ export default function APPhysics1Hub() {
         accentFrom="blue"
         accentTo="cyan"
       />
+      <CourseToolGrid courseSlug="ap-physics-1" />
 
       <section className="container pb-12">
         <div className="mx-auto max-w-5xl">
@@ -192,7 +193,7 @@ export default function APPhysics1Hub() {
               <Link key={f.title} href={f.href} className="group rounded-2xl border border-gray-200 bg-white p-6 shadow-sm transition hover:shadow-lg dark:border-gray-700 dark:bg-gray-800">
                 <div className="mb-4 flex items-center justify-between">
                   <div className={`flex h-12 w-12 items-center justify-center rounded-xl bg-gradient-to-r text-white ${f.color}`}>{f.icon}</div>
-                  <span className="text-xs font-medium text-gray-400">{f.stats}</span>
+                  <span className="text-xs font-medium text-gray-600 dark:text-gray-400">{f.stats}</span>
                 </div>
                 <h3 className="mb-1 text-lg font-bold text-gray-900 group-hover:text-blue-600 dark:text-white dark:group-hover:text-blue-400">{f.title}</h3>
                 <p className="text-sm text-gray-600 dark:text-gray-400">{f.description}</p>
@@ -259,7 +260,6 @@ export default function APPhysics1Hub() {
           </div>
         </div>
       </section>
-      <CourseToolGrid courseSlug="ap-physics-1" />
     </div>
   )
 }

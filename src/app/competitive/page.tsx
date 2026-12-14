@@ -7,6 +7,7 @@ import Link from 'next/link'
 import { Swords, Gamepad2, Lock, School, Inbox, Hourglass, CheckCircle2, Check, ChevronRight, ArrowDown, Trophy, BookOpen, ListChecks, ClipboardCheck, Sparkles } from 'lucide-react'
 import { PowerUpShop } from '@/components/PowerUps'
 import { ChallengeAFriend } from '@/components/ChallengeAFriend'
+import SeasonBanner from '@/components/SeasonBanner'
 import AchievementBanner from '@/components/AchievementBanner'
 import { COMPETITIVE_COURSE_CATEGORIES } from '@/lib/competitive-catalog'
 import HelpLink, { HELP_ARTICLES } from '@/components/HelpLink'
@@ -326,6 +327,8 @@ export default function CompetitivePage() {
         </header>
 
         {profile && <PlayerCard profile={profile} name={playerName} userId={session.user?.id} />}
+
+        <SeasonBanner showNext />
 
         {/* Actionable first: challenges waiting on THIS student */}
         {profile && awaitingResponse.length > 0 && (

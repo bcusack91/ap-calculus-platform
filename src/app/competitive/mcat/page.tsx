@@ -6,6 +6,7 @@ import { useSession } from 'next-auth/react'
 import { GAME_MODE_CARDS } from '@/lib/competitive-modes'
 import AsyncChallengeButton from '@/components/AsyncChallengeButton'
 import QueueSearchPanel, { QUEUE_POLL_TIMEOUT_SEC } from '@/components/competitive/QueueSearchPanel'
+import RivalButton, { rivalModeSupported } from '@/components/competitive/RivalButton'
 import { toBankSlugs } from '@/lib/mcat-topic-map'
 import { ChevronDown, ChevronRight, Check, Shuffle, Users, Bot, Info } from 'lucide-react'
 
@@ -236,7 +237,7 @@ function McatCompetitiveInner() {
           <button onClick={() => router.push('/competitive')} className="text-sm text-accent hover:underline mb-2">← All courses</button>
           <h1 className="text-3xl font-bold text-gray-900 dark:text-white">🩺 MCAT Competitive</h1>
           <p className="text-gray-600 dark:text-gray-400 mt-1">
-            Pick any mix of sections, subject areas, or individual subtopics — then race an opponent.
+            Pick any mix of sections, subject areas, or individual subtopics, then race an opponent.
             {data && <> <span className="font-semibold">{data.totalQuestions}</span> questions available.</>}
           </p>
         </div>
@@ -245,7 +246,7 @@ function McatCompetitiveInner() {
 
         {assignedNotice && (
           <div className="mb-4 rounded-lg bg-amber-50 dark:bg-amber-900/20 border border-amber-200 dark:border-amber-800 px-4 py-2 text-sm text-amber-800 dark:text-amber-200" role="status">
-            Some assigned topics aren&rsquo;t available in competitive play — pick from the list below.
+            Some assigned topics aren&rsquo;t available in competitive play. Pick from the list below.
           </div>
         )}
 
@@ -267,7 +268,7 @@ function McatCompetitiveInner() {
           )}
           {selected.length > 0 && selectedQuestionCount < 10 && (
             <p className="mt-2 text-xs text-amber-700 dark:text-amber-300">
-              Only {selectedQuestionCount} question{selectedQuestionCount === 1 ? '' : 's'} in this pool — a match needs 10, so
+              Only {selectedQuestionCount} question{selectedQuestionCount === 1 ? '' : 's'} in this pool. A match needs 10, so
               questions will repeat. Select more subtopics (or a whole area) for a full match.
             </p>
           )}
@@ -376,8 +377,8 @@ function McatCompetitiveInner() {
         {/* Actions */}
         {!inQueue && queueTimedOut && (
           <div className="mb-4 rounded-xl border border-amber-200 bg-amber-50 p-3 text-sm text-amber-800 dark:border-amber-700/50 dark:bg-amber-900/20 dark:text-amber-300">
-            No opponent found — you left the queue after {Math.round(QUEUE_POLL_TIMEOUT_SEC / 60)} minutes.
-            Try Practice vs AI or send an async challenge below.
+            No opponent found, so you left the queue after {Math.round(QUEUE_POLL_TIMEOUT_SEC / 60)} minutes.
+            Play your AI Rival or a practice bot, or send a challenge link below.
           </div>
         )}
         {inQueue ? (
@@ -386,6 +387,7 @@ function McatCompetitiveInner() {
               position={queueStatus?.position}
               estimatedWait={queueStatus?.estimatedWait}
               onCancel={leaveQueue}
+              scriptedFallback={rivalModeSupported(selectedMode)}
               fallbackAfterSec={
                 (queuedSlug ?? effectiveSlug).startsWith(MULTI_PREFIX) ? COMPOSITE_QUEUE_FALLBACK_SEC : undefined
               }
@@ -395,7 +397,7 @@ function McatCompetitiveInner() {
                     onClick={async () => { await leaveQueue(); void playAI() }}
                     className="inline-flex items-center gap-2 rounded-lg border-2 border-accent px-5 py-2.5 text-sm font-semibold text-accent-hover dark:text-accent-muted transition-colors hover:bg-accent-subtle dark:hover:bg-accent-light/20"
                   >
-                    <Bot className="w-4 h-4" aria-hidden /> Practice vs AI instead
+                    <Bot className="w-4 h-4" aria-hidden /> Play a practice bot now
                   </button>
                 </div>
               }
@@ -408,20 +410,20 @@ function McatCompetitiveInner() {
           <div>
             <p className="mb-3 flex items-start gap-2 text-sm text-gray-600 dark:text-gray-400" role="note">
               <Info className="mt-0.5 w-4 h-4 flex-shrink-0 text-accent" aria-hidden />
-              Custom topic mixes rarely match live — race the AI or send an async challenge.
+              Custom topic mixes rarely match live: play your AI Rival or a practice bot, or send a challenge link.
             </p>
             <div className="flex flex-wrap gap-3">
               <button onClick={playAI} className="inline-flex items-center gap-2 rounded-lg bg-gradient-to-r from-accent to-accent-secondary px-6 py-3 text-sm font-semibold text-white shadow-lg hover:shadow-xl transition-all">
-                <Bot className="w-4 h-4" aria-hidden /> Practice vs AI
+                <Bot className="w-4 h-4" aria-hidden /> Practice bot
               </button>
               <AsyncChallengeButton topicSlug={effectiveSlug} />
-              <button onClick={() => void joinQueue()} className="inline-flex items-center gap-2 rounded-lg border border-gray-300 dark:border-gray-600 px-5 py-3 text-sm font-semibold text-gray-700 dark:text-gray-300 hover:bg-gray-50 dark:hover:bg-gray-700" title="Live matchmaking pairs on exact topic mixes — expect a wait">
+              <button onClick={() => void joinQueue()} className="inline-flex items-center gap-2 rounded-lg border border-gray-300 dark:border-gray-600 px-5 py-3 text-sm font-semibold text-gray-700 dark:text-gray-300 hover:bg-gray-50 dark:hover:bg-gray-700" title="Live matchmaking pairs on exact topic mixes, so expect a wait">
                 <Users className="w-4 h-4" aria-hidden /> Find opponent
               </button>
               <button
                 onClick={() => { setSelected([]); void joinQueue(data?.allSlug ?? 'mcat') }}
                 className="inline-flex items-center gap-2 rounded-lg border border-gray-300 dark:border-gray-600 px-5 py-3 text-sm font-semibold text-gray-700 dark:text-gray-300 hover:bg-gray-50 dark:hover:bg-gray-700"
-                title="Queue across the entire MCAT — the mix live opponents actually play"
+                title="Queue across the entire MCAT®: the mix live opponents actually play"
               >
                 <Shuffle className="w-4 h-4" aria-hidden /> Full exam mix
               </button>
@@ -433,7 +435,7 @@ function McatCompetitiveInner() {
               <Users className="w-4 h-4" aria-hidden /> Find opponent
             </button>
             <button onClick={playAI} className="inline-flex items-center gap-2 rounded-lg border-2 border-accent px-6 py-3 text-sm font-semibold text-accent-hover dark:text-accent-muted hover:bg-accent-subtle dark:hover:bg-accent-light/20 transition-colors">
-              <Bot className="w-4 h-4" aria-hidden /> Practice vs AI
+              <Bot className="w-4 h-4" aria-hidden /> Practice bot
             </button>
             <AsyncChallengeButton topicSlug={effectiveSlug} />
             <button
@@ -445,6 +447,7 @@ function McatCompetitiveInner() {
             </button>
           </div>
         )}
+        {!inQueue && <RivalButton topicSlug={effectiveSlug} gameMode={selectedMode} className="mt-3 max-w-md" />}
       </div>
     </div>
   )

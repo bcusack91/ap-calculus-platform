@@ -1,5 +1,6 @@
 'use client'
 
+import { Bot } from 'lucide-react'
 import type { PoolMatchView, PoolPlayerView, PoolStateView } from '@/lib/class-pool-server'
 
 /**
@@ -13,7 +14,9 @@ const MODE_ICON: Record<string, string> = { SPEED_RACE: '⚡', ACCURACY_CHALLENG
 function PlayerName({ p, viewerId }: { p: PoolPlayerView; viewerId: string }) {
   return (
     <span className={p.id === viewerId ? 'font-bold text-accent' : undefined}>
-      {p.isBot && <span aria-hidden>🤖 </span>}
+      {p.isBot && (
+        <Bot className="mr-0.5 inline h-3.5 w-3.5 -translate-y-px text-muted-foreground" aria-hidden />
+      )}
       {p.name}
       {p.isTeacher && <span className="ml-1 rounded bg-accent-subtle px-1 py-px text-[10px] font-bold uppercase tracking-wide text-accent">Teacher</span>}
       {p.id === viewerId && <span className="sr-only"> (you)</span>}

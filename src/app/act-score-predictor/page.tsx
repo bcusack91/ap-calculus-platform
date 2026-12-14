@@ -11,7 +11,7 @@ export default function Page() {
       maxScore={36}
       scoreLabel="out of 36"
       accent="red"
-      practiceLink={{ href: '/act-practice', label: 'Take Practice Test' }}
+      practiceLink={{ href: '/act-practice/full-length', label: 'Take a Full-Length Test' }}
       diagnosticLink={{ href: '/act-diagnostic', label: 'Take Diagnostic' }}
     />
   )

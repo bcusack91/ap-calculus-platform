@@ -4,6 +4,7 @@ import { notFound, redirect } from 'next/navigation'
 import { prisma } from '@/lib/prisma'
 import { auth } from '@/lib/auth'
 import { getDiagnosticLabel, getDiagnosticRoute } from '@/lib/diagnostic-challenge-utils'
+import { studentPublicName, PUBLIC_NAME_SELECT } from '@/lib/display-name'
 
 export async function generateMetadata({ params }: { params: Promise<{ token: string }> }): Promise<Metadata> {
   const { token } = await params
@@ -14,7 +15,7 @@ export async function generateMetadata({ params }: { params: Promise<{ token: st
       creatorScore: true,
       creatorCorrect: true,
       creatorTotal: true,
-      creatorName: true,
+      creator: { select: PUBLIC_NAME_SELECT },
     },
   })
 
@@ -26,8 +27,10 @@ export async function generateMetadata({ params }: { params: Promise<{ token: st
   }
 
   const subject = getDiagnosticLabel(challenge.diagnosticCategory)
-  const title = `${challenge.creatorName} challenged you to ${subject}!`
-  const description = `${challenge.creatorName} scored ${challenge.creatorScore}% (${challenge.creatorCorrect}/${challenge.creatorTotal}) on the ${subject} diagnostic. Can you beat them? Take the same test and find out.`
+  // Public page: alias or first name only (no last names, owner rule 2026-12-14).
+  const creatorName = studentPublicName(challenge.creator)
+  const title = `${creatorName} challenged you to ${subject}!`
+  const description = `${creatorName} scored ${challenge.creatorScore}% (${challenge.creatorCorrect}/${challenge.creatorTotal}) on the ${subject} diagnostic. Can you beat them? Take the same test and find out.`
 
   return {
     title,
@@ -53,7 +56,8 @@ export default async function ChallengePage({ params }: { params: Promise<{ toke
     prisma.diagnosticChallenge.findUnique({
       where: { token },
       include: {
-        entries: true,
+        creator: { select: PUBLIC_NAME_SELECT },
+        entries: { include: { user: { select: PUBLIC_NAME_SELECT } } },
       },
     }),
     auth(),
@@ -62,6 +66,8 @@ export default async function ChallengePage({ params }: { params: Promise<{ toke
   if (!challenge) {
     notFound()
   }
+  // Public page: alias or first name only (no last names, owner rule 2026-12-14).
+  const creatorName = studentPublicName(challenge.creator)
 
   // Privacy gate: participants_only requires sign-in + a submitted entry (or being the creator)
   if (challenge.visibility === 'participants_only') {
@@ -82,7 +88,7 @@ export default async function ChallengePage({ params }: { params: Promise<{ toke
             <div className="mx-auto max-w-3xl">
               <h1 className="mb-2 text-3xl font-bold text-gray-900 dark:text-white">Diagnostic Challenge</h1>
               <p className="mb-6 text-sm text-gray-600 dark:text-gray-300">
-                {challenge.creatorName} challenged friends on {diagnosticLabel} (Form {challenge.diagnosticForm}).
+                {creatorName} challenged friends on {diagnosticLabel} (Form {challenge.diagnosticForm}).
               </p>
               <div className="rounded-2xl border border-indigo-200 bg-indigo-50 p-6 dark:border-indigo-800 dark:bg-indigo-900/20">
                 <p className="mb-1 text-base font-semibold text-indigo-900 dark:text-indigo-200">🔒 Leaderboard locked</p>
@@ -116,7 +122,7 @@ export default async function ChallengePage({ params }: { params: Promise<{ toke
 
   const leaderboard = [
     {
-      name: challenge.creatorName,
+      name: creatorName,
       score: challenge.creatorScore,
       correct: challenge.creatorCorrect,
       total: challenge.creatorTotal,
@@ -126,7 +132,7 @@ export default async function ChallengePage({ params }: { params: Promise<{ toke
       userId: challenge.creatorId,
     },
     ...challenge.entries.map((entry) => ({
-      name: entry.displayName,
+      name: studentPublicName(entry.user),
       score: entry.score,
       correct: entry.correct,
       total: entry.total,
@@ -166,7 +172,7 @@ export default async function ChallengePage({ params }: { params: Promise<{ toke
             </span>
           </div>
           <p className="mb-1 text-sm text-gray-600 dark:text-gray-300">
-            {challenge.creatorName} challenged friends on {diagnosticLabel} (Form {challenge.diagnosticForm}).
+            {creatorName} challenged friends on {diagnosticLabel} (Form {challenge.diagnosticForm}).
           </p>
           <p className="mb-6 text-xs text-gray-500 dark:text-gray-400">
             Avg score: <strong>{avgScore}%</strong> · Expires {challenge.expiresAt.toLocaleString()}

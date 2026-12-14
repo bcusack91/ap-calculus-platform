@@ -17,13 +17,15 @@ import {
 
 /** Deck sizes in the committed export mirror (topics, cards). */
 const EXPECTED: Record<string, { topics: number; cards: number }> = {
-  'mcat-prep': { topics: 121, cards: 5306 },
-  'ap-chemistry': { topics: 41, cards: 316 },
+  // Dec 2026 overhaul: 23 MCAT parent/subtopic duplicate cards removed, and one
+  // AP Chemistry and one AP Precalculus card split in two.
+  'mcat-prep': { topics: 121, cards: 5283 },
+  'ap-chemistry': { topics: 41, cards: 317 },
   'ap-biology': { topics: 30, cards: 187 },
   'ap-physics-1': { topics: 28, cards: 261 },
   'ap-calculus-ab': { topics: 38, cards: 315 },
   'ap-calculus-bc': { topics: 20, cards: 126 },
-  'ap-precalculus': { topics: 19, cards: 201 },
+  'ap-precalculus': { topics: 19, cards: 202 },
 }
 
 describe('exam-yield artifact integrity', () => {

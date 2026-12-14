@@ -4,6 +4,8 @@ import { prisma } from '@/lib/prisma'
 import { generateMatchQuestions, type MatchTier } from '@/lib/competitive-utils'
 import { paceAsyncChallenge } from '@/lib/bot-pacing-server'
 import { clampAsyncLimit } from '@/lib/bot-pacing'
+import { requirePlayableName } from '@/lib/name-gate-server'
+import { toPublicUser, PUBLIC_USER_SELECT } from '@/lib/display-name'
 
 /**
  * POST — Create a new async challenge (challenger starts playing immediately)
@@ -16,6 +18,9 @@ export async function POST(request: NextRequest) {
     if (!session?.user?.id) {
       return NextResponse.json({ error: 'Unauthorized' }, { status: 401 })
     }
+    // W3: a flagged/inappropriate public name must be changed before playing.
+    const nameGate = await requirePlayableName(session.user.id)
+    if (nameGate) return nameGate
 
     const body = await request.json()
     const { topicSlug, questionCount = 10, timeLimit, recipientId } = body
@@ -82,7 +87,7 @@ export async function GET() {
       prisma.asyncChallenge.findMany({
         where: { challengerId: session.user.id },
         include: {
-          recipient: { select: { id: true, name: true, image: true, avatarData: true } },
+          recipient: { select: PUBLIC_USER_SELECT },
         },
         orderBy: { createdAt: 'desc' },
         take: 20,
@@ -90,7 +95,7 @@ export async function GET() {
       prisma.asyncChallenge.findMany({
         where: { recipientId: session.user.id },
         include: {
-          challenger: { select: { id: true, name: true, image: true, avatarData: true } },
+          challenger: { select: PUBLIC_USER_SELECT },
         },
         orderBy: { createdAt: 'desc' },
         take: 20,
@@ -105,9 +110,10 @@ export async function GET() {
       recipientAnswers: undefined,
     })
 
+    // Peer names: alias or first name only, no profile photos (W3).
     return NextResponse.json({
-      sent: sent.map(c => sanitize(c as unknown as Record<string, unknown>)),
-      received: received.map(c => sanitize(c as unknown as Record<string, unknown>)),
+      sent: sent.map(c => sanitize({ ...c, recipient: toPublicUser(c.recipient) } as unknown as Record<string, unknown>)),
+      received: received.map(c => sanitize({ ...c, challenger: toPublicUser(c.challenger) } as unknown as Record<string, unknown>)),
     })
   } catch (error) {
     console.error('Error fetching async challenges:', error)

@@ -82,7 +82,7 @@ export function ActiveTimeChart({ activeTime, days }: { activeTime: ActiveTimeSu
           <li key={s.key} className="inline-flex items-center gap-1.5">
             <Swatch className={s.fill} />
             {s.label}
-            <span className="tabular-nums text-gray-400 dark:text-gray-500">{fmtDuration(activeTime.bySurface[s.key])}</span>
+            <span className="tabular-nums text-gray-600 dark:text-gray-400">{fmtDuration(activeTime.bySurface[s.key])}</span>
           </li>
         ))}
       </ul>
@@ -94,7 +94,7 @@ export function ActiveTimeChart({ activeTime, days }: { activeTime: ActiveTimeSu
             <span className="font-semibold text-gray-900 dark:text-white">{fmtDuration(hoveredDay?.seconds ?? 0)}</span>{' '}
             on {fmtDay(hovered, { weekday: 'short', month: 'short', day: 'numeric' })}
             {hoveredDay &&
-              ' — ' +
+              ': ' +
                 SURFACE_META.filter((s) => (hoveredDay.bySurface[s.key] ?? 0) > 0)
                   .map((s) => `${s.label} ${fmtDuration(hoveredDay.bySurface[s.key] ?? 0)}`)
                   .join(', ')}
@@ -106,7 +106,7 @@ export function ActiveTimeChart({ activeTime, days }: { activeTime: ActiveTimeSu
 
       <div className="flex gap-2 print:hidden">
         {/* y-axis labels */}
-        <div className="relative h-40 w-10 shrink-0 text-right text-[10px] tabular-nums text-gray-400 dark:text-gray-500">
+        <div className="relative h-40 w-10 shrink-0 text-right text-[10px] tabular-nums text-gray-600 dark:text-gray-400">
           {ticks.map((t) => (
             <span key={t} className="absolute right-0" style={{ bottom: `${(t / top) * 100}%`, transform: 'translateY(50%)' }}>
               {t === 0 ? '0' : fmtDuration(t)}
@@ -158,7 +158,7 @@ export function ActiveTimeChart({ activeTime, days }: { activeTime: ActiveTimeSu
             </div>
           </div>
           {/* x-axis labels */}
-          <div className="mt-1 flex gap-[2px] text-[10px] tabular-nums text-gray-400 dark:text-gray-500">
+          <div className="mt-1 flex gap-[2px] text-[10px] tabular-nums text-gray-600 dark:text-gray-400">
             {days.map((day, i) => (
               <span key={day} className="flex-1 overflow-visible whitespace-nowrap text-center">
                 {i % labelEvery === 0 ? fmtDay(day, days.length <= 8 ? { weekday: 'short' } : { month: 'numeric', day: 'numeric' }) : ''}
@@ -313,7 +313,7 @@ function ScoreMultiple({
     <figure className="min-w-0">
       <figcaption className="mb-1 flex items-baseline justify-between gap-2 text-xs">
         <span className="font-semibold text-gray-800 dark:text-gray-200">{series.label}</span>
-        <span className="text-gray-400 dark:text-gray-500 tabular-nums">{series.lo}–{series.hi}</span>
+        <span className="text-gray-600 dark:text-gray-400 tabular-nums">{series.lo}–{series.hi}</span>
       </figcaption>
       <svg viewBox={`0 0 ${W} ${H}`} className="block w-full h-auto overflow-visible" role="img" aria-label={`${series.label} by test`} onMouseLeave={() => setHover(null)}>
         {series.ticks.map((t) => (
@@ -384,12 +384,12 @@ export function McatTrendChart({ trend }: { trend: McatTrendPoint[] }) {
     <div>
       <div className="mb-2 flex flex-wrap items-center justify-between gap-2">
         <KindLegend kinds={[...kinds]} />
-        <span className="text-[11px] text-gray-400 dark:text-gray-500">One point per test, oldest to newest</span>
+        <span className="text-[11px] text-gray-600 dark:text-gray-400">One point per test, oldest to newest</span>
       </div>
       {p && (
         <p className="mb-3 text-xs text-gray-500 dark:text-gray-400 tabular-nums print:hidden" aria-live="polite">
           <span className="font-semibold text-gray-900 dark:text-white">{fmtDay(p.at, { month: 'short', day: 'numeric', year: 'numeric' })}</span>
-          {' · '}{KIND_LABEL[p.kind]}{hover == null ? ' (latest)' : ''} —{' '}
+          {' · '}{KIND_LABEL[p.kind]}{hover == null ? ' (latest)' : ''}:{' '}
           {MCAT_SERIES.map((s) => `${s.key === 'total' ? 'Total' : s.key} ${trendValue(p, s.key) ?? '—'}`).join(' · ')}
           {p.studied && (
             <>
@@ -491,14 +491,14 @@ export function PacingChart({ points, examPace }: { points: PacingPoint[]; examP
                 <span className={`viz-mark block h-3 rounded-r ${SERIES_BG}`} style={{ width: `${(r.avg / max) * 100}%` }} />
                 <span className="ml-2 whitespace-nowrap text-xs tabular-nums text-gray-700 dark:text-gray-200">
                   {r.avg} s
-                  <span className="text-gray-400 dark:text-gray-500"> ({delta > 0 ? '+' : ''}{delta} s)</span>
+                  <span className="text-gray-600 dark:text-gray-400"> ({delta > 0 ? '+' : ''}{delta} s)</span>
                 </span>
               </div>
             </li>
           )
         })}
       </ul>
-      <p className="mt-2 text-[11px] text-gray-400 dark:text-gray-500">
+      <p className="mt-2 text-[11px] text-gray-600 dark:text-gray-400">
         Average seconds per question by section across timed full-lengths and section practice. Longer bars are slower than exam pace.
       </p>
       <button type="button" className={`mt-2 ${TABLE_TOGGLE}`} onClick={() => setShowTable((v) => !v)} aria-expanded={showTable}>

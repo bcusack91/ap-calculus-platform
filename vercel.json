@@ -50,6 +50,22 @@
     {
       "path": "/api/cron/prune-data",
       "schedule": "0 4 * * 1"
+    },
+    {
+      "path": "/api/cron/weekly-leagues",
+      "schedule": "5 0 * * 1"
+    },
+    {
+      "path": "/api/cron/friend-nudges",
+      "schedule": "0 22 * * 5"
+    },
+    {
+      "path": "/api/cron/seasons",
+      "schedule": "30 5 * * *"
+    },
+    {
+      "path": "/api/cron/rival-refit",
+      "schedule": "15 6 * * *"
     }
   ]
 }

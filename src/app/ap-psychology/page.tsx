@@ -54,7 +54,7 @@ const features = [
       </svg>
     ),
     color: 'from-pink-500 to-rose-500',
-    stats: '11 units · 4 variations',
+    stats: '5 units + research methods · 4 variations',
   },
   {
     title: 'Flashcards',
@@ -106,7 +106,7 @@ const features = [
   },
   {
     title: 'Full-Length Practice Exam',
-    description: 'Take a complete, timed AP Psychology practice exam modeled on the revised 2024–25 format: 75 MCQs (90 min) plus 2 FRQs — one Article Analysis Question (AAQ) and one Evidence-Based Question (EBQ) (70 min).',
+    description: 'Take a complete, timed AP Psychology practice exam in the May 2027 format: 75 MCQs (90 min) plus 2 FRQs (70 min): one Article Analysis Question (AAQ) and one Evidence-Based Question (EBQ).',
     href: '/ap-psych-practice',
     icon: (
       <svg className="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -166,6 +166,7 @@ export default function APPsychologyHub() {
         accentFrom="pink"
         accentTo="rose"
       />
+      <CourseToolGrid courseSlug="ap-psychology" />
 
       <section className="container pb-12">
         <div className="mx-auto max-w-5xl"><div className="grid gap-6 sm:grid-cols-2">
@@ -173,7 +174,7 @@ export default function APPsychologyHub() {
             <Link key={f.title} href={f.href} className="group rounded-2xl border border-gray-200 bg-white p-6 shadow-sm transition hover:shadow-lg dark:border-gray-700 dark:bg-gray-800">
               <div className="mb-4 flex items-center justify-between">
                 <div className={`flex h-12 w-12 items-center justify-center rounded-xl bg-gradient-to-r text-white ${f.color}`}>{f.icon}</div>
-                <span className="text-xs font-medium text-gray-400">{f.stats}</span>
+                <span className="text-xs font-medium text-gray-600 dark:text-gray-400">{f.stats}</span>
               </div>
               <h3 className="mb-1 text-lg font-bold text-gray-900 group-hover:text-pink-600 dark:text-white dark:group-hover:text-pink-400">{f.title}</h3>
               <p className="text-sm text-gray-600 dark:text-gray-400">{f.description}</p>
@@ -239,7 +240,6 @@ export default function APPsychologyHub() {
           </div>
         </div>
       </section>
-      <CourseToolGrid courseSlug="ap-psychology" />
     </div>
   )
 }

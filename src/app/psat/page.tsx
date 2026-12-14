@@ -93,6 +93,7 @@ export default function PsatHubPage() {
         accentFrom="indigo"
         accentTo="blue"
       />
+      <CourseToolGrid courseSlug="psat" />
 
       <section className="container pb-16">
         <div className="mx-auto grid max-w-5xl gap-6 sm:grid-cols-2">
@@ -108,7 +109,7 @@ export default function PsatHubPage() {
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d={f.icon} />
                   </svg>
                 </div>
-                <span className="text-xs font-medium text-gray-400">{f.stats}</span>
+                <span className="text-xs font-medium text-gray-600 dark:text-gray-400">{f.stats}</span>
               </div>
               <h3 className="mb-1 text-lg font-bold text-gray-900 group-hover:text-indigo-600 dark:text-white dark:group-hover:text-indigo-400">{f.title}</h3>
               <p className="text-sm text-gray-600 dark:text-gray-400">{f.description}</p>
@@ -168,7 +169,6 @@ export default function PsatHubPage() {
           </div>
         </div>
       </section>
-      <CourseToolGrid courseSlug="psat" />
     </div>
   )
 }

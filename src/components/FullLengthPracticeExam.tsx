@@ -24,7 +24,6 @@ import type { AccentColor } from './PracticeExam'
 import { renderRichText } from '@/lib/render-rich-text'
 import { shuffleOptions } from '@/lib/shuffle-options'
 import { psatTotal, projectionRange as psatProjectionRange } from '@/lib/psat-scoring'
-import { actSectionScaled, actComposite, projectionRange as actProjectionRange } from '@/lib/act-scoring'
 import { preloadKatex } from '@/lib/katex-lazy'
 import { apCompositePercent, estimateApScore } from '@/lib/ap-scoring'
 import { estimateAfqtFromPercentCorrect } from '@/lib/asvab-scoring'
@@ -206,12 +205,12 @@ export interface FullLengthExamConfig {
   /**
    * Optional scaled-score projection for exam-scale courses. When set, the
    * final results screen adds an estimated scaled score shown as an honest
-   * range ('psat': 320-1520 total from the R&W + Math sections; 'act': 1-36
-   * composite from the four sections) through the calibrated anchor curves
-   * in @/lib/psat-scoring and @/lib/act-scoring. Additive — courses that
-   * omit it (all AP subjects) are unchanged.
+   * range ('psat': 320-1520 total from the R&W + Math sections) through the
+   * calibrated anchor curve in @/lib/psat-scoring. Additive — courses that
+   * omit it (all AP subjects) are unchanged. (ACT scores live on the Enhanced
+   * ACT full-length forms; the legacy 'act' path was retired Dec 2026.)
    */
-  scaledExam?: 'psat' | 'act' | 'asvab'
+  scaledExam?: 'psat' | 'asvab'
   /**
    * Show a question-by-question review (your answer, the key, the explanation
    * and why each choice is right or wrong) on the final results screen. For
@@ -651,7 +650,7 @@ function FullLengthPracticeExamInner(config: FullLengthExamConfig) {
             <p className="mt-2 text-sm text-gray-600 dark:text-gray-400">
               <strong>Exam tools:</strong> a question navigator and review screen, flags, answer strike-through, a highlighter for stimuli
               {tools.referenceSheet ? ', the exam’s reference sheet' : ''}
-              {examHasCalculator ? (stages.every(s => s.calculator) ? ', and a Desmos calculator' : ', and a Desmos calculator on the calculator parts') : ''}.
+              {examHasCalculator ? `, and a Desmos ${tools.calculatorKind && tools.calculatorKind !== 'graphing' ? `${tools.calculatorKind} ` : ''}calculator${stages.every(s => s.calculator) ? '' : ' on the calculator parts'}` : ''}.
               Your progress saves on this device, so you can refresh or come back later; the clock keeps running while you are away, as on test day.
             </p>
             <button onClick={startExam} className={`mt-6 w-full cursor-pointer rounded-xl bg-gradient-to-r ${t.gradient} px-6 py-3 text-base font-semibold text-white shadow transition hover:scale-[1.01] hover:shadow-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-accent-ring focus-visible:ring-offset-2 active:scale-[0.99] motion-reduce:transition-none motion-reduce:hover:scale-100 dark:focus-visible:ring-offset-gray-800`}>
@@ -766,16 +765,6 @@ function FullLengthPracticeExamInner(config: FullLengthExamConfig) {
             outOf: 'percentile',
             note: 'The AFQT estimate is not available yet. Your per-subtest results are below.',
           }
-    } else if (scaledExam === 'act' && scoring.perSection.length > 0) {
-      const sectionScores = scoring.perSection.map(s => actSectionScaled(s.possible ? s.earned / s.possible : 0))
-      const composite = actComposite(sectionScores)
-      const r = actProjectionRange(composite, 'medium')
-      scaledCard = {
-        heading: 'Estimated ACT Composite',
-        range: `${r.low}–${r.high}`,
-        outOf: 'out of 36',
-        note: 'Estimate from a shortened practice exam — expect a composite within this range, not an exact number.',
-      }
     }
     return (
       <div className={`min-h-screen bg-gradient-to-br ${t.pageBg} py-8`}>
@@ -1329,7 +1318,7 @@ function FullLengthPracticeExamInner(config: FullLengthExamConfig) {
             </button>
           )}
           {stage.calculator ? (
-            <DesmosCalculatorLink label="Calculator" />
+            <DesmosCalculatorLink label="Calculator" kind={tools.calculatorKind} />
           ) : examHasCalculator ? (
             <span className="inline-flex items-center gap-1.5 rounded-lg border border-dashed border-gray-300 px-2.5 py-1.5 text-xs font-semibold text-gray-600 dark:border-gray-600 dark:text-gray-300">
               <Ban className="h-3.5 w-3.5" aria-hidden="true" /> No calculator in this part

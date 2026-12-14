@@ -1,12 +1,15 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { auth } from '@/lib/auth';
 import { prisma } from '@/lib/prisma';
-import { calculateMMRChange, getRankFromMMR } from '@/lib/competitive-utils';
+import { settleLiveMatch, unratedReasonText } from '@/lib/rating/settle-server';
+import { ratingStamp } from '@/lib/rating/match-stamp';
 import { answerSubmissionSchema, parseBody } from '@/lib/validations';
 import { recordCompetitiveAssignment } from '@/lib/assignment-autocomplete';
 import { emptyPlayerPowerUps, rollPowerUpDrop, MAX_INVENTORY, type PowerUpsState, type PowerUpId } from '@/lib/chaos-powerups';
 import { matchTimeLimitSeconds } from '@/lib/bot-pacing';
 import type { Prisma } from '@prisma/client';
+import { catchUpScriptedInTx } from '@/lib/ghosts/advance-server';
+import { recordMatchRuns } from '@/lib/ghosts/record-server';
 
 interface MatchGameData {
   questions?: Array<{ answerIndex?: number; options?: string[]; [key: string]: unknown }>;
@@ -20,6 +23,8 @@ interface MatchGameData {
   powerUps?: PowerUpsState;
   /** Accuracy Challenge clock set at creation from the questions' pacing (bot-pacing.ts). */
   timeLimitSeconds?: number;
+  /** Course key stamped at creation (bot-pacing-server); also picks the rating ladder. */
+  paceCourseKey?: string;
 }
 
 export async function POST(
@@ -97,6 +102,14 @@ export async function POST(
     const gameData = matchGameData;
     const questions = gameData?.questions || [];
 
+    // W10: a ghost / AI Rival opponent is replayed by the server on its own
+    // clock. Apply its answers that were due before this one (they may end
+    // the match: then this late answer is not counted).
+    const scriptedOutcome = await catchUpScriptedInTx(tx, match, gameData as Record<string, unknown>, {
+      nowMs: Date.now(), sessionUserId: session.user.id, submittedPlayerId: playerId, questionIndex, answerIndex,
+    });
+    if (scriptedOutcome) return scriptedOutcome;
+
     // ---- Server-side deadline enforcement (ACCURACY_CHALLENGE) ----
     // The match has a hard wall clock enforced on the server, not trusted to
     // the client: gameData.timeLimitSeconds (set from the questions' pacing at
@@ -140,7 +153,8 @@ export async function POST(
     // scored); execution still falls through to the completion logic so the
     // match is finalized from the state captured before the deadline.
     if (!deadlinePassed) {
-      const answerRecord = { questionIndex, answerIndex, correct: isCorrect };
+      // `at` (server time) lets a finished run be replayed as a ghost with its real timing (W10).
+      const answerRecord = { questionIndex, answerIndex, correct: isCorrect, at: Date.now() };
       if (isPlayer1) {
         if (!gameData.player1Answers) gameData.player1Answers = [];
         gameData.player1Answers.push(answerRecord);
@@ -187,16 +201,20 @@ export async function POST(
         else if (p1Answered > p2Answered) winnerId = match.player1Id;
         else if (p2Answered > p1Answered) winnerId = match.player2Id;
 
-        const player1MMR = match.player1MMRBefore || match.player1.competitiveProfile?.overallMMR || 1000;
-        const player2MMR = match.player2MMRBefore || match.player2.competitiveProfile?.overallMMR || 1000;
-        const player1TotalMatches = match.player1.competitiveProfile?.totalMatches || 0;
-        const player2TotalMatches = match.player2.competitiveProfile?.totalMatches || 0;
-        const player1Won = winnerId === match.player1Id;
-        const player2Won = winnerId === match.player2Id;
-        const player1MMRChange = winnerId ? calculateMMRChange(player1MMR, player2MMR, player1Won, player1TotalMatches) : 0;
-        const player2MMRChange = winnerId ? calculateMMRChange(player2MMR, player1MMR, player2Won, player2TotalMatches) : 0;
-        const player1MMRAfter = player1MMR + player1MMRChange;
-        const player2MMRAfter = player2MMR + player2MMRChange;
+        // Ratings: one service for every human result (src/lib/rating). It
+        // moves only this course's LADDER rating, applies the anti-padding
+        // guards, updates the profile and weekly league, and returns the
+        // before/after values the result screen shows. Practice (vs-bot)
+        // matches write nothing, so they can't be farmed (#2).
+        const settled = await settleLiveMatch(tx, match, gameData, winnerId, {
+          p1Accuracy, p2Accuracy,
+          p1Performance: { score: player1Score, totalAnswered: p1Answered, accuracy: p1Accuracy },
+          p2Performance: { score: player2Score, totalAnswered: p2Answered, accuracy: p2Accuracy },
+        });
+        const player1MMRChange = settled.player1MMRAfter - settled.player1MMRBefore;
+        const player2MMRChange = settled.player2MMRAfter - settled.player2MMRBefore;
+        const player1MMRAfter = settled.player1MMRAfter;
+        const player2MMRAfter = settled.player2MMRAfter;
 
         await tx.competitiveMatch.update({
           where: { id: matchId },
@@ -211,75 +229,14 @@ export async function POST(
               questions,
               player1QuestionIndex,
               player2QuestionIndex,
+              ...ratingStamp(settled),
             } as unknown as Prisma.InputJsonValue,
+            player1MMRBefore: settled.player1MMRBefore,
+            player2MMRBefore: settled.player2MMRBefore,
             player1MMRAfter,
             player2MMRAfter,
           },
         });
-
-        // Practice (vs-AI) matches finalize the RECORD only — they must NOT
-        // touch ranked stats or MMR history, otherwise wins/MMR are farmable
-        // against a bot (#2). Real matches run the full bookkeeping below.
-        if (!gameData.isPracticeMatch) {
-          if (match.player1.competitiveProfile) {
-            await tx.competitiveProfile.update({
-              where: { userId: match.player1Id },
-              data: {
-                overallMMR: player1MMRAfter,
-                totalMatches: { increment: 1 },
-                wins: player1Won ? { increment: 1 } : undefined,
-                losses: player2Won ? { increment: 1 } : undefined,
-                winStreak: player1Won ? { increment: 1 } : 0,
-                bestWinStreak: player1Won
-                  ? Math.max(match.player1.competitiveProfile.winStreak + 1, match.player1.competitiveProfile.bestWinStreak)
-                  : undefined,
-                rank: getRankFromMMR(player1MMRAfter),
-              },
-            });
-          }
-
-          if (match.player2.competitiveProfile) {
-            await tx.competitiveProfile.update({
-              where: { userId: match.player2Id },
-              data: {
-                overallMMR: player2MMRAfter,
-                totalMatches: { increment: 1 },
-                wins: player2Won ? { increment: 1 } : undefined,
-                losses: player1Won ? { increment: 1 } : undefined,
-                winStreak: player2Won ? { increment: 1 } : 0,
-                bestWinStreak: player2Won && match.player2.competitiveProfile
-                  ? Math.max(match.player2.competitiveProfile.winStreak + 1, match.player2.competitiveProfile.bestWinStreak)
-                  : undefined,
-                rank: getRankFromMMR(player2MMRAfter),
-              },
-            });
-          }
-
-          await tx.mMRHistory.create({
-            data: {
-              userId: match.player1Id,
-              matchId,
-              topicSlug: match.topicSlug,
-              mmrBefore: player1MMR,
-              mmrAfter: player1MMRAfter,
-              mmrChange: player1MMRChange,
-              gameMode: match.gameMode,
-              performance: JSON.stringify({ score: player1Score, totalAnswered: p1Answered, accuracy: p1Accuracy }),
-            },
-          });
-          await tx.mMRHistory.create({
-            data: {
-              userId: match.player2Id,
-              matchId,
-              topicSlug: match.topicSlug,
-              mmrBefore: player2MMR,
-              mmrAfter: player2MMRAfter,
-              mmrChange: player2MMRChange,
-              gameMode: match.gameMode,
-              performance: JSON.stringify({ score: player2Score, totalAnswered: p2Answered, accuracy: p2Accuracy }),
-            },
-          });
-        }
 
         return {
           data: {
@@ -290,6 +247,7 @@ export async function POST(
             finalScores: { player1: player1Score, player2: player2Score },
             mmrChange: isPlayer1 ? player1MMRChange : player2MMRChange,
             newMMR: isPlayer1 ? player1MMRAfter : player2MMRAfter,
+            ratingNote: unratedReasonText(isPlayer1 ? settled.p1Reason : settled.p2Reason),
             accuracy: {
               player1: { correct: player1Score, total: p1Answered, pct: Math.round(p1Accuracy * 100) },
               player2: { correct: player2Score, total: p2Answered, pct: Math.round(p2Accuracy * 100) },
@@ -396,22 +354,21 @@ export async function POST(
         winnerId = match.player2Id;
       }
 
-      const player1MMR = match.player1MMRBefore || match.player1.competitiveProfile?.overallMMR || 1000;
-      const player2MMR = match.player2MMRBefore || match.player2.competitiveProfile?.overallMMR || 1000;
-
-      const player1TotalMatches = match.player1.competitiveProfile?.totalMatches || 0;
-      const player2TotalMatches = match.player2.competitiveProfile?.totalMatches || 0;
-
-      const player1Won = winnerId === match.player1Id;
-      const player2Won = winnerId === match.player2Id;
-
-      // CHAOS matches are UNRANKED: power-ups (50/50, double points, attacks)
-      // would distort MMR, so no rating movement at all.
-      const player1MMRChange = isChaos ? 0 : calculateMMRChange(player1MMR, player2MMR, player1Won, player1TotalMatches);
-      const player2MMRChange = isChaos ? 0 : calculateMMRChange(player2MMR, player1MMR, player2Won, player2TotalMatches);
-
-      const player1MMRAfter = player1MMR + player1MMRChange;
-      const player2MMRAfter = player2MMR + player2MMRChange;
+      // Ratings via the rating service (see the Accuracy branch above).
+      // CHAOS and practice (vs-bot) matches are unranked and write nothing.
+      const answered1 = gameData.player1Answers ?? [];
+      const answered2 = gameData.player2Answers ?? [];
+      const acc = (a: Array<{ correct: boolean }>) => (a.length > 0 ? a.filter((x) => x.correct).length / a.length : null);
+      const settled = await settleLiveMatch(tx, match, gameData, winnerId ?? null, {
+        p1Accuracy: acc(answered1),
+        p2Accuracy: acc(answered2),
+        p1Performance: { score: player1Score, totalQuestions: questions.length, answered: answered1.length, accuracy: acc(answered1) },
+        p2Performance: { score: player2Score, totalQuestions: questions.length, answered: answered2.length, accuracy: acc(answered2) },
+      });
+      const player1MMRChange = settled.player1MMRAfter - settled.player1MMRBefore;
+      const player2MMRChange = settled.player2MMRAfter - settled.player2MMRBefore;
+      const player1MMRAfter = settled.player1MMRAfter;
+      const player2MMRAfter = settled.player2MMRAfter;
 
       await tx.competitiveMatch.update({
         where: { id: matchId },
@@ -430,82 +387,14 @@ export async function POST(
             player2QuestionIndex,
             player1Answers: gameData.player1Answers || [],
             player2Answers: gameData.player2Answers || [],
+            ...ratingStamp(settled),
           } as unknown as Prisma.InputJsonValue,
+          player1MMRBefore: settled.player1MMRBefore,
+          player2MMRBefore: settled.player2MMRBefore,
           player1MMRAfter,
           player2MMRAfter,
         },
       });
-
-      // Practice (vs-AI) matches finalize the RECORD only — skip all ranked
-      // stat / MMR-history writes so wins/MMR can't be farmed vs a bot (#2).
-      // CHAOS matches are likewise unranked: no profile stats, no MMR history.
-      if (!gameData.isPracticeMatch && !isChaos) {
-        await tx.competitiveProfile.update({
-          where: { userId: match.player1Id },
-          data: {
-            overallMMR: player1MMRAfter,
-            totalMatches: { increment: 1 },
-            wins: player1Won ? { increment: 1 } : undefined,
-            losses: player2Won ? { increment: 1 } : undefined,
-            winStreak: player1Won ? { increment: 1 } : 0,
-            bestWinStreak: player1Won && match.player1.competitiveProfile ?
-              Math.max(match.player1.competitiveProfile.winStreak + 1, match.player1.competitiveProfile.bestWinStreak) :
-              undefined,
-            rank: getRankFromMMR(player1MMRAfter),
-          },
-        });
-
-        await tx.competitiveProfile.update({
-          where: { userId: match.player2Id },
-          data: {
-            overallMMR: player2MMRAfter,
-            totalMatches: { increment: 1 },
-            wins: player2Won ? { increment: 1 } : undefined,
-            losses: player1Won ? { increment: 1 } : undefined,
-            winStreak: player2Won ? { increment: 1 } : 0,
-            bestWinStreak: player2Won && match.player2.competitiveProfile ?
-              Math.max(match.player2.competitiveProfile.winStreak + 1, match.player2.competitiveProfile.bestWinStreak) :
-              undefined,
-            rank: getRankFromMMR(player2MMRAfter),
-          },
-        });
-
-        // Use the match's real topic (#7) — previously hardcoded 'unit-circle',
-        // which mislabeled MMR history for non-unit-circle SPEED_RACE matches.
-        await tx.mMRHistory.create({
-          data: {
-            userId: match.player1Id,
-            matchId,
-            topicSlug: match.topicSlug,
-            mmrBefore: player1MMR,
-            mmrAfter: player1MMRAfter,
-            mmrChange: player1MMRChange,
-            gameMode: match.gameMode,
-            performance: JSON.stringify({
-              score: player1Score,
-              totalQuestions: questions.length,
-              accuracy: player1Score / questions.length,
-            }),
-          },
-        });
-
-        await tx.mMRHistory.create({
-          data: {
-            userId: match.player2Id,
-            matchId,
-            topicSlug: match.topicSlug,
-            mmrBefore: player2MMR,
-            mmrAfter: player2MMRAfter,
-            mmrChange: player2MMRChange,
-            gameMode: match.gameMode,
-            performance: JSON.stringify({
-              score: player2Score,
-              totalQuestions: questions.length,
-              accuracy: player2Score / questions.length,
-            }),
-          },
-        });
-      }
 
       return {
         data: {
@@ -516,6 +405,7 @@ export async function POST(
           finalScores: { player1: player1Score, player2: player2Score },
           mmrChange: isPlayer1 ? player1MMRChange : player2MMRChange,
           newMMR: isPlayer1 ? player1MMRAfter : player2MMRAfter,
+            ratingNote: unratedReasonText(isPlayer1 ? settled.p1Reason : settled.p2Reason),
         },
         status: 200,
       };
@@ -565,6 +455,7 @@ export async function POST(
     // Outside the transaction (best-effort; must not fail the answer).
     if (result.data.matchComplete) {
       await recordCompetitiveAssignment(matchId);
+      await recordMatchRuns(matchId); // W10: ghost runs + AI Rival training data (best-effort)
     }
 
     return NextResponse.json(result.data, { status: result.status });

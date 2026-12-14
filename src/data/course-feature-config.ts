@@ -127,7 +127,7 @@ export const courseDailyQuestionMap: Record<string, SimpleLinkConfig> = {
 }
 
 export const coursePracticeTestMap: Record<string, SimpleLinkConfig> = {
-  'act': { href: '/act-practice', label: 'Practice Test' },
+  'act': { href: '/act-practice/full-length', label: 'Practice Test' },
   'asvab': { href: '/asvab-practice', label: 'Practice Test' },
   'algebra-1': { href: '/algebra1-practice', label: 'Practice Test' },
   'algebra-2': { href: '/algebra2-practice', label: 'Practice Test' },

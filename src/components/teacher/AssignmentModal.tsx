@@ -25,6 +25,13 @@ export interface CourseGroup {
   topics: TopicOption[]
 }
 
+/** Starting values for a new assignment. */
+export interface AssignmentPreset {
+  title?: string
+  type?: string
+  topicSlugs?: string[]
+}
+
 /** The slice of an assignment the edit flow needs. */
 export interface AssignmentEditTarget {
   id: string
@@ -87,7 +94,8 @@ export const ASSIGNMENT_TYPES: { value: string; label: string; description: stri
   { value: 'INTERACTIVE_LESSON', label: 'Interactive Lesson', description: 'Students work through the guided lesson and pass the exit quiz for each topic.' },
   { value: 'FLASHCARD_REVIEW', label: 'Flashcard Review', description: 'Students study one of your flashcard sets until they know the cards.' },
   { value: 'QUIZ', label: 'Quiz', description: 'A scored practice quiz on each chosen topic.' },
-  { value: 'COMPETITIVE_PRACTICE', label: 'Competitive Practice', description: 'Timed, game-style practice questions on each chosen topic.' },
+  // Same name the Class games area uses (src/lib/teacher-labels.ts CLASS_GAME_KINDS.homework).
+  { value: 'COMPETITIVE_PRACTICE', label: 'Game practice (homework)', description: 'Timed, game-style questions each student plays on their own on each chosen topic.' },
   { value: 'UNIT_TEST', label: 'Unit Test', description: 'A full unit test for the chosen course and unit.' },
   { value: 'FRQ_PRACTICE', label: 'Free Response (FRQ)', description: 'Free-response practice for the chosen course.' },
 ]
@@ -137,6 +145,7 @@ export default function AssignmentModal({
   classCourses,
   editing,
   onSaved,
+  preset,
 }: {
   open: boolean
   onClose: () => void
@@ -145,6 +154,8 @@ export default function AssignmentModal({
   classCourses: string[] | null
   editing: AssignmentEditTarget | null
   onSaved: () => void
+  /** Pre-fill a NEW assignment (the dashboard Assign button, "Assign this" on a topic page, Class games). */
+  preset?: AssignmentPreset | null
 }) {
   const [form, setForm] = useState({ ...emptyForm })
   // Course the teacher is currently browsing in the topic picker.
@@ -176,7 +187,7 @@ export default function AssignmentModal({
     } catch {
       // The assignment still works scoped to "any unit" — but say so instead
       // of silently degrading.
-      setUnitsError('Could not load this course’s units — the assignment will cover any unit unless you retry.')
+      setUnitsError('Could not load this course’s units. The assignment will cover any unit unless you retry.')
     }
   }, [])
 
@@ -215,9 +226,19 @@ export default function AssignmentModal({
           editing.requiredScore != null ? String(Math.round(editing.requiredScore * 100)) : '',
       })
       if (editing.type === 'UNIT_TEST' && editing.courseSlug) void loadUnits(editing.courseSlug)
+    } else if (preset) {
+      setForm({
+        ...emptyForm,
+        title: preset.title ?? '',
+        type: preset.type ?? emptyForm.type,
+        topicSlugs: preset.topicSlugs ?? [],
+        topicSlug: preset.topicSlugs?.[0] ?? '',
+      })
     } else {
       setForm({ ...emptyForm })
     }
+    // preset is read once per open, like editing.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [open, editing, loadUnits])
 
   // Fetch the classroom's groups each time the dialog opens (they're edited in
@@ -358,7 +379,7 @@ export default function AssignmentModal({
     : needsTopics && form.topicSlugs.length === 0
     ? 'Add at least one topic to continue.'
     : needsTopics && invalidChips.length > 0
-    ? `Remove the marked topic${invalidChips.length !== 1 ? 's' : ''} — ${
+    ? `Remove the marked topic${invalidChips.length !== 1 ? 's' : ''}: ${
         invalidChips.length !== 1 ? "they aren't" : "it isn't"
       } available for this assignment type.`
     : needsSet && !form.flashcardSetId && !form.platformTopicSlug
@@ -459,7 +480,7 @@ export default function AssignmentModal({
   if (needsCourse && chosenCourse) {
     preview.push(
       form.type === 'UNIT_TEST'
-        ? `${chosenCourse.courseTitle} — ${chosenUnit ? chosenUnit.name : 'any unit (students choose)'}`
+        ? `${chosenCourse.courseTitle}: ${chosenUnit ? chosenUnit.name : 'any unit (students choose)'}`
         : chosenCourse.courseTitle
     )
   }
@@ -470,7 +491,7 @@ export default function AssignmentModal({
     preview.push(
       `"${chosenDeck.topicTitle}" platform deck (${chosenDeck.cardCount} card${
         chosenDeck.cardCount !== 1 ? 's' : ''
-      }) — a copy is saved to your flashcard sets`
+      }). A copy is saved to your flashcard sets`
     )
   }
   if (chosenGroup) {
@@ -529,7 +550,7 @@ export default function AssignmentModal({
                     since the list loaded — keep it selectable so the dropdown
                     isn't silently wrong. */}
                 {form.groupId && !groupOptions!.some((g) => g.id === form.groupId) && (
-                  <option value={form.groupId}>Current group (no longer exists — pick another)</option>
+                  <option value={form.groupId}>Current group (no longer exists; pick another)</option>
                 )}
                 {groupOptions!.map((g) => (
                   <option key={g.id} value={g.id}>
@@ -567,7 +588,7 @@ export default function AssignmentModal({
                       selectable so the dropdown isn't silently blank. */}
                   {form.courseSlug && !offerable.some((c) => c.courseSlug === form.courseSlug) && (
                     <option value={form.courseSlug}>
-                      {courses.find((c) => c.courseSlug === form.courseSlug)?.courseTitle ?? form.courseSlug} (unavailable for this type — pick another)
+                      {courses.find((c) => c.courseSlug === form.courseSlug)?.courseTitle ?? form.courseSlug} (unavailable for this type; pick another)
                     </option>
                   )}
                   {[...pinned, ...rest].map((c) => (
@@ -629,10 +650,10 @@ export default function AssignmentModal({
                 {setsError ? (
                   <p className="text-sm text-red-600 dark:text-red-400" role="alert">{setsError}</p>
                 ) : flashcardSets === null ? (
-                  <p className="text-sm text-gray-400">Loading your flashcard sets…</p>
+                  <p className="text-sm text-gray-600 dark:text-gray-400">Loading your flashcard sets…</p>
                 ) : flashcardSets.length === 0 ? (
                   <p className="text-sm text-gray-500 dark:text-gray-400">
-                    You don&rsquo;t have any flashcard sets yet — pick a ready-made platform deck below,
+                    You don&rsquo;t have any flashcard sets yet. Pick a ready-made platform deck below,
                     or create your own from the teacher dashboard&rsquo;s Flashcards section.
                   </p>
                 ) : (
@@ -658,7 +679,7 @@ export default function AssignmentModal({
                 {decksError ? (
                   <p className="text-sm text-red-600 dark:text-red-400" role="alert">{decksError}</p>
                 ) : platformDecks === null ? (
-                  <p className="text-sm text-gray-400">Loading platform decks…</p>
+                  <p className="text-sm text-gray-600 dark:text-gray-400">Loading platform decks…</p>
                 ) : platformDecks.length === 0 ? (
                   <p className="text-sm text-gray-500 dark:text-gray-400">No platform decks are available.</p>
                 ) : (
@@ -732,7 +753,7 @@ export default function AssignmentModal({
                     </span>
                   </p>
                 )}
-                <p className="mt-1 text-xs text-gray-400">
+                <p className="mt-1 text-xs text-gray-600 dark:text-gray-400">
                   Platform decks are the site&rsquo;s built-in topic flashcards. Assigning one saves a copy
                   to your flashcard sets so you can reuse or edit it later.
                 </p>
@@ -822,7 +843,7 @@ export default function AssignmentModal({
                             ? 'bg-amber-50 dark:bg-amber-900/30 text-amber-700 dark:text-amber-300 border border-amber-300 dark:border-amber-700'
                             : 'bg-accent-subtle dark:bg-accent-light/30 text-accent dark:text-accent-muted'
                         }`}
-                        title={invalid ? 'Not available for this assignment type — remove it.' : undefined}
+                        title={invalid ? 'Not available for this assignment type. Remove it.' : undefined}
                       >
                         {invalid && <AlertTriangle className="w-3 h-3 shrink-0" aria-label="Not available for this assignment type" />}
                         {topicTitle(slug)}
@@ -846,13 +867,13 @@ export default function AssignmentModal({
               {invalidChips.length > 0 && (
                 <p className="mt-1 text-xs text-amber-600 dark:text-amber-400" role="alert">
                   {form.type === 'COMPETITIVE_PRACTICE'
-                    ? `The marked topic${invalidChips.length !== 1 ? 's' : ''} no longer exist${invalidChips.length !== 1 ? '' : 's'} — remove ${invalidChips.length !== 1 ? 'them' : 'it'}.`
+                    ? `The marked topic${invalidChips.length !== 1 ? 's' : ''} no longer exist${invalidChips.length !== 1 ? '' : 's'}. Remove ${invalidChips.length !== 1 ? 'them' : 'it'}.`
                     : `The marked topic${invalidChips.length !== 1 ? 's are' : ' is'} competitive-only (or no longer exist${invalidChips.length !== 1 ? '' : 's'}) and can't be assigned as ${
                         form.type === 'QUIZ' ? 'a quiz' : 'an interactive lesson'
-                      } — remove ${invalidChips.length !== 1 ? 'them' : 'it'}, or switch the type to Competitive Practice.`}
+                      }. Remove ${invalidChips.length !== 1 ? 'them' : 'it'}, or switch the type to Game practice (homework).`}
                 </p>
               )}
-              <p className="mt-1 text-xs text-gray-400">Add one or more topics — students complete all of them.</p>
+              <p className="mt-1 text-xs text-gray-600 dark:text-gray-400">Add one or more topics. Students complete all of them.</p>
             </div>
           )}
 
@@ -918,7 +939,7 @@ export default function AssignmentModal({
                 </p>
               ))}
               {preview.length === 0 && (
-                <p className="text-xs text-gray-400 mt-1">Choose a target above to see it here.</p>
+                <p className="text-xs text-gray-600 dark:text-gray-400 mt-1">Choose a target above to see it here.</p>
               )}
             </div>
           )}

@@ -262,7 +262,7 @@ export function PowerUpShop({ currentXP }: { currentXP: number }) {
   return (
     <div className="bg-white dark:bg-gray-800 rounded-xl border border-gray-200 dark:border-gray-700 p-5">
       <h3 className="text-lg font-bold text-gray-900 dark:text-white mb-1">🛍️ Cosmetics Shop</h3>
-      <p className="text-sm text-gray-500 dark:text-gray-400 mb-3">Spend XP from daily &amp; weekly challenges on visual flair for competitive mode. Cosmetics are looks only — they never affect gameplay, so matches stay fair.</p>
+      <p className="text-sm text-gray-500 dark:text-gray-400 mb-3">Spend XP from daily &amp; weekly challenges on visual flair for competitive mode. Cosmetics are looks only: they never affect gameplay, so matches stay fair.</p>
       <p className="text-sm font-medium text-yellow-600 dark:text-yellow-400 mb-2">⭐ {available} XP available</p>
       {status === 'unavailable' && (
         <p className="mb-2 text-xs text-amber-600 dark:text-amber-400">Purchases are temporarily unavailable — showing what this device has. Your XP is safe; check back soon.</p>
@@ -272,7 +272,7 @@ export function PowerUpShop({ currentXP }: { currentXP: number }) {
       )}
 
       {(() => {
-        const e = COSMETICS.find((c) => c.id === equipped)
+        const e = equipped ? getCosmetic(equipped) : undefined // W11: finds season rewards too
         return e ? (
           <p className="mb-3 text-xs text-gray-500 dark:text-gray-400">
             Equipped: <span className={e.nameplateClass}>Your name</span> <span aria-hidden>{e.icon}</span>
@@ -324,7 +324,7 @@ export function PowerUpShop({ currentXP }: { currentXP: number }) {
  */
 export function CosmeticNameplate({ name, className = '' }: { name: string; className?: string }) {
   const { equipped } = useCosmetics()
-  const cosmetic = COSMETICS.find((c) => c.id === equipped)
+  const cosmetic = equipped ? getCosmetic(equipped) : undefined // W11: finds season rewards too
   if (!cosmetic) return <span className={className}>{name}</span>
   return (
     <span className={`inline-flex items-center gap-1 ${className}`}>

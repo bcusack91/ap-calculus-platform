@@ -152,7 +152,7 @@ export default function ClassFlashcardLimits({ classroomId }: { classroomId: str
         Flashcard daily limits
       </h2>
       <p className="mb-4 text-sm text-gray-500 dark:text-gray-400">
-        Students only ever see what is actually due — these are ceilings on new cards introduced and reviews offered per
+        Students only ever see what is actually due. These are ceilings on new cards introduced and reviews offered per
         day, not targets. Defaults: {DEFAULT_NEW_PER_DAY} new / {DEFAULT_MAX_REVIEWS_PER_DAY} reviews.
       </p>
 
@@ -170,7 +170,7 @@ export default function ClassFlashcardLimits({ classroomId }: { classroomId: str
             <span className="font-medium text-gray-800 dark:text-gray-200" data-testid="limits-distribution">
               {snapshot.summary.onDefaults} on defaults, {snapshot.summary.custom} custom
             </span>
-            <span className="text-gray-400 dark:text-gray-500">· {plural(snapshot.summary.total, 'active student')}</span>
+            <span className="text-gray-600 dark:text-gray-400">· {plural(snapshot.summary.total, 'active student')}</span>
             {snapshot.students.length > 0 && (
               <button
                 type="button"

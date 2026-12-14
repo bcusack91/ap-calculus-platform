@@ -2,12 +2,16 @@ import { NextRequest, NextResponse } from 'next/server'
 import { auth } from '@/lib/auth'
 import { prisma } from '@/lib/prisma'
 import { normalizeTeacherLobbyCode } from '@/lib/teacher-lobby'
+import { requirePlayableName } from '@/lib/name-gate-server'
 
 // POST /api/teacher/lobby/join — student joins via 6-char code
 export async function POST(req: NextRequest) {
   const session = await auth()
   if (!session?.user?.id) return NextResponse.json({ error: 'Unauthorized' }, { status: 401 })
   const userId = session.user.id
+  // W3: a flagged/inappropriate public name must be changed before playing.
+  const nameGate = await requirePlayableName(userId)
+  if (nameGate) return nameGate
 
   const body = await req.json().catch(() => ({}))
   const code = normalizeTeacherLobbyCode(typeof body?.code === 'string' ? body.code : '')

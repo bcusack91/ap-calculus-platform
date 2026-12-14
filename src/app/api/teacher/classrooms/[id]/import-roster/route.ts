@@ -32,6 +32,12 @@ export async function POST(
     const { id: classroomId } = await params
     const result = await requireClassroomAccess(classroomId)
     if ('error' in result && result.error) return result.error
+    if ('classroom' in result && result.classroom?.isDemo) {
+      return NextResponse.json(
+        { error: 'The demo class holds sample students only. Create a class to import your roster.' },
+        { status: 400 },
+      )
+    }
 
     const body = await req.json().catch(() => null)
     const text: unknown = body?.text

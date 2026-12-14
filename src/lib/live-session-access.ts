@@ -1,4 +1,5 @@
 import { prisma } from '@/lib/prisma'
+import { studentPublicName, PUBLIC_NAME_SELECT } from '@/lib/display-name'
 
 /**
  * Who may take part in a live session: the classroom's teacher, a co-teacher
@@ -11,7 +12,7 @@ export async function sessionAccess(sessionId: string, userId: string) {
     select: { id: true, status: true, classroomId: true, classroom: { select: { teacherId: true } } },
   })
   if (!live) return null
-  const user = await prisma.user.findUnique({ where: { id: userId }, select: { name: true, role: true } })
+  const user = await prisma.user.findUnique({ where: { id: userId }, select: PUBLIC_NAME_SELECT })
   const isTeacher =
     live.classroom.teacherId === userId ||
     user?.role === 'ADMIN' ||
@@ -26,5 +27,7 @@ export async function sessionAccess(sessionId: string, userId: string) {
     })
     if (!member?.isActive) return null
   }
-  return { live, isTeacher, userName: user?.name || 'Student' }
+  // userName is shown to classmates (relay presence, poll answers), so students
+  // get their alias / first name only (W3, owner rule 2026-12-14).
+  return { live, isTeacher, userName: isTeacher ? user?.name || 'Teacher' : studentPublicName(user) }
 }

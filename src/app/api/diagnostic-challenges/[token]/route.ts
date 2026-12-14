@@ -2,7 +2,7 @@ import { NextResponse } from 'next/server'
 import { auth } from '@/lib/auth'
 import { prisma } from '@/lib/prisma'
 import { getDiagnosticLabel } from '@/lib/diagnostic-challenge-utils'
-import { publicDisplayName } from '@/lib/display-name'
+import { studentPublicName, PUBLIC_NAME_SELECT } from '@/lib/display-name'
 
 export async function GET(_req: Request, { params }: { params: Promise<{ token: string }> }) {
   try {
@@ -12,7 +12,9 @@ export async function GET(_req: Request, { params }: { params: Promise<{ token: 
     const challenge = await prisma.diagnosticChallenge.findUnique({
       where: { token },
       include: {
+        creator: { select: PUBLIC_NAME_SELECT },
         entries: {
+          include: { user: { select: PUBLIC_NAME_SELECT } },
           orderBy: [
             { score: 'desc' },
             { correct: 'desc' },
@@ -32,9 +34,11 @@ export async function GET(_req: Request, { params }: { params: Promise<{ token: 
 
     const leaderboard = [
       {
-        // Public, unauthenticated endpoint — never expose full names / email
-        // local-parts of minors. First-name + last-initial only.
-        name: publicDisplayName(challenge.creatorName, 'Student'),
+        // Public, unauthenticated endpoint: never expose full names or email
+        // local-parts of minors. Rendered LIVE from the user row (alias, else
+        // first name; "Student" for under-13), not the stored snapshot, which
+        // may predate the no-last-names rule.
+        name: studentPublicName(challenge.creator),
         score: challenge.creatorScore,
         correct: challenge.creatorCorrect,
         total: challenge.creatorTotal,
@@ -42,7 +46,7 @@ export async function GET(_req: Request, { params }: { params: Promise<{ token: 
         isCreator: true,
       },
       ...challenge.entries.map((entry) => ({
-        name: publicDisplayName(entry.displayName, 'Student'),
+        name: studentPublicName(entry.user),
         score: entry.score,
         correct: entry.correct,
         total: entry.total,
@@ -62,7 +66,7 @@ export async function GET(_req: Request, { params }: { params: Promise<{ token: 
     return NextResponse.json({
       challenge: {
         token: challenge.token,
-        creatorName: publicDisplayName(challenge.creatorName, 'Student'),
+        creatorName: studentPublicName(challenge.creator),
         diagnosticCategory: challenge.diagnosticCategory,
         diagnosticLabel: getDiagnosticLabel(challenge.diagnosticCategory),
         diagnosticForm: challenge.diagnosticForm,

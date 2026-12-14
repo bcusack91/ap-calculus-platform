@@ -25,7 +25,9 @@ export async function POST(req: NextRequest) {
     include: { teacher: { select: { name: true } } },
   })
 
-  if (!classroom || !classroom.isActive) {
+  // A demo class (sample data) is never joinable: its roster is sample
+  // students only, and deleting it removes them.
+  if (!classroom || !classroom.isActive || classroom.isDemo) {
     return NextResponse.json({ error: 'Invalid or inactive class code' }, { status: 404 })
   }
 

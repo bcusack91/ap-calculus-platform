@@ -4,6 +4,9 @@ import { prisma } from '@/lib/prisma'
 import { generateLobbyCode } from '@/lib/lobby-codes'
 import { generateTeacherLobbyCode } from '@/lib/teacher-lobby'
 import { getCourseEntry } from '@/lib/teacher-lobby-courses'
+import { studentPublicName, PUBLIC_NAME_SELECT } from '@/lib/display-name'
+import { requirePlayableName } from '@/lib/name-gate-server'
+import { isImpersonation, isInappropriate } from '@/lib/name-moderation'
 
 /**
  * Open-lobby matchmaking — the browsable alternative to the MMR queue.
@@ -65,14 +68,14 @@ export async function GET() {
   const [duels, races] = await Promise.all([
     prisma.competitiveLobby.findMany({
       where: { isPublic: true, status: 'WAITING', guestId: null, createdAt: { gte: cutoff } },
-      include: { host: { select: { id: true, name: true } } },
+      include: { host: { select: { id: true, ...PUBLIC_NAME_SELECT } } },
       orderBy: { createdAt: 'desc' },
       take: 50,
     }),
     prisma.teacherLobby.findMany({
       where: { isPublic: true, studentHosted: true, status: 'OPEN', createdAt: { gte: cutoff } },
       include: {
-        teacher: { select: { id: true, name: true } },
+        teacher: { select: { id: true, ...PUBLIC_NAME_SELECT } },
         participants: { select: { userId: true } },
       },
       orderBy: { createdAt: 'desc' },
@@ -99,7 +102,8 @@ export async function GET() {
         format: 'DUEL_1V1' as const,
         id: d.id,
         code: d.code,
-        hostName: d.host.name || 'Student',
+        // Strangers browse this list: alias or first name only (owner rule 2026-12-14).
+        hostName: studentPublicName(d.host),
         hostMMR: mmrByUser.get(d.hostId) ?? 1000,
         isMine: d.hostId === session.user!.id,
         topicSlug: d.topicSlug,
@@ -115,7 +119,7 @@ export async function GET() {
         format: (r.format || 'RACE_FFA') as 'TEAM_2V2' | 'RACE_FFA',
         id: r.id,
         code: r.joinCode,
-        hostName: r.teacher.name || 'Student',
+        hostName: studentPublicName(r.teacher),
         isMine: r.teacherId === session.user!.id,
         courseSlug: r.courseSlug,
         courseName: r.courseSlug ? (getCourseEntry(r.courseSlug)?.name ?? r.courseSlug) : null,
@@ -138,6 +142,9 @@ export async function POST(req: NextRequest) {
     return NextResponse.json({ error: 'Unauthorized' }, { status: 401 })
   }
   const userId = session.user.id
+  // W3: a flagged/inappropriate public name must be changed before playing.
+  const nameGate = await requirePlayableName(userId)
+  if (nameGate) return nameGate
   const body = await req.json().catch(() => ({}))
   const format = typeof body?.format === 'string' ? body.format : ''
 
@@ -188,6 +195,10 @@ export async function POST(req: NextRequest) {
     const name =
       (typeof body?.name === 'string' && body.name.trim().slice(0, 60)) ||
       (format === 'TEAM_2V2' ? '2v2 Team Battle' : 'Free-for-All Race')
+    // Players from other schools see a student-hosted lobby's title (W3).
+    if (isInappropriate(name) || isImpersonation(name)) {
+      return NextResponse.json({ error: 'Please choose a different lobby name.' }, { status: 400 })
+    }
     // Chaos runs on the same lobby engine for races and 2v2s as it does for
     // class lobbies. Gentle by default for the same reason the teacher route
     // defaults to it: the shake/flash/blackout effects are an opt-in.

@@ -100,7 +100,7 @@ describe('the delivery channel stays open', () => {
     // The roster is loaded for the standings, but powerUps is read in a
     // separate query scoped to the caller's own row — no other inventory is
     // ever in scope to leak, and the roster payload carries names only.
-    const rosterSelect = play.slice(play.indexOf('participants: {'), play.indexOf('user: { select: { name: true } }'))
+    const rosterSelect = play.slice(play.indexOf('participants: {'), play.indexOf('user: { select: PUBLIC_NAME_SELECT }')) // W3: names go through studentPublicName
     expect(rosterSelect).not.toContain('powerUps')
     expect(play).toContain('where: { id: me.id },\n      select: { powerUps: true },')
     expect(play).not.toContain('email: true')

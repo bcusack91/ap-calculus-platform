@@ -41,7 +41,7 @@ export async function GET(request: NextRequest) {
     const courseSlugs = AP_FOLLOWUP_COURSES.map((c) => c.courseSlug)
 
     const diagnostics = await prisma.diagnosticTest.findMany({
-      where: { createdAt: { gte: from, lt: to }, OR: categoryFilter },
+      where: { createdAt: { gte: from, lt: to }, OR: categoryFilter, user: { isDemo: false } },
       select: {
         id: true,
         userId: true,

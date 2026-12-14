@@ -6,6 +6,7 @@ import type { GameModeCard } from '@/lib/competitive-modes'
 import { BOT_STRENGTH_COPY, type BotStrength } from '@/lib/bot-pacing'
 import AsyncChallengeButton from '@/components/AsyncChallengeButton'
 import QueueSearchPanel, { QUEUE_POLL_TIMEOUT_SEC } from '@/components/competitive/QueueSearchPanel'
+import RivalButton, { rivalModeSupported } from '@/components/competitive/RivalButton'
 
 // Practice-bot strengths, described in terms of the problems (bot-pacing.ts);
 // the seconds per question depend on the topic now, so they are not promised.
@@ -16,7 +17,7 @@ const BOT_DOT: Record<BotStrength, string> = {
   hard: 'bg-red-500',
 }
 
-const ASYNC_HELP = "Play 10 questions now, then share a link — friends beat your score on their own time. Great when no one's online to match."
+const ASYNC_HELP = "Play 10 questions now, then share a link. Friends beat your score on their own time. Great when no one's online to match."
 const ASYNC_BUTTON_CLASS =
   'w-full rounded-xl border border-card-border bg-card px-4 py-2.5 text-sm font-semibold text-foreground transition-colors hover:border-accent hover:text-accent disabled:cursor-not-allowed disabled:opacity-50 disabled:hover:border-card-border disabled:hover:text-foreground'
 
@@ -73,8 +74,8 @@ function BotStrengthList({ onStart }: { onStart: (s: BotStrength) => void }) {
 function TimedOutNotice() {
   return (
     <div className="rounded-xl border border-amber-200 bg-amber-50 p-3 text-sm text-amber-800 dark:border-amber-700/50 dark:bg-amber-900/20 dark:text-amber-300">
-      No opponent found — you left the queue after {Math.round(QUEUE_POLL_TIMEOUT_SEC / 60)} minutes.
-      Try Practice vs Bot or send an async challenge.
+      No opponent found, so you left the queue after {Math.round(QUEUE_POLL_TIMEOUT_SEC / 60)} minutes.
+      Play your AI Rival or a practice bot, or send a challenge link.
     </div>
   )
 }
@@ -85,13 +86,14 @@ function Queue(props: MatchSetupProps) {
       position={props.queuePosition}
       estimatedWait={props.queueEstimatedWait}
       onCancel={props.onCancelQueue}
+      scriptedFallback={rivalModeSupported(props.selectedMode)}
       fallback={
         <div className="mt-3">
           <button
             onClick={props.onBotInsteadOfQueue}
             className="inline-flex items-center gap-2 rounded-lg border-2 border-accent px-5 py-2.5 text-sm font-semibold text-accent transition-colors hover:bg-accent-subtle"
           >
-            <Bot className="h-4 w-4" aria-hidden /> Practice vs AI instead
+            <Bot className="h-4 w-4" aria-hidden /> Play a practice bot now
           </button>
         </div>
       }
@@ -142,9 +144,10 @@ export function MatchSetupPanel(props: MatchSetupProps) {
               aria-expanded={props.showBotOptions && !!selectedTopic}
               className="inline-flex w-full items-center justify-center gap-2 rounded-xl border border-card-border bg-card px-4 py-2.5 text-sm font-semibold text-foreground transition-colors hover:border-accent hover:text-accent disabled:cursor-not-allowed disabled:opacity-50 disabled:hover:border-card-border disabled:hover:text-foreground"
             >
-              <Bot className="h-4 w-4" aria-hidden /> Practice vs Bot
+              <Bot className="h-4 w-4" aria-hidden /> Practice bot
             </button>
             {props.showBotOptions && selectedTopic && <BotStrengthList onStart={props.onStartBot} />}
+            <RivalButton topicSlug={selectedTopic} gameMode={selectedMode} />
             <div className="border-t border-card-border pt-4 text-center">
               <AsyncChallengeButton topicSlug={selectedTopic} className={ASYNC_BUTTON_CLASS} helperText={ASYNC_HELP} />
             </div>
@@ -174,7 +177,8 @@ export function MatchSetupBar(props: MatchSetupProps) {
             <div className="max-h-[50vh] overflow-y-auto border-b border-card-border px-4 py-3">
               {sheet === 'bot' ? (
                 <>
-                  <p className="mb-2 text-xs font-semibold uppercase tracking-wide text-muted-foreground">Choose a bot</p>
+                  <RivalButton topicSlug={selectedTopic} gameMode={selectedMode} className="mb-3" />
+                  <p className="mb-2 text-xs font-semibold uppercase tracking-wide text-muted-foreground">Or a practice bot</p>
                   <BotStrengthList onStart={props.onStartBot} />
                 </>
               ) : (
@@ -204,7 +208,7 @@ export function MatchSetupBar(props: MatchSetupProps) {
                 aria-expanded={sheet === 'bot'}
                 className={`inline-flex items-center justify-center gap-1.5 rounded-lg border px-3 py-2 text-sm font-semibold transition-colors disabled:cursor-not-allowed disabled:opacity-50 ${sheet === 'bot' ? 'border-accent bg-accent-subtle text-accent' : 'border-card-border text-foreground'}`}
               >
-                <Bot className="h-4 w-4" aria-hidden /> Practice vs Bot
+                <Bot className="h-4 w-4" aria-hidden /> Rival or bot
                 {sheet === 'bot' && <ChevronUp className="h-3.5 w-3.5" aria-hidden />}
               </button>
               <button

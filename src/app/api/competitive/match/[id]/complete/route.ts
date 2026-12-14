@@ -2,9 +2,12 @@ import { NextRequest, NextResponse } from 'next/server';
 import { recordCompetitiveAssignment } from '@/lib/assignment-autocomplete';
 import { auth } from '@/lib/auth';
 import { prisma } from '@/lib/prisma';
-import { calculateMMRChange, getRankFromMMR } from '@/lib/competitive-utils';
+import { settleLiveMatch } from '@/lib/rating/settle-server';
+import { ratingStamp } from '@/lib/rating/match-stamp';
 import { matchTimeLimitSeconds } from '@/lib/bot-pacing';
 import type { Prisma } from '@prisma/client';
+import { advanceScriptedMatch } from '@/lib/ghosts/advance-server';
+import { recordMatchRuns } from '@/lib/ghosts/record-server';
 
 interface MatchGameData {
   questions?: Array<{ answerIndex?: number; [key: string]: unknown }>;
@@ -29,13 +32,12 @@ export async function POST(
 
     const { id: matchId } = await params;
 
-    const match = await prisma.competitiveMatch.findUnique({
-      where: { id: matchId },
-      include: {
-        player1: { include: { competitiveProfile: true } },
-        player2: { include: { competitiveProfile: true } },
-      },
-    });
+    const found = await prisma.competitiveMatch.findUnique({ where: { id: matchId } });
+    // W10: a ghost / AI Rival replays on the server clock; bring it up to
+    // date first (it finishes the match itself once the clock has run out).
+    const match = found && found.status === 'IN_PROGRESS' && (await advanceScriptedMatch(found))
+      ? await prisma.competitiveMatch.findUnique({ where: { id: matchId } })
+      : found;
 
     if (!match) {
       return NextResponse.json({ error: 'Match not found' }, { status: 404 });
@@ -82,19 +84,6 @@ export async function POST(
     else if (p1Answered > p2Answered) winnerId = match.player1Id;
     else if (p2Answered > p1Answered) winnerId = match.player2Id;
 
-    const player1MMR = match.player1MMRBefore || match.player1.competitiveProfile?.overallMMR || 1000;
-    const player2MMR = match.player2MMRBefore || match.player2.competitiveProfile?.overallMMR || 1000;
-    const player1TotalMatches = match.player1.competitiveProfile?.totalMatches || 0;
-    const player2TotalMatches = match.player2.competitiveProfile?.totalMatches || 0;
-    const player1Won = winnerId === match.player1Id;
-    const player2Won = winnerId === match.player2Id;
-    const player1MMRChange = winnerId ? calculateMMRChange(player1MMR, player2MMR, player1Won, player1TotalMatches) : 0;
-    const player2MMRChange = winnerId ? calculateMMRChange(player2MMR, player1MMR, player2Won, player2TotalMatches) : 0;
-    const player1MMRAfter = player1MMR + player1MMRChange;
-    const player2MMRAfter = player2MMR + player2MMRChange;
-
-    const isPracticeMatch = gameData.isPracticeMatch === true;
-
     // All writes happen inside ONE transaction with a row lock + an in-tx
     // status re-check (#3). Two clients can both fire /complete when the timer
     // expires; without this each would read status='IN_PROGRESS', then both
@@ -113,6 +102,16 @@ export async function POST(
           throw Object.assign(new Error('Match already completed'), { code: 'ALREADY_COMPLETED' });
         }
 
+        // Ratings through the one rating service (src/lib/rating): ladder
+        // rating, guards, profile totals, accuracy, history and league points.
+        // Practice (vs-bot) matches write nothing (#2/#3).
+        const settled = await settleLiveMatch(tx, match, gameData, winnerId, {
+          p1Accuracy: p1Answered > 0 ? p1Accuracy : null,
+          p2Accuracy: p2Answered > 0 ? p2Accuracy : null,
+          p1Performance: { score: p1Correct, totalAnswered: p1Answered, accuracy: p1Accuracy },
+          p2Performance: { score: p2Correct, totalAnswered: p2Answered, accuracy: p2Accuracy },
+        });
+
         await tx.competitiveMatch.update({
           where: { id: matchId },
           data: {
@@ -121,74 +120,13 @@ export async function POST(
             completedAt: new Date(),
             player1Score: p1Correct,
             player2Score: p2Correct,
-            gameData: { ...gameData } as unknown as Prisma.InputJsonValue,
-            player1MMRAfter,
-            player2MMRAfter,
+            gameData: { ...gameData, ...ratingStamp(settled) } as unknown as Prisma.InputJsonValue,
+            player1MMRBefore: settled.player1MMRBefore,
+            player2MMRBefore: settled.player2MMRBefore,
+            player1MMRAfter: settled.player1MMRAfter,
+            player2MMRAfter: settled.player2MMRAfter,
           },
         });
-
-        // Practice (vs-AI) matches finalize the RECORD only — never touch
-        // ranked stats / MMR history (#2/#3): win-farming guard.
-        if (!isPracticeMatch) {
-          if (match.player1.competitiveProfile) {
-            await tx.competitiveProfile.update({
-              where: { userId: match.player1Id },
-              data: {
-                overallMMR: player1MMRAfter,
-                totalMatches: { increment: 1 },
-                wins: player1Won ? { increment: 1 } : undefined,
-                losses: player2Won ? { increment: 1 } : undefined,
-                winStreak: player1Won ? { increment: 1 } : 0,
-                bestWinStreak: player1Won
-                  ? Math.max(match.player1.competitiveProfile.winStreak + 1, match.player1.competitiveProfile.bestWinStreak)
-                  : undefined,
-                rank: getRankFromMMR(player1MMRAfter),
-              },
-            });
-          }
-
-          if (match.player2.competitiveProfile) {
-            await tx.competitiveProfile.update({
-              where: { userId: match.player2Id },
-              data: {
-                overallMMR: player2MMRAfter,
-                totalMatches: { increment: 1 },
-                wins: player2Won ? { increment: 1 } : undefined,
-                losses: player1Won ? { increment: 1 } : undefined,
-                winStreak: player2Won ? { increment: 1 } : 0,
-                bestWinStreak: player2Won
-                  ? Math.max(match.player2.competitiveProfile.winStreak + 1, match.player2.competitiveProfile.bestWinStreak)
-                  : undefined,
-                rank: getRankFromMMR(player2MMRAfter),
-              },
-            });
-          }
-
-          await tx.mMRHistory.create({
-            data: {
-              userId: match.player1Id,
-              matchId,
-              topicSlug: match.topicSlug,
-              mmrBefore: player1MMR,
-              mmrAfter: player1MMRAfter,
-              mmrChange: player1MMRChange,
-              gameMode: match.gameMode,
-              performance: JSON.stringify({ score: p1Correct, totalAnswered: p1Answered, accuracy: p1Accuracy }),
-            },
-          });
-          await tx.mMRHistory.create({
-            data: {
-              userId: match.player2Id,
-              matchId,
-              topicSlug: match.topicSlug,
-              mmrBefore: player2MMR,
-              mmrAfter: player2MMRAfter,
-              mmrChange: player2MMRChange,
-              gameMode: match.gameMode,
-              performance: JSON.stringify({ score: p2Correct, totalAnswered: p2Answered, accuracy: p2Accuracy }),
-            },
-          });
-        }
       }, { timeout: 15000 });
     } catch (txError) {
       // Lost the race — another request already completed this match. Report it
@@ -201,6 +139,7 @@ export async function POST(
 
     // Auto-record COMPETITIVE_PRACTICE assignment submissions (best-effort).
     await recordCompetitiveAssignment(matchId);
+    await recordMatchRuns(matchId); // W10: ghost runs + AI Rival training data (best-effort)
 
     return NextResponse.json({ status: 'completed', winnerId });
   } catch (error) {

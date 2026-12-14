@@ -60,10 +60,21 @@ vi.mock('@/lib/prisma', () => {
         : { id: 'me', email: where.email, competitiveProfile: { overallMMR: 1000 }, matchmakingEntry: null, topicProgress: [] },
     ),
     create: vi.fn(),
+    // Practice bots self-heal their isBot / hideFromRankings flags (W2).
+    update: vi.fn(async () => ({})),
   }
+  // Per-course ladder ratings (W2): no stored row, so the queue seeds from
+  // the headline MMR; no established tiers, so nothing is practice play.
+  const ladderRating = {
+    findUnique: vi.fn(async () => null),
+    findMany: vi.fn(async () => []),
+  }
+  const competitiveProfile = { findUnique: vi.fn(async () => ({ overallMMR: 1000 })) }
   const tx = {
     competitiveMatch,
     matchmakingQueue,
+    ladderRating,
+    competitiveProfile,
     $queryRaw: vi.fn(async () => [{ id: 'q1', userId: 'opp', mmr: 1000, tier: null }]),
   }
   return {
@@ -71,6 +82,8 @@ vi.mock('@/lib/prisma', () => {
       competitiveMatch,
       matchmakingQueue,
       user,
+      ladderRating,
+      competitiveProfile,
       asyncChallenge: {
         create: vi.fn(async (args: { data: { timeLimit: number; questions: Array<Record<string, unknown>> } }) => {
           state.asyncCreated.push(args)

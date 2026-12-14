@@ -294,11 +294,15 @@ describe('AP Precalculus copy says 3 assessed units and never Unit 4', () => {
 
   it('onboarding and course metadata one-liners', () => {
     const line = (file: string) => read(file).split('\n').find((l) => l.includes("'ap-precalculus'") && l.includes('description')) ?? ''
-    for (const file of ['src/app/onboarding/page.tsx', 'src/data/course-metadata.ts']) {
-      const l = line(file)
-      expect(l, `${file} has no ap-precalculus entry`).not.toBe('')
-      expect(l, `${file}: ${l.trim()}`).not.toMatch(UNIT_4_WORDS)
-    }
+    const l = line('src/data/course-metadata.ts')
+    expect(l, 'src/data/course-metadata.ts has no ap-precalculus entry').not.toBe('')
+    expect(l, `src/data/course-metadata.ts: ${l.trim()}`).not.toMatch(UNIT_4_WORDS)
+    // Onboarding no longer keeps its own course copy: it renders the shared
+    // course-metadata list, so the one-liner checked above is what it shows.
+    const onboarding = read('src/app/onboarding/page.tsx')
+    expect(onboarding).toContain("from '@/data/course-metadata'")
+    expect(onboarding).toContain('courseListBySection()')
+    expect(onboarding).not.toMatch(UNIT_4_WORDS)
   })
 })
 

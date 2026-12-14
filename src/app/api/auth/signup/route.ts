@@ -3,6 +3,7 @@ import { prisma } from '@/lib/prisma'
 import bcrypt from 'bcryptjs'
 import { rateLimit, getClientIp } from '@/lib/rate-limit'
 import { validateAvatarData } from '@/lib/avatar-validation'
+import { checkName } from '@/lib/name-moderation'
 
 // Rate limit: 5 signup attempts per IP per 15 minutes
 // (Redis-backed distributed limiter — falls back to in-memory when Redis is unconfigured)
@@ -37,6 +38,12 @@ export async function POST(request: Request) {
           { error: 'Name must be under 60 characters and contain no markup.' },
           { status: 400 }
         )
+      }
+      // W3: the first name is what other students see; it must pass the name
+      // filter (src/lib/name-moderation.ts). The last name stays private.
+      const firstCheck = checkName(trimmed.split(/\s+/)[0], { kind: 'firstName' })
+      if (!firstCheck.ok) {
+        return NextResponse.json({ error: firstCheck.reason }, { status: 400 })
       }
       safeName = trimmed
     }

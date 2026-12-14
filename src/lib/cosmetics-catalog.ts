@@ -27,6 +27,11 @@ export interface Cosmetic {
   slot: CosmeticSlot
   /** Tailwind classes applied to the player's nameplate when equipped. */
   nameplateClass: string
+  /**
+   * Earned, never bought (W11 season rewards, src/lib/seasons). Not listed in
+   * the shop (COSMETICS); the purchase and import actions refuse these ids.
+   */
+  rewardOnly?: boolean
 }
 
 export const COSMETICS: Cosmetic[] = [
@@ -44,8 +49,36 @@ export const COSMETICS: Cosmetic[] = [
     nameplateClass: 'text-amber-400 font-extrabold' },
 ]
 
+/**
+ * Season rewards (W11, plan E6): one nameplate per recurring season, granted
+ * by src/lib/seasons when a player finishes the season with enough matches.
+ * Never sold. Ids are permanent like the shop's.
+ */
+export const SEASON_REWARD_COSMETICS: Cosmetic[] = [
+  { id: 'season-ap-may', name: 'AP Season Laurel', description: 'Played the AP May Season.', icon: '🌸', rarity: 'epic', cost: 0, slot: 'nameplate', rewardOnly: true,
+    nameplateClass: 'bg-gradient-to-r from-pink-400 to-rose-500 bg-clip-text text-transparent font-extrabold' },
+  { id: 'season-sat-march', name: 'SAT March Star', description: 'Played the SAT March Season.', icon: '⭐', rarity: 'epic', cost: 0, slot: 'nameplate', rewardOnly: true,
+    nameplateClass: 'bg-gradient-to-r from-sky-400 to-indigo-500 bg-clip-text text-transparent font-extrabold' },
+  { id: 'season-act-spring', name: 'ACT Spring Bolt', description: 'Played the ACT Spring Season.', icon: '⚡', rarity: 'epic', cost: 0, slot: 'nameplate', rewardOnly: true,
+    nameplateClass: 'bg-gradient-to-r from-amber-400 to-orange-500 bg-clip-text text-transparent font-extrabold' },
+  { id: 'season-fall-kickoff', name: 'Fall Kickoff Leaf', description: 'Played the Fall Kickoff Season.', icon: '🍂', rarity: 'rare', cost: 0, slot: 'nameplate', rewardOnly: true,
+    nameplateClass: 'text-orange-600 dark:text-orange-400 font-extrabold' },
+  { id: 'season-winter-review', name: 'Winter Review Flake', description: 'Played the Winter Review Season.', icon: '❄️', rarity: 'rare', cost: 0, slot: 'nameplate', rewardOnly: true,
+    nameplateClass: 'text-cyan-600 dark:text-cyan-300 font-extrabold' },
+]
+
 export function getCosmetic(id: string): Cosmetic | undefined {
-  return COSMETICS.find((c) => c.id === id)
+  return COSMETICS.find((c) => c.id === id) ?? SEASON_REWARD_COSMETICS.find((c) => c.id === id)
+}
+
+/** Drop earned-only items from a client-supplied state (the one-time import). */
+export function stripRewardCosmetics(state: CosmeticsState): CosmeticsState {
+  const owned = state.owned.filter((id) => !getCosmetic(id)?.rewardOnly)
+  const equipped: Partial<Record<CosmeticSlot, string>> = {}
+  for (const [slot, id] of Object.entries(state.equipped)) {
+    if (id && owned.includes(id)) equipped[slot as CosmeticSlot] = id
+  }
+  return { ...state, owned, equipped }
 }
 
 /**

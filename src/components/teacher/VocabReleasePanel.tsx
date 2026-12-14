@@ -136,7 +136,7 @@ export default function VocabReleasePanel({ classroomId, sessionId }: { classroo
               {snap.students.map((s) => (
                 <li key={s.id} className="flex items-center justify-between gap-3 py-1.5">
                   {s.attended === false ? (
-                    <span className="pl-6 text-gray-400 dark:text-gray-500">{s.name} (not at this session)</span>
+                    <span className="pl-6 text-gray-600 dark:text-gray-400">{s.name} (not at this session)</span>
                   ) : (
                     <label className="flex cursor-pointer items-center gap-2 text-gray-800 dark:text-gray-200">
                       <input

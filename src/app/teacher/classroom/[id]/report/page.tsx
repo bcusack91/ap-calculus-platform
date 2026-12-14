@@ -217,7 +217,7 @@ export default function ClassReportPage() {
               <FileText className="w-8 h-8 text-accent mt-0.5 print:hidden" aria-hidden />
               <div>
                 <h1 className="text-2xl font-bold text-gray-900 dark:text-white">
-                  {meta.classroom.name} — Class Report
+                  {meta.classroom.name}: class report
                 </h1>
                 <p className="text-sm text-muted-foreground mt-1">
                   {meta.classroom.subject ? `${meta.classroom.subject} · ` : ''}
@@ -315,7 +315,7 @@ export default function ClassReportPage() {
             </h2>
             {needsAttention.length === 0 ? (
               <p className="text-sm text-muted-foreground">
-                No students are flagged right now — everyone is on track.
+                No students are flagged right now. Everyone is on track.
               </p>
             ) : (
               <ul className="space-y-2">
@@ -325,7 +325,7 @@ export default function ClassReportPage() {
                     className="print-stat rounded-xl bg-gray-50 dark:bg-gray-700/30 p-3 text-sm"
                   >
                     <span className="font-medium text-gray-900 dark:text-white">{student.name}</span>
-                    <span className="text-muted-foreground"> — {reasons.join('; ')}</span>
+                    <span className="text-muted-foreground">: {reasons.join('; ')}</span>
                   </li>
                 ))}
               </ul>

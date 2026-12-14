@@ -40,7 +40,9 @@ describe('topicReviewAssignment', () => {
 })
 
 describe('both recommenders use it', () => {
-  const RECOMMENDERS = ['src/components/ClassPlan.tsx', 'src/app/teacher/classroom/[id]/page.tsx']
+  // The class page was split into src/components/teacher/classroom/*; its
+  // "assign a review" button now lives in the Performance panel.
+  const RECOMMENDERS = ['src/components/ClassPlan.tsx', 'src/components/teacher/classroom/PerformancePanel.tsx']
 
   for (const file of RECOMMENDERS) {
     it(`${file} posts topicReviewAssignment(...)`, () => {
@@ -52,6 +54,16 @@ describe('both recommenders use it', () => {
       expect(src).not.toContain('Practice: ${')
     })
   }
+
+  it('the split class page and its panels never post the old divergent payloads', () => {
+    const dir = path.join(process.cwd(), 'src/components/teacher/classroom')
+    const files = ['src/app/teacher/classroom/[id]/page.tsx', ...fs.readdirSync(dir).filter((f) => /\.tsx?$/.test(f)).map((f) => `src/components/teacher/classroom/${f}`)]
+    for (const file of files) {
+      const src = repoFile(file)
+      expect(src, file).not.toContain('Remediation: ${')
+      expect(src, file).not.toContain('Practice: ${')
+    }
+  })
 
   it('the exit-quiz submit route completes the shared type', () => {
     const submit = repoFile('src/app/api/exit-quiz/submit/route.ts')

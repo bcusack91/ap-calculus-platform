@@ -192,6 +192,7 @@ export default function APChemistryHub() {
         accentFrom="teal"
         accentTo="cyan"
       />
+      <CourseToolGrid courseSlug="ap-chemistry" />
 
       <section className="container pb-12">
         <div className="mx-auto max-w-5xl"><div className="grid gap-6 sm:grid-cols-2">
@@ -199,7 +200,7 @@ export default function APChemistryHub() {
             <Link key={f.title} href={f.href} className="group rounded-2xl border border-gray-200 bg-white p-6 shadow-sm transition hover:shadow-lg dark:border-gray-700 dark:bg-gray-800">
               <div className="mb-4 flex items-center justify-between">
                 <div className={`flex h-12 w-12 items-center justify-center rounded-xl bg-gradient-to-r text-white ${f.color}`}>{f.icon}</div>
-                <span className="text-xs font-medium text-gray-400">{f.stats}</span>
+                <span className="text-xs font-medium text-gray-600 dark:text-gray-400">{f.stats}</span>
               </div>
               <h3 className="mb-1 text-lg font-bold text-gray-900 group-hover:text-teal-600 dark:text-white dark:group-hover:text-teal-400">{f.title}</h3>
               <p className="text-sm text-gray-600 dark:text-gray-400">{f.description}</p>
@@ -243,7 +244,7 @@ export default function APChemistryHub() {
                 <li>• Section II: 7 FRQs in 105 minutes</li>
                 <li>• 3 long FRQs + 4 short FRQs</li>
                 <li>• Total exam time: 3 hours 15 minutes</li>
-                <li>• Calculator allowed on FRQs</li>
+                <li>• Calculator allowed on both sections (built-in Desmos or your own)</li>
               </ul>
             </div>
             <div>
@@ -265,7 +266,6 @@ export default function APChemistryHub() {
           </div>
         </div>
       </section>
-      <CourseToolGrid courseSlug="ap-chemistry" />
     </div>
   )
 }

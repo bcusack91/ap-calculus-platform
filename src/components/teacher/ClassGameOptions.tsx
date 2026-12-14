@@ -123,7 +123,7 @@ export default function ClassGameOptions({
               key: 'competitive',
               Icon: Trophy,
               title: 'Competitive',
-              desc: ffa ? 'Straight scoring — highest score wins.' : 'Straight scoring — highest team total wins.',
+              desc: ffa ? 'Straight scoring: highest score wins.' : 'Straight scoring: highest team total wins.',
             },
             {
               key: 'CHAOS',
@@ -163,7 +163,7 @@ export default function ClassGameOptions({
                 onChange={() => set({ chaosIntensity: 'gentle' })}
               />
               <span>
-                <strong>Gentle</strong> — blur, sliding answers and a frost freeze. No screen shake, flashing or
+                <strong>Gentle</strong>: blur, sliding answers and a frost freeze. No screen shake, flashing or
                 blackout.
               </span>
             </label>
@@ -176,7 +176,7 @@ export default function ClassGameOptions({
                 onChange={() => set({ chaosIntensity: 'full' })}
               />
               <span>
-                <strong>Full chaos</strong> — adds screen shake, blackout, flip and the lightning storm.
+                <strong>Full chaos</strong>: adds screen shake, blackout, flip and the lightning storm.
               </span>
             </label>
           </div>

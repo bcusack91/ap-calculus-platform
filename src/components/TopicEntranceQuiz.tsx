@@ -502,7 +502,7 @@ export default function TopicEntranceQuiz({
           ) : masteredParts.size > 0 ? (
             <div>
               <p className="text-gray-700 dark:text-gray-300 mb-2">
-                <strong className="text-green-700 dark:text-green-300">✅ {masteredParts.size} part{masteredParts.size > 1 ? 's' : ''} mastered</strong> — you&apos;ll skip {masteredParts.size > 1 ? 'those' : 'that'} and focus on the remaining {partsToStudy.length} part{partsToStudy.length > 1 ? 's' : ''}:
+                <strong className="text-green-700 dark:text-green-300">✅ {masteredParts.size} part{masteredParts.size > 1 ? 's' : ''} mastered</strong>. You&apos;ll skip {masteredParts.size > 1 ? 'those' : 'that'} and focus on the remaining {partsToStudy.length} part{partsToStudy.length > 1 ? 's' : ''}:
               </p>
               <ul className="text-sm text-gray-600 dark:text-gray-400 space-y-1 ml-4">
                 {partsToStudy.map(pt => (
@@ -512,7 +512,7 @@ export default function TopicEntranceQuiz({
             </div>
           ) : (
             <p className="text-gray-700 dark:text-gray-300">
-              You&apos;ll go through all {partTitles.length} parts of the lesson. Don&apos;t worry — each part builds on the last!
+              You&apos;ll go through all {partTitles.length} parts of the lesson. Don&apos;t worry: each part builds on the last!
             </p>
           )}
         </div>
@@ -522,7 +522,7 @@ export default function TopicEntranceQuiz({
           <div className="space-y-3">
             <div className="bg-green-50 dark:bg-green-900/20 border border-green-200 dark:border-green-800 rounded-xl p-4 mb-2">
               <p className="text-green-700 dark:text-green-300 font-semibold text-center">
-                🏆 You tested out — this topic is now marked as mastered!
+                🏆 You tested out! This topic is now marked as mastered.
               </p>
               {masterySave?.saved && (
                 <p className="text-green-700 dark:text-green-300 text-sm text-center mt-1">

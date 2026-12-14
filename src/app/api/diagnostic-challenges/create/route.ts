@@ -3,6 +3,7 @@ import { z } from 'zod'
 import { auth } from '@/lib/auth'
 import { prisma } from '@/lib/prisma'
 import { parseCategoryAndForm } from '@/lib/diagnostic-challenge-utils'
+import { publicNameForUser, requirePlayableName } from '@/lib/name-gate-server'
 
 const VALID_VISIBILITIES = ['public', 'participants_only'] as const
 
@@ -15,19 +16,17 @@ const createChallengeSchema = z.object({
   visibility: z.enum(VALID_VISIBILITIES).optional().default('public'),
 })
 
-function fallbackName(name: string | null | undefined, email: string | null | undefined): string {
-  if (name && name.trim().length > 0) return name.trim()
-  if (!email) return 'Student'
-  const local = email.split('@')[0]?.trim()
-  return local && local.length > 0 ? local : 'Student'
-}
-
 export async function POST(req: Request) {
   try {
     const session = await auth()
     if (!session?.user?.id) {
       return NextResponse.json({ error: 'Unauthorized' }, { status: 401 })
     }
+    // W3: a flagged/inappropriate public name must be changed before playing.
+    const nameGate = await requirePlayableName(session.user.id)
+    if (nameGate) return nameGate
+    // Snapshot of the PUBLIC name (alias or first name; never an email or last name).
+    const publicName = await publicNameForUser(session.user.id)
 
     const body = await req.json()
     const parsed = createChallengeSchema.safeParse(body)
@@ -49,7 +48,7 @@ export async function POST(req: Request) {
         creatorCorrect: parsed.data.correct,
         creatorTotal: parsed.data.total,
         creatorAPScore: parsed.data.apScore,
-        creatorName: fallbackName(session.user.name, session.user.email),
+        creatorName: publicName,
         visibility: parsed.data.visibility,
         expiresAt: new Date(Date.now() + 1000 * 60 * 60 * 24 * 7),
       },

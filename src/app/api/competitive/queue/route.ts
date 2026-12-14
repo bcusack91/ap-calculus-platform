@@ -6,6 +6,12 @@ import { paceMatchQuestions } from '@/lib/bot-pacing-server'
 import { queueJoinSchema, parseBody } from '@/lib/validations'
 import { sweepStaleMatchesForUser } from '../_lib/sweep-stale-matches'
 import type { Prisma } from '@prisma/client'
+import { resolveLadder } from '@/lib/rating/ladder-resolve-server'
+import { currentLadderRating, practicePlayFor } from '@/lib/rating/settle-server'
+import { openQueueAgeWhere, ratingPreview } from '@/lib/rating/queue-guards'
+import { requirePlayableNameByEmail } from '@/lib/name-gate-server'
+import { GHOST_FALLBACK_AFTER_MS } from '@/lib/ghosts/run'
+import { startQueueFallback } from '@/lib/ghosts/match-server'
 
 /**
  * Join the matchmaking queue
@@ -18,6 +24,9 @@ export async function POST(req: NextRequest) {
     if (!session?.user?.email) {
       return NextResponse.json({ error: 'Unauthorized' }, { status: 401 })
     }
+    // W3: a flagged/inappropriate public name must be changed before playing.
+    const nameGate = await requirePlayableNameByEmail(session.user.email)
+    if (nameGate) return nameGate
 
     const body = await req.json()
     const parsed = parseBody(queueJoinSchema, body)
@@ -71,11 +80,11 @@ export async function POST(req: NextRequest) {
       })
     }
 
-    // Get topic-specific MMR
-    const mmr =
-      topicSlug === 'the-unit-circle'
-        ? user.competitiveProfile.overallMMR
-        : user.competitiveProfile.overallMMR
+    // Ratings are per course LADDER (src/lib/ladders.ts): queue on this
+    // ladder's rating, so a strong player in another course doesn't arrive
+    // looking like a beginner here (or the reverse).
+    const ladder = await resolveLadder(topicSlug)
+    const mmr = await currentLadderRating(prisma, user.id, ladder)
 
     // Check if already in queue. A class match pool entry is the same single
     // queue row (userId is unique): the pool owns it until they leave the pool.
@@ -127,6 +136,8 @@ export async function POST(req: NextRequest) {
         // Accuracy waiter; critical for CHAOS, which must never leak power-ups
         // into a ranked opponent's match.)
         gameMode: gameMode || 'SPEED_RACE',
+        // Open queue: never pair players more than 3 years apart in age.
+        ...openQueueAgeWhere(user.birthYear),
       }
       const candidate =
         (await tx.matchmakingQueue.findFirst({ where: { ...baseWhere, tier: tier ?? null }, orderBy: { joinedAt: 'asc' }, select: { id: true } }))
@@ -145,6 +156,9 @@ export async function POST(req: NextRequest) {
       // Atomically claim the opponent: delete their queue entry. (Belt-and-
       // suspenders: scope the delete by id so it only removes the row we locked.)
       await tx.matchmakingQueue.delete({ where: { id: opponent.id } })
+
+      // Practice play is decided now and shown up front (unrated for both).
+      const practicePlay = await practicePlayFor(tx, [opponent.userId, user.id], ladder)
 
       // Match tier: the claiming joiner's choice, else the waiting opponent's.
       const matchTier = (tier ?? opponent.tier ?? undefined) as 'easy' | 'medium' | 'hard' | undefined
@@ -172,11 +186,12 @@ export async function POST(req: NextRequest) {
             player2QuestionIndex: 0,
             ...(matchTier ? { tier: matchTier } : {}),
             ...pacing,
+            ratingPreview: ratingPreview(ladder, practicePlay),
           } as unknown as Prisma.InputJsonValue,
         },
       })
 
-      return { matchId: competitiveMatch.id, opponentId: opponent.userId }
+      return { matchId: competitiveMatch.id, opponentId: opponent.userId, practicePlay }
     }, { timeout: 15000 })
 
     if (claimed) {
@@ -184,6 +199,7 @@ export async function POST(req: NextRequest) {
         status: 'matched',
         matchId: claimed.matchId,
         opponent: { id: claimed.opponentId },
+        rating: ratingPreview(ladder, claimed.practicePlay),
       })
     }
 
@@ -204,6 +220,7 @@ export async function POST(req: NextRequest) {
       status: 'searching',
       queuePosition: queueSize,
       estimatedWait: estimateWaitTime(queueSize),
+      rating: ratingPreview(ladder, false),
     })
   } catch (error) {
     console.error('Error joining queue:', error)
@@ -323,6 +340,7 @@ export async function GET() {
     // opponent's entry AND our own entry inside one transaction.
     const completedTopicSlugs = user.topicProgress.map((tp) => tp.topic.slug)
     const questionCount = matchQuestionCount(entry.gameMode as string)
+    const ladder = await resolveLadder(entry.topicSlug)
 
     const claimed = await prisma.$transaction(async (tx) => {
       // Prefer an opponent who chose the same tier as the waiting player; fall
@@ -334,6 +352,8 @@ export async function GET() {
         mmr: { gte: entry.mmr - mmrRange, lte: entry.mmr + mmrRange },
         // Same-mode pairing only (mirrors the POST handler's hard filter).
         gameMode: entry.gameMode || 'SPEED_RACE',
+        // Open queue: never pair players more than 3 years apart in age.
+        ...openQueueAgeWhere(user.birthYear),
       }
       const candidate =
         (await tx.matchmakingQueue.findFirst({ where: { ...baseWhere, tier: entry.tier ?? null }, orderBy: { joinedAt: 'asc' }, select: { id: true } }))
@@ -353,6 +373,8 @@ export async function GET() {
       // entry is a no-op rather than a P2025 that rolls back the whole pairing.
       await tx.matchmakingQueue.delete({ where: { id: opponent.id } })
       await tx.matchmakingQueue.deleteMany({ where: { id: entry.id } })
+
+      const practicePlay = await practicePlayFor(tx, [opponent.userId, user.id], ladder)
 
       // Match tier: the waiting player's choice, else the claimed opponent's.
       const matchTier = (entry.tier ?? opponent.tier ?? undefined) as 'easy' | 'medium' | 'hard' | undefined
@@ -378,18 +400,29 @@ export async function GET() {
             player2QuestionIndex: 0,
             ...(matchTier ? { tier: matchTier } : {}),
             ...pacing,
+            ratingPreview: ratingPreview(ladder, practicePlay),
           } as unknown as Prisma.InputJsonValue,
         },
       })
 
-      return { matchId: competitiveMatch.id }
+      return { matchId: competitiveMatch.id, practicePlay }
     }, { timeout: 15000 })
 
     if (claimed) {
       return NextResponse.json({
         status: 'matched',
         matchId: claimed.matchId,
+        rating: ratingPreview(ladder, claimed.practicePlay),
       })
+    }
+
+    // W10 empty-queue fallback: after ~20 s with no live opponent, play a
+    // recorded run by another student (rated), else the AI Rival (unrated).
+    if (waitMs >= GHOST_FALLBACK_AFTER_MS) {
+      const fallback = await startQueueFallback({ userId: user.id, birthYear: user.birthYear, entry, completedTopicSlugs, ladder })
+      if (fallback) {
+        return NextResponse.json({ status: 'matched', matchId: fallback.matchId, opponentKind: fallback.kind, opponentLabel: fallback.label, rating: fallback.rating })
+      }
     }
 
     // Still waiting

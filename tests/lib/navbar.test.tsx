@@ -8,7 +8,10 @@
  *     TOP of the mobile menu instead of under ~40 course links.
  *   - Signed-in users get "Dashboard" as the first text nav item (desktop and
  *     the top of the mobile menu).
- *   - Competitive is secondary: same styling as the other items, no accent.
+ *   - Competitive (labelled "Compete") is secondary: same styling as the
+ *     other items, no accent.
+ *   - The class slot ("My Classes" / "My Class" / "For Teachers") sits after
+ *     Compete, just before More (W5 nav rewrite).
  *   - "Topics" is gone; the Courses dropdown's first item is "All courses".
  *   - Students in an active class get "My Class" → /assignments; teachers keep
  *     "My Classes" → /teacher.
@@ -50,7 +53,7 @@ const desktopItems = () => {
 
 /** Let the /api/navbar fetch resolve and its state updates flush. */
 const settle = async () => {
-  await waitFor(() => expect(fetchMock).toHaveBeenCalled())
+  await waitFor(() => expect(fetchMock).toHaveBeenCalledWith('/api/navbar'))
   await act(async () => { await Promise.resolve() })
 }
 
@@ -75,12 +78,14 @@ describe('Navbar — signed out', () => {
     expect(headerSignup.closest('.hidden')).toBeNull()
 
     expect(screen.queryByRole('link', { name: 'Dashboard' })).toBeNull()
-    expect(fetchMock).not.toHaveBeenCalled()
+    // No per-user nav fetch for a signed-out visitor (the checkout-status
+    // probe behind useCheckoutLive is the only request).
+    expect(fetchMock).not.toHaveBeenCalledWith('/api/navbar')
   })
 
   it('renames Topics to a Courses dropdown whose first item is All courses', () => {
     render(<Navbar />)
-    expect(desktopItems()).toEqual(['Courses', 'For Teachers', 'Flashcards', 'Competitive', 'More'])
+    expect(desktopItems()).toEqual(['Courses', 'Flashcards', 'Compete', 'For Teachers', 'More'])
     expect(screen.queryByRole('link', { name: 'Topics' })).toBeNull()
 
     fireEvent.click(screen.getByRole('button', { name: 'Courses' }))
@@ -112,14 +117,16 @@ describe('Navbar — signed in', () => {
     await waitFor(() => expect(desktopItems()).toContain('For Teachers'))
     const items = desktopItems()
     expect(items[0]).toBe('Dashboard')
-    expect(items).toEqual(['Dashboard', 'Courses', 'For Teachers', 'Flashcards', 'Competitive', 'More'])
+    expect(items).toEqual(['Dashboard', 'Courses', 'Flashcards', 'Compete', 'For Teachers', 'More'])
     expect(items).not.toContain('My Class')
 
-    const competitive = screen.getByRole('link', { name: 'Competitive' })
+    // The phone tab bar has its own Compete tab; check the desktop item.
+    const desktop = within(screen.getByRole('navigation', { name: 'Main navigation' }).querySelector('div.hidden.md\\:flex') as HTMLElement)
+    const competitive = desktop.getByRole('link', { name: 'Compete' })
     expect(competitive.className).not.toContain('text-accent ')
     expect(competitive.className).not.toContain('font-semibold')
     expect(competitive.querySelector('svg')).toBeNull()
-    expect(competitive.className).toBe(screen.getByRole('link', { name: 'Flashcards' }).className)
+    expect(competitive.className).toBe(desktop.getByRole('link', { name: 'Flashcards' }).className)
 
     expect(screen.queryByTestId('mobile-header-signup')).toBeNull()
   })
@@ -143,7 +150,7 @@ describe('Navbar — signed in', () => {
     render(<Navbar />)
 
     await waitFor(() => expect(desktopItems()).toContain('My Class'))
-    expect(desktopItems()).toEqual(['Dashboard', 'My Class', 'Courses', 'Flashcards', 'Competitive', 'More'])
+    expect(desktopItems()).toEqual(['Dashboard', 'Courses', 'Flashcards', 'Compete', 'My Class', 'More'])
     expect(screen.getByRole('link', { name: 'My Class' })).toHaveAttribute('href', '/assignments')
     expect(fetchMock).toHaveBeenCalledWith('/api/navbar')
 
@@ -159,7 +166,7 @@ describe('Navbar — signed in', () => {
     sessionStorage.setItem('navData-auth', JSON.stringify({ uid: 'u-student', avatarData: null, inClass: true, _ts: Date.now() }))
     render(<Navbar />)
     await waitFor(() => expect(desktopItems()).toContain('My Class'))
-    expect(fetchMock).not.toHaveBeenCalled()
+    expect(fetchMock).not.toHaveBeenCalledWith('/api/navbar')
   })
 
   it('ignores a cache written for a different user', async () => {
@@ -176,7 +183,7 @@ describe('Navbar — signed in', () => {
     mockSession = teacher()
     render(<Navbar />)
     await settle()
-    expect(desktopItems()).toEqual(['Dashboard', 'My Classes', 'Courses', 'Flashcards', 'Competitive', 'More'])
+    expect(desktopItems()).toEqual(['Dashboard', 'Courses', 'Flashcards', 'Compete', 'My Classes', 'More'])
     expect(screen.getByRole('link', { name: 'My Classes' })).toHaveAttribute('href', '/teacher')
   })
 })

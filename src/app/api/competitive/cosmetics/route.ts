@@ -6,6 +6,7 @@ import {
   COSMETICS,
   getCosmetic,
   sanitizeCosmeticsState,
+  stripRewardCosmetics,
   type CosmeticSlot,
   type CosmeticsState,
 } from '@/lib/cosmetics-catalog'
@@ -142,6 +143,8 @@ export async function POST(req: NextRequest) {
       if (action === 'purchase') {
         const item = typeof body.itemId === 'string' ? getCosmetic(body.itemId) : undefined
         if (!item) throw new ApiError(400, 'Unknown item')
+        // W11: season rewards are earned, never bought.
+        if (item.rewardOnly) throw new ApiError(400, 'This item is a season reward and cannot be bought')
         if (state.owned.includes(item.id)) throw new ApiError(409, 'Already owned')
         const available = Math.max(0, earned - state.xpSpent)
         if (available < item.cost) {
@@ -181,7 +184,8 @@ export async function POST(req: NextRequest) {
         }
         // sanitizeCosmeticsState drops unknown ids, requires equipped items to
         // be owned, and caps xpSpent at the sum of the imported items' prices.
-        const imported = sanitizeCosmeticsState(body.state)
+        // W11: season rewards can never arrive through a device import.
+        const imported = stripRewardCosmetics(sanitizeCosmeticsState(body.state))
         next = { ...imported, initialized: true }
         extra.imported = true
       } else {

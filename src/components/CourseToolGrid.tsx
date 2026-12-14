@@ -1,114 +1,106 @@
 import Link from 'next/link'
-import {
-  courseDiagnosticMap,
-  courseScorePredictorMap,
-  courseDailyQuestionMap,
-  coursePracticeTestMap,
-  courseFRQMap,
-  courseStudyPlanMap,
-  courseUnitTestsMap,
-  courseFlashcardMap,
-} from '@/data/course-feature-config'
+import { BookOpen, PenLine, ClipboardCheck, TrendingUp, ChevronRight, type LucideIcon } from 'lucide-react'
+import { courseNavGroups, type CourseNavGroupId } from '@/lib/course-nav'
 
 /**
- * The complete, map-driven list of study tools for one course.
+ * A course's tools as four groups (Learn / Practice / Test / Track), the
+ * MCAT pattern (src/lib/mcat-nav.ts) applied to every course hub.
  *
- * Every course used to have two landing pages: a hand-built hub (/ap-biology)
- * and the generic catalog view (/courses/ap-biology). Only the catalog view
- * read the feature maps, so it was the only page listing all of a course's
- * tools — but it canonicals *away* to the hub. The result was that the page
- * students actually land on linked a hand-maintained subset (typically 6 of 8;
- * score predictor and study plans were the usual casualties) while the complete
- * list lived on the page search engines are told to ignore.
+ * This replaced an equal-weight row of 8 tool buttons, which gave a new
+ * student no idea where to start (site review Plan F). The links still come
+ * from course-feature-config.ts through src/lib/course-nav.ts, so registering
+ * a tool there is the only step needed for it to appear on the hub.
  *
- * Dropping this into a hub makes the canonical page complete by construction:
- * registering a tool in course-feature-config.ts is now the only step needed
- * for it to appear on both surfaces. A tool can no longer ship unlinked.
- *
- * Renders nothing when a course has no registered tools, so it is safe to add
- * unconditionally.
+ * Renders nothing when a course has no groups, so it is safe to add
+ * unconditionally. The name and props are unchanged so every hub page keeps
+ * working without edits.
  */
 export interface CourseToolGridProps {
-  /** Course slug as keyed in course-feature-config.ts (e.g. 'ap-biology'). */
+  /** Course slug: the DB slug ('sat-prep') or the feature-config key ('sat'). */
   courseSlug: string
-  /** Heading text. Defaults to "All study tools". */
+  /** Heading text. Defaults to "Find your way around". */
   heading?: string
   className?: string
 }
 
-/**
- * A few courses are keyed differently in course-feature-config.ts than in the
- * DB / courseHubPaths — the test-prep tracks carry a "-prep" suffix in one and
- * not the other. Resolve those here so callers can pass either spelling and
- * still get a populated grid, rather than silently rendering nothing.
- */
-const SLUG_ALIASES: Record<string, string> = {
-  'sat-prep': 'sat',
-  'act-prep': 'act',
-  'mcat-prep': 'mcat',
-  'ap-computer-science-principles': 'ap-csp',
-}
-
-/** Normalize a feature-map entry into a renderable row, or null if absent. */
-function row(
-  key: string,
-  icon: string,
-  cfg: { href: string; label?: string } | undefined,
-  fallbackLabel: string
-) {
-  if (!cfg) return null
-  return { key, icon, href: cfg.href, label: cfg.label || fallbackLabel }
+const GROUP_ICON: Record<CourseNavGroupId, LucideIcon> = {
+  learn: BookOpen,
+  practice: PenLine,
+  test: ClipboardCheck,
+  track: TrendingUp,
 }
 
 export default function CourseToolGrid({
-  courseSlug: rawSlug,
-  heading = 'All study tools',
+  courseSlug,
+  heading = 'Find your way around',
   className = '',
 }: CourseToolGridProps) {
-  interface Tool { key: string; icon: string; href: string; label: string }
+  const groups = courseNavGroups(courseSlug)
+  if (groups.length === 0) return null
 
-  // Prefer the slug as given; fall back to its alias only if nothing is registered.
-  const aliased = SLUG_ALIASES[rawSlug]
-  const courseSlug =
-    aliased && !courseDiagnosticMap[rawSlug] && !courseUnitTestsMap[rawSlug] &&
-    !coursePracticeTestMap[rawSlug] && !courseFlashcardMap[rawSlug]
-      ? aliased
-      : rawSlug
-
-  // courseDiagnosticMap entries carry no `label`, so each row supplies a fallback.
-  const candidates: (Tool | null)[] = [
-    row('diagnostic', '🩺', courseDiagnosticMap[courseSlug], 'Diagnostic Test'),
-    row('unit_tests', '🎯', courseUnitTestsMap[courseSlug], 'Unit Tests'),
-    row('practice_test', '📝', coursePracticeTestMap[courseSlug], 'Practice Test'),
-    row('frq', '✍️', courseFRQMap[courseSlug], 'FRQ Practice'),
-    row('study_plans', '📅', courseStudyPlanMap[courseSlug], 'Study schedules'),
-    row('flashcards', '🃏', courseFlashcardMap[courseSlug], 'Flashcards'),
-    row('daily_question', '📆', courseDailyQuestionMap[courseSlug], 'Daily question'),
-    row('score_predictor', '📈', courseScorePredictorMap[courseSlug], 'Score Predictor'),
-  ]
-  const tools = candidates.filter((t): t is Tool => t !== null)
-
-  if (tools.length === 0) return null
+  const cols =
+    groups.length >= 4 ? 'lg:grid-cols-4' : groups.length === 3 ? 'lg:grid-cols-3' : 'lg:grid-cols-2'
 
   return (
-    <section className={`mx-auto max-w-6xl px-4 py-10 ${className}`} aria-labelledby="course-tools-heading">
-      <h2
-        id="course-tools-heading"
-        className="mb-4 text-sm font-bold uppercase tracking-wide text-gray-500 dark:text-gray-400"
-      >
-        {heading}
-      </h2>
-      <div className="flex flex-wrap gap-3">
-        {tools.map(t => (
-          <Link
-            key={t.key}
-            href={t.href}
-            className="inline-flex items-center justify-center whitespace-nowrap rounded-xl border border-gray-200 bg-white px-5 py-3 text-sm font-semibold text-gray-800 shadow-sm transition hover:border-accent hover:bg-accent-subtle dark:border-gray-700 dark:bg-gray-800 dark:text-gray-200 dark:hover:border-accent dark:hover:bg-accent-light/20"
-          >
-            <span aria-hidden className="mr-2">{t.icon}</span>
-            {t.label}
-          </Link>
-        ))}
+    <section className={`container pb-12 ${className}`} aria-labelledby="course-nav-heading">
+      <div className="mx-auto max-w-6xl">
+        <h2 id="course-nav-heading" className="mb-4 text-xl font-bold text-gray-900 dark:text-white">
+          {heading}
+        </h2>
+        <div className={`grid gap-4 sm:grid-cols-2 ${cols}`}>
+          {groups.map((group) => {
+            const Icon = GROUP_ICON[group.id]
+            return (
+              <nav
+                key={group.id}
+                id={`course-nav-${group.id}`}
+                aria-labelledby={`course-nav-${group.id}-title`}
+                className="flex flex-col rounded-2xl border border-gray-200 bg-white p-4 shadow-sm dark:border-gray-700 dark:bg-gray-800"
+              >
+                <div className="mb-1 flex items-center gap-2">
+                  <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-accent-subtle text-accent-hover dark:bg-accent-light/20 dark:text-accent-muted">
+                    <Icon className="h-4 w-4" aria-hidden />
+                  </span>
+                  <h3 id={`course-nav-${group.id}-title`} className="text-base font-bold text-gray-900 dark:text-white">
+                    {group.title}
+                  </h3>
+                </div>
+                <p className="mb-3 text-xs text-gray-600 dark:text-gray-400">{group.purpose}</p>
+                <ul className="space-y-1">
+                  {group.items.map((item) => (
+                    <li key={item.href}>
+                      <Link
+                        href={item.href}
+                        className="group flex items-start justify-between gap-2 rounded-lg px-2 py-1.5 -mx-2 transition-colors hover:bg-accent-subtle focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent dark:hover:bg-accent-light/20"
+                      >
+                        <span className="min-w-0">
+                          <span className="block text-sm font-semibold text-gray-900 group-hover:text-accent-hover dark:text-gray-100 dark:group-hover:text-accent-muted">
+                            {item.title}
+                          </span>
+                          <span className="block text-xs text-gray-600 dark:text-gray-400">{item.when}</span>
+                        </span>
+                        <ChevronRight className="mt-0.5 h-4 w-4 shrink-0 text-gray-500 group-hover:text-accent dark:text-gray-400" aria-hidden />
+                      </Link>
+                      {item.chips && item.chips.length > 0 && (
+                        <div className="mt-1 flex flex-wrap gap-1.5 pl-0">
+                          {item.chips.map((chip) => (
+                            <Link
+                              key={chip.href}
+                              href={chip.href}
+                              className="rounded-full border border-gray-200 px-2 py-0.5 text-xs font-medium text-gray-700 hover:border-accent-muted hover:text-accent-hover dark:border-gray-600 dark:text-gray-300 dark:hover:text-accent-muted"
+                            >
+                              {chip.label}
+                            </Link>
+                          ))}
+                        </div>
+                      )}
+                    </li>
+                  ))}
+                </ul>
+              </nav>
+            )
+          })}
+        </div>
       </div>
     </section>
   )

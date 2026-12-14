@@ -2,10 +2,15 @@
 
 import { useEffect, useState, useCallback, useRef } from 'react'
 import { trackCompetitiveMatchComplete } from '@/lib/analytics'
-import { useRouter } from 'next/navigation'
+import { useRouter, useSearchParams } from 'next/navigation'
 import { useSession } from 'next-auth/react'
 import { use } from 'react'
-import { Lightbulb, ArrowRight } from 'lucide-react'
+import Link from 'next/link'
+import { Lightbulb, ArrowRight, UserPlus, Swords } from 'lucide-react'
+import { signInUrl, signUpUrl } from '@/lib/auth-redirect'
+import ShareResult, { ShareLinkButton } from '@/components/ShareResult'
+import { GUEST_NAME, guestResultHeadline, guestResultStorageKey, type Outcome } from '@/lib/guest-challenge/core'
+import { humanizeTopicSlug } from '@/lib/guest-challenge/topic-label'
 import { preloadKatex } from '@/lib/katex-lazy'
 import { renderRichText } from '@/lib/render-rich-text'
 import AvatarDisplay from '@/components/AvatarDisplay'
@@ -51,6 +56,63 @@ interface ChallengeData {
   questions?: Question[]
   challengerAnswers?: Array<{ questionIndex: number; answerIndex: number; correct: boolean; timeMs?: number }>
   recipientAnswers?: Array<{ questionIndex: number; answerIndex: number; correct: boolean; timeMs?: number }>
+  /** The recipient's result came from a guest play claimed at sign-up: unrated (W11). */
+  unratedGuestClaim?: boolean
+}
+
+/** What a signed-out visitor sees (GET /api/guest-challenge/[id], W11 plan E1). */
+interface GuestView {
+  id: string
+  topicSlug: string
+  subject: string
+  questionCount: number
+  timeLimit: number
+  status: string
+  reserved: boolean
+  guestPlayable: boolean
+  challenger: { name: string; avatarData: unknown; score: number | null; timeMs: number | null }
+  myResult: { score: number; timeMs: number | null; claimed: boolean; outcome: Outcome } | null
+  inProgress: boolean
+}
+
+interface GuestResult {
+  score: number
+  total: number
+  challengerScore: number
+  challengerName: string
+  outcome: Outcome
+}
+
+/** Claim this browser's guest plays into the signed-in account (once per page load). */
+async function claimGuestPlays(): Promise<Array<{ originalId: string; challengeId: string | null }>> {
+  try {
+    const res = await fetch('/api/guest-challenge/claim', { method: 'POST' })
+    if (!res.ok) return []
+    const data = (await res.json()) as { claimed?: Array<{ originalId: string; challengeId: string | null }> }
+    return data.claimed ?? []
+  } catch {
+    return []
+  } finally {
+    try {
+      for (let i = window.localStorage.length - 1; i >= 0; i--) {
+        const k = window.localStorage.key(i)
+        if (k?.startsWith('sm-guest-challenge:')) window.localStorage.removeItem(k)
+      }
+    } catch {
+      /* storage blocked */
+    }
+  }
+}
+
+function hasGuestMarker(): boolean {
+  try {
+    for (let i = 0; i < window.localStorage.length; i++) {
+      if (window.localStorage.key(i)?.startsWith('sm-guest-challenge:')) return true
+    }
+  } catch {
+    /* storage blocked */
+  }
+  return false
 }
 
 const TOPIC_LABELS: Record<string, string> = {
@@ -80,8 +142,16 @@ const TOPIC_LABELS: Record<string, string> = {
 export default function AsyncChallengePage({ params }: { params: Promise<{ id: string }> }) {
   const { id } = use(params)
   const router = useRouter()
+  const searchParams = useSearchParams()
   const { status: sessionStatus } = useSession()
   const [challenge, setChallenge] = useState<ChallengeData | null>(null)
+  // Signed-out visitors play as a guest (owner decision 6; W11 plan E1).
+  const guestMode = sessionStatus === 'unauthenticated'
+  const [guestView, setGuestView] = useState<GuestView | null>(null)
+  const [guestResult, setGuestResult] = useState<GuestResult | null>(null)
+  const [guestStarting, setGuestStarting] = useState(false)
+  const claimTriedRef = useRef(false)
+  const arrivedRef = useRef(false)
   const [loading, setLoading] = useState(true)
   const [error, setError] = useState<string | null>(null)
 
@@ -107,6 +177,10 @@ export default function AsyncChallengePage({ params }: { params: Promise<{ id: s
   // Score tracking during play
   const [liveScore, setLiveScore] = useState(0)
 
+  // Guest mode for callbacks captured by long-lived timers.
+  const guestModeRef = useRef(false)
+  useEffect(() => { guestModeRef.current = guestMode }, [guestMode])
+
   // Always-current answers for callbacks captured by long-lived timers (the
   // countdown interval holds the submitAllAnswers closure from startPlaying,
   // whose `answers` state would otherwise be stale).
@@ -128,6 +202,11 @@ export default function AsyncChallengePage({ params }: { params: Promise<{ id: s
       setChallenge(data)
       prefetchMatchFigures(data.questions)
       setLoading(false)
+      // Arriving from a challenge link skips the competitive unlock gate (W11).
+      if (!data.isChallenger && !arrivedRef.current) {
+        arrivedRef.current = true
+        void fetch(`/api/competitive/async-challenge/${id}/arrive`, { method: 'POST' }).catch(() => {})
+      }
 
       if (data.status === 'COMPLETED' || data.status === 'EXPIRED') {
         setPhase('results')
@@ -143,16 +222,59 @@ export default function AsyncChallengePage({ params }: { params: Promise<{ id: s
     }
   }, [id])
 
+  const fetchGuestView = useCallback(async () => {
+    try {
+      const res = await fetch(`/api/guest-challenge/${id}`, { cache: 'no-store' })
+      if (!res.ok) {
+        const data = await res.json().catch(() => ({}))
+        setError(data.error || 'Failed to load challenge')
+        setLoading(false)
+        return
+      }
+      const view: GuestView = await res.json()
+      setGuestView(view)
+      if (view.myResult) {
+        setGuestResult({
+          score: view.myResult.score,
+          total: view.questionCount,
+          challengerScore: view.challenger.score ?? 0,
+          challengerName: view.challenger.name,
+          outcome: view.myResult.outcome,
+        })
+        setPhase('results')
+      } else {
+        setPhase('lobby')
+      }
+      setLoading(false)
+    } catch {
+      setError('Failed to load challenge')
+      setLoading(false)
+    }
+  }, [id])
+
   useEffect(() => {
     if (sessionStatus === 'authenticated') {
-      const timeoutId = setTimeout(() => {
-        void fetchChallenge()
-      }, 0)
-      return () => clearTimeout(timeoutId)
+      let cancelled = false
+      const run = async () => {
+        // Just signed up after playing as a guest: save that result first.
+        if (!claimTriedRef.current && (searchParams.get('claim') === '1' || hasGuestMarker())) {
+          claimTriedRef.current = true
+          const claimed = await claimGuestPlays()
+          const mine = claimed.find((c) => c.originalId === id && c.challengeId && c.challengeId !== id)
+          if (mine?.challengeId && !cancelled) {
+            router.replace(`/competitive/async/${mine.challengeId}`)
+            return
+          }
+        }
+        if (!cancelled) await fetchChallenge()
+      }
+      const timeoutId = setTimeout(() => { void run() }, 0)
+      return () => { cancelled = true; clearTimeout(timeoutId) }
     } else if (sessionStatus === 'unauthenticated') {
-      router.push(`/auth/signin?callbackUrl=${encodeURIComponent(`/competitive/async/${id}`)}`)
+      const timeoutId = setTimeout(() => { void fetchGuestView() }, 0)
+      return () => clearTimeout(timeoutId)
     }
-  }, [sessionStatus, fetchChallenge, router, id])
+  }, [sessionStatus, fetchChallenge, fetchGuestView, router, id, searchParams])
 
   // Key event: competitive_match_complete for the player who just played the
   // deciding turn (the recipient, or a challenger whose opponent already
@@ -179,6 +301,35 @@ export default function AsyncChallengePage({ params }: { params: Promise<{ id: s
     const answersToSubmit = finalAnswers || answersRef.current
     const elapsed = Date.now() - startTimeRef.current
 
+    if (guestModeRef.current) {
+      try {
+        const res = await fetch(`/api/guest-challenge/${id}/submit`, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ answers: answersToSubmit, totalTime: elapsed }),
+        })
+        const data = await res.json()
+        if (!res.ok) {
+          setError(data.error || 'Failed to submit')
+          return
+        }
+        const result: GuestResult = {
+          score: data.score,
+          total: data.total,
+          challengerScore: data.challengerScore,
+          challengerName: data.challengerName,
+          outcome: data.outcome,
+        }
+        setGuestResult(result)
+        // A marker so the page claims this play after sign-up (the key itself is an httpOnly cookie).
+        try { window.localStorage.setItem(guestResultStorageKey(id), JSON.stringify({ ...result, at: Date.now() })) } catch { /* storage blocked */ }
+        setPhase('results')
+      } catch {
+        setError('Failed to submit answers')
+      }
+      return
+    }
+
     try {
       const res = await fetch(`/api/competitive/async-challenge/${id}`, {
         method: 'POST',
@@ -199,8 +350,10 @@ export default function AsyncChallengePage({ params }: { params: Promise<{ id: s
     }
   }, [id, fetchChallenge])
 
-  const startPlaying = useCallback(() => {
-    if (!challenge?.questions) return
+  const startPlaying = useCallback((override?: { questions: Question[]; timeLimit: number; remaining?: number }) => {
+    const questions = override?.questions ?? challenge?.questions
+    const timeLimit = override?.timeLimit ?? challenge?.timeLimit
+    if (!questions || !timeLimit) return
     setPhase('playing')
     setCurrentQuestion(0)
     setAnswers([])
@@ -208,13 +361,15 @@ export default function AsyncChallengePage({ params }: { params: Promise<{ id: s
     setLiveScore(0)
     setStreak(0)
     setAwaitingNext(false)
-    startTimeRef.current = Date.now()
+    // A resumed guest play keeps the server's clock (start route's `remaining`).
+    const already = override?.remaining != null ? Math.max(0, timeLimit - override.remaining) : 0
+    startTimeRef.current = Date.now() - already * 1000
     questionStartRef.current = Date.now()
-    setTimeRemaining(challenge.timeLimit)
+    setTimeRemaining(timeLimit - already)
 
     timerRef.current = setInterval(() => {
       const elapsed = Math.floor((Date.now() - startTimeRef.current) / 1000)
-      const remaining = Math.max(0, challenge.timeLimit - elapsed)
+      const remaining = Math.max(0, timeLimit - elapsed)
       setTimeRemaining(remaining)
       setTotalElapsed(Date.now() - startTimeRef.current)
 
@@ -274,6 +429,49 @@ export default function AsyncChallengePage({ params }: { params: Promise<{ id: s
 
 
 
+  // Guest: fetch the question set (starts the server clock), then play.
+  const startGuestPlay = useCallback(async () => {
+    if (!guestView || guestStarting) return
+    setGuestStarting(true)
+    try {
+      const res = await fetch(`/api/guest-challenge/${id}/start`, { method: 'POST' })
+      const data = await res.json()
+      if (!res.ok) {
+        if (data.code === 'ALREADY_PLAYED') { await fetchGuestView(); return }
+        setError(data.error || 'Could not start the challenge')
+        return
+      }
+      const questions = data.questions as Question[]
+      prefetchMatchFigures(questions)
+      setChallenge({
+        id,
+        topicSlug: guestView.topicSlug,
+        courseSlug: null,
+        questionCount: guestView.questionCount,
+        timeLimit: data.timeLimit,
+        status: 'WAITING_FOR_OPPONENT',
+        expiresAt: '',
+        challenger: { id: '', name: guestView.challenger.name, image: null, avatarData: guestView.challenger.avatarData },
+        recipient: { id: 'guest', name: GUEST_NAME, image: null, avatarData: null },
+        challengerScore: guestView.challenger.score ?? 0,
+        challengerTime: guestView.challenger.timeMs,
+        recipientScore: null,
+        recipientTime: null,
+        winnerId: null,
+        completedAt: null,
+        isChallenger: false,
+        isRecipient: true,
+        canPlay: true,
+        questions,
+      })
+      startPlaying({ questions, timeLimit: data.timeLimit, remaining: data.remaining })
+    } catch {
+      setError('Could not start the challenge')
+    } finally {
+      setGuestStarting(false)
+    }
+  }, [guestView, guestStarting, id, fetchGuestView, startPlaying])
+
   // Cleanup timer
   useEffect(() => {
     return () => {
@@ -306,6 +504,19 @@ export default function AsyncChallengePage({ params }: { params: Promise<{ id: s
     )
   }
 
+  // === GUEST (signed out) lobby and results: W11 plan E1 ===
+  if (guestMode && guestView && phase !== 'playing' && phase !== 'submitting') {
+    return (
+      <GuestChallengeScreen
+        id={id}
+        view={guestView}
+        result={phase === 'results' ? guestResult : null}
+        starting={guestStarting}
+        onPlay={() => void startGuestPlay()}
+      />
+    )
+  }
+
   if (!challenge) return null
 
   const topicLabel = TOPIC_LABELS[challenge.topicSlug] ||
@@ -333,6 +544,12 @@ export default function AsyncChallengePage({ params }: { params: Promise<{ id: s
             <div className="bg-accent-subtle ring-1 ring-accent-light rounded-2xl p-6 mb-6">
               <h3 className="text-lg font-semibold text-foreground mb-2">Share this challenge!</h3>
               <p className="text-muted-foreground text-sm mb-3">Send this link to a friend — they&apos;ll play the same questions and you&apos;ll see who scores higher.</p>
+              <ShareLinkButton
+                url={`${typeof window !== 'undefined' ? window.location.origin : ''}/competitive/async/${id}`}
+                text={`I scored ${challenge.challengerScore}/${challenge.questionCount} on ${topicLabel}. Answer the same ${challenge.questionCount} questions and beat me (no account needed).`}
+                label="Send to a friend"
+                className="mb-3 w-full"
+              />
               <div className="flex gap-2">
                 <input
                   readOnly
@@ -436,6 +653,37 @@ export default function AsyncChallengePage({ params }: { params: Promise<{ id: s
             </div>
           )}
 
+          {isCompleted && challenge.unratedGuestClaim && (
+            <p className="mb-4 text-center text-xs text-muted-foreground">
+              Played before signing up, so this result is unrated: no ladder rating changed.
+            </p>
+          )}
+
+          {/* W11 plan E2: a personal result card for the share sheet. */}
+          {isCompleted && (challenge.isChallenger || challenge.isRecipient) && challenge.recipientScore != null && (
+            <ShareResult
+              kind="match"
+              subject={topicLabel}
+              courseSlug={challenge.courseSlug ?? undefined}
+              path="/competitive"
+              score={challenge.isChallenger ? challenge.challengerScore : challenge.recipientScore}
+              other={challenge.isChallenger ? challenge.recipientScore : challenge.challengerScore}
+              outcome={
+                challenge.winnerId === null
+                  ? 'tie'
+                  : challenge.winnerId === (challenge.isChallenger ? challenge.challenger.id : challenge.recipient?.id)
+                    ? 'win'
+                    : 'loss'
+              }
+              className="mb-6"
+            />
+          )}
+
+          {/* Someone else already answered this open link: start a new round instead. */}
+          {isCompleted && !challenge.isChallenger && !challenge.isRecipient && (
+            <NewRoundPanel topicSlug={challenge.topicSlug} challengerId={challenge.challenger.id} challengerName={publicDisplayName(challenge.challenger.name, 'them')} />
+          )}
+
           <div className="flex gap-3 justify-center">
             <button
               onClick={() => router.push('/competitive')}
@@ -473,7 +721,7 @@ export default function AsyncChallengePage({ params }: { params: Promise<{ id: s
               <>
                 <p className="text-muted-foreground mb-6">You created this challenge. Play your round first, then share the link with a friend!</p>
                 <button
-                  onClick={startPlaying}
+                  onClick={() => startPlaying()}
                   className="w-full py-3 bg-accent text-white font-bold rounded-xl hover:bg-accent-hover text-lg transition-colors"
                 >
                   Start Playing
@@ -496,7 +744,7 @@ export default function AsyncChallengePage({ params }: { params: Promise<{ id: s
                 </div>
                 <p className="text-muted-foreground text-sm mb-6">Answer the same {challenge.questionCount} questions and see who scores higher. You have {Math.floor(challenge.timeLimit / 60)} minutes.</p>
                 <button
-                  onClick={startPlaying}
+                  onClick={() => startPlaying()}
                   className="w-full py-3 bg-emerald-600 text-white font-bold rounded-xl hover:bg-emerald-700 text-lg transition-colors"
                 >
                   Accept & Play
@@ -781,6 +1029,151 @@ function RematchPanel({
           </button>
         </div>
       )}
+    </div>
+  )
+}
+
+// === Guest (signed-out) screen: W11 plan E1 ===
+function GuestChallengeScreen({
+  id,
+  view,
+  result,
+  starting,
+  onPlay,
+}: {
+  id: string
+  view: GuestView
+  result: GuestResult | null
+  starting: boolean
+  onPlay: () => void
+}) {
+  const callbackUrl = `/competitive/async/${id}?claim=1`
+  const signUp = signUpUrl({ callbackUrl, reason: 'competitive' })
+  const signIn = signInUrl({ callbackUrl, reason: 'competitive' })
+  const name = view.challenger.name
+  const subject = view.subject || humanizeTopicSlug(view.topicSlug)
+
+  if (result) {
+    const headline = guestResultHeadline(result.outcome, result.challengerName, result.score, result.challengerScore)
+    const won = result.outcome === 'win'
+    return (
+      <div className="min-h-screen bg-gray-50 dark:bg-gray-950 flex items-center justify-center p-4">
+        <div className="max-w-lg w-full overflow-hidden rounded-3xl border border-card-border bg-card text-center shadow-sm">
+          <div className="bg-brand-gradient-br px-6 py-8 text-white">
+            <div className="text-5xl mb-3" aria-hidden="true">{won ? '🏆' : result.outcome === 'tie' ? '🤝' : '⚔️'}</div>
+            <h1 className="text-3xl font-black tracking-tight">{headline}</h1>
+            <p className="mt-2 text-white">{subject} · {result.total} questions</p>
+          </div>
+          <div className="space-y-3 p-6">
+            <p className="text-foreground font-semibold">
+              {won
+                ? `Sign up to save your win and challenge ${name} back.`
+                : `Sign up to save your score and challenge ${name} to a rematch.`}
+            </p>
+            <p className="text-sm text-muted-foreground">
+              Your result is kept on this device for 30 days. Creating a free account adds it to your profile (unrated, since you played as a guest).
+            </p>
+            <Link
+              href={signUp}
+              className="flex w-full items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-accent to-accent-secondary py-3 font-bold text-white shadow-md transition-all hover:from-accent-hover hover:to-accent-secondary-hover"
+            >
+              <UserPlus className="h-5 w-5" aria-hidden="true" /> Sign up to save it
+            </Link>
+            <Link href={signIn} className="block text-sm font-medium text-muted-foreground hover:text-accent">
+              I already have an account
+            </Link>
+          </div>
+        </div>
+      </div>
+    )
+  }
+
+  const blocked = !view.guestPlayable
+  return (
+    <div className="min-h-screen bg-gray-50 dark:bg-gray-950 flex items-center justify-center p-4">
+      <div className="max-w-lg w-full rounded-3xl border border-card-border bg-card p-8 text-center shadow-sm">
+        <div className="mb-4 flex justify-center">
+          <AvatarDisplay avatarData={view.challenger.avatarData as AvatarData} size={64} />
+        </div>
+        <h1 className="text-2xl font-bold text-foreground mb-1">{name} challenged you</h1>
+        <p className="text-muted-foreground mb-5">{subject} · {view.questionCount} questions · {Math.floor(view.timeLimit / 60)} min</p>
+        {view.challenger.score != null && (
+          <div className="mx-auto mb-6 inline-flex flex-col rounded-2xl bg-accent-subtle px-6 py-3 ring-1 ring-accent-light">
+            <span className="text-3xl font-black tabular-nums text-accent">{view.challenger.score}/{view.questionCount}</span>
+            <span className="text-xs font-semibold text-muted-foreground">score to beat</span>
+          </div>
+        )}
+        {blocked ? (
+          <>
+            <p className="text-muted-foreground mb-5">
+              {view.status === 'EXPIRED'
+                ? 'This challenge has expired.'
+                : view.reserved
+                  ? 'This challenge was sent to one player. Sign in to see it.'
+                  : `${name} has not finished their round yet. Check back in a few minutes.`}
+            </p>
+            <Link href={signIn} className="block w-full rounded-xl border border-card-border bg-card py-3 font-semibold text-foreground hover:border-accent hover:text-accent">
+              Sign in
+            </Link>
+          </>
+        ) : (
+          <>
+            <button
+              onClick={onPlay}
+              disabled={starting}
+              className="flex w-full items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-accent to-accent-secondary py-3 text-lg font-bold text-white shadow-md transition-all hover:from-accent-hover hover:to-accent-secondary-hover disabled:opacity-60"
+            >
+              <Swords className="h-5 w-5" aria-hidden="true" />
+              {starting ? 'Loading questions…' : view.inProgress ? 'Keep playing' : 'Play now'}
+            </button>
+            <p className="mt-3 text-sm text-muted-foreground">
+              No account needed: you play as &quot;{GUEST_NAME}&quot; and we don&apos;t ask for your name or email. The clock starts when you tap Play.
+            </p>
+            <Link href={signIn} className="mt-4 block text-sm font-medium text-muted-foreground hover:text-accent">
+              Have an account? Sign in to play
+            </Link>
+          </>
+        )}
+      </div>
+    </div>
+  )
+}
+
+// === A new round when someone else already answered an open link ===
+function NewRoundPanel({ topicSlug, challengerId, challengerName }: { topicSlug: string; challengerId: string; challengerName: string }) {
+  const router = useRouter()
+  const [busy, setBusy] = useState(false)
+  const [error, setError] = useState<string | null>(null)
+  const start = async () => {
+    if (busy) return
+    setBusy(true)
+    setError(null)
+    try {
+      const res = await fetch('/api/competitive/async-challenge', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ topicSlug, recipientId: challengerId }),
+      })
+      const data = await res.json()
+      if (!res.ok || !data.challengeId) throw new Error(data.error || 'Could not create a challenge')
+      router.push(`/competitive/async/${data.challengeId}`)
+    } catch (err) {
+      setError(err instanceof Error ? err.message : 'Could not create a challenge')
+      setBusy(false)
+    }
+  }
+  return (
+    <div className="mb-6 rounded-3xl border border-card-border bg-card p-6 text-center shadow-sm">
+      <h3 className="text-lg font-bold text-foreground mb-1">Someone already answered this link</h3>
+      <p className="text-sm text-muted-foreground mb-4">Play a fresh round on the same topic and send it to {challengerName}.</p>
+      <button
+        onClick={start}
+        disabled={busy}
+        className="px-6 py-3 rounded-xl bg-gradient-to-r from-accent to-accent-secondary text-white font-bold disabled:opacity-60"
+      >
+        {busy ? 'Creating…' : `Challenge ${challengerName}`}
+      </button>
+      {error && <p className="mt-3 text-sm text-red-700 dark:text-red-400">{error}</p>}
     </div>
   )
 }

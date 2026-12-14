@@ -18,6 +18,7 @@ import { shuffleOptions } from '@/lib/shuffle-options'
 import QuestionFigure from '@/components/QuestionFigure'
 import { isSatMathTopic } from '@/lib/sat-math-topics'
 import { trackExitQuizComplete } from '@/lib/analytics'
+import ShareResult from '@/components/ShareResult' // W11 plan E2: share an exit-quiz pass
 
 interface ExitQuizQuestion {
   id: string
@@ -370,11 +371,12 @@ export default function ExitQuiz({
                   ? `You scored at least ${TOPIC_CLEAR_PERCENT}% on ${topicTitle}.`
                   : `${topicTitle} counts as done in your study plan, and its flashcards are now in your deck.`}
               </p>
+              <ShareResult kind="exit-quiz" subject={topicTitle} score={score} other={totalQuestions} courseSlug={courseSlug} path={`/topics/${topicSlug}/interactive`} variant="compact" label="Share your pass" className="mt-4" />
             </div>
           ) : reviewParts && reviewParts.length > 0 ? (
             <div className="bg-amber-50 dark:bg-amber-900/20 border border-amber-200 dark:border-amber-800 rounded-xl p-6 mb-6">
               <p className="text-amber-800 dark:text-amber-300 font-semibold text-lg">
-                Not yet — review the parts you missed, then retake.
+                Not yet. Review the parts you missed, then retake.
               </p>
               <p className="text-amber-700 dark:text-amber-400 text-sm mt-2">
                 You need {passThreshold}/{totalQuestions} to pass. The parts below are where your missed questions came from; work through them and the quiz comes back with fresh questions.
@@ -590,7 +592,7 @@ export default function ExitQuiz({
                 ))}
               </div>
               <p className="text-xs text-gray-400 dark:text-gray-500 mt-2">
-                Practice runs don&apos;t change your mastery — just extra reps at the level you choose.
+                Practice runs don&apos;t change your mastery: they&apos;re just extra reps at the level you choose.
               </p>
             </div>
           )}
@@ -610,7 +612,7 @@ export default function ExitQuiz({
         <div className="flex items-start justify-between gap-3 mb-6">
           <div className="min-w-0">
             <h2 className="text-lg sm:text-xl font-bold text-gray-900 dark:text-white break-words">
-              Exit Quiz — {topicTitle}
+              Exit Quiz: {topicTitle}
             </h2>
             <p className="text-xs sm:text-sm text-gray-500 dark:text-gray-400">
               {previousAttempts > 0 && `Attempt #${previousAttempts + 1} • `}

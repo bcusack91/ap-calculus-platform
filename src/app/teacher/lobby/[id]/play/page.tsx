@@ -125,7 +125,7 @@ function Standings({
               className={`flex items-center justify-between px-3 py-1.5 text-sm ${p.isMe ? 'bg-indigo-50 font-semibold' : ''}`}
             >
               <span className="min-w-0 truncate">
-                <span className="mr-2 font-mono text-gray-400">#{p.rank}</span>
+                <span className="mr-2 font-mono text-gray-600 dark:text-gray-400">#{p.rank}</span>
                 {final && p.rank === 1 && <span className="mr-1">🏆</span>}
                 {p.name}
                 {p.isMe && <span className="ml-1 text-xs font-normal text-indigo-600">(you)</span>}
@@ -398,7 +398,7 @@ export default function ClassMatchPlayPage({ params }: { params: Promise<{ id: s
           : json.scope === 'self'
             ? `${def.icon} ${def.name} ready`
             : `${def.icon} ${def.name} sent!`
-      const extra = json.blocked ? ` (${json.blocked} blocked)` : json.reflected ? ' — reflected back!' : ''
+      const extra = json.blocked ? ` (${json.blocked} blocked)` : json.reflected ? ' (reflected back!)' : ''
       setToasts((prev) => [...prev, { id: `use-${Date.now()}`, text: blurb + extra }])
     } catch {
       setToasts((prev) => [...prev, { id: `err-${Date.now()}`, text: 'That did not land' }])
@@ -562,7 +562,7 @@ export default function ClassMatchPlayPage({ params }: { params: Promise<{ id: s
           <div className="rounded-lg bg-white p-8 shadow text-center">
             <div className="text-3xl mb-2">🎉</div>
             <p className="text-gray-700">
-              You&apos;ve answered every question in the bank — keep this page open until the timer
+              You&apos;ve answered every question in the bank. Keep this page open until the timer
               runs out.
             </p>
           </div>
@@ -635,7 +635,7 @@ export default function ClassMatchPlayPage({ params }: { params: Promise<{ id: s
         <div className="mt-3 text-xs text-gray-500 text-center">
           Questions are continuously fed until the timer runs out.
           <span className="text-emerald-700 font-medium"> +100</span> for correct,
-          <span className="text-rose-700 font-medium"> −50</span> for wrong — don&apos;t guess.
+          <span className="text-rose-700 font-medium"> −50</span> for wrong, so don&apos;t guess.
         </div>
       </div>
     </div>

@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from 'next/server'
 import { auth } from '@/lib/auth'
 import { prisma } from '@/lib/prisma'
 import { buildJaasJwt, jaasConfigured, mutedList, touchAttendance } from '@/lib/live-session'
+import { studentPublicName, PUBLIC_NAME_SELECT } from '@/lib/display-name'
 
 interface Ctx { params: Promise<{ id: string }> }
 
@@ -28,7 +29,7 @@ export async function GET(_req: NextRequest, { params }: Ctx) {
 
   const user = await prisma.user.findUnique({
     where: { id: userId },
-    select: { name: true, email: true, role: true },
+    select: { ...PUBLIC_NAME_SELECT, email: true },
   })
   const isTeacher =
     live.classroom.teacherId === userId ||
@@ -51,7 +52,8 @@ export async function GET(_req: NextRequest, { params }: Ctx) {
   // Attendance: loading the join info marks presence (fire-and-forget).
   if (live.status === 'LIVE') void touchAttendance(live.id, userId)
 
-  const displayName = user?.name || 'Student'
+  // Shown to everyone in the class conference: students get alias / first name (W3).
+  const displayName = isTeacher ? user?.name || 'Teacher' : studentPublicName(user)
   const base = {
     id: live.id,
     mode: live.mode,

@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server'
 import { auth } from '@/lib/auth'
 import { prisma } from '@/lib/prisma'
+import { studentPublicName, PUBLIC_NAME_SELECT } from '@/lib/display-name'
 
 interface TeamData {
   players: string[]
@@ -49,8 +50,8 @@ export async function GET(
     const match = await prisma.competitiveMatch.findUnique({
       where: { id: matchId },
       include: {
-        player1: { select: { id: true, name: true, avatarData: true } },
-        player2: { select: { id: true, name: true, avatarData: true } },
+        player1: { select: { id: true, avatarData: true } },
+        player2: { select: { id: true, avatarData: true } },
       },
     })
 
@@ -72,7 +73,7 @@ export async function GET(
     // Fetch all 4 player names
     const playerRecords = await prisma.user.findMany({
       where: { id: { in: allPlayers } },
-      select: { id: true, name: true, avatarData: true },
+      select: { id: true, ...PUBLIC_NAME_SELECT, email: true, avatarData: true },
     })
     const playerMap = Object.fromEntries(playerRecords.map(p => [p.id, p]))
 
@@ -99,7 +100,8 @@ export async function GET(
         team1: {
           players: gameData.team1.players.map(id => ({
             id,
-            name: playerMap[id]?.name || 'Player',
+            // Alias or first name only (W3); bots keep their stored name.
+            name: playerMap[id] ? studentPublicName(playerMap[id], 'Player') : 'Player',
             avatar: playerMap[id]?.avatarData,
           })),
           score: gameData.team1.score,
@@ -107,7 +109,8 @@ export async function GET(
         team2: {
           players: gameData.team2.players.map(id => ({
             id,
-            name: playerMap[id]?.name || 'Player',
+            // Alias or first name only (W3); bots keep their stored name.
+            name: playerMap[id] ? studentPublicName(playerMap[id], 'Player') : 'Player',
             avatar: playerMap[id]?.avatarData,
           })),
           score: gameData.team2.score,

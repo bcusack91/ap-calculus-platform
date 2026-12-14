@@ -60,7 +60,8 @@ describe.each(TOPICS)('$slug', ({ slug, base, oldParts, asks }) => {
       const source = await old.parts[oldParts[part - 1] - 1].loader()
       expect(ids).toEqual(source.sections.map((s) => s.id))
       const text = data!.sections.map((s) => (typeof s.content === 'string' ? s.content : '')).join('\n')
-      expect(text).toContain(`**Part ${part} of 3 — ${config!.parts[part - 1].title}**`)
+      // Generated openers use a colon; the lesson engine strips this line before display.
+      expect(text).toContain(`**Part ${part} of 3: ${config!.parts[part - 1].title}**`)
       expect(text).not.toMatch(/Part \d+ of 7/)
       expect(text).not.toMatch(new RegExp(`^## Part (?!${part} )\\d+ Summary`, 'm'))
     }

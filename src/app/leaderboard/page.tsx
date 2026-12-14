@@ -1,17 +1,17 @@
 import Link from 'next/link'
-import { REAL_PLAYER_PROFILE } from '@/lib/ai-opponent'
-import { prisma } from '@/lib/prisma'
 import type { Metadata } from 'next'
 import { Trophy, Gamepad2 } from 'lucide-react'
 import { InArticleAd } from '@/components/ad-banner'
-import { publicDisplayName } from '@/lib/display-name'
+// Names render through W3's studentPublicName inside allTimeLeaderboard.
+import { allTimeLeaderboard, type AllTimeEntry } from '@/lib/rating/leaderboard-server'
 import YourRank from './YourRank'
+import LeaderboardTabs from './LeaderboardTabs'
 
 export const revalidate = 300 // 5 min ISR — fresh wins show up reasonably fast
 
 export const metadata: Metadata = {
   title: 'Competitive Leaderboard | Study Mondo',
-  description: 'See the top-ranked players in Study Mondo competitive mode, ranked by MMR.',
+  description: 'See the top-ranked players in Study Mondo competitive mode: weekly leagues, course ladders and all-time ratings.',
   alternates: {
     canonical: 'https://www.studymondo.com/leaderboard',
   },
@@ -48,19 +48,7 @@ const rankTiers: Array<{ name: string; range: string }> = [
   { name: 'Diamond', range: '2200+' },
 ]
 
-interface Entry {
-  position: number
-  name: string
-  mmr: number
-  rank: string
-  totalMatches: number
-  wins: number
-  losses: number
-  winRate: number
-  winStreak: number
-  bestWinStreak: number
-  averageAccuracy: number
-}
+type Entry = AllTimeEntry
 
 // Per-place podium styling (1st biggest and centered via display order below).
 const podiumStyles: Record<number, { wrapper: string; circle: string; name: string }> = {
@@ -97,44 +85,12 @@ function PodiumSpot({ entry }: { entry: Entry }) {
 }
 
 export default async function LeaderboardPage() {
-  const profiles = await prisma.competitiveProfile.findMany({
-    where: { totalMatches: { gte: 1 }, ...REAL_PLAYER_PROFILE },
-    orderBy: { overallMMR: 'desc' },
-    take: 100,
-    select: {
-      overallMMR: true,
-      totalMatches: true,
-      wins: true,
-      losses: true,
-      winStreak: true,
-      bestWinStreak: true,
-      averageAccuracy: true,
-      rank: true,
-      user: {
-        select: {
-          name: true,
-          avatarData: true,
-        },
-      },
-    },
-  }).catch((error) => {
+  // Real, public players only (no practice bots, hidden, demo or under-13
+  // accounts); names are alias or first name only (src/lib/rating/leaderboard-server).
+  const entries: Entry[] = await allTimeLeaderboard(100).catch((error) => {
     console.warn('Leaderboard data unavailable at build time; rendering empty leaderboard.', error)
     return []
   })
-
-  const entries: Entry[] = profiles.map((p, i) => ({
-    position: i + 1,
-    name: publicDisplayName(p.user.name),
-    mmr: p.overallMMR,
-    rank: p.rank,
-    totalMatches: p.totalMatches,
-    wins: p.wins,
-    losses: p.losses,
-    winRate: p.totalMatches > 0 ? Math.round((p.wins / p.totalMatches) * 100) : 0,
-    winStreak: p.winStreak,
-    bestWinStreak: p.bestWinStreak,
-    averageAccuracy: Math.round(p.averageAccuracy),
-  }))
 
   const podium = entries.slice(0, 3)
   // 3-up podium reads 2nd | 1st | 3rd; with fewer entries just show what exists.
@@ -152,7 +108,7 @@ export default async function LeaderboardPage() {
             </span>
           </h1>
           <p className="text-lg text-gray-600 dark:text-gray-400">
-            Top players ranked by MMR from competitive mode matches
+            Weekly leagues, a rating for every course, and the all-time top players
           </p>
           <Link
             href="/competitive"
@@ -163,6 +119,9 @@ export default async function LeaderboardPage() {
           </Link>
         </div>
 
+        <LeaderboardTabs
+          allTime={
+            <>
         {entries.length === 0 ? (
           <div className="text-center py-20 bg-white dark:bg-gray-800 rounded-2xl border border-gray-200 dark:border-gray-700">
             <Gamepad2 className="w-16 h-16 mx-auto mb-4 text-accent-muted" aria-hidden="true" />
@@ -207,6 +166,10 @@ export default async function LeaderboardPage() {
                 </span>
               ))}
             </div>
+
+            <p className="mb-4 text-xs text-gray-500 dark:text-gray-400">
+              The all-time rating combines each player&apos;s course ratings (5+ matches each), weighted so harder courses count more.
+            </p>
 
             {/* Viewer's own rank (client-side; renders nothing when signed out) */}
             <YourRank rankColors={rankColors} rankEmoji={rankEmoji} />
@@ -277,6 +240,10 @@ export default async function LeaderboardPage() {
             </div>
           </>
         )}
+
+            </>
+          }
+        />
 
         {/* Ad below leaderboard */}
         <div className="mt-8">

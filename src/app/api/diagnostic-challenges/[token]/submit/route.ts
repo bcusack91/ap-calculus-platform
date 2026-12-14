@@ -2,6 +2,7 @@ import { NextResponse } from 'next/server'
 import { z } from 'zod'
 import { auth } from '@/lib/auth'
 import { prisma } from '@/lib/prisma'
+import { publicNameForUser, requirePlayableName } from '@/lib/name-gate-server'
 
 const submitChallengeSchema = z.object({
   category: z.string().min(1),
@@ -11,19 +12,17 @@ const submitChallengeSchema = z.object({
   apScore: z.number().int().min(1).max(5),
 })
 
-function fallbackName(name: string | null | undefined, email: string | null | undefined): string {
-  if (name && name.trim().length > 0) return name.trim()
-  if (!email) return 'Student'
-  const local = email.split('@')[0]?.trim()
-  return local && local.length > 0 ? local : 'Student'
-}
-
 export async function POST(req: Request, { params }: { params: Promise<{ token: string }> }) {
   try {
     const session = await auth()
     if (!session?.user?.id) {
       return NextResponse.json({ error: 'Unauthorized' }, { status: 401 })
     }
+    // W3: a flagged/inappropriate public name must be changed before playing.
+    const nameGate = await requirePlayableName(session.user.id)
+    if (nameGate) return nameGate
+    // Snapshot of the PUBLIC name (alias or first name; never an email or last name).
+    const publicName = await publicNameForUser(session.user.id)
 
     const { token } = await params
     const body = await req.json()
@@ -55,14 +54,14 @@ export async function POST(req: Request, { params }: { params: Promise<{ token: 
       create: {
         challengeId: challenge.id,
         userId: session.user.id,
-        displayName: fallbackName(session.user.name, session.user.email),
+        displayName: publicName,
         score: parsed.data.score,
         correct: parsed.data.correct,
         total: parsed.data.total,
         apScore: parsed.data.apScore,
       },
       update: {
-        displayName: fallbackName(session.user.name, session.user.email),
+        displayName: publicName,
         score: parsed.data.score,
         correct: parsed.data.correct,
         total: parsed.data.total,

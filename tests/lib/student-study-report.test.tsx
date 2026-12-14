@@ -198,7 +198,7 @@ describe('student study report page', () => {
     stubMetrics(m)
     render(<StudentStudyReportPage />)
     const alert = await screen.findByRole('alert')
-    expect(alert).toHaveTextContent('Rating cards in under 2 s on average — may be tapping through')
+    expect(alert).toHaveTextContent('Rushing: Rating cards in under 2 s on average. They may be tapping through.')
   })
 
   it('says tracking just began instead of showing failing zeros', async () => {
@@ -206,7 +206,7 @@ describe('student study report page', () => {
     render(<StudentStudyReportPage />)
     await screen.findByRole('heading', { level: 2, name: 'Active time' })
     // week, active time, flashcards, questions
-    expect(screen.getAllByText('No data yet — tracking began Sept 29, 2026.')).toHaveLength(4)
+    expect(screen.getAllByText('No data yet. Tracking began Sept 29, 2026.')).toHaveLength(4)
     expect(screen.queryByText('0m')).toBeNull()
     expect(screen.queryByRole('heading', { level: 2, name: 'MCAT' })).toBeNull()
   })

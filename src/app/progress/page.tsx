@@ -4,6 +4,7 @@ import { useEffect, useState } from 'react'
 import Link from 'next/link'
 import { useSession } from 'next-auth/react'
 import { TrendingUp, Flame, BookOpen, Layers, ClipboardList, Trophy } from 'lucide-react'
+import { ExamDetails, ProgressInsights } from '@/components/dashboard/ProgressDetails'
 
 interface Stats {
   topicsMastered: number; topicsCompleted: number; topicsInProgress: number
@@ -84,16 +85,18 @@ export default function ProgressPage() {
             <TrendingUp className="w-6 h-6 text-accent" aria-hidden /> My Progress
           </h1>
           <p className="text-sm text-gray-600 dark:text-gray-400 mt-1">
-            Everything you’ve studied — lessons, quizzes, practice tests, flashcards — in one place.
+            Everything you’ve studied in one place: lessons, quizzes, practice tests and flashcards.
           </p>
         </div>
+
+        {authStatus === 'authenticated' && <ExamDetails />}
 
         {loading ? (
           <div className="flex justify-center py-16"><div className="animate-spin rounded-full h-8 w-8 border-b-2 border-accent" /></div>
         ) : !hasAny ? (
           <div className="rounded-2xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 p-8 text-center">
             <p className="text-gray-700 dark:text-gray-300 font-medium mb-1">Nothing tracked yet</p>
-            <p className="text-sm text-gray-500 dark:text-gray-400 mb-4">Study a topic, take a quiz, or review flashcards and it’ll show up here.</p>
+            <p className="text-sm text-gray-600 dark:text-gray-400 mb-4">Study a topic, take a quiz, or review flashcards and it’ll show up here.</p>
             <Link href="/topics" className="inline-flex items-center gap-1.5 text-accent font-medium hover:underline"><BookOpen className="w-4 h-4" aria-hidden /> Browse courses</Link>
           </div>
         ) : (
@@ -102,17 +105,19 @@ export default function ProgressPage() {
             <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 mb-8">
               {tiles.map((t) => (
                 <div key={t.label} className="rounded-xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 p-4">
-                  <div className="flex items-center gap-1.5 text-xs font-medium text-gray-500 dark:text-gray-400">{t.icon} {t.label}</div>
+                  <div className="flex items-center gap-1.5 text-xs font-medium text-gray-600 dark:text-gray-400">{t.icon} {t.label}</div>
                   <div className="mt-1 text-2xl font-bold text-gray-900 dark:text-white">{t.value.toLocaleString()}</div>
-                  {t.sub && <div className="text-xs text-gray-400">{t.sub}</div>}
+                  {t.sub && <div className="text-xs text-gray-600 dark:text-gray-400">{t.sub}</div>}
                 </div>
               ))}
             </div>
 
+            <ProgressInsights />
+
             {/* Per-course */}
             {courses.length > 0 && (
               <section className="mb-8">
-                <h2 className="text-xs font-bold uppercase tracking-wide text-gray-500 dark:text-gray-400 mb-3">By course</h2>
+                <h2 className="text-xs font-bold uppercase tracking-wide text-gray-600 dark:text-gray-400 mb-3">By course</h2>
                 <div className="space-y-2">
                   {courses.map((c) => {
                     const pct = c.touched > 0 ? Math.round((c.mastered / c.touched) * 100) : 0
@@ -135,7 +140,7 @@ export default function ProgressPage() {
             {/* Unified timeline */}
             {timeline.length > 0 && (
               <section>
-                <h2 className="text-xs font-bold uppercase tracking-wide text-gray-500 dark:text-gray-400 mb-3">Recent activity</h2>
+                <h2 className="text-xs font-bold uppercase tracking-wide text-gray-600 dark:text-gray-400 mb-3">Recent activity</h2>
                 <div className="rounded-xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 divide-y divide-gray-100 dark:divide-gray-700">
                   {timeline.map((item, i) => {
                     const inner = (
@@ -145,7 +150,7 @@ export default function ProgressPage() {
                           <div className="text-sm font-medium text-gray-900 dark:text-white truncate">{item.label}</div>
                           <div className="text-xs text-gray-500 dark:text-gray-400">{item.detail}</div>
                         </div>
-                        <span className="text-xs text-gray-400 flex-shrink-0">{relative(item.at)}</span>
+                        <span className="text-xs text-gray-600 dark:text-gray-400 flex-shrink-0">{relative(item.at)}</span>
                       </div>
                     )
                     return item.href

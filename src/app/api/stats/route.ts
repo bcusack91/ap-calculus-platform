@@ -3,6 +3,7 @@ import { COURSE_COUNT } from '@/lib/site-stats'
 import { prisma } from '@/lib/prisma'
 import { cached } from '@/lib/redis'
 import { unstable_cache } from 'next/cache'
+import { REAL_USER } from '@/lib/ai-opponent'
 
 // Server-side cache fallback when Redis is unavailable
 const getCachedStats = unstable_cache(
@@ -16,12 +17,15 @@ const getCachedStats = unstable_cache(
       totalCourses,
       totalTopics,
     ] = await Promise.all([
-      prisma.user.count(),
+      // Real students only: no practice bots, hidden (owner/test) or demo
+      // accounts, and no teacher/admin accounts in a "students" figure.
+      prisma.user.count({ where: { ...REAL_USER, role: { in: ['FREE', 'PREMIUM'] } } }),
       prisma.topicProgress.count(),
       prisma.flashcardProgress.count(),
-      prisma.competitiveMatch.count(),
+      // Human-vs-human matches only: practice-bot games never count.
+      prisma.competitiveMatch.count({ where: { player1: REAL_USER, player2: REAL_USER } }),
       // Async challenges only count once both players have finished (status = COMPLETED)
-      prisma.asyncChallenge.count({ where: { status: 'COMPLETED' } }),
+      prisma.asyncChallenge.count({ where: { status: 'COMPLETED', challenger: REAL_USER } }),
       prisma.course.count(),
       prisma.topic.count(),
     ])

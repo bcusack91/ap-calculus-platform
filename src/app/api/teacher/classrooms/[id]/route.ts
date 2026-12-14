@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from 'next/server'
 import { prisma } from '@/lib/prisma'
 import { requireClassroomOwner, requireClassroomAccess } from '@/lib/teacher-auth'
 import { studentActivity } from '@/lib/student-activity'
+import { deleteDemoClass } from '@/lib/demo-class/server'
 
 /**
  * GET  /api/teacher/classrooms/[id] — get classroom details with members
@@ -124,6 +125,13 @@ export async function DELETE(
     const { id } = await params
     const result = await requireClassroomOwner(id)
     if ('error' in result && result.error) return result.error
+
+    // A demo class is deleted outright, with its sample students, rather
+    // than archived (src/lib/demo-class).
+    if ('classroom' in result && result.classroom?.isDemo) {
+      await deleteDemoClass(result.classroom.teacherId, id)
+      return NextResponse.json({ success: true, deleted: true })
+    }
 
     await prisma.classroom.update({
       where: { id },

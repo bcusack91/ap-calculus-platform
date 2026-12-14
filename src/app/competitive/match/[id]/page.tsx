@@ -23,6 +23,8 @@ import { MatchFigure, prefetchMatchFigures } from '@/components/competitive/Matc
 import { POWER_UPS, activeEffects, type ActiveEffect, type PowerUpId, type PowerUpsState } from '@/lib/chaos-powerups';
 import { ingestEffects } from '@/lib/chaos-arrival';
 import { planBotMove, matchTimeLimitSeconds, formatMinutes } from '@/lib/bot-pacing';
+import type { OpponentInfo } from '@/lib/ghosts/scripted';
+import { rivalRecordLine } from '@/lib/rival/identity';
 import {
   PowerUpBar,
   InkSplatOverlay,
@@ -36,6 +38,7 @@ import {
 } from '@/components/ChaosMode';
 import { GAME_MODE_CARDS } from '@/lib/competitive-modes';
 import { COMPETITIVE_COURSES } from '@/lib/competitive-catalog';
+import MatchShare from '@/components/share/MatchShare'; // W11 plan E2
 import { classPoolIdFromParam, matchBackPath } from '@/lib/class-pool';
 import {
   VersusHeader,
@@ -118,6 +121,9 @@ interface MatchState {
     player2Answers?: Array<{ questionIndex: number; answerIndex: number; correct: boolean }>;
     lobbyCode?: string;
     powerUps?: PowerUpsState;
+    /** W10: a ghost (recorded run) or AI Rival, played by the server. */
+    opponent?: OpponentInfo;
+    ratingPreview?: { note?: string; practicePlay?: boolean };
     [key: string]: unknown;
   };
   status: 'IN_PROGRESS' | 'COMPLETED' | 'PENDING';
@@ -169,6 +175,8 @@ export default function CompetitiveMatchPage({ params }: { params: Promise<{ id:
   const [feedback, setFeedback] = useState<'correct' | 'incorrect' | null>(null);
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitError, setSubmitError] = useState<string | null>(null);
+  // Why the finished match did not move this player's rating (server stamp).
+  const [ratingNote, setRatingNote] = useState<string | null>(null);
   const [correctAnswerIndex, setCorrectAnswerIndex] = useState<number | null>(null);
   const [feedbackQuestionIndex, setFeedbackQuestionIndex] = useState<number | null>(null);
   const [player1Emotion, setPlayer1Emotion] = useState<'neutral' | 'happy' | 'sad'>('neutral');
@@ -247,6 +255,7 @@ export default function CompetitiveMatchPage({ params }: { params: Promise<{ id:
       }
 
       setMatchState(data.match);
+      setRatingNote(typeof data.ratingNote === 'string' ? data.ratingNote : null);
       prefetchMatchFigures(data.match?.questions);
       setCurrentUserId(data.currentUserId);
       if (data.match.gameMode === 'CHAOS') {
@@ -535,6 +544,8 @@ export default function CompetitiveMatchPage({ params }: { params: Promise<{ id:
   useEffect(() => {
     const activeMatch = matchStateRef.current;
     if (!activeMatch || !currentUserId) return;
+    // W10: a ghost / AI Rival is played by the server, never from the browser.
+    if (activeMatch.gameData?.opponent) return;
     const move = planBotMove(activeMatch, currentUserId);
     if (!move) return;
 
@@ -616,10 +627,10 @@ export default function CompetitiveMatchPage({ params }: { params: Promise<{ id:
       // that silently left players stuck on the same question with no score. Surface
       // it and let them re-tap to retry; the next poll will have re-synced state.
       if (!response.ok) {
-        let msg = 'Could not submit your answer — tap an option to retry.';
+        let msg = 'Could not submit your answer. Tap an option to retry.';
         try {
           const err = await response.json();
-          if (err?.error) msg = `Couldn't submit (${err.error}) — tap an option to retry.`;
+          if (err?.error) msg = `Couldn't submit (${err.error}). Tap an option to retry.`;
         } catch { /* non-JSON error body */ }
         console.error('Answer submit failed:', response.status, msg);
         setSubmitError(msg);
@@ -743,7 +754,7 @@ export default function CompetitiveMatchPage({ params }: { params: Promise<{ id:
       }
     } catch (error) {
       console.error('ERROR submitting answer:', error);
-      setSubmitError('Network error submitting your answer — tap an option to retry.');
+      setSubmitError('Network error submitting your answer. Tap an option to retry.');
       setIsSubmitting(false);
       setSelectedPosition(null);
     }
@@ -871,9 +882,16 @@ export default function CompetitiveMatchPage({ params }: { params: Promise<{ id:
     questionIndex: isPlayer1 ? matchState.player2QuestionIndex : matchState.player1QuestionIndex,
   };
   const botStrength = matchState.gameData?.aiDifficulty;
+  // W10: a recorded run by another student, or the student's AI Rival.
+  const scriptedOpp = matchState.gameData?.opponent ?? null;
+  const rivalName = scriptedOpp?.kind === 'rival' ? (scriptedOpp.label.split(' · ').pop() ?? 'Rival') : null;
   const badgeFor = (isAI: boolean | undefined, mmr: number | undefined) =>
     isAI
-      ? { emoji: '🤖', text: `${botStrength ? botStrength[0].toUpperCase() + botStrength.slice(1) : 'Practice'} bot`, className: BOT_BADGE_CLASS }
+      ? scriptedOpp
+        ? scriptedOpp.kind === 'ghost'
+          ? { emoji: '👻', text: 'Recorded run', className: BOT_BADGE_CLASS }
+          : { emoji: '🤖', text: 'AI Rival', className: BOT_BADGE_CLASS }
+        : { emoji: '🤖', text: `${botStrength ? botStrength[0].toUpperCase() + botStrength.slice(1) : 'Practice'} bot`, className: BOT_BADGE_CLASS }
       : rankBadge(mmr);
 
   // Results screen
@@ -928,12 +946,30 @@ export default function CompetitiveMatchPage({ params }: { params: Promise<{ id:
                   <span className="rounded-full bg-gray-100 px-2.5 py-1 text-gray-700 dark:bg-gray-800 dark:text-gray-300">{courseName}</span>
                 )}
                 {matchState.gameMode === 'CHAOS' && (
-                  <span className="rounded-full bg-gray-100 px-2.5 py-1 text-gray-700 dark:bg-gray-800 dark:text-gray-300">🎲 Chaos Mode — unranked match (no MMR change)</span>
+                  <span className="rounded-full bg-gray-100 px-2.5 py-1 text-gray-700 dark:bg-gray-800 dark:text-gray-300">🎲 Chaos Mode: unranked match (no MMR change)</span>
                 )}
                 {matchState.gameMode !== 'CHAOS' && matchState.gameData?.isPracticeMatch && mmrChange === 0 && (
                   <span className="rounded-full bg-gray-100 px-2.5 py-1 text-gray-700 dark:bg-gray-800 dark:text-gray-300">Practice match · no MMR change</span>
                 )}
+                {scriptedOpp?.kind === 'ghost' && (
+                  <span className="rounded-full bg-gray-100 px-2.5 py-1 text-gray-700 dark:bg-gray-800 dark:text-gray-300">
+                    <span aria-hidden>👻</span> Recorded run · {scriptedOpp.rated ? `rated vs their ${scriptedOpp.ghostRating ?? ''} rating then` : 'unrated'}
+                  </span>
+                )}
+                {scriptedOpp?.kind === 'rival' && (
+                  <span className="rounded-full bg-gray-100 px-2.5 py-1 text-gray-700 dark:bg-gray-800 dark:text-gray-300">
+                    <span aria-hidden>🤖</span> AI Rival · unrated, counts for streaks, XP and quests
+                  </span>
+                )}
               </div>
+              {scriptedOpp?.kind === 'rival' && scriptedOpp.record && rivalName && (
+                <p className="text-center text-sm font-semibold text-foreground">
+                  {rivalRecordLine(rivalName, { wins: scriptedOpp.record.weekWins, losses: scriptedOpp.record.weekLosses })}
+                </p>
+              )}
+              {(ratingNote || (matchState.gameData?.ratingPreview?.practicePlay && matchState.gameData.ratingPreview.note)) && (
+                <p className="text-center text-xs text-muted-foreground">{ratingNote ?? matchState.gameData?.ratingPreview?.note}</p>
+              )}
 
               <div className={`grid gap-3 ${mmrChange !== 0 ? 'md:grid-cols-[minmax(0,1fr)_minmax(0,1.3fr)]' : ''}`}>
                 {/* MMR Change Display */}
@@ -984,6 +1020,7 @@ export default function CompetitiveMatchPage({ params }: { params: Promise<{ id:
                   </button>
                 )}
               </div>
+              <MatchShare subject={courseName} topicSlug={matchState.topicSlug} courseSlug={fromSlug} myScore={me.score} theirScore={opp.score} outcome={outcome === 'draw' ? 'tie' : outcome} mmrBefore={playerMMRBefore} mmrAfter={playerMMRAfter} />
             </div>
           </ResultHero>
 
@@ -1187,6 +1224,24 @@ export default function CompetitiveMatchPage({ params }: { params: Promise<{ id:
             </>
           }
         />
+
+        {scriptedOpp && matchState.status === 'IN_PROGRESS' && (
+          <p data-qa="scripted-opponent" className="mb-3 text-center text-xs text-muted-foreground">
+            {scriptedOpp.kind === 'ghost' ? (
+              <>
+                <span className="font-semibold text-foreground">{scriptedOpp.via === 'queue-fallback' ? 'Matched with a recorded run' : 'Recorded run'}:</span>{' '}
+                {scriptedOpp.label}. Same questions, their real timing{scriptedOpp.rated ? '. Rated.' : '.'}
+              </>
+            ) : (
+              <>
+                <span className="font-semibold text-foreground">
+                  {scriptedOpp.via === 'queue-fallback' ? `No one was free, so ${scriptedOpp.label} stepped in.` : `${scriptedOpp.label}.`}
+                </span>{' '}
+                {scriptedOpp.personality} Unrated practice.
+              </>
+            )}
+          </p>
+        )}
 
         {isAccuracy && matchState.status === 'IN_PROGRESS' && (
           <p className="mb-3 flex items-center justify-center gap-1.5 text-xs text-muted-foreground">

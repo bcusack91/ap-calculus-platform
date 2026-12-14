@@ -51,7 +51,9 @@ export function latexToPlain(input: string): string {
   // dropdown options are already plain like "increases" or "2 times").
   if (!input.includes('$') && !input.includes('\\') && !input.includes('^') && !input.includes('_')) return input
 
-  let s = input
+  // An escaped `\$` is a literal currency sign (the same escape InlineLatex
+  // honors): park it so the delimiter strip below cannot eat it.
+  let s = input.replace(/\\\$/g, '')
   // Strip math delimiters: $$...$$, $...$, \(...\), \[...\]
   s = s.replace(/\${1,2}/g, '').replace(/\\\(|\\\)|\\\[|\\\]/g, '')
   // \frac{a}{b} / \dfrac{a}{b} / \tfrac -> a/b (parenthesize non-trivial parts)
@@ -75,6 +77,6 @@ export function latexToPlain(input: string): string {
        .replace(/_(\w)/g, (_m, c: string) => `_${c}`)
   // drop any remaining \command tokens and stray braces
   s = s.replace(/\\[a-zA-Z]+\b/g, '').replace(/[{}]/g, '')
-  // tidy whitespace
-  return s.replace(/\s+/g, ' ').trim()
+  // tidy whitespace, then restore the parked currency signs
+  return s.replace(/\s+/g, ' ').trim().replace(/\uE002/g, '$')
 }

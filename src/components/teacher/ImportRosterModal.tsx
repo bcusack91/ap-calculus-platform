@@ -68,7 +68,7 @@ export default function ImportRosterModal({
     setError('')
     const parsed = parseRoster(text)
     if (parsed.rows.length === 0 && parsed.invalid.length === 0) {
-      setError('Nothing to import — paste at least one line.')
+      setError('Nothing to import. Paste at least one line.')
       return
     }
     setRows(parsed.rows)
@@ -108,7 +108,7 @@ export default function ImportRosterModal({
         {step === 'input' && (
           <>
             <p className="text-sm text-gray-600 dark:text-gray-400 mb-4">
-              Paste a list of students or upload a CSV. One per line — just the email, or{' '}
+              Paste a list of students or upload a CSV. One per line: just the email, or{' '}
               <span className="font-mono">name, email</span>. A header row is ignored. You&rsquo;ll review the
               list before anything is added.
             </p>
@@ -127,7 +127,7 @@ export default function ImportRosterModal({
                 Upload CSV
                 <input type="file" accept=".csv,text/csv,text/plain" onChange={onFile} className="hidden" />
               </label>
-              <span className="text-xs text-gray-400">Up to {MAX_ROSTER_ROWS} students per import</span>
+              <span className="text-xs text-gray-600 dark:text-gray-400">Up to {MAX_ROSTER_ROWS} students per import</span>
             </div>
 
             <div className="mt-4 rounded-lg border border-accent-light dark:border-accent-light/40 bg-accent-subtle dark:bg-accent-light/10 p-3 text-xs text-gray-600 dark:text-gray-300">
@@ -165,7 +165,7 @@ export default function ImportRosterModal({
             <p className="text-sm text-gray-600 dark:text-gray-400 mb-4">
               {rows.length > 0
                 ? `${rows.length} student${rows.length !== 1 ? 's' : ''} will be added or re-added. Review the list, then confirm.`
-                : 'No valid rows were found — go back and check the format.'}
+                : 'No valid rows were found. Go back and check the format.'}
             </p>
 
             {rows.length > 0 && (
@@ -180,7 +180,7 @@ export default function ImportRosterModal({
                   <tbody>
                     {rows.map((r) => (
                       <tr key={r.email} className="border-b border-gray-100 dark:border-gray-800 last:border-b-0">
-                        <td className="py-1.5 px-3 text-gray-900 dark:text-white">{r.name || <span className="text-gray-400">—</span>}</td>
+                        <td className="py-1.5 px-3 text-gray-900 dark:text-white">{r.name || <span className="text-gray-600 dark:text-gray-400">—</span>}</td>
                         <td className="py-1.5 px-3 font-mono text-xs text-gray-600 dark:text-gray-300">{r.email}</td>
                       </tr>
                     ))}
@@ -207,7 +207,7 @@ export default function ImportRosterModal({
 
             {rows.length > MAX_ROSTER_ROWS && (
               <p className="mt-3 text-sm text-red-600 dark:text-red-400" role="alert">
-                That&rsquo;s {rows.length} students — the limit is {MAX_ROSTER_ROWS} per import. Split the list and import in batches.
+                That&rsquo;s {rows.length} students, and the limit is {MAX_ROSTER_ROWS} per import. Split the list and import in batches.
               </p>
             )}
 

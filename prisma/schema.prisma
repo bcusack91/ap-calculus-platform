@@ -52,6 +52,26 @@ model User {
   avatarData                  Json? // Custom avatar configuration
   birthYear                   Int? // Self-reported at signup; drives COPPA child-directed treatment for under-13
   guardianEmail               String? // Optional parent/guardian address for weekly progress emails (opt-out via EmailSubscriber)
+  /// W6: a sample student in a teacher's demo class (src/lib/demo-class). Never a
+  /// real person: no password, a reserved @demo.studymondo.invalid email, and
+  /// excluded from rankings, stats, emails and reports everywhere else.
+  isDemo                      Boolean                       @default(false)
+  /// W3 name privacy: a chosen public name (src/lib/display-name.ts). Shown to
+  /// other students instead of the first name once APPROVED (auto-approved when
+  /// it passes src/lib/name-moderation.ts). aliasKey = normalizeAliasKey(alias).
+  alias                       String?
+  aliasKey                    String?                       @unique
+  aliasStatus                 AliasStatus                   @default(NONE)
+  /// W3: the first name/alias failed the name filter (scripts/overhaul/flag-bad-names.ts);
+  /// the student must choose a new public name before playing competitive modes.
+  nameFlagged                 Boolean                       @default(false)
+  /// Kept off public rankings/leaderboards (profile "Hide me from public
+  /// leaderboards"; also set for bots, the owner's and test accounts). Added by
+  /// W3's migration with IF NOT EXISTS; W2 filters ranking queries on it.
+  hideFromRankings            Boolean                       @default(false)
+  /// W2: a practice-bot account (the @studyai.com bots). Never a competitor:
+  /// excluded from rankings, leagues, stats and matchmaking guards.
+  isBot                       Boolean                       @default(false)
   createdAt                   DateTime                      @default(now())
   updatedAt                   DateTime                      @updatedAt
   schoolId                    String?
@@ -120,6 +140,35 @@ model User {
   frqAttempts                FrqAttempt[]
   diagnosticChallenges       DiagnosticChallenge[]
   diagnosticChallengeEntries DiagnosticChallengeEntry[]
+  // W4 Squads
+  squadMemberships           SquadMember[]
+  squadReactionsSent         SquadReaction[]            @relation("SquadReactionFrom")
+  squadReactionsReceived     SquadReaction[]            @relation("SquadReactionTo")
+  squadReportsFiled          SquadReport[]              @relation("SquadReportReporter")
+  squadReportsAbout          SquadReport[]              @relation("SquadReportTarget")
+  // W2 ratings, ladders, leagues
+  ladderRatings              LadderRating[]
+  ladderResults              LadderResult[]
+  weeklyLeagueMemberships    WeeklyLeagueMember[]
+  // W11 virality: notifications, season rewards, claimed guest challenge plays
+  socialNotifications        SocialNotification[]
+  seasonRewards              SeasonReward[]
+  claimedGuestPlays          GuestChallengePlay[]
+  // W12 class battles between teachers
+  teacherBattleInviteUsed    TeacherBattleInvite?       @relation("TeacherBattleInviteUsedBy")
+  teacherDirectoryListing    TeacherDirectoryListing?   @relation("TeacherDirectoryListingOwner")
+  teacherThreadsA            TeacherThread[]            @relation("TeacherThreadA")
+  teacherThreadsB            TeacherThread[]            @relation("TeacherThreadB")
+  classBattleAttempts        ClassBattleAttempt[]       @relation("ClassBattleAttemptUser")
+  // W10 ghosts and the AI Rival
+  ghostRuns                  GhostRun[]
+  ghostsFaced                GhostFaced[]
+  rivalStates                RivalState[]
+  // W19 squad challenges
+  squadChallengesPosted      SquadChallenge[]           @relation("SquadChallengePoster")
+  squadChallengePlays        SquadChallengePlay[]       @relation("SquadChallengePlayer")
+
+  @@index([hideFromRankings, isBot])
 }
 
 /// Idempotency ledger for incoming Stripe webhooks. The Stripe event id is the
@@ -972,7 +1021,11 @@ model CompetitiveProfile {
   losses                  Int       @default(0)
   winStreak               Int       @default(0)
   bestWinStreak           Int       @default(0)
+  /// Running mean of per-match accuracy, as a FRACTION 0..1 (W2: written on
+  /// every rated completion; display as a percentage).
   averageAccuracy         Float     @default(0)
+  /// How many matches averageAccuracy averages over (W2).
+  accuracyMatches         Int       @default(0)
   averageSpeed            Float     @default(0)
   rank                    String    @default("Bronze")
   lastMatchAt             DateTime?
@@ -1406,6 +1459,9 @@ model Classroom {
   flashcardSchedulerLock String?
   /// The class's FSRS target retention when the lock is 'fsrs' (NULL = 0.90).
   flashcardLockRetention Float?
+  /// W6: the teacher's "Demo class (sample data)" (src/lib/demo-class). Its
+  /// members are isDemo users; nobody can join it by code.
+  isDemo                 Boolean  @default(false)
   createdAt              DateTime @default(now())
   updatedAt              DateTime @updatedAt
 
@@ -2329,4 +2385,672 @@ model UserInstructorChoice {
   instructor Instructor @relation(fields: [instructorId], references: [id], onDelete: Cascade)
 
   @@unique([userId, courseSlug])
+}
+
+// ── W4 Squads ──
+// Small student-made study squads (max 8). Separate from Classroom so a
+// student never gains teacher rights. No free-text chat: fixed reactions only.
+
+enum SquadRole {
+  OWNER
+  MEMBER
+}
+
+enum SquadGoalType {
+  QUESTIONS
+  MINUTES
+}
+
+enum SquadReactionKind {
+  CHEER
+  FIRE
+  CLAP
+  STRONG
+}
+
+enum SquadReportReason {
+  INAPPROPRIATE_NAME
+  HARASSMENT
+  SPAM
+  OTHER
+}
+
+model Squad {
+  id          String        @id @default(cuid())
+  name        String
+  code        String        @unique
+  createdById String
+  createdAt   DateTime      @default(now())
+  goalType    SquadGoalType @default(MINUTES)
+  goalTarget  Int           @default(300)
+  archived    Boolean       @default(false)
+
+  members   SquadMember[]
+  reactions SquadReaction[]
+  reports   SquadReport[]
+  // W19 squad challenges
+  challenges SquadChallenge[]
+}
+
+model SquadMember {
+  id       String    @id @default(cuid())
+  squadId  String
+  userId   String
+  role     SquadRole @default(MEMBER)
+  joinedAt DateTime  @default(now())
+
+  squad Squad @relation(fields: [squadId], references: [id], onDelete: Cascade)
+  user  User  @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([squadId, userId])
+  @@index([userId])
+}
+
+model SquadReaction {
+  id         String            @id @default(cuid())
+  squadId    String
+  fromUserId String
+  toUserId   String?
+  kind       SquadReactionKind
+  createdAt  DateTime          @default(now())
+
+  squad    Squad @relation(fields: [squadId], references: [id], onDelete: Cascade)
+  fromUser User  @relation("SquadReactionFrom", fields: [fromUserId], references: [id], onDelete: Cascade)
+  toUser   User? @relation("SquadReactionTo", fields: [toUserId], references: [id], onDelete: Cascade)
+
+  @@index([squadId, createdAt])
+  @@index([fromUserId])
+  @@index([toUserId])
+}
+
+/// Admin-only. `note` is never returned to squad members.
+model SquadReport {
+  id           String            @id @default(cuid())
+  squadId      String
+  reporterId   String
+  targetUserId String?
+  reason       SquadReportReason
+  note         String?
+  createdAt    DateTime          @default(now())
+
+  squad      Squad @relation(fields: [squadId], references: [id], onDelete: Cascade)
+  reporter   User  @relation("SquadReportReporter", fields: [reporterId], references: [id], onDelete: Cascade)
+  targetUser User? @relation("SquadReportTarget", fields: [targetUserId], references: [id], onDelete: SetNull)
+
+  @@index([squadId])
+  @@index([reporterId])
+  @@index([targetUserId])
+}
+
+// ── W3 name privacy ──
+
+/// Public alias state (src/lib/display-name.ts). NONE = no alias; APPROVED =
+/// passed the name filter and is shown; FLAGGED = must be changed before playing.
+enum AliasStatus {
+  NONE
+  APPROVED
+  FLAGGED
+}
+
+// ── W2 ratings, ladders, leagues ──
+
+/// One rating per user per course ladder (src/lib/ladders.ts). Rated matches
+/// move only the ladder they were played on; CompetitiveProfile.overallMMR is
+/// the tier-weighted headline over established ladders (src/lib/rating).
+model LadderRating {
+  id           String    @id @default(cuid())
+  userId       String
+  ladder       String
+  rating       Int       @default(1000)
+  matches      Int       @default(0)
+  wins         Int       @default(0)
+  losses       Int       @default(0)
+  lastPlayedAt DateTime?
+  /// Rated results counted on ratedDay (UTC 'YYYY-MM-DD'); daily cap guard.
+  ratedToday   Int       @default(0)
+  ratedDay     String?
+  createdAt    DateTime  @default(now())
+  updatedAt    DateTime  @updatedAt
+  user         User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, ladder])
+  @@index([ladder, rating])
+}
+
+/// Ledger of every human-vs-human result on a ladder, rated or not, one row
+/// per player. Drives the repeat-opponent discount and win-trading check, and
+/// lets the backfill replay history.
+model LadderResult {
+  id               String   @id @default(cuid())
+  userId           String
+  opponentId       String
+  ladder           String
+  /// live | team | async | class
+  source           String
+  matchId          String?
+  asyncChallengeId String?
+  /// null = tie
+  won              Boolean?
+  /// The rating moved (weight > 0 and no guard zeroed it).
+  rated            Boolean
+  /// Repeat-opponent / ceiling multiplier actually applied (0..1).
+  weight           Float    @default(1)
+  /// practice-play | repeat-opponent | win-trading | daily-cap | ceiling | null
+  unratedReason    String?
+  ratingBefore     Int
+  ratingAfter      Int
+  createdAt        DateTime @default(now())
+  user             User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, opponentId, createdAt])
+  @@index([userId, ladder, createdAt])
+  @@index([matchId])
+}
+
+enum LeagueDivision {
+  BRONZE
+  SILVER
+  GOLD
+  PLATINUM
+  DIAMOND
+}
+
+enum LeagueOutcome {
+  PROMOTED
+  STAYED
+  RELEGATED
+}
+
+/// A weekly league group (~30 players) on one ladder, Monday 00:00 UTC to the
+/// next Monday. Created lazily when an eligible player earns points.
+model WeeklyLeague {
+  id          String               @id @default(cuid())
+  ladder      String
+  weekStart   DateTime
+  division    LeagueDivision
+  groupNumber Int
+  closedAt    DateTime?
+  createdAt   DateTime             @default(now())
+  members     WeeklyLeagueMember[]
+
+  @@unique([ladder, weekStart, division, groupNumber])
+  @@index([weekStart])
+}
+
+model WeeklyLeagueMember {
+  id        String         @id @default(cuid())
+  leagueId  String
+  userId    String
+  ladder    String
+  weekStart DateTime
+  points    Int            @default(0)
+  matches   Int            @default(0)
+  wins      Int            @default(0)
+  finalRank Int?
+  outcome   LeagueOutcome?
+  joinedAt  DateTime       @default(now())
+  updatedAt DateTime       @updatedAt
+  league    WeeklyLeague   @relation(fields: [leagueId], references: [id], onDelete: Cascade)
+  user      User           @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, ladder, weekStart])
+  @@index([leagueId, points])
+  @@index([userId, weekStart])
+}
+
+// ── W11 virality ──
+
+/// A signed-out visitor's play of an async challenge link (owner decision 6:
+/// guests may play from challenge links). No personal data: the guest is an
+/// anonymous random key kept in an httpOnly cookie, stored here only as a
+/// SHA-256 hash. On sign-up the play is claimed into the new account and
+/// counts as the recipient's (unrated) attempt. src/lib/guest-challenge.
+model GuestChallengePlay {
+  id                 String    @id @default(cuid())
+  challengeId        String
+  guestKeyHash       String
+  score              Int?
+  timeMs             Int?
+  answers            Json?
+  startedAt          DateTime  @default(now())
+  finishedAt         DateTime?
+  claimedByUserId    String?
+  claimedAt          DateTime?
+  /// The AsyncChallenge the claim completed (the original, or a copy when
+  /// someone else had already answered the link).
+  claimedChallengeId String?
+  createdAt          DateTime  @default(now())
+  claimedBy          User?     @relation(fields: [claimedByUserId], references: [id], onDelete: SetNull)
+
+  @@unique([challengeId, guestKeyHash])
+  @@index([guestKeyHash])
+  @@index([challengeId])
+}
+
+/// In-app notifications that cannot be derived from AsyncChallenge rows
+/// (a guest played your link, a friend passed your weekly score, a season
+/// reward), plus the email send log used for de-duplication and rate limits
+/// (channel = 'email'). src/lib/social-notify.
+model SocialNotification {
+  id        String    @id @default(cuid())
+  userId    String
+  /// guest-played | friend-passed | season-reward | challenge-received | challenge-completed
+  kind      String
+  /// What the notification is about (challenge id, ISO week, season id).
+  refId     String
+  /// inapp | email
+  channel   String    @default("inapp")
+  payload   Json?
+  readAt    DateTime?
+  createdAt DateTime  @default(now())
+  user      User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, kind, refId, channel])
+  @@index([userId, channel, createdAt])
+}
+
+/// A season's cosmetic reward granted to one player (src/lib/seasons).
+model SeasonReward {
+  id         String   @id @default(cuid())
+  userId     String
+  seasonId   String
+  cosmeticId String
+  /// Human matches played on the season's ladders during the season.
+  matches    Int
+  grantedAt  DateTime @default(now())
+  user       User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, seasonId])
+  @@index([seasonId])
+}
+
+/// Bookkeeping for each season's one-time jobs (reward grant, soft reset).
+model SeasonRun {
+  seasonId         String    @id
+  rewardsGrantedAt DateTime?
+  rewardsCount     Int       @default(0)
+  softResetAt      DateTime?
+  softResetCount   Int       @default(0)
+  updatedAt        DateTime  @updatedAt
+}
+
+// ── W12 class battles between teachers ──
+
+enum ClassBattleFormat {
+  ASYNC
+  LIVE
+}
+
+enum ClassBattleStatus {
+  PROPOSED
+  ACCEPTED
+  DECLINED
+  CANCELLED
+}
+
+enum TeacherReportStatus {
+  OPEN
+  REVIEWED
+  ACTIONED
+}
+
+/// Invite code for the teacher directory and cross-school battles (owner
+/// decision 8: invite-only at first). Issued by an admin; a TEACHER redeems it
+/// once. revokedAt removes directory and messaging access. src/lib/battles.
+model TeacherBattleInvite {
+  id          String    @id @default(cuid())
+  code        String    @unique
+  /// Optional: only this address (case-insensitive) may redeem the code.
+  email       String?
+  note        String?
+  createdById String
+  usedById    String?   @unique
+  usedAt      DateTime?
+  revokedAt   DateTime?
+  createdAt   DateTime  @default(now())
+  usedBy      User?     @relation("TeacherBattleInviteUsedBy", fields: [usedById], references: [id], onDelete: SetNull)
+
+  @@index([createdAt])
+}
+
+/// A teacher's opt-in "Find a class to battle" listing. Never student data.
+model TeacherDirectoryListing {
+  id            String   @id @default(cuid())
+  teacherId     String   @unique
+  displayName   String
+  /// teacher-lobby course slugs (src/lib/teacher-lobby-courses.ts)
+  courses       String[] @default([])
+  /// AP | HONORS | ON_LEVEL | TEST_PREP | COLLEGE
+  level         String
+  /// Two-letter US state, or INTL
+  state         String
+  /// IANA time zone, e.g. America/New_York
+  timeZone      String
+  /// 1-15 | 16-25 | 26-35 | 36+
+  classSizeBand String
+  schoolName    String?
+  note          String?
+  visible       Boolean  @default(true)
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+  teacher       User     @relation("TeacherDirectoryListingOwner", fields: [teacherId], references: [id], onDelete: Cascade)
+
+  @@index([visible])
+}
+
+/// A private thread between two teachers (adults only; students never see it).
+/// teacherAId < teacherBId so each pair has one thread.
+model TeacherThread {
+  id            String           @id @default(cuid())
+  teacherAId    String
+  teacherBId    String
+  createdAt     DateTime         @default(now())
+  lastMessageAt DateTime         @default(now())
+  teacherA      User             @relation("TeacherThreadA", fields: [teacherAId], references: [id], onDelete: Cascade)
+  teacherB      User             @relation("TeacherThreadB", fields: [teacherBId], references: [id], onDelete: Cascade)
+  messages      TeacherMessage[]
+  battles       ClassBattle[]
+
+  @@unique([teacherAId, teacherBId])
+  @@index([teacherBId])
+}
+
+model TeacherMessage {
+  id        String        @id @default(cuid())
+  threadId  String
+  senderId  String
+  /// At most 2,000 characters.
+  body      String
+  readAt    DateTime?
+  createdAt DateTime      @default(now())
+  thread    TeacherThread @relation(fields: [threadId], references: [id], onDelete: Cascade)
+
+  @@index([threadId, createdAt])
+}
+
+model TeacherBlock {
+  id        String   @id @default(cuid())
+  blockerId String
+  blockedId String
+  createdAt DateTime @default(now())
+
+  @@unique([blockerId, blockedId])
+  @@index([blockedId])
+}
+
+/// A teacher reporting another teacher's thread or message; reviewed at
+/// /admin/teacher-battles.
+model TeacherReport {
+  id           String              @id @default(cuid())
+  reporterId   String
+  reportedId   String
+  threadId     String?
+  messageId    String?
+  reason       String
+  note         String?
+  status       TeacherReportStatus @default(OPEN)
+  reviewedById String?
+  reviewedAt   DateTime?
+  adminNote    String?
+  createdAt    DateTime            @default(now())
+
+  @@index([status, createdAt])
+  @@index([reportedId])
+}
+
+/// Class-vs-class battle: two classrooms play one fixed question set. Both
+/// sides may belong to one teacher (own classes) or to two teachers who agreed
+/// in a TeacherThread. Only aggregate scores cross classes.
+model ClassBattle {
+  id             String               @id @default(cuid())
+  threadId       String?
+  createdById    String
+  lastEditedById String
+  courseSlug     String
+  topicSlugs     String[]             @default([])
+  questionCount  Int                  @default(10)
+  format         ClassBattleFormat    @default(ASYNC)
+  /// ASYNC: days the window stays open (1-7).
+  windowDays     Int                  @default(3)
+  /// LIVE: the start time. ASYNC: optional later start (null = on acceptance).
+  startsAt       DateTime?
+  /// LIVE: minutes the window stays open.
+  liveMinutes    Int                  @default(30)
+  status         ClassBattleStatus    @default(PROPOSED)
+  /// Some member of either class was under 13 at acceptance.
+  under13Present Boolean              @default(false)
+  /// The fixed question set (with answers), built at acceptance. Never sent to students with answers.
+  questions      Json?
+  opensAt        DateTime?
+  closesAt       DateTime?
+  acceptedAt     DateTime?
+  finalizedAt    DateTime?
+  createdAt      DateTime             @default(now())
+  updatedAt      DateTime             @updatedAt
+  thread         TeacherThread?       @relation(fields: [threadId], references: [id], onDelete: SetNull)
+  sides          ClassBattleSide[]
+  attempts       ClassBattleAttempt[]
+
+  @@index([threadId])
+  @@index([status, closesAt])
+}
+
+model ClassBattleSide {
+  id                String               @id @default(cuid())
+  battleId          String
+  /// 0 = proposer, 1 = the other side
+  position          Int
+  teacherId         String
+  classroomId       String?
+  /// Shown to the other side, e.g. "Westfield HS · Period 3".
+  label             String
+  agreedAt          DateTime?
+  under13Consent    Boolean              @default(false)
+  finalRoster       Int?
+  finalParticipants Int?
+  finalScore        Float?
+  createdAt         DateTime             @default(now())
+  battle            ClassBattle          @relation(fields: [battleId], references: [id], onDelete: Cascade)
+  attempts          ClassBattleAttempt[]
+
+  @@unique([battleId, position])
+  @@index([teacherId])
+  @@index([classroomId])
+}
+
+/// One student's play of a battle's set. The best attempt counts.
+model ClassBattleAttempt {
+  id          String          @id @default(cuid())
+  battleId    String
+  sideId      String
+  userId      String
+  /// [{ q: index, a: chosen index, c: correct }]
+  answers     Json            @default("[]")
+  score       Int             @default(0)
+  answered    Int             @default(0)
+  startedAt   DateTime        @default(now())
+  completedAt DateTime?
+  battle      ClassBattle     @relation(fields: [battleId], references: [id], onDelete: Cascade)
+  side        ClassBattleSide @relation(fields: [sideId], references: [id], onDelete: Cascade)
+  user        User            @relation("ClassBattleAttemptUser", fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([battleId, userId])
+  @@index([sideId])
+}
+
+// ── W10 ghosts and the AI Rival ──
+
+/// One real student's recorded answers in a finished match (plan E10): the
+/// replay source for ghost matches and the AI Rival's training data. Written
+/// after every completed live / class / ghost / Rival match for each human
+/// side (never bots, demo students, practice-bot or CHAOS matches). Under-13
+/// runs are recorded for the model but never replayed as ghosts.
+model GhostRun {
+  id                String       @id @default(cuid())
+  userId            String
+  ladder            String
+  topicSlug         String
+  /// SPEED_RACE | ACCURACY_CHALLENGE
+  gameMode          String
+  /// The match this run was played in; its gameData holds the question set.
+  matchId           String
+  /// 'player1' | 'player2' in that match.
+  slot              String
+  /// The runner's ladder rating when the match started (the ghost's rating).
+  ladderRatingAtRun Int
+  /// questionKey() of each answered question, in answer order.
+  questionKeys      String[]
+  /// [{ q, c, ms, t, e }]: question index, correct, ms since previous answer,
+  /// difficulty label, expected seconds (src/lib/ghosts/run.ts RunAnswer).
+  answers           Json
+  answered          Int
+  correct           Int
+  /// Under 13 at the time of the run: never replayed as a ghost.
+  under13           Boolean      @default(false)
+  /// Every answer has server timing (older matches do not): only these replay.
+  replayable        Boolean      @default(true)
+  /// live | class | ghost | rival
+  source            String       @default("live")
+  createdAt         DateTime     @default(now())
+  user              User         @relation(fields: [userId], references: [id], onDelete: Cascade)
+  facedBy           GhostFaced[]
+
+  @@unique([matchId, slot])
+  @@index([ladder, gameMode, replayable, under13, ladderRatingAtRun])
+  @@index([userId, createdAt])
+  @@index([createdAt])
+}
+
+/// A student has faced this ghost run (never again).
+model GhostFaced {
+  id         String   @id @default(cuid())
+  userId     String
+  ghostRunId String
+  matchId    String
+  createdAt  DateTime @default(now())
+  user       User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  ghostRun   GhostRun @relation(fields: [ghostRunId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, ghostRunId])
+  @@index([ghostRunId])
+}
+
+/// Learned difficulty of one competitive question (IRT 1PL, logits), keyed
+/// by the questionKey hash. Refit nightly (cron/rival-refit).
+model ItemDifficulty {
+  questionKey  String   @id
+  ladder       String
+  difficulty   Float
+  /// easy | medium | hard (the bank's label: the prior mean)
+  label        String   @default("medium")
+  attempts     Int      @default(0)
+  correct      Int      @default(0)
+  modelVersion Int?
+  updatedAt    DateTime @updatedAt
+
+  @@index([ladder])
+}
+
+/// A versioned fit of the AI Rival's model for one ladder. Exactly one row
+/// per ladder is active; roll back by flipping `active` to an older version.
+model RivalModel {
+  id       String   @id @default(cuid())
+  ladder   String
+  version  Int
+  /// src/lib/rival/model.ts RivalParams
+  params   Json
+  /// Observations behind the fit.
+  n        Int      @default(0)
+  active   Boolean  @default(true)
+  /// Held-out check and the weekly self-check at fit time.
+  report   Json?
+  fittedAt DateTime @default(now())
+
+  @@unique([ladder, version])
+  @@index([ladder, active])
+}
+
+/// A student's persistent AI Rival on one ladder: its character and the
+/// controller that keeps the student's win rate against it near 55%.
+/// Rival matches are unrated and never on leaderboards.
+model RivalState {
+  id           String    @id @default(cuid())
+  userId       String
+  ladder       String
+  name         String
+  personality  String
+  avatarSeed   String
+  /// Rating points added to the Rival's target (student − 35 + offset).
+  offset       Float     @default(0)
+  matches      Int       @default(0)
+  /// From the student's side.
+  wins         Int       @default(0)
+  losses       Int       @default(0)
+  ties         Int       @default(0)
+  /// Last 10 results, student's side: 'W' | 'L' | 'T', newest last.
+  recent       Json      @default("[]")
+  /// Monday 00:00 UTC of the week the week counters belong to.
+  weekStart    DateTime?
+  weekWins     Int       @default(0)
+  weekLosses   Int       @default(0)
+  lastPlayedAt DateTime?
+  createdAt    DateTime  @default(now())
+  updatedAt    DateTime  @updatedAt
+  user         User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, ladder])
+  @@index([ladder])
+}
+
+// ── W19 squad challenges ──
+// A squad member posts 10 questions to their squad (plan E5). The poster
+// plays first; then every member can play the same set once within 7 days.
+// UNRATED: never settled through src/lib/rating. Members only; no guest
+// play and no public link (the questions are stored here, not as an
+// AsyncChallenge, so the open /competitive/async/<id> link cannot reach them).
+
+model SquadChallenge {
+  id            String    @id @default(cuid())
+  squadId       String
+  posterId      String
+  topicSlug     String
+  courseSlug    String    @default("")
+  /// Human label stored at creation ("Limits", "AP® Biology mix").
+  subject       String    @default("")
+  questionCount Int       @default(10)
+  /// Seconds per player.
+  timeLimit     Int       @default(300)
+  /// Pre-generated question set (same shape as AsyncChallenge.questions).
+  questions     Json
+  createdAt     DateTime  @default(now())
+  /// When the poster finished their round (the challenge opens to the squad).
+  openedAt      DateTime?
+  /// Pending: poster's window to play first. Open: openedAt + 7 days.
+  expiresAt     DateTime
+
+  squad  Squad                @relation(fields: [squadId], references: [id], onDelete: Cascade)
+  poster User                 @relation("SquadChallengePoster", fields: [posterId], references: [id], onDelete: Cascade)
+  plays  SquadChallengePlay[]
+
+  @@index([squadId, expiresAt])
+  @@index([posterId, createdAt])
+}
+
+/// One play per member per challenge (the unique key enforces it).
+model SquadChallengePlay {
+  id          String    @id @default(cuid())
+  challengeId String
+  userId      String
+  startedAt   DateTime  @default(now())
+  finishedAt  DateTime?
+  score       Int?
+  timeMs      Int?
+  /// [{ questionIndex, answerIndex, correct, timeMs }]
+  answers     Json?
+
+  challenge SquadChallenge @relation(fields: [challengeId], references: [id], onDelete: Cascade)
+  user      User           @relation("SquadChallengePlayer", fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([challengeId, userId])
+  @@index([userId])
 }

@@ -4,6 +4,7 @@ import { use, useCallback, useEffect, useMemo, useState } from 'react'
 import { useRouter } from 'next/navigation'
 import { useSession } from 'next-auth/react'
 import { isFreeForAll, lobbyTimeIsUp, rankPlayers } from '@/lib/lobby-standings'
+import { lobbyStatusLabel } from '@/lib/teacher-labels'
 
 interface Participant {
   id: string
@@ -346,7 +347,7 @@ export default function TeacherLobbyDetailPage({ params }: { params: Promise<{ i
                   : 'bg-gray-100 text-gray-700')
             }
           >
-            {lobby.status}
+            {lobbyStatusLabel(lobby.status).label}
           </span>
         </div>
 
@@ -374,7 +375,7 @@ export default function TeacherLobbyDetailPage({ params }: { params: Promise<{ i
                 value={selCourse}
                 onChange={e => { setSelCourse(e.target.value); setSelTopics([]) }}
               >
-                <option value="">— Select a course —</option>
+                <option value="">Select a course</option>
                 {courses.map(c => (
                   <option key={c.slug} value={c.slug}>{c.name}</option>
                 ))}
@@ -540,7 +541,7 @@ export default function TeacherLobbyDetailPage({ params }: { params: Promise<{ i
               {ranked.map(p => (
                 <li key={p.id} className="flex justify-between items-center p-3 text-sm">
                   <span>
-                    <span className="font-mono text-gray-400 mr-2">#{p.rank}</span>
+                    <span className="font-mono text-gray-600 dark:text-gray-400 mr-2">#{p.rank}</span>
                     {p.rank === 1 && lobby.status === 'CLOSED' && <span className="mr-1">🏆</span>}
                     {p.name}
                   </span>
@@ -586,7 +587,7 @@ export default function TeacherLobbyDetailPage({ params }: { params: Promise<{ i
                 .map((p, i) => (
                   <li key={p.id} className="flex justify-between items-center p-3 text-sm">
                     <span>
-                      <span className="font-mono text-gray-400 mr-2">#{i + 1}</span>
+                      <span className="font-mono text-gray-600 dark:text-gray-400 mr-2">#{i + 1}</span>
                       {p.user.name || p.user.email || 'Anonymous'}
                       {p.team !== null && p.team !== undefined && (
                         <span className="ml-2 text-xs text-gray-500">Team {p.team + 1}</span>
@@ -621,7 +622,7 @@ export default function TeacherLobbyDetailPage({ params }: { params: Promise<{ i
               )}
             </ul>
             <p className="mb-6 text-xs text-gray-500">
-              Everyone plays for themselves — the leaderboard appears once the match starts.
+              Everyone plays for themselves. The leaderboard appears once the match starts.
             </p>
           </>
         )}

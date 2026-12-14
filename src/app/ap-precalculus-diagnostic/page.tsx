@@ -8,7 +8,8 @@ import { apDiagnosticCourse } from '@/lib/ap-diagnostic-courses'
 
 import { useState, useEffect, useCallback, useRef } from 'react'
 import { useSession } from 'next-auth/react'
-import { useRouter } from 'next/navigation'
+import { useRouter, useSearchParams } from 'next/navigation'
+import DiagnosticChallengeCard from '@/components/DiagnosticChallengeCard'
 import Link from 'next/link'
 import { pastAttemptReviewHref } from '@/lib/diagnostic-attempt-scores'
 import {
@@ -45,6 +46,12 @@ function APPrecalculusDiagnosticPageV1() {
   const planAccess = useDiagnosticPlanAccess()
   const { status, data: session } = useSession()
   const router = useRouter()
+  // Diagnostic challenge links (plan E9): /ap-precalculus-diagnostic?challenge=<token>&challengeForm=<n>
+  const searchParams = useSearchParams()
+  const challengeToken = searchParams.get('challenge')
+  const challengeFormRaw = Number(searchParams.get('challengeForm'))
+  const challengeForm = Number.isFinite(challengeFormRaw) && challengeFormRaw >= 1 ? challengeFormRaw : null
+  const [challengeSubmitted, setChallengeSubmitted] = useState(false)
 
   const [phase, setPhase] = useState<'menu' | 'testing' | 'results'>('menu')
 
@@ -104,7 +111,7 @@ function APPrecalculusDiagnosticPageV1() {
     const previousForms = history
       .map(h => (h.results as Record<string, unknown> | null)?.form as number | string | undefined)
       .filter((f): f is number | string => f != null)
-    const form = pickNextForm(previousForms)
+    const form = (challengeForm ?? pickNextForm(previousForms)) as ReturnType<typeof pickNextForm>
     const data = generateAPPrecalculusDiagnosticTest(form)
     // Shuffle options so correct answer position is randomized
     data.questions.forEach((q) => {
@@ -114,7 +121,7 @@ function APPrecalculusDiagnosticPageV1() {
     })
         setTestData(data); setCurrentIndex(0); setAnswers(new Array(data.questions.length).fill(null))
     setEliminatedOptions(Array.from({ length: data.questions.length }, () => new Set<number>())); setTimeRemaining(data.timeLimitMinutes * 60); setPhase('testing')
-  }, [history])
+  }, [history, challengeForm])
 
   const resumeTest = useCallback(() => {
     const saved = resume.restore()
@@ -142,8 +149,22 @@ function APPrecalculusDiagnosticPageV1() {
       const histRes = await fetch('/api/ap-precalculus-diagnostic/history')
       if (histRes.ok) { const histData = await histRes.json(); setHistory(histData.attempts ?? []) }
 
+      if (challengeToken) {
+        const challengeRes = await fetch(`/api/diagnostic-challenges/${challengeToken}/submit`, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            category: `ap-precalculus-diagnostic-${diagnosticResults.form}`,
+            score: diagnosticResults.percentage,
+            correct: diagnosticResults.totalCorrect,
+            total: diagnosticResults.totalQuestions,
+            apScore: diagnosticResults.estimatedAPScore,
+          }),
+        })
+        if (challengeRes.ok) setChallengeSubmitted(true)
+      }
     } catch { /* silent */ }
-  }, [testData, answers])
+  }, [testData, answers, challengeToken])
 
   useEffect(() => { finishRef.current = () => { void handleFinish() } }, [handleFinish])
 
@@ -275,6 +296,17 @@ function APPrecalculusDiagnosticPageV1() {
         history={history}
         review={testData ? { questions: testData.questions, answers, domainNames: Object.fromEntries(testData.domains.map(d => [d.id, d.name])) } : null}
         onRetake={() => { setResults(null); setTestData(null); startTest() }}
+        secondary={(
+          <DiagnosticChallengeCard
+            category={`ap-precalculus-diagnostic-${results.form ?? 1}`}
+            score={results.percentage}
+            correct={results.totalCorrect}
+            total={results.totalQuestions}
+            apScore={Math.max(1, Math.min(5, results.estimatedAPScore))}
+            currentChallengeToken={challengeToken}
+            challengeSubmitted={challengeSubmitted}
+          />
+        )}
       />
     )
   }

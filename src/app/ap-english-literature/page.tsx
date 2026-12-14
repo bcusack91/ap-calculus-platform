@@ -57,7 +57,7 @@ const features = [
       </svg>
     ),
     color: 'from-violet-500 to-fuchsia-500',
-    stats: '6 units · 4 variations',
+    stats: '3 units · 4 variations',
   },
   {
     title: 'Flashcards',
@@ -226,6 +226,7 @@ export default function ApEnglishLiteratureHub() {
         accentFrom="rose"
         accentTo="pink"
       />
+      <CourseToolGrid courseSlug="ap-english-literature" />
 
       {/* Features Grid */}
       <section className="container pb-12">
@@ -241,7 +242,7 @@ export default function ApEnglishLiteratureHub() {
                   <div className={`flex h-12 w-12 items-center justify-center rounded-xl bg-gradient-to-r text-white ${f.color}`}>
                     {f.icon}
                   </div>
-                  <span className="text-xs font-medium text-gray-400">{f.stats}</span>
+                  <span className="text-xs font-medium text-gray-600 dark:text-gray-400">{f.stats}</span>
                 </div>
                 <h3 className="mb-1 text-lg font-bold text-gray-900 group-hover:text-rose-600 dark:text-white dark:group-hover:text-rose-400">
                   {f.title}
@@ -322,7 +323,6 @@ export default function ApEnglishLiteratureHub() {
           </div>
         </div>
       </section>
-      <CourseToolGrid courseSlug="ap-english-literature" />
     </div>
   )
 }

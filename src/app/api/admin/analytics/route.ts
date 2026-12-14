@@ -95,25 +95,27 @@ const getCachedAnalytics = unstable_cache(
     topDestinationsRaw,
     mcatDiagnosticAttempts,
   ] = await Promise.all([
-    prisma.user.count(),
-    prisma.user.count({ where: { createdAt: { gte: today } } }),
-    prisma.user.count({ where: { createdAt: { gte: weekAgo } } }),
-    prisma.user.count({ where: { createdAt: { gte: monthAgo } } }),
+    // isDemo: sample students in teachers' demo classes (src/lib/demo-class)
+    // are never real users, so they stay out of every count here.
+    prisma.user.count({ where: { isDemo: false } }),
+    prisma.user.count({ where: { isDemo: false, createdAt: { gte: today } } }),
+    prisma.user.count({ where: { isDemo: false, createdAt: { gte: weekAgo } } }),
+    prisma.user.count({ where: { isDemo: false, createdAt: { gte: monthAgo } } }),
     prisma.user.count({ where: { role: 'PREMIUM' } }),
     prisma.user.count({ where: { role: 'TEACHER' } }),
-    prisma.topicProgress.count(),
-    prisma.topicProgress.count({ where: { lastAccessed: { gte: today } } }),
+    prisma.topicProgress.count({ where: { user: { isDemo: false } } }),
+    prisma.topicProgress.count({ where: { lastAccessed: { gte: today }, user: { isDemo: false } } }),
     prisma.topic.count(),
     prisma.flashcard.count(),
     // ExitQuizAttempt is the source of truth for quiz activity.
-    prisma.exitQuizAttempt.count(),
-    prisma.exitQuizAttempt.count({ where: { completedAt: { gte: today } } }),
-    prisma.user.groupBy({ by: ['role'], _count: { id: true } }),
+    prisma.exitQuizAttempt.count({ where: { user: { isDemo: false } } }),
+    prisma.exitQuizAttempt.count({ where: { completedAt: { gte: today }, user: { isDemo: false } } }),
+    prisma.user.groupBy({ by: ['role'], where: { isDemo: false }, _count: { id: true } }),
     // Signups per day for last 30 days
     prisma.$queryRaw<{ date: Date; count: bigint }[]>`
       SELECT DATE("createdAt") as date, COUNT(*) as count
       FROM "User"
-      WHERE "createdAt" >= ${monthAgo}
+      WHERE "createdAt" >= ${monthAgo} AND "isDemo" = false
       GROUP BY DATE("createdAt")
       ORDER BY date ASC
     `,
@@ -130,14 +132,14 @@ const getCachedAnalytics = unstable_cache(
       exit_prev: bigint
     }]>`
       SELECT
-        (SELECT COUNT(DISTINCT "userId") FROM "TopicProgress" WHERE "lastAccessed" >= ${weekAgo}) AS active_curr,
-        (SELECT COUNT(DISTINCT "userId") FROM "ExitQuizAttempt" WHERE "completedAt" >= ${weekAgo}) AS quiz_curr,
-        (SELECT COUNT(DISTINCT "userId") FROM "DiagnosticTest" WHERE "createdAt" >= ${weekAgo}) AS diag_curr,
-        (SELECT COUNT(DISTINCT "userId") FROM "ExitQuizAttempt" WHERE "completedAt" >= ${weekAgo}) AS exit_curr,
-        (SELECT COUNT(DISTINCT "userId") FROM "TopicProgress" WHERE "lastAccessed" >= ${prevWeekAgo} AND "lastAccessed" < ${weekAgo}) AS active_prev,
-        (SELECT COUNT(DISTINCT "userId") FROM "ExitQuizAttempt" WHERE "completedAt" >= ${prevWeekAgo} AND "completedAt" < ${weekAgo}) AS quiz_prev,
-        (SELECT COUNT(DISTINCT "userId") FROM "DiagnosticTest" WHERE "createdAt" >= ${prevWeekAgo} AND "createdAt" < ${weekAgo}) AS diag_prev,
-        (SELECT COUNT(DISTINCT "userId") FROM "ExitQuizAttempt" WHERE "completedAt" >= ${prevWeekAgo} AND "completedAt" < ${weekAgo}) AS exit_prev
+        (SELECT COUNT(DISTINCT "userId") FROM "TopicProgress" WHERE "lastAccessed" >= ${weekAgo} AND "userId" NOT IN (SELECT id FROM "User" WHERE "isDemo")) AS active_curr,
+        (SELECT COUNT(DISTINCT "userId") FROM "ExitQuizAttempt" WHERE "completedAt" >= ${weekAgo} AND "userId" NOT IN (SELECT id FROM "User" WHERE "isDemo")) AS quiz_curr,
+        (SELECT COUNT(DISTINCT "userId") FROM "DiagnosticTest" WHERE "createdAt" >= ${weekAgo} AND "userId" NOT IN (SELECT id FROM "User" WHERE "isDemo")) AS diag_curr,
+        (SELECT COUNT(DISTINCT "userId") FROM "ExitQuizAttempt" WHERE "completedAt" >= ${weekAgo} AND "userId" NOT IN (SELECT id FROM "User" WHERE "isDemo")) AS exit_curr,
+        (SELECT COUNT(DISTINCT "userId") FROM "TopicProgress" WHERE "lastAccessed" >= ${prevWeekAgo} AND "lastAccessed" < ${weekAgo} AND "userId" NOT IN (SELECT id FROM "User" WHERE "isDemo")) AS active_prev,
+        (SELECT COUNT(DISTINCT "userId") FROM "ExitQuizAttempt" WHERE "completedAt" >= ${prevWeekAgo} AND "completedAt" < ${weekAgo} AND "userId" NOT IN (SELECT id FROM "User" WHERE "isDemo")) AS quiz_prev,
+        (SELECT COUNT(DISTINCT "userId") FROM "DiagnosticTest" WHERE "createdAt" >= ${prevWeekAgo} AND "createdAt" < ${weekAgo} AND "userId" NOT IN (SELECT id FROM "User" WHERE "isDemo")) AS diag_prev,
+        (SELECT COUNT(DISTINCT "userId") FROM "ExitQuizAttempt" WHERE "completedAt" >= ${prevWeekAgo} AND "completedAt" < ${weekAgo} AND "userId" NOT IN (SELECT id FROM "User" WHERE "isDemo")) AS exit_prev
     `,
     prisma.$queryRaw<{ pageTemplate: string | null; clicks: bigint; destinations: bigint }[]>`
       SELECT

@@ -1,7 +1,13 @@
-import { NextResponse, NextRequest } from 'next/server'
+import { NextResponse, NextRequest, after } from 'next/server'
 import { auth } from '@/lib/auth'
 import { prisma } from '@/lib/prisma'
-import { calculateMMRChange, getRankFromMMR } from '@/lib/competitive-utils'
+import { settleOneVsOne } from '@/lib/rating/settle-server'
+import { resolveLadder } from '@/lib/rating/ladder-resolve-server'
+import { requirePlayableName } from '@/lib/name-gate-server'
+import { toPublicUser, PUBLIC_USER_SELECT } from '@/lib/display-name'
+// W11: challenge emails (E7) and the unrated-guest-claim flag (E1).
+import { notifyChallengeReceived, notifyChallengeCompleted } from '@/lib/social-notify/server'
+import { wasGuestClaim } from '@/lib/guest-challenge/server'
 
 /**
  * GET  — Get async challenge details (questions visible only when it's your turn)
@@ -22,8 +28,8 @@ export async function GET(
     const challenge = await prisma.asyncChallenge.findUnique({
       where: { id },
       include: {
-        challenger: { select: { id: true, name: true, image: true, avatarData: true } },
-        recipient: { select: { id: true, name: true, image: true, avatarData: true } },
+        challenger: { select: PUBLIC_USER_SELECT },
+        recipient: { select: PUBLIC_USER_SELECT },
       },
     })
 
@@ -46,6 +52,8 @@ export async function GET(
       })
       return NextResponse.json({
         ...challenge,
+        challenger: toPublicUser(challenge.challenger),
+        recipient: toPublicUser(challenge.recipient),
         status: 'EXPIRED',
         questions: undefined,
         challengerAnswers: undefined,
@@ -82,8 +90,9 @@ export async function GET(
       status: challenge.status,
       expiresAt: challenge.expiresAt,
       createdAt: challenge.createdAt,
-      challenger: challenge.challenger,
-      recipient: challenge.recipient,
+      // Alias or first name only, no profile photos (W3).
+      challenger: toPublicUser(challenge.challenger),
+      recipient: toPublicUser(challenge.recipient),
       challengerScore: challenge.challengerScore,
       challengerTime: challenge.challengerTime,
       recipientScore: challenge.recipientScore,
@@ -106,6 +115,8 @@ export async function GET(
       response.questions = challenge.questions
       response.challengerAnswers = challenge.challengerAnswers
       response.recipientAnswers = challenge.recipientAnswers
+      // W11: a result claimed from a guest play is unrated.
+      response.unratedGuestClaim = await wasGuestClaim(id).catch(() => false)
     }
 
     return NextResponse.json(response)
@@ -128,6 +139,10 @@ export async function POST(
     const { id } = await params
     const body = await request.json()
     const { answers, totalTime } = body
+
+    // W3: a flagged/inappropriate public name must be changed before playing.
+    const nameGate = await requirePlayableName(session.user.id)
+    if (nameGate) return nameGate
 
     if (!Array.isArray(answers)) {
       return NextResponse.json({ error: 'answers array is required' }, { status: 400 })
@@ -177,6 +192,8 @@ export async function POST(
           status: 'WAITING_FOR_OPPONENT',
         },
       })
+      // W11: email a reserved recipient (rematch) that it is their turn. Never throws.
+      after(() => notifyChallengeReceived(id))
 
       return NextResponse.json({
         score,
@@ -214,6 +231,8 @@ export async function POST(
       // pre-submit state and the recipient can simply retry. (Previously the
       // challenge was marked COMPLETED first and MMR errors were swallowed,
       // which could permanently desync ratings from results.)
+      // Resolve the rating ladder outside the transaction (may scan banks once).
+      const asyncLadder = await resolveLadder(challenge.topicSlug)
       let updated
       try {
         updated = await prisma.$transaction(async (tx) => {
@@ -254,90 +273,27 @@ export async function POST(
             data: { userId, competitiveModeUnlocked: true },
           })
 
-          const challengerMMR = ensuredChallenger.overallMMR
-          const recipientMMR = ensuredRecipient.overallMMR
-          const challengerWon = winnerId === challenge.challengerId
-          const recipientWon = winnerId === userId
-          const isTie = winnerId === null
-
-          const challengerMMRChange = isTie
-            ? 0
-            : calculateMMRChange(challengerMMR, recipientMMR, challengerWon, ensuredChallenger.totalMatches)
-          const recipientMMRChange = isTie
-            ? 0
-            : calculateMMRChange(recipientMMR, challengerMMR, recipientWon, ensuredRecipient.totalMatches)
-          const challengerMMRAfter = challengerMMR + challengerMMRChange
-          const recipientMMRAfter = recipientMMR + recipientMMRChange
-
-          const challengerAccuracy = challenge.questionCount > 0
-            ? challenge.challengerScore / challenge.questionCount
-            : 0
-          const recipientAccuracy = challenge.questionCount > 0
-            ? score / challenge.questionCount
-            : 0
-
-          await tx.competitiveProfile.update({
-            where: { userId: challenge.challengerId },
-            data: {
-              overallMMR: challengerMMRAfter,
-              totalMatches: { increment: 1 },
-              wins: challengerWon ? { increment: 1 } : undefined,
-              losses: recipientWon ? { increment: 1 } : undefined,
-              winStreak: challengerWon ? { increment: 1 } : (isTie ? undefined : 0),
-              bestWinStreak: challengerWon
-                ? Math.max(ensuredChallenger.winStreak + 1, ensuredChallenger.bestWinStreak)
-                : undefined,
-              rank: getRankFromMMR(challengerMMRAfter),
-              lastMatchAt: new Date(),
-            },
-          })
-          await tx.competitiveProfile.update({
-            where: { userId },
-            data: {
-              overallMMR: recipientMMRAfter,
-              totalMatches: { increment: 1 },
-              wins: recipientWon ? { increment: 1 } : undefined,
-              losses: challengerWon ? { increment: 1 } : undefined,
-              winStreak: recipientWon ? { increment: 1 } : (isTie ? undefined : 0),
-              bestWinStreak: recipientWon
-                ? Math.max(ensuredRecipient.winStreak + 1, ensuredRecipient.bestWinStreak)
-                : undefined,
-              rank: getRankFromMMR(recipientMMRAfter),
-              lastMatchAt: new Date(),
-            },
-          })
-          await tx.mMRHistory.create({
-            data: {
+          void ensuredChallenger; void ensuredRecipient
+          // Ratings through the one rating service (src/lib/rating, W2): the
+          // course LADDER rating moves, with the anti-padding guards (repeat
+          // opponents, daily cap, practice play, win-trading between the same
+          // two accounts). Ties move nobody.
+          await settleOneVsOne(tx, {
+            source: 'async',
+            ladder: asyncLadder,
+            topicSlug: challenge.topicSlug,
+            gameMode: 'ACCURACY_CHALLENGE',
+            asyncChallengeId: id,
+            winnerId,
+            p1: {
               userId: challenge.challengerId,
-              topicSlug: challenge.topicSlug,
-              mmrBefore: challengerMMR,
-              mmrAfter: challengerMMRAfter,
-              mmrChange: challengerMMRChange,
-              gameMode: 'ACCURACY_CHALLENGE',
-              performance: JSON.stringify({
-                async: true,
-                score: challenge.challengerScore,
-                total: challenge.questionCount,
-                accuracy: challengerAccuracy,
-                timeMs: challenge.challengerTime,
-              }),
+              accuracy: challenge.questionCount > 0 ? challenge.challengerScore / challenge.questionCount : null,
+              performance: { score: challenge.challengerScore, total: challenge.questionCount, timeMs: challenge.challengerTime },
             },
-          })
-          await tx.mMRHistory.create({
-            data: {
+            p2: {
               userId,
-              topicSlug: challenge.topicSlug,
-              mmrBefore: recipientMMR,
-              mmrAfter: recipientMMRAfter,
-              mmrChange: recipientMMRChange,
-              gameMode: 'ACCURACY_CHALLENGE',
-              performance: JSON.stringify({
-                async: true,
-                score,
-                total: challenge.questionCount,
-                accuracy: recipientAccuracy,
-                timeMs: safeTime,
-              }),
+              accuracy: challenge.questionCount > 0 ? score / challenge.questionCount : null,
+              performance: { score, total: challenge.questionCount, timeMs: safeTime },
             },
           })
 
@@ -355,6 +311,8 @@ export async function POST(
           { status: 500 }
         )
       }
+      // W11: tell the challenger their challenge was played. Never throws.
+      after(() => notifyChallengeCompleted(id))
 
       return NextResponse.json({
         score,

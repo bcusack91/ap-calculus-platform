@@ -1,6 +1,6 @@
 'use client';
 
-import { useState, useEffect } from 'react';
+import { useState, useEffect, Suspense } from 'react';
 import { useSession } from 'next-auth/react';
 import { useRouter } from 'next/navigation';
 import AvatarBuilder from '@/components/AvatarBuilder';
@@ -12,9 +12,10 @@ import { MilestonesList } from '@/components/MilestoneCelebrations';
 import NightModeScheduler from '@/components/NightModeScheduler';
 import { GuardianEmailCard } from '@/components/GuardianEmailCard';
 import DeleteAccountDialog from '@/components/DeleteAccountDialog';
+import { ProfileBasics } from '@/components/profile/ProfileBasics';
 
 export default function ProfilePage() {
-  const { data: session, status } = useSession();
+  const { status } = useSession();
   const router = useRouter();
   const [avatarData, setAvatarData] = useState<AnyAvatarData | null>(null);
   const [loading, setLoading] = useState(true);
@@ -96,24 +97,15 @@ export default function ProfilePage() {
             Profile Settings
           </h1>
           <p className="text-gray-600 dark:text-gray-400">
-            Customize your avatar, color scheme, and manage your account
+            Your display name, privacy, avatar and account settings
           </p>
         </div>
 
-        {/* Account Info */}
-        <div className="max-w-md mx-auto mb-8 bg-white dark:bg-gray-800 rounded-xl border border-gray-200 dark:border-gray-700 p-6 shadow-sm">
-          <h2 className="font-semibold text-gray-900 dark:text-white mb-3">Account</h2>
-          <div className="space-y-2 text-sm">
-            <div className="flex justify-between">
-              <span className="text-gray-500 dark:text-gray-400">Name</span>
-              <span className="font-medium text-gray-900 dark:text-white">{session?.user?.name || '—'}</span>
-            </div>
-            <div className="flex justify-between">
-              <span className="text-gray-500 dark:text-gray-400">Email</span>
-              <span className="font-medium text-gray-900 dark:text-white">{session?.user?.email || '—'}</span>
-            </div>
-          </div>
-        </div>
+        {/* Profile basics: display name / alias, private full name, password,
+            email preferences, hide from leaderboards (W3). */}
+        <Suspense fallback={null}>
+          <ProfileBasics />
+        </Suspense>
 
         {/* Parent / guardian email */}
         <GuardianEmailCard />

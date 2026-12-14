@@ -2,7 +2,6 @@ import { notFound } from 'next/navigation'
 import { prisma } from '@/lib/prisma'
 import Link from 'next/link'
 import type { Metadata } from 'next'
-import Script from 'next/script'
 import InteractiveLessonSEO from '@/components/InteractiveLessonSEO'
 import ClientLessonRenderer from '@/components/ClientLessonRenderer'
 import { ErrorBoundary } from '@/components/ErrorBoundary'
@@ -168,12 +167,8 @@ export default async function InteractivePage(props: InteractivePageProps) {
   return (
     <div className="min-h-screen bg-gradient-to-br from-accent-subtle via-pink-50 to-blue-50 dark:from-gray-900 dark:via-accent-light/20 dark:to-gray-900">
       <div className="container pt-4 pb-10">
-        {/* Load KaTeX from CDN */}
-        <Script 
-          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js" 
-          strategy="beforeInteractive"
-        />
-        
+        {/* KaTeX comes from the npm module, loaded lazily by the renderer
+            (src/lib/katex-lazy.ts); the old CDN katex@0.16.9 script is gone. */}
         <div className="mx-auto max-w-4xl">
         {/* Breadcrumb */}
         <nav className="mb-4 text-sm text-muted-foreground">
@@ -252,7 +247,7 @@ export default async function InteractivePage(props: InteractivePageProps) {
           <InteractiveLessonSEO topicSlug={topic.slug} topicTitle={topic.title} />
         )}
 
-        {/* Ad — after the lesson content, before related links */}
+        {/* Ad: after the lesson content, before related links */}
         <InArticleAd />
 
         {/* Link back to standard lesson */}

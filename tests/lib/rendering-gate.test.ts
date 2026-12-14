@@ -35,3 +35,13 @@ describe('content rendering gate', { timeout: 60_000 }, () => {
     expect(r.stdout).toContain('rendering-clean')
   })
 })
+
+describe('content rendering gate: style warnings', { timeout: 60_000 }, () => {
+  it('warns on unit, caret, unicode-operator and mixed-option style without failing', () => {
+    const r = runGate('tests/fixtures/rendering-probe-style.ts')
+    expect(r.status).toBe(0)
+    const out = r.stdout ?? ''
+    expect(out).toContain('style warning(s), not failing')
+    for (const kind of ['UNIT', 'CARET', 'UNICODE-OP', 'MIXED-OPTION']) expect(out).toContain(kind)
+  })
+})

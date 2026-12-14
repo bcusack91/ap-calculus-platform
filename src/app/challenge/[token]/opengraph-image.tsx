@@ -3,6 +3,7 @@ import { getDiagnosticLabel } from '@/lib/diagnostic-challenge-utils'
 import { courseForCategory } from '@/lib/class-plan-config'
 import { CHALLENGE_GRADIENT, courseCardTheme } from '@/lib/og/course-theme'
 import { renderShareCard } from '@/lib/og/share-card'
+import { studentPublicName, PUBLIC_NAME_SELECT } from '@/lib/display-name'
 
 // Render at request time (not prerendered at build): next/og fetches emoji
 // glyphs from a CDN, and that build-time fetch can ETIMEDOUT and fail the deploy.
@@ -23,11 +24,12 @@ export default async function Image({ params }: { params: Promise<{ token: strin
       creatorCorrect: true,
       creatorTotal: true,
       creatorAPScore: true,
-      creatorName: true,
+      creator: { select: PUBLIC_NAME_SELECT },
     },
   })
 
-  const challengerName = challenge?.creatorName ?? 'A friend'
+  // Public image: alias or first name only (no last names, owner rule 2026-12-14).
+  const challengerName = challenge ? studentPublicName(challenge.creator, 'A friend') : 'A friend'
   // Diagnostic categories ('calcab-diagnostic', 'ap-chem-diagnostic', …) map to
   // a course, which gives the card that course's colours and a clean label.
   const course = challenge ? courseForCategory(challenge.diagnosticCategory) : null

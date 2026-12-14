@@ -22,6 +22,7 @@ export async function GET(request: Request) {
     const students = await prisma.user.findMany({
       where: {
         guardianEmail: { not: null },
+        isDemo: false, // sample students in a teacher's demo class (src/lib/demo-class)
         topicProgress: { some: { lastAccessed: { gte: oneWeekAgo } } },
       },
       select: {

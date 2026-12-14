@@ -5,7 +5,8 @@ import { GAME_MODE_CARDS } from '@/lib/competitive-modes'
 import { useRouter, useSearchParams } from 'next/navigation'
 import { useSession } from 'next-auth/react'
 import AsyncChallengeButton from '@/components/AsyncChallengeButton'
-import { useQueueElapsed, formatElapsed, QUEUE_FALLBACK_AFTER_SEC, QUEUE_POLL_TIMEOUT_SEC } from '@/components/competitive/QueueSearchPanel'
+import { useQueueElapsed, formatElapsed, QUEUE_FALLBACK_AFTER_SEC, QUEUE_POLL_TIMEOUT_SEC, SCRIPTED_FALLBACK_AFTER_SEC } from '@/components/competitive/QueueSearchPanel'
+import RivalButton, { rivalModeSupported } from '@/components/competitive/RivalButton'
 import { ChevronDown, Check, Users, Bot, SlidersHorizontal, Lock, X } from 'lucide-react'
 import { BOT_STRENGTH_COPY } from '@/lib/bot-pacing'
 
@@ -378,7 +379,7 @@ function SatCompetitiveInner() {
                           <span className="block text-xs text-gray-500 dark:text-gray-400">
                             {unlocked
                               ? <>{domain.skills.length} skills · {domain.questionCount} questions{picked > 0 && !wholeDomain && <span className="text-blue-600 dark:text-blue-400 font-semibold"> · {picked} selected</span>}</>
-                              : 'Locked — complete an SAT lesson'}
+                              : 'Locked: complete an SAT® lesson'}
                           </span>
                         </span>
                       </button>
@@ -439,7 +440,7 @@ function SatCompetitiveInner() {
         )}
         {selected.length > 0 && selectedQuestionCount < 10 && (
           <p className="mt-2 text-xs text-amber-700 dark:text-amber-300">
-            Only {selectedQuestionCount} question{selectedQuestionCount === 1 ? '' : 's'} in this pool — a match needs 10, so questions
+            Only {selectedQuestionCount} question{selectedQuestionCount === 1 ? '' : 's'} in this pool. A match needs 10, so questions
             will repeat. Add more skills for a full match.
           </p>
         )}
@@ -520,9 +521,16 @@ function SatCompetitiveInner() {
                 </div>
                 <button onClick={leaveQueue} className="flex-shrink-0 rounded-lg border border-gray-300 dark:border-gray-600 px-4 py-2 text-sm font-semibold text-gray-700 dark:text-gray-300">Cancel</button>
               </div>
+              {rivalModeSupported(selectedMode) && queueElapsed < QUEUE_FALLBACK_AFTER_SEC && (
+                <p className="mt-2 text-xs text-gray-500 dark:text-gray-400">
+                  {queueElapsed < SCRIPTED_FALLBACK_AFTER_SEC
+                    ? <>No one free in {SCRIPTED_FALLBACK_AFTER_SEC - queueElapsed}s? You&apos;ll play a recorded run by another student (rated), or your AI Rival (unrated).</>
+                    : <>Finding a recorded run or your AI Rival…</>}
+                </p>
+              )}
               {queueElapsed >= QUEUE_FALLBACK_AFTER_SEC && (
                 <p className="mt-2 text-xs text-amber-700 dark:text-amber-300">
-                  No opponent yet — matchmaking depends on who&apos;s online. Cancel to play vs AI or send an async challenge instead.
+                  No opponent yet. Matchmaking depends on who&apos;s online. Cancel to play your AI Rival or a practice bot, or send a challenge link.
                 </p>
               )}
             </div>
@@ -530,8 +538,8 @@ function SatCompetitiveInner() {
             <>
               {queueTimedOut && (
                 <div className="mb-2 rounded-xl border border-amber-200 bg-amber-50 p-3 text-sm text-amber-800 dark:border-amber-700/50 dark:bg-amber-900/20 dark:text-amber-300">
-                  No opponent found — you left the queue after {Math.round(QUEUE_POLL_TIMEOUT_SEC / 60)} minutes.
-                  Try vs AI or send an async challenge instead.
+                  No opponent found, so you left the queue after {Math.round(QUEUE_POLL_TIMEOUT_SEC / 60)} minutes.
+                  Play your AI Rival or a practice bot, or send a challenge link.
                 </div>
               )}
               <div className="flex items-center justify-between gap-3 mb-2">
@@ -550,12 +558,13 @@ function SatCompetitiveInner() {
                   <Users className="w-4 h-4" aria-hidden /> Find opponent
                 </button>
                 <button onClick={() => setShowAIOptions(v => !v)} className="inline-flex items-center gap-2 rounded-lg border-2 border-blue-600 px-4 py-2.5 text-sm font-semibold text-blue-700 dark:text-blue-400 hover:bg-blue-50 dark:hover:bg-blue-900/20 transition-colors">
-                  <Bot className="w-4 h-4" aria-hidden /> vs AI
+                  <Bot className="w-4 h-4" aria-hidden /> Rival or bot
                 </button>
                 <AsyncChallengeButton topicSlug={effectiveSlug} tier={selectedTier} />
               </div>
               {showAIOptions && (
                 <div className="mt-2 flex flex-wrap gap-2">
+                  <RivalButton topicSlug={effectiveSlug} gameMode={selectedMode} className="w-full" />
                   {TIERS.map(t => (
                     <button
                       key={t.key}

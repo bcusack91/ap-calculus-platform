@@ -2,6 +2,7 @@
 
 import { useMemo, useState } from 'react'
 import Link from 'next/link'
+import ShareResult, { ShareLinkButton } from '@/components/ShareResult'
 
 interface DiagnosticChallengeCardProps {
   category: string
@@ -145,6 +146,13 @@ export default function DiagnosticChallengeCard({
             >
               {copied ? 'Copied!' : 'Copy Link'}
             </button>
+            {shareUrl && (
+              <ShareLinkButton
+                url={shareUrl}
+                text="Take the same diagnostic and see if you can beat my score on Study Mondo."
+                label="Share challenge"
+              />
+            )}
             <Link
               href={`/challenge/${activeToken}`}
               className="rounded-lg border border-indigo-300 bg-white px-3 py-1.5 text-xs font-medium text-indigo-700 transition hover:bg-indigo-100 dark:border-indigo-700 dark:bg-gray-900 dark:text-indigo-300"
@@ -161,6 +169,12 @@ export default function DiagnosticChallengeCard({
       )}
 
       {error ? <p className="mt-3 text-xs text-red-600 dark:text-red-400">{error}</p> : null}
+
+      {/* W11 (plan E2): a personal result card for the phone's share sheet. */}
+      <div className="mt-4 border-t border-indigo-200 pt-4 dark:border-indigo-800">
+        <p className="mb-2 text-center text-sm font-medium text-indigo-900 dark:text-indigo-200">Or just share your score</p>
+        <ShareResult kind="diagnostic" category={category} score={correct} other={total} />
+      </div>
     </div>
   )
 }

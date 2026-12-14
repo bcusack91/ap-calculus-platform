@@ -25,7 +25,7 @@ import { courseDiagnosticMap, courseStudyPlanMap } from '@/data/course-feature-c
  * to resolve for all 35 courses.
  *
  * After the POST the student lands where the schedule is shown: the
- * dashboard's Practice tab (StudyPlanner). It used to push /study-plan, a
+ * /tools page (StudyPlanner; schedules moved off the dashboard tabs). It used to push /study-plan, a
  * route that never existed — a 404 after a successful POST. Every path this
  * component links is checked against src/app by
  * tests/lib/start-study-plan-button.test.ts. The adopted plan's "Take …
@@ -33,8 +33,8 @@ import { courseDiagnosticMap, courseStudyPlanMap } from '@/data/course-feature-c
  * student arrives here from that diagnostic's results.
  */
 
-/** Where adopted study schedules are listed (dashboard Practice tab → StudyPlanner). */
-export const STUDY_SCHEDULE_HREF = '/dashboard?tab=practice'
+/** Where adopted study schedules are listed (/tools → StudyPlanner). */
+export const STUDY_SCHEDULE_HREF = '/tools'
 
 interface Template {
   id: string

@@ -1,8 +1,10 @@
 import type { DiceBearAvatarData, DiceBearStyleId } from '@/types/avatar'
+import { practiceBotLabel } from '@/lib/ai-opponent'
 
 /**
- * A fresh disguise for the AI practice bot, so each match feels like a new
- * opponent rather than the same "AI Practice Bot".
+ * A fresh name and face for the AI practice bot, so each match feels like a new
+ * opponent. The bot is never presented as a student: the name is always
+ * labelled "Practice bot · Alex" (owner decision 4, plan E8).
  *
  * SERVER-ONLY: this dynamically imports @dicebear (via avatar-styles) to bake
  * the SVG, exactly like the user avatar route. Import it only from route
@@ -13,7 +15,7 @@ import type { DiceBearAvatarData, DiceBearStyleId } from '@/types/avatar'
  * swaps it in for the bot's slot.
  */
 
-// Gender-neutral first names + a last initial → lots of plausible combos.
+// Gender-neutral first names (shown as "Practice bot · <name>").
 const FIRST_NAMES = [
   'Alex', 'Jordan', 'Sam', 'Taylor', 'Casey', 'Riley', 'Jamie', 'Morgan',
   'Avery', 'Quinn', 'Cameron', 'Skyler', 'Drew', 'Reese', 'Parker', 'Rowan',
@@ -21,11 +23,7 @@ const FIRST_NAMES = [
   'Blake', 'Devon', 'Elliot', 'Frankie', 'Gray', 'Hayden', 'Jesse', 'Lane',
   'Marlowe', 'Nico', 'Oakley', 'Peyton', 'River', 'Shiloh', 'Tatum', 'Wren',
 ]
-// Skip visually ambiguous initials (I, O, Q, U) for cleaner display.
-const LAST_INITIALS = 'ABCDEFGHJKLMNPRSTVWXYZ'.split('')
-
-// Human-ish DiceBear styles only — a robot or emoji face would give away that
-// the opponent isn't a person, which is the opposite of the goal here.
+// Friendly DiceBear styles. The label, not the face, says it is a bot.
 const AI_STYLES: DiceBearStyleId[] = ['adventurer', 'big-smile', 'lorelei', 'micah', 'open-peeps']
 
 const pick = <T,>(arr: readonly T[]): T => arr[Math.floor(Math.random() * arr.length)]
@@ -58,5 +56,5 @@ export async function makeRandomAIIdentity(): Promise<AIOpponentIdentity> {
       : {}),
   }
 
-  return { name: `${pick(FIRST_NAMES)} ${pick(LAST_INITIALS)}.`, avatar }
+  return { name: practiceBotLabel(pick(FIRST_NAMES)), avatar }
 }

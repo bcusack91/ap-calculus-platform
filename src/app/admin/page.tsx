@@ -9,7 +9,7 @@ import { DistrictRollup } from '@/components/admin/DistrictRollup'
 import { ImpactAnalytics } from '@/components/admin/ImpactAnalytics'
 import { SchoolsAdmin } from '@/components/admin/SchoolsAdmin'
 import { SystemHealth } from '@/components/admin/SystemHealth'
-import { BarChart3, Building2, TrendingUp, School, Users as UsersIcon, Activity, Film } from 'lucide-react'
+import { BarChart3, Building2, TrendingUp, School, Users as UsersIcon, Activity, Film, Trophy } from 'lucide-react'
 
 // Tab chrome: lucide icons instead of emoji (consistent cross-platform rendering).
 const ADMIN_TABS = {
@@ -390,6 +390,10 @@ export default function AdminPanel() {
           Site analytics and user management ·{' '}
           <Link href="/admin/instructors" className="inline-flex items-center gap-1 font-semibold text-accent hover:underline">
             <Film className="w-4 h-4" aria-hidden /> Video instructors and review queue
+          </Link>
+          {' · '}
+          <Link href="/admin/teacher-battles" className="inline-flex items-center gap-1 font-semibold text-accent hover:underline">
+            <Trophy className="w-4 h-4" aria-hidden /> Teacher invites and battle reports
           </Link>
         </p>
 

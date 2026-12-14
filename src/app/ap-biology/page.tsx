@@ -57,7 +57,7 @@ const features = [
       </svg>
     ),
     color: 'from-green-500 to-emerald-500',
-    stats: '6 units · 4 variations',
+    stats: '8 units · 4 variations',
   },
   {
     title: 'Flashcards',
@@ -214,6 +214,7 @@ export default function APBiologyHub() {
         accentFrom="green"
         accentTo="emerald"
       />
+      <CourseToolGrid courseSlug="ap-biology" />
 
       {/* Features Grid */}
       <section className="container pb-12">
@@ -229,7 +230,7 @@ export default function APBiologyHub() {
                   <div className={`flex h-12 w-12 items-center justify-center rounded-xl bg-gradient-to-r text-white ${f.color}`}>
                     {f.icon}
                   </div>
-                  <span className="text-xs font-medium text-gray-400">{f.stats}</span>
+                  <span className="text-xs font-medium text-gray-600 dark:text-gray-400">{f.stats}</span>
                 </div>
                 <h3 className="mb-1 text-lg font-bold text-gray-900 group-hover:text-green-600 dark:text-white dark:group-hover:text-green-400">
                   {f.title}
@@ -284,7 +285,7 @@ export default function APBiologyHub() {
                 <li>• Section II: 6 FRQs in 90 minutes</li>
                 <li>• 2 long FRQs + 4 short FRQs</li>
                 <li>• Total exam time: 3 hours</li>
-                <li>• Calculator allowed (four-function, scientific or graphing)</li>
+                <li>• Four-function (with square root) or scientific calculator, or the built-in Desmos scientific calculator; no handheld graphing calculators</li>
               </ul>
             </div>
             <div>
@@ -311,7 +312,6 @@ export default function APBiologyHub() {
           </div>
         </div>
       </section>
-      <CourseToolGrid courseSlug="ap-biology" />
     </div>
   )
 }

@@ -27,7 +27,7 @@ export const DIAGNOSTIC_ABOUT: Record<string, DiagnosticAboutConfig> = {
     displayName: 'ACT',
     rotatesForms: true,
     courseSlugs: ['act-prep'],
-    links: [{ href: '/act-practice', label: 'Practice questions' }, { href: '/act-unit-tests', label: 'Unit tests' }, { href: '/act-study-plans', label: 'Study plans' }, { href: '/act-daily-question', label: 'Daily question' }, { href: '/act-score-predictor', label: 'Score predictor' }],
+    links: [{ href: '/act-practice/full-length', label: 'Full-length tests' }, { href: '/act/qbank', label: 'Practice questions' }, { href: '/act-unit-tests', label: 'Unit tests' }, { href: '/act-study-plans', label: 'Study plans' }, { href: '/act-daily-question', label: 'Daily question' }, { href: '/act-score-predictor', label: 'Score predictor' }],
   },
   'asvab-diagnostic': {
     displayName: 'ASVAB',

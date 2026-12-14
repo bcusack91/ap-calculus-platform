@@ -23,6 +23,7 @@ export async function GET(request: Request) {
     const streaks = await prisma.dailyStreak.findMany({
       where: {
         currentStreak: { gte: 3 }, // only remind users with 3+ day streaks
+        user: { isDemo: false }, // never a demo-class sample student (src/lib/demo-class)
         lastActiveDate: { lt: todayStart }, // not active today
       },
       select: {

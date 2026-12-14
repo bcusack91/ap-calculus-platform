@@ -5,6 +5,10 @@ import { generateMatchQuestions, SPEED_RACE_POOL_SIZE, type MatchTier } from '@/
 import { paceMatchQuestions } from '@/lib/bot-pacing-server'
 import { Prisma } from '@prisma/client'
 import { teamBattleMatchData } from '@/lib/team-match-create'
+import { requirePlayableNameByEmail } from '@/lib/name-gate-server'
+import { resolveLadder } from '@/lib/rating/ladder-resolve-server'
+import { currentLadderRating } from '@/lib/rating/settle-server'
+import { openQueueAgeWhere } from '@/lib/rating/queue-guards'
 
 /**
  * Team Battle 2v2 Queue
@@ -19,6 +23,9 @@ export async function POST(req: NextRequest) {
     if (!session?.user?.email) {
       return NextResponse.json({ error: 'Unauthorized' }, { status: 401 })
     }
+    // W3: a flagged/inappropriate public name must be changed before playing.
+    const nameGate = await requirePlayableNameByEmail(session.user.email)
+    if (nameGate) return nameGate
 
     const body = await req.json()
     const topicSlug = typeof body.topicSlug === 'string' ? body.topicSlug : 'cumulative'
@@ -45,7 +52,8 @@ export async function POST(req: NextRequest) {
       return NextResponse.json({ error: 'Competitive mode not unlocked' }, { status: 403 })
     }
 
-    const mmr = user.competitiveProfile.overallMMR
+    // Queue and balance on this course LADDER's rating (src/lib/ladders.ts).
+    const mmr = await currentLadderRating(prisma, user.id, await resolveLadder(topicSlug))
 
     // Check if already in queue (a class match pool entry counts: one queue
     // row per user, and the pool owns it until they leave the pool).
@@ -82,6 +90,8 @@ export async function POST(req: NextRequest) {
           poolId: null,
           userId: { not: user.id },
           mmr: { gte: mmr - mmrRange, lte: mmr + mmrRange },
+          // Open queue: never pair players more than 3 years apart in age.
+          ...openQueueAgeWhere(user.birthYear),
         },
         orderBy: { joinedAt: 'asc' },
         take: 3,
@@ -282,6 +292,7 @@ export async function GET() {
           poolId: null,
           userId: { not: user.id },
           mmr: { gte: entry.mmr - mmrRange, lte: entry.mmr + mmrRange },
+          ...openQueueAgeWhere(user.birthYear),
         },
         orderBy: { joinedAt: 'asc' },
         take: 3,

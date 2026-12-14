@@ -43,12 +43,15 @@ describe('StartStudyPlanButton links only real routes', () => {
     expect(src).not.toContain("'/study-plan'")
   })
 
-  it('lands on the dashboard tab that lists study schedules', () => {
-    expect(STUDY_SCHEDULE_HREF).toBe('/dashboard?tab=practice')
+  it('lands on the /tools page that lists study schedules', () => {
+    expect(STUDY_SCHEDULE_HREF).toBe('/tools')
     expect(src).toContain('router.push(STUDY_SCHEDULE_HREF)')
-    const dashboard = readFileSync(path.join(process.cwd(), 'src/app/dashboard/page.tsx'), 'utf8')
-    expect(dashboard).toContain("['practice', 'Practice']")
-    expect(dashboard).toMatch(/tab === 'practice' && \([\s\S]*<StudyPlanner \/>/)
+    expect(pageExists(STUDY_SCHEDULE_HREF)).toBe(true)
+    const toolsPage = readFileSync(path.join(process.cwd(), 'src/app/tools/page.tsx'), 'utf8')
+    expect(toolsPage).toContain('<ToolsPageClient />')
+    const tools = readFileSync(path.join(process.cwd(), 'src/components/dashboard/ToolsPageClient.tsx'), 'utf8')
+    expect(tools).toMatch(/import\('@\/components\/StudyPlanner'\)/)
+    expect(tools).toContain('<StudyPlanner />')
   })
 
   it('the fallback "Choose a study schedule" page exists for every course', () => {

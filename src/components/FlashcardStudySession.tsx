@@ -225,13 +225,13 @@ export default function FlashcardStudySession({ topicSlug, onComplete }: Flashca
           </p>
           {(stats?.reviewsBeyondLimit ?? 0) > 0 && (
             <div className="mb-6 rounded-xl border border-amber-300 bg-amber-50 dark:border-amber-600/60 dark:bg-amber-900/20 p-4 text-sm text-amber-800 dark:text-amber-300">
-              {stats!.reviewsBeyondLimit} more review{stats!.reviewsBeyondLimit === 1 ? '' : 's'} waiting beyond today&apos;s limit — first in line tomorrow.
+              {stats!.reviewsBeyondLimit} more review{stats!.reviewsBeyondLimit === 1 ? '' : 's'} waiting beyond today&apos;s limit. They&apos;re first in line tomorrow.
             </div>
           )}
           {(stats?.dueLaterToday ?? 0) > 0 && (
             <div className="mb-6 rounded-xl border border-amber-300 bg-amber-50 dark:border-amber-600/60 dark:bg-amber-900/20 p-4 text-sm text-amber-800 dark:text-amber-300">
               <span className="font-semibold">{stats!.dueLaterToday} card{stats!.dueLaterToday === 1 ? '' : 's'} come{stats!.dueLaterToday === 1 ? 's' : ''} back later today</span>
-              {stats!.nextDueAt && <> — next one {formatTimeUntil(stats!.nextDueAt)}</>}.
+              {stats!.nextDueAt && <> (next one {formatTimeUntil(stats!.nextDueAt)})</>}.
               {' '}
               <button onClick={() => { setSessionComplete(false); setResults([]); setCurrentIndex(0); loadSession() }} className="underline font-semibold">
                 Check again

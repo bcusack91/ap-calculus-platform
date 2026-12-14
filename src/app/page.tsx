@@ -2,16 +2,19 @@ import type { Metadata } from "next";
 import { COURSE_COUNT, TOPIC_COUNT_LABEL } from "@/lib/site-stats";
 import { prisma } from "@/lib/prisma";
 import { courseMeta, defaultCourseMeta, sectionOrder, sectionAnchor, getCourseHref } from "@/data/course-metadata";
-import DynamicStats from "@/components/DynamicStats";
+import LandingSocialProof from "@/components/landing/LandingSocialProof";
 import TrackedLink from '@/components/TrackedLink'
-import { GraduationCap, PencilRuler, Stethoscope, Calculator, Target, Route, Trophy, FileText, Layers, BookOpen, ClipboardCheck } from 'lucide-react'
+import {
+  GraduationCap, Landmark, PencilRuler, Stethoscope, Medal, Calculator, Target, Route, Trophy, FileText, Layers,
+  BookOpen, ClipboardCheck, Award, Swords, Link2, Bot, School, ClipboardList, Users, CheckCircle2,
+} from 'lucide-react'
 
 export const revalidate = 3600; // ISR: revalidate every hour
 
 export const metadata: Metadata = {
-  title: "Study Mondo — Math & Science Study Platform",
+  title: "StudyMondo: AP, SAT, ACT, MCAT and ASVAB Prep",
   description:
-    `Master ${COURSE_COUNT} courses from Grade 4 through AP, SAT/ACT, and MCAT — notes, flashcards, interactive lessons, and practice problems across ${TOPIC_COUNT_LABEL} topics. Free to start.`,
+    `Prepare for ${COURSE_COUNT} courses and exams: every AP subject, the SAT, ACT, MCAT and ASVAB, plus math from Grade 4 up. Diagnostics, interactive lessons, flashcards and practice tests across ${TOPIC_COUNT_LABEL} topics. Free to start.`,
   // The homepage's own canonical (the root layout no longer sets one — see the
   // note there). Relative URL resolves against the root metadataBase.
   alternates: { canonical: "/" },
@@ -21,31 +24,44 @@ const defaultMeta = defaultCourseMeta;
 
 // Goal-first entry tiles: students arrive with an exam in mind, not a course
 // catalog. Each tile deep-links into the canonical browse surface (/topics) at
-// the matching section anchor, or straight to a dedicated hub.
+// the matching section anchor, or straight to a dedicated hub. Six tiles so the
+// breadth (humanities, ASVAB, middle-school math) is visible at a glance.
 const GOAL_TILES = [
   {
     href: `/topics#${sectionAnchor('AP Sciences')}`,
     Icon: GraduationCap,
-    title: 'AP Exam Prep',
-    desc: 'Every AP subject — notes, FRQs, unit tests, score predictors',
+    title: 'AP math & science',
+    desc: 'Calculus, physics, chemistry, biology, statistics and more: lessons, FRQs, unit tests',
+  },
+  {
+    href: `/topics#${sectionAnchor('AP Social Sciences')}`,
+    Icon: Landmark,
+    title: 'AP history, English & more',
+    desc: 'US and World History, Government, Psychology, Economics, English, Computer Science',
   },
   {
     href: `/topics#${sectionAnchor('Test Prep')}`,
     Icon: PencilRuler,
-    title: 'SAT · ACT · PSAT',
-    desc: 'Diagnostics, drills, and full practice sections',
+    title: 'SAT® · ACT® · PSAT',
+    desc: 'Diagnostics, one-hour topics and full-length practice tests with score estimates',
   },
   {
     href: '/mcat',
     Icon: Stethoscope,
-    title: 'MCAT',
-    desc: 'All four sections with passage practice and full lengths',
+    title: 'MCAT®',
+    desc: 'All four sections, passage practice, video lessons and full-length exams',
+  },
+  {
+    href: '/asvab',
+    Icon: Medal,
+    title: 'ASVAB',
+    desc: 'Every subtest, with an AFQT estimate and a study plan',
   },
   {
     href: `/topics#${sectionAnchor('Middle School Math (Grades 4-8)')}`,
     Icon: Calculator,
-    title: 'Math Foundations',
-    desc: 'Grades 4–12 math, from arithmetic to precalculus',
+    title: 'Math, Grades 4 to 12',
+    desc: 'From fractions to precalculus, one step at a time',
   },
 ] as const;
 
@@ -68,15 +84,22 @@ const HOW_IT_WORKS = [
   {
     Icon: Route,
     step: '2',
-    title: 'Follow your path',
-    desc: 'Adaptive lessons and spaced-repetition flashcards target your weak spots first.',
+    title: 'Follow your plan',
+    desc: 'Lessons and spaced-repetition flashcards target your weak spots first.',
   },
   {
     Icon: Trophy,
     step: '3',
-    title: 'Master it',
-    desc: 'Prove it with practice problems, unit tests, and head-to-head competitive matches.',
+    title: 'Prove it',
+    desc: 'Exit quizzes, unit tests and full-length practice exams show how ready you are.',
   },
+] as const;
+
+const TEACHER_POINTS = [
+  { Icon: School, text: 'Create a class and share a join code' },
+  { Icon: ClipboardList, text: 'Assign lessons, diagnostics and practice tests' },
+  { Icon: Users, text: 'See who needs help, question by question' },
+  { Icon: CheckCircle2, text: 'A gradebook that fills itself in' },
 ] as const;
 
 export default async function Home() {
@@ -136,7 +159,7 @@ export default async function Home() {
           <div className="mx-auto max-w-3xl text-center">
             <span className="flex justify-center mb-6">
               {/* Mascot: Smiling Book SVG */}
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="56" height="56">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="56" height="56" aria-hidden="true">
                 <rect width="64" height="64" rx="14" fill="url(#brandGradHero)"/>
                 <defs>
                   <linearGradient id="brandGradHero" x1="0" x2="1" y1="0" y2="1">
@@ -154,18 +177,18 @@ export default async function Home() {
                 <path d="M27 39 Q32 42.5 37 39" stroke="var(--accent)" strokeWidth="1.5" fill="none"/>
               </svg>
             </span>
-            <h1 className="text-4xl font-bold tracking-tight sm:text-6xl gradient-text-accessible bg-gradient-to-r from-accent to-accent-secondary">
-              Master Math & Science
+            <p className="text-sm font-semibold tracking-wide uppercase text-accent-hover dark:text-accent-muted">
+              AP® · SAT® · ACT® · MCAT® · ASVAB · Math from Grade 4
+            </p>
+            <h1 className="mt-3 text-4xl font-bold tracking-tight sm:text-6xl gradient-text-accessible bg-gradient-to-r from-accent to-accent-secondary">
+              One place to prepare for every exam
             </h1>
-            <p className="mt-4 text-base font-semibold tracking-wide uppercase text-accent-hover dark:text-accent-muted">
-              Grade 4 → AP · SAT · ACT · MCAT
+            <p className="mt-5 text-lg leading-8 text-gray-700 dark:text-gray-300">
+              A short diagnostic finds your gaps. Then lessons, flashcards and practice tests take you
+              to the score you want. Free, with no ads.
             </p>
-            <p className="mt-3 text-lg leading-8 text-gray-600 dark:text-gray-400">
-              Diagnostics find your gaps, then adaptive lessons and spaced-repetition practice take
-              you to mastery — free, with no ads.
-            </p>
-            <p className="mt-2 text-sm text-gray-500 dark:text-gray-400">
-              {totalCourses} courses · {TOPIC_COUNT_LABEL} topics
+            <p className="mt-2 text-sm text-gray-600 dark:text-gray-400">
+              {COURSE_COUNT} courses · {TOPIC_COUNT_LABEL} topics · free for teachers
             </p>
             <div className="mt-8 flex flex-wrap items-center justify-center gap-3 sm:gap-4">
               <TrackedLink
@@ -174,7 +197,7 @@ export default async function Home() {
                 eventParams={{ destination: '/auth/signup', cta_name: 'get_started_free', cta_type: 'primary', page_template: 'homepage', location: 'hero' }}
                 className="rounded-lg px-6 py-3 text-base font-semibold text-white bg-gradient-to-r from-accent to-accent-secondary hover:from-accent-hover hover:to-accent-secondary-hover shadow-lg hover:shadow-xl transition-all"
               >
-                Get Started Free
+                Get started free
               </TrackedLink>
               <TrackedLink
                 href="/topics"
@@ -182,16 +205,30 @@ export default async function Home() {
                 eventParams={{ destination: '/topics', cta_name: 'browse_courses', cta_type: 'secondary', page_template: 'homepage', location: 'hero' }}
                 className="rounded-lg px-6 py-3 text-base font-semibold text-accent-hover dark:text-accent-muted bg-white/70 dark:bg-gray-800/70 border border-accent-light dark:border-accent-light hover:bg-white dark:hover:bg-gray-800 transition-all"
               >
-                Browse Courses
+                Browse courses
               </TrackedLink>
             </div>
-            {/* Social Proof Stats */}
-            <DynamicStats />
+            {/* Social proof: real usage only (bots excluded server-side); hidden until the numbers are worth showing */}
+            <LandingSocialProof />
           </div>
         </div>
       </section>
 
-      {/* Goal tiles — pick your target exam, skip the catalog */}
+      {/* Instructor credentials (owner-approved, 2026-12-14) */}
+      <section aria-label="Who writes the courses" className="border-y border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950 py-5">
+        <div className="container">
+          <div className="mx-auto flex max-w-4xl flex-col items-center justify-center gap-3 text-center sm:flex-row sm:gap-6 sm:text-left">
+            <Award className="h-8 w-8 shrink-0 text-accent dark:text-accent-muted" aria-hidden />
+            <p className="text-sm text-gray-700 dark:text-gray-300 sm:text-base">
+              <span className="font-semibold text-gray-900 dark:text-white">Written and taught by a working tutor</span>{' '}
+              who scored <span className="font-semibold text-gray-900 dark:text-white">517 on the MCAT®</span> and a{' '}
+              <span className="font-semibold text-gray-900 dark:text-white">perfect 1600 on the SAT®</span>.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* Goal tiles: pick your target exam, skip the catalog */}
       <section className="py-14 sm:py-16 bg-white dark:bg-gray-950">
         <div className="container">
           <div className="mx-auto max-w-2xl text-center mb-10">
@@ -199,7 +236,7 @@ export default async function Home() {
               What are you studying for?
             </h2>
           </div>
-          <div className="mx-auto max-w-5xl grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
+          <div className="mx-auto max-w-5xl grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">
             {GOAL_TILES.map(({ href, Icon, title, desc }) => (
               <TrackedLink
                 key={title}
@@ -219,7 +256,7 @@ export default async function Home() {
         </div>
       </section>
 
-      {/* How it works — the actual differentiator, told in three steps */}
+      {/* How it works: the actual differentiator, told in three steps */}
       <section className="py-14 sm:py-16 bg-gray-50 dark:bg-gray-900">
         <div className="container">
           <div className="mx-auto max-w-2xl text-center mb-10">
@@ -241,10 +278,10 @@ export default async function Home() {
               </div>
             ))}
           </div>
-          {/* Formats strip — folds the old "Features" section into one line */}
-          <div className="mx-auto max-w-4xl mt-8 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-sm font-medium text-gray-600 dark:text-gray-400">
+          {/* Formats strip: folds the old "Features" section into one line */}
+          <div className="mx-auto max-w-4xl mt-8 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-sm font-medium text-gray-700 dark:text-gray-300">
             <span className="inline-flex items-center gap-1.5">
-              <FileText className="w-4 h-4 text-accent dark:text-accent-muted" aria-hidden /> Comprehensive notes
+              <FileText className="w-4 h-4 text-accent dark:text-accent-muted" aria-hidden /> Notes and video lessons
             </span>
             <span className="inline-flex items-center gap-1.5">
               <BookOpen className="w-4 h-4 text-accent dark:text-accent-muted" aria-hidden /> Interactive lessons
@@ -253,8 +290,94 @@ export default async function Home() {
               <Layers className="w-4 h-4 text-accent dark:text-accent-muted" aria-hidden /> Spaced-repetition flashcards
             </span>
             <span className="inline-flex items-center gap-1.5">
-              <ClipboardCheck className="w-4 h-4 text-accent dark:text-accent-muted" aria-hidden /> Practice problems &amp; unit tests
+              <ClipboardCheck className="w-4 h-4 text-accent dark:text-accent-muted" aria-hidden /> Practice problems &amp; full-length tests
             </span>
+          </div>
+        </div>
+      </section>
+
+      {/* Competitive hook: async challenge links work without both players online */}
+      <section className="py-14 sm:py-16 bg-white dark:bg-gray-950">
+        <div className="container">
+          <div className="mx-auto grid max-w-5xl items-center gap-8 rounded-3xl border border-gray-200 dark:border-gray-700 bg-gradient-to-br from-accent-subtle to-white dark:from-gray-900 dark:to-gray-950 p-8 sm:p-10 md:grid-cols-[1.2fr_1fr]">
+            <div>
+              <p className="text-sm font-bold uppercase tracking-wide text-accent-hover dark:text-accent-muted">Competitive mode</p>
+              <h2 className="mt-2 text-3xl font-bold tracking-tight text-gray-900 dark:text-white">
+                Challenge a friend, no account needed
+              </h2>
+              <p className="mt-3 text-gray-700 dark:text-gray-300">
+                Send a link. Your friend answers the same questions whenever they are free, and you both
+                see who won. Nobody online? Race a practice bot right now.
+              </p>
+              <div className="mt-6 flex flex-wrap gap-3">
+                <TrackedLink
+                  href="/competitive"
+                  eventName="homepage_cta_click"
+                  eventParams={{ destination: '/competitive', cta_name: 'challenge_a_friend', cta_type: 'secondary', page_template: 'homepage', location: 'competitive_hook' }}
+                  className="inline-flex items-center gap-2 rounded-lg px-5 py-2.5 text-sm font-semibold text-white bg-gradient-to-r from-accent to-accent-secondary hover:from-accent-hover hover:to-accent-secondary-hover transition-all"
+                >
+                  <Swords className="h-4 w-4" aria-hidden /> Start a challenge
+                </TrackedLink>
+              </div>
+            </div>
+            <ul className="space-y-3 text-sm text-gray-700 dark:text-gray-300">
+              <li className="flex items-start gap-3 rounded-xl bg-white/80 dark:bg-gray-800/80 p-4 border border-gray-200 dark:border-gray-700">
+                <Link2 className="mt-0.5 h-5 w-5 shrink-0 text-accent dark:text-accent-muted" aria-hidden />
+                <span><span className="font-semibold text-gray-900 dark:text-white">Share a link</span> by text or group chat</span>
+              </li>
+              <li className="flex items-start gap-3 rounded-xl bg-white/80 dark:bg-gray-800/80 p-4 border border-gray-200 dark:border-gray-700">
+                <Swords className="mt-0.5 h-5 w-5 shrink-0 text-accent dark:text-accent-muted" aria-hidden />
+                <span><span className="font-semibold text-gray-900 dark:text-white">Same questions</span>, played on your own time</span>
+              </li>
+              <li className="flex items-start gap-3 rounded-xl bg-white/80 dark:bg-gray-800/80 p-4 border border-gray-200 dark:border-gray-700">
+                <Bot className="mt-0.5 h-5 w-5 shrink-0 text-accent dark:text-accent-muted" aria-hidden />
+                <span><span className="font-semibold text-gray-900 dark:text-white">Practice bots</span> are always there, clearly labelled</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      {/* Teachers */}
+      <section className="py-14 sm:py-16 bg-gray-50 dark:bg-gray-900" aria-labelledby="teachers-heading">
+        <div className="container">
+          <div className="mx-auto grid max-w-5xl items-center gap-8 md:grid-cols-2">
+            <div>
+              <p className="text-sm font-bold uppercase tracking-wide text-accent-hover dark:text-accent-muted">For teachers</p>
+              <h2 id="teachers-heading" className="mt-2 text-3xl font-bold tracking-tight text-gray-900 dark:text-white">
+                Free for teachers, built for real classes
+              </h2>
+              <p className="mt-3 text-gray-700 dark:text-gray-300">
+                Put your students on the same lessons and practice they would use at home, and see exactly
+                where each one is stuck.
+              </p>
+              <div className="mt-6 flex flex-wrap gap-3">
+                <TrackedLink
+                  href="/auth/signup?role=teacher"
+                  eventName="homepage_cta_click"
+                  eventParams={{ destination: '/auth/signup?role=teacher', cta_name: 'teacher_signup', cta_type: 'primary', page_template: 'homepage', location: 'teachers' }}
+                  className="rounded-lg px-5 py-2.5 text-sm font-semibold text-white bg-gradient-to-r from-accent to-accent-secondary hover:from-accent-hover hover:to-accent-secondary-hover transition-all"
+                >
+                  Create a teacher account
+                </TrackedLink>
+                <TrackedLink
+                  href="/for-teachers"
+                  eventName="homepage_cta_click"
+                  eventParams={{ destination: '/for-teachers', cta_name: 'for_teachers', cta_type: 'secondary', page_template: 'homepage', location: 'teachers' }}
+                  className="rounded-lg px-5 py-2.5 text-sm font-semibold text-accent-hover dark:text-accent-muted border border-accent-light dark:border-accent-light bg-white dark:bg-gray-800 hover:bg-accent-subtle dark:hover:bg-gray-700 transition-colors"
+                >
+                  See how it works
+                </TrackedLink>
+              </div>
+            </div>
+            <ul className="grid gap-3 sm:grid-cols-2">
+              {TEACHER_POINTS.map(({ Icon, text }) => (
+                <li key={text} className="flex items-start gap-3 rounded-xl bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 p-4 text-sm font-medium text-gray-800 dark:text-gray-200">
+                  <Icon className="mt-0.5 h-5 w-5 shrink-0 text-accent dark:text-accent-muted" aria-hidden />
+                  {text}
+                </li>
+              ))}
+            </ul>
           </div>
         </div>
       </section>

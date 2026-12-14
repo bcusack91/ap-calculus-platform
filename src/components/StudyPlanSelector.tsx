@@ -218,7 +218,7 @@ function StudyPlanSelectorInner(config: StudyPlanSelectorConfig) {
         </div>
 
         <div className="mx-auto mt-10 max-w-2xl text-center text-sm text-gray-500 dark:text-gray-400">
-          <p>Schedules are added to your <Link href="/dashboard?tab=practice" className={`font-medium ${t.link}`}>dashboard</Link> (Practice › Study schedules), where you can track progress, check off tasks, and adjust the dates. Want to know what to study first? Take the course diagnostic for a personal study plan.</p>
+          <p>Schedules are added to your <Link href="/tools" className={`font-medium ${t.link}`}>Tools page</Link> (Study schedules), where you can track progress, check off tasks, and adjust the dates. Want to know what to study first? Take the course diagnostic for a personal study plan.</p>
         </div>
       </div>
     </div>

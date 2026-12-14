@@ -1,151 +1,157 @@
 'use client'
 
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
+import { useRouter } from 'next/navigation'
+import { Swords } from 'lucide-react'
+import { COMPETITIVE_COURSES } from '@/lib/competitive-catalog'
+import { buildMultiSlug } from '@/lib/competitive-utils'
 
 /**
- * #179: "Challenge a Friend" Links
- * Generates shareable challenge links for competitive mode
+ * Challenge a Friend (plan E1): a real, playable challenge link.
+ *
+ * The challenger picks a course and a topic, plays a fixed set of 10
+ * questions, and then shares /competitive/async/<id>. Anyone with the link
+ * plays the SAME 10 questions, signed in or not (guests play without an
+ * account: src/lib/guest-challenge), and sees who scored higher.
+ *
+ * (Replaces the old query-string link, which only unlocked a subject.)
  */
 
-interface ChallengeConfig {
-  subject: string
-  questionCount: number
-  timeLimit: number // seconds
-  challengerName: string
+const QUESTION_COUNT = 10
+const MIX = '__mix__'
+
+interface Topic { slug: string; title: string; completed: boolean }
+interface Unit { name: string; slug: string; topics: Topic[] }
+
+/**
+ * W19 squad challenges reuse this picker: `create` posts the round somewhere
+ * else (a squad) and returns the page to open; `title` and `blurb` replace
+ * the friend-link copy.
+ */
+export interface ChallengeTargetProps {
+  create?: (args: { topicSlug: string; courseSlug: string }) => Promise<string>
+  title?: string
+  blurb?: string
 }
 
-export function ChallengeAFriend() {
-  const [config, setConfig] = useState<ChallengeConfig>({
-    subject: 'ap-calculus-ab',
-    questionCount: 10,
-    timeLimit: 300,
-    challengerName: '',
-  })
-  const [link, setLink] = useState<string | null>(null)
-  const [copied, setCopied] = useState(false)
+export function ChallengeAFriend({ initialCourse, note, create: createOverride, title, blurb }: { initialCourse?: string; note?: string } & ChallengeTargetProps = {}) {
+  const router = useRouter()
+  const [course, setCourse] = useState(() =>
+    COMPETITIVE_COURSES.some(c => c.slug === initialCourse) ? initialCourse! : COMPETITIVE_COURSES[0]?.slug ?? 'ap-calculus-ab',
+  )
+  const [units, setUnits] = useState<Unit[] | null>(null)
+  const [topic, setTopic] = useState<string>('')
+  const [loadingTopics, setLoadingTopics] = useState(false)
+  const [creating, setCreating] = useState(false)
+  const [error, setError] = useState<string | null>(null)
 
-  const subjects = [
-    { id: 'ap-calculus-ab', label: 'AP Calculus AB' },
-    { id: 'ap-calculus-bc', label: 'AP Calculus BC' },
-    { id: 'ap-chemistry', label: 'AP Chemistry' },
-    { id: 'ap-biology', label: 'AP Biology' },
-    { id: 'ap-psychology', label: 'AP Psychology' },
-    { id: 'ap-physics-1', label: 'AP Physics 1' },
-    { id: 'ap-statistics', label: 'AP Statistics' },
-    { id: 'sat-math', label: 'SAT Math' },
-    { id: 'sat-reading', label: 'SAT Reading' },
-    { id: 'sat-punctuation-commas-semicolons', label: 'SAT Punctuation: Commas & Semicolons' },
-    { id: 'sat-punctuation', label: 'SAT Punctuation: All Marks' },
-    { id: 'act-math', label: 'ACT Math' },
-    { id: 'algebra-1', label: 'Algebra 1' },
-    { id: 'geometry', label: 'Geometry' },
-    { id: 'pre-calculus', label: 'AP Precalculus' },
-  ]
+  useEffect(() => {
+    let cancelled = false
+    const load = async () => {
+      setLoadingTopics(true)
+      setError(null)
+      setUnits(null)
+      setTopic('')
+      try {
+        const res = await fetch(`/api/competitive/course-topics?course=${encodeURIComponent(course)}`)
+        if (!res.ok) throw new Error()
+        const data = (await res.json()) as { units?: Unit[] }
+        if (cancelled) return
+        const u = (data.units ?? []).filter(x => x.topics.length > 0)
+        setUnits(u)
+        const completed = u.flatMap(x => x.topics.filter(t => t.completed))
+        setTopic(completed.length >= 2 ? MIX : completed[0]?.slug ?? u[0]?.topics[0]?.slug ?? '')
+      } catch {
+        if (!cancelled) setError('Could not load topics for this course.')
+      } finally {
+        if (!cancelled) setLoadingTopics(false)
+      }
+    }
+    void load()
+    return () => { cancelled = true }
+  }, [course])
 
-  const generateLink = () => {
-    const params = new URLSearchParams({
-      s: config.subject,
-      q: config.questionCount.toString(),
-      t: config.timeLimit.toString(),
-      c: config.challengerName || 'A friend',
-    })
-    const challengeLink = `${typeof window !== 'undefined' ? window.location.origin : ''}/competitive/challenge?${params.toString()}`
-    setLink(challengeLink)
-  }
+  const completedSlugs = (units ?? []).flatMap(u => u.topics.filter(t => t.completed).map(t => t.slug))
 
-  const copyLink = async () => {
-    if (link) {
-      await navigator.clipboard.writeText(link)
-      setCopied(true)
-      setTimeout(() => setCopied(false), 2000)
+  const create = async () => {
+    if (creating || !topic) return
+    const topicSlug = topic === MIX ? buildMultiSlug(completedSlugs) : topic
+    setCreating(true)
+    setError(null)
+    try {
+      if (createOverride) {
+        router.push(await createOverride({ topicSlug, courseSlug: course }))
+        return
+      }
+      const res = await fetch('/api/competitive/async-challenge', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ topicSlug, questionCount: QUESTION_COUNT }),
+      })
+      const data = await res.json()
+      if (!res.ok || !data.challengeId) throw new Error(data.error || 'Could not create the challenge')
+      // The challenger plays first; the results page then offers the share sheet.
+      router.push(`/competitive/async/${data.challengeId}`)
+    } catch (err) {
+      setError(err instanceof Error ? err.message : 'Could not create the challenge')
+      setCreating(false)
     }
   }
 
+  const selectClass = 'w-full rounded-lg border border-card-border bg-card px-3 py-2 text-sm text-foreground'
+
   return (
-    <div className="bg-white dark:bg-gray-800 rounded-xl border border-gray-200 dark:border-gray-700 p-6">
-      <h3 className="text-xl font-bold text-gray-900 dark:text-white mb-1">⚔️ Challenge a Friend</h3>
-      <p className="text-sm text-gray-500 dark:text-gray-400 mb-5">Create a custom challenge and share the link!</p>
+    <div className="rounded-3xl border border-card-border bg-card p-6 shadow-sm">
+      <h3 className="flex items-center gap-2 text-xl font-bold text-foreground">
+        <Swords className="h-5 w-5 text-accent" aria-hidden="true" /> {title ?? 'Challenge a friend'}
+      </h3>
+      <p className="mt-1 mb-5 text-sm text-muted-foreground">
+        {blurb ?? `Play ${QUESTION_COUNT} questions, then send the link. Your friend answers the same ${QUESTION_COUNT}, even without an account, and you both see who scored higher.`}
+      </p>
+      {note && <p className="mb-4 rounded-xl bg-accent-subtle p-3 text-sm text-foreground ring-1 ring-accent-light">{note}</p>}
 
       <div className="space-y-4">
         <div>
-          <label className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">Your Name</label>
-          <input
-            type="text"
-            value={config.challengerName}
-            onChange={e => setConfig(prev => ({ ...prev, challengerName: e.target.value }))}
-            placeholder="Enter your name"
-            className="w-full px-3 py-2 border border-gray-300 dark:border-gray-600 rounded-lg bg-white dark:bg-gray-700 text-gray-900 dark:text-white text-sm"
-            maxLength={30}
-          />
-        </div>
-
-        <div>
-          <label className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">Subject</label>
-          <select
-            value={config.subject}
-            onChange={e => setConfig(prev => ({ ...prev, subject: e.target.value }))}
-            className="w-full px-3 py-2 border border-gray-300 dark:border-gray-600 rounded-lg bg-white dark:bg-gray-700 text-gray-900 dark:text-white text-sm"
-          >
-            {subjects.map(s => (
-              <option key={s.id} value={s.id}>{s.label}</option>
+          <label htmlFor="caf-course" className="mb-1 block text-sm font-medium text-foreground">Course</label>
+          <select id="caf-course" value={course} onChange={e => setCourse(e.target.value)} className={selectClass}>
+            {COMPETITIVE_COURSES.map(c => (
+              <option key={c.slug} value={c.slug}>{c.name}</option>
             ))}
           </select>
         </div>
 
-        <div className="grid grid-cols-2 gap-3">
-          <div>
-            <label className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">Questions</label>
-            <select
-              value={config.questionCount}
-              onChange={e => setConfig(prev => ({ ...prev, questionCount: Number(e.target.value) }))}
-              className="w-full px-3 py-2 border border-gray-300 dark:border-gray-600 rounded-lg bg-white dark:bg-gray-700 text-gray-900 dark:text-white text-sm"
-            >
-              <option value={5}>5 Questions</option>
-              <option value={10}>10 Questions</option>
-              <option value={15}>15 Questions</option>
-              <option value={20}>20 Questions</option>
-            </select>
-          </div>
-          <div>
-            <label className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">Time Limit</label>
-            <select
-              value={config.timeLimit}
-              onChange={e => setConfig(prev => ({ ...prev, timeLimit: Number(e.target.value) }))}
-              className="w-full px-3 py-2 border border-gray-300 dark:border-gray-600 rounded-lg bg-white dark:bg-gray-700 text-gray-900 dark:text-white text-sm"
-            >
-              <option value={120}>2 Minutes</option>
-              <option value={300}>5 Minutes</option>
-              <option value={600}>10 Minutes</option>
-              <option value={900}>15 Minutes</option>
-            </select>
-          </div>
+        <div>
+          <label htmlFor="caf-topic" className="mb-1 block text-sm font-medium text-foreground">Topic</label>
+          <select
+            id="caf-topic"
+            value={topic}
+            onChange={e => setTopic(e.target.value)}
+            disabled={loadingTopics || !units}
+            className={selectClass}
+          >
+            {loadingTopics && <option value="">Loading topics…</option>}
+            {!loadingTopics && completedSlugs.length >= 2 && (
+              <option value={MIX}>Mix of the topics I&apos;ve finished ({completedSlugs.length})</option>
+            )}
+            {(units ?? []).map(u => (
+              <optgroup key={u.slug} label={u.name}>
+                {u.topics.map(t => (
+                  <option key={t.slug} value={t.slug}>{t.completed ? `${t.title} ✓` : t.title}</option>
+                ))}
+              </optgroup>
+            ))}
+          </select>
         </div>
 
         <button
-          onClick={generateLink}
-          className="w-full py-2.5 bg-indigo-600 text-white font-semibold rounded-lg hover:bg-indigo-700 transition-colors"
+          type="button"
+          onClick={create}
+          disabled={creating || !topic}
+          className="w-full rounded-xl bg-gradient-to-r from-accent to-accent-secondary py-3 font-bold text-white shadow-md transition-all hover:from-accent-hover hover:to-accent-secondary-hover disabled:opacity-60"
         >
-          Generate Challenge Link
+          {creating ? 'Setting up your questions…' : 'Play my round'}
         </button>
-
-        {link && (
-          <div className="mt-3 p-3 bg-gray-50 dark:bg-gray-700/50 rounded-lg">
-            <p className="text-xs text-gray-500 dark:text-gray-400 mb-2">Share this link with your friend:</p>
-            <div className="flex gap-2">
-              <input
-                readOnly
-                value={link}
-                className="flex-1 px-2 py-1.5 text-xs bg-white dark:bg-gray-800 border border-gray-300 dark:border-gray-600 rounded text-gray-700 dark:text-gray-300"
-              />
-              <button
-                onClick={copyLink}
-                className="px-3 py-1.5 bg-green-600 text-white text-xs rounded hover:bg-green-700 transition-colors whitespace-nowrap"
-              >
-                {copied ? '✓ Copied!' : 'Copy'}
-              </button>
-            </div>
-          </div>
-        )}
+        {error && <p className="text-sm text-red-700 dark:text-red-400" role="alert">{error}</p>}
       </div>
     </div>
   )

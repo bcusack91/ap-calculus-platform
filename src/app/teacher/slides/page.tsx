@@ -85,7 +85,7 @@ function SlideLibrary() {
         <Link href="/teacher" className="text-sm font-medium text-blue-600 hover:underline dark:text-blue-400">← Dashboard</Link>
         <h1 className="mb-1 mt-2 text-3xl font-bold text-gray-900 dark:text-white">🖥️ Slide Library</h1>
         <p className="mb-6 text-gray-500 dark:text-gray-400">
-          Ready-made decks for every topic — preview here, then present one in a live lesson (Start a live lesson → Present slides).
+          Ready-made decks for every topic. Preview here, then present one in a live lesson (Start a live lesson, then Present slides).
         </p>
         {error && <p className="mb-4 text-sm text-red-600 dark:text-red-400">{error}</p>}
 
@@ -102,7 +102,7 @@ function SlideLibrary() {
                 {courses.map(c => <option key={c.slug} value={c.slug}>{c.name} ({c.deckCount} decks)</option>)}
               </select>
             )}
-            {courseSlug && categories === null && <p className="text-sm text-gray-400">Loading {courseName || 'course'}…</p>}
+            {courseSlug && categories === null && <p className="text-sm text-gray-600 dark:text-gray-400">Loading {courseName || 'course'}…</p>}
             {categories?.map(cat => (
               <div key={cat.name} className="rounded-2xl border border-gray-200 bg-white p-4 shadow-sm dark:border-gray-700 dark:bg-gray-800">
                 <h2 className="mb-2 text-sm font-bold uppercase tracking-wide text-gray-500 dark:text-gray-400">{cat.name}</h2>
@@ -114,28 +114,28 @@ function SlideLibrary() {
                       className="flex w-full items-center justify-between rounded-lg px-3 py-2 text-left text-sm transition hover:bg-indigo-50 dark:hover:bg-indigo-900/20"
                     >
                       <span className="font-medium text-gray-800 dark:text-gray-200">{t.title}</span>
-                      <span className="text-xs text-gray-400">{t.slideCount} slides · {t.pollCount} polls</span>
+                      <span className="text-xs text-gray-600 dark:text-gray-400">{t.slideCount} slides · {t.pollCount} polls</span>
                     </button>
                   ))}
                 </div>
               </div>
             ))}
             {courses !== null && courses.length === 0 && (
-              <p className="text-sm text-gray-400">No decks generated yet.</p>
+              <p className="text-sm text-gray-600 dark:text-gray-400">No decks generated yet.</p>
             )}
           </div>
 
           {/* Preview */}
           <div>
             {!preview ? (
-              <div className="flex min-h-[50vh] items-center justify-center rounded-2xl border border-dashed border-gray-300 text-sm text-gray-400 dark:border-gray-600">
+              <div className="flex min-h-[50vh] items-center justify-center rounded-2xl border border-dashed border-gray-300 text-sm text-gray-600 dark:text-gray-400 dark:border-gray-600">
                 Pick a topic to preview its deck
               </div>
             ) : (
               <div className="rounded-2xl border-2 border-indigo-200 bg-white shadow-lg dark:border-indigo-800 dark:bg-gray-800">
                 <div className="flex flex-wrap items-center justify-between gap-2 border-b border-gray-100 px-4 py-2.5 dark:border-gray-700">
                   <span className="text-sm font-semibold text-gray-800 dark:text-gray-200">
-                    {preview.title} <span className="ml-1 text-xs font-normal text-gray-400">preview · slide {slideIdx + 1}/{preview.slides.length}</span>
+                    {preview.title} <span className="ml-1 text-xs font-normal text-gray-600 dark:text-gray-400">preview · slide {slideIdx + 1}/{preview.slides.length}</span>
                   </span>
                   <div className="flex gap-1.5">
                     <button

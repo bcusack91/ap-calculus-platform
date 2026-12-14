@@ -2,6 +2,7 @@ import { NextResponse } from 'next/server'
 import { auth } from '@/lib/auth'
 import { prisma } from '@/lib/prisma'
 import { recentAnnouncementsFor } from '@/lib/student-announcements'
+import { toPublicUser, PUBLIC_USER_SELECT } from '@/lib/display-name'
 
 /**
  * GET /api/notifications/challenges
@@ -23,7 +24,7 @@ export async function GET() {
     }
     const userId = session.user.id
 
-    const [incoming, completedSent, announcements] = await Promise.all([
+    const [incoming, completedSent, announcements, social] = await Promise.all([
       // Open challenges where the current user is the (designated) recipient and hasn't played
       prisma.asyncChallenge.findMany({
         where: {
@@ -35,7 +36,7 @@ export async function GET() {
           topicSlug: true,
           status: true,
           createdAt: true,
-          challenger: { select: { id: true, name: true, image: true, avatarData: true } },
+          challenger: { select: PUBLIC_USER_SELECT },
         },
         orderBy: { createdAt: 'desc' },
         take: 20,
@@ -54,7 +55,7 @@ export async function GET() {
           questionCount: true,
           winnerId: true,
           challengerId: true,
-          recipient: { select: { id: true, name: true, image: true, avatarData: true } },
+          recipient: { select: PUBLIC_USER_SELECT },
         },
         orderBy: { completedAt: 'desc' },
         take: 20,
@@ -64,6 +65,19 @@ export async function GET() {
         console.error('[notifications] announcements failed (ignored):', err)
         return []
       }),
+      // W11 (plan E7): a guest played your link, a friend passed your weekly
+      // score, a season reward. Names in payloads are public names only.
+      prisma.socialNotification
+        .findMany({
+          where: { userId, channel: 'inapp', createdAt: { gte: new Date(Date.now() - 30 * 24 * 60 * 60 * 1000) } },
+          select: { id: true, kind: true, refId: true, payload: true, createdAt: true },
+          orderBy: { createdAt: 'desc' },
+          take: 20,
+        })
+        .catch((err) => {
+          console.error('[notifications] social failed (ignored):', err)
+          return []
+        }),
     ])
 
     const incomingItems = incoming.map(c => ({
@@ -72,7 +86,7 @@ export async function GET() {
       topicSlug: c.topicSlug,
       createdAt: c.createdAt,
       timestamp: c.createdAt,
-      from: c.challenger,
+      from: toPublicUser(c.challenger),
     }))
 
     const completedItems = completedSent.map(c => {
@@ -87,7 +101,7 @@ export async function GET() {
         createdAt: c.createdAt,
         completedAt: c.completedAt,
         timestamp: c.completedAt ?? c.createdAt,
-        opponent: c.recipient,
+        opponent: toPublicUser(c.recipient),
         myScore: c.challengerScore,
         opponentScore: c.recipientScore,
         questionCount: c.questionCount,
@@ -106,15 +120,27 @@ export async function GET() {
       unread: a.unread,
     }))
 
+    const socialItems = social.map(n => ({
+      kind: 'social' as const,
+      id: n.id,
+      type: n.kind,
+      refId: n.refId,
+      payload: (n.payload ?? {}) as Record<string, unknown>,
+      // guest-played rows are updated in place: use the latest play time.
+      timestamp: typeof (n.payload as { at?: unknown } | null)?.at === 'string' ? String((n.payload as { at: string }).at) : n.createdAt.toISOString(),
+    }))
+
     return NextResponse.json({
       incoming: incomingItems,
       completed: completedItems,
       announcements: announcementItems,
+      social: socialItems,
       latestTimestamp:
         [
           ...incomingItems.map(i => new Date(i.timestamp).getTime()),
           ...completedItems.map(i => new Date(i.timestamp).getTime()),
           ...announcementItems.map(i => new Date(i.timestamp).getTime()),
+          ...socialItems.map(i => new Date(i.timestamp).getTime()),
         ].sort((a, b) => b - a)[0] ?? 0,
     }, {
       headers: { 'Cache-Control': 'private, no-store' },

@@ -3,7 +3,7 @@ import { auth } from '@/lib/auth'
 import { prisma } from '@/lib/prisma'
 import { z } from 'zod'
 import { parseBody } from '@/lib/validations'
-import { publicDisplayName } from '@/lib/display-name'
+import { studentPublicName, PUBLIC_NAME_SELECT } from '@/lib/display-name'
 import { POWER_UPS, pruneEffects, type ActiveEffect, type PowerUpId } from '@/lib/chaos-powerups'
 import {
   emptyLobbyChaos,
@@ -67,13 +67,13 @@ export async function POST(req: NextRequest, { params }: Ctx) {
 
   const me = await prisma.teacherLobbyParticipant.findUnique({
     where: { lobbyId_userId: { lobbyId: id, userId } },
-    select: { id: true, team: true, powerUps: true, user: { select: { name: true } } },
+    select: { id: true, team: true, powerUps: true, user: { select: PUBLIC_NAME_SELECT } },
   })
   if (!me) return NextResponse.json({ error: 'Not in lobby' }, { status: 403 })
 
   const now = Date.now()
   const def = POWER_UPS[powerUpId as PowerUpId]
-  const attackerName = publicDisplayName(me.user?.name, 'A classmate')
+  const attackerName = studentPublicName(me.user, 'A classmate')
   const readChaos = (raw: unknown): LobbyPlayerChaos => {
     const c: LobbyPlayerChaos = { ...emptyLobbyChaos(), ...((raw as LobbyPlayerChaos | null) ?? {}) }
     c.effects = pruneEffects(c.effects, now)

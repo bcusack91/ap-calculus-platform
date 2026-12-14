@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'Dashboard | Study Mondo',
+  title: 'Dashboard | StudyMondo',
   description: 'Track your study progress, streaks, and mastery across all courses.',
   robots: { index: false, follow: false },
 }

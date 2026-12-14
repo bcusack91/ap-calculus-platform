@@ -4,10 +4,12 @@
 // rotated with pickNextForm; data and scoring in src/data/asvab-diagnostic.ts,
 // estimates in src/lib/asvab-scoring.ts. Stores category 'asvab-diagnostic-<form>'.
 
-import { useState, useEffect, useCallback, useRef } from 'react'
+import { useState, useEffect, useCallback, useRef, Suspense } from 'react'
 import { reportDiagnosticSubmit } from '@/lib/analytics'
 import { useSession } from 'next-auth/react'
-import { useRouter } from 'next/navigation'
+import { useRouter, useSearchParams } from 'next/navigation'
+import DiagnosticChallengeCard from '@/components/DiagnosticChallengeCard'
+import { percentageToTier } from '@/lib/diagnostic-challenge-utils'
 import Link from 'next/link'
 import { useDiagnosticPlanAccess, DiagnosticPlanPaywall } from '@/components/DiagnosticPlanLock'
 import DiagnosticReview from '@/components/DiagnosticReview'
@@ -86,10 +88,25 @@ function LineScoreTable({ scores }: { scores: LineScoreEstimate[] }) {
   )
 }
 
+// useSearchParams (challenge links) needs a Suspense boundary for prerendering.
 export default function ASVABDiagnosticPage() {
+  return (
+    <Suspense fallback={null}>
+      <ASVABDiagnosticPageInner />
+    </Suspense>
+  )
+}
+
+function ASVABDiagnosticPageInner() {
   const planAccess = useDiagnosticPlanAccess()
   const { status } = useSession()
   const router = useRouter()
+  // Diagnostic challenge links (plan E9): /asvab-diagnostic?challenge=<token>&challengeForm=<n>
+  const searchParams = useSearchParams()
+  const challengeToken = searchParams.get('challenge')
+  const challengeFormRaw = Number(searchParams.get('challengeForm'))
+  const challengeForm = Number.isFinite(challengeFormRaw) && challengeFormRaw >= 1 && challengeFormRaw <= TOTAL_FORMS ? challengeFormRaw : null
+  const [challengeSubmitted, setChallengeSubmitted] = useState(false)
 
   const [phase, setPhase] = useState<'menu' | 'testing' | 'results'>('menu')
   const [testData, setTestData] = useState<AsvabDiagnosticTestData | null>(null)
@@ -138,10 +155,24 @@ export default function ASVABDiagnosticPage() {
       if (!res.ok) setSaveError(true)
       void reportDiagnosticSubmit(res, { courseSlug: 'asvab', scoreLabel: `AFQT ${scored.afqt.low}–${scored.afqt.high}`, scorePercent: scored.percentage })
       loadHistory()
+      if (challengeToken) {
+        const challengeRes = await fetch(`/api/diagnostic-challenges/${challengeToken}/submit`, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            category: `asvab-diagnostic-${scored.form}`,
+            score: scored.percentage,
+            correct: scored.totalCorrect,
+            total: scored.totalQuestions,
+            apScore: percentageToTier(scored.percentage),
+          }),
+        })
+        if (challengeRes.ok) setChallengeSubmitted(true)
+      }
     } catch {
       setSaveError(true)
     }
-  }, [testData, answers, loadHistory])
+  }, [testData, answers, loadHistory, challengeToken])
 
   // Keep the latest finish() for the timer without restarting it each answer.
   const finishRef = useRef(finish)
@@ -167,7 +198,7 @@ export default function ASVABDiagnosticPage() {
       .reverse()
       .map((h) => Number(h.results?.form))
       .filter((f): f is number => Number.isFinite(f))
-    const data = generateAsvabDiagnostic(pickNextForm(previousForms))
+    const data = generateAsvabDiagnostic((challengeForm ?? pickNextForm(previousForms)) as ReturnType<typeof pickNextForm>)
     data.questions = data.questions.map((q) => {
       if (q.noShuffle) return q
       const s = shuffleOptions(q.options, q.correctAnswer, q.id)
@@ -180,7 +211,7 @@ export default function ASVABDiagnosticPage() {
     setEliminated(Array.from({ length: data.questions.length }, () => new Set<number>()))
     setTimeRemaining(data.timeLimitMinutes * 60)
     setPhase('testing')
-  }, [history])
+  }, [history, challengeForm])
 
   if (status === 'loading' || status === 'unauthenticated') {
     return (
@@ -347,6 +378,16 @@ export default function ASVABDiagnosticPage() {
             </div>
           )}
           <StartStudyPlanButton diagnosticPath="/asvab-diagnostic" className="mb-8" />
+
+          <DiagnosticChallengeCard
+            category={`asvab-diagnostic-${results.form ?? 1}`}
+            score={results.percentage}
+            correct={results.totalCorrect}
+            total={results.totalQuestions}
+            apScore={percentageToTier(results.percentage)}
+            currentChallengeToken={challengeToken}
+            challengeSubmitted={challengeSubmitted}
+          />
 
           <div className={`${CARD} mb-8`}>
             <h3 className="mb-1 text-lg font-semibold text-gray-800 dark:text-gray-200">Line-score estimates</h3>

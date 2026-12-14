@@ -4,6 +4,7 @@ import { requireTeacher } from '@/lib/teacher-auth'
 import { applyDismissals, membershipAttention, scoredBelowTarget, type AttentionEntry } from '@/lib/attention-dismissals'
 import { studentActivity } from '@/lib/student-activity'
 import { gettingStartedStatus } from '@/lib/teacher-getting-started'
+import { topicLabel } from '@/lib/teacher-labels'
 
 /**
  * GET /api/teacher/dashboard — teacher dashboard overview
@@ -34,15 +35,23 @@ export async function GET() {
 
   // Get all student IDs across classrooms
   const classroomIds = classrooms.map((c) => c.id)
+  // The teacher's demo class (sample data, src/lib/demo-class) shows like any
+  // other class, but every row from it is flagged so the page can label it,
+  // and it never counts toward the getting-started checklist.
+  const demoClassIds = new Set(classrooms.filter((c) => c.isDemo).map((c) => c.id))
+  const realClassroomIds = classroomIds.filter((id) => !demoClassIds.has(id))
   const allMembers = await prisma.classroomMember.findMany({
     where: { classroomId: { in: classroomIds }, isActive: true },
     select: { userId: true, classroomId: true, joinedAt: true },
     orderBy: { joinedAt: 'asc' },
   })
   const uniqueStudentIds = [...new Set(allMembers.map((m) => m.userId))]
+  const realMembers = allMembers.filter((m) => !demoClassIds.has(m.classroomId))
+  const realStudentIds = [...new Set(realMembers.map((m) => m.userId))]
 
   // Aggregate stats
   const totalStudents = uniqueStudentIds.length
+  const sampleStudents = uniqueStudentIds.length - realStudentIds.length
 
   // Recent assignment submissions
   const recentSubmissions = await prisma.assignmentSubmission.findMany({
@@ -92,18 +101,20 @@ export async function GET() {
     take: 5,
   })
 
-  // Overall student progress snapshot. null (not 0) when there is nothing to
-  // average — no students, or students with no topic progress yet — so the
-  // dashboard can say so instead of showing a red "0%".
-  let avgMastery: number | null = null
-  if (uniqueStudentIds.length > 0) {
-    const progressAgg = await prisma.topicProgress.aggregate({
-      where: { userId: { in: uniqueStudentIds } },
-      _avg: { masteryLevel: true },
-    })
-    const avg = progressAgg._avg.masteryLevel
-    avgMastery = typeof avg === 'number' ? Math.round(avg * 100) : null
-  }
+  // (A cross-class "Avg Mastery" used to sit here. It averaged unrelated
+  // courses together and told a teacher nothing to act on, so it is gone:
+  // each class's Insights tab has its own scoped mastery.)
+
+  // Topic titles for the scheduled games, so the page never shows a slug.
+  const competitionTopicTitles = new Map(
+    (upcomingCompetitions.length === 0
+      ? []
+      : await prisma.topic.findMany({
+          where: { slug: { in: [...new Set(upcomingCompetitions.map((c) => c.topicSlug))] } },
+          select: { slug: true, title: true },
+        })
+    ).map((t) => [t.slug, t.title]),
+  )
 
   /**
    * Students needing attention.
@@ -205,30 +216,34 @@ export async function GET() {
   })
   const lastActivityByStudent = new Map<string, Date>()
   for (const [id, a] of activity) if (a.lastActiveAt) lastActivityByStudent.set(id, a.lastActiveAt)
+  // Real students first: sample students never push a real one off the list.
+  const demoRank = (classroomId: string) => (demoClassIds.has(classroomId) ? 1 : 0)
   const needsAttention = applyDismissals([...attention.values()], dismissals, lastActivityByStudent)
-    .sort((a, b) => b.severity - a.severity)
+    .sort((a, b) => demoRank(a.classroomId) - demoRank(b.classroomId) || b.severity - a.severity)
     .slice(0, 12)
 
   // "Getting started" checklist signals (see src/lib/teacher-getting-started.ts).
   // Counted across every class this teacher can see, plus the games and live
   // lessons they ran themselves.
-  const [diagnosticCount, lessonAssignmentCount, classGameCount, liveLessonCount] = classroomIds.length === 0
+  // The demo class is left out: its sample work must not tick real steps.
+  const [diagnosticCount, lessonAssignmentCount, classGameCount, liveLessonCount] = realClassroomIds.length === 0
     ? [0, 0, 0, 0]
     : await Promise.all([
-        prisma.classDiagnostic.count({ where: { classroomId: { in: classroomIds } } }),
+        prisma.classDiagnostic.count({ where: { classroomId: { in: realClassroomIds } } }),
         prisma.assignment.count({
-          where: { classroomId: { in: classroomIds }, type: { in: ['INTERACTIVE_LESSON', 'QUIZ'] } },
+          where: { classroomId: { in: realClassroomIds }, type: { in: ['INTERACTIVE_LESSON', 'QUIZ'] } },
         }),
         prisma.teacherLobby.count({ where: { teacherId, studentHosted: false } }),
         prisma.liveSession.count({ where: { teacherId } }),
       ])
-  const signedInMemberCount = uniqueStudentIds.filter((id) => activity.get(id)?.signedIn).length
+  const signedInMemberCount = realStudentIds.filter((id) => activity.get(id)?.signedIn).length
+  const realClassrooms = classrooms.filter((c) => !c.isDemo)
   const gettingStarted = {
-    // The newest class the teacher OWNS is where the checklist deep-links.
-    classroomId: classrooms.find((c) => c.teacherId === teacherId)?.id ?? classrooms[0]?.id ?? null,
+    // The newest real class the teacher OWNS is where the checklist deep-links.
+    classroomId: realClassrooms.find((c) => c.teacherId === teacherId)?.id ?? realClassrooms[0]?.id ?? null,
     steps: gettingStartedStatus({
-      classroomCount: classrooms.length,
-      memberCount: allMembers.length,
+      classroomCount: realClassrooms.length,
+      memberCount: realMembers.length,
       signedInMemberCount,
       diagnosticCount,
       lessonAssignmentCount,
@@ -243,13 +258,16 @@ export async function GET() {
     stats: {
       totalClassrooms: classrooms.length,
       totalStudents,
-      avgMastery,
+      /** How many of totalStudents are demo-class sample students. */
+      sampleStudents,
       needsAttentionCount: needsAttention.length,
     },
+    demoClassId: [...demoClassIds][0] ?? null,
     // IDs are included so the dashboard can link each row straight to the place
     // a teacher acts on it, rather than making them navigate back down the tree.
     recentSubmissions: recentSubmissions.map((s) => ({
       submissionId: s.id,
+      isDemo: demoClassIds.has(s.assignment.classroomId),
       studentId: s.student.id,
       studentName: s.student.name || s.student.email,
       classroomId: s.assignment.classroomId,
@@ -263,6 +281,7 @@ export async function GET() {
     upcomingAssignments: upcomingAssignments.map((a) => ({
       id: a.id,
       title: a.title,
+      isDemo: demoClassIds.has(a.classroom.id),
       classroomId: a.classroom.id,
       classroom: a.classroom.name,
       dueDate: a.dueDate,
@@ -270,8 +289,12 @@ export async function GET() {
       completedCount: a.submissions.length,
       isOverdue: a.dueDate ? a.dueDate < now : false,
     })),
-    upcomingCompetitions,
-    needsAttention,
+    upcomingCompetitions: upcomingCompetitions.map((c) => ({
+      ...c,
+      isDemo: demoClassIds.has(c.classroomId),
+      topicTitle: topicLabel(c.topicSlug, competitionTopicTitles),
+    })),
+    needsAttention: needsAttention.map((n) => ({ ...n, isDemo: demoClassIds.has(n.classroomId) })),
     gettingStarted,
   })
   } catch (error) {

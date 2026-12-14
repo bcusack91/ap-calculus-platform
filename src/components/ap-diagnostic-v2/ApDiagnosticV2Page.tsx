@@ -21,6 +21,7 @@ import Link from 'next/link'
 import { ChevronLeft, Clock, FileText, Info, Layers } from 'lucide-react'
 import { useDiagnosticPlanAccess } from '@/components/DiagnosticPlanLock'
 import ApDiagnosticResults from '@/components/ap-diagnostic/ApDiagnosticResults'
+import ShareResult from '@/components/ShareResult'
 import { useApDiagnosticStartEvent } from '@/components/ap-diagnostic/useApDiagnosticStartEvent'
 import { apDiagnosticCourse } from '@/lib/ap-diagnostic-courses'
 import ReferenceSheetModal from '@/components/ReferenceSheetModal'
@@ -445,6 +446,7 @@ export default function ApDiagnosticV2Page({ course, qaPreview = false }: { cour
         onRetake={() => void startTest()}
         retakeDisabled={starting || !bank}
         banner={qaBanner}
+        secondary={<ShareResult kind="diagnostic" category={category} score={results.totalCorrect} other={results.totalQuestions} className="mb-8" />}
       />
     )
   }

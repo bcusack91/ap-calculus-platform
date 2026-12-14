@@ -8,8 +8,11 @@ import FocusTrapDialog from '@/components/FocusTrapDialog'
 import {
   ClipboardList, FileText, AlertTriangle, AlertCircle, RefreshCw, CheckCircle2,
   School, Users, Swords, Wrench, PenLine, Layers, BookOpen, Presentation, Check,
-  Circle, UserPlus, X, Film,
+  Circle, UserPlus, X, Film, Send, Trash2, Trophy, Mail
 } from 'lucide-react'
+import QuickAssign from '@/components/teacher/QuickAssign'
+import { DemoClassOffer, SampleDataBadge, createDemoClassRequest } from '@/components/teacher/DemoClass'
+import { competitionStatusLabel, TONE_CHIP } from '@/lib/teacher-labels'
 import StudentReportModal from '@/components/StudentReportModal'
 import SubmissionFeedbackModal from '@/components/SubmissionFeedbackModal'
 import { HELP_ARTICLES, helpHref } from '@/components/HelpLink'
@@ -34,6 +37,7 @@ interface ClassroomSummary {
   section: string | null
   joinCode: string
   isActive: boolean
+  isDemo?: boolean
   coTaught?: boolean
   createdAt: string
   _count: { members: number; assignments: number; competitions: number }
@@ -41,17 +45,21 @@ interface ClassroomSummary {
 
 interface DashboardData {
   classrooms: ClassroomSummary[]
-  /** avgMastery is null when there is nothing to average yet (no students or no progress). */
-  stats: { totalClassrooms: number; totalStudents: number; avgMastery: number | null; needsAttentionCount: number }
+  /** sampleStudents = how many of totalStudents are demo-class sample students. */
+  stats: { totalClassrooms: number; totalStudents: number; sampleStudents?: number; needsAttentionCount: number }
+  /** The teacher's demo class (sample data), if any. */
+  demoClassId?: string | null
   needsAttention: {
     studentId: string
     studentName: string
     classroomId: string
     reasons: string[]
     severity: number
+    isDemo?: boolean
   }[]
   recentSubmissions: {
     submissionId: string
+    isDemo?: boolean
     studentId: string
     studentName: string
     classroomId: string
@@ -71,11 +79,16 @@ interface DashboardData {
     totalStudents: number
     completedCount: number
     isOverdue: boolean
+    isDemo?: boolean
   }[]
   upcomingCompetitions: {
     id: string
     title: string
     topicSlug: string
+    /** Human topic title (never show topicSlug). */
+    topicTitle?: string
+    classroomId: string
+    isDemo?: boolean
     scheduledAt: string
     endsAt: string
     status: string
@@ -150,7 +163,7 @@ function GettingStartedCard({
         </div>
         <button
           onClick={() => { setGettingStartedDismissed(userId, true); setDismissed(true) }}
-          className="shrink-0 rounded-lg p-1.5 text-gray-400 hover:bg-gray-100 hover:text-gray-600 dark:hover:bg-gray-700 dark:hover:text-gray-200"
+          className="shrink-0 rounded-lg p-1.5 text-gray-500 hover:bg-gray-100 hover:text-gray-700 dark:text-gray-400 dark:hover:bg-gray-700 dark:hover:text-gray-200"
           aria-label="Hide the getting started checklist"
           title="Hide checklist"
         >
@@ -192,7 +205,7 @@ function GettingStartedCard({
                 {!complete && <p className="text-xs text-gray-600 dark:text-gray-400">{step.detail}</p>}
               </div>
               {!complete && step.key !== 'createClass' && !gettingStarted.classroomId ? (
-                <span className="shrink-0 text-xs text-gray-400 dark:text-gray-500">After you create a class</span>
+                <span className="shrink-0 text-xs text-gray-600 dark:text-gray-400">After you create a class</span>
               ) : !complete && (
                 step.key === 'createClass' ? (
                   <button
@@ -243,6 +256,10 @@ export default function TeacherDashboard() {
   const [schools, setSchools] = useState<{ id: string; name: string; district: string | null }[]>([])
   const [creating, setCreating] = useState(false)
   const [createError, setCreateError] = useState<string | null>(null)
+  // Header "Assign" button: class picker, then the assignment dialog.
+  const [assignOpen, setAssignOpen] = useState(false)
+  const [demoBusy, setDemoBusy] = useState(false)
+  const [demoError, setDemoError] = useState<string | null>(null)
 
   useEffect(() => {
     if (status === 'unauthenticated') {
@@ -334,6 +351,37 @@ export default function TeacherDashboard() {
     url.searchParams.delete('create')
     window.history.replaceState(null, '', url.toString())
   }, [])
+
+  // /for-teachers "Try the demo class" lands here with ?demo=1 (straight
+  // after sign-up): build the demo class and open it.
+  useEffect(() => {
+    if (!sessionUserId) return
+    const url = new URL(window.location.href)
+    if (url.searchParams.get('demo') !== '1') return
+    url.searchParams.delete('demo')
+    window.history.replaceState(null, '', url.toString())
+    setDemoBusy(true)
+    createDemoClassRequest()
+      .then((id) => router.push(`/teacher/classroom/${id}`))
+      .catch((e) => {
+        setDemoError(e instanceof Error ? e.message : 'Could not create the demo class.')
+        setDemoBusy(false)
+      })
+  }, [sessionUserId, router])
+
+  const deleteDemo = async () => {
+    setDemoBusy(true)
+    setDemoError(null)
+    try {
+      const res = await fetch('/api/teacher/demo-class', { method: 'DELETE' })
+      if (!res.ok) throw new Error()
+      await loadDashboard()
+    } catch {
+      setDemoError('Could not delete the demo class. Please try again.')
+    } finally {
+      setDemoBusy(false)
+    }
+  }
 
   // Schools for the optional "school" picker in Create Classroom (feeds the
   // admin district rollup). Empty until an admin has created schools.
@@ -434,13 +482,32 @@ export default function TeacherDashboard() {
               Welcome back, {session?.user?.name || 'Teacher'}
             </p>
           </div>
-          <button
-            onClick={() => { setCreateError(null); setShowCreateModal(true) }}
-            className="px-6 py-3 bg-gradient-to-r from-accent to-accent-secondary hover:from-accent-hover hover:to-accent-secondary-hover text-accent-foreground font-semibold rounded-xl transition-all shadow-lg hover:shadow-xl"
-          >
-            + New Classroom
-          </button>
+          <div className="flex flex-wrap items-center gap-3">
+            <button
+              onClick={() => setAssignOpen(true)}
+              className="inline-flex items-center gap-2 px-6 py-3 bg-gradient-to-r from-accent to-accent-secondary hover:from-accent-hover hover:to-accent-secondary-hover text-accent-foreground font-semibold rounded-xl transition-all shadow-lg hover:shadow-xl"
+            >
+              <Send className="w-4 h-4" aria-hidden /> Assign
+            </button>
+            <button
+              onClick={() => { setCreateError(null); setShowCreateModal(true) }}
+              className="px-5 py-3 bg-white dark:bg-gray-800 border-2 border-accent text-accent dark:text-accent-muted font-semibold rounded-xl hover:bg-accent-subtle dark:hover:bg-accent-light/10 transition-all"
+            >
+              + New class
+            </button>
+          </div>
         </div>
+
+        {demoBusy && !data.demoClassId && (
+          <p role="status" className="mb-4 text-sm font-medium text-gray-700 dark:text-gray-300">Building your demo class…</p>
+        )}
+        {demoError && (
+          <p role="alert" className="mb-4 text-sm text-red-600 dark:text-red-400">{demoError}</p>
+        )}
+        {/* G1: no real students yet and no demo class → offer one. */}
+        {!data.demoClassId && data.stats.totalStudents - (data.stats.sampleStudents ?? 0) === 0 && !demoBusy && (
+          <DemoClassOffer />
+        )}
 
         {session?.user?.id && data.gettingStarted && (
           <GettingStartedCard
@@ -451,52 +518,29 @@ export default function TeacherDashboard() {
         )}
 
         {/* Stats Cards — each one links to the place you act on that number */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
+        <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 mb-8">
           <Link
             href="#classrooms"
             className="bg-white dark:bg-gray-800 rounded-2xl shadow-lg p-6 border border-accent-light dark:border-accent-light/30 hover:shadow-xl hover:border-accent-muted transition-all"
           >
             <div className="text-4xl font-bold text-accent">{data.stats.totalClassrooms}</div>
-            <div className="text-gray-600 dark:text-gray-400 mt-1">Active Classrooms</div>
+            <div className="text-gray-600 dark:text-gray-400 mt-1">Active classes</div>
           </Link>
           <Link
             href="#classrooms"
             className="bg-white dark:bg-gray-800 rounded-2xl shadow-lg p-6 border border-green-100 dark:border-green-900/30 hover:shadow-xl hover:border-green-300 dark:hover:border-green-700 transition-all"
           >
-            <div className="text-4xl font-bold text-green-600">{data.stats.totalStudents}</div>
-            <div className="text-gray-600 dark:text-gray-400 mt-1">Total Students</div>
+            <div className="text-4xl font-bold text-green-700 dark:text-green-500">{data.stats.totalStudents}</div>
+            <div className="text-gray-600 dark:text-gray-400 mt-1">Students</div>
+            {(data.stats.sampleStudents ?? 0) > 0 && (
+              <div className="mt-1 text-xs text-gray-600 dark:text-gray-400">
+                Includes {data.stats.sampleStudents} sample students in the demo class.
+              </div>
+            )}
             {data.stats.totalStudents === 0 && (
               <div className="mt-1 text-xs text-gray-500 dark:text-gray-400">
                 {data.stats.totalClassrooms === 0 ? 'Create a class to add students.' : 'Share your join code to add students.'}
               </div>
-            )}
-          </Link>
-          <Link
-            href="#classrooms"
-            title="Open a classroom for its full analytics"
-            className="bg-white dark:bg-gray-800 rounded-2xl shadow-lg p-6 border border-gray-100 dark:border-gray-700 hover:shadow-xl hover:border-accent-muted transition-all"
-          >
-            {data.stats.avgMastery === null ? (
-              <>
-                <div className="text-4xl font-bold text-gray-400 dark:text-gray-500" aria-label="No data yet">—</div>
-                <div className="text-gray-600 dark:text-gray-400 mt-1">Avg Mastery</div>
-                <div className="mt-1 text-xs text-gray-500 dark:text-gray-400">
-                  {data.stats.totalStudents === 0
-                    ? 'Shows once students join and start lessons.'
-                    : 'Shows once students start lessons.'}
-                </div>
-              </>
-            ) : (
-              <>
-                <div
-                  className={`text-4xl font-bold ${
-                    data.stats.avgMastery >= 70 ? 'text-green-600' : data.stats.avgMastery >= 50 ? 'text-amber-600' : 'text-red-600'
-                  }`}
-                >
-                  {data.stats.avgMastery}%
-                </div>
-                <div className="text-gray-600 dark:text-gray-400 mt-1">Avg Mastery</div>
-              </>
             )}
           </Link>
           <Link
@@ -507,7 +551,7 @@ export default function TeacherDashboard() {
                 : 'border-green-100 dark:border-green-900/30 hover:border-green-300 dark:hover:border-green-700'
             }`}
           >
-            <div className={`text-4xl font-bold ${data.stats.needsAttentionCount > 0 ? 'text-amber-600' : 'text-green-600'}`}>
+            <div className={`text-4xl font-bold ${data.stats.needsAttentionCount > 0 ? 'text-amber-700 dark:text-amber-500' : 'text-green-700 dark:text-green-500'}`}>
               {data.stats.needsAttentionCount}
             </div>
             <div className="text-gray-600 dark:text-gray-400 mt-1">Needs Attention</div>
@@ -557,7 +601,7 @@ export default function TeacherDashboard() {
           <div id="needs-attention" className="mb-8 scroll-mt-24 bg-white dark:bg-gray-800 rounded-2xl shadow-lg px-6 py-4 border border-green-100 dark:border-green-900/30 flex items-center gap-2">
             <CheckCircle2 className="w-5 h-5 shrink-0 text-green-600" aria-hidden />
             <p className="text-sm font-medium text-green-700 dark:text-green-400">
-              All students on track — no one needs extra attention right now.
+              All students on track. No one needs extra attention right now.
             </p>
           </div>
         ) : (
@@ -578,7 +622,7 @@ export default function TeacherDashboard() {
             </p>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
               {[...data.needsAttention]
-                .sort((a, b) => b.severity - a.severity)
+                .sort((a, b) => Number(!!a.isDemo) - Number(!!b.isDemo) || b.severity - a.severity)
                 .map((n) => {
                   const high = n.severity >= 5
                   return (
@@ -597,10 +641,11 @@ export default function TeacherDashboard() {
                         <p className="font-semibold text-sm text-gray-900 dark:text-white group-hover:underline truncate">
                           {n.studentName}
                           {high && (
-                            <span className="ml-2 align-middle px-2 py-0.5 bg-amber-500 text-white text-[10px] font-semibold rounded-full">
+                            <span className="ml-2 align-middle px-2 py-0.5 bg-amber-700 text-white text-[10px] font-semibold rounded-full">
                               High priority
                             </span>
                           )}
+                          {n.isDemo && <SampleDataBadge className="ml-2 align-middle" />}
                         </p>
                         <ul className="mt-1 space-y-0.5">
                           {n.reasons.slice(0, 3).map((r, i) => (
@@ -619,7 +664,7 @@ export default function TeacherDashboard() {
                           href={`/teacher/classroom/${n.classroomId}`}
                           className="text-gray-600 dark:text-gray-400 hover:text-accent-hover hover:underline"
                         >
-                          Open class →
+                          Open class
                         </Link>
                         <button
                           onClick={() => clearAttention([n])}
@@ -638,28 +683,30 @@ export default function TeacherDashboard() {
 
         {/* Classrooms Grid */}
         <div id="classrooms" className="mb-8 scroll-mt-24">
-          <h2 className="text-2xl font-bold mb-4 text-gray-900 dark:text-white">Your Classrooms</h2>
+          <h2 className="text-2xl font-bold mb-4 text-gray-900 dark:text-white">Your classes</h2>
           {data.classrooms.length === 0 ? (
             <div className="bg-white dark:bg-gray-800 rounded-2xl shadow-lg p-12 text-center">
               <School className="w-12 h-12 mx-auto mb-4 text-accent" aria-hidden />
-              <h3 className="text-xl font-bold mb-2">No classrooms yet</h3>
-              <p className="text-gray-500 dark:text-gray-400 mb-6">
+              <h3 className="text-xl font-bold mb-2 text-gray-900 dark:text-white">No classes yet</h3>
+              <p className="text-gray-600 dark:text-gray-400 mb-6">
                 Create your first class. You get a join code to share with students right away.
               </p>
               <button
                 onClick={() => { setCreateError(null); setShowCreateModal(true) }}
                 className="px-6 py-3 bg-accent text-accent-foreground font-semibold rounded-xl hover:bg-accent-hover transition-all"
               >
-                Create Classroom
+                Create a class
               </button>
             </div>
           ) : (
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-              {data.classrooms.map((cls) => (
+              {[...data.classrooms].sort((a, b) => Number(!!a.isDemo) - Number(!!b.isDemo)).map((cls) => (
+                <div key={cls.id} className="relative">
                 <Link
-                  key={cls.id}
                   href={`/teacher/classroom/${cls.id}`}
-                  className="bg-white dark:bg-gray-800 rounded-2xl shadow-lg p-6 border-2 border-transparent hover:border-accent-muted dark:hover:border-accent transition-all hover:shadow-xl group"
+                  className={`block h-full bg-white dark:bg-gray-800 rounded-2xl shadow-lg p-6 border-2 hover:border-accent-muted dark:hover:border-accent transition-all hover:shadow-xl group ${
+                    cls.isDemo ? 'border-dashed border-amber-300 dark:border-amber-700 pb-14' : 'border-transparent'
+                  }`}
                 >
                   <div className="flex justify-between items-start mb-3">
                     <h3 className="text-xl font-bold text-gray-900 dark:text-white group-hover:text-accent transition-colors">
@@ -670,21 +717,35 @@ export default function TeacherDashboard() {
                         </span>
                       )}
                     </h3>
-                    <span className="px-3 py-1 bg-accent-light dark:bg-accent-light/30 text-accent-hover dark:text-accent-muted text-xs font-mono font-bold rounded-lg">
-                      {cls.joinCode}
-                    </span>
+                    {cls.isDemo ? (
+                      <SampleDataBadge className="shrink-0" />
+                    ) : (
+                      <span className="px-3 py-1 bg-accent-light dark:bg-accent-light/30 text-accent-hover dark:text-accent-muted text-xs font-mono font-bold rounded-lg">
+                        {cls.joinCode}
+                      </span>
+                    )}
                   </div>
                   {(cls.subject || cls.grade || cls.section) && (
-                    <p className="text-sm text-gray-500 dark:text-gray-400 mb-3">
+                    <p className="text-sm text-gray-600 dark:text-gray-400 mb-3">
                       {[cls.subject, cls.grade, cls.section].filter(Boolean).join(' • ')}
                     </p>
                   )}
                   <div className="flex flex-wrap gap-4 text-sm text-gray-600 dark:text-gray-400">
-                    <span><Users className="inline w-3.5 h-3.5 mr-1 -mt-0.5" aria-hidden />{cls._count.members} students</span>
+                    <span><Users className="inline w-3.5 h-3.5 mr-1 -mt-0.5" aria-hidden />{cls._count.members} {cls.isDemo ? 'sample students' : 'students'}</span>
                     <span><ClipboardList className="inline w-3.5 h-3.5 mr-1 -mt-0.5" aria-hidden />{cls._count.assignments} assignments</span>
                     <span><Swords className="inline w-3.5 h-3.5 mr-1 -mt-0.5" aria-hidden />{cls._count.competitions} scheduled games</span>
                   </div>
                 </Link>
+                {cls.isDemo && (
+                  <button
+                    onClick={deleteDemo}
+                    disabled={demoBusy}
+                    className="absolute bottom-4 left-6 inline-flex items-center gap-1.5 text-xs font-semibold text-gray-600 dark:text-gray-400 hover:text-red-700 dark:hover:text-red-400 disabled:opacity-60"
+                  >
+                    <Trash2 className="w-3.5 h-3.5" aria-hidden /> {demoBusy ? 'Deleting…' : 'Delete demo class'}
+                  </button>
+                )}
+                </div>
               ))}
             </div>
           )}
@@ -696,7 +757,7 @@ export default function TeacherDashboard() {
           <div className="bg-white dark:bg-gray-800 rounded-2xl shadow-lg p-6">
             <h2 className="text-xl font-bold mb-4 text-gray-900 dark:text-white"><ClipboardList className="inline w-5 h-5 mr-1.5 -mt-1 text-accent" aria-hidden /> Upcoming Assignments</h2>
             {data.upcomingAssignments.length === 0 ? (
-              <p className="text-gray-500 dark:text-gray-400 text-center py-6">No upcoming assignments</p>
+              <p className="text-gray-600 dark:text-gray-400 text-center py-6">No upcoming assignments</p>
             ) : (
               <div className="space-y-3">
                 {data.upcomingAssignments.map((a) => (
@@ -712,15 +773,18 @@ export default function TeacherDashboard() {
                     <div className="flex justify-between items-start">
                       <div>
                         <h4 className="font-semibold text-gray-900 dark:text-white">{a.title}</h4>
-                        <p className="text-xs text-gray-500 dark:text-gray-400">{a.classroom}</p>
+                        <p className="text-xs text-gray-600 dark:text-gray-400">
+                          {a.classroom}
+                          {a.isDemo && <SampleDataBadge className="ml-2" />}
+                        </p>
                       </div>
-                      <span className="text-xs font-semibold text-green-600">
+                      <span className="text-xs font-semibold text-green-700 dark:text-green-500">
                         {a.completedCount}/{a.totalStudents} done
                       </span>
                     </div>
                     {a.dueDate && (
-                      <p className={`text-xs mt-1 ${a.isOverdue ? 'text-red-600 font-semibold' : 'text-gray-400'}`}>
-                        {a.isOverdue ? 'OVERDUE' : 'Due'}: {new Date(a.dueDate).toLocaleDateString()}
+                      <p className={`text-xs mt-1 ${a.isOverdue ? 'text-red-700 dark:text-red-400 font-semibold' : 'text-gray-600 dark:text-gray-400'}`}>
+                        {a.isOverdue ? 'Overdue' : 'Due'}: {new Date(a.dueDate).toLocaleDateString()}
                       </p>
                     )}
                   </Link>
@@ -733,7 +797,7 @@ export default function TeacherDashboard() {
           <div className="bg-white dark:bg-gray-800 rounded-2xl shadow-lg p-6">
             <h2 className="text-xl font-bold mb-4 text-gray-900 dark:text-white"><FileText className="inline w-5 h-5 mr-1.5 -mt-1 text-accent" aria-hidden /> Recent Submissions</h2>
             {data.recentSubmissions.length === 0 ? (
-              <p className="text-gray-500 dark:text-gray-400 text-center py-6">No submissions yet</p>
+              <p className="text-gray-600 dark:text-gray-400 text-center py-6">No submissions yet</p>
             ) : (
               <div className="space-y-3">
                 {data.recentSubmissions.slice(0, 8).map((s) => (
@@ -746,7 +810,10 @@ export default function TeacherDashboard() {
                         <p className="font-medium text-sm text-gray-900 dark:text-white truncate group-hover:text-accent-hover group-hover:underline">
                           {s.studentName}
                         </p>
-                        <p className="text-xs text-gray-500 dark:text-gray-400 truncate">{s.assignmentTitle}</p>
+                        <p className="text-xs text-gray-600 dark:text-gray-400 truncate">
+                          {s.assignmentTitle}
+                          {s.isDemo && <SampleDataBadge className="ml-2" />}
+                        </p>
                       </button>
                       <div className="text-right shrink-0">
                         {s.score !== null && (
@@ -755,7 +822,7 @@ export default function TeacherDashboard() {
                           </span>
                         )}
                         {s.completedAt && (
-                          <p className="text-xs text-gray-400">
+                          <p className="text-xs text-gray-600 dark:text-gray-400">
                             {new Date(s.completedAt).toLocaleDateString()}
                           </p>
                         )}
@@ -775,7 +842,7 @@ export default function TeacherDashboard() {
                       href={`/teacher/classroom/${s.classroomId}?tab=assignments`}
                       className="mt-1 inline-block text-xs font-medium text-accent hover:text-accent-hover hover:underline"
                     >
-                      View all in class →
+                      View all in class
                     </Link>
                   </div>
                 ))}
@@ -787,46 +854,62 @@ export default function TeacherDashboard() {
         {/* Scheduled class games */}
         {data.upcomingCompetitions.length > 0 && (
           <div className="mt-8 bg-white dark:bg-gray-800 rounded-2xl shadow-lg p-6">
-            <h2 className="text-xl font-bold mb-4 text-gray-900 dark:text-white"><Swords className="inline w-5 h-5 mr-1.5 -mt-1 text-accent" aria-hidden /> Scheduled class games</h2>
+            <div className="flex items-center justify-between gap-3 mb-4">
+              <h2 className="text-xl font-bold text-gray-900 dark:text-white"><Swords className="inline w-5 h-5 mr-1.5 -mt-1 text-accent" aria-hidden /> Scheduled class games</h2>
+              <Link href="/teacher/games?mode=scheduled" className="text-sm font-semibold text-accent hover:text-accent-hover hover:underline">
+                All class games
+              </Link>
+            </div>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-              {data.upcomingCompetitions.map((c) => (
-                <div key={c.id} className="p-4 rounded-xl border border-accent-light dark:border-accent-light bg-accent-subtle dark:bg-accent-light/10">
-                  <div className="flex justify-between items-start">
-                    <div>
-                      <h4 className="font-semibold text-gray-900 dark:text-white">{c.title}</h4>
-                      <p className="text-xs text-gray-500 dark:text-gray-400">{c.classroom.name} • {c.topicSlug}</p>
+              {data.upcomingCompetitions.map((c) => {
+                const st = competitionStatusLabel(c.status)
+                return (
+                  <Link
+                    key={c.id}
+                    href={`/teacher/classroom/${c.classroomId}?tab=work&view=competitions`}
+                    className="block p-4 rounded-xl border border-accent-light dark:border-accent-light/40 bg-accent-subtle dark:bg-accent-light/10 hover:border-accent transition-colors"
+                  >
+                    <div className="flex justify-between items-start gap-2">
+                      <div>
+                        <h4 className="font-semibold text-gray-900 dark:text-white">{c.title}</h4>
+                        <p className="text-xs text-gray-600 dark:text-gray-400">
+                          {c.classroom.name} · {c.topicTitle ?? 'Class game'}
+                          {c.isDemo && <SampleDataBadge className="ml-2" />}
+                        </p>
+                      </div>
+                      <span className={`shrink-0 px-2 py-1 rounded-lg text-xs font-semibold ${TONE_CHIP[st.tone]}`}>
+                        {st.label}
+                      </span>
                     </div>
-                    <span className={`px-2 py-1 rounded-lg text-xs font-bold ${
-                      c.status === 'ACTIVE' ? 'bg-green-100 text-green-700' : 'bg-yellow-100 text-yellow-700'
-                    }`}>
-                      {c.status}
-                    </span>
-                  </div>
-                  <p className="text-xs text-gray-500 dark:text-gray-400 mt-2">
-                    {new Date(c.scheduledAt).toLocaleString()} — {new Date(c.endsAt).toLocaleString()}
-                  </p>
-                  <p className="text-xs text-gray-400 mt-1">{c._count.participants} participants</p>
-                </div>
-              ))}
+                    <p className="text-xs text-gray-600 dark:text-gray-400 mt-2">
+                      {new Date(c.scheduledAt).toLocaleString([], { dateStyle: 'medium', timeStyle: 'short' })} to{' '}
+                      {new Date(c.endsAt).toLocaleTimeString([], { timeStyle: 'short' })}
+                    </p>
+                    <p className="text-xs text-gray-600 dark:text-gray-400 mt-1">{c._count.participants} participants</p>
+                  </Link>
+                )
+              })}
             </div>
           </div>
         )}
         {/* Teacher Tools */}
         <div className="mt-8">
           <div className="flex items-center justify-between mb-4">
-            <h2 className="text-2xl font-bold text-gray-900 dark:text-white"><Wrench className="inline w-6 h-6 mr-1.5 -mt-1 text-accent" aria-hidden /> Teacher Tools</h2>
+            <h2 className="text-2xl font-bold text-gray-900 dark:text-white"><Wrench className="inline w-6 h-6 mr-1.5 -mt-1 text-accent" aria-hidden /> Teacher tools</h2>
             <Link
               href="/teacher/tools"
               className="text-sm font-semibold text-accent hover:text-accent-hover transition-colors"
             >
-              Open All Tools →
+              Open all tools
             </Link>
           </div>
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4">
             {[
               { icon: PenLine, label: 'FRQ Grader', href: '/teacher/tools?tab=frq-grader' },
               { icon: Layers, label: 'Flashcards', href: '/teacher/tools?tab=flashcards' },
-              { icon: Swords, label: 'Class games', href: '/teacher/lobby' },
+              { icon: Swords, label: 'Class games', href: '/teacher/games' },
+              { icon: Trophy, label: 'Class battles', href: '/teacher/battles' },
+              { icon: Mail, label: 'Messages', href: '/teacher/messages' },
               { icon: BookOpen, label: 'Content Library', href: '/teacher/content' },
               { icon: Presentation, label: 'Slide Library', href: '/teacher/slides' },
               { icon: Film, label: 'Video lessons', href: '/teacher/videos' },
@@ -851,17 +934,17 @@ export default function TeacherDashboard() {
       <FocusTrapDialog
         open={showCreateModal}
         onClose={() => setShowCreateModal(false)}
-        title="Create New Classroom"
+        title="Create a new class"
       >
         <div className="p-8">
-          <h2 className="text-2xl font-bold mb-6 text-gray-900 dark:text-white">Create New Classroom</h2>
+          <h2 className="text-2xl font-bold mb-6 text-gray-900 dark:text-white">Create a new class</h2>
           <div className="space-y-4">
             <div>
               <label
                 htmlFor="new-classroom-name"
                 className="block text-sm font-semibold text-gray-700 dark:text-gray-300 mb-1"
               >
-                Classroom Name *
+                Class name *
               </label>
               <input
                 id="new-classroom-name"
@@ -911,7 +994,7 @@ export default function TeacherDashboard() {
                 htmlFor="new-classroom-section"
                 className="block text-sm font-semibold text-gray-700 dark:text-gray-300 mb-1"
               >
-                Section / period <span className="font-normal text-gray-400">(optional)</span>
+                Section / period <span className="font-normal text-gray-600 dark:text-gray-400">(optional)</span>
               </label>
               <input
                 id="new-classroom-section"
@@ -929,7 +1012,7 @@ export default function TeacherDashboard() {
                   htmlFor="new-classroom-school"
                   className="block text-sm font-semibold text-gray-700 dark:text-gray-300 mb-1"
                 >
-                  School <span className="font-normal text-gray-400">(optional)</span>
+                  School <span className="font-normal text-gray-600 dark:text-gray-400">(optional)</span>
                 </label>
                 <select
                   id="new-classroom-school"
@@ -940,7 +1023,7 @@ export default function TeacherDashboard() {
                   <option value="">No school</option>
                   {schools.map((s) => (
                     <option key={s.id} value={s.id}>
-                      {s.name}{s.district ? ` — ${s.district}` : ''}
+                      {s.name}{s.district ? ` (${s.district})` : ''}
                     </option>
                   ))}
                 </select>
@@ -981,11 +1064,17 @@ export default function TeacherDashboard() {
               disabled={!newClass.name.trim() || creating}
               className="flex-1 px-6 py-3 bg-accent text-accent-foreground font-semibold rounded-xl hover:bg-accent-hover disabled:opacity-50 disabled:cursor-not-allowed transition-all"
             >
-              {creating ? 'Creating...' : 'Create Classroom'}
+              {creating ? 'Creating…' : 'Create class'}
             </button>
           </div>
         </div>
       </FocusTrapDialog>
+
+      <QuickAssign
+        open={assignOpen}
+        onClose={() => setAssignOpen(false)}
+        classrooms={data.classrooms.map((c) => ({ id: c.id, name: c.name, isDemo: c.isDemo }))}
+      />
 
       <StudentReportModal
         open={!!reportFor}

@@ -73,7 +73,10 @@ export default function PrivacyPage() {
             Types of cookies we use:
           </p>
           <ul className="list-disc pl-6 mt-2">
-            <li><strong>Essential Cookies:</strong> Required for basic Service functionality</li>
+            <li><strong>Essential Cookies:</strong> Required for basic Service functionality. This includes a
+              random guest key, kept for 30 days, that lets someone play a friend&apos;s challenge link without an
+              account and save the result if they sign up. We store only a scrambled (hashed) form of the key and
+              collect no other personal information from guests; unclaimed guest results are deleted after 45 days.</li>
             <li><strong>Analytics Cookies:</strong> Help us understand user behavior and improve the Service</li>
             <li><strong>Preference Cookies:</strong> Remember your settings (e.g., dark mode, language)</li>
           </ul>

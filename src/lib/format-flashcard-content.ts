@@ -6,9 +6,12 @@
 export function formatFlashcardContent(content: string): string {
   if (!content) return content
 
-  // If content already has LaTeX delimiters, return as-is
+  // Content with LaTeX delimiters was written by hand: its math spans are
+  // final. Only raw sub/superscript notation left in the plain text between
+  // them is typeset ("**$\pi$** … Split at 0: ∫_{-∞}^0 + $\int_0^\infty$"
+  // showed the literal "_{-∞}^0" while the rest of the card was KaTeX).
   if (content.includes('$') || content.includes('\\[') || content.includes('\\(')) {
-    return content
+    return formatMixedContent(content)
   }
 
   // A `$$…$$` span cannot be closed across a blank line — remark-math ends the
@@ -21,6 +24,106 @@ export function formatFlashcardContent(content: string): string {
     .split(/\n[ \t]*\n/)
     .map(formatBlock)
     .join('\n\n')
+}
+
+/**
+ * Split hand-written content into protected spans (math, inline code) and the
+ * plain text between them. Returns null when the `$` delimiters do not pair
+ * up (bare currency such as "costs $5"), so the caller leaves the card alone.
+ */
+function splitProtected(content: string): { text: string; protectedSpan: boolean }[] | null {
+  const out: { text: string; protectedSpan: boolean }[] = []
+  let plain = ''
+  let i = 0
+  const push = (text: string) => {
+    if (plain) { out.push({ text: plain, protectedSpan: false }); plain = '' }
+    out.push({ text, protectedSpan: true })
+  }
+  while (i < content.length) {
+    const c = content[i]
+    if (c === '\\' && (content[i + 1] === '(' || content[i + 1] === '[')) {
+      const close = content.indexOf(content[i + 1] === '(' ? '\\)' : '\\]', i + 2)
+      if (close === -1) return null
+      push(content.slice(i, close + 2))
+      i = close + 2
+      continue
+    }
+    if (c === '\\') { plain += content.slice(i, i + 2); i += 2; continue }
+    if (c === '`') {
+      const close = content.indexOf('`', i + 1)
+      if (close === -1) return null
+      push(content.slice(i, close + 1))
+      i = close + 1
+      continue
+    }
+    if (c === '$') {
+      const delim = content[i + 1] === '$' ? '$$' : '$'
+      let j = i + delim.length
+      let close = -1
+      while (j < content.length) {
+        if (content[j] === '\\') { j += 2; continue }
+        if (content.startsWith(delim, j)) { close = j; break }
+        j++
+      }
+      if (close === -1) return null
+      push(content.slice(i, close + delim.length))
+      i = close + delim.length
+      continue
+    }
+    plain += c
+    i++
+  }
+  if (plain) out.push({ text: plain, protectedSpan: false })
+  return out
+}
+
+/**
+ * A base symbol followed by one or more raw `_`/`^` groups: `∫_{-∞}^0`,
+ * `x^2`, `K_{sp}`, `e^{-kt}`. The base may not continue a word, so
+ * `snake_case` and `file_name` are never touched.
+ */
+const RAW_SCRIPT_TOKEN = /(?<![A-Za-z0-9_.\\])(?:\d+(?:\.\d+)?|[A-Za-z∫∑∏πθλμσΔ])(?:[_^](?:\{[^{}$\n]{1,24}\}|\([^()$\n]{1,12}\)|[-−+]?(?:\d{1,3}|[A-Za-z]|∞)))+(?![A-Za-z0-9_])/g
+
+const SYMBOL_TEX: Record<string, string> = {
+  '∫': '\\int ', '∑': '\\sum ', '∏': '\\prod ', 'π': '\\pi ', 'θ': '\\theta ', 'λ': '\\lambda ',
+  'μ': '\\mu ', 'σ': '\\sigma ', 'Δ': '\\Delta ', '∞': '\\infty ', '−': '-',
+}
+
+function rawScriptToTex(token: string): string | null {
+  let tex = token
+    .replace(/[∫∑∏πθλμσΔ∞−]/g, (ch) => SYMBOL_TEX[ch])
+    .replace(/\^\(([^()]+)\)/g, '^{$1}')
+    .replace(/_\(([^()]+)\)/g, '_{$1}')
+    .replace(/\s+(?=[_^}])/g, '')
+    .trim()
+  // multi-character bare scripts need braces: x^-1 → x^{-1}
+  tex = tex.replace(/([_^])([-+]?[A-Za-z0-9]{2,})/g, '$1{$2}').replace(/([_^])\\infty\s?/g, '$1{\\infty}')
+  let depth = 0
+  for (const ch of tex) {
+    if (ch === '{') depth++
+    else if (ch === '}' && --depth < 0) return null
+  }
+  return depth === 0 ? tex : null
+}
+
+/** Typeset raw sub/superscript tokens in the plain parts of hand-written content. */
+function formatMixedContent(content: string): string {
+  if (!/[_^]/.test(content)) return content
+  const parts = splitProtected(content)
+  if (!parts) return content
+  let changed = false
+  const out = parts.map((p) => {
+    if (p.protectedSpan || !/[_^]/.test(p.text)) return p.text
+    // escaped currency (\$5) belongs to prose the author already controls
+    if (p.text.includes('\\$')) return p.text
+    return p.text.replace(RAW_SCRIPT_TOKEN, (tok) => {
+      const tex = rawScriptToTex(tok)
+      if (!tex) return tok
+      changed = true
+      return `$${tex}$`
+    })
+  })
+  return changed ? out.join('') : content
 }
 
 /** Markdown emphasis / inline code: prose by definition, never math. */
@@ -300,6 +403,11 @@ function convertToLatex(eq: string): string {
   return latex
 }
 
+const UNIT_WORD = '(?:m|s|kg|g|mg|mol|mmol|L|mL|dL|J|kJ|N|C|V|W|K|Pa|kPa|atm|Hz|min|h|hr|cm|mm|km|nm|M|eV|day|yr)'
+// Two single letters ("L/g", "h/g") are usually a ratio of variables; only the
+// common single-letter units count.
+const UNIT_RATIO = new RegExp(`^(?=\\w{2,}\\/|.*\\/\\w{2,}$|(?:m|N|J|C|V|M)\\/(?:s|m)$)${UNIT_WORD}\\/${UNIT_WORD}$`)
+
 /**
  * Handle simpler patterns (variables, superscripts, subscripts) that don't need full equation treatment
  */
@@ -326,6 +434,9 @@ function formatSimplePatterns(content: string): string {
   
   // Then wrap fractions that aren't already in LaTeX
   formatted = formatted.replace(fractionPattern, (match) => {
+    // A unit ("g/mol", "m/s", "C/mol") is upright text; typesetting it made
+    // italic variables.
+    if (UNIT_RATIO.test(match)) return match
     const beforeMatch = formatted.substring(0, formatted.indexOf(match))
     const openDollars = (beforeMatch.match(/\$/g) || []).length
     if (openDollars % 2 === 1) return match

@@ -338,7 +338,7 @@ function FlashcardSection({ m }: { m: StudentMetrics }) {
         <div role="alert" className="mb-4 flex items-start gap-2 rounded-xl border border-amber-200 bg-amber-50 p-3 text-sm text-amber-800 dark:border-amber-800 dark:bg-amber-900/20 dark:text-amber-300">
           <AlertTriangle className="mt-0.5 w-4 h-4 shrink-0" aria-hidden />
           <span>
-            <strong>Rushing:</strong> Rating cards in under 2 s on average — may be tapping through.
+            <strong>Rushing:</strong> Rating cards in under 2 s on average. They may be tapping through.
           </span>
         </div>
       )}
@@ -440,7 +440,7 @@ function LessonsSection({ m }: { m: StudentMetrics }) {
       <h3 className="mt-6 mb-2 text-sm font-semibold text-gray-900 dark:text-white">Weakest areas</h3>
       {m.weakAreas.length === 0 ? (
         <p className="text-sm text-gray-500 dark:text-gray-400">
-          An area is ranked once it has at least 5 answers{q.total.answered === 0 ? '' : ' — none do yet in this range'}.
+          An area is ranked once it has at least 5 answers{q.total.answered === 0 ? '' : '; none do yet in this range'}.
         </p>
       ) : (
         <div className="overflow-x-auto">
@@ -522,7 +522,7 @@ function LessonsSection({ m }: { m: StudentMetrics }) {
               {showAll ? 'Show fewer' : `Show all ${m.lessons.length} lessons`}
             </button>
           )}
-          <p className="mt-2 text-[11px] text-gray-400 dark:text-gray-500">✓ = cleared by an exit quiz at 80% or better.</p>
+          <p className="mt-2 text-[11px] text-gray-600 dark:text-gray-400">✓ = cleared by an exit quiz at 80% or better.</p>
         </>
       )}
     </Card>
@@ -704,7 +704,7 @@ function StudentStudyReport() {
             <FlashcardSection m={m} />
             <LessonsSection m={m} />
             {data?.quizResults && (
-              <Card id="quiz-results" title="Entrance & exit quizzes" icon={ClipboardList} subtitle="Scores by topic, all time — not affected by the filters above.">
+              <Card id="quiz-results" title="Entrance & exit quizzes" icon={ClipboardList} subtitle="Scores by topic, all time. Not affected by the filters above.">
                 <QuizResultsSections
                   students={[{ userId: data.student.id, name, ...data.quizResults }]}
                   showStudent={false}
@@ -713,7 +713,7 @@ function StudentStudyReport() {
               </Card>
             )}
             {m.mcat && <McatSection mcat={m.mcat} />}
-            <p className="text-[11px] text-gray-400 dark:text-gray-500">
+            <p className="text-[11px] text-gray-600 dark:text-gray-400">
               Generated {new Date(m.generatedAt).toLocaleString()}. {rangeLabel}, {scopeLabel.toLowerCase()}.
             </p>
           </div>

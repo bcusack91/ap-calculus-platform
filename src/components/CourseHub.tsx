@@ -16,6 +16,7 @@ import { classPlanCourse } from '@/lib/class-plan-config'
 import { courseDiagnosticForHref } from '@/lib/student-courses'
 import { courseJsonLd } from '@/lib/jsonld'
 import { courseHubPaths } from '@/data/course-metadata'
+import CourseToolGrid from '@/components/CourseToolGrid'
 
 export type HubIconName =
   | 'lessons'
@@ -519,6 +520,9 @@ export function CourseHub(props: CourseHubProps) {
         </section>
       )}
 
+      {/* The course's tools as Learn / Practice / Test / Track (src/lib/course-nav.ts). */}
+      <CourseToolGrid courseSlug={props.courseSlug} />
+
       <section className="container pb-12">
         <div className="mx-auto max-w-5xl">
           <h2 className="sr-only">All {props.courseName} features</h2>
@@ -533,7 +537,7 @@ export function CourseHub(props: CourseHubProps) {
                   <div className={`flex h-12 w-12 items-center justify-center rounded-xl bg-gradient-to-r text-white ${f.color}`}>
                     <HubIcon name={f.icon} />
                   </div>
-                  <span className="text-xs font-medium text-gray-400">{f.stats}</span>
+                  <span className="text-xs font-medium text-gray-600 dark:text-gray-400">{f.stats}</span>
                 </div>
                 <h3 className={`mb-1 text-lg font-bold text-gray-900 dark:text-white ${a.cardHover}`}>{f.title}</h3>
                 <p className="text-sm text-gray-600 dark:text-gray-400">{f.description}</p>

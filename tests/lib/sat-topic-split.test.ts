@@ -59,7 +59,9 @@ describe('SAT one-hour topics', () => {
         const data = await getInteractiveLessonData(t.slug, p)
         expect(data!.topicSlug).toBe(t.slug)
         const text = data!.sections.map((s) => (typeof s.content === 'string' ? s.content : '')).join('\n')
-        expect(text).toContain(`**Part ${p} of ${cfg!.parts.length} — `)
+        // Opener separator is a colon (generated) or the legacy em dash (authored); the
+        // lesson engine strips this line before display either way.
+        expect(text).toMatch(new RegExp(`\\*\\*Part ${p} of ${cfg!.parts.length}(:| —) `))
         expect(text).not.toMatch(/Part \d+ of 7/)
         // A part's summary is numbered as the part is.
         const summary = text.match(/^## Part (\d+) Summary/m)
@@ -160,7 +162,10 @@ describe('SAT Reading and Writing one-hour topics', () => {
       for (let p = 1; p <= 3; p++) {
         const data = await getInteractiveLessonData(t.slug, p)
         const text = data!.sections.map((s) => (typeof s.content === 'string' ? s.content : '')).join('\n')
-        expect(text, `${t.slug} part ${p}`).toContain(`**Part ${p} of 3 — ${cfg.parts[p - 1].title}**`)
+        expect(
+          [`**Part ${p} of 3: ${cfg.parts[p - 1].title}**`, `**Part ${p} of 3 — ${cfg.parts[p - 1].title}**`].some((h) => text.includes(h)),
+          `${t.slug} part ${p}`,
+        ).toBe(true)
         expect(text.match(/^# (?!#)(.*)$/m)?.[1], `${t.slug} part ${p}`).toBe(t.title)
         const ids = data!.sections.map((s) => s.id)
         expect(new Set(ids).size).toBe(ids.length)

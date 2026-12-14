@@ -352,7 +352,7 @@ export default function ActFullLengthHome() {
         </div>
 
         <p className="mt-4 text-center text-xs text-gray-500 dark:text-gray-400">
-          Short on time? Try the <Link href="/act-practice" className="font-medium text-accent hover:underline">60-question practice test</Link> or build a set in the{' '}
+          Short on time? Build a timed set in the{' '}
           <Link href="/act/qbank" className="font-medium text-accent hover:underline">ACT question bank</Link>.
         </p>
 

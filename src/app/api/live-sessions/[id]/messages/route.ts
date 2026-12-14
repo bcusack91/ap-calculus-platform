@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from 'next/server'
 import { auth } from '@/lib/auth'
 import { prisma } from '@/lib/prisma'
 import { mutedList, touchAttendance } from '@/lib/live-session'
+import { publicDisplayName, studentPublicName, PUBLIC_NAME_SELECT } from '@/lib/display-name'
 
 interface Ctx { params: Promise<{ id: string }> }
 
@@ -15,7 +16,7 @@ async function sessionAccess(sessionId: string, userId: string) {
     select: { id: true, status: true, mutedUserIds: true, classroomId: true, teacherId: true, classroom: { select: { teacherId: true } } },
   })
   if (!live) return null
-  const user = await prisma.user.findUnique({ where: { id: userId }, select: { name: true, role: true } })
+  const user = await prisma.user.findUnique({ where: { id: userId }, select: PUBLIC_NAME_SELECT })
   const isTeacher =
     live.classroom.teacherId === userId ||
     user?.role === 'ADMIN' ||
@@ -30,7 +31,8 @@ async function sessionAccess(sessionId: string, userId: string) {
     })
     if (!member?.isActive) return null
   }
-  return { live, isTeacher, userName: user?.name || 'Student' }
+  // Chat names are seen by classmates: alias / first name for students (W3).
+  return { live, isTeacher, userName: isTeacher ? user?.name || 'Teacher' : studentPublicName(user) }
 }
 
 /**
@@ -60,8 +62,15 @@ export async function GET(req: NextRequest, { params }: Ctx) {
     select: { id: true, userId: true, userName: true, body: true, hidden: true, createdAt: true },
   })
 
+  // Rows written before the no-last-names rule stored full names: classmates
+  // get the first word only (the teacher's own messages keep their name).
+  const teacherIds = new Set([access.live.teacherId, access.live.classroom.teacherId])
+  const visible = access.isTeacher
+    ? messages
+    : messages.map((m) => (teacherIds.has(m.userId) ? m : { ...m, userName: publicDisplayName(m.userName, 'Student') }))
+
   return NextResponse.json({
-    messages,
+    messages: visible,
     sessionStatus: access.live.status,
     youAreMuted: mutedList(access.live.mutedUserIds).includes(session.user.id),
   }, { headers: { 'Cache-Control': 'private, no-store' } })

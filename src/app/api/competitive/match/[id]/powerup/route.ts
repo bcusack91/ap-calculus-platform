@@ -3,7 +3,7 @@ import { auth } from '@/lib/auth';
 import { prisma } from '@/lib/prisma';
 import { z } from 'zod';
 import { parseBody } from '@/lib/validations';
-import { publicDisplayName } from '@/lib/display-name';
+import { studentPublicName, PUBLIC_NAME_SELECT } from '@/lib/display-name';
 import {
   POWER_UPS,
   emptyPlayerPowerUps,
@@ -82,8 +82,8 @@ export async function POST(
           gameMode: true,
           player1Id: true,
           player2Id: true,
-          player1: { select: { name: true } },
-          player2: { select: { name: true } },
+          player1: { select: PUBLIC_NAME_SELECT },
+          player2: { select: PUBLIC_NAME_SELECT },
           gameData: true,
         },
       });
@@ -117,11 +117,11 @@ export async function POST(
       let fiftyFifty: { questionIndex: number; eliminated: number[] } | null = null;
 
       const myName = isPlayer1
-        ? publicDisplayName(match.player1.name, 'Opponent')
-        : publicDisplayName(match.player2.name, 'Opponent');
+        ? studentPublicName(match.player1, 'Opponent')
+        : studentPublicName(match.player2, 'Opponent');
       const theirName = isPlayer1
-        ? publicDisplayName(match.player2.name, 'Opponent')
-        : publicDisplayName(match.player1.name, 'Opponent');
+        ? studentPublicName(match.player2, 'Opponent')
+        : studentPublicName(match.player1, 'Opponent');
       const makeEffect = (from: string) => ({
         id: `${powerUpId}-${now}-${Math.random().toString(36).slice(2, 8)}`,
         type: def.id,

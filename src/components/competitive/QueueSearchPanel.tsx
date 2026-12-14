@@ -2,6 +2,14 @@
 
 import { useEffect, useState, type ReactNode } from 'react'
 import { Search } from 'lucide-react'
+import { GHOST_FALLBACK_AFTER_MS } from '@/lib/ghosts/run'
+
+/**
+ * W10: seconds in the public queue before the server starts a recorded run
+ * (ghost, rated) or the AI Rival (unrated) on its own. Speed Race and
+ * Accuracy Challenge only.
+ */
+export const SCRIPTED_FALLBACK_AFTER_SEC = GHOST_FALLBACK_AFTER_MS / 1000
 
 /** Seconds in queue before we surface the "no opponent yet" fallback. */
 export const QUEUE_FALLBACK_AFTER_SEC = 45
@@ -58,7 +66,7 @@ interface QueueSearchPanelProps {
   onCancel: () => void
   /**
    * Extra actions rendered once the fallback threshold passes (e.g. a
-   * "practice vs AI instead" button). The hint text always appears.
+   * "Play a practice bot" button). The hint text always appears.
    */
   fallback?: ReactNode
   /**
@@ -68,6 +76,11 @@ interface QueueSearchPanelProps {
    * students aren't left waiting on a near-impossible pairing.
    */
   fallbackAfterSec?: number
+  /**
+   * W10: this queue falls back to a recorded run or the AI Rival after ~20 s
+   * (the server does it; this only says so up front).
+   */
+  scriptedFallback?: boolean
 }
 
 /**
@@ -75,7 +88,7 @@ interface QueueSearchPanelProps {
  * animated pulse, live elapsed time, and — after ~45s — an honest fallback
  * pointing at ways to play that don't need a concurrent opponent.
  */
-export default function QueueSearchPanel({ position, estimatedWait, onCancel, fallback, fallbackAfterSec = QUEUE_FALLBACK_AFTER_SEC }: QueueSearchPanelProps) {
+export default function QueueSearchPanel({ position, estimatedWait, onCancel, fallback, fallbackAfterSec = QUEUE_FALLBACK_AFTER_SEC, scriptedFallback = false }: QueueSearchPanelProps) {
   const elapsed = useQueueElapsed(true)
   const showFallback = elapsed >= fallbackAfterSec
 
@@ -94,10 +107,24 @@ export default function QueueSearchPanel({ position, estimatedWait, onCancel, fa
         {estimatedWait !== undefined && <> · Est. wait ~{estimatedWait}s</>}
       </p>
 
+      {scriptedFallback && !showFallback && (
+        <p data-qa="scripted-fallback-hint" className="mx-auto mt-3 max-w-md text-xs text-muted-foreground">
+          {elapsed < SCRIPTED_FALLBACK_AFTER_SEC ? (
+            <>
+              No one free in {SCRIPTED_FALLBACK_AFTER_SEC - elapsed}s? You&apos;ll play a recorded run by another
+              student (rated), or your AI Rival (unrated) if there isn&apos;t one.
+            </>
+          ) : (
+            <>Finding a recorded run or your AI Rival…</>
+          )}
+        </p>
+      )}
+
       {showFallback && (
         <div className="mx-auto mt-4 max-w-md rounded-xl border border-amber-200 bg-amber-50 p-3 text-sm text-amber-800 dark:border-amber-700/50 dark:bg-amber-900/20 dark:text-amber-300">
-          No opponent yet — matchmaking depends on who&apos;s online right now. You can keep
-          waiting, practice vs AI, or send an async challenge link a friend can play later.
+          No opponent yet. Matchmaking depends on who&apos;s online right now. You can keep
+          waiting, play a labelled practice bot (it doesn&apos;t change your rating), or send a
+          challenge link a friend can play later.
         </div>
       )}
       {showFallback && fallback}

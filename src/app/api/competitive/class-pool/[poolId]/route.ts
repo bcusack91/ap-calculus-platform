@@ -10,6 +10,7 @@ import {
   leavePool,
   tickPool,
 } from '@/lib/class-pool-server'
+import { requirePlayableName } from '@/lib/name-gate-server'
 
 interface Ctx { params: Promise<{ poolId: string }> }
 
@@ -52,6 +53,9 @@ export async function POST(req: NextRequest, { params }: Ctx): Promise<NextRespo
   try { action = (JSON.parse(raw || '{}') as { action?: unknown }).action } catch { /* bad body */ }
 
   if (action === 'join') {
+    // W3: a flagged/inappropriate public name must be changed before playing.
+    const nameGate = await requirePlayableName(ctx.userId)
+    if (nameGate) return nameGate
     const result = await joinPool(ctx.pool, ctx.userId)
     if (result.status === 'closed') return NextResponse.json({ error: 'This class match has ended.', ...result }, { status: 410 })
     if (result.status === 'in_other_match') {

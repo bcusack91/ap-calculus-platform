@@ -142,3 +142,112 @@ export const courseHubPaths: Record<string, string> = {
 export function getCourseHref(slug: string): string {
   return courseHubPaths[slug] ?? `/courses/${slug}`
 }
+
+/**
+ * Display names for every course in `courseMeta`, keyed by DB slug. This is
+ * the ONE course list: the navbar's Courses menu, the mobile menu and the
+ * onboarding course picker all read it through `courseList()`, so a new course
+ * is added here (and in `courseMeta`) once.
+ */
+export const courseNames: Record<string, string> = {
+  'grade-4-math': 'Grade 4 Math',
+  'grade-5-math': 'Grade 5 Math',
+  'grade-6-math': 'Grade 6 Math',
+  'grade-7-math': 'Grade 7 Math',
+  'grade-8-math': 'Grade 8 Math',
+  'pre-algebra': 'Pre-Algebra',
+  'algebra-1': 'Algebra 1',
+  'geometry': 'Geometry',
+  'algebra-2': 'Algebra 2',
+  'ap-precalculus': 'AP Precalculus',
+  'ap-calculus-ab': 'AP Calculus AB',
+  'ap-calculus-bc': 'AP Calculus BC',
+  'ap-statistics': 'AP Statistics',
+  'ap-physics-1': 'AP Physics 1',
+  'ap-physics-2': 'AP Physics 2',
+  'ap-physics-c-mechanics': 'AP Physics C: Mechanics',
+  'ap-physics-c-em': 'AP Physics C: E&M',
+  'ap-chemistry': 'AP Chemistry',
+  'ap-biology': 'AP Biology',
+  'ap-psychology': 'AP Psychology',
+  'organic-chemistry-1': 'Organic Chemistry I',
+  'organic-chemistry-2': 'Organic Chemistry II',
+  'ap-environmental-science': 'AP Environmental Science',
+  'ap-human-geography': 'AP Human Geography',
+  'ap-us-government': 'AP US Government and Politics',
+  'ap-world-history': 'AP World History: Modern',
+  'ap-us-history': 'AP US History',
+  'ap-macroeconomics': 'AP Macroeconomics',
+  'ap-microeconomics': 'AP Microeconomics',
+  'ap-african-american-studies': 'AP African American Studies',
+  'ap-english-literature': 'AP English Literature',
+  'ap-english-language': 'AP English Language',
+  'ap-computer-science-a': 'AP Computer Science A',
+  'ap-computer-science-principles': 'AP CS Principles',
+  'sat-prep': 'SAT Prep',
+  'act-prep': 'ACT Prep',
+  'mcat-prep': 'MCAT Prep',
+  asvab: 'ASVAB',
+}
+
+/**
+ * Exam tracks that have their own hub but are not separate DB courses (the
+ * PSAT shares the SAT course). Listed with the courses in menus and in
+ * onboarding, but NOT counted in COURSE_COUNT (which counts `courseMeta`).
+ */
+const EXAM_TRACKS: CourseListItem[] = [
+  { slug: 'psat', name: 'PSAT/NMSQT', icon: '🎯', description: 'Same skills as the Digital SAT', section: 'Test Prep', href: '/psat' },
+]
+
+export interface CourseListItem {
+  slug: string
+  name: string
+  icon: string
+  description: string
+  section: string
+  href: string
+}
+
+/** Test prep reads in this order everywhere (most-used first). */
+const TEST_PREP_ORDER = ['sat-prep', 'psat', 'act-prep', 'mcat-prep', 'asvab']
+
+/**
+ * Every course (plus exam tracks), grouped in `sectionOrder` and in a stable
+ * order within each section (Test Prep: SAT, PSAT, ACT, MCAT, ASVAB).
+ */
+export function courseList({ includeTracks = true }: { includeTracks?: boolean } = {}): CourseListItem[] {
+  const items: CourseListItem[] = Object.entries(courseMeta).map(([slug, meta]) => ({
+    slug,
+    name: courseNames[slug] ?? slug,
+    icon: meta.icon,
+    description: meta.description,
+    section: meta.section,
+    href: getCourseHref(slug),
+  }))
+  if (includeTracks) items.push(...EXAM_TRACKS)
+  const sectionRank = (s: string) => {
+    const i = sectionOrder.indexOf(s)
+    return i === -1 ? sectionOrder.length : i
+  }
+  const metaOrder = Object.keys(courseMeta)
+  const withinRank = (c: CourseListItem) => {
+    if (c.section === 'Test Prep') {
+      const i = TEST_PREP_ORDER.indexOf(c.slug)
+      return i === -1 ? 999 : i
+    }
+    const i = metaOrder.indexOf(c.slug)
+    return i === -1 ? 999 : i
+  }
+  return items.sort((a, b) => sectionRank(a.section) - sectionRank(b.section) || withinRank(a) - withinRank(b))
+}
+
+/** `courseList()` grouped by section, in `sectionOrder`. Empty sections are dropped. */
+export function courseListBySection(opts?: { includeTracks?: boolean }): { section: string; courses: CourseListItem[] }[] {
+  const groups = new Map<string, CourseListItem[]>()
+  for (const c of courseList(opts)) {
+    const g = groups.get(c.section)
+    if (g) g.push(c)
+    else groups.set(c.section, [c])
+  }
+  return [...groups.entries()].map(([section, courses]) => ({ section, courses }))
+}

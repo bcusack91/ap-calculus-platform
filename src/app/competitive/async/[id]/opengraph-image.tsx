@@ -1,5 +1,5 @@
 import { prisma } from '@/lib/prisma'
-import { publicDisplayName } from '@/lib/display-name'
+import { studentPublicName, PUBLIC_NAME_SELECT } from '@/lib/display-name'
 import { CHALLENGE_GRADIENT, courseCardTheme } from '@/lib/og/course-theme'
 import { renderShareCard } from '@/lib/og/share-card'
 
@@ -67,11 +67,11 @@ export default async function Image({ params }: { params: Promise<{ id: string }
       questionCount: true,
       timeLimit: true,
       challengerScore: true,
-      challenger: { select: { name: true } },
+      challenger: { select: PUBLIC_NAME_SELECT },
     },
   })
 
-  const challengerName = publicDisplayName(challenge?.challenger?.name, 'A friend')
+  const challengerName = studentPublicName(challenge?.challenger, 'A friend')
   const subject = challenge ? topicLabel(challenge.topicSlug) : null
   const score = challenge?.challengerScore ?? null
   const total = challenge?.questionCount ?? null

@@ -125,11 +125,19 @@ export interface ExamPartSpec {
   calculator: boolean
 }
 
+/** Calculator types in the AP calculator policy (Bluebook provides the matching Desmos calculator). */
+export type CalculatorKind = 'graphing' | 'scientific' | 'four-function'
+
 export interface ApExamTools {
   /** Course slug of the reference sheet the real exam provides (ReferenceSheetModal). */
   referenceSheet?: string
   /** A calculator is allowed on every section (unless a part says otherwise). */
   calculator?: boolean
+  /**
+   * The kind of calculator the exam allows, where a calculator is allowed.
+   * Omitted means graphing (Calculus, Precalculus, the sciences, Statistics).
+   */
+  calculatorKind?: CalculatorKind
   /** Separately timed parts within a section, by section id. */
   parts?: Record<string, ExamPartSpec[]>
 }
@@ -160,9 +168,10 @@ const PRECALCULUS_PARTS: Record<string, ExamPartSpec[]> = {
 
 /**
  * Only what the real exam gives students. Courses not listed get no reference
- * sheet and no calculator (Psychology, Economics, Computer Science, the
- * humanities). AP Environmental Science is left out until its calculator
- * policy is confirmed for 2027.
+ * sheet and no calculator (Psychology, Computer Science, the humanities).
+ * May 2027 calculator policy (AP Central, checked Dec 2026): Environmental
+ * Science allows a four-function (with square root) or scientific calculator,
+ * no graphing; Macroeconomics and Microeconomics allow a four-function one.
  */
 export const AP_EXAM_TOOLS: Record<string, ApExamTools> = {
   'ap-calcab': { parts: CALCULUS_PARTS },
@@ -175,6 +184,9 @@ export const AP_EXAM_TOOLS: Record<string, ApExamTools> = {
   'ap-physics-c-mech': { referenceSheet: 'ap-physics-c-mechanics', calculator: true },
   'ap-physics-c-em': { referenceSheet: 'ap-physics-c-em', calculator: true },
   'ap-stats': { referenceSheet: 'ap-statistics', calculator: true },
+  'ap-enviro': { calculator: true, calculatorKind: 'scientific' },
+  'ap-macro': { calculator: true, calculatorKind: 'four-function' },
+  'ap-micro': { calculator: true, calculatorKind: 'four-function' },
 }
 
 export function apExamTools(examKey: string | undefined): ApExamTools {

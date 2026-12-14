@@ -208,7 +208,7 @@ export default function CalendarPage() {
             <HelpLink article={HELP_ARTICLES.studyCalendar} label="How the calendar schedules your work" className="ml-1" />
           </p>
         </div>
-        <Link href="/dashboard?tab=practice" className="text-sm font-medium text-accent hover:underline">Study planner →</Link>
+        <Link href="/tools" className="text-sm font-medium text-accent hover:underline">Study planner →</Link>
       </header>
 
       {/* ── cycle targets ── */}

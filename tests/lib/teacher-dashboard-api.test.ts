@@ -109,21 +109,50 @@ const getDashboard = async () => {
 }
 
 describe('a brand-new teacher', () => {
-  it('reports no average (not 0%) and an empty checklist', async () => {
+  it('has no cross-class average (removed in Plan G4) and an empty checklist', async () => {
     const body = await getDashboard()
-    expect(body.stats.avgMastery).toBeNull()
+    expect(body.stats.avgMastery).toBeUndefined()
     expect(body.stats.totalStudents).toBe(0)
     expect(body.needsAttention).toEqual([])
     expect(body.gettingStarted.classroomId).toBeNull()
     expect(Object.values(body.gettingStarted.steps).every((v) => v === false)).toBe(true)
   })
 
-  it('reports no average while students have no progress yet', async () => {
+  it('counts students without a cross-class average', async () => {
     m.classrooms.mockResolvedValue([classroom('c1')])
     m.members.mockResolvedValue([{ userId: 's1', classroomId: 'c1', joinedAt: daysAgo(1) }])
     const body = await getDashboard()
     expect(body.stats.totalStudents).toBe(1)
-    expect(body.stats.avgMastery).toBeNull()
+    expect(body.stats.sampleStudents).toBe(0)
+    expect(body.stats.avgMastery).toBeUndefined()
+  })
+})
+
+describe('the demo class (Plan G1)', () => {
+  it('is labelled, flags its rows, and never ticks the checklist', async () => {
+    m.classrooms.mockResolvedValue([{ ...classroom('demo'), isDemo: true }])
+    m.members.mockResolvedValue([{ userId: 's1', classroomId: 'demo', joinedAt: daysAgo(30) }])
+    m.users.mockResolvedValue([{ id: 's1', name: 'Maya', email: 'x@demo.studymondo.invalid' }])
+    const body = await getDashboard()
+    expect(body.demoClassId).toBe('demo')
+    expect(body.stats.sampleStudents).toBe(1)
+    // Never signed in: a Needs Attention row, flagged as sample data.
+    expect(body.needsAttention).toHaveLength(1)
+    expect(body.needsAttention[0].isDemo).toBe(true)
+    expect(body.gettingStarted.classroomId).toBeNull()
+    expect(Object.values(body.gettingStarted.steps).every((v) => v === false)).toBe(true)
+  })
+
+  it('lists real students before sample ones', async () => {
+    m.classrooms.mockResolvedValue([{ ...classroom('demo'), isDemo: true }, classroom('real')])
+    m.members.mockResolvedValue([
+      { userId: 'sample', classroomId: 'demo', joinedAt: daysAgo(30) },
+      { userId: 'kid', classroomId: 'real', joinedAt: daysAgo(30) },
+    ])
+    const body = await getDashboard()
+    expect(body.needsAttention.map((n: { studentId: string }) => n.studentId)).toEqual(['kid', 'sample'])
+    expect(body.gettingStarted.classroomId).toBe('real')
+    expect(body.gettingStarted.steps.createClass).toBe(true)
   })
 })
 

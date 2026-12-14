@@ -248,7 +248,7 @@ export default function SATStudyPlansPage() {
         <div className="mx-auto mt-10 max-w-2xl text-center text-sm text-gray-500 dark:text-gray-400">
           <p>
             Schedules are added to your{' '}
-            <Link href="/dashboard?tab=practice" className="font-medium text-purple-600 hover:underline dark:text-purple-400">
+            <Link href="/tools" className="font-medium text-purple-600 hover:underline dark:text-purple-400">
               dashboard
             </Link>{' '}
             (Practice › Study schedules), where you can track progress, check off

@@ -2,6 +2,7 @@
 
 import { useState } from 'react'
 import Link from 'next/link'
+import { useCheckoutLive } from '@/lib/use-checkout-live'
 
 interface ExplainDifferentlyProps {
   concept: string
@@ -11,6 +12,7 @@ interface ExplainDifferentlyProps {
 export default function ExplainDifferently({ concept, topicSlug }: ExplainDifferentlyProps) {
   const [explanation, setExplanation] = useState('')
   const [upgradeMsg, setUpgradeMsg] = useState('')
+  const checkoutLive = useCheckoutLive()
   const [errorMsg, setErrorMsg] = useState('')
   const [needAuth, setNeedAuth] = useState(false)
   const [loading, setLoading] = useState(false)
@@ -89,12 +91,12 @@ export default function ExplainDifferently({ concept, topicSlug }: ExplainDiffer
       {upgradeMsg && (
         <div className="mt-3 flex flex-col gap-2 rounded-lg border border-accent-light bg-accent-subtle p-4 dark:border-accent-hover dark:bg-accent-light/20 sm:flex-row sm:items-center sm:justify-between">
           <p className="text-sm text-accent-dark dark:text-accent-dark">{upgradeMsg}</p>
-          <Link
+          {checkoutLive && <Link
             href="/pricing"
             className="flex-shrink-0 rounded-lg bg-gradient-to-r from-accent to-accent-secondary px-4 py-2 text-xs font-semibold text-white transition-colors hover:from-accent-hover hover:to-accent-secondary-hover"
           >
             Upgrade to Premium
-          </Link>
+          </Link>}
         </div>
       )}
 

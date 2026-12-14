@@ -50,7 +50,7 @@ export function FirstSessionChoice({
         <h2 className="text-2xl font-bold mb-2 text-gray-900 dark:text-white">{topicTitle}</h2>
         <p className="text-gray-600 dark:text-gray-300 mb-6 leading-relaxed">
           This lesson has <strong>{totalParts} {totalParts === 1 ? 'part' : 'parts'}</strong>
-          {hasExitQuiz ? ' and a short exit quiz at the end' : ''}. Do just Part 1 now — we save your place after every part.
+          {hasExitQuiz ? ' and a short exit quiz at the end' : ''}. Do just Part 1 now. We save your place after every part.
         </p>
         <div className="flex flex-col gap-3 items-stretch sm:items-center">
           <button

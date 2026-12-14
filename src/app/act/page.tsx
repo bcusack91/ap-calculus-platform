@@ -121,18 +121,6 @@ const features = [
     stats: 'Re-quiz in one click',
   },
   {
-    title: 'Quick Practice Test',
-    description: 'A shorter timed ACT practice test across all four sections, drawn from our question pools: good for a quick check between full-lengths.',
-    href: '/act-practice',
-    icon: (
-      <svg className="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4" />
-      </svg>
-    ),
-    color: 'from-orange-500 to-amber-500',
-    stats: '60 MCQ · 4 sections · Timed',
-  },
-  {
     title: 'Your Study Time',
     description: 'See how much time you have put in: lessons, entrance and exit quizzes, flashcards and tests, for the last 7 days, the last 30 days or all time.',
     href: '/study-time?course=act',
@@ -230,6 +218,7 @@ export default function ACTLandingPage() {
         accentTo="orange"
         leadWord='Ace the'
       />
+      <CourseToolGrid courseSlug="act-prep" />
 
       {/* Features Grid */}
       <section className="container pb-12">
@@ -248,7 +237,7 @@ export default function ACTLandingPage() {
                   >
                     {f.icon}
                   </div>
-                  <span className="text-xs font-medium text-gray-400">{f.stats}</span>
+                  <span className="text-xs font-medium text-gray-600 dark:text-gray-400">{f.stats}</span>
                 </div>
                 <h3 className="mb-1 text-lg font-bold text-gray-900 group-hover:text-red-600 dark:text-white dark:group-hover:text-red-400">
                   {f.title}
@@ -341,7 +330,6 @@ export default function ACTLandingPage() {
           </div>
         </div>
       </section>
-      <CourseToolGrid courseSlug="act-prep" />
     </div>
   )
 }

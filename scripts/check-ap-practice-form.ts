@@ -5,7 +5,7 @@
  *   npx tsx scripts/check-ap-practice-form.ts <examKey> <form>
  *   npx tsx scripts/check-ap-practice-form.ts <examKey> --file <path/to/config.ts>
  *
- * examKey: ap-chem | ap-bio | ap-physics1 | ap-calcab | ap-calcbc | ap-precalc (the
+ * examKey: ap-chem | ap-bio | ap-physics1 | ap-physics2 | ap-calcab | ap-calcbc | ap-precalc | ap-stats (the
  * courses with a blueprint below). --file checks a config that is not registered yet (the
  * module must export `config: FullLengthExamConfig`).
  *
@@ -15,7 +15,8 @@
  * - MCQ items: 4 options, distinct and non-empty, a key in range, an
  *   explanation, a `topic` that is one of the course's CED unit slugs.
  * - CED unit weighting: each unit's MCQ count inside the CED range for this
- *   section length (floor(lo × n) … ceil(hi × n)).
+ *   section length (FAIL outside floor(lo × n) … ceil(hi × n); for Calculus,
+ *   WARN when the exact share count / n is outside lo … hi).
  * - Answer-length balance: the key is strictly the longest option in 18–32%
  *   of MCQs and strictly the shortest in 18–32% (same measure as
  *   scripts/audit-answer-length-tell.ts: raw string length).
@@ -53,6 +54,12 @@ interface CourseSpec {
   offExam: RegExp[]
   /** Diagnostic v2 banks (course slugs) to compare against; defaults to the exam's own course. */
   v2Banks?: string[]
+  /**
+   * WARN when a unit's exact share (count / n) is outside lo … hi even though the count is inside
+   * the rounded band. Only for courses whose CED ranges can all be met at once (Calculus); the
+   * Chemistry ranges, for example, sum to under 100%.
+   */
+  exactShares?: boolean
 }
 
 const SPECS: Record<string, CourseSpec> = {
@@ -112,21 +119,45 @@ const SPECS: Record<string, CourseSpec> = {
     overlap: ['src/data/exit-quizzes/ap-physics-1.ts', 'src/data/ap-physics-1-diagnostic.ts', 'src/data/ap-physics-1-frq/questions.ts'],
     offExam: [/electric (field|charge|circuit)|coulomb/i, /thermodynamic|entropy/i, /\bk_?\{?eff\}?\b/i, /moment of inertia tensor/i],
   },
+  'ap-physics2': {
+    name: 'AP Physics 2',
+    // May 2027 (AP Central exam page, checked 2026-12-14): 42 MCQ / 85 min / 50%; 4 FRQ / 95 min / 50%, one each of
+    // mathematical routines, translation between representations, experimental design and analysis, and
+    // qualitative/quantitative translation. Per-question points are not printed; the site uses 10/12/10/8 as for Physics 1.
+    mcq: { count: 42, minutes: 85, weight: 50 },
+    frq: { count: 4, minutes: 95, weight: 50, points: [10, 12, 10, 8], note: 'per-question points UNCONFIRMED (10/12/10/8)' },
+    // CED exam weighting (Units 9–15). The slugs are form 1's (unit-1-waves-sound is CED Unit 14, unit-2 is Unit 9, …).
+    units: [
+      { slug: 'unit-2-thermodynamics', lo: 0.15, hi: 0.18 }, // U9
+      { slug: 'unit-3-electric-forces-fields-potential', lo: 0.15, hi: 0.18 }, // U10
+      { slug: 'unit-4-dc-circuits', lo: 0.15, hi: 0.18 }, // U11
+      { slug: 'unit-5-magnetism-induction', lo: 0.12, hi: 0.15 }, // U12
+      { slug: 'unit-6-optics-waves', lo: 0.12, hi: 0.15 }, // U13 Geometric Optics
+      { slug: 'unit-1-waves-sound', lo: 0.12, hi: 0.15 }, // U14 Waves, Sound, and Physical Optics
+      { slug: 'unit-7-modern-physics', lo: 0.12, hi: 0.15 }, // U15
+    ],
+    stimulusMin: 0.4,
+    overlap: ['src/data/exit-quizzes/ap-physics-2.ts', 'src/data/ap-physics-2-diagnostic.ts', 'src/data/ap-physics-2-frq/questions.ts', 'src/data/ap-physics2-daily-question.ts'],
+    // Fluids moved to Physics 1 in the 2024-25 redesign; calculus-based E&M and relativity are not in the CED.
+    offExam: [/buoyan|bernoulli|continuity equation/i, /gauss'?s law/i, /\binductor|inductance/i, /amp[eè]re'?s law|biot/i, /time dilation|length contraction|lorentz factor/i, /schr[oö]dinger/i],
+  },
   'ap-calcab': {
     name: 'AP Calculus AB',
     mcq: { count: 42, minutes: 100, weight: 50 },
     frq: { count: 6, minutes: 90, weight: 50, points: [9, 9, 9, 9, 9, 9] },
     units: [
-      { slug: 'unit-1-limits-continuity', lo: 0.1, hi: 0.12 },
-      { slug: 'unit-2-differentiation-definition', lo: 0.1, hi: 0.12 },
-      { slug: 'unit-3-composite-implicit-inverse', lo: 0.09, hi: 0.13 },
+      // AB CED (2026–27) exam weighting for the May 2027 exam.
+      { slug: 'unit-1-limits-continuity', lo: 0.1, hi: 0.15 },
+      { slug: 'unit-2-differentiation-definition', lo: 0.1, hi: 0.15 },
+      { slug: 'unit-3-composite-implicit-inverse', lo: 0.05, hi: 0.1 },
       { slug: 'unit-4-contextual-applications-differentiation', lo: 0.1, hi: 0.15 },
-      { slug: 'unit-5-analytical-applications-differentiation', lo: 0.15, hi: 0.18 },
-      { slug: 'unit-6-integration-accumulation', lo: 0.17, hi: 0.2 },
-      { slug: 'unit-7-differential-equations', lo: 0.06, hi: 0.12 },
+      { slug: 'unit-5-analytical-applications-differentiation', lo: 0.15, hi: 0.2 },
+      { slug: 'unit-6-integration-accumulation', lo: 0.15, hi: 0.2 },
+      { slug: 'unit-7-differential-equations', lo: 0.05, hi: 0.1 },
       { slug: 'unit-8-applications-integration', lo: 0.1, hi: 0.15 },
     ],
     stimulusMin: 0.2,
+    exactShares: true,
     overlap: ['src/data/exit-quizzes/ap-calculus-ab.ts', 'src/data/ap-calculus-ab-diagnostic.ts', 'src/data/ap-calc-ab-frq/questions.ts'],
     offExam: [/integration by parts/i, /shell method|cylindrical shell/i, /newton'?s method/i, /euler'?s method/i, /logistic/i, /partial fraction/i, /improper integral/i, /\bseries\b|taylor|maclaurin/i, /polar|parametric/i],
   },
@@ -134,20 +165,22 @@ const SPECS: Record<string, CourseSpec> = {
     name: 'AP Calculus BC',
     mcq: { count: 42, minutes: 100, weight: 50 },
     frq: { count: 6, minutes: 90, weight: 50, points: [9, 9, 9, 9, 9, 9] },
-    // CED exam weighting for BC (Units 1–8 at their BC weights, plus 9 and 10).
+    // BC CED (2026–27) exam weighting for the May 2027 exam (Units 1–8 at their BC weights, plus 9 and 10).
+    // With 42 MCQs the only counts inside every exact range are 3/3/3/3/5/7/3/3/5/7.
     units: [
-      { slug: 'unit-1-limits-continuity', lo: 0.04, hi: 0.07 },
-      { slug: 'unit-2-differentiation-definition', lo: 0.04, hi: 0.07 },
-      { slug: 'unit-3-composite-implicit-inverse', lo: 0.04, hi: 0.07 },
-      { slug: 'unit-4-contextual-applications-differentiation', lo: 0.06, hi: 0.09 },
-      { slug: 'unit-5-analytical-applications-differentiation', lo: 0.08, hi: 0.11 },
-      { slug: 'unit-6-integration-accumulation', lo: 0.17, hi: 0.2 },
-      { slug: 'unit-7-differential-equations', lo: 0.06, hi: 0.09 },
-      { slug: 'unit-8-applications-integration', lo: 0.06, hi: 0.09 },
-      { slug: 'unit-9-parametric-polar-vector', lo: 0.11, hi: 0.12 },
-      { slug: 'unit-10-infinite-series', lo: 0.17, hi: 0.18 },
+      { slug: 'unit-1-limits-continuity', lo: 0.05, hi: 0.1 },
+      { slug: 'unit-2-differentiation-definition', lo: 0.05, hi: 0.1 },
+      { slug: 'unit-3-composite-implicit-inverse', lo: 0.05, hi: 0.1 },
+      { slug: 'unit-4-contextual-applications-differentiation', lo: 0.05, hi: 0.1 },
+      { slug: 'unit-5-analytical-applications-differentiation', lo: 0.1, hi: 0.15 },
+      { slug: 'unit-6-integration-accumulation', lo: 0.15, hi: 0.2 },
+      { slug: 'unit-7-differential-equations', lo: 0.05, hi: 0.1 },
+      { slug: 'unit-8-applications-integration', lo: 0.05, hi: 0.1 },
+      { slug: 'unit-9-parametric-polar-vector', lo: 0.1, hi: 0.15 },
+      { slug: 'unit-10-infinite-series', lo: 0.15, hi: 0.2 },
     ],
     stimulusMin: 0.2,
+    exactShares: true,
     // BC students also see the AB surfaces, so AB forms, pool, diagnostics and FRQ bank count too.
     overlap: [
       'src/data/exit-quizzes/ap-calculus-bc.ts',
@@ -186,6 +219,42 @@ const SPECS: Record<string, CourseSpec> = {
     // Owner rule "not on the exam = not in the program" (precalc-final PLAN.md): Unit 4, Law of Sines,
     // series sums, calculus, Descartes'/Rational Root, half-angle, lemniscates, finance formulas.
     offExam: [/\bvector/i, /\bmatri(x|ces)\b/i, /parametric/i, /\bconic|ellipse|hyperbola/i, /law of (sines|cosines)/i, /half[- ]angle/i, /descartes/i, /rational root/i, /\bseries\b|sigma notation|\\sum/i, /lemniscate|archimed/i, /derivative|integral/i, /remainder theorem/i, /effective annual|\bAPY\b|rule of 72/i],
+  },
+  'ap-stats': {
+    name: 'AP Statistics',
+    // May 2027 (revised 2026–27 course, AP Central exam page): 42 MCQ, 4 choices, 90 min = 50%;
+    // 4 FRQ, 90 min = 50%, 10 points each (Q1 Practices 1–2, Q2 Practices 3–4, Q3 Inference,
+    // Q4 Practices 2–4). Two 3-question sets (probability/distributions and regression).
+    mcq: { count: 42, minutes: 90, weight: 50 },
+    frq: { count: 4, minutes: 90, weight: 50, points: [10, 10, 10, 10] },
+    // Revised CED exam weighting (five units).
+    units: [
+      { slug: 'unit-1-one-variable-data-collecting-data', lo: 0.2, hi: 0.3 },
+      { slug: 'unit-2-probability-distributions', lo: 0.15, hi: 0.25 },
+      { slug: 'unit-3-inference-proportions', lo: 0.15, hi: 0.25 },
+      { slug: 'unit-4-inference-means', lo: 0.1, hi: 0.2 },
+      { slug: 'unit-5-regression-analysis', lo: 0.1, hi: 0.2 },
+    ],
+    stimulusMin: 0.3,
+    exactShares: true,
+    overlap: [
+      'src/data/exit-quizzes/ap-statistics.ts',
+      'src/data/ap-statistics-diagnostic.ts',
+      'src/data/ap-stats-frq/questions.ts',
+      'src/data/competitive-questions/ap-statistics-bank.ts',
+      'src/data/ap-stats-daily-question.ts',
+    ],
+    // Removed in the 2026–27 revision: departures from linearity/transformations, combining random
+    // variables, the geometric distribution, chi-square goodness-of-fit, inference for slope (and
+    // outliers/leverage/influential points in regression).
+    offExam: [
+      /geometric (distribution|random variable|setting|model)/i,
+      /goodness[- ]of[- ]fit/i,
+      /transform\w* (to|for) linearity|log(arithmic)? transform|re-?express/i,
+      /(sum|difference|combination) of (two )?(independent )?random variables|\\mu_\{?[A-Z] ?[+-] ?[A-Z]\}?/i,
+      /inference for (the )?slope|standard error of the slope|\\beta_?\{?1|slope of the population regression/i,
+      /influential|leverage/i,
+    ],
   },
 }
 
@@ -332,7 +401,10 @@ async function main() {
     const lo = Math.floor(u.lo * n)
     const hi = Math.ceil(u.hi * n)
     const msg = `${u.slug}: ${got} (CED ${Math.round(u.lo * 100)}–${Math.round(u.hi * 100)}% → ${lo}–${hi} of ${n})`
+    // The exact share (count / n inside lo…hi) is the target; the rounded band only fails.
+    const exact = got >= u.lo * n - 1e-9 && got <= u.hi * n + 1e-9
     if (got < lo || got > hi) fail(`unit weighting ${msg}`)
+    else if (!exact && spec.exactShares) warn(`unit weighting ${msg}: inside the rounded band but outside the exact ${Math.round(u.lo * 100)}–${Math.round(u.hi * 100)}% (${pct(got / n)})`)
     else console.log(`  unit ${msg}`)
   }
 

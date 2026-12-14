@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from 'next/server'
 import { auth } from '@/lib/auth'
 import { prisma } from '@/lib/prisma'
 import { generateLobbyCode, normalizeLobbyCode } from '@/lib/lobby-codes'
+import { requirePlayableName } from '@/lib/name-gate-server'
 
 // Create a new private lobby (host) — POST
 // Join an existing lobby by code — POST with { code }
@@ -12,6 +13,9 @@ export async function POST(req: NextRequest) {
       return NextResponse.json({ error: 'Unauthorized' }, { status: 401 })
     }
     const userId = session.user.id
+    // W3: a flagged/inappropriate public name must be changed before playing.
+    const nameGate = await requirePlayableName(userId)
+    if (nameGate) return nameGate
 
     const body = await req.json().catch(() => ({}))
     const rawCode = typeof body?.code === 'string' ? body.code : ''

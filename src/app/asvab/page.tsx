@@ -1,7 +1,6 @@
 import type { Metadata } from 'next'
 import { CourseHub, type HubFeature, type HubUnit, type HubUnitColor } from '@/components/CourseHub'
 import { InArticleAd } from '@/components/ad-banner'
-import CourseToolGrid from '@/components/CourseToolGrid'
 import { ASVAB_CATEGORIES, ASVAB_TOPIC_TITLES } from '@/lib/course-includes'
 
 // Facts on this page stay qualitative until asvab-pipeline/ASVAB-FACTS.md is
@@ -150,7 +149,6 @@ export default function ASVABHub() {
         }}
       />
       <InArticleAd />
-      <CourseToolGrid courseSlug="asvab" />
     </>
   )
 }

@@ -12,66 +12,18 @@ import { NavMobileMenu } from './NavMobileMenu'
 import { NavUserMenu } from './NavUserMenu'
 import { NotificationBell } from './NotificationBell'
 
-import { courseMeta, sectionOrder, getCourseHref } from '@/data/course-metadata'
-
-interface CourseLink {
-  slug: string
-  name: string
-  icon: string | null
-}
+import { MobileTabBar } from './MobileTabBar'
+import { courseListBySection } from '@/data/course-metadata'
+import { useCheckoutLive } from '@/lib/use-checkout-live'
 
 /**
- * Static course list — mirrors the seeded DB courses (slug → display name) so the
- * Courses dropdown renders instantly and keeps working even if JS fetches fail.
- * Icons and sections come from the shared course metadata.
+ * The Courses menu renders synchronously from the one shared course list
+ * (src/data/course-metadata.ts), so it works even if JS fetches fail. Test
+ * prep is featured first; every other section expands in place.
  */
-const STATIC_COURSE_NAMES: Record<string, string> = {
-  'grade-4-math': 'Grade 4 Math',
-  'grade-5-math': 'Grade 5 Math',
-  'grade-6-math': 'Grade 6 Math',
-  'grade-7-math': 'Grade 7 Math',
-  'grade-8-math': 'Grade 8 Math',
-  'pre-algebra': 'Pre-Algebra',
-  'algebra-1': 'Algebra 1',
-  'geometry': 'Geometry',
-  'algebra-2': 'Algebra 2',
-  'ap-precalculus': 'AP Precalculus',
-  'ap-calculus-ab': 'AP Calculus AB',
-  'ap-calculus-bc': 'AP Calculus BC',
-  'ap-statistics': 'AP Statistics',
-  'ap-physics-1': 'AP Physics 1',
-  'ap-physics-2': 'AP Physics 2',
-  'ap-physics-c-mechanics': 'AP Physics C: Mechanics',
-  'ap-physics-c-em': 'AP Physics C: Electricity & Magnetism',
-  'ap-chemistry': 'AP Chemistry',
-  'ap-biology': 'AP Biology',
-  'ap-psychology': 'AP Psychology',
-  'organic-chemistry': 'Organic Chemistry',
-  'organic-chemistry-1': 'Organic Chemistry 1',
-  'organic-chemistry-2': 'Organic Chemistry 2',
-  'ap-environmental-science': 'AP Environmental Science',
-  'ap-human-geography': 'AP Human Geography',
-  'ap-us-government': 'AP United States Government and Politics',
-  'ap-world-history': 'AP World History: Modern',
-  'ap-us-history': 'AP United States History',
-  'ap-macroeconomics': 'AP Macroeconomics',
-  'ap-microeconomics': 'AP Microeconomics',
-  'ap-african-american-studies': 'AP African American Studies',
-  'ap-english-literature': 'AP English Literature and Composition',
-  'ap-english-language': 'AP English Language and Composition',
-  'ap-computer-science-a': 'AP Computer Science A',
-  'ap-computer-science-principles': 'AP Computer Science Principles',
-  'sat-prep': 'SAT Prep',
-  'act-prep': 'ACT Prep',
-  'mcat-prep': 'MCAT Prep',
-  asvab: 'ASVAB',
-}
-
-const STATIC_COURSES: CourseLink[] = Object.entries(STATIC_COURSE_NAMES).map(([slug, name]) => ({
-  slug,
-  name,
-  icon: courseMeta[slug]?.icon ?? null,
-}))
+const COURSE_SECTIONS = courseListBySection()
+const TEST_PREP = COURSE_SECTIONS.find((g) => g.section === 'Test Prep')?.courses ?? []
+const OTHER_SECTIONS = COURSE_SECTIONS.filter((g) => g.section !== 'Test Prep')
 
 /** Shared dropdown chevron — rotates when its menu/section is open */
 function Chevron({ open }: { open: boolean }) {
@@ -170,6 +122,8 @@ export function Navbar() {
   const isPremium = useEffectiveRole().isPremium
   const isTeacher = session?.user?.role === 'TEACHER' || session?.user?.role === 'ADMIN'
   const isAdmin = session?.user?.role === 'ADMIN'
+  // Plan A13: no Pricing link while checkout is off (upgrading would only error).
+  const checkoutLive = useCheckoutLive()
 
   // Courses render synchronously from static metadata — only the avatar and the
   // class-membership flag are dynamic. Fetch them for signed-in users, cached in
@@ -262,6 +216,7 @@ export function Navbar() {
   const coursesActive = isActive('/topics') || isActive('/courses')
 
   return (
+    <>
     <header role="banner" className="sticky top-0 z-50">
     <nav aria-label="Main navigation" className="w-full border-b bg-white dark:bg-gray-950">
       <div className="container flex h-16 items-center">
@@ -287,7 +242,7 @@ export function Navbar() {
                 <path d="M13.5 19 Q16 20.8 18.5 19" stroke="var(--accent)" strokeWidth="0.7" fill="none"/>
               </svg>
             </span>
-            <span className="text-lg sm:text-xl font-bold whitespace-nowrap">Study Mondo</span>
+            <span className="text-lg sm:text-xl font-bold whitespace-nowrap">StudyMondo</span>
           </Link>
           
           {/* Desktop Navigation */}
@@ -297,17 +252,6 @@ export function Navbar() {
                 Dashboard
               </Link>
             )}
-            {session && isTeacher && (
-              <Link href="/teacher" className={topLinkClass('/teacher')}>
-                My Classes
-              </Link>
-            )}
-            {isClassStudent && (
-              <Link href="/assignments" className={topLinkClass('/assignments')}>
-                My Class
-              </Link>
-            )}
-
             {/* Courses Dropdown */}
             <div ref={coursesRef} className="relative" onKeyDown={coursesKeyNav}>
               <button
@@ -321,103 +265,84 @@ export function Navbar() {
               </button>
               {coursesOpen && (
                 <div className="absolute top-full left-0 mt-2 w-72 bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-lg shadow-lg py-2 z-50 max-h-[70vh] overflow-y-auto">
-                  {(() => {
-                    // Group courses by section from courseMeta
-                    const grouped: Record<string, CourseLink[]> = {}
-                    for (const course of STATIC_COURSES) {
-                      const meta = courseMeta[course.slug]
-                      const section = meta?.section ?? 'Other'
-                      if (!grouped[section]) grouped[section] = []
-                      grouped[section].push(course)
-                    }
-
-                    const testPrepOrder = ['sat-prep', 'act-prep', 'mcat-prep', 'asvab']
-                    const testPrepCourses = (grouped['Test Prep'] ?? [])
-                      .slice()
-                      .sort((a, b) => {
-                        const ai = testPrepOrder.indexOf(a.slug)
-                        const bi = testPrepOrder.indexOf(b.slug)
-                        const aRank = ai === -1 ? 999 : ai
-                        const bRank = bi === -1 ? 999 : bi
-                        if (aRank !== bRank) return aRank - bRank
-                        return a.name.localeCompare(b.name)
-                      })
-
-                    return (
-                      <>
-                        <div className="px-2 pb-2 mb-2 border-b border-gray-100 dark:border-gray-700">
-                          <Link
-                            href="/topics"
-                            className="flex items-center gap-2 px-2 py-2 text-sm font-semibold rounded-md text-gray-900 dark:text-gray-100 hover:bg-accent-subtle dark:hover:bg-accent-light/30 hover:text-accent-hover dark:hover:text-accent-muted transition-colors"
-                            onClick={() => { setCoursesOpen(false); setExpandedSection(null) }}
-                          >
-                            <LayoutGrid className="w-4 h-4 text-accent dark:text-accent-muted" aria-hidden />
-                            All courses
-                          </Link>
-                        </div>
-                        {testPrepCourses.length > 0 && (
-                          <div className="px-2 pb-2 mb-2 border-b border-gray-100 dark:border-gray-700">
-                            <div className="px-2 py-1 text-xs font-bold uppercase tracking-wide text-accent dark:text-accent-muted">
-                              Test Prep
-                            </div>
-                            {testPrepCourses.map(course => (
-                              <Link
-                                key={course.slug}
-                                href={getCourseHref(course.slug)}
-                                className="flex items-center gap-2 px-2 py-2 text-sm rounded-md text-gray-700 dark:text-gray-300 hover:bg-accent-subtle dark:hover:bg-accent-light/30 hover:text-accent-hover dark:hover:text-accent-muted transition-colors"
-                                onClick={() => { setCoursesOpen(false); setExpandedSection(null) }}
-                              >
-                                <span>{course.icon || '📚'}</span>
-                                {course.name}
-                              </Link>
-                            ))}
-                          </div>
-                        )}
-
-                        {sectionOrder
-                          .filter(s => s !== 'Test Prep' && grouped[s]?.length)
-                          .map(section => (
-                            <div key={section}>
-                              <button
-                                className="flex items-center justify-between w-full px-4 py-2.5 text-xs font-bold uppercase tracking-wide text-gray-500 dark:text-gray-400 hover:bg-gray-50 dark:hover:bg-gray-700/50 transition-colors"
-                                onClick={() => setExpandedSection(expandedSection === section ? null : section)}
-                                aria-expanded={expandedSection === section}
-                              >
-                                {section}
-                                <Chevron open={expandedSection === section} />
-                              </button>
-                              {expandedSection === section && grouped[section].map(course => (
-                                <Link
-                                  key={course.slug}
-                                  href={getCourseHref(course.slug)}
-                                  className="flex items-center gap-2 pl-6 pr-4 py-2 text-sm text-gray-700 dark:text-gray-300 hover:bg-accent-subtle dark:hover:bg-accent-light/30 hover:text-accent-hover dark:hover:text-accent-muted transition-colors"
-                                  onClick={() => { setCoursesOpen(false); setExpandedSection(null) }}
-                                >
-                                  <span>{course.icon || '📚'}</span>
-                                  {course.name}
-                                </Link>
-                              ))}
-                            </div>
-                          ))}
-                      </>
-                    )
-                  })()}
+                  <div className="px-2 pb-2 mb-2 border-b border-gray-100 dark:border-gray-700">
+                    <Link
+                      href="/topics"
+                      className="flex items-center gap-2 px-2 py-2 text-sm font-semibold rounded-md text-gray-900 dark:text-gray-100 hover:bg-accent-subtle dark:hover:bg-accent-light/30 hover:text-accent-hover dark:hover:text-accent-muted transition-colors"
+                      onClick={() => { setCoursesOpen(false); setExpandedSection(null) }}
+                    >
+                      <LayoutGrid className="w-4 h-4 text-accent dark:text-accent-muted" aria-hidden />
+                      All courses
+                    </Link>
+                  </div>
+                  {TEST_PREP.length > 0 && (
+                    <div className="px-2 pb-2 mb-2 border-b border-gray-100 dark:border-gray-700">
+                      <div className="px-2 py-1 text-xs font-bold uppercase tracking-wide text-accent-hover dark:text-accent-muted">
+                        Test Prep
+                      </div>
+                      {TEST_PREP.map(course => (
+                        <Link
+                          key={course.slug}
+                          href={course.href}
+                          className="flex items-center gap-2 px-2 py-2 text-sm rounded-md text-gray-700 dark:text-gray-300 hover:bg-accent-subtle dark:hover:bg-accent-light/30 hover:text-accent-hover dark:hover:text-accent-muted transition-colors"
+                          onClick={() => { setCoursesOpen(false); setExpandedSection(null) }}
+                        >
+                          <span aria-hidden>{course.icon}</span>
+                          {course.name}
+                        </Link>
+                      ))}
+                    </div>
+                  )}
+                  {OTHER_SECTIONS.map(({ section, courses }) => (
+                    <div key={section}>
+                      <button
+                        className="flex items-center justify-between w-full px-4 py-2.5 text-xs font-bold uppercase tracking-wide text-gray-600 dark:text-gray-400 hover:bg-gray-50 dark:hover:bg-gray-700/50 transition-colors"
+                        onClick={() => setExpandedSection(expandedSection === section ? null : section)}
+                        aria-expanded={expandedSection === section}
+                      >
+                        {section}
+                        <Chevron open={expandedSection === section} />
+                      </button>
+                      {expandedSection === section && courses.map(course => (
+                        <Link
+                          key={course.slug}
+                          href={course.href}
+                          className="flex items-center gap-2 pl-6 pr-4 py-2 text-sm text-gray-700 dark:text-gray-300 hover:bg-accent-subtle dark:hover:bg-accent-light/30 hover:text-accent-hover dark:hover:text-accent-muted transition-colors"
+                          onClick={() => { setCoursesOpen(false); setExpandedSection(null) }}
+                        >
+                          <span aria-hidden>{course.icon}</span>
+                          {course.name}
+                        </Link>
+                      ))}
+                    </div>
+                  ))}
                 </div>
               )}
             </div>
 
+            <Link href="/flashcards" className={topLinkClass('/flashcards')}>
+              Flashcards
+            </Link>
+            <Link href="/competitive" className={topLinkClass('/competitive')}>
+              Compete
+            </Link>
+            {/* The class slot: "My Classes" for teachers, "My Class" for
+                students in an active class, "For Teachers" otherwise. */}
+            {session && isTeacher && (
+              <Link href="/teacher" className={topLinkClass('/teacher')}>
+                My Classes
+              </Link>
+            )}
+            {isClassStudent && (
+              <Link href="/assignments" className={topLinkClass('/assignments')}>
+                My Class
+              </Link>
+            )}
             {showForTeachers && (
               <Link href="/for-teachers" className={topLinkClass('/for-teachers')}>
                 For Teachers
               </Link>
             )}
-            <Link href="/flashcards" className={topLinkClass('/flashcards')}>
-              Flashcards
-            </Link>
-            {/* Secondary: same weight as every other item (no accent / icon). */}
-            <Link href="/competitive" className={topLinkClass('/competitive')}>
-              Competitive
-            </Link>
             {/* More Dropdown */}
             <div ref={moreRef} className="relative" onKeyDown={moreKeyNav}>
               <button
@@ -432,14 +357,16 @@ export function Navbar() {
               {moreOpen && (
                 <div className="absolute top-full right-0 mt-2 w-48 bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-lg shadow-lg py-2 z-50">
                   <Link href="/leaderboard" className="flex items-center gap-2 px-4 py-2 text-sm text-gray-700 dark:text-gray-300 hover:bg-accent-subtle dark:hover:bg-accent-light/30 transition-colors" onClick={() => setMoreOpen(false)}>
-                    <Trophy className="w-4 h-4 text-amber-500" aria-hidden /> Leaderboard
+                    <Trophy className="w-4 h-4 text-amber-600" aria-hidden /> Leaderboard
                   </Link>
-                  <Link href="/study-groups" className="flex items-center gap-2 px-4 py-2 text-sm text-gray-700 dark:text-gray-300 hover:bg-accent-subtle dark:hover:bg-accent-light/30 transition-colors" onClick={() => setMoreOpen(false)}>
-                    <Users className="w-4 h-4 text-accent" aria-hidden /> Study Groups
+                  <Link href="/squads" className="flex items-center gap-2 px-4 py-2 text-sm text-gray-700 dark:text-gray-300 hover:bg-accent-subtle dark:hover:bg-accent-light/30 transition-colors" onClick={() => setMoreOpen(false)}>
+                    <Users className="w-4 h-4 text-accent" aria-hidden /> Squads
                   </Link>
-                  <Link href="/pricing" className="flex items-center gap-2 px-4 py-2 text-sm text-gray-700 dark:text-gray-300 hover:bg-accent-subtle dark:hover:bg-accent-light/30 transition-colors" onClick={() => setMoreOpen(false)}>
-                    <CreditCard className="w-4 h-4 text-accent" aria-hidden /> Pricing
-                  </Link>
+                  {checkoutLive && (
+                    <Link href="/pricing" className="flex items-center gap-2 px-4 py-2 text-sm text-gray-700 dark:text-gray-300 hover:bg-accent-subtle dark:hover:bg-accent-light/30 transition-colors" onClick={() => setMoreOpen(false)}>
+                      <CreditCard className="w-4 h-4 text-accent" aria-hidden /> Pricing
+                    </Link>
+                  )}
                   <Link href="/help" className="flex items-center gap-2 px-4 py-2 text-sm text-gray-700 dark:text-gray-300 hover:bg-accent-subtle dark:hover:bg-accent-light/30 transition-colors" onClick={() => setMoreOpen(false)}>
                     <CircleHelp className="w-4 h-4 text-accent" aria-hidden /> Help &amp; getting started
                   </Link>
@@ -528,7 +455,7 @@ export function Navbar() {
       {mobileMenuOpen && (
         <NavMobileMenu
           session={session}
-          courses={STATIC_COURSES}
+          checkoutLive={checkoutLive}
           avatarData={avatarData}
           isTeacher={isTeacher}
           isAdmin={isAdmin}
@@ -539,5 +466,8 @@ export function Navbar() {
       )}
     </nav>
     </header>
+    {/* Signed-in students on phones: Today · Learn · Practice · Compete · Me */}
+    {session && !isTeacher && <MobileTabBar />}
+    </>
   )
 }

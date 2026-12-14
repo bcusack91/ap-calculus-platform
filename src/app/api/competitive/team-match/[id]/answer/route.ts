@@ -1,7 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server'
 import { auth } from '@/lib/auth'
 import { prisma } from '@/lib/prisma'
-import { calculateMMRChange, getRankFromMMR } from '@/lib/competitive-utils'
+import { settleTeamMatch } from '@/lib/rating/settle-server'
 import type { Prisma } from '@prisma/client'
 
 interface TeamData {
@@ -119,8 +119,6 @@ export async function POST(
 
       if (matchComplete) {
         const winningTeamNum = gameData.team1.score >= WIN_SCORE ? 1 : 2
-        const winningTeam = winningTeamNum === 1 ? gameData.team1 : gameData.team2
-        const losingTeam = winningTeamNum === 1 ? gameData.team2 : gameData.team1
 
         // winnerId = lead player of winning team (player1Id or player2Id)
         const winnerId = winningTeamNum === 1 ? match.player1Id : match.player2Id
@@ -153,75 +151,22 @@ export async function POST(
           }
         }
 
-        const winAvgMMR = Math.round(
-          winningTeam.players.reduce((s, id) => s + (gameData.playerMMRs[id] || 1000), 0) / 2
-        )
-        const loseAvgMMR = Math.round(
-          losingTeam.players.reduce((s, id) => s + (gameData.playerMMRs[id] || 1000), 0) / 2
-        )
-
-        // Update all 4 players' profiles
-        const allPlayerIds = [...winningTeam.players, ...losingTeam.players]
-        const profiles = await tx.competitiveProfile.findMany({
-          where: { userId: { in: allPlayerIds } },
+        // Ratings through the one rating service (src/lib/rating): each
+        // player is rated on this course's LADDER against the other team's
+        // average ladder rating, with the anti-padding guards applied.
+        const { resolveLadder } = await import('@/lib/rating/ladder-resolve-server')
+        const ladder = await resolveLadder(match.topicSlug, typeof (gameData as unknown as Record<string, unknown>).paceCourseKey === 'string' ? (gameData as unknown as Record<string, string>).paceCourseKey : null)
+        const outcomes = await settleTeamMatch(tx, {
+          ladder,
+          topicSlug: match.topicSlug,
+          matchId,
+          team1: gameData.team1.players,
+          team2: gameData.team2.players,
+          winningTeam: winningTeamNum,
         })
-
-        for (const profile of profiles) {
-          const isWinner = winningTeam.players.includes(profile.userId)
-          const playerMMR = gameData.playerMMRs[profile.userId] || profile.overallMMR
-          const opponentAvgMMR = isWinner ? loseAvgMMR : winAvgMMR
-          const mmrChange = calculateMMRChange(playerMMR, opponentAvgMMR, isWinner, profile.totalMatches)
-          const newMMR = playerMMR + mmrChange
-
-          await tx.competitiveProfile.update({
-            where: { userId: profile.userId },
-            data: {
-              overallMMR: newMMR,
-              totalMatches: { increment: 1 },
-              wins: isWinner ? { increment: 1 } : undefined,
-              losses: !isWinner ? { increment: 1 } : undefined,
-              winStreak: isWinner ? { increment: 1 } : 0,
-              bestWinStreak: isWinner
-                ? Math.max(profile.winStreak + 1, profile.bestWinStreak)
-                : undefined,
-              rank: getRankFromMMR(newMMR),
-            },
-          })
-
-          await tx.mMRHistory.create({
-            data: {
-              userId: profile.userId,
-              matchId,
-              topicSlug: match.topicSlug,
-              mmrBefore: playerMMR,
-              mmrAfter: newMMR,
-              mmrChange,
-              gameMode: 'TEAM_BATTLE',
-              performance: JSON.stringify({
-                team: winningTeam.players.includes(profile.userId) ? 'winning' : 'losing',
-                teamScore: isWinner ? winningTeam.score : losingTeam.score,
-              }),
-            },
-          })
-        }
-
-        // Calculate team avg MMR after
-        const team1AfterMMR = Math.round(
-          gameData.team1.players.reduce((s, id) => {
-            const p = profiles.find(pr => pr.userId === id)
-            const before = gameData.playerMMRs[id] || 1000
-            const isW = winningTeam.players.includes(id)
-            return s + before + calculateMMRChange(before, isW ? loseAvgMMR : winAvgMMR, isW, p?.totalMatches || 0)
-          }, 0) / 2
-        )
-        const team2AfterMMR = Math.round(
-          gameData.team2.players.reduce((s, id) => {
-            const p = profiles.find(pr => pr.userId === id)
-            const before = gameData.playerMMRs[id] || 1000
-            const isW = winningTeam.players.includes(id)
-            return s + before + calculateMMRChange(before, isW ? loseAvgMMR : winAvgMMR, isW, p?.totalMatches || 0)
-          }, 0) / 2
-        )
+        const teamAvg = (ids: string[], key: 'before' | 'after') =>
+          Math.round(ids.reduce((s, id) => s + (outcomes.get(id)?.[key] ?? gameData.playerMMRs[id] ?? 1000), 0) / Math.max(1, ids.length))
+        const reasons = [...outcomes.values()].map((o) => o.reason)
 
         await tx.competitiveMatch.update({
           where: { id: matchId },
@@ -231,9 +176,20 @@ export async function POST(
             completedAt: new Date(),
             player1Score: gameData.team1.score,
             player2Score: gameData.team2.score,
-            player1MMRAfter: team1AfterMMR,
-            player2MMRAfter: team2AfterMMR,
-            gameData: gameData as unknown as Prisma.InputJsonValue,
+            player1MMRBefore: teamAvg(gameData.team1.players, 'before'),
+            player2MMRBefore: teamAvg(gameData.team2.players, 'before'),
+            player1MMRAfter: teamAvg(gameData.team1.players, 'after'),
+            player2MMRAfter: teamAvg(gameData.team2.players, 'after'),
+            gameData: {
+              ...gameData,
+              rating: {
+                ladder: ladder.id,
+                ladderLabel: ladder.label,
+                tier: ladder.tier,
+                unratedReason: reasons.every((r) => r && r !== 'ceiling') ? reasons[0] : null,
+                players: Object.fromEntries([...outcomes.entries()].map(([id, o]) => [id, { before: o.before, after: o.after, reason: o.reason }])),
+              },
+            } as unknown as Prisma.InputJsonValue,
           },
         })
 

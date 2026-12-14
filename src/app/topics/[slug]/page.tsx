@@ -13,6 +13,7 @@ import { hasExitQuiz } from '@/data/exit-quizzes'
 import { hasVideoLesson } from '@/lib/video-lessons-server'
 import { hasNoteSheets } from '@/data/note-sheets'
 import { getTopicNeighbors } from '@/lib/topic-sequence'
+import AssignThisTopic from '@/components/teacher/AssignThisTopic'
 
 function TopicBottomAd() {
   const slot = process.env.NEXT_PUBLIC_AD_SLOT_TOPIC_BOTTOM
@@ -457,6 +458,7 @@ export default async function TopicPage(props: TopicPageProps) {
             <div className="mb-8 bg-gradient-to-r from-accent to-accent-secondary text-white p-8 rounded-lg shadow-lg">
               <h1 className="text-4xl font-bold tracking-tight mb-4">{topic.title}</h1>
               <p className="text-lg text-accent-light">{topic.description}</p>
+              <AssignThisTopic topicSlug={topic.slug} topicTitle={topic.title} className="mt-4" />
               {/* Temporarily hidden for free tier launch
               {topic.isPremium && (
                 <span className="inline-flex items-center px-3 py-1 mt-3 text-xs font-semibold rounded-full bg-yellow-400 text-accent-dark">

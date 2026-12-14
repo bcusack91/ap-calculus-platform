@@ -5,20 +5,32 @@ import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import { signOut } from 'next-auth/react'
 import AvatarDisplay from './AvatarDisplay'
-import { Trophy, Search, Users, Info, Mail, CreditCard, LayoutGrid, User, Shield, LogOut, CircleHelp } from 'lucide-react'
+import {
+  BarChart3,
+  ChevronDown,
+  CircleHelp,
+  ClipboardList,
+  CreditCard,
+  GraduationCap,
+  Info,
+  Layers,
+  LayoutDashboard,
+  LayoutGrid,
+  LogOut,
+  Mail,
+  Search,
+  Shield,
+  Swords,
+  Trophy,
+  Users,
+  Wrench,
+} from 'lucide-react'
 import type { AvatarData } from '@/types/avatar'
 import type { Session } from 'next-auth'
-import { courseMeta, sectionOrder, getCourseHref } from '@/data/course-metadata'
-
-interface CourseLink {
-  slug: string
-  name: string
-  icon: string | null
-}
+import { courseListBySection } from '@/data/course-metadata'
 
 interface NavMobileMenuProps {
   session: Session | null
-  courses: CourseLink[]
   avatarData: AvatarData | null
   isTeacher: boolean
   isAdmin: boolean
@@ -26,18 +38,32 @@ interface NavMobileMenuProps {
   isClassStudent?: boolean
   /** Show the "For Teachers" marketing link (signed out / non-class students). */
   showForTeachers?: boolean
+  /** Premium checkout is live: only then is Pricing listed (Plan A13). */
+  checkoutLive?: boolean
   onClose: () => void
 }
 
-export function NavMobileMenu({ session, courses, avatarData, isTeacher, isAdmin, isClassStudent = false, showForTeachers = !session, onClose }: NavMobileMenuProps) {
-  const [expandedSection, setExpandedSection] = useState<string | null>(null)
+const COURSE_SECTIONS = courseListBySection()
+
+/** A small group heading inside the menu. */
+function GroupLabel({ children }: { children: React.ReactNode }) {
+  return <div className="px-3 pt-3 pb-1 text-xs font-bold uppercase tracking-wide text-gray-600 dark:text-gray-400">{children}</div>
+}
+
+/**
+ * The phone menu, grouped: Study, Courses, Community, About, then one
+ * account row (the avatar + name IS the profile link; no second "Profile").
+ */
+export function NavMobileMenu({ session, avatarData, isTeacher, isAdmin, isClassStudent = false, showForTeachers = !session, checkoutLive = false, onClose }: NavMobileMenuProps) {
+  const [expandedSection, setExpandedSection] = useState<string | null>('Test Prep')
   const pathname = usePathname()
 
   const isActive = (href: string) => pathname === href || pathname.startsWith(`${href}/`)
   const linkClass = (href: string) =>
-    `block px-3 py-2 text-base rounded-md hover:bg-accent-subtle dark:hover:bg-accent-light/30 ${
-      isActive(href) ? 'font-semibold text-accent dark:text-accent-muted' : 'font-medium text-gray-700 dark:text-gray-200'
+    `flex items-center gap-2 px-3 py-2 text-base rounded-md hover:bg-accent-subtle dark:hover:bg-accent-light/30 ${
+      isActive(href) ? 'font-semibold text-accent-hover dark:text-accent-muted' : 'font-medium text-gray-800 dark:text-gray-200'
     }`
+  const icon = 'w-4 h-4 shrink-0 text-accent dark:text-accent-muted'
 
   // Lock body scroll while the menu panel is open (this component only mounts when open)
   useEffect(() => {
@@ -45,30 +71,9 @@ export function NavMobileMenu({ session, courses, avatarData, isTeacher, isAdmin
     return () => document.body.classList.remove('overflow-hidden')
   }, [])
 
-  // Group courses by section
-  const grouped: Record<string, CourseLink[]> = {}
-  for (const course of courses) {
-    const meta = courseMeta[course.slug]
-    const section = meta?.section ?? 'Other'
-    if (!grouped[section]) grouped[section] = []
-    grouped[section].push(course)
-  }
-
-  const testPrepOrder = ['sat-prep', 'act-prep', 'mcat-prep', 'asvab']
-  const testPrepCourses = (grouped['Test Prep'] ?? [])
-    .slice()
-    .sort((a, b) => {
-      const ai = testPrepOrder.indexOf(a.slug)
-      const bi = testPrepOrder.indexOf(b.slug)
-      const aRank = ai === -1 ? 999 : ai
-      const bRank = bi === -1 ? 999 : bi
-      if (aRank !== bRank) return aRank - bRank
-      return a.name.localeCompare(b.name)
-    })
-
   return (
     <div className="md:hidden border-t max-h-[calc(100vh-4rem)] overflow-y-auto overscroll-contain">
-      <div className="space-y-1 px-4 pb-3 pt-2">
+      <div className="px-4 pb-4 pt-2">
         {/* Signed-out: account actions first, not buried under 40 courses */}
         {!session && (
           <div className="grid grid-cols-2 gap-2 pb-3 mb-1 border-b border-gray-200 dark:border-gray-700">
@@ -88,132 +93,123 @@ export function NavMobileMenu({ session, courses, avatarData, isTeacher, isAdmin
             </Link>
           </div>
         )}
-        {/* Signed-in: the next study step comes first */}
+
+        {/* Study */}
+        <GroupLabel>Study</GroupLabel>
         {session && (
           <Link href="/dashboard" className={linkClass('/dashboard')} onClick={onClose}>
-            Dashboard
+            <LayoutDashboard className={icon} aria-hidden /> Dashboard
           </Link>
         )}
         {session && isTeacher && (
           <Link href="/teacher" className={linkClass('/teacher')} onClick={onClose}>
-            My Classes
+            <GraduationCap className={icon} aria-hidden /> My Classes
           </Link>
         )}
         {session && !isTeacher && isClassStudent && (
           <Link href="/assignments" className={linkClass('/assignments')} onClick={onClose}>
-            My Class
-          </Link>
-        )}
-        {/* Mobile Courses List — categorized */}
-        <div className="px-3 py-2">
-          <div className="text-base font-medium text-gray-500 dark:text-gray-400 mb-1">Courses</div>
-          <Link
-            href="/topics"
-            className={`flex items-center gap-2 pl-4 py-2.5 mb-1 text-sm rounded-md hover:bg-accent-subtle dark:hover:bg-accent-light/30 ${
-              isActive('/topics') ? 'font-semibold text-accent dark:text-accent-muted' : 'font-semibold text-gray-900 dark:text-gray-100'
-            }`}
-            onClick={onClose}
-          >
-            <LayoutGrid className="w-4 h-4 text-accent dark:text-accent-muted" aria-hidden /> All courses
-          </Link>
-          {testPrepCourses.length > 0 && (
-            <div className="mb-2 rounded-md border border-accent-light dark:border-accent-light/50 p-2">
-              <div className="px-2 py-1 text-xs font-bold uppercase tracking-wide text-accent dark:text-accent-muted">
-                Test Prep
-              </div>
-              {testPrepCourses.map(course => (
-                <Link
-                  key={course.slug}
-                  href={getCourseHref(course.slug)}
-                  className="block pl-4 py-2.5 text-sm hover:bg-accent-subtle dark:hover:bg-accent-light/30 rounded-md"
-                  onClick={onClose}
-                >
-                  {course.icon || '📚'} {course.name}
-                </Link>
-              ))}
-            </div>
-          )}
-
-          {sectionOrder.filter(s => s !== 'Test Prep' && grouped[s]?.length).map(section => (
-            <div key={section}>
-              <button
-                className="flex items-center justify-between w-full pl-4 pr-2 py-2 text-sm font-semibold text-gray-600 dark:text-gray-400 hover:bg-accent-subtle dark:hover:bg-accent-light/30 rounded-md"
-                onClick={() => setExpandedSection(expandedSection === section ? null : section)}
-                aria-expanded={expandedSection === section}
-              >
-                {section}
-                <svg className={`h-3 w-3 transition-transform ${expandedSection === section ? 'rotate-180' : ''}`} fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
-                </svg>
-              </button>
-              {expandedSection === section && grouped[section].map(course => (
-                <Link
-                  key={course.slug}
-                  href={getCourseHref(course.slug)}
-                  className="block pl-8 py-2.5 text-sm hover:bg-accent-subtle dark:hover:bg-accent-light/30 rounded-md"
-                  onClick={onClose}
-                >
-                  {course.icon || '📚'} {course.name}
-                </Link>
-              ))}
-            </div>
-          ))}
-        </div>
-        {showForTeachers && (
-          <Link href="/for-teachers" className={linkClass('/for-teachers')} onClick={onClose}>
-            For Teachers
+            <ClipboardList className={icon} aria-hidden /> My Class
           </Link>
         )}
         <Link href="/flashcards" className={linkClass('/flashcards')} onClick={onClose}>
-          Flashcards
+          <Layers className={icon} aria-hidden /> Flashcards
         </Link>
         <Link href="/competitive" className={linkClass('/competitive')} onClick={onClose}>
-          Competitive
+          <Swords className={icon} aria-hidden /> Compete
         </Link>
+        {session && (
+          <>
+            <Link href="/progress" className={linkClass('/progress')} onClick={onClose}>
+              <BarChart3 className={icon} aria-hidden /> Your progress
+            </Link>
+            <Link href="/tools" className={linkClass('/tools')} onClick={onClose}>
+              <Wrench className={icon} aria-hidden /> Study tools
+            </Link>
+          </>
+        )}
+        <Link href="/search" className={linkClass('/search')} onClick={onClose}>
+          <Search className={icon} aria-hidden /> Search
+        </Link>
+
+        {/* Courses, from the one shared course list */}
+        <GroupLabel>Courses</GroupLabel>
+        <Link href="/topics" className={linkClass('/topics')} onClick={onClose}>
+          <LayoutGrid className={icon} aria-hidden /> All courses
+        </Link>
+        {COURSE_SECTIONS.map(({ section, courses }) => (
+          <div key={section}>
+            <button
+              className="flex items-center justify-between w-full px-3 py-2 text-sm font-semibold text-gray-700 dark:text-gray-300 hover:bg-accent-subtle dark:hover:bg-accent-light/30 rounded-md"
+              onClick={() => setExpandedSection(expandedSection === section ? null : section)}
+              aria-expanded={expandedSection === section}
+            >
+              {section}
+              <ChevronDown className={`h-4 w-4 transition-transform ${expandedSection === section ? 'rotate-180' : ''}`} aria-hidden />
+            </button>
+            {expandedSection === section && courses.map(course => (
+              <Link
+                key={course.slug}
+                href={course.href}
+                className="block pl-7 pr-3 py-2.5 text-sm text-gray-800 dark:text-gray-200 hover:bg-accent-subtle dark:hover:bg-accent-light/30 rounded-md"
+                onClick={onClose}
+              >
+                <span aria-hidden>{course.icon}</span> {course.name}
+              </Link>
+            ))}
+          </div>
+        ))}
+
+        {/* Community */}
+        <GroupLabel>Community</GroupLabel>
         <Link href="/leaderboard" className={linkClass('/leaderboard')} onClick={onClose}>
-          <Trophy className="inline w-4 h-4 mr-1.5 -mt-0.5 text-amber-500" aria-hidden /> Leaderboard
+          <Trophy className="w-4 h-4 shrink-0 text-amber-600" aria-hidden /> Leaderboard
         </Link>
-        <Link href="/study-groups" className={linkClass('/study-groups')} onClick={onClose}>
-          <Users className="inline w-4 h-4 mr-1.5 -mt-0.5 text-accent" aria-hidden /> Study Groups
+        <Link href="/squads" className={linkClass('/squads')} onClick={onClose}>
+          <Users className={icon} aria-hidden /> Squads
         </Link>
-        <Link href="/pricing" className={linkClass('/pricing')} onClick={onClose}>
-          <CreditCard className="inline w-4 h-4 mr-1.5 -mt-0.5 text-accent" aria-hidden /> Pricing
-        </Link>
+
+        {/* About */}
+        <GroupLabel>About</GroupLabel>
+        {showForTeachers && (
+          <Link href="/for-teachers" className={linkClass('/for-teachers')} onClick={onClose}>
+            <GraduationCap className={icon} aria-hidden /> For Teachers
+          </Link>
+        )}
+        {checkoutLive && (
+          <Link href="/pricing" className={linkClass('/pricing')} onClick={onClose}>
+            <CreditCard className={icon} aria-hidden /> Pricing
+          </Link>
+        )}
         <Link href="/help" className={linkClass('/help')} onClick={onClose}>
-          <CircleHelp className="inline w-4 h-4 mr-1.5 -mt-0.5 text-accent" aria-hidden /> Help &amp; getting started
+          <CircleHelp className={icon} aria-hidden /> Help &amp; getting started
         </Link>
         <Link href="/about" className={linkClass('/about')} onClick={onClose}>
-          <Info className="inline w-4 h-4 mr-1.5 -mt-0.5 text-accent" aria-hidden /> About
+          <Info className={icon} aria-hidden /> About
         </Link>
         <Link href="/contact" className={linkClass('/contact')} onClick={onClose}>
-          <Mail className="inline w-4 h-4 mr-1.5 -mt-0.5 text-accent" aria-hidden /> Contact
+          <Mail className={icon} aria-hidden /> Contact
         </Link>
-        <Link href="/search" className={linkClass('/search')} onClick={onClose}>
-          <Search className="inline w-4 h-4 mr-1.5 -mt-0.5" aria-hidden /> Search
-        </Link>
-        
-        {/* Mobile account section (signed in) */}
+
+        {/* Account (signed in): one profile row, admin, sign out */}
         {session && (
-          <div className="pt-4 border-t mt-2 space-y-2">
-            <Link href="/profile" className="block px-3 py-2 text-base font-medium hover:bg-accent-subtle dark:hover:bg-accent-light/30 rounded-md" onClick={onClose}>
-              <User className="inline w-4 h-4 mr-1.5 -mt-0.5" aria-hidden /> Profile
-            </Link>
-            {isAdmin && (
-              <Link href="/admin" className="block px-3 py-2 text-base font-medium text-red-600 dark:text-red-400 hover:bg-accent-subtle dark:hover:bg-accent-light/30 rounded-md" onClick={onClose}>
-                <Shield className="inline w-4 h-4 mr-1.5 -mt-0.5" aria-hidden /> Admin Panel
-              </Link>
-            )}
+          <div className="pt-3 border-t border-gray-200 dark:border-gray-700 mt-3 space-y-1">
             <Link href="/profile" className="flex items-center gap-3 px-3 py-2 hover:bg-accent-subtle dark:hover:bg-accent-light/30 rounded-md" onClick={onClose}>
-              <AvatarDisplay avatarData={avatarData} size={40} className="ring-2 ring-accent dark:ring-accent-muted rounded-full" />
-              <div className="text-sm text-gray-700 dark:text-gray-300">
-                {session.user?.name || session.user?.email}
+              <AvatarDisplay avatarData={avatarData} size={36} className="ring-2 ring-accent dark:ring-accent-muted rounded-full" />
+              <div className="min-w-0">
+                <div className="truncate text-sm font-semibold text-gray-900 dark:text-white">{session.user?.name || session.user?.email}</div>
+                <div className="text-xs text-gray-600 dark:text-gray-400">Profile and settings</div>
               </div>
             </Link>
+            {isAdmin && (
+              <Link href="/admin" className="flex items-center gap-2 px-3 py-2 text-base font-medium text-red-700 dark:text-red-400 hover:bg-accent-subtle dark:hover:bg-accent-light/30 rounded-md" onClick={onClose}>
+                <Shield className="w-4 h-4" aria-hidden /> Admin Panel
+              </Link>
+            )}
             <button
               onClick={() => { onClose(); signOut() }}
-              className="block w-full text-left px-3 py-2 text-base font-medium hover:bg-accent-subtle dark:hover:bg-accent-light/30 rounded-md"
+              className="flex w-full items-center gap-2 text-left px-3 py-2 text-base font-medium text-gray-800 dark:text-gray-200 hover:bg-accent-subtle dark:hover:bg-accent-light/30 rounded-md"
             >
-              <LogOut className="inline w-4 h-4 mr-1.5 -mt-0.5" aria-hidden /> Sign Out
+              <LogOut className="w-4 h-4" aria-hidden /> Sign Out
             </button>
           </div>
         )}

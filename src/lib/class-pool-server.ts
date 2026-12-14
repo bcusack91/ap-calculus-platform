@@ -14,8 +14,8 @@ import { prisma } from '@/lib/prisma'
 import { generateMatchQuestions, matchQuestionCount, SPEED_RACE_POOL_SIZE } from '@/lib/competitive-utils'
 import { paceMatchQuestions } from '@/lib/bot-pacing-server'
 import { teamBattleMatchData } from '@/lib/team-match-create'
-import { publicDisplayName } from '@/lib/display-name'
-import { isAIOpponent } from '@/lib/ai-opponent'
+import { isStaffRole, studentPublicName, PUBLIC_NAME_SELECT, type PublicNameFields } from '@/lib/display-name'
+import { isAIOpponent, practiceBotLabel } from '@/lib/ai-opponent'
 import { lessonCompetitiveAlias } from '@/lib/class-pool-topic'
 import { sweepStaleMatchesForUser } from '@/app/api/competitive/_lib/sweep-stale-matches'
 import {
@@ -460,12 +460,12 @@ export async function buildPoolState(
   viewer: { id: string; role: PoolRole },
   now: number = Date.now(),
 ): Promise<PoolStateView> {
-  const [titles, queue, matches, members, classroom] = await Promise.all([
+  const [titles, queue, matches, members, classroom, viewerUser] = await Promise.all([
     poolTitles(pool),
     prisma.matchmakingQueue.findMany({
       where: { poolId: pool.id },
       orderBy: { joinedAt: 'asc' },
-      select: { userId: true, mmr: true, joinedAt: true, user: { select: { name: true } } },
+      select: { userId: true, mmr: true, joinedAt: true, user: { select: { ...PUBLIC_NAME_SELECT, email: true } } },
     }),
     loadPoolMatches(prisma, pool.id, { limit: 40 }),
     prisma.classroomMember.findMany({
@@ -473,6 +473,7 @@ export async function buildPoolState(
       select: { userId: true, nickname: true },
     }),
     prisma.classroom.findUnique({ where: { id: pool.classroomId }, select: { teacherId: true, coTeachers: { select: { userId: true } } } }),
+    prisma.user.findUnique({ where: { id: viewer.id }, select: { role: true } }),
   ])
 
   const teacherIds = new Set([classroom?.teacherId, ...(classroom?.coTeachers.map((c) => c.userId) ?? [])].filter(Boolean) as string[])
@@ -483,20 +484,25 @@ export async function buildPoolState(
   for (const m of matches) for (const side of matchSides(m)) side.forEach((id) => playerIds.add(id))
   const users = await prisma.user.findMany({
     where: { id: { in: [...playerIds] } },
-    select: { id: true, name: true, email: true },
+    select: { id: true, ...PUBLIC_NAME_SELECT, email: true },
   })
   const userById = new Map(users.map((u) => [u.id, u]))
   const isTeacherView = viewer.role === 'teacher'
-  const nameOf = (id: string, rawName: string | null | undefined): string => {
+  // Full names only for the class's own (adult) teacher; a student who owns a
+  // classroom-like group still sees alias / first names (W3, owner rule 2026-12-14).
+  const showFullNames = isTeacherView && isStaffRole(viewerUser?.role)
+  const nameOf = (id: string, u: PublicNameFields | null | undefined): string => {
     const nick = nickname.get(id)
-    if (nick) return nick
-    if (isTeacherView) return rawName?.trim() || 'Student'
-    return publicDisplayName(rawName, 'Classmate')
+    if (showFullNames) return nick || u?.name?.trim() || 'Student'
+    // Roster imports store the full roster name as the nickname, so classmates
+    // get it through the same first-name / alias filter as the account name.
+    return studentPublicName({ ...(u ?? {}), name: nick || u?.name }, 'Classmate')
   }
   const player = (id: string, aiName?: string): PoolPlayerView => {
     const u = userById.get(id)
-    if (u && isAIOpponent(u.id, u.email)) return { id, name: aiName || u.name || 'Practice bot', isBot: true }
-    return { id, name: nameOf(id, u?.name), ...(teacherIds.has(id) ? { isTeacher: true } : {}) }
+    // Every practice bot (1v1 and all three 2v2 bots) is labelled, never shown as a classmate (E8).
+    if (u && isAIOpponent(u.id, u.email)) return { id, name: practiceBotLabel(aiName || u.name), isBot: true }
+    return { id, name: nameOf(id, u), ...(teacherIds.has(id) ? { isTeacher: true } : {}) }
   }
 
   const matchViews: PoolMatchView[] = matches.map((m) => {
@@ -560,7 +566,7 @@ export async function buildPoolState(
     serverNow: now,
     waiting: queue.map((q) => ({
       id: q.userId,
-      name: nameOf(q.userId, q.user.name),
+      name: nameOf(q.userId, q.user),
       ...(teacherIds.has(q.userId) ? { isTeacher: true } : {}),
       // MMR is the teacher's to see; classmates just see who is waiting.
       ...(isTeacherView ? { mmr: q.mmr } : {}),

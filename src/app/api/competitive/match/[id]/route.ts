@@ -2,8 +2,18 @@ import { NextRequest, NextResponse } from 'next/server';
 import { auth } from '@/lib/auth';
 import { prisma } from '@/lib/prisma';
 import { isAIOpponent } from '@/lib/ai-opponent';
-import { publicDisplayName } from '@/lib/display-name';
+import { studentPublicName, PUBLIC_NAME_SELECT } from '@/lib/display-name';
 import { sweepStaleMatchById, STALE_MATCH_MS } from '../../_lib/sweep-stale-matches';
+import { advanceScriptedMatch } from '@/lib/ghosts/advance-server';
+import { unratedReasonText } from '@/lib/rating/settle-server';
+import type { UnratedReason } from '@/lib/rating/core';
+
+/** The stored W2 rating stamp → the viewer's "why unrated" line (null when rated normally). */
+function ratingNoteFor(gameData: Record<string, unknown>, viewerIsPlayer1: boolean): string | null {
+  const r = gameData.rating as { player1Reason?: UnratedReason | null; player2Reason?: UnratedReason | null } | undefined;
+  if (!r) return null;
+  return unratedReasonText(viewerIsPlayer1 ? r.player1Reason : r.player2Reason);
+}
 
 interface MatchGameData {
   player1QuestionIndex?: number;
@@ -51,7 +61,7 @@ export async function GET(
       player1: {
         select: {
           id: true,
-          name: true,
+          ...PUBLIC_NAME_SELECT,
           email: true,
           avatarData: true,
         },
@@ -59,7 +69,7 @@ export async function GET(
       player2: {
         select: {
           id: true,
-          name: true,
+          ...PUBLIC_NAME_SELECT,
           email: true,
           avatarData: true,
         },
@@ -101,6 +111,13 @@ export async function GET(
       }
     }
 
+    // W10: a ghost / AI Rival answers on the server clock. Apply whatever is
+    // due (the page polls every 500 ms); a no-op for every other match.
+    if (match.status === 'IN_PROGRESS' && (await advanceScriptedMatch(match))) {
+      const refreshed = await prisma.competitiveMatch.findUnique({ where: { id: matchId }, include: matchInclude });
+      if (refreshed) match = refreshed;
+    }
+
     // Parse game data from JSON
     const gameData = (match.gameData && typeof match.gameData === 'object'
       ? match.gameData
@@ -126,8 +143,9 @@ export async function GET(
     // Also drop the bot's stored avatar/name from the client copy: it's already
     // surfaced at the top level (player2Avatar/Name), and the SVG is several KB
     // that would otherwise ship on every 500ms poll for no reason.
-    const { aiAvatar: _aiAvatar, aiName: _aiName, ...gameDataForClient } = gameData;
-    void _aiAvatar; void _aiName;
+    // W10: `scripted` is the ghost / Rival's whole match: server-only.
+    const { aiAvatar: _aiAvatar, aiName: _aiName, scripted: _scripted, ...gameDataForClient } = gameData;
+    void _aiAvatar; void _aiName; void _scripted;
     const safeGameData = { ...gameDataForClient, questions: safeQuestions };
 
     // CHAOS: a player's 50/50 result (two eliminated WRONG indices) is answer
@@ -162,10 +180,10 @@ export async function GET(
         id: match.id,
         player1Id: match.player1Id,
         player2Id: match.player2Id,
-        // Stranger matchups: never expose a full real name to a ranked opponent.
-        // First-name + last-initial only (publicDisplayName); emails never leak.
-        player1Name: p1IsAI && aiName ? aiName : publicDisplayName(match.player1.name, 'Player 1'),
-        player2Name: p2IsAI && aiName ? aiName : publicDisplayName(match.player2.name, 'Player 2'),
+        // Stranger matchups: never expose a real last name to an opponent.
+        // Alias or first name only (studentPublicName); emails never leak.
+        player1Name: p1IsAI && aiName ? aiName : studentPublicName(match.player1, 'Player 1'),
+        player2Name: p2IsAI && aiName ? aiName : studentPublicName(match.player2, 'Player 2'),
         // Booleans instead of raw emails (#6): the client only needs to know
         // whether each side is an AI bot (to drive the local bot simulation).
         // Leaking a stranger's email to their ranked opponent is not acceptable.
@@ -193,6 +211,8 @@ export async function GET(
         player2MMRAfter: match.player2MMRAfter,
       },
       currentUserId: session.user.id,
+      // Why this match did / will not move the viewer's rating (W2 stamp), for the result screen.
+      ratingNote: matchOver ? ratingNoteFor(gameData, session.user.id === match.player1Id) : null,
     };
 
     return NextResponse.json(response);

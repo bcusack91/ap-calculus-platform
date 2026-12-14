@@ -117,6 +117,17 @@ describe('exam tools registry', () => {
     expect(AP_EXAM_TOOLS['ap-psych']).toBeUndefined()
   })
 
+  it('May 2027 calculator kinds: scientific for APES, four-function for Macro and Micro', async () => {
+    expect(AP_EXAM_TOOLS['ap-enviro']).toMatchObject({ calculator: true, calculatorKind: 'scientific' })
+    expect(AP_EXAM_TOOLS['ap-macro']).toMatchObject({ calculator: true, calculatorKind: 'four-function' })
+    expect(AP_EXAM_TOOLS['ap-micro']).toMatchObject({ calculator: true, calculatorKind: 'four-function' })
+    const macro = await AP_PRACTICE_EXAMS['ap-macro'].load()
+    expect(buildStages(macro.sections, apExamTools('ap-macro')).every((st) => st.calculator)).toBe(true)
+    // Graphing stays the default (no kind) for Calculus, the sciences and Statistics.
+    expect(AP_EXAM_TOOLS['ap-calcbc'].calculatorKind).toBeUndefined()
+    expect(AP_EXAM_TOOLS['ap-stats'].calculatorKind).toBeUndefined()
+  })
+
   it('every split section in every AP exam matches its parts', async () => {
     for (const [key, exam] of Object.entries(AP_PRACTICE_EXAMS)) {
       const c = await exam.load()

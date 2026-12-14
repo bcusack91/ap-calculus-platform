@@ -1,6 +1,7 @@
 'use client'
 
 import { useState, useEffect, useRef, useCallback } from 'react'
+import { speechTextFrom } from '@/lib/speech-text'
 
 interface TextToSpeechProps {
   text: string
@@ -27,12 +28,8 @@ export default function TextToSpeech({ text }: TextToSpeechProps) {
       return
     }
 
-    const plainText = text
-      .replace(/[#*_~`>/\\[\](){}|]/g, '')
-      .replace(/\$[^$]+\$/g, 'math expression')
-      .replace(/\n{2,}/g, '. ')
-      .replace(/\n/g, ' ')
-      .trim()
+    // Formulas are read through latexToPlain, not as "math expression".
+    const plainText = speechTextFrom(text)
 
     const utterance = new SpeechSynthesisUtterance(plainText)
     utterance.rate = rate

@@ -69,16 +69,19 @@
   --muted-foreground: #4b5563; /* gray-600 — AA on white */
   --card: #ffffff;
   --card-border: #e5e7eb; /* gray-200 */
-  --accent: #0284c7;
-  --accent-hover: #0369a1;
-  --accent-secondary: #0891b2;
-  --accent-secondary-hover: #0e7490;
+  /* WCAG AA (2026-12 site review, guarded by src/lib/__tests__/contrast-tokens.test.ts):
+     accent and accent-secondary are ≥4.5:1 on white, so small accent text AND
+     white text on the brand gradient both pass; the focus ring is ≥3:1. */
+  --accent: #0369a1; /* sky-700, 5.9:1 on white (was #0284c7, 4.1:1) */
+  --accent-hover: #075985; /* sky-800 */
+  --accent-secondary: #0e7490; /* cyan-700, 5.4:1 (was #0891b2, 3.7:1) */
+  --accent-secondary-hover: #155e75; /* cyan-800 */
   --accent-foreground: #ffffff;
   --accent-subtle: #f0f9ff;
   --accent-light: #e0f2fe;
   --accent-muted: #38bdf8;
   --accent-dark: #0c4a6e;
-  --accent-ring: #0ea5e9;
+  --accent-ring: #0284c7; /* sky-600, 4.1:1 (was #0ea5e9, 2.8:1) */
 }
 
 /* ===== Default scheme: Ocean (Sky/Cyan) — Dark ===== */
@@ -144,16 +147,16 @@
 /* ===== Ocean scheme (Sky/Cyan): same as the default; kept so a saved
    "ocean" preference still resolves ===== */
 [data-scheme="ocean"] {
-  --accent: #0284c7;
-  --accent-hover: #0369a1;
-  --accent-secondary: #0891b2;
-  --accent-secondary-hover: #0e7490;
+  --accent: #0369a1;
+  --accent-hover: #075985;
+  --accent-secondary: #0e7490;
+  --accent-secondary-hover: #155e75;
   --accent-foreground: #ffffff;
   --accent-subtle: #f0f9ff;
   --accent-light: #e0f2fe;
   --accent-muted: #38bdf8;
   --accent-dark: #0c4a6e;
-  --accent-ring: #0ea5e9;
+  --accent-ring: #0284c7;
 }
 [data-scheme="ocean"].dark {
   --accent: #38bdf8;
@@ -170,16 +173,16 @@
 
 /* ===== Forest scheme (Green/Emerald) ===== */
 [data-scheme="forest"] {
-  --accent: #16a34a;
-  --accent-hover: #15803d;
-  --accent-secondary: #059669;
-  --accent-secondary-hover: #047857;
+  --accent: #15803d;
+  --accent-hover: #166534;
+  --accent-secondary: #047857;
+  --accent-secondary-hover: #065f46;
   --accent-foreground: #ffffff;
   --accent-subtle: #f0fdf4;
   --accent-light: #dcfce7;
   --accent-muted: #4ade80;
   --accent-dark: #14532d;
-  --accent-ring: #22c55e;
+  --accent-ring: #16a34a;
 }
 [data-scheme="forest"].dark {
   --accent: #4ade80;
@@ -196,16 +199,16 @@
 
 /* ===== Sunset scheme (Orange/Amber) ===== */
 [data-scheme="sunset"] {
-  --accent: #ea580c;
-  --accent-hover: #c2410c;
-  --accent-secondary: #d97706;
-  --accent-secondary-hover: #b45309;
+  --accent: #c2410c;
+  --accent-hover: #9a3412;
+  --accent-secondary: #b45309;
+  --accent-secondary-hover: #92400e;
   --accent-foreground: #ffffff;
   --accent-subtle: #fff7ed;
   --accent-light: #ffedd5;
   --accent-muted: #fb923c;
   --accent-dark: #7c2d12;
-  --accent-ring: #f97316;
+  --accent-ring: #ea580c;
 }
 [data-scheme="sunset"].dark {
   --accent: #fb923c;
@@ -855,4 +858,12 @@ pre {
    panel beside the board replaces it; "More options" brings it back. */
 .board-style-panel-hidden .excalidraw .App-menu__left {
   display: none !important;
+}
+
+/* Phone bottom tab bar for signed-in students (MobileTabBar): content clears
+   the bar while it is shown. md+ never shows the bar. */
+@media (max-width: 767.98px) {
+  body.has-tab-bar {
+    padding-bottom: calc(3.5rem + env(safe-area-inset-bottom));
+  }
 }

@@ -73,3 +73,58 @@ describe('formatFlashcardContent — falls back to plain text rather than mangle
     expect(formatFlashcardContent('In series: R_total = 4 + 4 + 4 = 12 Ω.')).toContain('R_{\\text{total}}')
   })
 })
+
+/**
+ * Cards that mix hand-written math with plain text used to skip the formatter
+ * entirely, so raw notation between the math spans showed literally
+ * (AP Calculus BC improper-integrals card: "Split at 0: ∫_{-∞}^0 + $\int…$").
+ * Only raw sub/superscript tokens in the plain parts are typeset; authored
+ * spans, currency and prose are left exactly as written.
+ */
+describe('formatFlashcardContent — mixed hand-written content', () => {
+  const card9 = '**$\\pi$**\n\nSplit at 0: ∫_{-∞}^0 + $\\int_{0}^{\\infty}$. Each is π/2, so total = π.'
+
+  it('typesets the raw integral in the improper-integrals card', () => {
+    const out = formatFlashcardContent(card9)
+    expect(out).toContain('$\\int_{-\\infty}^0$')
+    expect(out).not.toContain('∫_{')
+    // the authored spans are untouched
+    expect(out.startsWith('**$\\pi$**')).toBe(true)
+    expect(out).toContain('$\\int_{0}^{\\infty}$')
+  })
+
+  it.each([
+    '$\\frac{d}{dx}[x^n] = nx^{n-1}$',
+    '$$E = mc^2$$',
+    'The slope is $m = \\frac{\\Delta y}{\\Delta x}$, rise over run.',
+  ])('leaves pure or clean hand-written math %j unchanged', (card) => {
+    expect(formatFlashcardContent(card)).toBe(card)
+  })
+
+  it('leaves escaped currency prose alone', () => {
+    const card = 'A ticket costs \\$5 and a pass costs \\$x^2$ dollars? No: $x^2$ is the area.'
+    expect(formatFlashcardContent(card)).toBe(card)
+    const plain = 'It costs \\$12 per item; $n$ items cost $12n$.'
+    expect(formatFlashcardContent(plain)).toBe(plain)
+  })
+
+  it('leaves unpaired bare dollar signs alone', () => {
+    const card = 'Save $5 when x_1 is known.'
+    expect(formatFlashcardContent(card)).toBe(card)
+  })
+
+  it('typesets a raw token next to a cloze that holds math', () => {
+    const out = formatFlashcardContent('The rate is {{c1::$k[A]^2$}} when x_1 doubles.')
+    expect(out).toBe('The rate is {{c1::$k[A]^2$}} when $x_1$ doubles.')
+  })
+
+  it('never touches snake_case words or inline code', () => {
+    const card = 'Call `my_list.append(x)`; the variable snake_case is not math, but $y$ is.'
+    expect(formatFlashcardContent(card)).toBe(card)
+  })
+
+  it('keeps plain-text units upright instead of italic fractions', () => {
+    expect(formatFlashcardContent('A 2 kg ball at 5 m/s has momentum of:')).toBe('A 2 kg ball at 5 m/s has momentum of:')
+    expect(formatFlashcardContent('Dividing by 180 g/mol gives 0.005 M.')).not.toContain('$g/mol$')
+  })
+})

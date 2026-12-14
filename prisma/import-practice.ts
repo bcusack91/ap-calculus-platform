@@ -26,9 +26,7 @@ import { prisma } from '../src/lib/prisma'
 import { CONTENT_TYPES, PRACTICE_EXAM_KEY } from '../src/lib/content-store'
 import { AP_PRACTICE_EXAMS, apPracticeForms } from '../src/lib/ap-practice-exams'
 
-// Non-AP full-length configs with the same whole-config shape (ACT splits
-// MCQs by subject). One form each, key "exam".
-import { config as act } from '../src/data/act-practice/config'
+// Non-AP full-length configs with the same whole-config shape. One form each, key "exam".
 import { config as psat } from '../src/data/psat-practice/config'
 import { config as asvab } from '../src/data/asvab-practice/config'
 
@@ -40,8 +38,10 @@ interface Source { courseSlug: string; key: string; label: string; load: () => P
  * but they stay "managed" so the stale-row pass ARCHIVES their rows instead
  * of listing them as unmanaged.
  *   precalculus — the non-AP Precalculus track (Oct 2026), row key "exam".
+ *   act — the legacy 60-question ACT test (Dec 2026); /act-practice now
+ *         redirects to the Enhanced ACT full-length forms.
  */
-const RETIRED_COURSES = ['precalculus']
+const RETIRED_COURSES = ['precalculus', 'act']
 
 /** Every row this script writes. courseSlug = the practice dir prefix (matches the read path). */
 function sources(): Source[] {
@@ -50,7 +50,6 @@ function sources(): Source[] {
   )
   return [
     ...ap,
-    { courseSlug: 'act', key: PRACTICE_EXAM_KEY, label: 'act Form 1', load: async () => act },
     { courseSlug: 'psat', key: PRACTICE_EXAM_KEY, label: 'psat Form 1', load: async () => psat },
     { courseSlug: 'asvab', key: PRACTICE_EXAM_KEY, label: 'asvab Form 1', load: async () => asvab },
   ]

@@ -344,7 +344,7 @@ function QuizBlock({
       ) : (
         <div className="space-y-3">
           <div className="flex items-center gap-2 text-red-700 dark:text-red-400 font-semibold">
-            <span className="text-xl">&#10060;</span> Not quite — try again!
+            <span className="text-xl">&#10060;</span> Not quite. Try again!
           </div>
           <button
             onClick={handleTryAgain}
@@ -664,7 +664,7 @@ export default function DynamicInteractiveLessonRenderer({
             />
           </div>
           <div className="text-center text-sm text-green-700 dark:text-green-400 font-bold">
-            100% Complete — All sections finished!
+            100% complete: all sections finished!
           </div>
         </div>
       </div>

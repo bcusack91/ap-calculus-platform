@@ -91,7 +91,7 @@ const EXPECTED_QUOTAS: Record<ApDiagV2Course, number[]> = {
   'ap-biology': [3, 4, 5, 4, 3, 5, 5, 4],
   'ap-physics-1': [5, 7, 7, 5, 4, 2, 2, 4],
   'ap-calculus-ab': [5, 4, 3, 4, 6, 6, 3, 4],
-  'ap-calculus-bc': [2, 2, 2, 3, 4, 8, 3, 3, 5, 8],
+  'ap-calculus-bc': [3, 3, 3, 3, 5, 6, 3, 3, 5, 6], // 2026-27 BC weights (W16b)
   'ap-precalculus': [10, 10, 10],
 }
 
@@ -131,7 +131,7 @@ describe('blueprints (CED weightings)', () => {
     expect(AP_DIAG_V2_BLUEPRINTS['ap-calculus-ab'].units).toHaveLength(8)
     expect(AP_DIAG_V2_BLUEPRINTS['ap-calculus-bc'].units).toHaveLength(10)
     expect(AP_DIAG_V2_BLUEPRINTS['ap-calculus-bc'].units.map((u) => u.weight)).toEqual([
-      [4, 7], [4, 7], [4, 7], [6, 9], [8, 11], [17, 20], [6, 9], [6, 9], [11, 12], [17, 18],
+      [5, 10], [5, 10], [5, 10], [5, 10], [10, 15], [15, 20], [5, 10], [5, 10], [10, 15], [15, 20],
     ])
     // Precalculus: the three assessed CED units only (Unit 4 is not on the exam).
     expect(AP_DIAG_V2_BLUEPRINTS['ap-precalculus'].units).toHaveLength(3)

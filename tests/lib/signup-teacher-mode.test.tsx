@@ -120,12 +120,19 @@ describe('teacher sign-up', () => {
     expect(signInMock).toHaveBeenCalledWith('google', { callbackUrl: '/for-teachers#activate' })
   })
 
-  it('leaves the student flow on its avatar step', async () => {
+  // The avatar picker moved to after the first study session (Plan F), so the
+  // student flow is one screen: create the account, no teacher activation,
+  // straight to onboarding.
+  it('creates a student account in one screen, with no avatar step, and goes to onboarding', async () => {
     render(<SignUpPage />)
     fillForm('2010')
-    fireEvent.click(screen.getByRole('button', { name: 'Next' }))
-    expect(await screen.findByText('Choose Your Avatar')).toBeInTheDocument()
-    expect(fetchMock).not.toHaveBeenCalled()
+    expect(screen.queryByRole('button', { name: 'Next' })).toBeNull()
+    fireEvent.click(screen.getByRole('button', { name: 'Create account' }))
+    await waitFor(() => expect(push).toHaveBeenCalledWith('/onboarding'))
+    expect(fetchMock.mock.calls.map((c) => c[0])).toEqual(['/api/auth/signup'])
+    expect(JSON.parse(String((fetchMock.mock.calls[0][1] as RequestInit).body)).avatarData).toBeUndefined()
+    expect(screen.queryByText('Choose Your Avatar')).toBeNull()
+    expect(signInMock).toHaveBeenCalledTimes(1)
   })
 })
 

@@ -33,7 +33,7 @@ export default function TermsPage() {
             in mathematics and science subjects.
           </p>
           <p className="mt-4">
-            <strong>Trademark Notice:</strong> AP® is a trademark registered by the College Board, which is not affiliated with, and does not endorse, this website.
+            <strong>Trademark Notice:</strong> AP® and SAT® are trademarks registered by the College Board. PSAT/NMSQT® is a registered trademark of the College Board and the National Merit Scholarship Corporation. ACT® is a registered trademark of ACT Education Corp. MCAT® is a registered trademark of the Association of American Medical Colleges (AAMC). ASVAB is a program of the U.S. Department of Defense. None of these organizations is affiliated with, or endorses, this website.
           </p>
         </section>
 

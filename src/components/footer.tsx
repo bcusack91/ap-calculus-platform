@@ -111,7 +111,7 @@ export function Footer() {
                 © {new Date().getFullYear()} Study Mondo. Built for students.
               </p>
               <p className="text-xs text-muted-foreground/80 mt-1">
-                AP® and SAT® are trademarks registered by the College Board, and PSAT/NMSQT® is a registered trademark of the College Board and the National Merit Scholarship Corporation. Neither is affiliated with, or endorses, this website.
+                AP® and SAT® are trademarks registered by the College Board, and PSAT/NMSQT® is a registered trademark of the College Board and the National Merit Scholarship Corporation. ACT® is a registered trademark of ACT Education Corp. MCAT® is a registered trademark of the Association of American Medical Colleges (AAMC). ASVAB is a program of the U.S. Department of Defense. None of these organizations is affiliated with, or endorses, this website.
               </p>
             </div>
             <ReportProblem />

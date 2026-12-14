@@ -11,6 +11,7 @@
 
 import { useEffect, useId, useState } from 'react'
 import Link from 'next/link'
+import { useCheckoutLive } from '@/lib/use-checkout-live'
 import { Loader2, MessageCircleQuestion, Send } from 'lucide-react'
 
 export type AskTarget =
@@ -58,6 +59,7 @@ function useQuestionTutor(): boolean {
 }
 
 export default function AskAboutQuestion({ target, className = '' }: { target: AskTarget; className?: string }) {
+  const checkoutLive = useCheckoutLive()
   const enabled = useQuestionTutor()
   const [followUp, setFollowUp] = useState('')
   const [showFollowUp, setShowFollowUp] = useState(false)
@@ -157,7 +159,7 @@ export default function AskAboutQuestion({ target, className = '' }: { target: A
         {error && (
           <div className="mt-3 flex flex-col gap-2 rounded-lg border border-amber-200 bg-amber-50 p-3 sm:flex-row sm:items-center sm:justify-between dark:border-amber-800 dark:bg-amber-900/20">
             <p role="alert" className="text-sm text-amber-900 dark:text-amber-200">{error.text}</p>
-            {error.upgrade && (
+            {error.upgrade && checkoutLive && (
               <Link href="/pricing" className="shrink-0 rounded-lg bg-accent px-3 py-1.5 text-xs font-semibold text-accent-foreground hover:bg-accent-hover focus:outline-none focus-visible:ring-2 focus-visible:ring-accent-ring">
                 Upgrade to Premium
               </Link>

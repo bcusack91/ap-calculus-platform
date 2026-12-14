@@ -106,7 +106,7 @@ const features = [
   },
   {
     title: 'Practice Test',
-    description: 'Full-length timed multiple-choice practice exam covering all AP Physics C: E&M topics.',
+    description: 'Timed full-length AP Physics C: E&M practice exam in the May 2027 format: 42 MCQs (85 min) and 4 FRQs (95 min).',
     href: '/ap-physics-c-em-practice',
     icon: (
       <svg className="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -114,7 +114,7 @@ const features = [
       </svg>
     ),
     color: 'from-emerald-500 to-teal-500',
-    stats: '30 questions · 45 min',
+    stats: '42 MCQ + 4 FRQ · 3 hours',
   },
   {
     title: 'Study schedules',
@@ -207,6 +207,7 @@ export default function APPhysicsCEMHub() {
         accentFrom="amber"
         accentTo="orange"
       />
+      <CourseToolGrid courseSlug="ap-physics-c-em" />
 
       {/* Features */}
       <section className="container pb-16">
@@ -220,7 +221,7 @@ export default function APPhysicsCEMHub() {
                 <div className={`mb-3 inline-flex rounded-xl bg-gradient-to-br ${f.color} p-3 text-white`}>{f.icon}</div>
                 <h3 className="mb-1 text-lg font-bold text-gray-900 dark:text-white">{f.title}</h3>
                 <p className="mb-3 text-sm text-gray-500 dark:text-gray-400">{f.description}</p>
-                <span className="text-xs font-semibold text-gray-400 dark:text-gray-500">{f.stats}</span>
+                <span className="text-xs font-semibold text-gray-600 dark:text-gray-400">{f.stats}</span>
               </Link>
             ))}
           </div>
@@ -284,7 +285,6 @@ export default function APPhysicsCEMHub() {
           </div>
         </div>
       </section>
-      <CourseToolGrid courseSlug="ap-physics-c-em" />
     </div>
   )
 }
