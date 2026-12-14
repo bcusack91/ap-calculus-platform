@@ -54,9 +54,11 @@ export function consentDefaultsScript(): string {
 export default function GoogleAnalytics({ measurementId }: { measurementId: string }) {
   const { analytics, advertising, decided } = useConsent()
   const pathname = usePathname()
-  // gtag.js loads only after the first real interaction (pointer, scroll, key, touch). Scrapers that
-  // run JavaScript but never interact (2026-11-26: a farm of disguised "Chrome" crawlers from
-  // Singapore) are then never counted. Events sent before it loads wait in dataLayer.
+  // gtag.js loads only after the first real interaction (pointer, wheel, key, touch; not scroll).
+  // Scrapers that run JavaScript but never interact (2026-11-26: a farm of disguised "Chrome"
+  // crawlers from Singapore) are then never counted; since 2026-12-14 a scroll alone, a script-made
+  // event or a browser flagged as automated doesn't count either. Events sent before it loads wait
+  // in dataLayer.
   const engaged = useFirstInteraction()
 
   // Live changes after load: a banner choice, or moving onto a child-directed page. A visitor who
