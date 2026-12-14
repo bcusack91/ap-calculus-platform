@@ -5,7 +5,7 @@ import type { SAQItem } from '@/components/FullLengthPracticeExam'
  * Q1 Mathematical Routines, RC circuit (10) · Q2 Translation Between Representations, standing waves (12)
  * Q3 Experimental Design and Analysis, constant-volume gas thermometer (10)
  * Q4 Qualitative/Quantitative Translation, electron de Broglie wavelength (8)
- * Per-question points follow the common 10/12/10/8 split (not printed in the 2027 exam overview).
+ * Per-question points follow the official 10/12/10/8 split (College Board AP Physics 2 2025 scoring statistics).
  * One RubricPoint = one point.
  */
 

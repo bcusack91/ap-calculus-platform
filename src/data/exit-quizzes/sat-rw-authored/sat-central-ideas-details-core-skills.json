@@ -1,0 +1,522 @@
+[
+  {
+    "id": "sat-central-ideas-details-core-1",
+    "question": "The following text is from L. Frank Baum's 1900 novel The Wonderful Wizard of Oz.\n\nWhen Dorothy stood in the doorway and looked around, she could see nothing but the great gray prairie on every side. Not a tree nor a house broke the broad sweep of flat country that reached to the edge of the sky in all directions. The sun had baked the plowed land into a gray mass, with little cracks running through it. Even the grass was not green, for the sun had burned the tops of the long blades until they were the same gray color to be seen everywhere. Once the house had been painted, but the sun blistered the paint and the rains washed it away, and now the house was as dull and gray as everything else.\n\nWhich choice best states the main idea of the text?",
+    "options": [
+      "The sun has baked the plowed land into a mass full of small cracks.",
+      "Dorothy is delighted by the wide, colorful view from her doorway.",
+      "Dorothy's house has recently been painted in a bright new color.",
+      "Dorothy's home and the land around it are dull and gray."
+    ],
+    "correctIndex": 3,
+    "explanation": "Every sentence shows that the prairie, the grass, and even the house have turned gray, so the land and home are dull and gray. The view is gray rather than colorful, the cracked land is only one detail, and the paint has blistered and washed away.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-central-ideas-details-core-2",
+    "question": "Before 1869, traveling from the East Coast of the United States to California could take months by wagon or by ship. That changed when the first transcontinental railroad was completed in May 1869 at Promontory Summit, Utah. After the railroad opened, the same journey could be made in about a week, and it became far easier for people and goods to move across the country.\n\nWhich choice best states the main idea of the text?",
+    "options": [
+      "The transcontinental railroad made crossing the country much faster.",
+      "Before 1869, most travelers to California went by ship rather than by wagon.",
+      "The railroad was finished at Promontory Summit, Utah, in May 1869.",
+      "The railroad made trips across the country slower but much safer."
+    ],
+    "correctIndex": 0,
+    "explanation": "The text contrasts a trip of months before 1869 with a trip of about a week afterward, so the railroad made cross-country travel much faster. The text never says which way most people traveled before, the completion site is a small detail, and travel became faster, not slower.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-central-ideas-details-core-3",
+    "question": "The following text is from Willa Cather's 1918 novel My Ántonia. The narrator, Jim, has recently come to live on his grandparents' farm in Nebraska. Here, he is sitting alone in his grandmother's garden on a warm afternoon.\n\nI kept as still as I could. Nothing happened. I did not expect anything to happen. I was something that lay under the sun and felt it, like the pumpkins, and I did not want to be anything more. I was entirely happy. Perhaps we feel like that when we die and become a part of something entire, whether it is sun and air, or goodness and knowledge. At any rate, that is happiness; to be dissolved into something complete and great. When it comes to one, it comes as naturally as sleep.\n\nWhich choice best states the main idea of the text?",
+    "options": [
+      "Jim feels lonely in the garden and wishes that he were somewhere else.",
+      "Jim waits nervously in the garden for something exciting to happen.",
+      "Jim studies the pumpkins closely so that he can describe the garden later.",
+      "Resting in the garden, Jim feels deeply happy and at peace with the world."
+    ],
+    "correctIndex": 3,
+    "explanation": "Jim lies still \"like the pumpkins,\" says \"I was entirely happy,\" and describes happiness as being \"dissolved into something complete and great.\" He says he did not expect anything to happen, he never plans to describe the garden, and he \"did not want to be anything more,\" so he is not lonely or wishing to leave.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-central-ideas-details-core-4",
+    "question": "Builders of Gothic cathedrals in medieval Europe wanted tall walls filled with large stained-glass windows. But tall, thin walls with many openings tend to be pushed outward by the weight of a stone roof. To solve this problem, builders added flying buttresses, stone arms on the outside of the building that brace the walls. With this support, the walls could rise higher and hold larger windows.\n\nWhich choice best states the main idea of the text?",
+    "options": [
+      "Gothic builders chose small windows so that their walls would stay strong.",
+      "Stained glass was first invented by the builders of Gothic cathedrals.",
+      "Flying buttresses let Gothic builders make tall walls with large windows.",
+      "A heavy stone roof can push tall, thin walls outward over time."
+    ],
+    "correctIndex": 2,
+    "explanation": "The text presents a problem (tall walls with many openings get pushed outward) and its solution (flying buttresses that let walls rise higher with larger windows). Small windows is the opposite of what builders wanted, the roof's push is only part of the problem, and the text never says who invented stained glass.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-central-ideas-details-core-5",
+    "question": "The following text is from L. M. Montgomery's 1908 novel Anne of Green Gables. Anne, a girl being raised by Marilla Cuthbert, has embarrassed herself by accidentally flavoring a cake for a guest with medicine instead of vanilla. That evening, she talks with Marilla.\n\n“Marilla, isn’t it nice to think that tomorrow is a new day with no mistakes in it yet?” “I’ll warrant you’ll make plenty in it,” said Marilla. “I never saw your beat for making mistakes, Anne.” “Yes, and well I know it,” admitted Anne mournfully. “But have you ever noticed one encouraging thing about me, Marilla? I never make the same mistake twice.” “I don’t know as that’s much benefit when you’re always making new ones.”\n\nWhich choice best states the main idea of the text?",
+    "options": [
+      "Anne promises Marilla that she will make no more mistakes.",
+      "Marilla praises Anne for never making the same mistake twice.",
+      "Anne stays hopeful after her mistake, while Marilla is doubtful.",
+      "Anne is so upset about the cake that she refuses to talk with Marilla."
+    ],
+    "correctIndex": 2,
+    "explanation": "Anne looks forward to \"a new day with no mistakes in it yet\" and points out an \"encouraging thing\" about herself, but Marilla doubts it will help much. Anne talks with Marilla rather than refusing to, Marilla questions rather than praises Anne's claim, and Anne never promises to stop making mistakes.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-central-ideas-details-core-6",
+    "question": "The following text is from Frances Hodgson Burnett's 1911 novel The Secret Garden. Mary Lennox, who has heard of a walled garden that has been locked for ten years, notices something half buried in a flower bed where a robin is hopping.\n\nIt was something like a ring of rusty iron or brass and when the robin flew up into a tree nearby she put out her hand and picked the ring up. It was more than a ring, however; it was an old key which looked as if it had been buried a long time. Mistress Mary stood up and looked at it with an almost frightened face as it hung from her finger. “Perhaps it has been buried for ten years,” she said in a whisper. “Perhaps it is the key to the garden!”\n\nWhich choice best describes what happens in the text?",
+    "options": [
+      "A robin drops a ring that it carried down from a nearby tree.",
+      "Mary uses a rusty key to unlock the door to the secret garden.",
+      "Mary digs a deep hole in the flower bed while she looks for a mole.",
+      "Mary finds an old key and wonders if it opens the locked garden."
+    ],
+    "correctIndex": 3,
+    "explanation": "Mary picks up what looks like a ring, sees that it is an old key, and whispers that it might be \"the key to the garden.\" She does not dig the hole, the robin flies up into the tree rather than bringing her anything, and she only wonders about the key without opening any door.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-central-ideas-details-core-7",
+    "question": "Corals get most of their food from tiny algae that live inside their tissues. The algae use sunlight to make sugars, and they share these sugars with the coral. This partnership is sensitive to heat, however. When ocean water stays unusually warm for weeks, corals push out the algae and turn white, a process called bleaching. Without the algae, corals can starve, and if the warm conditions last too long, many of them die.\n\nWhich choice best states the main idea of the text?",
+    "options": [
+      "Corals turn white in warm water because their tissues begin to produce extra sugar.",
+      "Warm water that drives out the algae corals feed on can starve and kill the corals.",
+      "Corals survive long spells of warm water by quickly taking in new kinds of algae.",
+      "The algae that live inside coral tissues use sunlight to make sugars for the coral."
+    ],
+    "correctIndex": 1,
+    "explanation": "The text explains that corals depend on algae for food and that long periods of warm water make corals lose the algae, which can starve and kill them. The sugar-making detail is too narrow, corals turn white because they push out the algae (not because of extra sugar), and the text never mentions new kinds of algae.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-central-ideas-details-core-8",
+    "question": "For centuries, many historians doubted old stories claiming that Norse sailors had reached North America long before Columbus. In the 1960s, however, archaeologists digging at a site called L'Anse aux Meadows in Newfoundland, Canada, found the remains of Norse-style buildings and objects such as a bronze cloak pin. The site showed that Norse travelers had indeed reached North America about a thousand years ago.\n\nWhich choice best states the main idea of the text?",
+    "options": [
+      "Historians proved that Columbus was the first European in North America.",
+      "Archaeological finds showed that Norse sailors did reach North America long ago.",
+      "Norse sailors built large cities across Newfoundland a thousand years ago.",
+      "A bronze cloak pin was among the objects found at L'Anse aux Meadows."
+    ],
+    "correctIndex": 1,
+    "explanation": "After \"however,\" the text explains that the dig at L'Anse aux Meadows proved the old stories about Norse sailors true. The cloak pin is a single detail, the finds show the opposite of Columbus being first, and the text mentions buildings at one site, not large cities.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-central-ideas-details-core-9",
+    "question": "Sea otters live in the cold coastal waters of the northern Pacific Ocean. Unlike seals and whales, sea otters do not have a thick layer of blubber to keep them warm. Instead, they rely on their fur, which is the densest of any animal, with up to about a million hairs per square inch. Air trapped in the fur keeps the cold water away from their skin.\n\nAccording to the text, what keeps sea otters warm in cold water?",
+    "options": [
+      "A thick layer of blubber under their skin holds in their body heat.",
+      "They swim constantly, which produces heat in their muscles.",
+      "They stay close to shore, where the water is warmer.",
+      "Their very dense fur traps air that keeps water off their skin."
+    ],
+    "correctIndex": 3,
+    "explanation": "The text says otters \"rely on their fur\" and that trapped air keeps cold water away from their skin. The text says otters do NOT have thick blubber, and it never mentions warmer water near shore or heat from swimming.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-central-ideas-details-core-10",
+    "question": "The Venus flytrap, a plant native to wetlands in North Carolina and South Carolina, catches insects with leaves shaped like jaws. Each leaf has tiny trigger hairs on its inner surface. The trap does not close the first time a hair is touched. It snaps shut only if a hair is touched twice within about twenty seconds, which keeps the plant from wasting energy on raindrops or falling bits of plant matter.\n\nBased on the text, what causes a Venus flytrap's trap to snap shut?",
+    "options": [
+      "A trigger hair is touched twice within about twenty seconds.",
+      "Raindrops that land inside the trap cause it to close quickly.",
+      "Bright sunlight warms the trigger hairs on the inner surface.",
+      "Any single touch anywhere on the outside of the leaf causes it to close."
+    ],
+    "correctIndex": 0,
+    "explanation": "The text says the trap \"snaps shut only if a hair is touched twice within about twenty seconds.\" It does not close after one touch, the two-touch rule exists so it will not close for raindrops, and sunlight is never mentioned as a trigger.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-central-ideas-details-core-11",
+    "question": "In 1869, the legislature of Wyoming Territory passed a law giving women the right to vote, making Wyoming the first US territory to do so. When Wyoming asked to become a state about twenty years later, some members of Congress wanted it to drop women's suffrage. Wyoming's lawmakers refused, reportedly saying that they would stay out of the Union for a hundred years rather than join without it. Wyoming became a state in 1890 with women's voting rights in place.\n\nAccording to the text, how did Wyoming's lawmakers respond when some members of Congress wanted the state to drop women's suffrage?",
+    "options": [
+      "They refused, saying they would rather stay out of the Union.",
+      "They chose to delay statehood for one hundred years.",
+      "They agreed to drop it for a time so that Wyoming could become a state.",
+      "They asked Congress to give women the right to vote in every state."
+    ],
+    "correctIndex": 0,
+    "explanation": "The text says Wyoming's lawmakers \"refused,\" reportedly saying they would stay out of the Union rather than join without women's suffrage. They did not agree to drop it, the text mentions no request about other states, and Wyoming became a state in 1890 rather than waiting a hundred years.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-central-ideas-details-core-12",
+    "question": "Many people assume that the word \"OK\" must be very old. However, language historians have traced it to Boston newspapers in 1839, when writers enjoyed making jokes by abbreviating misspelled phrases. \"OK\" stood for \"oll korrect,\" a playful misspelling of \"all correct.\" The word then spread quickly, helped along by its use in the 1840 presidential campaign.\n\nWhich choice best states the main idea of the text?",
+    "options": [
+      "Writers in Boston in 1839 often misspelled common words by accident.",
+      "\"OK\" began as a joking abbreviation in 1839 and then spread widely.",
+      "\"OK\" is one of the oldest words that is still used in English today.",
+      "\"OK\" was used by some supporters in the 1840 presidential campaign."
+    ],
+    "correctIndex": 1,
+    "explanation": "After \"However,\" the text explains that \"OK\" started as a newspaper joke in 1839 and then spread. Calling it very old is the assumption the text corrects, the misspellings were jokes rather than accidents, and the 1840 campaign is only one detail.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-central-ideas-details-core-13",
+    "question": "For the first three decades of filmmaking, movies had no recorded dialogue. Theaters often hired pianists or organists to play live music during screenings, and the characters' words appeared on printed cards called intertitles. That changed after 1927, when The Jazz Singer became a hit as one of the first feature films with synchronized speech and songs.\n\nAccording to the text, how did audiences of early films learn what the characters were saying?",
+    "options": [
+      "Pianists in the theater sang the characters' lines aloud.",
+      "They heard the dialogue through a recorded soundtrack.",
+      "They read the words on printed cards called intertitles.",
+      "Actors stood beside the screen and spoke their lines."
+    ],
+    "correctIndex": 2,
+    "explanation": "The text says that \"the characters' words appeared on printed cards called intertitles.\" The pianists played music rather than singing lines, actors beside the screen are never mentioned, and early films had no recorded dialogue.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-central-ideas-details-core-14",
+    "question": "Frances Perkins became the first woman to serve in a US presidential cabinet when Franklin D. Roosevelt named her secretary of labor in 1933. She held the job for twelve years. During that time, she helped shape some of the most important laws of the era, including the Social Security Act of 1935, which created payments for retired workers, and a 1938 law that set a national minimum wage.\n\nWhich choice best states the main idea of the text?",
+    "options": [
+      "Perkins broke new ground in government and helped create major laws.",
+      "Perkins was the first woman ever elected to serve in the US Congress.",
+      "Perkins worked to stop Congress from setting a national minimum wage.",
+      "Perkins served as the US secretary of labor for twelve years in a row."
+    ],
+    "correctIndex": 0,
+    "explanation": "The text presents Perkins as the first woman in a cabinet and as a shaper of major laws such as Social Security and the minimum wage. Her twelve years in office is only one detail, she helped create the minimum wage law rather than oppose it, and the text is about a cabinet post, not election to Congress.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-central-ideas-details-core-15",
+    "question": "For many years, most American high schools started classes before 8:30 in the morning. Sleep researchers have found, however, that during the teenage years the body's internal clock shifts later, making it hard for teens to fall asleep early in the evening. As a result, early start times leave many students short on sleep. When some school districts moved their start times later, students got more sleep on school nights, and several studies found that attendance improved.\n\nWhich choice best states the main idea of the text?",
+    "options": [
+      "Schools that start later must also make their school days shorter.",
+      "Because teens' body clocks shift later, later school start times can help them.",
+      "Teenagers usually fall asleep earlier in the evening than younger children do.",
+      "Some studies found that attendance went up in certain school districts."
+    ],
+    "correctIndex": 1,
+    "explanation": "The text explains that teens' internal clocks make early mornings hard and that later start times gave students more sleep and better attendance. Falling asleep earlier is the opposite of the text, the attendance finding is only one detail, and shorter school days are never mentioned.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-central-ideas-details-core-16",
+    "question": "Many people think of octopuses as simple sea creatures. However, scientists have found that octopuses are skilled problem solvers. In laboratory tests, octopuses have learned to unscrew the lids of jars to reach food inside. Some wild octopuses even collect halves of coconut shells and carry them around to use as shelters.\n\nWhich choice best states the main idea of the text?",
+    "options": [
+      "Octopuses survive mostly by instinct rather than by solving problems.",
+      "Octopuses are the most intelligent animals that live in the ocean.",
+      "Octopuses are better at solving problems than many people assume.",
+      "Octopuses can learn to unscrew jars that have food sealed inside."
+    ],
+    "correctIndex": 2,
+    "explanation": "After \"However,\" the text says octopuses are skilled problem solvers, and the jar and coconut examples support that idea. The jar detail is only one example, the text never ranks octopuses against other sea animals, and relying on instinct is the opposite of the text's point.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-central-ideas-details-core-17",
+    "question": "The Arctic tern makes the longest known migration of any animal. Each year it travels from its breeding grounds in the Arctic to the waters around Antarctica and back again. Researchers who attached tiny tracking devices to terns found that the birds do not fly in a straight line. Instead, they follow winding routes that take advantage of prevailing winds, and a single round trip can cover more than 70,000 kilometers.\n\nAccording to the text, why do Arctic terns follow winding routes during their migration?",
+    "options": [
+      "The routes let them take advantage of prevailing winds.",
+      "The routes help them avoid flying across the open ocean.",
+      "The routes take them past many different breeding grounds.",
+      "The routes let them escape the cold weather of the Antarctic."
+    ],
+    "correctIndex": 0,
+    "explanation": "The text states that terns \"follow winding routes that take advantage of prevailing winds.\" The text does not mention avoiding the ocean or escaping cold weather, and it names only one breeding area, in the Arctic.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-central-ideas-details-core-18",
+    "question": "The Great Wave off Kanagawa, made by the Japanese artist Katsushika Hokusai around 1831, is not a single painting. It is a woodblock print, which means that carved wooden blocks were inked and pressed onto paper to make many copies of the image. For this reason, impressions of the picture are held by many museums around the world.\n\nBased on the text, why do many museums hold copies of The Great Wave off Kanagawa?",
+    "options": [
+      "Each museum made its own copy of Hokusai's original painting.",
+      "The original painting was cut into pieces that were shared.",
+      "Hokusai painted the same picture by hand many different times.",
+      "It is a woodblock print, so many copies of it could be made."
+    ],
+    "correctIndex": 3,
+    "explanation": "The text says the image is a woodblock print made \"to make many copies,\" and \"for this reason\" many museums hold impressions of it. The text says it is not a single painting, so hand-painted copies, museum-made copies, and a cut-up original are all unsupported.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-central-ideas-details-core-19",
+    "question": "A survey of 1,200 adults in Tarrow County asked residents how they usually get local news. Residents over sixty most often named the local newspaper, while residents under thirty most often named social media. However, nearly every age group said that it trusted the local newspaper more than social media to report local news accurately.\n\nAccording to the text, what did nearly every age group in the survey say?",
+    "options": [
+      "They trusted neither source to report the news accurately.",
+      "They trusted the local newspaper more than social media.",
+      "They read the local newspaper every day of the week.",
+      "They usually got their local news from social media."
+    ],
+    "correctIndex": 1,
+    "explanation": "The last sentence says nearly every age group trusted the local newspaper more than social media. Only residents under thirty mostly used social media, daily reading is never mentioned, and the groups did trust the newspaper.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-central-ideas-details-core-20",
+    "question": "Tardigrades are tiny animals, usually less than a millimeter long, that live in moss, soil, and water. They are famous for surviving conditions that would kill most living things. When their surroundings dry out, tardigrades pull in their legs, lose almost all the water in their bodies, and nearly stop moving. In this state, some tardigrades have survived for years and then become active again once water had returned.\n\nWhich choice best states the main idea of the text?",
+    "options": [
+      "Tardigrades pull in their legs mainly when they sense that a predator is nearby.",
+      "Tardigrades are found mainly in deep ocean water, far away from moss and soil.",
+      "Tardigrades need a steady supply of water at all times in order to stay alive.",
+      "Tardigrades can survive harsh conditions that would kill most other living things."
+    ],
+    "correctIndex": 3,
+    "explanation": "The second sentence states the main idea, and the rest of the text shows how tardigrades survive drying out. The text says they live in moss, soil, and water, not mainly the deep ocean; they pull in their legs when things dry out, not because of danger; and they can survive for years without water.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-central-ideas-details-core-21",
+    "question": "The Rosetta Stone, found in Egypt in 1799, carries the same official decree written in three scripts: hieroglyphs, a script called demotic, and ancient Greek. Because scholars could already read ancient Greek, the stone gave them a way to work out the meaning of the hieroglyphs. In 1822, the French scholar Jean-François Champollion announced that he had deciphered the hieroglyphic script.\n\nAccording to the text, why was the Rosetta Stone useful to scholars trying to read hieroglyphs?",
+    "options": [
+      "It was carved by Champollion in 1822 to teach other people the script.",
+      "It was the oldest written object that had ever been found in Egypt.",
+      "It listed the meaning of every hieroglyph in an ancient Greek dictionary.",
+      "It showed the same text in Greek, a language they could already read."
+    ],
+    "correctIndex": 3,
+    "explanation": "The text says the stone has the same decree in three scripts and that, \"because scholars could already read ancient Greek,\" it helped them work out the hieroglyphs. The stone holds a decree, not a dictionary; Champollion deciphered the script rather than carving the stone; and its age is never discussed.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-central-ideas-details-core-22",
+    "question": "When Bartolomeo Cristofori built the first piano in Italy around 1700, he gave it a long name: gravicembalo col piano e forte, roughly \"harpsichord with soft and loud.\" The name pointed to what was new about the instrument. On a harpsichord, pressing a key harder does not make a note louder, because the strings are plucked. On Cristofori's instrument, small hammers struck the strings, so a player could make notes louder or softer by changing how hard they pressed the keys.\n\nWhich choice best states the main idea of the text?",
+    "options": [
+      "Like the harpsichord, the early piano produced its sound by plucking the strings.",
+      "The piano's original name pointed to its key new feature: notes could be played soft or loud.",
+      "Harpsichords stayed more popular than pianos because they were easier to play.",
+      "Bartolomeo Cristofori built the first piano in Italy around the year 1700."
+    ],
+    "correctIndex": 1,
+    "explanation": "The text explains that the piano's name described its new ability, through hammers, to play notes softly or loudly, which a harpsichord cannot do. The date and place are only a detail, popularity is never discussed, and the text says the piano's hammers strike the strings while the harpsichord's strings are plucked.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-central-ideas-details-core-23",
+    "question": "Honeybees that find a good patch of flowers share the news with their hive mates through a movement called the waggle dance. The bee runs in a straight line while shaking its body, then circles back and repeats the run. The direction of the straight run shows which way to fly compared with the position of the sun, and the length of the waggling shows how far away the flowers are.\n\nWhich choice best states the main idea of the text?",
+    "options": [
+      "Honeybees use a dance to tell other bees where to find flowers.",
+      "Honeybees find flowers by following the scent trails of other bees.",
+      "A waggle dance includes a straight run followed by a circle back.",
+      "Honeybees visit only flowers that grow in the direction of the sun."
+    ],
+    "correctIndex": 0,
+    "explanation": "The whole text explains how the waggle dance tells hive mates the direction and distance of flowers. The straight run and circle is only one detail of the dance, and the text never says bees visit only flowers toward the sun or follow scent trails.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-central-ideas-details-core-24",
+    "question": "Monarch butterflies from eastern North America make one of the longest insect migrations on Earth. Every autumn, millions of them travel thousands of kilometers south to spend the winter in the mountains of central Mexico. None of the butterflies that make this trip have ever been to Mexico before. Scientists have found that monarchs find their way by using the position of the sun along with an internal body clock.\n\nWhich choice best states the main idea of the text?",
+    "options": [
+      "Young monarchs learn the route to Mexico by following older butterflies.",
+      "Millions of monarch butterflies spend each winter in central Mexico.",
+      "Monarchs fly south each fall because the days in the north grow colder.",
+      "Monarchs reach a place they have never been by using the sun and an internal clock."
+    ],
+    "correctIndex": 3,
+    "explanation": "The text explains how monarchs find their way to Mexico even though none has been there before: they use the sun and an internal clock. Following older butterflies contradicts the text, the winter location is only one detail, and the text never gives cold days as the reason they fly.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-central-ideas-details-core-25",
+    "question": "Before the middle of the 1400s, books in Europe were usually copied by hand, a slow process that made them rare and expensive. Around 1450, Johannes Gutenberg developed a printing press that used movable metal type. With it, workers could produce many copies of a text far faster than scribes could. Over the following decades, printed books spread across Europe and became much cheaper and more common.\n\nWhich choice best states the main idea of the text?",
+    "options": [
+      "Scribes in Europe could copy books by hand faster than presses could print them.",
+      "Gutenberg sold printing presses to workshops in every country in Europe.",
+      "Gutenberg's press made books quicker to produce and more widely available.",
+      "Gutenberg's printing press used type that was made of movable pieces of metal."
+    ],
+    "correctIndex": 2,
+    "explanation": "The text moves from rare, hand-copied books to printed books that became cheaper and more common because of Gutenberg's faster press. Scribes being faster is the reverse of the text, the metal type is one detail, and the text never says Gutenberg sold presses across Europe.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-central-ideas-details-core-26",
+    "question": "In 1940 and 1941, the painter Jacob Lawrence created the Migration Series, a set of sixty small paintings. Together, the panels tell the story of the Great Migration, the movement of millions of Black Americans from the rural South to cities in the North beginning around the time of World War I. Each panel comes with a short caption, so the series can be read almost like a book.\n\nWhich choice best states the main idea of the text?",
+    "options": [
+      "In sixty captioned paintings, Lawrence tells the story of the Great Migration north.",
+      "Each of the sixty panels in the Migration Series comes with its own short caption.",
+      "Lawrence painted one very large mural showing what daily life was like in the rural South.",
+      "Jacob Lawrence himself moved from the rural South to a northern city in the year 1940."
+    ],
+    "correctIndex": 0,
+    "explanation": "The text explains that the sixty panels, read with their captions, tell the story of the Great Migration. The text never says when or where Lawrence moved, the captions are only one detail, and the work is sixty small paintings, not one large mural.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-central-ideas-details-core-27",
+    "question": "Sleep is often thought of as a time when the brain simply rests. In fact, the brain stays busy during sleep. Studies show that while people sleep, the brain replays and strengthens memories formed during the day. People who sleep after learning a new task usually perform the task better the next day than people who stay awake for the same amount of time.\n\nWhich choice best states the main idea of the text?",
+    "options": [
+      "People remember new tasks best if they stay awake after learning them.",
+      "Most people do not get as much sleep as their brains need each night.",
+      "During sleep, the brain stays active and helps strengthen memories.",
+      "Sleep is a time when the brain rests and does very little work."
+    ],
+    "correctIndex": 2,
+    "explanation": "The text corrects the idea that the brain just rests: it stays busy, strengthening the day's memories. Resting brains and staying awake to remember are the opposite of what the text says, and the text never discusses how much sleep people get.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-central-ideas-details-core-28",
+    "question": "Kangaroo rats live in the deserts of the southwestern United States, where water is scarce. Remarkably, many kangaroo rats rarely or never drink water. Instead, they get the water they need from the dry seeds they eat, because their bodies produce water as they break down the food. Their kidneys also save water by producing very concentrated urine.\n\nWhich choice best states the main idea of the text?",
+    "options": [
+      "Kangaroo rats eat mostly dry seeds that they gather from the desert floor.",
+      "Kangaroo rats travel long distances each night to find water to drink.",
+      "Kangaroo rats are suited to desert life and can survive without drinking.",
+      "Kangaroo rats are the only desert animals that never need to drink water."
+    ],
+    "correctIndex": 2,
+    "explanation": "The text explains how kangaroo rats survive in the desert without drinking: they get water from seeds and lose little through their kidneys. The text says they rarely drink, so they do not search for water; eating seeds is only one detail; and the text never compares them with all other desert animals.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-central-ideas-details-core-29",
+    "question": "During a thunderstorm, lightning and thunder happen at the same moment, but people usually see the flash before they hear the sound. This is because light travels much faster than sound. Sound covers about one kilometer in three seconds, so counting the seconds between a flash and its thunder can give a rough idea of how far away the lightning struck.\n\nAccording to the text, why do people usually see lightning before they hear thunder?",
+    "options": [
+      "Light travels much faster than sound does.",
+      "People's eyes react to signals more quickly than their ears do.",
+      "Sound travels farther than light does during a storm.",
+      "Thunder is produced a few seconds after the lightning strikes."
+    ],
+    "correctIndex": 0,
+    "explanation": "The text states directly that people see the flash first \"because light travels much faster than sound.\" The text says lightning and thunder happen at the same moment, and it never compares how far they travel or how quickly eyes and ears react.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-central-ideas-details-core-30",
+    "question": "The following text is from Jack London's 1903 novel The Call of the Wild. Buck, a large dog who has lived a comfortable life on an estate in California, has been stolen and shipped north to Alaska.\n\nBuck’s first day on the Dyea beach was like a nightmare. Every hour was filled with shock and surprise. He had been suddenly jerked from the heart of civilization and flung into the heart of things primordial. No lazy, sun-kissed life was this, with nothing to do but loaf and be bored. Here was neither peace, nor rest, nor a moment’s safety. All was confusion and action, and every moment life and limb were in peril.\n\nWhich choice best states the main idea of the text?",
+    "options": [
+      "Buck enjoys his first day on the beach because it is less boring than home.",
+      "Buck tries to escape from the beach so that he can return to California.",
+      "Buck finds that the dogs and men around him follow the rules of a town.",
+      "Buck's new world is chaotic and dangerous, unlike the easy life he knew."
+    ],
+    "correctIndex": 3,
+    "explanation": "The text calls Buck's first day \"like a nightmare,\" full of confusion and danger, and contrasts it with his old \"lazy, sun-kissed life.\" He does not enjoy the day, nothing in the text suggests the orderly rules of a town (\"All was confusion\"), and it never describes an escape attempt.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-central-ideas-details-core-31",
+    "question": "The following text is the poem \"A Time to Talk\" from Robert Frost's 1916 collection Mountain Interval.\n\nWhen a friend calls to me from the road\nAnd slows his horse to a meaning walk,\nI don't stand still and look around\nOn all the hills I haven't hoed,\nAnd shout from where I am, What is it?\nNo, not as there is a time to talk.\nI thrust my hoe in the mellow ground,\nBlade-end up and five feet tall,\nAnd plod: I go up to the stone wall\nFor a friendly visit.\n\nWhich choice best states the main idea of the text?",
+    "options": [
+      "The speaker stops working in the field to go visit with a friend.",
+      "The speaker feels annoyed that a friend has interrupted the work.",
+      "The speaker has many hills in the field that still need hoeing.",
+      "The speaker keeps hoeing and shouts a quick greeting to a friend."
+    ],
+    "correctIndex": 0,
+    "explanation": "When a friend stops on the road, the speaker sets down the hoe and walks to the stone wall \"For a friendly visit.\" The speaker says they do not keep working and shout from the field, the unhoed hills are only a detail, and nothing suggests the speaker is annoyed.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-central-ideas-details-core-32",
+    "question": "Between 1883 and 1929, the businessman Andrew Carnegie paid for the construction of more than 2,500 public libraries around the world, most of them in the United States. A town that wanted a Carnegie library had to provide the land for the building and promise to pay for the library's upkeep each year. Many of these buildings still serve as libraries today.\n\nAccording to the text, what did a town have to do to receive a Carnegie library?",
+    "options": [
+      "Finish building the library within a single year",
+      "Pay Carnegie back for the full cost of the building",
+      "Provide land and pay for the library's upkeep",
+      "Name the library after a famous American author"
+    ],
+    "correctIndex": 2,
+    "explanation": "The text says a town \"had to provide the land for the building and promise to pay for the library's upkeep each year.\" Carnegie paid for construction, so towns did not pay him back, and no deadline or naming rule is mentioned.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-central-ideas-details-core-33",
+    "question": "Braille, a writing system used by many people who are blind, was developed in France in the 1820s by Louis Braille, who had begun working on it as a teenager. In braille, each letter is shown by a pattern of raised dots arranged in a small cell of two columns and three rows. Readers identify the letters by touching the dots with their fingertips.\n\nAccording to the text, how is each letter shown in braille?",
+    "options": [
+      "As a group of short and long sounds",
+      "As raised dots in a cell of two columns and three rows",
+      "As a raised outline that copies the shape of the printed letter",
+      "As a set of small holes punched all the way through the paper"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text states that \"each letter is shown by a pattern of raised dots arranged in a small cell of two columns and three rows.\" The text mentions dots, not letter outlines, holes, or sounds.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-central-ideas-details-core-34",
+    "question": "Many people assume that adding lanes to a crowded highway will reduce traffic. However, transportation researchers have repeatedly found that new lanes often fill up within a few years. Because a wider road makes driving easier at first, more people choose to drive, take longer trips, or travel at busy times, until the road is crowded again. Researchers call this pattern induced demand.\n\nWhich choice best states the main idea of the text?",
+    "options": [
+      "Transportation researchers have found a name for one pattern in highway traffic.",
+      "New highway lanes often fill up again because they lead people to drive more.",
+      "Wider highways permanently end traffic jams in most of the cities that build them.",
+      "Many drivers now prefer to take trains rather than drive on crowded highways."
+    ],
+    "correctIndex": 1,
+    "explanation": "After \"However,\" the text explains that new lanes fill up again because easier driving leads people to drive more. Permanently ending traffic jams is the opposite of the text, the name of the pattern is a minor detail, and trains are never mentioned.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-central-ideas-details-core-35",
+    "question": "The Silk Road was not a single road. It was a network of trade routes that connected China with Central Asia, the Middle East, and Europe for well over a thousand years. Along these routes, merchants traded goods such as silk, spices, and paper. Ideas, religions, and inventions also traveled the same paths, spreading between cultures that might otherwise have had little contact.\n\nWhich choice best states the main idea of the text?",
+    "options": [
+      "China closed the Silk Road to foreign merchants after only a few decades.",
+      "The Silk Road routes spread both goods and ideas among distant cultures.",
+      "The Silk Road was one paved road that ran directly from China to Europe.",
+      "Merchants on the Silk Road traded goods such as silk, spices, and paper."
+    ],
+    "correctIndex": 1,
+    "explanation": "The text describes the Silk Road as a network that carried both goods and ideas between distant cultures. The text says it was not a single road, the list of goods is only one detail, and it lasted well over a thousand years rather than a few decades.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-central-ideas-details-core-36",
+    "question": "When the Erie Canal opened in 1825, it connected the Hudson River at Albany, New York, with Lake Erie at Buffalo. Before the canal, moving goods overland between these regions was slow and expensive. The canal cut shipping costs dramatically, and New York City, at the mouth of the Hudson, grew into the busiest port in the United States.\n\nAccording to the text, what did the Erie Canal connect?",
+    "options": [
+      "The Hudson River and Lake Erie",
+      "Lake Erie and the Atlantic Ocean at Buffalo",
+      "New York City and the city of Albany",
+      "Buffalo, New York, and the Mississippi River"
+    ],
+    "correctIndex": 0,
+    "explanation": "The first sentence says the canal \"connected the Hudson River at Albany, New York, with Lake Erie at Buffalo.\" New York City sits at the mouth of the Hudson rather than at the canal's end, the Atlantic is not at Buffalo, and the Mississippi is never mentioned.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-central-ideas-details-core-37",
+    "question": "The following text is from Anna Sewell's 1877 novel Black Beauty. The narrator is a horse remembering the meadow where he lived as a young colt.\n\nWhile I was young I lived upon my mother's milk, as I could not eat grass. In the daytime I ran by her side, and at night I lay down close by her. When it was hot we used to stand by the pond in the shade of the trees, and when it was cold we had a nice warm shed near the grove.\n\nBased on the text, where did the narrator and his mother go when the weather was cold?",
+    "options": [
+      "Down to the brook below the steep bank",
+      "Under the shady trees beside the pond",
+      "Out into the plowed field past the hedge",
+      "Into a warm shed near the grove"
+    ],
+    "correctIndex": 3,
+    "explanation": "The last sentence says that \"when it was cold we had a nice warm shed near the grove.\" The shade by the pond is where they went when it was hot, and the brook and plowed field are not mentioned in this excerpt.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-central-ideas-details-core-38",
+    "question": "Researchers measured street temperatures on summer afternoons in the city of Marrowfield. They found that streets lined with large trees were, on average, about 4 degrees Celsius cooler than nearby streets with few trees. According to the researchers, the trees cooled the streets in two ways: their leaves blocked sunlight from reaching the pavement, and they released water vapor that cooled the surrounding air.\n\nAccording to the text, how did the trees cool the streets of Marrowfield?",
+    "options": [
+      "By blocking the warm winds that blow through the city",
+      "By making the pavement darker so it absorbed less heat",
+      "By shading the pavement and releasing water vapor into the air",
+      "By pulling heat out of the ground through their deep root systems"
+    ],
+    "correctIndex": 2,
+    "explanation": "The researchers say the leaves \"blocked sunlight from reaching the pavement\" and the trees \"released water vapor that cooled the surrounding air.\" Roots, wind, and darker pavement are never mentioned in the text.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-central-ideas-details-core-39",
+    "question": "The Great Wall of China is not one continuous wall. It is a series of walls and forts that different dynasties built and rebuilt over many centuries. Much of the brick and stone wall that visitors see today dates from the Ming dynasty, which ruled China from 1368 to 1644. Many earlier sections were made of packed earth, and large parts of them have worn away.\n\nAccording to the text, when was much of the Great Wall that visitors see today built?",
+    "options": [
+      "Before any Chinese dynasty had come to power",
+      "During the twentieth century",
+      "During the Ming dynasty",
+      "During one dynasty that built the whole wall at once"
+    ],
+    "correctIndex": 2,
+    "explanation": "The text says much of the wall visitors see today \"dates from the Ming dynasty.\" The text says dynasties built the walls, it never mentions the twentieth century, and it says the wall was built and rebuilt by different dynasties over many centuries.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-central-ideas-details-core-40",
+    "question": "People on Earth always see the same side of the Moon. This is not because the Moon does not spin. The Moon does rotate, but it turns once on its axis in exactly the same amount of time that it takes to travel once around Earth, about 27 days. Because these two motions match, the same side of the Moon always faces Earth.\n\nAccording to the text, why do people on Earth always see the same side of the Moon?",
+    "options": [
+      "The Moon travels once around Earth about every 24 hours.",
+      "The Moon spins once in the same time it takes to orbit Earth once.",
+      "The Moon does not spin at all as it travels in its orbit around Earth.",
+      "Earth's shadow always falls across the far side of the Moon."
+    ],
+    "correctIndex": 1,
+    "explanation": "The text explains that the Moon's spin and its orbit both take about 27 days, and \"because these two motions match,\" one side always faces Earth. The text says the Moon does rotate, never mentions Earth's shadow, and gives about 27 days, not 24 hours, for an orbit.",
+    "difficulty": "medium"
+  }
+]

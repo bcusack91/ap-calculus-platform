@@ -18,8 +18,10 @@
  *  - its share of the 700-800 tiers, blended in by index.ts through
  *    hardTierFor, which reads the same JSON file.
  *
- * The old pools are untouched: the practice tests, the diagnostic and the
- * Core Skills and 700-800 twins still draw from them under the old slugs.
+ * The old pools are untouched: the practice tests, the diagnostic, the
+ * 700-800 twins and most Core Skills twins still draw from them under the old
+ * slugs. Five Core Skills twins whose old pool held no official-format item
+ * serve their own pools instead (sat-core-skills-rw.ts).
  */
 import type { ExitQuizQuestion } from './sat-linear-equations-inequalities'
 import { generateExitQuiz as readingComprehension } from './sat-reading-comprehension'

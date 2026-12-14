@@ -10,7 +10,8 @@
  *   - Score under 1050 on a regular diagnostic and the student is placed on
  *     the track (a teacher can override the placement either way).
  *   - They work 20-question modules drawn entirely from the EASY and
- *     light-medium item tiers, and are recommended short 2-part Core Skills
+ *     light-medium item tiers (Reading and Writing through the Core Skills
+ *     twins' pools), and are recommended short 2-part Core Skills
  *     lessons instead of the full-length ones.
  *   - Clear 950 on a Core Skills module and the track retires: they graduate
  *     back to the regular diagnostic and the normal lessons.
@@ -218,8 +219,12 @@ async function drawEasy(
     ordered.map(async (slug) => {
       try {
         // Same fixed seed for every module, so each topic's pool is one stable
-        // ordering that the twelve modules slice without overlap.
-        const pool = await generateExitQuiz(slug, 240, 'easy', 7919)
+        // ordering that the twelve modules slice without overlap. Reading and
+        // Writing draws through the Core Skills twin: five twins have their
+        // own SAT-format pools (sat-core-skills-rw.ts), and the rest fall back
+        // to the base's easy tier, exactly as drawing the base did.
+        const poolSlug = section === 'reading-writing' ? `${slug}-core-skills` : slug
+        const pool = await generateExitQuiz(poolSlug, 240, 'easy', 7919)
         // The pool generator falls back across tiers when a topic's easy pool
         // is thin, so hard items must be filtered out here: a Core Skills
         // module never serves one. Easy items lead; light-medium tops up.

@@ -1,0 +1,522 @@
+[
+  {
+    "id": "sat-transitions-organization-core-1",
+    "question": "Most turtles protect their heads by pulling them straight back into their shells. ______ side-necked turtles cannot do this; they protect their heads by folding their necks sideways under the edge of the shell.\n\nWhich choice completes the text with the most logical transition?",
+    "options": [
+      "Afterward,",
+      "In contrast,",
+      "Similarly,",
+      "Therefore,"
+    ],
+    "correctIndex": 1,
+    "explanation": "Side-necked turtles do the opposite of most turtles, so \"In contrast\" fits. Their sideways fold is not a result of other turtles' habits (\"Therefore\"), not like pulling heads straight back (\"Similarly\"), and not a later step (\"Afterward\").",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-transitions-organization-core-2",
+    "question": "Several everyday inventions grew out of military research. ______ the microwave oven was invented after an engineer working on radar equipment noticed that the radar's waves could heat food.\n\nWhich choice completes the text with the most logical transition?",
+    "options": [
+      "Therefore,",
+      "Instead,",
+      "Afterward,",
+      "For instance,"
+    ],
+    "correctIndex": 3,
+    "explanation": "The microwave oven is one specific invention that grew out of military research, so \"For instance\" fits. It does not replace that idea (\"Instead\"), is not a result of the general statement (\"Therefore\"), and is not the next event in a sequence (\"Afterward\").",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-transitions-organization-core-3",
+    "question": "For centuries, many European painters used perspective to make flat canvases look like deep, realistic spaces. ______ the Cubist painters of the early 1900s, such as Pablo Picasso and Georges Braque, broke objects into flat, angular shapes and showed them from several viewpoints at once.\n\nWhich choice completes the text with the most logical transition?",
+    "options": [
+      "In contrast,",
+      "Thus,",
+      "Likewise,",
+      "Also,"
+    ],
+    "correctIndex": 0,
+    "explanation": "The Cubists did the opposite of earlier painters, flattening objects instead of creating realistic depth, so \"In contrast\" fits. Their work was not like the earlier style (\"Likewise\"), not a result of it (\"Thus\"), and not simply more of the same (\"Also\").",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-transitions-organization-core-4",
+    "question": "Over the centuries, English has borrowed many words from other languages, often along with the things or ideas those words describe. ______ the word \"kindergarten\" comes from German, and the word \"piano\" comes from Italian.\n\nWhich choice completes the text with the most logical transition?",
+    "options": [
+      "Afterward,",
+      "However,",
+      "Thus,",
+      "For example,"
+    ],
+    "correctIndex": 3,
+    "explanation": "\"Kindergarten\" and \"piano\" are specific borrowed words, so \"For example\" fits. They do not contrast with borrowing (\"However\"), are not a result of the claim (\"Thus\"), and are not a later step (\"Afterward\").",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-transitions-organization-core-5",
+    "question": "Honey contains very little water and is slightly acidic, and most bacteria cannot grow in those conditions. ______ honey can be stored for a very long time without spoiling.\n\nWhich choice completes the text with the most logical transition?",
+    "options": [
+      "Therefore,",
+      "For example,",
+      "However,",
+      "Earlier,"
+    ],
+    "correctIndex": 0,
+    "explanation": "Because bacteria cannot grow in honey, it does not spoil, so \"Therefore\" fits. Long storage does not contrast with these conditions (\"However\"), is not something that happened before (\"Earlier\"), and is not an example of them (\"For example\").",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-transitions-organization-core-6",
+    "question": "Hummingbirds can hover in place by beating their wings in a figure-eight pattern, which lets them stay still in the air in front of a flower while they drink its nectar. ______ some large moths, such as hawk moths, hover in front of flowers while they feed.\n\nWhich choice completes the text with the most logical transition?",
+    "options": [
+      "For instance,",
+      "Instead,",
+      "Similarly,",
+      "Therefore,"
+    ],
+    "correctIndex": 2,
+    "explanation": "Hawk moths hover at flowers just as hummingbirds do, so \"Similarly\" fits. Moths hovering is not caused by hummingbirds (\"Therefore\"), does not replace anything (\"Instead\"), and is not an example of hummingbirds (\"For instance\").",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-transitions-organization-core-7",
+    "question": "The ancient Romans built roads across their empire so that armies could march quickly from one region to another. ______ the roads allowed merchants to move goods more easily, which helped trade grow throughout the empire.\n\nWhich choice completes the text with the most logical transition?",
+    "options": [
+      "Hence,",
+      "For example,",
+      "In addition,",
+      "Instead,"
+    ],
+    "correctIndex": 2,
+    "explanation": "Helping merchants is a second benefit of the roads, added to moving armies, so \"In addition\" fits. Merchants are not an example of armies (\"For example\"), the roads still served armies (\"Instead\" is wrong), and trade is not a result of armies marching (\"Hence\").",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-transitions-organization-core-8",
+    "question": "Sound needs a material, such as air or water, to travel through. In space, there is almost no air. ______ astronauts on a spacewalk cannot hear each other speak directly and must talk by radio.\n\nWhich choice completes the text with the most logical transition?",
+    "options": [
+      "Nevertheless,",
+      "For instance,",
+      "Also,",
+      "Therefore,"
+    ],
+    "correctIndex": 3,
+    "explanation": "Because sound needs air and space has almost none, astronauts cannot hear each other, so the result word \"Therefore\" fits. This is not just another fact (\"Also\"), not in contrast with the lack of air (\"Nevertheless\"), and not an example of it (\"For instance\").",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-transitions-organization-core-9",
+    "question": "Many plants defend themselves against hungry animals by producing harmful chemicals. ______ milkweed leaves contain bitter toxins that make most animals sick, so few creatures will eat them.\n\nWhich choice completes the text with the most logical transition?",
+    "options": [
+      "Accordingly,",
+      "In contrast,",
+      "Finally,",
+      "For instance,"
+    ],
+    "correctIndex": 3,
+    "explanation": "Milkweed is one specific plant that defends itself with chemicals, so \"For instance\" fits. It does not contrast with the general claim (\"In contrast\"), is not a result of it (\"Accordingly\"), and is not the last step in a sequence (\"Finally\").",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-transitions-organization-core-10",
+    "question": "Many people today imagine that Europeans in the Middle Ages believed the Earth was flat. ______ most educated people of that time knew that the Earth was round, a fact that ancient Greek scholars had shown many centuries earlier.\n\nWhich choice completes the text with the most logical transition?",
+    "options": [
+      "In addition,",
+      "Thus,",
+      "Likewise,",
+      "However,"
+    ],
+    "correctIndex": 3,
+    "explanation": "The second sentence goes against the common picture in the first, so \"However\" fits. Knowing the Earth was round is not like believing it was flat (\"Likewise\"), does not simply add to that belief (\"In addition\"), and is not a result of it (\"Thus\").",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-transitions-organization-core-11",
+    "question": "In 1903, Marie Curie became the first woman to win a Nobel Prize, sharing the prize in physics with Pierre Curie and Henri Becquerel for their research on radioactivity. ______ in 1911, she won a second Nobel Prize, this time in chemistry, for discovering the elements polonium and radium.\n\nWhich choice completes the text with the most logical transition?",
+    "options": [
+      "Later,",
+      "For example,",
+      "Instead,",
+      "As a result,"
+    ],
+    "correctIndex": 0,
+    "explanation": "The second prize came eight years after the first, so the time word \"Later\" fits. The 1911 prize is not an example of the 1903 prize (\"For example\"), did not replace it (\"Instead\"), and was not caused by it (\"As a result\").",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-transitions-organization-core-12",
+    "question": "Before the phonograph was invented in 1877, people could hear music only when someone performed it live. Once recordings became widely available in the early 1900s, music could be played anywhere, at any time. ______ many people heard famous orchestras and singers for the first time without ever going to a concert.\n\nWhich choice completes the text with the most logical transition?",
+    "options": [
+      "However,",
+      "Earlier,",
+      "As a result,",
+      "Likewise,"
+    ],
+    "correctIndex": 2,
+    "explanation": "Hearing famous performers at home was made possible by recordings, so \"As a result\" fits. It did not happen earlier (\"Earlier\"), does not contrast with recordings spreading (\"However\"), and is not similar to it (\"Likewise\").",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-transitions-organization-core-13",
+    "question": "On December 17, 1903, near Kitty Hawk, North Carolina, Orville Wright kept the brothers' engine-powered airplane in the air for only 12 seconds, covering about 120 feet. ______ it was the first time a piloted, engine-powered airplane had made a controlled, sustained flight.\n\nWhich choice completes the text with the most logical transition?",
+    "options": [
+      "Still,",
+      "Consequently,",
+      "Furthermore,",
+      "For instance,"
+    ],
+    "correctIndex": 0,
+    "explanation": "The flight was very short, yet it was a historic first, so \"Still\" fits. \"Only\" signals a weakness, so the achievement does not simply add to it (\"Furthermore\"), is not an example of it (\"For instance\"), and is not caused by it (\"Consequently\").",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-transitions-organization-core-14",
+    "question": "When the Lewis and Clark expedition reached the Rocky Mountains in 1805, the explorers had hoped to find an easy water route across them to the Pacific Ocean. They found no such route. ______ they had to cross steep, snowy mountains on foot and on horseback before reaching rivers that flowed west.\n\nWhich choice completes the text with the most logical transition?",
+    "options": [
+      "Similarly,",
+      "Instead,",
+      "In short,",
+      "For example,"
+    ],
+    "correctIndex": 1,
+    "explanation": "Crossing the mountains over land took the place of the water route they had hoped for, so \"Instead\" fits. The hard crossing is not similar to an easy water route (\"Similarly\"), not an example of one (\"For example\"), and not a summary of the text (\"In short\").",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-transitions-organization-core-15",
+    "question": "In ancient Athens, citizens gathered in a public assembly where they debated and voted on laws directly. ______ in many New England towns, residents have long gathered at yearly town meetings to vote directly on local budgets and rules.\n\nWhich choice completes the text with the most logical transition?",
+    "options": [
+      "For example,",
+      "Instead,",
+      "Consequently,",
+      "Likewise,"
+    ],
+    "correctIndex": 3,
+    "explanation": "New England town meetings resemble the Athenian assembly, since citizens vote directly in both, so \"Likewise\" fits. The town meetings are not a result of Athens (\"Consequently\"), not an example of the Athenian assembly (\"For example\"), and do not replace it (\"Instead\").",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-transitions-organization-core-16",
+    "question": "Japanese haiku poets often focus on a single moment in nature, such as a frog jumping into an old pond, and describe it in very few words. ______ the American and British Imagist poets of the early 1900s tried to capture one clear image in just a few precise words.\n\nWhich choice completes the text with the most logical transition?",
+    "options": [
+      "Nevertheless,",
+      "For example,",
+      "In short,",
+      "Similarly,"
+    ],
+    "correctIndex": 3,
+    "explanation": "The Imagists aimed for the same kind of brief, single-image poem as haiku poets, so \"Similarly\" fits. The sentence is not a summary (\"In short\"), the Imagists are not an example of haiku poets (\"For example\"), and their goal does not contrast with haiku (\"Nevertheless\").",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-transitions-organization-core-17",
+    "question": "For many years, scientists assumed that the deep ocean floor, cold and completely dark, could support very little life. ______ in 1977, researchers exploring near the Galápagos Islands discovered hot springs on the seafloor, called hydrothermal vents, surrounded by giant tubeworms, clams, and other animals.\n\nWhich choice completes the text with the most logical transition?",
+    "options": [
+      "In addition,",
+      "However,",
+      "Therefore,",
+      "Similarly,"
+    ],
+    "correctIndex": 1,
+    "explanation": "The 1977 discovery of crowded animal life goes against the old assumption, so \"However\" fits. The discovery is not a result of the assumption (\"Therefore\"), not similar to it (\"Similarly\"), and does not just add to it (\"In addition\").",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-transitions-organization-core-18",
+    "question": "Many composers of the 1800s drew on the folk music of their home countries, hoping to create a musical style that sounded distinctly national. ______ the Czech composer Antonín Dvořák based his Slavonic Dances on the rhythms of Slavic folk dances.\n\nWhich choice completes the text with the most logical transition?",
+    "options": [
+      "For instance,",
+      "However,",
+      "Additionally,",
+      "Consequently,"
+    ],
+    "correctIndex": 0,
+    "explanation": "Dvořák is one specific composer who drew on his country's folk music, so \"For instance\" fits. His work does not contrast with the claim (\"However\") and is not a result of it (\"Consequently\"); \"Additionally\" would treat Dvořák as a new point rather than an illustration of the first sentence.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-transitions-organization-core-19",
+    "question": "Unlike most bony fish, sharks do not have a gas-filled swim bladder to keep them from sinking. ______ many sharks rely on a large liver filled with oil, which is lighter than water and helps them stay afloat.\n\nWhich choice completes the text with the most logical transition?",
+    "options": [
+      "Likewise,",
+      "Instead,",
+      "Afterward,",
+      "For example,"
+    ],
+    "correctIndex": 1,
+    "explanation": "The oily liver does the job that a swim bladder does in other fish, so \"Instead\" fits. The liver is not an example of a swim bladder (\"For example\"), is not like the missing bladder (\"Likewise\"), and is not a later event (\"Afterward\").",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-transitions-organization-core-20",
+    "question": "Ludwig van Beethoven began to lose his hearing in his late twenties, and by the last years of his life he was almost completely deaf. ______ he continued to compose, and some of his most admired works, including his Ninth Symphony, were written after his hearing had largely failed.\n\nWhich choice completes the text with the most logical transition?",
+    "options": [
+      "For example,",
+      "Nevertheless,",
+      "Likewise,",
+      "Therefore,"
+    ],
+    "correctIndex": 1,
+    "explanation": "Beethoven kept composing despite losing his hearing, so \"Nevertheless\" fits. Composing is not a result of deafness (\"Therefore\"), not an example of it (\"For example\"), and not similar to it (\"Likewise\").",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-transitions-organization-core-21",
+    "question": "The architect Frank Lloyd Wright planned the layout of each room in his houses to suit the way the owners would live. ______ he designed much of the furniture, lighting, and decorative window glass so that every part of the home matched.\n\nWhich choice completes the text with the most logical transition?",
+    "options": [
+      "Consequently,",
+      "For example,",
+      "Also,",
+      "Nevertheless,"
+    ],
+    "correctIndex": 2,
+    "explanation": "Designing the furniture and lighting is another task Wright took on besides planning the rooms, so \"Also\" fits. It is not an example of room planning (\"For example\"), not a result of it (\"Consequently\"), and not in contrast with it (\"Nevertheless\").",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-transitions-organization-core-22",
+    "question": "Coffee plants grow best in tropical regions with steady, mild temperatures. They need plenty of rain during the growing season. ______ they thrive in rich, well-drained soil, which is often found on the slopes of volcanoes.\n\nWhich choice completes the text with the most logical transition?",
+    "options": [
+      "Thus,",
+      "In contrast,",
+      "Furthermore,",
+      "For instance,"
+    ],
+    "correctIndex": 2,
+    "explanation": "The last sentence adds one more condition coffee plants need, so \"Furthermore\" fits. Rich soil does not contrast with rain (\"In contrast\"), is not an example of rain (\"For instance\"), and is not caused by rain (\"Thus\").",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-transitions-organization-core-23",
+    "question": "During the 1300s, a deadly plague known as the Black Death swept across Europe, killing roughly a third of the population. With so many people gone, there were far fewer workers to farm the land. ______ surviving laborers in many areas were able to demand higher wages.\n\nWhich choice completes the text with the most logical transition?",
+    "options": [
+      "Similarly,",
+      "In contrast,",
+      "For instance,",
+      "Hence,"
+    ],
+    "correctIndex": 3,
+    "explanation": "A shortage of workers let survivors demand more pay, so the result word \"Hence\" fits. Higher wages do not contrast with the shortage (\"In contrast\"), are not an example of it (\"For instance\"), and are not similar to it (\"Similarly\").",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-transitions-organization-core-24",
+    "question": "To make a simple compass, a student first rubbed a sewing needle with a magnet about twenty times in the same direction. Next, the student pushed the needle through a small piece of cork. ______ the student floated the cork in a bowl of water and watched the needle turn to point north and south.\n\nWhich choice completes the text with the most logical transition?",
+    "options": [
+      "Therefore,",
+      "For instance,",
+      "Finally,",
+      "However,"
+    ],
+    "correctIndex": 2,
+    "explanation": "The text lists steps (\"first,\" \"Next\"), and floating the cork is the last step, so \"Finally\" fits. The step does not contrast with the others (\"However\"), is not an example (\"For instance\"), and is not a conclusion drawn from them (\"Therefore\").",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-transitions-organization-core-25",
+    "question": "To make a fresco, a painter first spreads a thin layer of wet plaster on a wall. ______ the painter brushes paint made of colored powder and water onto the plaster while it is still wet, so the colors become part of the wall as it dries.\n\nWhich choice completes the text with the most logical transition?",
+    "options": [
+      "In contrast,",
+      "Similarly,",
+      "Afterward,",
+      "For example,"
+    ],
+    "correctIndex": 2,
+    "explanation": "Painting comes after spreading the plaster, so the time word \"Afterward\" fits. The painting step does not contrast with the first step (\"In contrast\"), is not an example of it (\"For example\"), and is not similar to it (\"Similarly\").",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-transitions-organization-core-26",
+    "question": "During World War II, the US Marine Corps used Navajo Code Talkers to send messages in a code based on the Navajo language. The code was fast: Code Talkers could send and decode messages much more quickly than coding machines of the time. ______ the code was secure, since enemy forces never managed to break it.\n\nWhich choice completes the text with the most logical transition?",
+    "options": [
+      "Additionally,",
+      "Hence,",
+      "For example,",
+      "Instead,"
+    ],
+    "correctIndex": 0,
+    "explanation": "The text first praises the code's speed and then adds a second strength, its security, so \"Additionally\" fits. Security does not replace speed (\"Instead\"), is not an example of speed (\"For example\"), and is not caused by speed (\"Hence\").",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-transitions-organization-core-27",
+    "question": "Earthworms improve garden soil in more than one way. As they tunnel, they loosen the soil so that air and water can reach plant roots. ______ the waste they leave behind is rich in nutrients that help plants grow.\n\nWhich choice completes the text with the most logical transition?",
+    "options": [
+      "As a result,",
+      "In addition,",
+      "Earlier,",
+      "Instead,"
+    ],
+    "correctIndex": 1,
+    "explanation": "The sentence adds a second way earthworms improve soil, so \"In addition\" fits. The nutrient-rich waste does not replace the tunneling (\"Instead\"), is not caused by it (\"As a result\"), and is not an earlier event (\"Earlier\").",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-transitions-organization-core-28",
+    "question": "The first telegraph cable laid across the Atlantic Ocean, in 1858, worked for only a few weeks before it failed. ______ engineers kept trying, and in 1866 a new cable finally linked Europe and North America with lasting telegraph service.\n\nWhich choice completes the text with the most logical transition?",
+    "options": [
+      "Nevertheless,",
+      "For instance,",
+      "Similarly,",
+      "Thus,"
+    ],
+    "correctIndex": 0,
+    "explanation": "Engineers kept trying even though the first cable failed, so \"Nevertheless\" fits. Their effort is not an example of failure (\"For instance\"), not similar to it (\"Similarly\"), and not a result of it (\"Thus\").",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-transitions-organization-core-29",
+    "question": "Thousands of years ago, ancient Egyptians made important advances in medicine. ______ their doctors set broken bones with splints, and surviving papyrus scrolls describe treatments for wounds and burns.\n\nWhich choice completes the text with the most logical transition?",
+    "options": [
+      "Conversely,",
+      "For example,",
+      "Similarly,",
+      "Thus,"
+    ],
+    "correctIndex": 1,
+    "explanation": "Setting bones and treating wounds are specific medical advances, so \"For example\" fits. They do not go against the claim (\"Conversely\"), are evidence for it rather than results of it (\"Thus\"), and are not a separate, similar case (\"Similarly\").",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-transitions-organization-core-30",
+    "question": "Wetlands help protect nearby communities from floods, because they soak up large amounts of rainwater and release it slowly. ______ wetlands filter pollutants out of water as it passes through their plants and soil, which improves the quality of water in nearby rivers.\n\nWhich choice completes the text with the most logical transition?",
+    "options": [
+      "In contrast,",
+      "Also,",
+      "For example,",
+      "Consequently,"
+    ],
+    "correctIndex": 1,
+    "explanation": "Filtering pollutants is a second benefit of wetlands, added to flood protection, so \"Also\" fits. It is not an example of flood protection (\"For example\"), not a result of soaking up rain (\"Consequently\"), and not opposed to it (\"In contrast\").",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-transitions-organization-core-31",
+    "question": "In 1848, gold was discovered at Sutter's Mill in California. News of the discovery spread quickly, and by 1849 tens of thousands of people from around the world were traveling to California hoping to get rich. ______ the population of San Francisco grew from about 1,000 people to around 25,000 in just two years.\n\nWhich choice completes the text with the most logical transition?",
+    "options": [
+      "Earlier,",
+      "As a result,",
+      "Nevertheless,",
+      "Similarly,"
+    ],
+    "correctIndex": 1,
+    "explanation": "The flood of newcomers caused San Francisco's population to jump, so \"As a result\" fits. The growth does not go against the gold rush (\"Nevertheless\"), is not similar to it (\"Similarly\"), and happened after it began rather than earlier (\"Earlier\").",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-transitions-organization-core-32",
+    "question": "Bats are often described as blind, as in the common saying \"blind as a bat.\" ______ all bats can see, and many fruit bats rely mainly on their large eyes and keen sense of smell to find food.\n\nWhich choice completes the text with the most logical transition?",
+    "options": [
+      "As a result,",
+      "Similarly,",
+      "For example,",
+      "However,"
+    ],
+    "correctIndex": 3,
+    "explanation": "The second sentence corrects the common belief in the first, so the contrast word \"However\" fits. Seeing well is not an example of being blind (\"For example\"), not a result of it (\"As a result\"), and not similar to it (\"Similarly\").",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-transitions-organization-core-33",
+    "question": "When a lake freezes in winter, the ice forms a layer on top, because ice is less dense than liquid water and floats. This layer of ice acts like a blanket, slowing the loss of heat from the water underneath. ______ fish and other living things can survive the winter in the liquid water beneath the ice.\n\nWhich choice completes the text with the most logical transition?",
+    "options": [
+      "Similarly,",
+      "For example,",
+      "Consequently,",
+      "In contrast,"
+    ],
+    "correctIndex": 2,
+    "explanation": "Because the ice keeps the water below from losing heat, fish can survive there, so \"Consequently\" fits. Survival is not similar to the ice blanket (\"Similarly\"), does not contrast with it (\"In contrast\"), and is not an example of it (\"For example\").",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-transitions-organization-core-34",
+    "question": "Some animals change color with the seasons so that they stay hidden in their surroundings. ______ the arctic fox has a brown or gray coat in summer and a thick white coat in winter, which helps it blend in with the snow.\n\nWhich choice completes the text with the most logical transition?",
+    "options": [
+      "For example,",
+      "Nevertheless,",
+      "Hence,",
+      "In addition,"
+    ],
+    "correctIndex": 0,
+    "explanation": "The arctic fox is a specific animal that changes color with the seasons, so \"For example\" fits. It is an illustration of the first sentence, not a new point (\"In addition\"), it does not contrast with it (\"Nevertheless\"), and it is not a result of it (\"Hence\").",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-transitions-organization-core-35",
+    "question": "When the city of Fernbrook cut its bus fares in half, riding the bus became much cheaper than driving and parking downtown. ______ the number of people taking the bus each day rose by nearly 30 percent in the first year.\n\nWhich choice completes the text with the most logical transition?",
+    "options": [
+      "For example,",
+      "In contrast,",
+      "Thus,",
+      "Likewise,"
+    ],
+    "correctIndex": 2,
+    "explanation": "Cheaper fares led more people to ride the bus, so the result word \"Thus\" fits. The rise in riders does not contrast with cheaper fares (\"In contrast\"), is not an example of them (\"For example\"), and is not similar to them (\"Likewise\").",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-transitions-organization-core-36",
+    "question": "Some animals use tools to get food. ______ sea otters float on their backs and use rocks to crack open the hard shells of clams and sea urchins.\n\nWhich choice completes the text with the most logical transition?",
+    "options": [
+      "Later,",
+      "However,",
+      "As a result,",
+      "For example,"
+    ],
+    "correctIndex": 3,
+    "explanation": "Sea otters using rocks is one case of animals using tools, so \"For example\" fits. It does not contrast with tool use (\"However\"), is not caused by it (\"As a result\"), and is not a later event (\"Later\").",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-transitions-organization-core-37",
+    "question": "In the early 1930s, years of drought and poor farming practices left the soil of the southern Great Plains dry and loose. Strong winds lifted the soil into enormous dust storms. ______ many farm families lost their crops and left the region during the period now known as the Dust Bowl.\n\nWhich choice completes the text with the most logical transition?",
+    "options": [
+      "For example,",
+      "Similarly,",
+      "Consequently,",
+      "In contrast,"
+    ],
+    "correctIndex": 2,
+    "explanation": "Lost crops and families leaving were caused by the dust storms, so \"Consequently\" fits. These losses do not contrast with the storms (\"In contrast\"), are not similar to them (\"Similarly\"), and are not an example of them (\"For example\").",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-transitions-organization-core-38",
+    "question": "The Hoover Dam, completed in 1936 on the Colorado River, was built partly to control floods that had damaged farms downstream. ______ the dam's power plant produced electricity for growing cities across the Southwest.\n\nWhich choice completes the text with the most logical transition?",
+    "options": [
+      "For instance,",
+      "Moreover,",
+      "Nevertheless,",
+      "Therefore,"
+    ],
+    "correctIndex": 1,
+    "explanation": "Producing electricity is a second benefit added to flood control, so \"Moreover\" fits. It is not an example of flood control (\"For instance\"), not a result of it (\"Therefore\"), and it does not go against it (\"Nevertheless\").",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-transitions-organization-core-39",
+    "question": "American Sign Language (ASL) has its own grammar, which differs from the grammar of English. Its rules for the order of words in a sentence, for instance, are not the same as English rules. ______ ASL uses facial expressions as part of its grammar: raising the eyebrows can turn a statement into a yes-or-no question.\n\nWhich choice completes the text with the most logical transition?",
+    "options": [
+      "Moreover,",
+      "Later,",
+      "As a result,",
+      "In contrast,"
+    ],
+    "correctIndex": 0,
+    "explanation": "The text has already given one feature of ASL grammar (word order), and the last sentence adds another (facial expressions), so \"Moreover\" fits. Facial grammar does not contrast with word order (\"In contrast\"), is not caused by it (\"As a result\"), and nothing happens later in time (\"Later\").",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-transitions-organization-core-40",
+    "question": "Cactus spines are leaves that have changed shape over time. Because spines are so thin, they lose far less water to the air than broad leaves would. ______ cactuses can survive in deserts, where water is scarce.\n\nWhich choice completes the text with the most logical transition?",
+    "options": [
+      "As a result,",
+      "Likewise,",
+      "For example,",
+      "However,"
+    ],
+    "correctIndex": 0,
+    "explanation": "Losing little water is what lets cactuses survive in dry deserts, so \"As a result\" fits. Desert survival is not an example of thin spines (\"For example\"), does not contrast with saving water (\"However\"), and is not similar to it (\"Likewise\").",
+    "difficulty": "easy"
+  }
+]

@@ -185,7 +185,7 @@ export default async function Home() {
             </h1>
             <p className="mt-5 text-lg leading-8 text-gray-700 dark:text-gray-300">
               A short diagnostic finds your gaps. Then lessons, flashcards and practice tests take you
-              to the score you want. Free, with no ads.
+              to the score you want.
             </p>
             <p className="mt-2 text-sm text-gray-600 dark:text-gray-400">
               {COURSE_COUNT} courses · {TOPIC_COUNT_LABEL} topics · free for teachers

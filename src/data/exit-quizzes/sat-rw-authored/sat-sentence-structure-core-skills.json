@@ -1,0 +1,522 @@
+[
+  {
+    "id": "sat-sentence-structure-core-1",
+    "question": "The Eiffel Tower in Paris was designed by the engineering company of Gustave Eiffel. The iron tower ______ as the entrance to the 1889 World's Fair, and it was originally meant to stand for only twenty years.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "being built",
+      "having been built",
+      "was built",
+      "to be built"
+    ],
+    "correctIndex": 2,
+    "explanation": "The sentence needs a main verb for the subject \"The iron tower,\" and \"was built\" supplies one. \"Being built,\" \"having been built,\" and \"to be built\" are not main verbs, so each leaves the first part of the sentence without a verb.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-sentence-structure-core-2",
+    "question": "On Easter Island, a remote island in the Pacific Ocean, nearly 1,000 giant stone statues called moai have been found. Most of the statues ______ from volcanic rock at a single quarry by the island's Rapa Nui people.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "were carved",
+      "carving",
+      "carved",
+      "to carve"
+    ],
+    "correctIndex": 0,
+    "explanation": "The subject \"Most of the statues\" needs a main verb, and \"were carved\" provides one (the statues were carved by the Rapa Nui people). \"Carved\" alone, \"carving,\" and \"to carve\" do not work as the main verb here, so they leave the sentence a fragment.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-sentence-structure-core-3",
+    "question": "The Great Pyramid of Giza, the oldest of the Seven Wonders of the Ancient World, ______ around 2560 BCE as a tomb for the pharaoh Khufu. It is the only one of the seven wonders that is still standing today.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "having been completed",
+      "completed",
+      "being completed",
+      "was completed"
+    ],
+    "correctIndex": 3,
+    "explanation": "The subject \"The Great Pyramid of Giza\" needs a main verb, and \"was completed\" supplies one. \"Completed\" alone would need an object (the pyramid did not complete something), and \"being completed\" and \"having been completed\" are not main verbs, so they leave the sentence a fragment.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-sentence-structure-core-4",
+    "question": "The Amazon River ______ more water into the ocean than any other river on Earth. At its mouth in Brazil, it releases so much fresh water that the Atlantic Ocean is less salty for many kilometers offshore.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "which carries",
+      "carries",
+      "that carries",
+      "carrying"
+    ],
+    "correctIndex": 1,
+    "explanation": "\"Carries\" gives the subject \"The Amazon River\" a main verb, making a complete sentence. Adding \"which\" or \"that\" turns the words into a description of the river with no main verb, and \"carrying\" is not a main verb either.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-sentence-structure-core-5",
+    "question": "The Declaration of Independence ______ by the Continental Congress on July 4, 1776. Written mainly by Thomas Jefferson, it explained why the thirteen colonies were breaking away from Great Britain.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "which was adopted",
+      "was adopted",
+      "having been adopted",
+      "being adopted"
+    ],
+    "correctIndex": 1,
+    "explanation": "\"Was adopted\" gives the subject \"The Declaration of Independence\" a main verb. \"Which was adopted\" turns the words into a description with no main verb, and \"having been adopted\" and \"being adopted\" are not main verbs, so each leaves a fragment.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-sentence-structure-core-6",
+    "question": "In the 1700s, smallpox was one of the deadliest diseases in the world. In 1796, ______ the first vaccine against it, using material taken from a cowpox sore.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "Edward Jenner developing",
+      "Edward Jenner developed",
+      "Edward Jenner, who developed",
+      "when Edward Jenner developed"
+    ],
+    "correctIndex": 1,
+    "explanation": "\"Edward Jenner developed\" gives the sentence a subject and a main verb. \"Who developed\" and \"developing\" leave \"Edward Jenner\" without a main verb, and \"when Edward Jenner developed\" makes the whole sentence a dependent clause that cannot stand alone.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-sentence-structure-core-7",
+    "question": "Herman Melville drew on his own time aboard a whaling ship when he wrote Moby-Dick. The novel ______ in 1851, but it sold poorly during Melville's lifetime and became famous only decades after his death.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "was published",
+      "publishing",
+      "to publish",
+      "published"
+    ],
+    "correctIndex": 0,
+    "explanation": "The subject \"The novel\" needs a main verb, and \"was published\" supplies one. \"Published\" alone would mean the novel published something, while \"publishing\" and \"to publish\" are not main verbs, so the first part of the sentence would be a fragment.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-sentence-structure-core-8",
+    "question": "The cheetah is the fastest land animal on Earth. ______ reach speeds of more than 90 kilometers per hour, but only for short distances. Its long tail helps it keep its balance during sharp turns.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "It can",
+      "Which can",
+      "Being able to",
+      "Because it can"
+    ],
+    "correctIndex": 0,
+    "explanation": "\"It can reach speeds...\" is a complete sentence with a subject and a main verb. \"Which can\" and \"Because it can\" create dependent clauses that cannot stand alone, and \"Being able to\" leaves the sentence without a subject or main verb.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-sentence-structure-core-9",
+    "question": "The Globe Theatre opened in London in 1599 on the south bank of the River Thames. Many of William Shakespeare's plays ______ there for the first time, in front of crowds that sometimes numbered in the thousands.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "staging",
+      "staged",
+      "were staged",
+      "to stage"
+    ],
+    "correctIndex": 2,
+    "explanation": "The subject \"Many of William Shakespeare's plays\" needs a main verb, and \"were staged\" supplies one (the plays were put on at the theater). \"Staged\" alone, \"staging,\" and \"to stage\" do not work as the main verb here, so they leave a fragment.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-sentence-structure-core-10",
+    "question": "Bamboo is a type of grass, not a tree, even though some kinds grow taller than many trees. Some species of bamboo ______ almost a meter in a single day, making them among the fastest-growing plants in the world.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "to grow",
+      "can grow",
+      "growing",
+      "grown"
+    ],
+    "correctIndex": 1,
+    "explanation": "\"Can grow\" gives the subject \"Some species of bamboo\" a main verb. \"Growing,\" \"to grow,\" and \"grown\" cannot serve as the main verb on their own, so they leave the sentence a fragment.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-sentence-structure-core-11",
+    "question": "The Great Wall of China is actually a series of walls built over many centuries. The oldest sections ______ to the seventh century BCE, and later rulers connected and rebuilt many of them.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "which date back",
+      "having dated back",
+      "date back",
+      "dating back"
+    ],
+    "correctIndex": 2,
+    "explanation": "\"Date back\" gives the subject \"The oldest sections\" a main verb. \"Dating back\" and \"having dated back\" are not main verbs, and \"which date back\" turns the words into a description with no main verb, so each leaves a fragment.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-sentence-structure-core-12",
+    "question": "Phillis Wheatley was born in West Africa and was brought to Boston as an enslaved child in 1761. Her 1773 book, Poems on Various Subjects, Religious and Moral, ______ her the first African American woman to publish a book of poetry.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "to make",
+      "made",
+      "making",
+      "which made"
+    ],
+    "correctIndex": 1,
+    "explanation": "The subject \"Her 1773 book\" needs a main verb, and \"made\" supplies one. \"Making\" and \"to make\" are not main verbs, and \"which made\" turns the rest of the sentence into a description, leaving \"Her 1773 book\" with no main verb.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-sentence-structure-core-13",
+    "question": "Johann Sebastian Bach wrote six concertos for different groups of instruments. In 1721, the six works ______ to Christian Ludwig, the Margrave of Brandenburg, which is why they are now known as the Brandenburg Concertos.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "dedicated",
+      "were dedicated",
+      "dedicating",
+      "to dedicate"
+    ],
+    "correctIndex": 1,
+    "explanation": "The subject \"the six works\" needs a main verb, and \"were dedicated\" supplies one (Bach dedicated the works to the margrave). \"Dedicated\" alone would mean the works dedicated something, and \"dedicating\" and \"to dedicate\" are not main verbs, so the sentence would be a fragment.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-sentence-structure-core-14",
+    "question": "Basalt is a dark rock that forms when lava cools quickly. This rock ______ in large amounts on the ocean floor and on volcanic islands such as Hawaii and Iceland.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "is found",
+      "found",
+      "finding",
+      "to find"
+    ],
+    "correctIndex": 0,
+    "explanation": "The subject \"This rock\" needs a main verb, and \"is found\" supplies one. \"Found\" alone would mean the rock found something, and \"finding\" and \"to find\" are not main verbs, so they leave the sentence a fragment.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-sentence-structure-core-15",
+    "question": "Earthworms help keep soil healthy. As they burrow, they make tunnels that let air and water reach plant ______ also break down dead leaves into nutrients that plants can use.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "roots, they",
+      "roots they",
+      "roots, and they",
+      "roots, which they"
+    ],
+    "correctIndex": 2,
+    "explanation": "A comma plus \"and\" correctly joins the two complete sentences (\"they make tunnels...\" and \"they also break down dead leaves...\"). A comma alone creates a comma splice, no punctuation creates a run-on, and \"which they\" leaves the second part with an extra subject that does not fit.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-sentence-structure-core-16",
+    "question": "Around 1440, the German goldsmith Johannes Gutenberg developed a printing press that used movable metal ______ invention made it possible to produce books far more quickly than copying them by hand.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "type, which his",
+      "type his",
+      "type, his",
+      "type, and his"
+    ],
+    "correctIndex": 3,
+    "explanation": "A comma plus \"and\" correctly joins the two complete sentences (\"Gutenberg developed a printing press...\" and \"his invention made it possible...\"). A comma alone creates a comma splice, no punctuation creates a run-on, and \"which his invention\" does not form a complete clause.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-sentence-structure-core-17",
+    "question": "The deep ocean floor is completely dark, close to freezing, and under enormous ______ animals such as anglerfish and sea cucumbers live there. Many of these animals survive by eating bits of food that drift down from above.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "pressure, yet many",
+      "pressure, many",
+      "pressure, however, many",
+      "pressure many"
+    ],
+    "correctIndex": 0,
+    "explanation": "A comma plus \"yet\" correctly joins the two complete sentences and shows the contrast between harsh conditions and the animals that live there. A comma alone is a comma splice, no punctuation is a run-on, and \"however\" is not a joining word, so it cannot follow a comma to connect two sentences.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-sentence-structure-core-18",
+    "question": "In December 1955, Rosa Parks refused to give up her seat to a white passenger on a city bus in Montgomery, ______ arrest led to a boycott of the city's buses that lasted more than a year.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "Alabama. Her",
+      "Alabama, which her",
+      "Alabama, her",
+      "Alabama her"
+    ],
+    "correctIndex": 0,
+    "explanation": "\"Rosa Parks refused to give up her seat...\" and \"Her arrest led to a boycott...\" are complete sentences, so a period correctly separates them. A comma alone creates a comma splice, no punctuation creates a run-on, and \"which her arrest led\" does not form a complete clause.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-sentence-structure-core-19",
+    "question": "Vincent van Gogh sold very few paintings during his ______ brother Theo, an art dealer, supported him with money for most of his career. Today, his works sell for millions of dollars.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "lifetime, which his",
+      "lifetime, so his",
+      "lifetime, his",
+      "lifetime his"
+    ],
+    "correctIndex": 1,
+    "explanation": "A comma plus \"so\" correctly joins the two complete sentences and shows the result. A comma alone creates a comma splice, no punctuation creates a run-on, and \"which his brother Theo... supported him\" is not a correct clause.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-sentence-structure-core-20",
+    "question": "Emily Dickinson wrote nearly 1,800 ______ than a dozen of them were published while she was alive. Most of her work appeared in print only after her death in 1886.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "poems fewer",
+      "poems, still fewer",
+      "poems, fewer",
+      "poems, but fewer"
+    ],
+    "correctIndex": 3,
+    "explanation": "A comma plus \"but\" correctly joins the two complete sentences and shows the contrast. A comma alone is a comma splice, no punctuation is a run-on, and \"still\" is not a joining word, so a comma before it still creates a comma splice.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-sentence-structure-core-21",
+    "question": "Many bats hunt insects at night by using ______ send out high-pitched calls and listen for the echoes that bounce back from nearby objects. This system lets them find even tiny insects in complete darkness.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "echolocation, they",
+      "echolocation they",
+      "echolocation. They",
+      "echolocation, these bats"
+    ],
+    "correctIndex": 2,
+    "explanation": "\"Many bats hunt insects at night by using echolocation\" and \"They send out high-pitched calls...\" are both complete sentences, so a period correctly separates them. A comma alone (with \"they\" or \"these bats\") creates a comma splice, and no punctuation creates a run-on.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-sentence-structure-core-22",
+    "question": "The Inca Empire, which stretched along the Andes Mountains of South America, had no system of ______ kept records using quipus, which were sets of knotted cords.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "writing instead officials",
+      "writing, officials",
+      "writing, instead, officials",
+      "writing; instead, officials"
+    ],
+    "correctIndex": 3,
+    "explanation": "A semicolon correctly joins the two complete sentences, and \"instead\" then introduces the second one. \"Instead\" is not a joining word, so commas around it still leave a comma splice; a comma alone is also a comma splice; and no punctuation creates a run-on.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-sentence-structure-core-23",
+    "question": "A bolt of lightning heats the air around it to temperatures hotter than the surface of the ______ heated air expands so quickly that it makes the loud sound we call thunder.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "Sun the",
+      "Sun, the",
+      "Sun, and the",
+      "Sun, which the"
+    ],
+    "correctIndex": 2,
+    "explanation": "A comma plus \"and\" correctly joins the two complete sentences. A comma alone creates a comma splice, no punctuation creates a run-on, and \"which the heated air expands\" does not form a correct clause.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-sentence-structure-core-24",
+    "question": "The ballet The Nutcracker premiered in St. Petersburg, Russia, in December ______ music was written by the composer Pyotr Ilyich Tchaikovsky. Today, many ballet companies perform it every winter.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "1892 its",
+      "1892, its",
+      "1892, it's",
+      "1892, and its"
+    ],
+    "correctIndex": 3,
+    "explanation": "A comma plus \"and\" correctly joins the two complete sentences, and \"its\" is the possessive form needed before \"music.\" A comma alone creates a comma splice, no punctuation creates a run-on, and \"it's\" means \"it is\" and also leaves a comma splice.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-sentence-structure-core-25",
+    "question": "Koalas feed almost entirely on eucalyptus ______ low in nutrients and hard to digest. To save energy, koalas sleep or rest for up to 20 hours a day.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "leaves, which are",
+      "leaves, which they are",
+      "leaves, they are",
+      "leaves they are"
+    ],
+    "correctIndex": 0,
+    "explanation": "\"Which are low in nutrients...\" correctly attaches a description of the leaves to the sentence. \"They are\" after a comma creates a comma splice, \"they are\" with no punctuation creates a run-on, and \"which they are\" adds an extra subject that does not fit.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-sentence-structure-core-26",
+    "question": "The Colosseum in Rome, completed in 80 CE, could hold about 50,000 ______ came to watch gladiator contests and other public shows. Its many arched entrances allowed large crowds to enter and leave quickly.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "spectators, and who",
+      "spectators, they",
+      "spectators they",
+      "spectators, who"
+    ],
+    "correctIndex": 3,
+    "explanation": "\"Who came to watch...\" correctly attaches a description of the spectators to the sentence. \"They\" after a comma creates a comma splice, \"they\" with no punctuation creates a run-on, and \"and who\" wrongly links the clause with \"and.\"",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-sentence-structure-core-27",
+    "question": "Before he became a writer, Samuel Clemens worked as a riverboat pilot on the Mississippi ______ later chose his pen name, Mark Twain, from a term that riverboat crews used for water deep enough for safe travel.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "River, and he",
+      "River, however he",
+      "River he",
+      "River, he"
+    ],
+    "correctIndex": 0,
+    "explanation": "A comma plus \"and\" correctly joins the two complete sentences. A comma alone creates a comma splice, no punctuation creates a run-on, and \"however\" is not a joining word, so \"River, however he\" is still a comma splice.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-sentence-structure-core-28",
+    "question": "Saturn's rings are made mostly of pieces of water ______ in size from tiny grains to chunks as large as houses. Although the rings are very wide, they are surprisingly thin.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "ice, they range",
+      "ice, those pieces range",
+      "ice that range",
+      "ice those pieces range"
+    ],
+    "correctIndex": 2,
+    "explanation": "\"That range in size...\" correctly attaches a description of the pieces of ice to the sentence. \"Those pieces range\" and \"they range\" begin new complete sentences, so joining them with only a comma creates a comma splice, and joining them with no punctuation creates a run-on.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-sentence-structure-core-29",
+    "question": "______ use their stiff, flipper-like wings to swim through the water at high speed. Emperor penguins can dive deeper than 500 meters while hunting for food.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "Penguins cannot fly, they",
+      "Although penguins cannot fly, but they",
+      "Although penguins cannot fly. They",
+      "Although penguins cannot fly, they"
+    ],
+    "correctIndex": 3,
+    "explanation": "The dependent clause \"Although penguins cannot fly\" is correctly joined by a comma to the main clause \"they use their... wings.\" A period after it leaves the dependent clause as a fragment, \"Penguins cannot fly, they\" is a comma splice, and \"Although\" and \"but\" should not be used together.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-sentence-structure-core-30",
+    "question": "______ along its banks could count on fresh layers of rich soil for their crops. Ancient Egyptians even divided their year into seasons based on the flood.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "The Nile flooded every year, farmers",
+      "Because the Nile flooded every year. Farmers",
+      "Because the Nile flooded every year, farmers",
+      "Because the Nile flooded every year, so farmers"
+    ],
+    "correctIndex": 2,
+    "explanation": "The dependent clause \"Because the Nile flooded every year\" is correctly joined by a comma to the main clause \"farmers... could count on fresh layers of rich soil.\" A period leaves the \"Because\" clause as a fragment, \"The Nile flooded every year, farmers\" is a comma splice, and \"Because\" and \"so\" should not be used together.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-sentence-structure-core-31",
+    "question": "When Igor Stravinsky's ballet The Rite of Spring premiered in Paris in ______ audience members shouted and jeered at its unusual music and dancing. Today, the work is considered one of the most important pieces of twentieth-century music.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "1913, but many",
+      "1913, yet many",
+      "1913, and many",
+      "1913, many"
+    ],
+    "correctIndex": 3,
+    "explanation": "A dependent clause beginning with \"When\" connects to the main clause with just a comma: \"When... premiered in Paris in 1913, many audience members shouted.\" Adding \"and,\" \"but,\" or \"yet\" after the comma leaves the sentence without a proper main clause.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-sentence-structure-core-32",
+    "question": "Sound travels by making particles of air, water, or another material vibrate. ______ cannot travel there. For this reason, astronauts on spacewalks talk to each other using radios, which send signals as electromagnetic waves instead of sound.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "Because there is no air in space, sound waves",
+      "Because there is no air in space. Sound waves",
+      "There is no air in space, sound waves",
+      "Because there is no air in space, and sound waves"
+    ],
+    "correctIndex": 0,
+    "explanation": "The dependent clause \"Because there is no air in space\" is correctly joined by a comma to the main clause \"sound waves cannot travel there.\" A period leaves the \"Because\" clause as a fragment, \"There is no air in space, sound waves\" is a comma splice, and adding \"and\" leaves no main clause for the \"Because\" clause to attach to.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-sentence-structure-core-33",
+    "question": "______ international rules required ships to carry enough lifeboats for every person on board. The Titanic had lifeboat space for only about half of the people on the ship.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "The Titanic sank in 1912, new",
+      "After the Titanic sank in 1912. New",
+      "After the Titanic sank in 1912, new",
+      "After the Titanic sank in 1912, and new"
+    ],
+    "correctIndex": 2,
+    "explanation": "The dependent clause \"After the Titanic sank in 1912\" is correctly joined by a comma to the main clause \"new international rules required....\" A period leaves the \"After\" clause as a fragment, \"The Titanic sank in 1912, new\" is a comma splice, and adding \"and\" leaves no main clause for the \"After\" clause to attach to.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-sentence-structure-core-34",
+    "question": "Mary Ann Evans was one of the leading English novelists of the 1800s. ______ published her books, including Middlemarch, under the pen name George Eliot. Middlemarch first appeared in installments in 1871 and 1872.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "Partly because she wanted her work to be taken seriously, and she",
+      "Partly because she wanted her work to be taken seriously, she",
+      "Partly because she wanted her work to be taken seriously. She",
+      "She wanted her work to be taken seriously, she"
+    ],
+    "correctIndex": 1,
+    "explanation": "The dependent clause beginning \"Partly because\" is correctly joined by a comma to the main clause \"she published her books....\" A period leaves the \"because\" clause as a fragment, \"She wanted her work to be taken seriously, she\" is a comma splice, and adding \"and\" leaves no main clause for the \"because\" clause to attach to.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-sentence-structure-core-35",
+    "question": "Ocean tides are caused mainly by the Moon's ______ pulls on Earth's oceans and creates bulges of water on both sides of the planet. The Sun's gravity also affects tides, but less strongly.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "gravity, which",
+      "gravity, it",
+      "gravity, this",
+      "gravity it"
+    ],
+    "correctIndex": 0,
+    "explanation": "\"Which pulls on Earth's oceans...\" is a dependent clause that correctly describes the Moon's gravity. \"It\" or \"this\" after a comma starts a new complete sentence and creates a comma splice, and \"it\" with no punctuation creates a run-on.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-sentence-structure-core-36",
+    "question": "The Berlin Wall had divided East Berlin from West Berlin since 1961. ______ of people climbed on top of it to celebrate, and many began chipping off pieces to keep.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "The wall opened in November 1989, crowds",
+      "When the wall opened in November 1989, and crowds",
+      "When the wall opened in November 1989. Crowds",
+      "When the wall opened in November 1989, crowds"
+    ],
+    "correctIndex": 3,
+    "explanation": "The dependent clause \"When the wall opened in November 1989\" is correctly joined by a comma to the main clause \"crowds of people climbed on top of it.\" A period leaves the \"When\" clause as a fragment, \"The wall opened in November 1989, crowds\" is a comma splice, and adding \"and\" leaves no main clause for the \"When\" clause to attach to.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-sentence-structure-core-37",
+    "question": "Although Michelangelo thought of himself mainly as a ______ agreed to paint the ceiling of the Sistine Chapel in Rome. The huge project took him about four years to complete.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "sculptor, and he",
+      "sculptor, so he",
+      "sculptor, but he",
+      "sculptor, he"
+    ],
+    "correctIndex": 3,
+    "explanation": "A dependent clause beginning with \"Although\" joins the main clause with just a comma: \"Although Michelangelo thought of himself mainly as a sculptor, he agreed....\" Adding \"but,\" \"so,\" or \"and\" leaves the sentence without a proper main clause, and \"Although\" already shows the contrast.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-sentence-structure-core-38",
+    "question": "______ expands by about 9 percent, which is why ice floats on liquid water. This expansion also explains why water pipes can burst in very cold weather.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "When water freezes, and it",
+      "When water freezes, it",
+      "When water freezes. It",
+      "Water freezes, it"
+    ],
+    "correctIndex": 1,
+    "explanation": "The dependent clause \"When water freezes\" is correctly joined by a comma to the main clause \"it expands by about 9 percent.\" A period leaves the \"When\" clause as a fragment, \"Water freezes, it\" is a comma splice, and adding \"and\" leaves no main clause for the \"When\" clause to attach to.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-sentence-structure-core-39",
+    "question": "Frederick Douglass, ______ from slavery in Maryland in 1838, became one of the most powerful speakers and writers of the movement to end slavery. His first autobiography, published in 1845, became a bestseller.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "he escaped",
+      "who escaped",
+      "which escaped",
+      "escaped"
+    ],
+    "correctIndex": 1,
+    "explanation": "\"Who escaped from slavery...\" is a dependent clause that correctly describes Douglass, a person. \"He escaped\" adds a second subject and verb in the middle of the sentence, \"escaped\" alone leaves an extra verb with no connection, and \"which\" refers to things, not people.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-sentence-structure-core-40",
+    "question": "Louisa May Alcott published Little Women in 1868. Because she based the novel on her own ______ four March sisters share many traits with Alcott and her three real sisters.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "childhood, so the",
+      "childhood, and the",
+      "childhood, the",
+      "childhood. The"
+    ],
+    "correctIndex": 2,
+    "explanation": "The dependent clause \"Because she based the novel on her own childhood\" is correctly joined by a comma to the main clause \"the four March sisters share many traits....\" A period leaves the \"Because\" clause as a fragment, \"Because\" and \"so\" should not be used together, and adding \"and\" leaves no main clause.",
+    "difficulty": "easy"
+  }
+]

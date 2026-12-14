@@ -93,6 +93,13 @@ const quizLoaders: Record<string, QuizLoader> = {
   'sat-boundaries-supplements': () => import('./sat-split-rw'),
   'sat-agreement': () => import('./sat-split-rw'),
   'sat-verbs-modifiers-parallelism': () => import('./sat-split-rw'),
+  // Core Skills twins whose base pool held no SAT-format item: their own easy
+  // SAT-format pools (sat-core-skills-rw.ts). Every other twin draws its base's easy tier.
+  'sat-central-ideas-details-core-skills': () => import('./sat-core-skills-rw'),
+  'sat-command-evidence-core-skills': () => import('./sat-core-skills-rw'),
+  'sat-punctuation-core-skills': () => import('./sat-core-skills-rw'),
+  'sat-sentence-structure-core-skills': () => import('./sat-core-skills-rw'),
+  'sat-transitions-organization-core-skills': () => import('./sat-core-skills-rw'),
   'sat-nonlinear-equations-functions': () => import('./sat-nonlinear-equations-functions'),
   'sat-geometry-trigonometry': () => import('./sat-geometry-trigonometry'),
   'sat-geometry-basics': () => import('./sat-geometry-basics'),
@@ -1529,15 +1536,19 @@ function mulberry32(seed: number): () => number {
  * requests on Node's single thread.
  */
 export async function generateExitQuiz(topicSlug: string, count: number = 10, difficulty?: ExitQuizDifficulty | ExitQuizTrackMix, seed?: number, opts?: ExitQuizOptions): Promise<ExitQuizQuestion[]> {
-  // Core Skills topics have no item pool of their own: they draw the EASY tier
+  // Most Core Skills topics have no item pool of their own: they draw the EASY tier
   // of the topic they are built from. Normalizing here rather than registering
   // 26 adapter entries means the difficulty is forced to 'easy' no matter what
   // the caller passes, so a Core Skills exit quiz can never serve a hard item.
   const requestedSlug = topicSlug
   topicSlug = resolveExitQuizSlug(topicSlug)
+  // A twin with a pool of its own (sat-core-skills-rw.ts) keeps its slug and
+  // is still forced to 'easy'.
   if (topicSlug.endsWith(CORE_SKILLS_SUFFIX)) {
     const base = topicSlug.slice(0, -CORE_SKILLS_SUFFIX.length)
-    if (quizLoaders[base]) {
+    if (quizLoaders[topicSlug]) {
+      difficulty = 'easy'
+    } else if (quizLoaders[base]) {
       topicSlug = base
       difficulty = 'easy'
     }

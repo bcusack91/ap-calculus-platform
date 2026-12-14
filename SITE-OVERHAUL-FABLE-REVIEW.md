@@ -886,8 +886,8 @@ All are **US federal government works, so public domain under 17 USC 105**. The 
   - The AP Chem Ksp card's broken notation is fixed.
 - **SAT/ACT card backs:** all 2,026 cut to a bold answer of 25 words or fewer plus one line of why. The average back went from 37.4 to 23.7 words. Fronts are unchanged, so no check keys move.
 - **Card checks:** 145 new questions for 26 cards. Blind solve: 145/145.
-  - ⚠ Only the 2 Physics 1 fluids sets are registered.
-  - The other 24 (AP Chem, Calc and Precalc topics that have no checks yet) wait in `src/data/flashcard-checks/pending/`, so the daily check doesn't become required for just a few cards in those topics. They go live with that topic's full check rollout.
+  - The 2 Physics 1 fluids sets are registered as normal.
+  - The other 24 (AP Chem, Calc and Precalc cards in 10 topics that had no checks) are now registered too, but those 10 topics are listed in `src/data/flashcard-checks/optional-topics.ts`. Their cards never make the daily check required: they ride along in any check the student takes, and a student who reviewed only those cards is offered an optional check. Teacher grid and dashboard alert ignore them. Remove a topic from the list at its full rollout (a test fails once a listed topic is fully covered). Re-blind-solved 136/136 against today's card text on 2026-12-14.
 - **Exam-yield artifact** re-fingerprinted after W8's edits: 1,196 entries updated, 23 removed, 2 added.
 
 **Checks:**
@@ -1276,5 +1276,34 @@ The W13b report numbered Psychology, APES and most US History items by array pos
 4. Create the AP Physics 2 topics with `PROD=1 APPLY=1 npx tsx prisma/add-ap-physics2-missing-topics.ts` (6 topics). Then drop the 6 entries in `ap-topic-canonical.ts` and update the fixture and the diagnostic slug map.
 5. Run `prisma/import-practice.ts`; production ContentItem rows otherwise shadow the edited practice files.
 6. Run `scripts/overhaul/apply-card-fixes.ts` as a dry run, then APPLY, before any `restore-flashcards.ts`. The 7 mirror-only cards in the rendering section need a DB script that updates the mirror and `prisma/flashcard-yield` together.
-7. Run the ghost backfill, `scripts/overhaul/backfill-ghost-runs.ts`. Owner decision: include untimed matches (`INCLUDE_UNTIMED=1`)?
+7. Run the ghost backfill, `scripts/overhaul/backfill-ghost-runs.ts`, with **timed matches only** (owner decision 2026-12-14: do NOT set `INCLUDE_UNTIMED`).
 8. Check `RESEND_API_KEY` (friend nudges and teacher messages). Set `SEASON_SOFT_RESET` when the owner chooses. Issue the battle invite codes from `/admin/teacher-battles`.
+
+## Owner decisions (2026-12-14, after integration)
+1. **Teacher full names:** yes, a student's own teacher may see their full name. Everyone else sees a first name or moderated alias.
+2. **Ghost backfill:** timed matches only.
+3. **AP Macro and Micro calculator:** follow the official AP rule, a four-function calculator (no stored memory) on both sections. The site already does this (`AP_EXAM_TOOLS`: four-function, linked to the Desmos four-function calculator).
+4. **AP Physics 2 FRQ points:** follow the official exam. Both forms already use 10/12/10/8 (College Board 2025 scoring statistics).
+5. **24 pending card-check sets:** an agent is working out where they go and placing them (results below when done).
+6. **MCAT hard tier (only 11 items): FOR FABLE TO DO LATER.** Write more genuinely hard, passage-style MCAT exit-pool items so the hard tier has real depth.
+7. **SAT Core Skills R&W twins:** must be SAT format. An agent is writing 200 easy SAT-format items for the 5 twins (results below when done).
+8. **Homepage:** "Free, with no ads." removed. The About page ("There are no ads.") and the privacy policy ("No advertising") still say it; the owner asked only about the homepage.
+
+### Follow-up: SAT Core Skills R&W twins now SAT format (owner decision 7)
+- **What changed:** 200 new easy Digital SAT-format items, 40 for each twin (30 easy, 10 medium). The twins are central-ideas-details, command-evidence, punctuation, sentence-structure and transitions-organization. Files: `src/data/exit-quizzes/sat-rw-authored/*-core-skills.json`, wired through the new `sat-core-skills-rw.ts`, `exit-quizzes/index.ts`, and `sat-practice/core-skills-modules.ts` (Core modules draw R&W through the twin slugs).
+- **Format mix:** main idea and detail; tables, "finding, if true" and quotation evidence; boundary punctuation; fragment, run-on and clause structure; blank transitions from four different families per item. The regular topic has no "notes" items, so none were written.
+- **Sources:** public-domain quotations only (Baum, Cather, Montgomery, Burnett, London, Frost 1916, Sewell, Stevenson, Whitman, Longfellow), all 15 checked against Gutenberg. Source lists are in `scratchpad/sat-core/items/provenance-*.json`.
+- **Blind solve:** 200/200 on the first pass. The 10 items revised afterwards (key-length tells and two evidence items) re-solved 10/10.
+- **Answer length:** key strictly longest 20.5%, strictly shortest 24.5%.
+- **Unchanged:** the old pools, `sat-split-pools.json`, the 700–800 tier and the frozen form exclusions. Tests pin the new pools, the absence of old items, and the other three twins being unchanged.
+- **Before deploy:**
+  - Question ids for these twins now start with the twin slug, so a quiz open during the deploy may fall back to the answers the browser reports.
+  - Core module scores may come out slightly lower, now that the items are real SAT format. The 950 graduation score was not recalibrated; **for Fable to consider.**
+
+### Follow-up: 24 pending card-check sets placed (owner decision 5)
+- The sets are registered in the normal folders, and `pending/` is removed.
+- The 10 partly covered topics (6 AP Chemistry, 3 Calculus, 1 Precalculus) are in `src/data/flashcard-checks/optional-topics.ts`. For those topics the daily check is offered, not required, and the teacher grid doesn't count it.
+- Rule: `checkDemand` in `flashcard-check-core.ts`. A day is required if any reviewed card is in a non-listed topic, so MCAT, SAT, ACT and Physics are unchanged.
+- All 24 checks match today's edited card fronts. Blind solve 136/136; two explanations' math formatting was fixed.
+- Tests pin the rule and fail once a listed topic is fully covered (time to remove it from the list).
+- In production the checks appear only after `apply-card-fixes.ts` runs, which is harmless before then.

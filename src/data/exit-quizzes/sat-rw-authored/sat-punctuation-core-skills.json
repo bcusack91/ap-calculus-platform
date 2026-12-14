@@ -1,0 +1,522 @@
+[
+  {
+    "id": "sat-punctuation-core-1",
+    "question": "Honeybees share the location of food through a movement known as the waggle dance. The angle of the dance tells other bees the direction of the ______ the length of each waggle run tells them how far away the food is.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "flowers,",
+      "flowers and,",
+      "flowers, and",
+      "flowers"
+    ],
+    "correctIndex": 2,
+    "explanation": "The text joins two complete sentences (\"The angle... tells other bees the direction of the flowers\" and \"the length... tells them how far away the food is\"), so a comma followed by \"and\" is needed. The comma belongs before \"and,\" not after it; a comma alone creates a comma splice; and no punctuation fuses the two sentences.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-punctuation-core-2",
+    "question": "The Lewis and Clark Expedition set out from the St. Louis area in May 1804 to explore the lands west of the Mississippi River. The group reached the Pacific coast in November ______ built Fort Clatsop near the mouth of the Columbia River to wait out the winter.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "1805, its members",
+      "1805 its members",
+      "1805, its members,",
+      "1805. Its members"
+    ],
+    "correctIndex": 3,
+    "explanation": "\"The group reached the Pacific coast in November 1805\" and \"Its members built Fort Clatsop...\" are both complete sentences, so a period correctly separates them. A comma alone between them is a comma splice, no punctuation fuses them, and a comma should never separate the subject \"its members\" from the verb \"built.\"",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-punctuation-core-3",
+    "question": "Venus is the hottest planet in the solar system, even though Mercury is closer to the Sun. The thick carbon dioxide atmosphere of Venus ______ temperatures reach about 465 degrees Celsius.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "traps; heat surface",
+      "traps heat, surface",
+      "traps heat surface",
+      "traps heat; surface"
+    ],
+    "correctIndex": 3,
+    "explanation": "\"The thick carbon dioxide atmosphere of Venus traps heat\" and \"surface temperatures reach about 465 degrees Celsius\" are both complete sentences, and a semicolon correctly joins them. A comma alone creates a comma splice, no punctuation fuses the sentences, and a semicolon cannot separate the verb \"traps\" from its object \"heat.\"",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-punctuation-core-4",
+    "question": "The Spanish architect Antoni Gaudí took charge of building the Sagrada Família, a basilica in Barcelona, in 1883. He worked on it for more than forty ______ the building was still far from finished when he died in 1926.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "years, but",
+      "years,",
+      "years but,",
+      "years"
+    ],
+    "correctIndex": 0,
+    "explanation": "Two complete sentences (\"He worked on it for more than forty years\" and \"the building was still far from finished...\") are joined, so a comma before \"but\" is needed. The comma does not go after \"but,\" a comma alone is a comma splice, and no punctuation fuses the sentences.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-punctuation-core-5",
+    "question": "Mary Shelley began writing Frankenstein during a rainy summer near Lake Geneva in 1816. The novel was first published ______ name did not appear on the book until the second edition came out in 1823.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "in 1818, Shelley's",
+      "in, 1818. Shelley's",
+      "in 1818. Shelley's",
+      "in 1818 Shelley's"
+    ],
+    "correctIndex": 2,
+    "explanation": "\"The novel was first published in 1818\" and \"Shelley's name did not appear on the book...\" are both complete sentences, so a period correctly separates them. A comma alone creates a comma splice, no punctuation fuses them, and no comma belongs between \"in\" and \"1818.\"",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-punctuation-core-6",
+    "question": "Sea otters live in the cold coastal waters of the northern Pacific Ocean. Unlike most marine mammals, they do not have a thick layer of blubber to keep them ______ rely on extremely dense fur to hold in their body heat.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "warm they",
+      "warm, so they",
+      "warm so, they",
+      "warm, they"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text joins two complete sentences (\"they do not have a thick layer of blubber to keep them warm\" and \"they rely on extremely dense fur...\"), so a comma before \"so\" is correct. The comma does not belong after \"so,\" a comma alone is a comma splice, and no punctuation fuses the two sentences.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-punctuation-core-7",
+    "question": "Ancient Egyptians wrote on papyrus, a material made from a reed that grew along the Nile River. Papyrus sheets were light and easy to ______ could be glued together to form long scrolls.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "carry, they",
+      "carry they",
+      "carry; they",
+      "carry, they,"
+    ],
+    "correctIndex": 2,
+    "explanation": "\"Papyrus sheets were light and easy to carry\" and \"they could be glued together...\" are both complete sentences, so a semicolon correctly joins them. A comma alone creates a comma splice, no punctuation fuses the sentences, and no comma belongs between the subject \"they\" and the verb \"could be glued.\"",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-punctuation-core-8",
+    "question": "The Great Barrier Reef lies off the coast of Queensland, Australia, and stretches for more than 2,300 kilometers. It is not a single ______ a system of nearly 3,000 separate reefs and hundreds of islands.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "reef it, is",
+      "reef, it is",
+      "reef. It is",
+      "reef it is"
+    ],
+    "correctIndex": 2,
+    "explanation": "\"It is not a single reef\" and \"It is a system of nearly 3,000 separate reefs...\" are both complete sentences, so a period correctly separates them. A comma alone creates a comma splice, and leaving out punctuation fuses the two sentences (adding a comma between \"it\" and \"is\" does not fix that).",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-punctuation-core-9",
+    "question": "In 1869, the first transcontinental railroad in the United States was completed at Promontory Summit in Utah Territory. A ceremonial golden spike marked the ______ telegraph operators spread the news across the country.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "occasion, and",
+      "occasion and,",
+      "occasion,",
+      "occasion"
+    ],
+    "correctIndex": 0,
+    "explanation": "Two complete sentences (\"A ceremonial golden spike marked the occasion\" and \"telegraph operators spread the news...\") are joined, so a comma before \"and\" is needed. The comma does not go after \"and,\" a comma alone creates a comma splice, and no punctuation fuses the sentences.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-punctuation-core-10",
+    "question": "Ludwig van Beethoven began to lose his hearing in his late twenties, but he kept composing for the rest of his life. When his Ninth Symphony was first performed in Vienna in 1824, he was almost ______ could not hear the audience applauding.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "completely deaf he",
+      "completely; deaf he",
+      "completely deaf; he",
+      "completely deaf, he"
+    ],
+    "correctIndex": 2,
+    "explanation": "\"When his Ninth Symphony was first performed..., he was almost completely deaf\" and \"he could not hear the audience applauding\" are both complete sentences, so a semicolon correctly joins them. A comma alone creates a comma splice, no punctuation fuses them, and a semicolon cannot split \"completely deaf.\"",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-punctuation-core-11",
+    "question": "Tardigrades, often called water bears, are tiny animals that are usually less than one millimeter ______ can survive freezing, drying out, and even the vacuum of space. Scientists study them to learn how living cells withstand extreme conditions.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "long, they",
+      "long, yet they",
+      "long yet, they",
+      "long they"
+    ],
+    "correctIndex": 1,
+    "explanation": "The sentence joins two complete sentences (\"Tardigrades... are tiny animals that are usually less than one millimeter long\" and \"they can survive freezing...\"), so a comma before \"yet\" is correct. The comma does not go after \"yet,\" a comma alone is a comma splice, and no punctuation fuses the sentences.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-punctuation-core-12",
+    "question": "The Rosetta Stone was found in 1799 near the town of Rashid in Egypt. The same decree is carved on it in three scripts: hieroglyphs, Demotic, and ancient ______ feature allowed scholars to use the Greek text to help decode the hieroglyphs.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "Greek, that,",
+      "Greek, that",
+      "Greek that",
+      "Greek. That"
+    ],
+    "correctIndex": 3,
+    "explanation": "The first sentence ends after the list (\"...hieroglyphs, Demotic, and ancient Greek\"), and \"That feature allowed scholars...\" is a new complete sentence, so a period is needed. A comma alone creates a comma splice, no punctuation fuses the sentences, and a comma should not separate \"that\" from \"feature.\"",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-punctuation-core-13",
+    "question": "About every two years, Earth passes Mars as both planets travel around the Sun. ______ seems to move backward across the night sky for several weeks before returning to its usual path.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "When this happens; Mars",
+      "When this happens, Mars",
+      "When, this happens Mars",
+      "When this happens: Mars"
+    ],
+    "correctIndex": 1,
+    "explanation": "\"When this happens\" is an introductory dependent clause, so a comma separates it from the main clause \"Mars seems to move backward....\" A semicolon or colon must follow a complete sentence, which \"When this happens\" is not, and no comma belongs after \"When.\"",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-punctuation-core-14",
+    "question": "Before they built airplanes, Wilbur and Orville Wright ran a bicycle shop in Dayton, Ohio. ______ brothers used what they had learned about balance and lightweight frames to design their first gliders.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "Drawing on that experience, the",
+      "Drawing on that experience; the",
+      "Drawing, on that experience, the",
+      "Drawing on that experience the"
+    ],
+    "correctIndex": 0,
+    "explanation": "\"Drawing on that experience\" is an introductory phrase that describes the brothers, so a comma should separate it from the main clause \"the brothers used....\" Leaving out the comma runs the phrase into the clause, a semicolon cannot follow a phrase that is not a complete sentence, and \"on that experience\" should not be set off from \"Drawing.\"",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-punctuation-core-15",
+    "question": "Mary Cassatt studied at the Pennsylvania Academy of the Fine Arts in Philadelphia in the 1860s. ______ moved to Europe and eventually settled in Paris, where she exhibited her work with the Impressionists.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "Eager to study the great European painters: she",
+      "Eager to study the great European painters, she",
+      "Eager to study the great European painters; she",
+      "Eager, to study the great European painters, she"
+    ],
+    "correctIndex": 1,
+    "explanation": "\"Eager to study the great European painters\" is an introductory phrase describing Cassatt, so a single comma after it is correct. A semicolon or colon needs a complete sentence before it, and \"to study the great European painters\" should not be set off from \"Eager.\"",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-punctuation-core-16",
+    "question": "Charles Dickens was sent to work in a factory that made boot polish when he was twelve years old. ______ later drew on those painful memories in David Copperfield and other novels.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "Although he worked there for only a short time, he",
+      "Although he worked there for only a short time: he",
+      "Although, he worked there for only a short time he",
+      "Although he worked there for only a short time; he"
+    ],
+    "correctIndex": 0,
+    "explanation": "\"Although he worked there for only a short time\" is an introductory dependent clause, so a comma correctly separates it from the main clause \"he later drew on....\" A semicolon or colon needs a complete sentence before it, and no comma belongs right after \"Although.\"",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-punctuation-core-17",
+    "question": "The Silk Road was not a single road but a network of trade routes linking China with Central Asia, the Middle East, and Europe. Traveling these routes for months at a ______ carried silk, spices, and other goods across thousands of kilometers.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "time: merchants,",
+      "time; merchants,",
+      "time, merchants,",
+      "time, merchants"
+    ],
+    "correctIndex": 3,
+    "explanation": "A comma separates the introductory phrase \"Traveling these routes for months at a time\" from the subject \"merchants,\" and no punctuation belongs between \"merchants\" and its verb \"carried.\" The other options all put a comma between the subject and the verb, and two of them also use a semicolon or colon after a phrase that is not a complete sentence.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-punctuation-core-18",
+    "question": "The Venus flytrap grows naturally only in a small region of North Carolina and South Carolina. Although it makes food from sunlight like other ______ also traps insects to get nutrients that are scarce in its boggy soil.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "plants, the flytrap",
+      "plants, the flytrap,",
+      "plants: the flytrap,",
+      "plants; the flytrap,"
+    ],
+    "correctIndex": 0,
+    "explanation": "A comma ends the introductory dependent clause \"Although it makes food from sunlight like other plants,\" and nothing should separate the subject \"the flytrap\" from the verb \"traps.\" The other options place a comma between the subject and the verb, and two of them also put a semicolon or colon after an incomplete clause.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-punctuation-core-19",
+    "question": "The Brooklyn Bridge crosses the East River between Manhattan and Brooklyn in New York City. ______ was the longest suspension bridge in the world, with a main span of about 486 meters.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "When, it opened in 1883 it",
+      "When it opened in 1883; it",
+      "When it opened in 1883, it",
+      "When it opened in 1883: it"
+    ],
+    "correctIndex": 2,
+    "explanation": "\"When it opened in 1883\" is an introductory dependent clause, so a comma separates it from the main clause \"it was the longest suspension bridge....\" A semicolon or colon needs a complete sentence before it, and no comma belongs right after \"When.\"",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-punctuation-core-20",
+    "question": "Each fall, millions of monarch butterflies from eastern North America fly south for the winter. Guided partly by the position of the ______ travel as far as 4,800 kilometers to reach fir forests in the mountains of central Mexico.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "Sun; the butterflies,",
+      "Sun, the butterflies",
+      "Sun, the butterflies,",
+      "Sun, the, butterflies"
+    ],
+    "correctIndex": 1,
+    "explanation": "A comma follows the introductory phrase \"Guided partly by the position of the Sun,\" and no punctuation belongs inside or after the subject \"the butterflies,\" which goes straight to its verb \"travel.\" The other options split the subject from its verb or from its article, and a semicolon cannot follow an introductory phrase.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-punctuation-core-21",
+    "question": "Louis Armstrong was born in New Orleans in 1901. ______ became one of the most influential trumpet players and singers in the history of jazz. His recordings from the 1920s helped make the improvised solo a central part of jazz.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "Starting out on the cornet as a boy; he",
+      "Starting out on the cornet as a boy: he",
+      "Starting out on the cornet as a boy he,",
+      "Starting out on the cornet as a boy, he"
+    ],
+    "correctIndex": 3,
+    "explanation": "\"Starting out on the cornet as a boy\" is an introductory phrase describing Armstrong, so a comma separates it from the main clause \"he became....\" A semicolon or colon needs a complete sentence before it, and a comma cannot come between the subject \"he\" and the verb \"became.\"",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-punctuation-core-22",
+    "question": "Water on Earth naturally occurs in three ______ in glaciers, liquid water in oceans and rivers, and water vapor in the air. The same water moves among these forms as it freezes, melts, evaporates, and condenses.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "different: forms ice",
+      "different forms: ice",
+      "different forms; ice",
+      "different forms ice"
+    ],
+    "correctIndex": 1,
+    "explanation": "\"Water on Earth naturally occurs in three different forms\" is a complete sentence, so a colon can introduce the list of forms that follows. A semicolon must join two complete sentences, and the list is not one; leaving out punctuation runs the list into the sentence; and a colon cannot split \"different forms.\"",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-punctuation-core-23",
+    "question": "The Erie Canal, which opened in 1825, connected ______ Hudson River and Lake Erie. Goods could then travel by boat between New York City and the Great Lakes far more cheaply than over land.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "two important waterways; the",
+      "two: important waterways the",
+      "two important waterways: the",
+      "two important waterways the"
+    ],
+    "correctIndex": 2,
+    "explanation": "\"The Erie Canal... connected two important waterways\" is a complete sentence, so a colon can introduce the two waterways it names. A semicolon must be followed by a complete sentence, no punctuation runs the names into the sentence, and a colon cannot come in the middle of \"two important waterways.\"",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-punctuation-core-24",
+    "question": "In 1890 and 1891, Claude Monet painted the same stacks of wheat in a field near his home in Giverny again and again. He had a ______ wanted to show how changing light and seasons altered the colors of a scene.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "clear purpose: he",
+      "clear: purpose he",
+      "clear purpose he",
+      "clear purpose, he"
+    ],
+    "correctIndex": 0,
+    "explanation": "\"He had a clear purpose\" is a complete sentence, and the words after it explain what that purpose was, so a colon fits. A comma alone between the two complete sentences is a comma splice, no punctuation fuses them, and a colon cannot split \"clear purpose.\"",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-punctuation-core-25",
+    "question": "In 1847, three sisters from Yorkshire, England, each published ______ Eyre by Charlotte Brontë, Wuthering Heights by Emily Brontë, and Agnes Grey by Anne Brontë. All three books first appeared under male pen names.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "a novel Jane",
+      "a novel: Jane",
+      "a: novel Jane",
+      "a novel; Jane"
+    ],
+    "correctIndex": 1,
+    "explanation": "\"In 1847, three sisters... each published a novel\" is a complete sentence, so a colon can introduce the list of the three novels. A semicolon must be followed by a complete sentence, no punctuation runs the list into the sentence, and a colon cannot separate \"a\" from \"novel.\"",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-punctuation-core-26",
+    "question": "Nearly all of the air in Earth's atmosphere is made up of just three gases. In dry air, the most common of these gases ______ nitrogen, oxygen, and argon.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "are;",
+      "are,",
+      "are",
+      "are:"
+    ],
+    "correctIndex": 2,
+    "explanation": "No punctuation belongs between the verb \"are\" and the list that completes it. A colon must follow a complete sentence, and \"the most common of these gases are\" is not complete; a semicolon or comma also wrongly separates the verb from what it names.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-punctuation-core-27",
+    "question": "Benjamin Franklin is best known as a writer, printer, and statesman, but he was also an inventor. His inventions ______ the lightning rod, the Franklin stove, and a musical instrument called the glass armonica.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "include;",
+      "include,",
+      "include:",
+      "include"
+    ],
+    "correctIndex": 3,
+    "explanation": "The list is the object of the verb \"include,\" so no punctuation should come between them. A colon needs a complete sentence before it, and \"His inventions include\" is not complete; a semicolon or comma also wrongly cuts the verb off from its object.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-punctuation-core-28",
+    "question": "The string section is the largest group of musicians in a symphony orchestra. It includes instruments ______ violin, viola, cello, and double bass, which are played with a bow or plucked with the fingers.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "such as: the",
+      "such as the",
+      "such as, the",
+      "such as; the"
+    ],
+    "correctIndex": 1,
+    "explanation": "No punctuation follows \"such as,\" because the examples complete the phrase. A colon must follow a complete sentence, and \"It includes instruments such as\" is not complete; a semicolon or comma also wrongly separates \"such as\" from its examples.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-punctuation-core-29",
+    "question": "Jane Austen wrote six complete novels, ______ Pride and Prejudice, Emma, and Persuasion. Many of her books describe the lives of young women in the English countryside.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "including;",
+      "including",
+      "including,",
+      "including:"
+    ],
+    "correctIndex": 1,
+    "explanation": "The titles complete the phrase that begins with \"including,\" so no punctuation should separate them from that word. A colon needs a complete sentence before it, which \"including\" does not end; a semicolon or comma also wrongly cuts \"including\" off from its examples.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-punctuation-core-30",
+    "question": "______ regrow lost legs, parts of its heart, and even parts of its brain. Scientists study the animal to learn how injured body parts might someday be repaired.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "The axolotl a salamander native to lakes near Mexico City can",
+      "The axolotl, a salamander native to lakes near Mexico City can",
+      "The axolotl a salamander native to lakes near Mexico City, can",
+      "The axolotl, a salamander native to lakes near Mexico City, can"
+    ],
+    "correctIndex": 3,
+    "explanation": "\"A salamander native to lakes near Mexico City\" is extra information about the axolotl, so it needs a comma on both sides. Using only one comma, or none, fails to set the description off from the subject \"The axolotl\" and its verb \"can regrow.\"",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-punctuation-core-31",
+    "question": "______ placed limits on the power of the English king. Later lawmakers in Britain and the United States pointed to the document as an early statement that rulers must obey the law.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "The Magna Carta, which English barons forced King John to accept in 1215,",
+      "The Magna Carta which English barons forced King John to accept in 1215,",
+      "The Magna Carta, which English barons forced King John to accept in 1215",
+      "The Magna Carta which English barons forced King John to accept in 1215"
+    ],
+    "correctIndex": 0,
+    "explanation": "The clause \"which English barons forced King John to accept in 1215\" adds extra information about the Magna Carta, so it must be set off by a comma on each side. One comma alone, or no commas, leaves the extra information improperly attached to the sentence.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-punctuation-core-32",
+    "question": "The painter Frida Kahlo was born in 1907 in Coyoacán, an area of Mexico City. ______ now a museum filled with her paintings, clothing, and personal belongings.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "La Casa Azul, the blue house where she was born is",
+      "La Casa Azul the blue house where she was born is",
+      "La Casa Azul, the blue house where she was born, is",
+      "La Casa Azul the blue house where she was born, is"
+    ],
+    "correctIndex": 2,
+    "explanation": "\"The blue house where she was born\" is extra information that renames La Casa Azul, so it needs a comma before it and a comma after it. One comma alone, or none, fails to set off this description from the subject and the verb \"is.\"",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-punctuation-core-33",
+    "question": "Zora Neale Hurston grew up in Eatonville, Florida, one of the first towns in the United States founded and governed by Black Americans. Her novel Their Eyes Were Watching ______ set partly in Eatonville.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "God which Hurston published in 1937 is",
+      "God, which Hurston published in 1937 is",
+      "God, which Hurston published in 1937, is",
+      "God which Hurston published in 1937, is"
+    ],
+    "correctIndex": 2,
+    "explanation": "The clause \"which Hurston published in 1937\" adds extra information about the novel, so it needs a comma on both sides. Using only one comma, or none, fails to separate this added detail from the rest of the sentence.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-punctuation-core-34",
+    "question": "______ on the border between Nepal and the Tibet region of China. Its summit stands about 8,849 meters above sea level, and climbers often need weeks to adjust to the thin air.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "Mount Everest the world's highest mountain lies",
+      "Mount Everest, the world's highest mountain lies",
+      "Mount Everest the world's highest mountain, lies",
+      "Mount Everest, the world's highest mountain, lies"
+    ],
+    "correctIndex": 3,
+    "explanation": "\"The world's highest mountain\" renames Mount Everest and is extra information, so it needs a comma on both sides. With only one comma, or none, the description is not properly set off from the subject \"Mount Everest\" and the verb \"lies.\"",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-punctuation-core-35",
+    "question": "______ returned to Maryland about thirteen times to guide other enslaved people to freedom. During the Civil War, she also worked as a scout and spy for the Union Army.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "Harriet Tubman, who escaped from slavery in 1849,",
+      "Harriet Tubman who escaped from slavery in 1849",
+      "Harriet Tubman who escaped from slavery in 1849,",
+      "Harriet Tubman, who escaped from slavery in 1849"
+    ],
+    "correctIndex": 0,
+    "explanation": "The clause \"who escaped from slavery in 1849\" adds extra information about Harriet Tubman, so it must be set off with commas on both sides. One comma alone, or no commas, does not properly separate this detail from the rest of the sentence.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-punctuation-core-36",
+    "question": "______ on the bank of the Yamuna River in Agra, India. Thousands of workers spent more than a decade building the white marble tomb and its gardens.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "The Taj Mahal, which the Mughal emperor Shah Jahan built in memory of his wife, stands",
+      "The Taj Mahal, which the Mughal emperor Shah Jahan built in memory of his wife stands",
+      "The Taj Mahal which the Mughal emperor Shah Jahan built in memory of his wife, stands",
+      "The Taj Mahal which the Mughal emperor Shah Jahan built in memory of his wife stands"
+    ],
+    "correctIndex": 0,
+    "explanation": "The clause \"which the Mughal emperor Shah Jahan built in memory of his wife\" is extra information about the Taj Mahal, so it needs a comma on both sides. Using only one comma, or none, fails to separate this added detail from the subject \"The Taj Mahal\" and the verb \"stands.\"",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-punctuation-core-37",
+    "question": "______ published Things Fall Apart in 1958. The novel describes life in an Igbo village before and during British colonial rule, and it has been translated into more than fifty languages.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "Chinua Achebe a novelist born in Nigeria in 1930,",
+      "Chinua Achebe a novelist born in Nigeria in 1930",
+      "Chinua Achebe, a novelist born in Nigeria in 1930",
+      "Chinua Achebe, a novelist born in Nigeria in 1930,"
+    ],
+    "correctIndex": 3,
+    "explanation": "\"A novelist born in Nigeria in 1930\" renames Chinua Achebe and is extra information, so it needs a comma on both sides. One comma alone, or no commas, leaves the description improperly set off from the subject and the verb \"published.\"",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-punctuation-core-38",
+    "question": "______ sits on a mountain ridge high in the Andes of Peru. Its stone walls fit together so tightly that the builders did not need mortar to hold them in place.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "Machu Picchu which the Inca built in the 1400s",
+      "Machu Picchu, which the Inca built in the 1400s,",
+      "Machu Picchu which the Inca built in the 1400s,",
+      "Machu Picchu, which the Inca built in the 1400s"
+    ],
+    "correctIndex": 1,
+    "explanation": "The clause \"which the Inca built in the 1400s\" adds extra information about Machu Picchu, so a comma is needed on each side of it. One comma alone, or no commas, does not properly set the clause off from the subject and the verb \"sits.\"",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-punctuation-core-39",
+    "question": "Jupiter has dozens of moons. Scientists believe that Jupiter's ______ has a salty ocean of liquid water beneath its icy surface, which makes it a target in the search for life beyond Earth.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "moon, Europa",
+      "moon, Europa,",
+      "moon Europa,",
+      "moon Europa"
+    ],
+    "correctIndex": 3,
+    "explanation": "Because Jupiter has dozens of moons, the name \"Europa\" is essential: it tells which moon the text means, so it should not be set off with commas. A comma also must not separate the subject \"Jupiter's moon Europa\" from its verb \"has.\"",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-punctuation-core-40",
+    "question": "The Terracotta Army is a collection of more than 8,000 life-size clay soldiers. The figures buried near the tomb of China's first ______ discovered by farmers who were digging a well in 1974.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "emperor were",
+      "emperor; were",
+      "emperor: were",
+      "emperor, were"
+    ],
+    "correctIndex": 0,
+    "explanation": "The subject \"The figures buried near the tomb of China's first emperor\" leads directly to the verb \"were discovered,\" so no punctuation belongs between them. A comma, semicolon, or colon would wrongly separate the subject from its verb.",
+    "difficulty": "easy"
+  }
+]

@@ -1,0 +1,522 @@
+[
+  {
+    "id": "sat-command-evidence-core-1",
+    "question": "A student grew pea plants under three colors of light for four weeks and then measured their heights. In a lab report, the student states that the plants grown under blue light grew the tallest: ______\n\n**Average plant height after four weeks (centimeters)**\n\n| Light color | Height |\n|---|---|\n| Red | 14 |\n| Blue | 22 |\n| Green | 9 |\n\nWhich choice most effectively uses data from the table to complete the statement?",
+    "options": [
+      "plants under red light averaged 14 centimeters, which was taller than the average for plants grown under green light.",
+      "plants under blue light averaged 22 centimeters, compared with 14 under red light and 9 under green light.",
+      "plants under green light averaged 22 centimeters, compared with 9 under blue light.",
+      "plants under blue light averaged 9 centimeters, the lowest of the three colors."
+    ],
+    "correctIndex": 1,
+    "explanation": "The statement is about blue light producing the tallest plants, so the completion must show blue at 22 centimeters, above red (14) and green (9). The red-versus-green option is accurate but leaves out blue light. The other two options misread the table by swapping the blue and green values.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-command-evidence-core-2",
+    "question": "A student is growing tomatoes in a school garden. The student hypothesizes that tomato plants grown in soil mixed with compost will produce more tomatoes than plants grown in soil without compost.\n\nWhich finding, if true, would most directly support the student's hypothesis?",
+    "options": [
+      "Plants grown with compost and plants grown without compost produced about the same number of tomatoes.",
+      "Tomato plants grown in a sunny part of the garden grew taller than plants grown in a shady part.",
+      "Plants grown without compost produced more tomatoes on average than plants grown with compost.",
+      "Plants grown with compost produced more tomatoes on average than plants grown without compost."
+    ],
+    "correctIndex": 3,
+    "explanation": "The hypothesis compares tomato numbers with and without compost, so plants with compost producing more tomatoes supports it directly. Producing about the same number, or more without compost, would weaken it. Sunlight and plant height are a different variable.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-command-evidence-core-3",
+    "question": "A librarian compared checkouts of print books and e-books at the Marlow Public Library in two years. In a report to the town council, the librarian notes that e-book checkouts more than doubled over that time: ______\n\n**Checkouts at the Marlow Public Library**\n\n| Type | 2015 | 2023 |\n|---|---|---|\n| Print books | 52,000 | 48,000 |\n| E-books | 6,000 | 15,000 |\n\nWhich choice most effectively uses data from the table to complete the statement?",
+    "options": [
+      "e-book checkouts rose from 6,000 in 2015 to 15,000 in 2023.",
+      "print book checkouts fell from 52,000 in 2015 to 48,000 in 2023.",
+      "e-book checkouts fell from 15,000 in 2015 to only 6,000 in 2023.",
+      "in 2023 there were 48,000 print book checkouts and 15,000 e-book checkouts."
+    ],
+    "correctIndex": 0,
+    "explanation": "The statement is about e-books more than doubling, and e-book checkouts rising from 6,000 to 15,000 shows exactly that. The print book option is accurate but is about the wrong row. The option saying e-books fell reverses the years, and the 2023 comparison gives only one year, so it cannot show growth.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-command-evidence-core-4",
+    "question": "Male spring peeper frogs call loudly to attract mates. Biologists studying a pond in Ohio hypothesize that the frogs call more often on rainy nights than on dry nights.\n\nWhich finding, if true, would most directly support the biologists' hypothesis?",
+    "options": [
+      "The frogs ate more insects on rainy nights than they did on dry nights.",
+      "The frogs called about equally often on rainy nights and on dry nights.",
+      "A different species of frog at the pond called most often on warm, dry nights.",
+      "The frogs made more calls per hour on rainy nights than on dry nights."
+    ],
+    "correctIndex": 3,
+    "explanation": "The hypothesis is about how often these frogs call on rainy versus dry nights, and more calls on rainy nights supports it. Calling equally often would weaken it. Eating insects is a different behavior, and a different frog species does not test the hypothesis.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-command-evidence-core-5",
+    "question": "L. Frank Baum's 1900 novel The Wonderful Wizard of Oz begins on a Kansas farm where Dorothy lives with her aunt and uncle. A student claims that the narrator presents Uncle Henry as a hardworking man with little happiness in his life.\n\nWhich quotation from The Wonderful Wizard of Oz most effectively illustrates the claim?",
+    "options": [
+      "Their house was small, for the lumber to build it had to be carried by wagon many miles.",
+      "Toto played all day long, and Dorothy played with him, and loved him dearly.",
+      "Then he ran toward the sheds where the cows and horses were kept.",
+      "He worked hard from morning till night and did not know what joy was."
+    ],
+    "correctIndex": 3,
+    "explanation": "The claim has two parts, hard work and little happiness, and the quotation saying Uncle Henry \"worked hard from morning till night and did not know what joy was\" shows both. Running to the sheds shows him acting but says nothing about his happiness, the quotation about the small house describes the home, and the quotation about Toto is about Dorothy and her dog.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-command-evidence-core-6",
+    "question": "A high school track coach recorded the 400-meter race times of three runners at the start and end of the spring season. The coach notes that Priya improved her time more than either of her teammates did: ______\n\n**400-meter race times (seconds)**\n\n| Runner | March | June |\n|---|---|---|\n| Priya | 68 | 61 |\n| Lena | 64 | 62 |\n| Tess | 66 | 65 |\n\nWhich choice most effectively uses data from the table to complete the statement?",
+    "options": [
+      "Lena ran 62 seconds in June, which was faster than Tess's time of 65 seconds.",
+      "Priya's time dropped from 64 seconds in March to 62 seconds in June.",
+      "Priya's time dropped by 7 seconds, while Lena's dropped by 2 seconds and Tess's dropped by 1 second.",
+      "Tess ran 66 seconds in March and 65 seconds in June."
+    ],
+    "correctIndex": 2,
+    "explanation": "The statement compares how much each runner improved, and only the option giving all three drops (7, 2, and 1 seconds) shows that Priya improved most. The Lena-versus-Tess option and the Tess option are accurate but leave Priya out. The option giving Priya 64 and 62 seconds uses Lena's times.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-command-evidence-core-7",
+    "question": "Economist Rafael Oduya studies how city spending affects neighborhoods. Oduya claims that when a city opens a new public park, the homes near the park rise in value.\n\nWhich finding, if true, would most directly support Oduya's claim?",
+    "options": [
+      "Parks in large cities get more visitors each year than parks in small towns.",
+      "In a survey, many residents said they would like their city to build more parks.",
+      "Homes within a few blocks of three new parks rose in value faster than similar homes farther away.",
+      "Homes near three new parks kept the same value while similar homes farther away rose in value."
+    ],
+    "correctIndex": 2,
+    "explanation": "The claim links new parks to higher home values nearby, and homes near new parks gaining value faster than homes farther away supports it. Homes near the parks staying the same would weaken the claim. Visitor numbers and residents' wishes do not address home values.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-command-evidence-core-8",
+    "question": "A music teacher asked sixth graders and twelfth graders at one school which instrument they would most like to learn. The teacher found that some instruments appeal much more to younger students than to older ones; for example, ______\n\n**Students choosing each instrument (percent)**\n\n| Instrument | Grade 6 | Grade 12 |\n|---|---|---|\n| Recorder | 40 | 5 |\n| Guitar | 20 | 35 |\n| Piano | 25 | 24 |\n\nWhich choice most effectively uses data from the table to complete the example?",
+    "options": [
+      "the guitar was chosen by only 20 percent of sixth graders but by 35 percent of twelfth graders.",
+      "the recorder was chosen by 40 percent of sixth graders but only 5 percent of twelfth graders.",
+      "the piano was chosen by 25 percent of sixth graders and 24 percent of twelfth graders.",
+      "the recorder was chosen by 5 percent of sixth graders and 40 percent of twelfth graders."
+    ],
+    "correctIndex": 1,
+    "explanation": "The example needs an instrument far more popular with sixth graders, and the recorder (40 percent against 5 percent) is one. The guitar is accurate but more popular with older students, the opposite case. The piano is about equal in both grades, and the last option swaps the recorder's two values.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-command-evidence-core-9",
+    "question": "Between 1880 and 1890, the mountain town of Elk Ford grew from about 300 people to more than 2,000. Historian Mara Velden argues that the main reason for this growth was the silver mine that opened just outside the town in 1881.\n\nWhich finding, if true, would most directly support Velden's argument?",
+    "options": [
+      "Most of the people who moved to Elk Ford in the 1880s listed work at the silver mine as their job in town records.",
+      "The first school in Elk Ford opened in 1872, almost ten years before the silver mine opened just outside the town.",
+      "Most newcomers to Elk Ford in the 1880s listed farming as their job, and the mine hired only a few dozen workers.",
+      "The town's first newspaper began printing in 1884 and reported mostly on local weddings, church events, and weather."
+    ],
+    "correctIndex": 0,
+    "explanation": "Velden argues that the mine drove the town's growth in the 1880s, so newcomers mostly working at the mine supports that directly. Newcomers mostly farming, with few mine jobs, would weaken it. The dates when the school opened and the newspaper began printing do not show why people moved to the town.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-command-evidence-core-10",
+    "question": "Frances Hodgson Burnett's 1911 novel The Secret Garden follows Mary Lennox, a girl who is sent to live with her uncle in England. In the first chapter, the narrator makes clear that Mary was not a pretty or healthy-looking child.\n\nWhich quotation from The Secret Garden most effectively illustrates the claim?",
+    "options": [
+      "\"So if Mary had not chosen to really want to know how to read books she would never have learned her letters at all.\"",
+      "\"There was something mysterious in the air that morning.\"",
+      "\"The young English governess who came to teach her to read and write disliked her so much that she gave up her place in three months,\"",
+      "\"She had a little thin face and a little thin body, thin light hair and a sour expression.\""
+    ],
+    "correctIndex": 3,
+    "explanation": "The claim is about Mary's appearance, and the description of her thin face, thin body, thin hair, and sour expression shows she was neither pretty nor healthy-looking. The quotations about learning to read and about the governess concern her lessons and behavior, not her looks, and the mysterious morning says nothing about Mary.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-command-evidence-core-11",
+    "question": "An economist tracked the average price of a dozen eggs in Pell County over several years. In an article, the economist points out that the price rose sharply between 2021 and 2023: ______\n\n**Average price of a dozen eggs in Pell County (dollars)**\n\n| Year | Price |\n|---|---|\n| 2019 | 2.10 |\n| 2021 | 2.20 |\n| 2023 | 4.40 |\n\nWhich choice most effectively uses data from the table to complete the statement?",
+    "options": [
+      "it rose slightly, from 2.10 dollars in 2019 to 2.20 dollars in 2021.",
+      "it fell by half, from 4.40 dollars in 2021 to 2.20 dollars in 2023.",
+      "it was 2.10 dollars in 2019, which was the lowest price shown in the table.",
+      "it doubled, from 2.20 dollars to 4.40 dollars."
+    ],
+    "correctIndex": 3,
+    "explanation": "The statement is about a sharp rise from 2021 to 2023, and the price doubling from 2.20 to 4.40 dollars shows it. The 2019-to-2021 option is accurate but covers the wrong years and a small change. The option saying the price fell reverses the table, and the 2019 price does not address the rise at all.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-command-evidence-core-12",
+    "question": "Honeybees visit flowers to collect nectar, a sugary liquid that they turn into honey. Researchers hypothesize that honeybees can learn to connect a particular color with a sugar reward.\n\nWhich finding, if true, would most directly support the researchers' hypothesis?",
+    "options": [
+      "Bees that found sugar water in blue dishes later flew to blue dishes even when the dishes held plain water.",
+      "Bees visited more flowers on warm afternoons than on cool mornings.",
+      "Bees that found sugar water in blue dishes later chose blue and yellow dishes equally often.",
+      "Bees drank more from dishes of sugar water than from dishes of plain water."
+    ],
+    "correctIndex": 0,
+    "explanation": "The hypothesis is that bees link a color with sugar, and bees returning to blue dishes even without sugar shows they learned that link. Choosing blue and yellow equally would weaken it. Temperature is a different variable, and preferring sugar water says nothing about color.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-command-evidence-core-13",
+    "question": "Botanist Ines Calloway planted bean seeds in soil kept at three different temperatures and counted the days until each seed sprouted. Calloway claims that bean seeds sprout faster in warmer soil.\n\n**Average days for bean seeds to sprout**\n\n| Soil temperature | Days |\n|---|---|\n| 15°C | 12 |\n| 20°C | 8 |\n| 25°C | 5 |\n\nWhich choice best describes data from the table that support Calloway's claim?",
+    "options": [
+      "Seeds took 12 days to sprout at 15°C, 8 days at 20°C, and 5 days at 25°C.",
+      "Seeds took 8 days to sprout in soil that was kept at 20°C.",
+      "Seeds took 5 days to sprout at 15°C, 8 days at 20°C, and 12 days at 25°C.",
+      "Seeds took 12 days to sprout in soil that was kept at 15°C."
+    ],
+    "correctIndex": 0,
+    "explanation": "The claim is that warmer soil means faster sprouting, so the data must show the days dropping as the temperature rises: 12, then 8, then 5. The two options that give a single temperature cannot show a pattern. The option that pairs 5 days with 15°C reverses the table.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-command-evidence-core-14",
+    "question": "Many people can sing along to songs they have not heard in years. A music researcher hypothesizes that people remember words better when the words are sung than when the same words are spoken.\n\nWhich finding, if true, would most directly support the researcher's hypothesis?",
+    "options": [
+      "Participants said they enjoyed listening to fast songs more than they enjoyed listening to slow songs.",
+      "Participants who heard a set of lyrics spoken recalled more of the words a day later than those who heard them sung.",
+      "Participants who heard a set of lyrics sung recalled more of the words a day later than participants who heard the same lyrics spoken.",
+      "Participants recalled more words from short songs than from long songs."
+    ],
+    "correctIndex": 2,
+    "explanation": "The hypothesis compares memory for sung and spoken words, so participants recalling more of the sung lyrics supports it directly. Recalling more of the spoken lyrics would weaken it. Enjoyment of fast songs and the length of songs are different variables.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-command-evidence-core-15",
+    "question": "Robert Louis Stevenson's 1885 poem \"My Shadow,\" from his collection A Child's Garden of Verses, is spoken by a child. In the poem, the speaker notices that the shadow keeps changing size.\n\nWhich quotation from \"My Shadow\" most effectively illustrates the claim?",
+    "options": [
+      "\"He is very, very like me from the heels up to the head;\"",
+      "\"He stays so close behind me, he's a coward you can see;\"",
+      "\"For he sometimes shoots up taller like an india-rubber ball, / And he sometimes goes so little that there's none of him at all.\"",
+      "\"One morning, very early, before the sun was up, / I rose and found the shining dew on every buttercup;\""
+    ],
+    "correctIndex": 2,
+    "explanation": "The claim is about the shadow changing size, and the lines in which it \"shoots up taller\" and then \"goes so little that there's none of him at all\" show that change. The other quotations describe how the shadow looks like the child, how closely it follows, and an early morning, none of which is about its size changing.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-command-evidence-core-16",
+    "question": "A historian compared the growth of two river towns in the first half of the twentieth century. Although Coleford was the larger town in 1900, the historian argues that Ardenville grew much faster over the next fifty years: ______\n\n**Population of two towns**\n\n| Town | 1900 | 1950 |\n|---|---|---|\n| Ardenville | 8,000 | 41,000 |\n| Coleford | 12,000 | 19,000 |\n\nWhich choice most effectively uses data from the table to complete the statement?",
+    "options": [
+      "in 1900 Coleford had 12,000 people, which was more than Ardenville's 8,000.",
+      "Coleford grew from 8,000 to 41,000 people, while Ardenville grew from 12,000 to 19,000.",
+      "Ardenville grew from 8,000 to 41,000 people, while Coleford grew from 12,000 to 19,000.",
+      "in 1950 Ardenville had a population of 41,000 people."
+    ],
+    "correctIndex": 2,
+    "explanation": "To show that Ardenville grew faster, the completion must give both towns' growth: Ardenville added 33,000 people while Coleford added only 7,000. The 1900 comparison is accurate but shows only the starting point the text already mentions. The option giving Ardenville's 1950 population alone shows no change, and the remaining option swaps the two towns.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-command-evidence-core-17",
+    "question": "Some songbirds live near busy roads where traffic is loud. A researcher hypothesizes that traffic noise causes these birds to sing at a higher pitch so that they can be heard over the low rumble of cars.\n\nWhich finding, if true, would most directly weaken the researcher's hypothesis?",
+    "options": [
+      "Songbirds near busy roads sang at a higher pitch than birds of the same species in quiet forests.",
+      "Traffic on the roads studied was heaviest in the early morning and late afternoon.",
+      "Songbirds near busy roads sang at the same pitch as birds of the same species in quiet forests.",
+      "Songbirds near busy roads built their nests higher in trees than birds in quiet forests did."
+    ],
+    "correctIndex": 2,
+    "explanation": "If birds near loud roads sing at the same pitch as birds in quiet forests, traffic noise does not seem to raise their pitch, which weakens the hypothesis. Singing at a higher pitch near roads would support it. The timing of traffic and the height of nests do not address pitch.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-command-evidence-core-18",
+    "question": "Before the 2023 season, a basketball coach had players practice free throws for twenty minutes at the end of every practice. The coach claims that the extra practice improved the team's free-throw shooting.\n\n**Team shooting (percent of shots made)**\n\n| Season | Free throws | Three-pointers |\n|---|---|---|\n| 2022 | 61 | 33 |\n| 2023 | 74 | 32 |\n\nWhich choice best describes data from the table that support the coach's claim?",
+    "options": [
+      "The team made 33 percent of its three-pointers in 2022 and 32 percent in 2023.",
+      "The team made 74 percent of its free throws in 2022 and only 61 percent in 2023.",
+      "In 2023 the team made 74 percent of its free throws and 32 percent of its three-pointers.",
+      "The team made 61 percent of its free throws in 2022 and 74 percent in 2023."
+    ],
+    "correctIndex": 3,
+    "explanation": "The claim is that free-throw shooting improved after the extra practice, and the rise from 61 to 74 percent between 2022 and 2023 shows that. The three-pointer option is about the wrong column. The option giving 74 percent for 2022 swaps the years, and the 2023-only option shows no change over time.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-command-evidence-core-19",
+    "question": "Some students study for hours without stopping. Researchers hypothesize that students who take short walking breaks during a study session remember more of the material than students who study without breaks.\n\nWhich finding, if true, would most directly support the researchers' hypothesis?",
+    "options": [
+      "Most students said they preferred studying in a library to studying at home.",
+      "Students who took walking breaks and students who did not take any breaks scored about the same on a memory test.",
+      "Students who took walking breaks spent fewer total minutes reading the material.",
+      "Students who took walking breaks scored higher on a memory test than students who studied without breaks."
+    ],
+    "correctIndex": 3,
+    "explanation": "The hypothesis predicts better memory for students who take walking breaks, and higher memory test scores for those students support it. Scoring about the same would weaken it. Where students prefer to study and how many minutes they read do not show how much they remembered.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-command-evidence-core-20",
+    "question": "Walt Whitman's 1865 poem \"O Captain! My Captain!\" describes a ship returning to port after a long and dangerous voyage. In the first stanza, the speaker describes the people on shore celebrating the ship's return.\n\nWhich quotation from \"O Captain! My Captain!\" most effectively illustrates the claim?",
+    "options": [
+      "\"The port is near, the bells I hear, the people all exulting,\"",
+      "\"My Captain does not answer, his lips are pale and still,\"",
+      "\"This arm beneath your head!\"",
+      "\"The ship has weather'd every rack, the prize we sought is won,\""
+    ],
+    "correctIndex": 0,
+    "explanation": "The claim is about people on shore celebrating, and the line about ringing bells and \"the people all exulting\" shows that celebration. The line about the ship weathering the storm describes the ship, not the crowd. The other two lines describe the fallen captain.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-command-evidence-core-21",
+    "question": "Volunteers at Fenwick Reserve counted three kinds of birds before and after nest boxes made for bluebirds were put up in 2018. A volunteer reports that the number of bluebirds went up after the boxes were installed: ______\n\n**Birds counted at Fenwick Reserve**\n\n| Species | 2017 | 2020 |\n|---|---|---|\n| Bluebird | 14 | 38 |\n| Wren | 22 | 20 |\n| Sparrow | 40 | 41 |\n\nWhich choice most effectively uses data from the table to complete the statement?",
+    "options": [
+      "sparrows were the most common bird in both years, with 40 in 2017 and 41 in 2020.",
+      "bluebirds rose from 14 in 2017 to 38 in 2020.",
+      "wrens dropped slightly, from 22 birds in 2017 to 20 birds in 2020.",
+      "bluebirds fell from 38 birds in 2017 to 14 birds in 2020."
+    ],
+    "correctIndex": 1,
+    "explanation": "The statement is about bluebirds increasing after 2018, and the count rising from 14 to 38 shows it. The sparrow and wren options are accurate but describe the wrong rows. The option saying bluebirds fell reverses the two years.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-command-evidence-core-22",
+    "question": "Astronomers noticed that a distant star dims slightly from time to time. They hypothesize that a planet orbiting the star blocks some of its light each time the planet passes in front of it. Because a planet circles its star on a regular schedule, this would cause dimming at regular intervals.\n\nWhich finding, if true, would most directly support the astronomers' hypothesis?",
+    "options": [
+      "The star dims once every 12 days, and each dimming lasts about the same amount of time.",
+      "The star is about one and a half times as wide as the Sun and burns at a hotter temperature.",
+      "The star dims at irregular times, and each dimming lasts a different amount of time.",
+      "Several other stars in the same part of the sky appear brighter than this star."
+    ],
+    "correctIndex": 0,
+    "explanation": "The text says a passing planet would cause dimming on a regular schedule, so dimming every 12 days for the same length of time supports the hypothesis. Dimming at irregular times would weaken it. The star's size and the brightness of nearby stars say nothing about the timing of the dimming.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-command-evidence-core-23",
+    "question": "The town of Hollis surveyed its workers about how they usually traveled to work in 2024. A town planner was surprised to learn that more workers biked to work than rode the bus: ______\n\n**How workers in Hollis got to work, 2024 (percent)**\n\n| Way of traveling | Workers |\n|---|---|\n| Car | 58 |\n| Bicycle | 24 |\n| Bus | 18 |\n\nWhich choice most effectively uses data from the table to complete the statement?",
+    "options": [
+      "58 percent drove a car, the largest share of any way of traveling in the survey.",
+      "only 18 percent biked, while 24 percent took the bus.",
+      "24 percent biked, while 58 percent drove a car to work.",
+      "24 percent biked, while 18 percent took the bus."
+    ],
+    "correctIndex": 3,
+    "explanation": "The statement compares biking with the bus, and 24 percent biking against 18 percent by bus shows that more people biked. The car option is accurate but does not mention bikes or buses. The option comparing bikes with cars uses the wrong row, and the remaining option swaps the bike and bus values.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-command-evidence-core-24",
+    "question": "In 2016 Varrow County began keeping its polling places open two hours later on election days. A political scientist claims that the longer hours led more people in the county to vote.\n\nWhich finding, if true, would most directly support the political scientist's claim?",
+    "options": [
+      "In Varrow County, more voters voted by mail than in person in every election studied.",
+      "Turnout in Varrow County fell slightly in the elections held after 2016.",
+      "Turnout in Varrow County was higher in elections after 2016 than in elections before 2016.",
+      "Most voters in the county said in a survey that they liked the new voting machines that were installed."
+    ],
+    "correctIndex": 2,
+    "explanation": "The claim is that the later hours increased voting, so higher turnout after the change supports it. Turnout falling after the change would weaken it. Voting by mail and opinions about voting machines are different topics that do not test the effect of the longer hours.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-command-evidence-core-25",
+    "question": "Anna Sewell's 1877 novel Black Beauty is narrated by a horse who looks back on his life. In the first chapter, the narrator describes the farmer who owned him as a young colt as a kind master.\n\nWhich quotation from Black Beauty most effectively illustrates the claim?",
+    "options": [
+      "\"While I was young I lived upon my mother's milk, as I could not eat grass.\"",
+      "\"He gave us good food, good lodging, and kind words; he spoke as kindly to us as he did to his little children.\"",
+      "\"Sometimes we had rather rough play, for they would frequently bite and kick as well as gallop.\"",
+      "\"As soon as I was old enough to eat grass my mother used to go out to work in the daytime, and come back in the evening.\""
+    ],
+    "correctIndex": 1,
+    "explanation": "The claim is about the master's kindness, and the quotation saying he gave the horses good food, good lodging, and kind words shows it. The other quotations describe the colt's diet, rough play with the other colts, and his mother's work, and none of them mentions the master.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-command-evidence-core-26",
+    "question": "The Corwin Museum ran a photography exhibit and a sculpture exhibit at the same time for two months. The museum's director reports that the photography exhibit drew more visitors than the sculpture exhibit did in each of those months: ______\n\n**Visitors to two exhibits at the Corwin Museum**\n\n| Month | Photography | Sculpture |\n|---|---|---|\n| May | 3,200 | 2,100 |\n| June | 3,900 | 2,400 |\n\nWhich choice most effectively uses data from the table to complete the statement?",
+    "options": [
+      "the sculpture exhibit grew from 2,100 visitors in May to 2,400 visitors in June.",
+      "photography had 3,200 visitors in May and 3,900 in June, while sculpture had 2,100 and 2,400.",
+      "sculpture had 3,200 visitors in May and 3,900 in June, while photography had 2,100 and 2,400.",
+      "the photography exhibit gained 700 visitors from May to June."
+    ],
+    "correctIndex": 1,
+    "explanation": "The statement says photography beat sculpture in each month, so the completion must compare the two exhibits in May and in June: 3,200 against 2,100, and 3,900 against 2,400. The two options about a single exhibit's change from May to June make no comparison between exhibits. The remaining option swaps the two exhibits.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-command-evidence-core-27",
+    "question": "Some gardeners soak seeds in water overnight before planting them in their gardens. A student hypothesizes that soaked seeds sprout sooner than seeds that are planted dry.\n\nWhich finding, if true, would most directly weaken the student's hypothesis?",
+    "options": [
+      "Soaked seeds sprouted two days sooner than dry seeds of the same kind.",
+      "Seeds planted in clay soil grew shorter roots than seeds planted in sandy soil.",
+      "Soaked seeds and dry seeds sprouted after the same number of days.",
+      "Before planting, the soaked seeds weighed slightly more than the dry seeds did."
+    ],
+    "correctIndex": 2,
+    "explanation": "If soaked and dry seeds sprout after the same number of days, soaking does not make seeds sprout sooner, so this weakens the hypothesis. Soaked seeds sprouting two days sooner would support it. Soil type and seed weight do not address how quickly the seeds sprout.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-command-evidence-core-28",
+    "question": "A student measured the water temperature and the amount of dissolved oxygen in three ponds on the same April day. The results matched the well-known pattern that colder water holds more dissolved oxygen than warmer water: ______\n\n**Water measurements in three ponds**\n\n| Pond | Temperature (°C) | Dissolved oxygen (milligrams per liter) |\n|---|---|---|\n| Reed | 8 | 11.5 |\n| Mill | 14 | 10.1 |\n| Stone | 21 | 8.7 |\n\nWhich choice most effectively uses data from the table to complete the statement?",
+    "options": [
+      "Mill Pond had a water temperature of 14°C, which was warmer than Reed Pond.",
+      "Reed Pond, at 8°C, had 11.5 milligrams of oxygen per liter, while Stone Pond, at 21°C, had only 8.7.",
+      "Reed Pond, at 21°C, had 8.7 milligrams of oxygen per liter, while Stone Pond, at 8°C, had 11.5.",
+      "Stone Pond had 8.7 milligrams of oxygen per liter, the least of the three ponds."
+    ],
+    "correctIndex": 1,
+    "explanation": "The pattern links temperature with oxygen, so the completion must give both for at least two ponds: the coldest pond, Reed, had the most oxygen and the warmest, Stone, had the least. The Mill Pond option gives only temperatures, and the Stone Pond option gives only oxygen. The remaining option swaps the two ponds' values.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-command-evidence-core-29",
+    "question": "Students in an art class at Carver Middle School painted landscapes in a dim basement classroom during the fall. In the spring, the class moved to a bright, sunny studio. The art teacher claims that the students began using brighter colors after the move.\n\nWhich finding, if true, would most directly support the art teacher's claim?",
+    "options": [
+      "The students finished their spring landscapes faster than they finished their fall landscapes.",
+      "The students' spring landscapes contained far more bright yellows and blues than their fall landscapes did.",
+      "The students' fall landscapes contained brighter colors than their spring landscapes did.",
+      "Most students said they would rather paint animals than paint landscapes."
+    ],
+    "correctIndex": 1,
+    "explanation": "The claim is about brighter colors after the move, and more bright yellows and blues in the spring landscapes support it directly. Brighter fall landscapes would be the reverse. How fast the students worked and what they prefer to paint are different variables.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-command-evidence-core-30",
+    "question": "In L. M. Montgomery's 1908 novel Anne of Green Gables, the orphan Anne Shirley talks nonstop as Matthew Cuthbert drives her home from the train station. During the drive, Anne shows that she is curious and asks a great many questions.\n\nWhich quotation from Anne of Green Gables most effectively illustrates the claim?",
+    "options": [
+      "\"I suppose I had, too, but how are you going to find out about things if you don't ask questions?\"",
+      "\"I wasn't a bit sick coming over in the boat.\"",
+      "\"It will be my lifelong sorrow.\"",
+      "\"I felt sorry to leave them behind this morning.\""
+    ],
+    "correctIndex": 0,
+    "explanation": "The claim is about Anne's curiosity and her many questions, and her defense of asking questions as the way to \"find out about things\" shows both. The other quotations are about not being seasick, a lifelong sorrow, and feeling sorry to leave something behind, none of which shows curiosity.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-command-evidence-core-31",
+    "question": "Port Linden was a busy canal town until a railroad reached it in 1855. A historian writes that once the railroad arrived, the amount of cargo shipped by canal from the town dropped sharply: ______\n\n**Cargo shipped from Port Linden (thousands of tons)**\n\n| Year | By canal | By rail |\n|---|---|---|\n| 1850 | 120 | 0 |\n| 1860 | 45 | 160 |\n\nWhich choice most effectively uses data from the table to complete the statement?",
+    "options": [
+      "rail shipments rose from 0 tons in 1850 to 160,000 tons by the year 1860.",
+      "canal shipments fell from 120,000 tons in 1850 to 45,000 tons in 1860.",
+      "canal shipments rose from 45,000 tons in 1850 to 120,000 tons in the year 1860.",
+      "in 1860, the town shipped 160,000 tons by rail and 45,000 tons by canal."
+    ],
+    "correctIndex": 1,
+    "explanation": "The statement is about canal cargo dropping, and canal shipments falling from 120,000 to 45,000 tons show it. The rail option is accurate but describes the wrong column. The option saying canal shipments rose reverses the years, and the 1860-only option gives a single year, so it shows no drop.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-command-evidence-core-32",
+    "question": "Desert ants leave their nests to search for food and then walk straight back home. Researchers hypothesize that the ants use the position of the sun to find the direction to their nest.\n\nWhich finding, if true, would most directly support the researchers' hypothesis?",
+    "options": [
+      "When a mirror made the sun appear on the opposite side of the sky, ants heading home walked away from their nest.",
+      "When a mirror made the sun appear on the opposite side of the sky, ants heading home still walked straight to their nest.",
+      "Ants carried larger pieces of food back to the nest on hot days than on cool days.",
+      "Ants of this species build nests that have several separate entrances."
+    ],
+    "correctIndex": 0,
+    "explanation": "If moving the sun's apparent position sends ants the wrong way, they must be using the sun to steer, which supports the hypothesis. Ants walking straight home despite the mirror would weaken it. The size of the food and the number of nest entrances do not address how ants find their way.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-command-evidence-core-33",
+    "question": "In 2022 the city of Bramley cut its bus fare in half to see whether cheaper fares would bring in more riders. An economist studying the change claims that ridership rose after the fare was lowered.\n\n**Bus fares and ridership in Bramley**\n\n| Year | Fare (dollars) | Average weekday riders |\n|---|---|---|\n| 2021 | 2.00 | 9,400 |\n| 2022 | 1.00 | 13,800 |\n\nWhich choice best describes data from the table that support the economist's claim?",
+    "options": [
+      "In 2022 the fare for one bus ride in Bramley was 1.00 dollar.",
+      "When the fare dropped from 2.00 dollars to 1.00 dollar, average weekday riders fell from 13,800 to 9,400.",
+      "In 2021 the fare was 2.00 dollars, and there were 9,400 riders on an average weekday.",
+      "When the fare dropped from 2.00 dollars to 1.00 dollar, average weekday riders rose from 9,400 to 13,800."
+    ],
+    "correctIndex": 3,
+    "explanation": "The claim links the lower fare to more riders, so the data must show both the fare dropping and ridership rising from 9,400 to 13,800. The 2022 fare alone says nothing about riders, and the 2021 option gives one year only. The option saying riders fell reverses the ridership numbers.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-command-evidence-core-34",
+    "question": "In 2020 the town of Garnet Falls added a tax on sugary drinks such as soda. An economist claims that the tax caused people in the town to buy fewer sugary drinks.\n\nWhich finding, if true, would most directly weaken the economist's claim?",
+    "options": [
+      "Sales of sugary drinks fell in Garnet Falls after the tax but did not change in a nearby town without the tax.",
+      "Sales of bottled water rose in a nearby town that did not add any new taxes.",
+      "Sales of sugary drinks in Garnet Falls were the same in the year after the tax as in the year before it.",
+      "Many residents of Garnet Falls said in a survey that they disliked the new tax."
+    ],
+    "correctIndex": 2,
+    "explanation": "If sugary drink sales did not change after the tax, the tax did not lead people to buy fewer drinks, which weakens the claim. Sales falling in Garnet Falls but not in a town without the tax would support it. Bottled water sales elsewhere and residents' opinions do not address sales of sugary drinks in the town.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-command-evidence-core-35",
+    "question": "Henry Wadsworth Longfellow's 1840 poem \"The Village Blacksmith\" describes a hardworking blacksmith in a small town. Early in the poem, the speaker shows that the blacksmith is a very strong man.\n\nWhich quotation from \"The Village Blacksmith\" most effectively illustrates the claim?",
+    "options": [
+      "\"Under a spreading chestnut-tree / The village smithy stands;\"",
+      "\"He goes on Sunday to the church, / And sits among his boys;\"",
+      "\"And the muscles of his brawny arms / Are strong as iron bands.\"",
+      "\"It sounds to him like her mother's voice, / Singing in Paradise!\""
+    ],
+    "correctIndex": 2,
+    "explanation": "The claim is about the blacksmith's strength, and arms \"strong as iron bands\" show it directly. The other quotations describe where the shop stands, the blacksmith going to church, and his memory of his late wife's voice, none of which is about strength.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-command-evidence-core-36",
+    "question": "Ecologist Tomas Reyna released ladybugs onto some rose bushes in a garden and left other rose bushes alone. Reyna claims that ladybugs reduce the number of aphids, small insects that feed on roses.\n\n**Rose bushes after three weeks**\n\n| Group | Aphids per bush | Blooms per bush |\n|---|---|---|\n| With ladybugs | 35 | 18 |\n| Without ladybugs | 210 | 17 |\n\nWhich choice best describes data from the table that support Reyna's claim?",
+    "options": [
+      "Bushes with ladybugs averaged 35 aphids, while bushes without them averaged 210.",
+      "Bushes with ladybugs averaged 18 blooms, while bushes without them averaged 17.",
+      "Bushes with ladybugs averaged 210 aphids, while bushes without them averaged 35.",
+      "Bushes without ladybugs averaged 210 aphids and 17 blooms after three weeks."
+    ],
+    "correctIndex": 0,
+    "explanation": "The claim is about aphids, and bushes with ladybugs having 35 aphids against 210 on bushes without them supports it. The blooms option is accurate but about the wrong column. The option giving 210 aphids to bushes with ladybugs swaps the groups, and the option about bushes without ladybugs describes only one group, so it makes no comparison.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-command-evidence-core-37",
+    "question": "Archaeologists are studying the remains of a farming village that stood about 100 miles from the ocean around 1,000 years ago. They hypothesize that the people of the village traded with communities living along the coast.\n\nWhich finding, if true, would most directly support the archaeologists' hypothesis?",
+    "options": [
+      "The houses in the village were built from stone found in nearby hills.",
+      "Every tool found in the village was made from rock that came from the surrounding local area.",
+      "The village appears to have been lived in for about 300 years.",
+      "Shells from sea creatures that live only along the coast were found in the village."
+    ],
+    "correctIndex": 3,
+    "explanation": "Shells from coastal sea creatures could only have reached a village 100 miles inland through contact with the coast, so they support the trade hypothesis. Tools made only from local rock suggest no outside trade. Local building stone and the length of time the village was lived in do not address trade.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-command-evidence-core-38",
+    "question": "A teacher looked at enrollment in three language classes at Harlow High School over ten years. The teacher notes that Japanese classes grew much more than French classes did during that time: ______\n\n**Students enrolled in language classes at Harlow High School**\n\n| Language | 2015 | 2025 |\n|---|---|---|\n| French | 120 | 118 |\n| Japanese | 30 | 85 |\n| Spanish | 260 | 290 |\n\nWhich choice most effectively uses data from the table to complete the statement?",
+    "options": [
+      "Spanish had the most students in both years, with 260 in 2015 and 290 in 2025.",
+      "Japanese rose from 30 to 85 students, while French went from 120 to 118.",
+      "French rose from 30 to 85 students, while Japanese went from 120 down to 118.",
+      "Japanese had 85 students in 2025, which was still fewer than the 118 students in French."
+    ],
+    "correctIndex": 1,
+    "explanation": "The statement compares how much Japanese and French grew, and Japanese rising by 55 students while French dipped by 2 shows it. The Spanish option is accurate but about the wrong row. The 2025 comparison is accurate but gives one year only, so it shows no growth, and the remaining option swaps the two languages.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-command-evidence-core-39",
+    "question": "By the early 1930s, most American movies had sound. Film scholar Owen Hartsell claims that during that decade, American moviegoers generally preferred comedies to dramas.\n\nWhich finding, if true, would most directly support Hartsell's claim?",
+    "options": [
+      "Many comedies first released in the 1930s were remade by film studios in the 1950s.",
+      "Among 200 American films released in the 1930s, comedies sold more tickets on average than dramas did.",
+      "Among 200 American films released in the 1930s, dramas sold more tickets on average than comedies did.",
+      "Comedies from the 1930s are shown in college film classes more often than dramas from that time are."
+    ],
+    "correctIndex": 1,
+    "explanation": "Ticket sales show what moviegoers chose to see, so comedies selling more tickets than dramas supports Hartsell's claim about 1930s audiences. Dramas selling more would weaken it. Later remakes and present-day college classes reflect the choices of studios and teachers, not 1930s moviegoers.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-command-evidence-core-40",
+    "question": "Jack London's 1903 novel The Call of the Wild follows Buck, a large dog living on an estate in California. A student claims that the opening of the novel explains why big, powerful dogs were suddenly wanted in the far north.\n\nWhich quotation from The Call of the Wild most effectively illustrates the claim?",
+    "options": [
+      "\"These men wanted dogs, and the dogs they wanted were heavy dogs, with strong muscles by which to toil, and furry coats to protect them from the frost.\"",
+      "\"It stood back from the road, half hidden among the trees, through which glimpses could be caught of the wide cool veranda that ran around its four sides.\"",
+      "\"The house was approached by gravelled driveways which wound about through wide-spreading lawns and under the interlacing boughs of tall poplars.\"",
+      "\"Then there was the pumping plant for the artesian well, and the big cement tank where Judge Miller's boys took their morning plunge and kept cool in the hot afternoon.\""
+    ],
+    "correctIndex": 0,
+    "explanation": "The claim is that big, powerful dogs were wanted in the north, and the quotation saying \"these men wanted\" heavy dogs with strong muscles to toil and furry coats against the frost shows that need and the reason for it. The other quotations describe Judge Miller's house, driveways, and water tank in California, none of which is about dogs being wanted in the north.",
+    "difficulty": "medium"
+  }
+]

@@ -10,6 +10,7 @@ import { generateExitQuiz, hasExitQuiz } from '@/data/exit-quizzes'
 import { hardTierFor } from '@/data/exit-quizzes/sat-hard-tier'
 import { SAT_SPLIT_POOLS } from '@/data/exit-quizzes/sat-split'
 import { SAT_RW_AUTHORED } from '@/data/exit-quizzes/sat-split-rw'
+import { SAT_CORE_RW_POOLS } from '@/data/exit-quizzes/sat-core-skills-rw'
 import { hasEntranceQuiz, loadEntranceQuiz } from '@/data/entrance-quizzes'
 import { getInteractiveLessonData, getInteractiveTopicConfig } from '@/data/interactive-lessons/registry'
 import { LEGACY_TOPIC_REDIRECTS, isHiddenTopicSlug } from '@/lib/legacy-topic-redirects'
@@ -262,6 +263,55 @@ describe('SAT Reading and Writing one-hour topics', () => {
     for (const [base, n] of Object.entries(sizes)) {
       const pool = await generateExitQuiz(base, 1000, 'medium')
       expect(new Set(pool.map((q) => q.id)).size, base).toBe(n)
+    }
+    // The Core Skills twins of the five pools with no official-format item
+    // serve their own SAT-format pools (sat-core-skills-rw.ts), by size, and
+    // never an item of the old pool or a hard one, whatever tier is asked for.
+    const coreSizes: Record<string, number> = {
+      'sat-central-ideas-details': 40, 'sat-command-evidence': 40, 'sat-punctuation': 40,
+      'sat-sentence-structure': 40, 'sat-transitions-organization': 40,
+    }
+    expect(Object.keys(SAT_CORE_RW_POOLS).sort()).toEqual(Object.keys(coreSizes).map((b) => `${b}-core-skills`).sort())
+    for (const [base, n] of Object.entries(coreSizes)) {
+      const twin = await generateExitQuiz(`${base}-core-skills`, 1000, 'hard')
+      expect(new Set(twin.map((q) => q.id)).size, base).toBe(n)
+      expect(new Set(twin.map((q) => q.question.trim())).size, base).toBe(n)
+      expect(twin.filter((q) => q.difficulty === 'easy').length, base).toBe(30)
+      const old = new Set((await generateExitQuiz(base, 1000, 'medium')).map((q) => q.question.trim()))
+      for (const q of twin) {
+        expect(q.difficulty, q.question.slice(0, 40)).not.toBe('hard')
+        expect(old.has(q.question.trim()), q.question.slice(0, 40)).toBe(false)
+      }
+    }
+    // The other Reading and Writing twins still draw their base's easy tier.
+    for (const base of ['sat-vocabulary-context', 'sat-reading-comprehension', 'sat-effective-language-use']) {
+      expect(await generateExitQuiz(`${base}-core-skills`, 10, undefined, 5)).toEqual(await generateExitQuiz(base, 10, 'easy', 5))
+    }
+  })
+
+  it('the Core Skills twins with pools of their own serve Digital SAT-format items', async () => {
+    const stems: Record<string, RegExp> = {
+      'sat-central-ideas-details-core-skills': /^(Which choice best (states the main idea of|describes what happens in) the text\?|(According to|Based on) the text, .+\?)$/,
+      'sat-command-evidence-core-skills': /^Which (finding, if true, would most directly (support|weaken) .+|quotation from .+ most effectively illustrates the claim|choice most effectively uses data from the table to complete the (statement|example)|choice best describes data from the table that support .+)\?$/,
+      'sat-punctuation-core-skills': /^Which choice completes the text so that it conforms to the conventions of Standard English\?$/,
+      'sat-sentence-structure-core-skills': /^Which choice completes the text so that it conforms to the conventions of Standard English\?$/,
+      'sat-transitions-organization-core-skills': /^Which choice completes the text with the most logical transition\?$/,
+    }
+    for (const [slug, items] of Object.entries(SAT_CORE_RW_POOLS)) {
+      const positions = [0, 0, 0, 0]
+      for (const q of items) {
+        const [text, stem] = [q.question.slice(0, q.question.lastIndexOf('\n\n')), q.question.slice(q.question.lastIndexOf('\n\n') + 2)]
+        expect(stem, q.id).toMatch(stems[slug])
+        const words = text.split('\n').filter((l) => !/^\s*(\||\*\*)/.test(l)).join(' ').split(/\s+/).filter(Boolean).length
+        expect(words, q.id).toBeLessThanOrEqual(150)
+        if (!text.includes('|')) expect(words, q.id).toBeGreaterThanOrEqual(25)
+        expect(q.options, q.id).toHaveLength(4)
+        expect(new Set(q.options).size, q.id).toBe(4)
+        expect(`${q.question}${q.options.join('')}${q.explanation}`, q.id).not.toMatch(/—|\$/)
+        for (const o of q.options) expect(o, q.id).not.toMatch(/^(Both|Neither|All of the above|None of the above)\b/i)
+        positions[q.correctIndex]++
+      }
+      expect(positions, slug).toEqual([10, 10, 10, 10])
     }
   })
 
