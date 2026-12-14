@@ -174,13 +174,22 @@ describe('buildGenericPlanStatus', () => {
     db.exitQuizAttempt.findMany.mockImplementation(exitAttempts(['atomic-structure']))
     const p = await mod.buildActPlanStatus('u1')
     expect(db.diagnosticTest.findFirst.mock.calls[0][0].where.category).toEqual({ startsWith: 'act-diagnostic' })
-    expect(p.recommendedTopics.map((t) => [t.slug, t.name, t.priority])).toEqual([
-      ['act-trigonometry-act', 'Trig again', 'high'],
-      ['atomic-structure', 'Not remapped', 'high'],
-    ])
+    // Once the rebuilt ACT course is live, an old topic expands into its
+    // one-hour successors (act-topic-split.ts); other slugs are untouched.
+    const { ACT_REBUILD_LIVE } = await import('@/lib/act-rebuild-topics')
+    expect(p.recommendedTopics.map((t) => [t.slug, t.name, t.priority])).toEqual(ACT_REBUILD_LIVE
+      ? [
+          ['act-right-triangle-trig-act', 'Right-Triangle Trigonometry', 'high'],
+          ['act-unit-circle-trig-graphs-act', 'Unit Circle, Trig Graphs & Identities', 'high'],
+          ['atomic-structure', 'Not remapped', 'high'],
+        ]
+      : [
+          ['act-trigonometry-act', 'Trig again', 'high'],
+          ['atomic-structure', 'Not remapped', 'high'],
+        ])
     expect(p.canRetakeDiagnostic).toBe(false)
     expect(p.unitTest).toMatchObject({ course: 'act', path: '/act-unit-test', testName: 'unit test', available: false, locksDiagnostic: false })
-    expect(p.summary).toEqual({ totalRecommended: 2, completed: 1, pending: 1 })
+    expect(p.summary).toEqual(ACT_REBUILD_LIVE ? { totalRecommended: 3, completed: 2, pending: 1 } : { totalRecommended: 2, completed: 1, pending: 1 })
   })
 })
 

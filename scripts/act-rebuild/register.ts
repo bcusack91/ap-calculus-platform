@@ -83,7 +83,7 @@ writeFileSync(
     done.map(({ section, spec, slug }) => `  { slug: ${q(slug)}, title: ${q(spec.title)}, section: ${q(section)} },\n`).join('') +
     `]\n\n/** Foundations and 30+ twins with a lesson on disk (src/lib/act-topic-split.ts actTwinSlug). */\nexport const ACT_TWIN_SLUGS: ReadonlySet<string> = new Set([\n` +
     twins.map((sl) => `  ${q(sl)},\n`).join('') +
-    `])\n\nconst SLUGS = new Set(ACT_REBUILD_TOPICS.map((t) => t.slug))\n\n/** Is this one of the rebuilt one-hour ACT topics? */\nexport function isActRebuildTopic(slug: string): boolean {\n  return SLUGS.has(slug)\n}\n\n/**\n * False while the rebuild is being written: the new topics are registered (so\n * their lessons and quizzes load and are tested) but the question bank, plans\n * and course pages still use the old topics. Flip once every section is built.\n */\nexport const ACT_REBUILD_LIVE = false\n`,
+    `])\n\nconst SLUGS = new Set(ACT_REBUILD_TOPICS.map((t) => t.slug))\n\n/** Is this one of the rebuilt one-hour ACT topics? */\nexport function isActRebuildTopic(slug: string): boolean {\n  return SLUGS.has(slug)\n}\n\n/**\n * False while the rebuild is being written: the new topics are registered (so\n * their lessons and quizzes load and are tested) but the question bank, plans\n * and course pages still use the old topics. Flip once every section is built.\n */\nexport const ACT_REBUILD_LIVE = true\n`,
 )
 block('src/data/entrance-quizzes/index.ts', "'act-test-day-strategy-act': () => import('./act-test-day-strategy-act'),", done.map(({ slug }) => `${q(slug)}: () => import('./${slug}'),`))
 block('src/data/exit-quizzes/index.ts', "'act-test-day-strategy-act': () => import('./lesson-built/act-test-day-strategy-act'),", [

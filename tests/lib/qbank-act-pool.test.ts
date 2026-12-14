@@ -13,6 +13,7 @@ import { questionKey } from '@/lib/question-key'
 import { ACT_FL_FORM_NUMBERS, getActForm } from '@/data/act-practice/full-length'
 import { actFlQuestionKey, actFlSlots } from '@/lib/question-sources/act'
 import { fixtureForm } from '../fixtures/act-fl-fixture'
+import { ACT_REBUILD_LIVE, isActRebuildTopic } from '@/lib/act-rebuild-topics'
 
 const NOBODY: QbankStudentState = { includeLowYield: false, seenKeys: new Set(), incorrectKeys: new Set(), flaggedKeys: new Set() }
 
@@ -45,7 +46,9 @@ describe('ACT pool', () => {
       expect(LESSON_BUILT_EXIT_TOPICS as readonly string[]).toContain(t)
     }
     expect(topics.has('act-test-day-strategy-act')).toBe(false)
-    expect(topics.size).toBe(19)
+    // The 46 rebuilt one-hour topics once live; the 19 old topics before.
+    expect(topics.size).toBe(ACT_REBUILD_LIVE ? 46 : 19)
+    expect([...topics].every((t) => isActRebuildTopic(t) === ACT_REBUILD_LIVE)).toBe(true)
     expect(actTopicSection('act-english-grammar-act')).toBe('english')
     expect(actTopicSection('act-trigonometry-act')).toBe('math')
     expect(actTopicSection('act-reading-main-ideas-act')).toBe('reading')
@@ -53,7 +56,8 @@ describe('ACT pool', () => {
     expect(actTopicSection('sat-math')).toBeNull()
   })
 
-  it('splits the Reading + Science tips pool by question', () => {
+  // The old mixed tips topic is replaced by per-section pacing topics once live.
+  it.skipIf(ACT_REBUILD_LIVE)('splits the Reading + Science tips pool by question', () => {
     const tips = act.units.filter((u) => u.topicSlug === 'act-reading-science-tips-act')
     expect(new Set(tips.map((u) => u.section))).toEqual(new Set(['reading', 'science']))
     expect(actMixedItemSection('The author’s attitude toward the method is best described as')).toBe('reading')
@@ -61,11 +65,12 @@ describe('ACT pool', () => {
   })
 
   it('keys items exactly as the exit quiz does (authored order, no passage id)', async () => {
-    const mod = (await import('@/data/exit-quizzes/lesson-built/act-plane-geometry-act')) as { EXIT_POOL: { question: string; options: string[]; correctAnswer: number }[] }
+    const slug = ACT_REBUILD_LIVE ? 'act-angles-triangles-polygons-act' : 'act-plane-geometry-act'
+    const mod = (await import(`@/data/exit-quizzes/lesson-built/${slug}`)) as { EXIT_POOL: { question: string; options: string[]; correctAnswer: number }[] }
     const first = mod.EXIT_POOL[0]
     const key = questionKey({ question: first.question, options: first.options, correctIndex: first.correctAnswer })
     const unit = act.units.find((u) => u.id === key)
-    expect(unit?.topicSlug).toBe('act-plane-geometry-act')
+    expect(unit?.topicSlug).toBe(slug)
     expect(filterUnit(unit!, { sections: ['math'] }, true)).not.toBeNull()
     expect(filterUnit(unit!, { sections: ['english'] }, true)).toBeNull()
   })

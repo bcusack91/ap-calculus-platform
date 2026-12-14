@@ -153,4 +153,4 @@ export function isActRebuildTopic(slug: string): boolean {
  * their lessons and quizzes load and are tested) but the question bank, plans
  * and course pages still use the old topics. Flip once every section is built.
  */
-export const ACT_REBUILD_LIVE = false
+export const ACT_REBUILD_LIVE = true
