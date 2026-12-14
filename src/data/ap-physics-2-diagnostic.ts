@@ -231,21 +231,13 @@ export function scoreAPPhysics2Diagnostic(
   // Some legacy domain slugs aren't real Topic records — canonicalize them so
   // recommendation links resolve to live topic/lesson pages (same pattern as SAT).
   const CANONICAL_TOPIC_MAP: Record<string, string> = {
-    // Waves slugs have no dedicated Physics 2 topic pages yet — route to the
-    // nearest live topic (wave-optics) until dedicated topics are seeded.
-    'wave-properties': 'wave-optics',
-    'sound-waves': 'wave-optics',
-    'standing-waves': 'wave-optics',
     'physical-optics': 'wave-optics',
     'temperature-and-heat': 'heat-specific-heat',
-    'kinetic-theory': 'temperature-thermal-expansion',
     'thermodynamic-laws': 'laws-of-thermodynamics',
     'electric-charge-and-force': 'electric-charge-coulombs-law',
     'electric-fields': 'electric-fields-potential',
     'electric-potential': 'electric-fields-potential',
-    'capacitance': 'electric-fields-potential',
     'dc-circuits': 'current-resistance-ohms-law',
-    'rc-circuits': 'kirchhoffs-laws',
     'magnetic-fields': 'magnetic-fields-forces',
     'geometric-optics': 'reflection-refraction',
     'wave-optics': 'interference-diffraction',

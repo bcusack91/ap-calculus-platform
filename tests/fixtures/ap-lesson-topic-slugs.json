@@ -115,20 +115,26 @@
   "work-and-kinetic-energy"
  ],
  "ap-physics-2": [
+  "capacitance",
   "current-resistance-ohms-law",
   "electric-charge-coulombs-law",
   "electric-fields-potential",
   "electromagnetic-induction",
   "heat-specific-heat",
   "interference-diffraction",
+  "kinetic-theory",
   "kirchhoffs-laws",
   "laws-of-thermodynamics",
   "lenses",
   "magnetic-fields-forces",
   "photons-atomic-nuclear",
+  "rc-circuits",
   "reflection-refraction",
   "series-parallel-circuits",
-  "temperature-thermal-expansion"
+  "sound-waves",
+  "standing-waves",
+  "temperature-thermal-expansion",
+  "wave-properties"
  ],
  "ap-physics-c-mechanics": [
   "physics-c-angular-momentum",
