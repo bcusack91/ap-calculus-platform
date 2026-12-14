@@ -116,6 +116,9 @@ describe('checkName: Scunthorpe problem (innocent names stay allowed)', () => {
     'Diego', 'Kshitij', 'Ashita', 'Pissarro', 'Penistone', 'Atwater', 'Sharpshooter',
     'Skillful', 'Cockerel', 'Kumar', 'Hassan', 'Jihad', 'Dev', 'Mohammed', 'Shitij',
     'Grasshopper', 'Classic', 'Passion', 'Assessment', 'Weedon', 'Methane', 'Brass',
+    // real first names that contain 'shit' (prod false positives, Dec 2026)
+    'Rishit', 'Akshitha', 'Akshita', 'Akshit', 'Ashitey', 'Ishita', 'Harshit', 'Nishita',
+    'Darshit', 'Hrishita', 'Nishit',
   ])('allows %s', (s) => {
     expect(checkName(s), s).toEqual({ ok: true })
   })

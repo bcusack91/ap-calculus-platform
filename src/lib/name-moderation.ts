@@ -60,7 +60,11 @@ const REASON_CONTACT =
 /** Matched anywhere (separators removed). Only stems with no common innocent containment. */
 const SUBSTRING_STEMS: readonly string[] = [
   // profanity
-  'fuck', 'fvck', 'phuck', 'fucc', 'motherf', 'shit', 'bitch', 'biatch', 'bastard', 'cunt',
+  'fuck', 'fvck', 'phuck', 'fucc', 'motherf', 'bitch',
+  // 'shit' is NOT a substring stem: it sits inside common names (Rishit,
+  // Akshita, Ishita, Harshit, Kshitij, Ashitey). Only unambiguous compounds
+  // match anywhere; the bare word is a TOKEN term below.
+  'bullshit', 'shithead', 'shitface', 'horseshit', 'dipshit', 'batshit', 'apeshit', 'shitty', 'shitter', 'biatch', 'bastard', 'cunt',
   'twat', 'wank', 'bollock', 'asshole', 'arsehole', 'dickhead', 'dumbass', 'jackass',
   'badass', 'douche', 'piss', 'skank', 'whore', 'slut', 'titty', 'titties',
   // sexual
@@ -80,7 +84,7 @@ const SUBSTRING_STEMS: readonly string[] = [
 /** Matched only as a whole word (or when the whole name, separators removed, equals it). */
 const TOKEN_TERMS: readonly string[] = [
   // profanity
-  'ass', 'asses', 'arse', 'dick', 'dicks', 'cock', 'cocks', 'prick', 'crap', 'damn',
+  'shit', 'shits', 'ass', 'asses', 'arse', 'dick', 'dicks', 'cock', 'cocks', 'prick', 'crap', 'damn',
   'fuk', 'fck', 'fk', 'wtf', 'stfu', 'hoe', 'hoes', 'thot', 'bich',
   // sexual
   'sex', 'cum', 'cumming', 'tit', 'tits', 'boob', 'boobs', 'anal', 'anus', 'horny',
