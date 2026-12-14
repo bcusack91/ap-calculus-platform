@@ -1373,7 +1373,7 @@ export const workBoxFig: LessonFigureSpec = (() => {
 export const pathIndependenceFig: LessonFigureSpec = (() => {
   const A: Pt = [70, 200]
   const B: Pt = [280, 60]
-  let wig: Pt[] = []
+  const wig: Pt[] = []
   for (let i = 0; i <= 60; i++) {
     const t = i / 60
     wig.push([A[0] + (B[0] - A[0]) * t + 40 * Math.sin(t * Math.PI * 3), A[1] + (B[1] - A[1]) * t - 30 * Math.sin(t * Math.PI)])

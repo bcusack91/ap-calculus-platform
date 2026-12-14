@@ -58,6 +58,7 @@ export default function TeacherThreadView({ threadId }: { threadId: string }) {
   }, [threadId, router])
 
   useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- fetch on mount; state is set after the await
     void load()
     const t = setInterval(() => void load(), 30_000)
     return () => clearInterval(t)

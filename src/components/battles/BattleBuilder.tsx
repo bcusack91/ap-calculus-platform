@@ -105,6 +105,7 @@ export default function BattleBuilder({ mode, initial, otherHasUnder13, submitLa
 
   useEffect(() => {
     if (!v.courseSlug) {
+      // eslint-disable-next-line react-hooks/set-state-in-effect -- clears topics when no course is picked
       setTopics([])
       return
     }

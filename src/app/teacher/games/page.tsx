@@ -26,6 +26,7 @@ export default function ClassGamesHubPage() {
   // ?mode=scheduled opens the Scheduled tab (read from window to avoid a
   // Suspense boundary for useSearchParams).
   useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- reads the URL once on mount
     setInitialMode(new URL(window.location.href).searchParams.get('mode') === 'scheduled' ? 'scheduled' : 'live')
   }, [])
 
@@ -48,6 +49,7 @@ export default function ClassGamesHubPage() {
   }, [router])
 
   useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- fetch on mount; state is set after the await
     if (status === 'authenticated') void load()
   }, [status, load])
 
