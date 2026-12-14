@@ -219,6 +219,30 @@ async function hasFinishedWordsInContext(userId: string, strategyIds: readonly s
   return card !== null || quiz !== null
 }
 
+export interface VocabProgress {
+  /** Words the student holds, in any deck. */
+  held: number
+  total: number
+  /** True when a teacher releases the student's words (a class that teaches SAT). */
+  teacherReleases: boolean
+  /** The student has unlocked at least one SAT card, so the line is worth showing. */
+  studiesSat: boolean
+}
+
+/** What the student sees about their vocabulary on the flashcard review page. */
+export async function vocabProgressFor(userId: string): Promise<VocabProgress> {
+  const { wordIds } = await loadVocabDeck()
+  const [held, teacherReleases, satCard] = await Promise.all([
+    heldAmong(userId, wordIds),
+    studentHasSatClass(userId),
+    prisma.flashcardProgress.findFirst({
+      where: { userId, flashcard: { topic: { category: { course: { slug: SAT_COURSE_SLUG } } } } },
+      select: { id: true },
+    }),
+  ])
+  return { held: held.size, total: wordIds.length, teacherReleases, studiesSat: satCard !== null || teacherReleases }
+}
+
 /**
  * Self-study trickle: top the student up to the words they have earned. Runs
  * after any SAT topic unlock; a no-op for students in a class that teaches SAT

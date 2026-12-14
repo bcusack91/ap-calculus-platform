@@ -73,8 +73,9 @@ export async function GET(req: NextRequest, { params }: Ctx) {
 }
 
 /**
- * POST { count, sessionId? } — give each student their next `count` words.
- * With sessionId, only students who attended that session get them.
+ * POST { count, sessionId?, studentIds? } — give each student their next `count` words.
+ * With sessionId, only students who attended that session get them; with
+ * studentIds, only those of them the teacher picked.
  */
 export async function POST(req: NextRequest, { params }: Ctx) {
   const { id } = await params
@@ -89,7 +90,9 @@ export async function POST(req: NextRequest, { params }: Ctx) {
   const sessionId = typeof body?.sessionId === 'string' ? body.sessionId : null
   const students = await audience(id, sessionId)
   if (!students) return NextResponse.json({ error: 'Session not found' }, { status: 404 })
-  const targets = students.filter((s) => s.attended !== false)
+  const picked = Array.isArray(body?.studentIds) ? new Set((body.studentIds as unknown[]).filter((x): x is string => typeof x === 'string')) : null
+  const targets = students.filter((s) => s.attended !== false && (!picked || picked.has(s.id)))
+  if (targets.length === 0) return NextResponse.json({ error: 'Choose at least one student.' }, { status: 400 })
 
   const results = []
   for (const s of targets) {

@@ -23,6 +23,8 @@ export default function VocabReleasePanel({ classroomId, sessionId }: { classroo
   const [error, setError] = useState<string | null>(null)
   const [notice, setNotice] = useState<string | null>(null)
   const [saving, setSaving] = useState(false)
+  // Students the teacher unticked: they are skipped on the next release.
+  const [skipped, setSkipped] = useState<ReadonlySet<string>>(new Set())
 
   const load = useCallback(async () => {
     try {
@@ -42,19 +44,29 @@ export default function VocabReleasePanel({ classroomId, sessionId }: { classroo
 
   if (!snap?.teachesSat && !error) return null
 
-  const recipients = snap ? snap.students.filter((s) => s.attended !== false) : []
+  const eligible = snap ? snap.students.filter((s) => s.attended !== false) : []
+  const recipients = eligible.filter((s) => !skipped.has(s.id))
+  const toggle = (id: string) =>
+    setSkipped((prev) => {
+      const next = new Set(prev)
+      if (!next.delete(id)) next.add(id)
+      return next
+    })
   const n = Number(value)
   const valid = !!snap && Number.isInteger(n) && n >= 1 && n <= snap.max
-  const who = sessionId
-    ? `the ${recipients.length === 1 ? 'student' : `${recipients.length} students`} who attended`
-    : recipients.length === 1 ? 'your student' : recipients.length === 2 ? 'both students' : `all ${recipients.length} students`
+  const who =
+    recipients.length < eligible.length
+      ? `${recipients.length} selected student${recipients.length === 1 ? '' : 's'}`
+      : sessionId
+        ? `the ${recipients.length === 1 ? 'student' : `${recipients.length} students`} who attended`
+        : recipients.length === 1 ? 'your student' : recipients.length === 2 ? 'both students' : `all ${recipients.length} students`
 
   const release = async () => {
     setSaving(true)
     setError(null)
     setNotice(null)
     try {
-      const res = await fetch(endpoint, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ count: n, sessionId }) })
+      const res = await fetch(endpoint, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ count: n, sessionId, studentIds: recipients.map((s) => s.id) }) })
       const data = await res.json().catch(() => ({}))
       if (!res.ok) throw new Error(data.error || 'Couldn’t release the words. Try again.')
       const results = data.results as { released: number }[]
@@ -114,17 +126,28 @@ export default function VocabReleasePanel({ classroomId, sessionId }: { classroo
               {saving ? 'Releasing…' : `Give ${valid ? n : ''} words to ${who}`}
             </button>
           </form>
-          {recipients.length === 0 && (
+          {eligible.length === 0 ? (
             <p className="mt-3 text-sm text-gray-500 dark:text-gray-400">{sessionId ? 'No students attended this session.' : 'No students in this class yet.'}</p>
-          )}
+          ) : recipients.length === 0 ? (
+            <p className="mt-3 text-sm text-gray-500 dark:text-gray-400">Tick at least one student below.</p>
+          ) : null}
           {snap.students.length > 0 && (
             <ul className="mt-4 divide-y divide-gray-100 text-sm dark:divide-gray-700">
               {snap.students.map((s) => (
                 <li key={s.id} className="flex items-center justify-between gap-3 py-1.5">
-                  <span className={s.attended === false ? 'text-gray-400 dark:text-gray-500' : 'text-gray-800 dark:text-gray-200'}>
-                    {s.name}
-                    {s.attended === false && ' (not at this session)'}
-                  </span>
+                  {s.attended === false ? (
+                    <span className="pl-6 text-gray-400 dark:text-gray-500">{s.name} (not at this session)</span>
+                  ) : (
+                    <label className="flex cursor-pointer items-center gap-2 text-gray-800 dark:text-gray-200">
+                      <input
+                        type="checkbox"
+                        checked={!skipped.has(s.id)}
+                        onChange={() => toggle(s.id)}
+                        className="h-4 w-4 rounded border-gray-300 text-accent focus:ring-accent"
+                      />
+                      {s.name}
+                    </label>
+                  )}
                   <span className="tabular-nums text-gray-600 dark:text-gray-300">
                     {s.held} of {snap.totalWords} words
                   </span>

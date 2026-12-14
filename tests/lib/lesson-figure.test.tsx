@@ -98,5 +98,7 @@ describe('authored lesson figures pass the checks', () => {
       }
     }
     expect(problems).toEqual([])
-  })
+    // Imports every lesson file that has a figure: seconds alone, but past the
+    // default limit when the whole suite runs at once.
+  }, 120_000)
 })

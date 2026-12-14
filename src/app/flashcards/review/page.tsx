@@ -7,6 +7,7 @@ import { Layers } from 'lucide-react'
 import StudyModeSwitcher from '@/components/StudyModeSwitcher'
 import FlashcardDailyLimits from '@/components/FlashcardDailyLimits'
 import { CardCheckBanner } from '@/components/CardCheckBanner'
+import VocabProgressNote from '@/components/VocabProgressNote'
 import { formatTimeUntil } from '@/lib/format-due-time'
 import { NextStudyStepButton } from '@/components/StudyPlanNextUp'
 import { FLASHCARD_UNLOCK_RULE } from '@/lib/flashcard-links'
@@ -90,6 +91,8 @@ export default function FlashcardReviewDashboard() {
 
         {/* Deck scope — switching modes swaps the whole deck, so refetch */}
         <StudyModeSwitcher onChanged={() => { setLoading(true); void loadStats() }} />
+        {/* SAT students: how many vocabulary words they have and what unlocks more. */}
+        <VocabProgressNote className="mb-8" />
 
         {/* Stats Grid */}
         <div className="grid grid-cols-1 md:grid-cols-4 gap-6 mb-12">
