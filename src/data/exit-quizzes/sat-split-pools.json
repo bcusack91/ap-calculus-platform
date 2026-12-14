@@ -1488,23 +1488,6 @@
     "rc-q2",
     "rc-q3",
     "rc-q18"
-   ],
-   "sat-central-ideas-details": [
-    "ci-q1",
-    "ci-q2",
-    "ci-q3",
-    "ci-q4",
-    "ci-q5",
-    "ci-q12",
-    "ci-q13",
-    "ci-q6",
-    "ci-q7",
-    "ci-q8",
-    "ci-q9",
-    "ci-q10"
-   ],
-   "sat-finding-textual-evidence": [
-    "ft-q8"
    ]
   },
   "hard": [
@@ -1534,9 +1517,6 @@
     "rc-q5",
     "rc-q6",
     "rc-q19"
-   ],
-   "sat-finding-textual-evidence": [
-    "ft-q7"
    ]
   },
   "hard": [
@@ -1560,21 +1540,7 @@
     "rc-q20"
    ],
    "sat-finding-textual-evidence": [
-    "ft-q2",
-    "ft-q3",
-    "ft-q5",
-    "ft-q11",
-    "ft-q12",
-    "ft-q20",
-    "ft-q21",
-    "ft-q22",
-    "ft-q35",
-    "ft-q37"
-   ],
-   "sat-command-evidence": [
-    "ce-q19",
-    "ce-q20",
-    "ce-q26"
+    "ft-q12"
    ]
   },
   "hard": [
@@ -1855,7 +1821,6 @@
     "sat-cross-text-connections-37"
    ],
    "sat-reading-comprehension": [
-    "rc-q16",
     "rc-q17"
    ]
   },
@@ -1977,18 +1942,13 @@
     "gc-q2",
     "gc-q4",
     "gc-q5",
-    "gc-q6",
     "gc-q7",
-    "gc-q9",
     "gc-q13",
     "gc-q14",
     "gc-q17",
     "gc-q18",
     "gc-q22",
     "gc-q23"
-   ],
-   "sat-sentence-structure": [
-    "ss-q3"
    ]
   },
   "hard": [
@@ -2073,9 +2033,6 @@
     "sva-q18",
     "sva-q19",
     "sva-q20"
-   ],
-   "sat-pronoun-agreement": [
-    "pa-q29"
    ]
   },
   "hard": [
@@ -2101,8 +2058,6 @@
     "gu-q16",
     "gu-q17",
     "gu-q18",
-    "gu-q22",
-    "gu-q23",
     "gu-q24",
     "gu-q25",
     "gu-q26",

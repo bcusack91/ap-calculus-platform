@@ -193,9 +193,9 @@ export const GRAPHICAL_QUESTIONS: GraphicalQuestionData[] = [
     id: 'graph-exp-1',
     subject: 'Pre-Calculus',
     topic: 'Exponential Functions',
-    question: 'Which best describes the graph of y = 2^x?',
+    question: 'Which best describes the graph of $y = 2^{x}$?',
     type: 'identify-graph',
-    equation: 'y = 2^x',
+    equation: 'y = 2ˣ',
     correctAnswer: 'Increasing curve through (0,1), asymptote at y=0',
     options: [
       { label: 'A', value: 'Increasing curve through (0,1), asymptote at y=0', isCorrect: true },

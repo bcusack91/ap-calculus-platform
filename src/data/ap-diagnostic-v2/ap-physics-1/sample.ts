@@ -44,7 +44,7 @@ export const ITEMS: ApDiagV2Item[] = [
     options: ['2.0 m/s²', '3.3 m/s²', '5.0 m/s²', '1.0 m/s²'],
     correctIndex: 0,
     explanation:
-      'The blocks move together, so treat them as one system: a = F/(m_X + m_Y) = 10 N / 5.0 kg = 2.0 m/s². 3.3 m/s² uses only Y’s mass (10/3.0), and 5.0 m/s² uses only X’s mass (10/2.0).',
+      'The blocks move together, so treat them as one system: a = F/($m_X$ + $m_Y$) = 10 N / 5.0 kg = 2.0 m/s². 3.3 m/s² uses only Y’s mass (10/3.0), and 5.0 m/s² uses only X’s mass (10/2.0).',
   },
   {
     id: 'phys1-s001-q2',
@@ -56,7 +56,7 @@ export const ITEMS: ApDiagV2Item[] = [
     options: ['4.0 N', '6.0 N', '10 N', '2.0 N'],
     correctIndex: 0,
     explanation:
-      'The string is the only horizontal force on X, so T = m_X a = (2.0 kg)(2.0 m/s²) = 4.0 N. 6.0 N would be the net force on Y, and 10 N is the applied force, which acts on Y, not on the string.',
+      'The string is the only horizontal force on X, so T = $m_X$ a = (2.0 kg)(2.0 m/s²) = 4.0 N. 6.0 N would be the net force on Y, and 10 N is the applied force, which acts on Y, not on the string.',
   },
   {
     id: 'phys1-s001-q3',
@@ -73,6 +73,6 @@ export const ITEMS: ApDiagV2Item[] = [
     ],
     correctIndex: 0,
     explanation:
-      'The acceleration is still 2.0 m/s², but the string now pulls Y, so T = m_Y a = (3.0 kg)(2.0 m/s²) = 6.0 N, more than the original 4.0 N. The tension depends on which block the string must accelerate, not only on the system’s acceleration. The net force on the system is still 10 N.',
+      'The acceleration is still 2.0 m/s², but the string now pulls Y, so T = $m_Y$ a = (3.0 kg)(2.0 m/s²) = 6.0 N, more than the original 4.0 N. The tension depends on which block the string must accelerate, not only on the system’s acceleration. The net force on the system is still 10 N.',
   },
 ]

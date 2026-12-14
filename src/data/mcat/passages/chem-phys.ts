@@ -311,7 +311,7 @@ export const CHEM_PHYS_PASSAGES: MCATPassage[] = [
       },
       {
         question:
-          'The very broad 2500–3300 $cm^{-1}$ absorption together with the strong 1690 $cm^{-1}$ band is most diagnostic of:',
+          'The very broad 2500–3300 $\\text{cm}^{-1}$ absorption together with the strong 1690 $\\text{cm}^{-1}$ band is most diagnostic of:',
         options: [
           'A primary amine (N–H) and an alkene (C=C)',
           'An alcohol (O–H) and an aldehyde (C=O)',
@@ -320,7 +320,7 @@ export const CHEM_PHYS_PASSAGES: MCATPassage[] = [
         ],
         correctAnswer: 2,
         explanation:
-          'A carboxylic acid shows a characteristically very broad O–H stretch spanning ~2500–3300 $cm^{-1}$ (hydrogen-bonded dimer) plus a strong C=O stretch near 1690–1710 $cm^{-1}$. A simple alcohol O–H is broad but centered higher (~3200–3550) and narrower; amine N–H bands are sharper and often doubled. The data and the chemistry both point to benzoic acid.',
+          'A carboxylic acid shows a characteristically very broad O–H stretch spanning ~2500–3300 $\\text{cm}^{-1}$ (hydrogen-bonded dimer) plus a strong C=O stretch near 1690–1710 $\\text{cm}^{-1}$. A simple alcohol O–H is broad but centered higher (~3200–3550) and narrower; amine N–H bands are sharper and often doubled. The data and the chemistry both point to benzoic acid.',
         skill: 'IR spectroscopy',
       },
       {
@@ -433,7 +433,7 @@ export const CHEM_PHYS_PASSAGES: MCATPassage[] = [
         skill: 'Bioenergetics',
       },
       {
-        question: 'Because the coupled reaction has a negative ΔG°, its equilibrium constant K_eq is:',
+        question: 'Because the coupled reaction has a negative ΔG°, its equilibrium constant $K_{\\text{eq}}$ is:',
         options: ['Less than 1', 'Exactly 1', 'Greater than 1', 'Negative'],
         correctAnswer: 2,
         explanation:
@@ -516,10 +516,10 @@ export const CHEM_PHYS_PASSAGES: MCATPassage[] = [
       },
       {
         question: 'The value of the rate constant k is closest to:',
-        options: ['0.2 $M^{-2}$ $s^{-1}$', '2.0 $M^{-2}$ $s^{-1}$', '20 $M^{-2}$ $s^{-1}$', '200 $M^{-2}$ $s^{-1}$'],
+        options: ['0.2 $M^{-2}$ $\\text{s}^{-1}$', '2.0 $M^{-2}$ $\\text{s}^{-1}$', '20 $M^{-2}$ $\\text{s}^{-1}$', '200 $M^{-2}$ $\\text{s}^{-1}$'],
         correctAnswer: 1,
         explanation:
-          'rate = k[A][B]$ {}^{2}$. Using trial 1: $2.0 \\times 10^{-3}$ = $k(0.10)(0.10)^{2}$ = k(0.10)(0.010) = $k(1.0 \\times 10^{-3})$. So k = 2.0 $M^{-2}$ $s^{-1}$. The units (third-order overall → $M^{-2}$ $s^{-1}$) confirm the setup; the other options are power-of-ten errors.',
+          'rate = k[A][B]$ {}^{2}$. Using trial 1: $2.0 \\times 10^{-3}$ = $k(0.10)(0.10)^{2}$ = k(0.10)(0.010) = $k(1.0 \\times 10^{-3})$. So k = 2.0 $M^{-2}$ $\\text{s}^{-1}$. The units (third-order overall → $M^{-2}$ $\\text{s}^{-1}$) confirm the setup; the other options are power-of-ten errors.',
         skill: 'Rate constant',
       },
       {
@@ -527,7 +527,7 @@ export const CHEM_PHYS_PASSAGES: MCATPassage[] = [
         options: ['First', 'Second', 'Third', 'Fourth'],
         correctAnswer: 2,
         explanation:
-          'Overall order = m + n = 1 (in A) + 2 (in B) = 3. The reaction is third order overall, consistent with the $M^{-2}$ $s^{-1}$ units of k.',
+          'Overall order = m + n = 1 (in A) + 2 (in B) = 3. The reaction is third order overall, consistent with the $M^{-2}$ $\\text{s}^{-1}$ units of k.',
         skill: 'Rate laws',
       },
       {
@@ -654,9 +654,9 @@ export const CHEM_PHYS_PASSAGES: MCATPassage[] = [
       title: 'Figure 1. Cell voltage of the Cu concentration cell vs log Q (n = 2, E° = 0)',
       kind: 'line',
       xLabel: 'log Q',
-      yLabel: 'Cell potential E_cell',
+      yLabel: 'Cell potential Ecell',
       yUnit: 'V',
-      seriesLabel: 'E_cell = −0.0296 × log Q',
+      seriesLabel: 'Ecell = −0.0296 × log Q',
       xValues: [-2, -1.5, -1, -0.5, 0, 0.5, 1, 1.5, 2],
       yValues: [0.0592, 0.0444, 0.0296, 0.0148, 0, -0.0148, -0.0296, -0.0444, -0.0592],
       annotations: [

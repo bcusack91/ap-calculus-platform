@@ -580,7 +580,7 @@
     "question": "A two-electron redox reaction used in a glucose sensor has a standard cell potential of +0.118 V at 25 °C. At this temperature, $E^\\circ = \\dfrac{0.059\\ \\text{V}}{n}\\log K$. What is the equilibrium constant of the reaction?",
     "options": [
       "$10^{-4}$",
-      "4",
+      "$4$",
       "$10^{2}$",
       "$10^{4}$"
     ],

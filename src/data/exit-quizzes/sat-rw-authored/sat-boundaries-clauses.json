@@ -1,0 +1,41 @@
+[
+  {
+    "id": "sat-boundaries-clauses-new-1",
+    "question": "In 1896, the Swedish chemist Svante Arrhenius calculated that burning coal could warm Earth's climate by adding carbon dioxide to the air. He expected a large effect to take thousands of ______ emissions have grown far faster than he predicted.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "years, but",
+      "years, but,",
+      "years but,",
+      "years,"
+    ],
+    "correctIndex": 0,
+    "explanation": "Two independent clauses (\"He expected... thousands of years\" and \"emissions have grown...\") can be joined with a comma followed by a coordinating conjunction such as \"but.\" No comma belongs after \"but,\" and a comma alone between the clauses creates a comma splice.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-boundaries-clauses-new-2",
+    "question": "Archaeologists excavating an ancient farming village noticed that nearly every house had been built facing the same ______ the doorways all opened away from the cold winds that blew in from the north each winter.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "direction: the",
+      "direction, the",
+      "direction the",
+      "direction; and the"
+    ],
+    "correctIndex": 0,
+    "explanation": "The first clause is complete, and the second explains it (which direction and why it mattered), so a colon fits. A comma alone joins two independent clauses in a comma splice, no punctuation fuses them, and a semicolon should not be followed by a coordinating conjunction here.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-boundaries-clauses-new-3",
+    "question": "The museum's new exhibit on early flight gives visitors a rare chance to see three objects up ______ a glider wing built by Otto Lilienthal, a wooden propeller from an early airplane, and a pilot's logbook from 1911.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "close:",
+      "close;",
+      "close, such as:",
+      "close"
+    ],
+    "correctIndex": 0,
+    "explanation": "A colon can follow a complete clause to introduce a list, and \"The museum's new exhibit... to see three objects up close\" is complete. A semicolon must join two independent clauses, and the list is not one; a colon should not follow \"such as\"; and no punctuation runs the clause into the list.",
+    "difficulty": "easy"
+  }
+]

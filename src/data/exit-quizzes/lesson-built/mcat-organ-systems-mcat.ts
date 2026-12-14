@@ -43,7 +43,7 @@ export const EXIT_POOL: LessonExitItem[] = [
     question: `Vessels A and B have the same length, carry blood of the same viscosity, and share the same pressure gradient, but A has twice the radius of B. Flow through A compared with B is:`,
     options: [`16 times greater`, `2 times greater`, `4 times greater`, `8 times greater`],
     correctAnswer: 0,
-    explanation: `Resistance varies as 1/r^4, so doubling the radius cuts resistance to 1/16, and at the same pressure gradient (Q = ΔP/R) flow rises 16-fold. A 2-fold answer treats flow as proportional to radius, a 4-fold answer uses the cross-sectional area (r^2), and an 8-fold answer uses r^3. This steep radius dependence is why arterioles control blood pressure.`,
+    explanation: `Resistance varies as 1/$r^{4}$, so doubling the radius cuts resistance to 1/16, and at the same pressure gradient (Q = ΔP/R) flow rises 16-fold. A 2-fold answer treats flow as proportional to radius, a 4-fold answer uses the cross-sectional area ($r^{2}$), and an 8-fold answer uses $r^{3}$. This steep radius dependence is why arterioles control blood pressure.`,
     difficulty: 'medium',
     yield: 'HIGH',
     part: 1,

@@ -120,7 +120,7 @@ export const EXIT_POOL: LessonExitItem[] = [
   },
   {
     question: `In a 30°-60°-90° triangle, the leg opposite the 60° angle is 18 units long. What is the length of the hypotenuse?`,
-    options: [`$12\\sqrt{3}$`, `$6\\sqrt{3}$`, `36`, `9`],
+    options: [`$12\\sqrt{3}$`, `$6\\sqrt{3}$`, `$36$`, `$9$`],
     correctAnswer: 0,
     explanation: `Find the short leg first: the long leg is the short leg times √3, so the short leg is 18 ÷ √3 = 6√3, and the hypotenuse is twice the short leg, 12√3. The value 6√3 is the short leg itself. Doubling 18 to get 36 applies the doubling rule to the wrong leg, and 9 halves 18 as if it were the hypotenuse.`,
     difficulty: 'medium',
@@ -129,7 +129,7 @@ export const EXIT_POOL: LessonExitItem[] = [
   },
   {
     question: `The legs of a right triangle are 9 centimeters and 12 centimeters long. What is the length of the hypotenuse, in centimeters?`,
-    options: [`$3\\sqrt{7}$`, `15`, `21`, `225`],
+    options: [`$3\\sqrt{7}$`, `$15$`, `$21$`, `$225$`],
     correctAnswer: 1,
     explanation: `Both given sides are legs, so add the squares: 81 + 144 = 225, and √225 = 15 (the 3-4-5 triple tripled). The value 225 forgets the square root, and 21 adds the legs without squaring. Subtracting the squares gives √63 = 3√7, which would be right only if 12 were the hypotenuse.`,
     difficulty: 'easy',
@@ -138,7 +138,7 @@ export const EXIT_POOL: LessonExitItem[] = [
   },
   {
     question: `Each leg of a 45°-45°-90° triangle is 7 units long. What is the length of the hypotenuse?`,
-    options: [`7`, `$7\\sqrt{2}$`, `$7\\sqrt{3}$`, `14`],
+    options: [`$7$`, `$7\\sqrt{2}$`, `$7\\sqrt{3}$`, `$14$`],
     correctAnswer: 1,
     explanation: `The sides of a 45°-45°-90° triangle follow the pattern x, x, x√2, so the hypotenuse is 7√2, about 9.9. The value 7√3 borrows the multiplier from the 30°-60°-90° pattern, and 14 doubles the leg, which is that pattern's hypotenuse rule. A hypotenuse of 7 would be no longer than a leg.`,
     difficulty: 'easy',
@@ -147,7 +147,7 @@ export const EXIT_POOL: LessonExitItem[] = [
   },
   {
     question: `The hypotenuse of a 30°-60°-90° triangle is 20 inches long. What is the length, in inches, of the shortest side?`,
-    options: [`10`, `$10\\sqrt{2}$`, `$10\\sqrt{3}$`, `40`],
+    options: [`$10$`, `$10\\sqrt{2}$`, `$10\\sqrt{3}$`, `$40$`],
     correctAnswer: 0,
     explanation: `The sides follow the pattern x, x√3, 2x, and the hypotenuse is 2x = 20, so the shortest side is x = 10. The value 10√3 is the longer leg, the side across from the 60° angle. 10√2 uses the 45°-45°-90° pattern, and 40 doubles the hypotenuse instead of halving it.`,
     difficulty: 'easy',
@@ -156,7 +156,7 @@ export const EXIT_POOL: LessonExitItem[] = [
   },
   {
     question: `The diagonal of a square is 14 inches long. What is the length of each side of the square, in inches?`,
-    options: [`7`, `$7\\sqrt{2}$`, `$7\\sqrt{3}$`, `$14\\sqrt{2}$`],
+    options: [`$7$`, `$7\\sqrt{2}$`, `$7\\sqrt{3}$`, `$14\\sqrt{2}$`],
     correctAnswer: 1,
     explanation: `The diagonal cuts the square into two 45°-45°-90° triangles, so diagonal = side × √2 and the side is 14 ÷ √2 = 7√2, about 9.9. Multiplying instead of dividing gives 14√2, a side longer than the diagonal. Halving the diagonal gives 7, and 7√3 uses the 30°-60°-90° multiplier.`,
     difficulty: 'medium',
@@ -174,7 +174,7 @@ export const EXIT_POOL: LessonExitItem[] = [
   },
   {
     question: `Triangle ABC has a right angle at B, with AB = 3 and BC = 4. A second right triangle, ACD, is built on side AC, with its right angle at C and with CD = 12. What is the length of AD?`,
-    options: [`19`, `17`, `13`, `$\\sqrt{119}$`],
+    options: [`$19$`, `$17$`, `$13$`, `$\\sqrt{119}$`],
     correctAnswer: 2,
     explanation: `In triangle ABC, the legs 3 and 4 give hypotenuse AC = 5. In triangle ACD, the right angle is at C, so AC = 5 and CD = 12 are the legs and AD = √(25 + 144) = 13. Adding 5 + 12 gives 17 and adding 3 + 4 + 12 gives 19; both skip the squaring. √119 subtracts the squares, which treats CD as the hypotenuse.`,
     difficulty: 'medium',
@@ -183,7 +183,7 @@ export const EXIT_POOL: LessonExitItem[] = [
   },
   {
     question: `The altitude of an equilateral triangle is 9 centimeters long. What is the perimeter of the triangle, in centimeters?`,
-    options: [`54`, `$27\\sqrt{3}$`, `$18\\sqrt{3}$`, `27`],
+    options: [`$54$`, `$27\\sqrt{3}$`, `$18\\sqrt{3}$`, `$27$`],
     correctAnswer: 2,
     explanation: `The altitude is the long leg of a 30°-60°-90° triangle, so the short leg (half a side) is 9 ÷ √3 = 3√3. Each side is 6√3 and the perimeter is 18√3, about 31.2. Multiplying by √3 instead of dividing makes each side 9√3 and the perimeter 27√3. Using the altitude itself as the side gives 27, and doubling it for the side gives 54.`,
     difficulty: 'hard',

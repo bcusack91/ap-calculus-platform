@@ -319,7 +319,7 @@ export const ITEMS: ApDiagV2Item[] = [
     options: ['2', '1', '4', '1/2'],
     correctIndex: 0,
     explanation:
-      'K = ½mv². Halving the mass halves K, and doubling the speed multiplies K by 2² = 4, so K_A/K_B = ½ × 4 = 2. 1 assumes the two changes cancel (treating K as proportional to mv); 4 counts only the speed; 1/2 counts only the mass.',
+      'K = ½mv². Halving the mass halves K, and doubling the speed multiplies K by 2² = 4, so $K_A$/$K_B$ = ½ × 4 = 2. 1 assumes the two changes cancel (treating K as proportional to mv); 4 counts only the speed; 1/2 counts only the mass.',
   },
   {
     id: 'phys1-u3-004',
@@ -454,7 +454,7 @@ export const ITEMS: ApDiagV2Item[] = [
     ],
     correctIndex: 0,
     explanation:
-      'Work-energy theorem: W_gravity + W_other = ΔK. W_gravity = mgh = (60)(10)(50) = 3.0 × 10⁴ J and ΔK = ½(60)(25²) = 1.875 × 10⁴ J, so W_other = 1.875 × 10⁴ − 3.0 × 10⁴ ≈ −1.1 × 10⁴ J. −3.0 × 10⁴ J is the negative of gravity’s work; ±1.9 × 10⁴ J is the kinetic energy at the bottom (with either sign), not the work of the resistive forces.',
+      'Work-energy theorem: $W_{\\text{gravity}}$ + $W_{\\text{other}}$ = ΔK. $W_{\\text{gravity}}$ = mgh = (60)(10)(50) = 3.0 × 10⁴ J and ΔK = ½(60)(25²) = 1.875 × 10⁴ J, so $W_{\\text{other}}$ = 1.875 × 10⁴ − 3.0 × 10⁴ ≈ −1.1 × 10⁴ J. −3.0 × 10⁴ J is the negative of gravity’s work; ±1.9 × 10⁴ J is the kinetic energy at the bottom (with either sign), not the work of the resistive forces.',
   },
   {
     id: 'phys1-u3-014',
@@ -540,7 +540,7 @@ export const ITEMS: ApDiagV2Item[] = [
     ],
     correctIndex: 0,
     explanation:
-      'The work-energy theorem gives K = F_net·d, so K ∝ d. With constant acceleration from rest, v = at, so K = ½m(at)² ∝ t². (Consistently, d = ½at² ∝ t².) The other options mix up which variable is squared, or treat K as linear in time, which would require v ∝ √t.',
+      'The work-energy theorem gives K = $F_{\\text{net}}$·d, so K ∝ d. With constant acceleration from rest, v = at, so K = ½m(at)² ∝ t². (Consistently, d = ½at² ∝ t².) The other options mix up which variable is squared, or treat K as linear in time, which would require v ∝ √t.',
   },
   {
     id: 'phys1-u3-020',
@@ -599,7 +599,7 @@ export const ITEMS: ApDiagV2Item[] = [
     ],
     correctIndex: 0,
     explanation:
-      'The slope of K versus t is the rate of energy transfer, the net power, so the power is constant. Since P = F_net v, a constant P with increasing v means the net force (and acceleration) decreases. A constant net force from rest would give K ∝ t², a curve, not a line; constant acceleration is the same thing; and a cart at constant speed has constant K (zero slope).',
+      'The slope of K versus t is the rate of energy transfer, the net power, so the power is constant. Since P = $F_{\\text{net}}$ v, a constant P with increasing v means the net force (and acceleration) decreases. A constant net force from rest would give K ∝ t², a curve, not a line; constant acceleration is the same thing; and a cart at constant speed has constant K (zero slope).',
   },
   {
     id: 'phys1-u3-024',

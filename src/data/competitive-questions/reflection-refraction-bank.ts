@@ -533,7 +533,7 @@ export const reflectionRefractionQuestions: CompetitiveQuestion[] = [
     category: 'tir',
     difficulty: 'hard',
     question: 'Light in water (n=1.33) going to glass (n=1.5). Can total internal reflection occur?',
-    options: ['Yes, at any angle', 'Yes, at angles > critical angle', 'No, because n_glass > n_water', 'Only at exactly 90°'],
+    options: ['Yes, at any angle', 'Yes, at angles > critical angle', 'No, because $n_{\\text{glass}}$ > $n_{\\text{water}}$', 'Only at exactly 90°'],
     correctAnswer: 2,
     explanation: 'No! TIR requires going from high n to low n. Since glass (1.5) > water (1.33), the light is entering a DENSER medium, so TIR cannot occur.'
   },

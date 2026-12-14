@@ -43,14 +43,14 @@ const longFRQs: MacroFRQ[] = [
     parts: [
       {
         label: "(a)",
-        prompt: "Draw a correctly labeled AD-AS graph for Atlantia. Show short-run equilibrium, full-employment output (Y_f), and identify the type of output gap.",
+        prompt: "Draw a correctly labeled AD-AS graph for Atlantia. Show short-run equilibrium, full-employment output ($Y_f$), and identify the type of output gap.",
         maxPoints: 3,
         rubric: [
-          { points: 1, description: "Correctly labels axes (Price Level on Y-axis, Real GDP on X-axis) and shows downward-sloping AD, upward-sloping SRAS, vertical LRAS at Y_f", keywords: ["price level", "real GDP", "AD", "SRAS", "LRAS", "downward sloping", "upward sloping", "vertical"] },
+          { points: 1, description: "Correctly labels axes (Price Level on Y-axis, Real GDP on X-axis) and shows downward-sloping AD, upward-sloping SRAS, vertical LRAS at $Y_f$", keywords: ["price level", "real GDP", "AD", "SRAS", "LRAS", "downward sloping", "upward sloping", "vertical"] },
           { points: 1, description: "Shows short-run equilibrium where AD intersects SRAS at \\$18T, to the LEFT of LRAS at \\$20T", keywords: ["equilibrium", "intersection", "left of LRAS", "below full employment", "$18", "$20"] },
           { points: 1, description: "Identifies the gap as a RECESSIONARY (or contractionary) gap of $2 trillion", keywords: ["recessionary gap", "contractionary gap", "$2 trillion", "below potential", "negative"] }
         ],
-        sampleAnswer: "On the graph, AD intersects SRAS at Y=\\$18T < Y_f=\\$20T (LRAS), creating a recessionary gap of \\$2T. Cyclical unemployment is 8.5% − 4.5% = 4 percentage points above the natural rate.",
+        sampleAnswer: "On the graph, AD intersects SRAS at Y=\\$18T < $Y_f$=\\$20T (LRAS), creating a recessionary gap of \\$2T. Cyclical unemployment is 8.5% − 4.5% = 4 percentage points above the natural rate.",
       },
       {
         label: "(b)",
@@ -77,9 +77,9 @@ const longFRQs: MacroFRQ[] = [
         prompt: "Show the effect of the fiscal stimulus on your AD-AS graph from (a). Indicate the new short-run equilibrium price level and output.",
         maxPoints: 1,
         rubric: [
-          { points: 1, description: "Shifts AD rightward to AD2 to intersect SRAS at Y_f=$20T, with a HIGHER price level than the original equilibrium", keywords: ["AD shifts right", "AD2", "intersect at Y_f", "$20T", "higher price level", "PL2"] }
+          { points: 1, description: "Shifts AD rightward to AD2 to intersect SRAS at $Y_f$=\\$20T, with a HIGHER price level than the original equilibrium", keywords: ["AD shifts right", "AD2", "intersect at Y_f", "$20T", "higher price level", "PL2"] }
         ],
-        sampleAnswer: "AD shifts rightward by \\$2T to AD2, restoring equilibrium at Y_f = \\$20T with a higher price level (PL2 > PL1) due to the upward-sloping SRAS.",
+        sampleAnswer: "AD shifts rightward by \\$2T to AD2, restoring equilibrium at $Y_f$ = \\$20T with a higher price level (PL2 > PL1) due to the upward-sloping SRAS.",
       },
       {
         label: "(e)",
@@ -105,13 +105,13 @@ const longFRQs: MacroFRQ[] = [
     parts: [
       {
         label: "(a)",
-        prompt: "Draw a correctly labeled money market graph showing the current nominal interest rate (i_1).",
+        prompt: "Draw a correctly labeled money market graph showing the current nominal interest rate ($i_1$).",
         maxPoints: 2,
         rubric: [
           { points: 1, description: "Correctly labels axes (Nominal Interest Rate on Y, Quantity of Money on X) with vertical money supply (MS) controlled by the Fed and downward-sloping money demand (MD)", keywords: ["nominal interest rate", "quantity of money", "MS", "MD", "vertical", "downward sloping"] },
-          { points: 1, description: "Shows equilibrium nominal interest rate i_1 where MS intersects MD", keywords: ["equilibrium", "i_1", "intersection", "interest rate"] }
+          { points: 1, description: "Shows equilibrium nominal interest rate $i_1$ where MS intersects MD", keywords: ["equilibrium", "i_1", "intersection", "interest rate"] }
         ],
-        sampleAnswer: "Money market: vertical MS (Fed-controlled), downward-sloping MD (opportunity cost of holding money rises as interest rate rises). Equilibrium nominal interest rate i_1 at MS ∩ MD.",
+        sampleAnswer: "Money market: vertical MS (Fed-controlled), downward-sloping MD (opportunity cost of holding money rises as interest rate rises). Equilibrium nominal interest rate $i_1$ at MS ∩ MD.",
       },
       {
         label: "(b)",
@@ -119,19 +119,19 @@ const longFRQs: MacroFRQ[] = [
         maxPoints: 2,
         rubric: [
           { points: 1, description: "Identifies open-market SALE of U.S. Treasury securities (or 'sell bonds')", keywords: ["open market sale", "open-market sale", "sell bonds", "sell securities", "sell Treasuries", "contractionary"] },
-          { points: 1, description: "Shows MS shifting LEFT, raising the nominal interest rate to i_2 > i_1", keywords: ["MS shifts left", "MS2", "higher interest rate", "i_2", "i_2 > i_1"] }
+          { points: 1, description: "Shows MS shifting LEFT, raising the nominal interest rate to $i_2$ > $i_1$", keywords: ["MS shifts left", "MS2", "higher interest rate", "i_2", "i_2 > i_1"] }
         ],
-        sampleAnswer: "An open-market SALE of Treasuries by the Fed drains reserves from the banking system, shifting MS leftward to MS2. The new equilibrium nominal interest rate i_2 > i_1.",
+        sampleAnswer: "An open-market SALE of Treasuries by the Fed drains reserves from the banking system, shifting MS leftward to MS2. The new equilibrium nominal interest rate $i_2$ > $i_1$.",
       },
       {
         label: "(c)",
         prompt: "Using a correctly labeled loanable funds market graph, show the effect of the Fed's action in (b) on the real interest rate and quantity of loanable funds.",
         maxPoints: 2,
         rubric: [
-          { points: 1, description: "Correctly labels loanable funds market (Real Interest Rate on Y, Quantity of Loanable Funds on X) with upward-sloping supply (S_LF) and downward-sloping demand (D_LF)", keywords: ["real interest rate", "loanable funds", "S_LF", "D_LF", "supply of loanable funds", "demand for loanable funds"] },
-          { points: 1, description: "Shows S_LF shifting LEFT (or D_LF context), raising real interest rate and lowering quantity of loanable funds", keywords: ["S_LF shifts left", "shifting s_lf left", "real interest rate rises", "higher real interest rate", "lower quantity", "Q_LF decreases"] }
+          { points: 1, description: "Correctly labels loanable funds market (Real Interest Rate on Y, Quantity of Loanable Funds on X) with upward-sloping supply ($S_{\\text{LF}}$) and downward-sloping demand ($D_{\\text{LF}}$)", keywords: ["real interest rate", "loanable funds", "S_LF", "D_LF", "supply of loanable funds", "demand for loanable funds"] },
+          { points: 1, description: "Shows $S_{\\text{LF}}$ shifting LEFT (or $D_{\\text{LF}}$ context), raising real interest rate and lowering quantity of loanable funds", keywords: ["S_LF shifts left", "shifting s_lf left", "real interest rate rises", "higher real interest rate", "lower quantity", "Q_LF decreases"] }
         ],
-        sampleAnswer: "Fed contraction reduces bank reserves, shifting S_LF left. Real interest rate rises and quantity of loanable funds falls.",
+        sampleAnswer: "Fed contraction reduces bank reserves, shifting $S_{\\text{LF}}$ left. Real interest rate rises and quantity of loanable funds falls.",
       },
       {
         label: "(d)",
@@ -163,17 +163,17 @@ const longFRQs: MacroFRQ[] = [
     type: 'long' as const,
     unit: 5,
     title: "Long-Run Growth, Loanable Funds, and the Phillips Curve",
-    prompt: "Country Bondoria has been at long-run equilibrium with output Y_f = \\$10 trillion, inflation 2%, and unemployment at the natural rate of 5%. The government enacts a permanent increase in infrastructure spending of \\$200 billion per year, financed entirely by issuing new government bonds.",
+    prompt: "Country Bondoria has been at long-run equilibrium with output $Y_f$ = \\$10 trillion, inflation 2%, and unemployment at the natural rate of 5%. The government enacts a permanent increase in infrastructure spending of \\$200 billion per year, financed entirely by issuing new government bonds.",
     parts: [
       {
         label: "(a)",
         prompt: "On a correctly labeled loanable funds market graph, show the effect of the bond-financed spending on the real interest rate and quantity of loanable funds.",
         maxPoints: 2,
         rubric: [
-          { points: 1, description: "Correctly labels graph and shows D_LF shifting RIGHT due to higher government borrowing", keywords: ["loanable funds", "D_LF shifts right", "higher demand", "government borrowing", "bond issuance"] },
-          { points: 1, description: "Identifies higher real interest rate (r_2 > r_1) and higher equilibrium quantity", keywords: ["real interest rate", "r_2 > r_1", "higher", "quantity of loanable funds increases"] }
+          { points: 1, description: "Correctly labels graph and shows $D_{\\text{LF}}$ shifting RIGHT due to higher government borrowing", keywords: ["loanable funds", "D_LF shifts right", "higher demand", "government borrowing", "bond issuance"] },
+          { points: 1, description: "Identifies higher real interest rate ($r_2$ > $r_1$) and higher equilibrium quantity", keywords: ["real interest rate", "r_2 > r_1", "higher", "quantity of loanable funds increases"] }
         ],
-        sampleAnswer: "Government bond issuance shifts demand for loanable funds rightward (D_LF → D_LF2). New equilibrium has a higher real interest rate r_2 and a higher equilibrium quantity (though private borrowing has been crowded out).",
+        sampleAnswer: "Government bond issuance shifts demand for loanable funds rightward ($D_{\\text{LF}}$ → $D_{LF2}$). New equilibrium has a higher real interest rate $r_2$ and a higher equilibrium quantity (though private borrowing has been crowded out).",
       },
       {
         label: "(b)",
@@ -183,7 +183,7 @@ const longFRQs: MacroFRQ[] = [
           { points: 1, description: "Explains crowding out: higher real interest rate → reduces private investment (firms borrow less for capital projects)", keywords: ["crowding out", "private investment", "fewer investment", "lower investment", "I decreases", "higher interest rate"] },
           { points: 1, description: "Identifies long-run consequence: smaller capital stock → LRAS grows more slowly than it otherwise would", keywords: ["LRAS", "capital stock", "grows slower", "potential output", "long run", "growth"] }
         ],
-        sampleAnswer: "The higher real interest rate raises the cost of private capital, so firms undertake fewer investment projects (Q_private↓). Less investment means slower accumulation of physical capital — LRAS grows more slowly over time, lowering long-run potential output.",
+        sampleAnswer: "The higher real interest rate raises the cost of private capital, so firms undertake fewer investment projects ($Q_{\\text{private}}$↓). Less investment means slower accumulation of physical capital — LRAS grows more slowly over time, lowering long-run potential output.",
       },
       {
         label: "(c)",
@@ -233,9 +233,9 @@ const longFRQs: MacroFRQ[] = [
         maxPoints: 2,
         rubric: [
           { points: 1, description: "Correctly labels axes (MXN/USD on Y-axis, Quantity of USD on X-axis) with downward-sloping demand for USD ($D_{\\$}$) and upward-sloping supply of USD ($S_{\\$}$)", keywords: ["MXN/USD", "mxn per usd", "quantity of usd", "quantity of dollars", "demand for dollars", "supply of dollars", "downward", "upward"] },
-          { points: 1, description: "Shows initial equilibrium exchange rate E_1 at intersection", keywords: ["equilibrium", "E_1", "intersection"] }
+          { points: 1, description: "Shows initial equilibrium exchange rate $E_1$ at intersection", keywords: ["equilibrium", "E_1", "intersection"] }
         ],
-        sampleAnswer: "FX market for USD: Y-axis = MXN per USD (price of dollars in pesos), X-axis = quantity of USD. D_\\$ slopes down, S_\\$ slopes up. Equilibrium exchange rate E_1 at intersection.",
+        sampleAnswer: "FX market for USD: Y-axis = MXN per USD (price of dollars in pesos), X-axis = quantity of USD. D_\\$ slopes down, S_\\$ slopes up. Equilibrium exchange rate $E_1$ at intersection.",
       },
       {
         label: "(b)",
@@ -243,9 +243,9 @@ const longFRQs: MacroFRQ[] = [
         maxPoints: 2,
         rubric: [
           { points: 1, description: "Shows $D_{\\$}$ shifting RIGHT (Mexican investors demand more dollars to buy higher-yielding U.S. financial assets)", keywords: ["demand for dollars", "shifts right", "D_$ increases", "financial account", "Mexican investors"] },
-          { points: 1, description: "Identifies dollar APPRECIATION (E_2 > E_1, more pesos per dollar)", keywords: ["appreciation", "appreciate", "E_2 > E_1", "more pesos per dollar", "stronger dollar"] }
+          { points: 1, description: "Identifies dollar APPRECIATION ($E_2$ > $E_1$, more pesos per dollar)", keywords: ["appreciation", "appreciate", "E_2 > E_1", "more pesos per dollar", "stronger dollar"] }
         ],
-        sampleAnswer: "Higher U.S. real interest rates make U.S. financial assets more attractive to Mexican investors. They demand more USD on the FX market, shifting D_\\$ right. The dollar appreciates from E_1 to E_2 (more pesos per dollar).",
+        sampleAnswer: "Higher U.S. real interest rates make U.S. financial assets more attractive to Mexican investors. They demand more USD on the FX market, shifting D_\\$ right. The dollar appreciates from $E_1$ to $E_2$ (more pesos per dollar).",
       },
       {
         label: "(c)",
@@ -291,13 +291,13 @@ const longFRQs: MacroFRQ[] = [
     parts: [
       {
         label: "(a)",
-        prompt: "Draw a correctly labeled graph of aggregate demand (AD), short-run aggregate supply (SRAS), and long-run aggregate supply (LRAS) for Solara. Show the current equilibrium real GDP, labeled Y_1, the current equilibrium price level, labeled PL_1, and full-employment output, labeled Y_f.",
+        prompt: "Draw a correctly labeled graph of aggregate demand (AD), short-run aggregate supply (SRAS), and long-run aggregate supply (LRAS) for Solara. Show the current equilibrium real GDP, labeled $Y_1$, the current equilibrium price level, labeled $\\text{PL}_1$, and full-employment output, labeled $Y_f$.",
         maxPoints: 2,
         rubric: [
-          { points: 1, description: "Correctly labels axes (Price Level on Y-axis, Real GDP on X-axis) with downward-sloping AD and upward-sloping SRAS, and shows Y_1 and PL_1 at the intersection of AD and SRAS", keywords: ["price level", "real GDP", "downward-sloping AD", "upward-sloping SRAS", "AD intersects SRAS", "PL_1", "Y_1"] },
-          { points: 1, description: "Shows a vertical LRAS curve at Y_f, with Y_f to the LEFT of Y_1 (current output is above full-employment output)", keywords: ["vertical LRAS", "LRAS is vertical", "left of Y_1", "Y_f to the left", "Y_1 is to the right", "right of LRAS", "right of Y_f", "above full employment", "above full-employment"] }
+          { points: 1, description: "Correctly labels axes (Price Level on Y-axis, Real GDP on X-axis) with downward-sloping AD and upward-sloping SRAS, and shows $Y_1$ and $\\text{PL}_1$ at the intersection of AD and SRAS", keywords: ["price level", "real GDP", "downward-sloping AD", "upward-sloping SRAS", "AD intersects SRAS", "PL_1", "Y_1"] },
+          { points: 1, description: "Shows a vertical LRAS curve at $Y_f$, with $Y_f$ to the LEFT of $Y_1$ (current output is above full-employment output)", keywords: ["vertical LRAS", "LRAS is vertical", "left of Y_1", "Y_f to the left", "Y_1 is to the right", "right of LRAS", "right of Y_f", "above full employment", "above full-employment"] }
         ],
-        sampleAnswer: "The vertical axis is the price level and the horizontal axis is real GDP. AD slopes downward and SRAS slopes upward. They intersect at Y_1 = \\$520 billion and PL_1. LRAS is vertical at Y_f = \\$500 billion, which lies to the left of Y_1, because current output is above full-employment output.",
+        sampleAnswer: "The vertical axis is the price level and the horizontal axis is real GDP. AD slopes downward and SRAS slopes upward. They intersect at $Y_1$ = \\$520 billion and $\\text{PL}_1$. LRAS is vertical at $Y_f$ = \\$500 billion, which lies to the left of $Y_1$, because current output is above full-employment output.",
       },
       {
         label: "(b)",
@@ -330,13 +330,13 @@ const longFRQs: MacroFRQ[] = [
       },
       {
         label: "(e)",
-        prompt: "Now assume that the government and the central bank take no policy action. Explain how the economy of Solara adjusts in the long run. In your explanation, state what happens to nominal wages, which curve shifts and in which direction, and what happens to real GDP and the price level. On your graph from part (a), show the adjustment and label the new long-run equilibrium price level PL_2.",
+        prompt: "Now assume that the government and the central bank take no policy action. Explain how the economy of Solara adjusts in the long run. In your explanation, state what happens to nominal wages, which curve shifts and in which direction, and what happens to real GDP and the price level. On your graph from part (a), show the adjustment and label the new long-run equilibrium price level $\\text{PL}_2$.",
         maxPoints: 2,
         rubric: [
           { points: 1, description: "Explains that nominal wages (and other input prices) RISE because the labor market is tight, which raises production costs and shifts SRAS to the LEFT", keywords: ["SRAS shifts left", "SRAS shifts to the left", "SRAS decreases", "leftward shift of SRAS", "short-run aggregate supply shifts left", "short-run aggregate supply decreases", "short-run aggregate supply shifts to the left"] },
-          { points: 1, description: "States that real GDP falls back to full-employment output (Y_f = \\$500 billion) and the price level rises to PL_2, shown above PL_1 where the new SRAS crosses AD and LRAS", keywords: ["PL_2", "price level rises", "price level increases", "higher price level", "returns to Y_f", "returns to full employment", "returns to full-employment", "back to full employment", "back to full-employment", "$500 billion"] }
+          { points: 1, description: "States that real GDP falls back to full-employment output ($Y_f$ = \\$500 billion) and the price level rises to $\\text{PL}_2$, shown above $\\text{PL}_1$ where the new SRAS crosses AD and LRAS", keywords: ["PL_2", "price level rises", "price level increases", "higher price level", "returns to Y_f", "returns to full employment", "returns to full-employment", "back to full employment", "back to full-employment", "$500 billion"] }
         ],
-        sampleAnswer: "Because output is above full-employment output, unemployment is below the natural rate and the labor market is tight. As wage contracts are renegotiated, nominal wages rise. Higher wages raise firms' production costs, so SRAS shifts to the left. The economy moves up along the AD curve until the new SRAS crosses AD on the LRAS curve. In the long run, real GDP falls from \\$520 billion back to Y_f = \\$500 billion, and the price level rises from PL_1 to PL_2. On the graph, the new curve SRAS_2 is to the left of SRAS, and PL_2 is above PL_1 at output Y_f.",
+        sampleAnswer: "Because output is above full-employment output, unemployment is below the natural rate and the labor market is tight. As wage contracts are renegotiated, nominal wages rise. Higher wages raise firms' production costs, so SRAS shifts to the left. The economy moves up along the AD curve until the new SRAS crosses AD on the LRAS curve. In the long run, real GDP falls from \\$520 billion back to $Y_f$ = \\$500 billion, and the price level rises from $\\text{PL}_1$ to $\\text{PL}_2$. On the graph, the new curve $\\text{SRAS}_2$ is to the left of SRAS, and $\\text{PL}_2$ is above $\\text{PL}_1$ at output $Y_f$.",
       },
       {
         label: "(f)",
@@ -425,7 +425,7 @@ const shortFRQs: MacroFRQ[] = [
         prompt: "Suppose the central bank conducts an unexpected expansionary monetary policy. Show on your graph the SHORT-RUN effect on unemployment and inflation.",
         maxPoints: 2,
         rubric: [
-          { points: 1, description: "Movement ALONG SRPC down/right to point B: lower unemployment (u_B < 4.5%), higher inflation (π_B > 2%)", keywords: ["movement along SRPC", "lower unemployment", "higher inflation", "down and right", "point B"] },
+          { points: 1, description: "Movement ALONG SRPC down/right to point B: lower unemployment ($u_B$ < 4.5%), higher inflation (π_B > 2%)", keywords: ["movement along SRPC", "lower unemployment", "higher inflation", "down and right", "point B"] },
           { points: 1, description: "Identifies the source of the short-run trade-off: workers' inflation expectations have not yet adjusted (sticky wages, money illusion)", keywords: ["expectations", "sticky wages", "money illusion", "unanticipated", "surprise"] }
         ],
         sampleAnswer: "Unanticipated expansion moves the economy DOWN-RIGHT along SRPC to point B: lower unemployment but higher inflation. The trade-off exists because workers' inflation expectations have not yet adjusted — real wages temporarily fall, encouraging firms to hire more.",
@@ -635,25 +635,25 @@ const shortFRQs: MacroFRQ[] = [
       },
       {
         label: "(c)",
-        prompt: "Draw a correctly labeled graph of the coffee bean market. Show the equilibrium price, labeled P_1, and the equilibrium quantity, labeled Q_1.",
+        prompt: "Draw a correctly labeled graph of the coffee bean market. Show the equilibrium price, labeled $P_1$, and the equilibrium quantity, labeled $Q_1$.",
         maxPoints: 1,
         rubric: [
-          { points: 1, description: "Labels the axes (Price on Y-axis, Quantity on X-axis), draws a downward-sloping demand curve (D) and an upward-sloping supply curve (S), and shows P_1 and Q_1 at their intersection", keywords: ["downward-sloping demand", "downward sloping demand", "demand slopes down", "demand curve slopes down", "upward-sloping supply", "upward sloping supply", "supply slopes up", "supply curve slopes up", "P_1", "Q_1"] }
+          { points: 1, description: "Labels the axes (Price on Y-axis, Quantity on X-axis), draws a downward-sloping demand curve (D) and an upward-sloping supply curve (S), and shows $P_1$ and $Q_1$ at their intersection", keywords: ["downward-sloping demand", "downward sloping demand", "demand slopes down", "demand curve slopes down", "upward-sloping supply", "upward sloping supply", "supply slopes up", "supply curve slopes up", "P_1", "Q_1"] }
         ],
-        sampleAnswer: "The vertical axis is price and the horizontal axis is quantity of coffee beans. The demand curve D slopes downward and the supply curve S slopes upward. They intersect at P_1 = \\$4 on the price axis and Q_1 = 60 thousand pounds on the quantity axis.",
+        sampleAnswer: "The vertical axis is price and the horizontal axis is quantity of coffee beans. The demand curve D slopes downward and the supply curve S slopes upward. They intersect at $P_1$ = \\$4 on the price axis and $Q_1$ = 60 thousand pounds on the quantity axis.",
       },
       {
         label: "(d)",
-        prompt: "Now suppose the price of tea increases. On your graph from part (c), show the effect on the coffee bean market. Label the new equilibrium price P_2 and the new equilibrium quantity Q_2, and state how each compares with P_1 and Q_1.",
+        prompt: "Now suppose the price of tea increases. On your graph from part (c), show the effect on the coffee bean market. Label the new equilibrium price $P_2$ and the new equilibrium quantity $Q_2$, and state how each compares with $P_1$ and $Q_1$.",
         maxPoints: 1,
         rubric: [
-          { points: 1, description: "Shows the DEMAND curve for coffee beans shifting to the RIGHT (D to D_2) with supply unchanged, so that P_2 is higher than P_1 and Q_2 is greater than Q_1", keywords: ["demand shifts right", "demand shifts to the right", "demand curve shifts right", "demand curve shifts to the right", "demand increases", "increase in demand", "rightward shift of demand", "D_2", "D shifts right"] }
+          { points: 1, description: "Shows the DEMAND curve for coffee beans shifting to the RIGHT (D to $D_2$) with supply unchanged, so that $P_2$ is higher than $P_1$ and $Q_2$ is greater than $Q_1$", keywords: ["demand shifts right", "demand shifts to the right", "demand curve shifts right", "demand curve shifts to the right", "demand increases", "increase in demand", "rightward shift of demand", "D_2", "D shifts right"] }
         ],
-        sampleAnswer: "Tea is a substitute for coffee. When the price of tea rises, some consumers switch from tea to coffee, so the demand for coffee beans increases. The demand curve shifts to the right from D to D_2, and the supply curve does not shift. The new equilibrium is at a higher price and a larger quantity: P_2 is above P_1 and Q_2 is to the right of Q_1.",
+        sampleAnswer: "Tea is a substitute for coffee. When the price of tea rises, some consumers switch from tea to coffee, so the demand for coffee beans increases. The demand curve shifts to the right from D to $D_2$, and the supply curve does not shift. The new equilibrium is at a higher price and a larger quantity: $P_2$ is above $P_1$ and $Q_2$ is to the right of $Q_1$.",
       },
       {
         label: "(e)",
-        prompt: "Suppose that, at the same time as the increase in the price of tea, a frost destroys part of Brevia's coffee crop. Compared with the original equilibrium (P_1 and Q_1), what will happen to the equilibrium price and to the equilibrium quantity of coffee beans? Explain.",
+        prompt: "Suppose that, at the same time as the increase in the price of tea, a frost destroys part of Brevia's coffee crop. Compared with the original equilibrium ($P_1$ and $Q_1$), what will happen to the equilibrium price and to the equilibrium quantity of coffee beans? Explain.",
         maxPoints: 1,
         rubric: [
           { points: 1, description: "States that the equilibrium PRICE INCREASES and the change in equilibrium QUANTITY is INDETERMINATE, because demand increases (raising price and quantity) while supply decreases (raising price and lowering quantity)", keywords: ["indeterminate", "ambiguous", "uncertain", "cannot be determined", "can't be determined", "depends on the size", "depends on which shift", "depends on the relative", "may increase, decrease", "could increase, decrease", "could rise or fall", "may rise or fall"] }

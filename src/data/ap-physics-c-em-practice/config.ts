@@ -5,7 +5,7 @@ import { FRQS } from './frqs'
 export const config: FullLengthExamConfig = {
   subject: 'AP Physics C: E&M',
   description:
-    'Full-length practice exam modeled on the official College Board AP Physics C: Electricity & Magnetism exam (2025+ CED). 42 calculus-based multiple-choice questions across all units, plus 4 free-response questions covering mathematical routines, translation between representations, experimental design, and qualitative/quantitative translation. Calculator allowed throughout.',
+    'Full-length practice exam modeled on the official College Board AP Physics C: Electricity & Magnetism exam (May 2027 format). 42 calculus-based multiple-choice questions across all units, plus 4 free-response questions covering mathematical routines, translation between representations, experimental design, and qualitative/quantitative translation. Calculator allowed throughout.',
   backLink: { href: '/ap-physics-c-em', label: 'AP Physics C: E&M' },
   ctaLinks: [
     { href: '/ap-physics-c-em-diagnostic', label: 'Diagnostic Test' },
@@ -40,7 +40,7 @@ export const config: FullLengthExamConfig = {
     title: 'About the AP Physics C: E&M Exam',
     columns: [
       {
-        heading: 'Exam Structure (2025+)',
+        heading: 'Exam Structure (May 2027)',
         items: [
           'Section I: 42 MCQs (85 min, 50%)',
           'Section II: 4 FRQs (95 min, 50%)',

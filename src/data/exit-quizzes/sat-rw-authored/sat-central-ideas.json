@@ -1,0 +1,171 @@
+[
+  {
+    "id": "sat-central-ideas-new-1",
+    "question": "Many desert plants survive long droughts by storing water, but the resurrection plant Selaginella lepidophylla takes a different approach. When water runs out, the plant curls its stems into a tight brown ball and loses nearly all of its moisture, halting most of its metabolism. It can remain in this state for months or even years. Once rain returns, the stems uncurl and turn green again within hours, and the plant resumes growing.\n\nWhich choice best states the main idea of the text?",
+    "options": [
+      "Like many desert plants, the resurrection plant survives drought by storing water in its curled stems for later use.",
+      "Unlike plants that store water, the resurrection plant outlasts drought by shutting down and later reviving.",
+      "Desert plants that curl their stems recover more slowly after rain than desert plants that store water do.",
+      "The resurrection plant survives long droughts only in deserts where some rain falls at least once a year."
+    ],
+    "correctIndex": 1,
+    "explanation": "The text contrasts the plant with water-storing plants, then describes it drying out, waiting, and turning green again after rain: surviving drought by drying out and reviving. The text says it does NOT rely on storing water, it never compares recovery after rain, and it says the plant can wait years, not that it needs yearly rain.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-central-ideas-new-2",
+    "question": "In the 1840s, the Hungarian physician Ignaz Semmelweis noticed that women in a Vienna maternity ward staffed by doctors died of fever far more often than women in a ward staffed by midwives. He suspected that the doctors, who often came straight from performing autopsies, were carrying something deadly on their hands. After he required doctors to wash their hands in a chlorine solution, deaths in their ward fell sharply.\n\nWhich choice best states the main idea of the text?",
+    "options": [
+      "Midwives in Vienna were better trained than doctors were in treating women who had developed fevers.",
+      "Semmelweis argued that doctors who performed autopsies should no longer work in maternity wards at all.",
+      "Semmelweis found a likely cause of one ward's excess deaths and cut them with a simple hygiene rule.",
+      "Deaths from fever rose sharply in Vienna in the 1840s because the city's hospitals were badly overcrowded."
+    ],
+    "correctIndex": 2,
+    "explanation": "The text moves from Semmelweis's observation (more deaths in the doctors' ward) to his suspicion (doctors' hands) to the result (handwashing cut deaths). The text never compares training, never says he wanted doctors who did autopsies kept out of the wards, and never mentions overcrowding.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-central-ideas-new-3",
+    "question": "Composer Florence Price's Symphony in E Minor won first prize in a 1932 national competition, and the next year the Chicago Symphony Orchestra performed it, making Price the first Black woman to have a symphony played by a major American orchestra. Yet after her death in 1953, much of her music went unplayed, and many of her manuscripts were presumed lost. In 2009, a couple renovating an abandoned house in St. Anne, Illinois, found dozens of her scores, and orchestras have since performed and recorded many of them.\n\nWhich choice best states the main idea of the text?",
+    "options": [
+      "Price won a national prize for a symphony in 1932, but her music has rarely been performed by orchestras since then.",
+      "Price's manuscripts were kept safe by the Chicago Symphony Orchestra until researchers located them in 2009.",
+      "Orchestras seldom performed Price's symphony during her lifetime because critics considered it too difficult to play.",
+      "Price's once-celebrated music was long overlooked but is again being performed after a rediscovery."
+    ],
+    "correctIndex": 3,
+    "explanation": "The text has three stages: early honors, decades of neglect after 1953, and revival after the 2009 discovery. The text says orchestras have performed many of her works since the 2009 discovery, so her music has not gone unplayed since 1932; the scores turned up in an abandoned house rather than with the orchestra, and nothing suggests critics found the symphony too difficult.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-central-ideas-new-4",
+    "question": "Economists once assumed that people choosing a retirement savings plan would compare the options and pick the one that suited them best. But when some companies changed their policy so that new employees were enrolled in a savings plan automatically unless they chose to opt out, participation rose from under half of new employees to more than eight in ten. Most workers simply kept whatever arrangement they started with, a pattern researchers call status quo bias.\n\nWhich choice best states the main idea of the text?",
+    "options": [
+      "Many workers who are enrolled automatically in a savings plan later regret not having chosen a different plan.",
+      "Companies that enroll workers automatically save money because fewer of their employees join savings plans.",
+      "The default option a company sets strongly shapes whether its workers end up saving for retirement.",
+      "Economists have shown that most workers compare savings plans carefully before deciding to join one."
+    ],
+    "correctIndex": 2,
+    "explanation": "The text sets up an old assumption (careful comparison) and then reports that changing the default raised participation sharply because most workers keep what they start with. Regret is never mentioned, participation rose rather than fell, and the careful-comparison view is the assumption the text undercuts.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-central-ideas-new-5",
+    "question": "For decades, many biologists described the human appendix as a useless leftover of evolution. Recent research suggests otherwise. The appendix contains a large amount of immune tissue, and some scientists propose that it serves as a reservoir for helpful gut bacteria, which can repopulate the intestines after an illness flushes them out. A comparative study also found that an appendix has evolved independently in more than thirty mammal lineages, a pattern unlikely for an organ with no function.\n\nWhich choice best states the main idea of the text?",
+    "options": [
+      "Recent findings challenge the long-held view that the human appendix serves no purpose in the body.",
+      "The appendix probably evolved in mammals to hold immune tissue that the intestines were unable to hold.",
+      "Biologists now largely agree that the appendix should not be removed even when the organ becomes infected.",
+      "Most mammals lack an appendix, which shows that the organ offers little benefit for survival."
+    ],
+    "correctIndex": 0,
+    "explanation": "The text opens with the old view (useless) and then gives two lines of evidence against it: immune tissue and a possible bacterial reservoir, and repeated independent evolution. The text offers no claim about why the appendix evolved, says nothing about surgery, and uses the thirty-plus lineages as evidence FOR a function.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-central-ideas-new-6",
+    "question": "Before the 1830s, sending a message across a country meant sending a person: a rider, a coach, or a ship had to carry it. The electric telegraph changed that. By sending pulses of current along a wire, operators could transmit coded messages almost instantly over hundreds of miles. For the first time, news, prices, and personal messages could travel faster than any traveler.\n\nWhich choice best states the main idea of the text?",
+    "options": [
+      "Sharing the prices of goods was the main reason the telegraph was invented.",
+      "Riders and coaches stopped carrying mail and packages once telegraph lines were built.",
+      "The telegraph allowed messages to cross long distances far more quickly than before.",
+      "Coded messages sent by telegraph were often misread by operators far from the sender."
+    ],
+    "correctIndex": 2,
+    "explanation": "Every sentence builds to the last one: messages no longer had to move at the speed of a person. Prices are only one kind of message the text lists, the text never says riders stopped carrying mail, and misread messages are never mentioned.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-central-ideas-new-7",
+    "question": "The Svalbard Global Seed Vault, dug into a mountainside on a remote Norwegian island, stores backup copies of seeds from crop collections around the world. Inside, sealed packets of seeds are kept at about minus 18 degrees Celsius by refrigeration. The site was chosen partly because it lies in permafrost: if the cooling equipment ever failed, the surrounding frozen rock would still keep the seeds frozen.\n\nAccording to the text, why is the vault's location in permafrost an advantage?",
+    "options": [
+      "The frozen rock keeps out the moisture that could damage the sealed seed packets.",
+      "The seeds would stay frozen even if the vault's refrigeration stopped working.",
+      "The remote island is hard for anyone to reach without permission from Norway.",
+      "The frozen rock is cold enough that the vault never needs any refrigeration."
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says that if the cooling equipment failed, the frozen rock \"would still keep the seeds frozen,\" so the permafrost is a backup for the refrigeration. Moisture and access are never mentioned as reasons, and the text says the seeds ARE kept cold by refrigeration, so the rock does not replace it.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-central-ideas-new-8",
+    "question": "When the Brooklyn Bridge opened in 1883, its main span was the longest of any suspension bridge in the world. Much of its strength came from its four main cables, each made of thousands of steel wires bundled together. During construction, it was discovered that a supplier had delivered defective wire. Because the faulty wire already in the cables could not be removed, chief engineer Washington Roebling added extra wires to each cable to make up for the weakness.\n\nAccording to the text, how did Roebling respond to the discovery of the defective wire?",
+    "options": [
+      "He replaced the defective wire with wire from a different supplier.",
+      "He delayed the opening of the bridge until new cables could be put in place.",
+      "He strengthened every cable by including more wire than had been planned.",
+      "He changed the cables from steel to iron, a material engineers trusted more."
+    ],
+    "correctIndex": 2,
+    "explanation": "The last sentence states that Roebling added extra wires to each cable to make up for the weakness. The text says the faulty wire could not be removed, so it was not replaced, and it mentions no delay and no change of material.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-central-ideas-new-9",
+    "question": "In one experiment, participants tasted two samples of chocolate that were in fact identical. One sample was presented with a label saying it cost twelve dollars a bar, and the other with a label saying it cost two dollars. Participants rated the \"expensive\" sample as richer and more enjoyable, and many said they could taste a clear difference between the two. The researchers concluded that what people expect from a product can shape what they actually experience.\n\nAccording to the text, what did many participants say about the two samples?",
+    "options": [
+      "They said the cheaper sample had a richer taste than the costly one.",
+      "They said they had guessed early on that the samples were the same.",
+      "They believed that the two samples did not taste the same.",
+      "They said the price labels had no effect on how they rated them."
+    ],
+    "correctIndex": 2,
+    "explanation": "The text states that \"many said they could taste a clear difference between the two.\" They rated the expensive sample as richer, not the cheaper one, nothing suggests they guessed the samples were identical, and the researchers' conclusion is that the labels did affect the ratings.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-central-ideas-new-10",
+    "question": "The following text is from Kenneth Grahame's 1908 novel The Wind in the Willows.\n\nThe Mole had been working very hard all the morning, spring-cleaning his little home. First with brooms, then with dusters; then on ladders and steps and chairs, with a brush and a pail of whitewash; till he had dust in his throat and eyes, and splashes of whitewash all over his black fur, and an aching back and weary arms. Spring was moving in the air above and in the earth below and around him, penetrating even his dark and lowly little house with its spirit of divine discontent and longing. It was small wonder, then, that he suddenly flung down his brush on the floor, said, \"Bother!\" and \"O blow!\" and also \"Hang spring-cleaning!\" and bolted out of the house without even waiting to put on his coat.\n\nWhich choice best describes what happens in the text?",
+    "options": [
+      "Having finished cleaning his home, the Mole rewards himself with a walk in the spring air.",
+      "Tired and stirred by spring, the Mole abandons his housework and rushes outside.",
+      "The Mole grows angry when other animals interrupt his spring-cleaning with their noise.",
+      "The Mole cleans his house because he expects visitors to arrive with the coming of spring."
+    ],
+    "correctIndex": 1,
+    "explanation": "The Mole is exhausted (\"an aching back and weary arms\"), spring's \"discontent and longing\" reaches him, and he flings down his brush and bolts outside. He does not finish the cleaning, no other animals appear, and no visitors are mentioned.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-central-ideas-new-11",
+    "question": "The following text is from Willa Cather's 1913 novel O Pioneers! Alexandra Bergson and her younger brother, Emil, are driving home to their family's farm on the high prairie known as the Divide.\n\nWhen the road began to climb the first long swells of the Divide, Alexandra hummed an old Swedish hymn, and Emil wondered why his sister looked so happy. Her face was so radiant that he felt shy about asking her. For the first time, perhaps, since that land emerged from the waters of geologic ages, a human face was set toward it with love and yearning. It seemed beautiful to her, rich and strong and glorious. Her eyes drank in the breadth of it, until her tears blinded her.\n\nWhich choice best states the main idea of the text?",
+    "options": [
+      "Alexandra is saddened by the thought that she and Emil must leave the Divide behind.",
+      "Returning to the Divide fills Alexandra with a powerful emotional attachment to the land.",
+      "Emil is confused by his sister's tears and fears that she now regrets their journey.",
+      "Alexandra's journey home leaves her doubtful about whether the land of the Divide can ever be farmed."
+    ],
+    "correctIndex": 1,
+    "explanation": "The passage centers on Alexandra's feeling for the land: her radiant face, \"love and yearning,\" and tears as she takes in its breadth. They are returning, not leaving, and her tears come from love, not sadness. Emil wonders why she looks happy, which is not fear of regret, and the land seems \"rich and strong and glorious\" to her, the opposite of doubt.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-central-ideas-new-12",
+    "question": "The following text is the poem \"Up-Hill\" by Christina Rossetti. In the poem, a traveler asks questions, and another voice answers them.\n\nDoes the road wind up-hill all the way?\nYes, to the very end.\nWill the day's journey take the whole long day?\nFrom morn to night, my friend.\n\nBut is there for the night a resting-place?\nA roof for when the slow dark hours begin.\nMay not the darkness hide it from my face?\nYou cannot miss that inn.\n\nShall I meet other wayfarers at night?\nThose who have gone before.\nThen must I knock, or call when just in sight?\nThey will not keep you standing at that door.\n\nShall I find comfort, travel-sore and weak?\nOf labor you shall find the sum.\nWill there be beds for me and all who seek?\nYea, beds for all who come.\n\nWhich choice best states the main idea of the text?",
+    "options": [
+      "The traveler worries that the road will be too dark to follow, and the other voice agrees that it is dangerous.",
+      "Travelers on the road must compete with one another for the few beds that the inn has to offer.",
+      "Although the journey is long and hard, a place of rest awaits everyone who reaches its end.",
+      "Because the road climbs uphill the whole way, the traveler decides to turn back before nightfall."
+    ],
+    "correctIndex": 2,
+    "explanation": "The answers admit the road is uphill \"to the very end\" and takes \"the whole long day,\" but they promise an inn that cannot be missed and \"beds for all who come.\" The other voice answers the fear of darkness with reassurance, the poem promises beds for everyone rather than a competition, and the traveler never turns back.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-central-ideas-new-13",
+    "question": "The following text is from Sarah Orne Jewett's 1896 book The Country of the Pointed Firs. The narrator is spending the summer in the house of Mrs. Todd.\n\nIt was a queer little garden and puzzling to a stranger, the few flowers being put at a disadvantage by so much greenery; but the discovery was soon made that Mrs. Todd was an ardent lover of herbs, both wild and tame, and the sea-breezes blew into the low end-window of the house laden with not only sweet-brier and sweet-mary, but balm and sage and borage and mint, wormwood and southernwood. If Mrs. Todd had occasion to step into the far corner of her herb plot, she trod heavily upon thyme, and made its fragrant presence known with all the rest. Being a very large person, her full skirts brushed and bent almost every slender stalk that her feet missed. You could always tell when she was stepping about there, even when you were half awake in the morning.\n\nBased on the text, how could the narrator tell when Mrs. Todd was in the herb garden?",
+    "options": [
+      "Mrs. Todd called out the names of the herbs as she gathered them for her kitchen.",
+      "The sea-breezes stopped blowing whenever Mrs. Todd was working close to the house.",
+      "Mrs. Todd always went out to the garden at the same early hour every morning.",
+      "Smells released as she moved through the plants reached the narrator indoors."
+    ],
+    "correctIndex": 3,
+    "explanation": "Mrs. Todd \"trod heavily upon thyme, and made its fragrant presence known,\" and her skirts brushed nearly every stalk; the breezes already carried the herbs' scents through the window, so the narrator could tell, even half awake, that she was out there. The text never has her calling out names, the breezes carry the scent rather than stopping, and no fixed hour is mentioned.",
+    "difficulty": "medium"
+  }
+]

@@ -751,7 +751,7 @@ export const FLUIDS_PART_PASSAGES: PartPassage[] = [
         sirs: 2,
         skill: 'Resistances in parallel',
         question: 'In the model, the resistance of a single afferent arteriole is approximately how many times the combined resistance of all of the afferent arterioles?',
-        options: ['$5 \\times 10^{-7}$', '1', '$1.4 \\times 10^{3}$', '$2 \\times 10^{6}$'],
+        options: ['$5 \\times 10^{-7}$', '$1$', '$1.4 \\times 10^{3}$', '$2 \\times 10^{6}$'],
         correctAnswer: 3,
         explanation: 'The afferent arterioles of the $2 \\times 10^{6}$ nephrons are in parallel, so the reciprocals of their resistances add. For $N$ equal resistances $R$ in parallel, the combined resistance is $R/N$, which is lower than that of any single vessel. One arteriole therefore has $N = 2 \\times 10^{6}$ times the combined resistance.',
         optionExplanations: [

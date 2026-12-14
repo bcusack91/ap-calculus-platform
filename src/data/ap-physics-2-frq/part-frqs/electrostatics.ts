@@ -396,7 +396,7 @@ In the expression $Q_Y$ appears in a term that is subtracted, so a smaller $Q_Y$
         prompt: String.raw`A proton of mass $m_p$ and charge $+e$ is released from rest just outside the surface of the sphere, a distance $R$ from its center. The only force on the proton is the electric force from the sphere. Starting from conservation of energy, derive an expression for the speed $v$ of the proton when it is a distance $3R$ from the center of the sphere. Express your answer in terms of $Q$, $R$, $m_p$, $e$ and physical constants.`,
         rubric: [
           { description: String.raw`For a conservation of energy statement that includes electric potential energy at both positions and kinetic energy at $3R$, with zero initial kinetic energy` },
-          { description: String.raw`For correct potential energies at the two positions: $\dfrac{keQ}{R}$ and $\dfrac{keQ}{3R}$ (or $eV$ with $V = kQ/r$)` },
+          { description: String.raw`For correct potential energies at the two positions: $\dfrac{keQ}{R}$ and $\dfrac{keQ}{3R}$ (or $\text{eV}$ with $V = kQ/r$)` },
           { description: String.raw`For a correct final expression: $v = \sqrt{\dfrac{4keQ}{3m_pR}}$ or equivalent` },
         ],
         sampleAnswer: String.raw`$K_i + U_i = K_f + U_f$, with $K_i = 0$.

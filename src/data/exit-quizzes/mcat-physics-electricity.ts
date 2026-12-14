@@ -9,7 +9,7 @@ import { shuffleArray } from '@/lib/shuffle-options'
 
 const questionPool: MCATQuizQuestion[] = [
   {
-    question: 'Two point charges of +2 μC and -4 μC are separated by 0.3 m. Is the force attractive or repulsive, and what is its magnitude? (k = $9 \\times 10^{9}$ $N\\cdot m^{2}/C^{2}$)',
+    question: 'Two point charges of +2 μC and -4 μC are separated by 0.3 m. Is the force attractive or repulsive, and what is its magnitude? (k = $9 \\times 10^{9}$ $\\text{N·m}^{2}/\\text{C}^{2}$)',
     options: ['Attractive, 0.8 N', 'Repulsive, 0.8 N', 'Attractive, 2.4 N', 'Repulsive, 2.4 N'],
     correctAnswer: 0,
     explanation: 'Opposite charges attract. F = k|$q_{1}q_{2}$|/$r^{2}$ = $9\\times 10^{9}$ × $(2\\times 10^{-6})(4\\times 10^{-6})/(0.3)^{2}$ = $9\\times 10^{9}$ × $8\\times 10^{-12}/0.09$ = 0.8 N.',
@@ -20,7 +20,7 @@ const questionPool: MCATQuizQuestion[] = [
     question: 'Three resistors of 6 Ω each are connected in parallel. What is the total resistance?',
     options: ['18 Ω', '6 Ω', '3 Ω', '2 Ω'],
     correctAnswer: 3,
-    explanation: '1/R_total = 1/6 + 1/6 + 1/6 = 3/6 = 1/2. So R_total = 2 Ω. For n identical resistors R in parallel, R_total = R/n.',
+    explanation: '1/$R_{\\text{total}}$ = 1/6 + 1/6 + 1/6 = 3/6 = 1/2. So $R_{\\text{total}}$ = 2 Ω. For n identical resistors R in parallel, $R_{\\text{total}}$ = R/n.',
     difficulty: 'easy',
     subtopicSlug: 'mcat-physics-electricity-circuits-mcat',
   },
@@ -52,7 +52,7 @@ const questionPool: MCATQuizQuestion[] = [
     question: 'In a series circuit with a 12 V battery and three 4 Ω resistors, what is the current?',
     options: ['1 A', '3 A', '9 A', '0.33 A'],
     correctAnswer: 0,
-    explanation: 'In series: R_total = 4 + 4 + 4 = 12 Ω. I = V/R = 12/12 = 1 A.',
+    explanation: 'In series: $R_{\\text{total}}$ = 4 + 4 + 4 = 12 Ω. I = V/R = 12/12 = 1 A.',
     difficulty: 'easy',
     subtopicSlug: 'mcat-physics-electricity-circuits-mcat',
   },

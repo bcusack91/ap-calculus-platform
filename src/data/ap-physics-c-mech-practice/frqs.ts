@@ -77,7 +77,7 @@ A 0.50 kg block on a frictionless surface is attached to a spring (k = 8.0 N/m).
         rubric: [
           { id: 'b1', label: '1 pt — $x(t)$', description: 'Cosine starting at $+0.20$ m, amplitude 0.20 m.' },
           { id: 'b2', label: '1 pt — $v(t)$', description: '$v(t) = -0.80\\sin(4t)$: starts at 0 and first goes negative, amplitude 0.80 m/s.' },
-          { id: 'b3', label: '1 pt — $a(t)$', description: '$a(t) = -3.20\\cos(4t)$: starts at $-3.20$ $m/s^{2}$, exactly opposite in phase to $x$.' },
+          { id: 'b3', label: '1 pt — $a(t)$', description: '$a(t) = -3.20\\cos(4t)$: starts at $-3.20$ $\\text{m/s}^{2}$, exactly opposite in phase to $x$.' },
           { id: 'b4', label: '1 pt — Aligned timing', description: 'Zero crossings and extremes line up at multiples of $T/4 \\approx 0.39$ s, with one full cycle ending at $T \\approx 1.57$ s.' },
         ],
       },
@@ -134,10 +134,10 @@ The student records:
         ],
       },
       {
-        prompt: '(c) For Trial 4, calculate the value of $(m_2 - m_1)/(m_1 + m_2)$ and verify it gives a value of g consistent with $g \\approx 9.8$ $m/s^{2}$.',
+        prompt: '(c) For Trial 4, calculate the value of $(m_2 - m_1)/(m_1 + m_2)$ and verify it gives a value of g consistent with $g \\approx 9.8$ $\\text{m/s}^{2}$.',
         rubric: [
           { id: 'c1', label: '1 pt — Mass ratio', description: '$(0.60 - 0.20)/(0.60 + 0.20) = 0.40/0.80 = 0.500$.' },
-          { id: 'c2', label: '1 pt — Value of $g$', description: '$g = a/0.500 = 4.90/0.500 = 9.8$ $m/s^{2}$, consistent with the accepted value.' },
+          { id: 'c2', label: '1 pt — Value of $g$', description: '$g = a/0.500 = 4.90/0.500 = 9.8$ $\\text{m/s}^{2}$, consistent with the accepted value.' },
         ],
       },
       {
@@ -167,7 +167,7 @@ A solid uniform sphere (mass $M$, radius $R$, $I = \\tfrac{2}{5}MR^2$) is releas
         ],
       },
       {
-        prompt: '(b) For h = 1.40 m and $g = 9.8$ $m/s^{2}$, compute the numerical value of $v$.',
+        prompt: '(b) For h = 1.40 m and $g = 9.8$ $\\text{m/s}^{2}$, compute the numerical value of $v$.',
         rubric: [
           { id: 'b1', label: '1 pt — Answer with units', description: '$v = \\sqrt{10(9.8)(1.40)/7} = \\sqrt{19.6} \\approx 4.43$ m/s.' },
         ],

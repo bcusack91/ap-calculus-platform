@@ -162,7 +162,7 @@ export const ACT_FL2_MATH: ActFLQuestion[] = [
   {
     id: 'act-fl2-m-11',
     question: 'A 13-foot ladder leans against a vertical wall. The bottom of the ladder rests on level ground 5 feet from the base of the wall. How many feet above the ground does the top of the ladder touch the wall?',
-    options: ['8', '12', '$\\sqrt{194}$', '18'],
+    options: ['$8$', '$12$', '$\\sqrt{194}$', '$18$'],
     correctIndex: 1,
     explanation: 'The ladder, the wall, and the ground form a right triangle with hypotenuse 13 and one leg 5. The height is $\\sqrt{13^2 - 5^2} = \\sqrt{169 - 25} = \\sqrt{144} = 12$ feet.',
     optionExplanations: [

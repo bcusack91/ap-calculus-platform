@@ -24,7 +24,7 @@ Water is released from a reservoir through a dam. The rate of release is $F(t)$ 
     parts: [
       {
         letter: 'a',
-        question: '(a) Use the data in the table to estimate $F\'(6)$. Show the computations that lead to your answer. Indicate units of measure.',
+        question: '(a) Using the table, estimate $F\'(6)$. Show the work that leads to your answer, and indicate units of measure.',
         rubric: [
           { id: 'a1', label: '1 pt — Estimate', description: '$F\'(6) \\approx \\dfrac{F(7) - F(5)}{7 - 5} = \\dfrac{39 - 49}{2} = -5$. A difference quotient must use values on both sides of $t = 6$.' },
           { id: 'a2', label: '1 pt — Units', description: 'Thousand cubic meters per hour per hour (thousand m³/hr²).' },
@@ -103,7 +103,7 @@ Let $f(x) = 5 - x^2$ and $g(x) = e^{x/2}$. Let $R$ be the region in the first qu
       },
     ],
     sampleResponse:
-      'Intersection: 5 − x² = e^(x/2) at a ≈ 1.649. (a) Area = ∫₀ᵃ (5 − x² − e^(x/2)) dx ≈ 4.189. (b) V = π∫₀ᵃ [(6 − x²)² − (e^(x/2) + 1)²] dx ≈ 103.336. (c) Each semicircle has diameter 5 − x² − e^(x/2) and area (π/8)(5 − x² − e^(x/2))², so V = (π/8)∫₀ᵃ (5 − x² − e^(x/2))² dx ≈ 5.074. (d) ∫₀ᵏ (5 − x² − e^(x/2)) dx = (1/2)∫₀ᵃ (5 − x² − e^(x/2)) dx.',
+      'Intersection: 5 − x² = $e^{x/2}$ at a ≈ 1.649. (a) Area = ∫₀ᵃ (5 − x² − $e^{x/2}$) dx ≈ 4.189. (b) V = π∫₀ᵃ [(6 − x²)² − ($e^{x/2}$ + 1)²] dx ≈ 103.336. (c) Each semicircle has diameter 5 − x² − $e^{x/2}$ and area (π/8)(5 − x² − $e^{x/2}$)², so V = (π/8)∫₀ᵃ (5 − x² − $e^{x/2}$)² dx ≈ 5.074. (d) ∫₀ᵏ (5 − x² − $e^{x/2}$) dx = (1/2)∫₀ᵃ (5 − x² − $e^{x/2}$) dx.',
   },
 
   /* ---- Q3 (no calculator): analysis from the graph of f' ---- */
@@ -199,7 +199,7 @@ for $h > 0$. At time $t = 0$ the water is 16 feet deep.`,
       },
     ],
     sampleResponse:
-      '(a) dh/dt = −(1/5)√9 = −3/5: when the water is 9 ft deep, the depth is decreasing at 0.6 ft per minute. (b) d²h/dt² = −(1/5)(1/(2√h))(dh/dt) = −(1/(10√h))(−√h/5) = 1/50 > 0, so h is concave up. (c) h^(−1/2) dh = −(1/5) dt, so 2√h = −t/5 + C. h(0) = 16 gives C = 8, so √h = 4 − t/10 and h(t) = (4 − t/10)². (d) √h = 0 when t = 40, so the tank is empty at t = 40 minutes.',
+      '(a) dh/dt = −(1/5)√9 = −3/5: when the water is 9 ft deep, the depth is decreasing at 0.6 ft per minute. (b) d²h/dt² = −(1/5)(1/(2√h))(dh/dt) = −(1/(10√h))(−√h/5) = 1/50 > 0, so h is concave up. (c) $h^{-1/2}$ dh = −(1/5) dt, so 2√h = −t/5 + C. h(0) = 16 gives C = 8, so √h = 4 − t/10 and h(t) = (4 − t/10)². (d) √h = 0 when t = 40, so the tank is empty at t = 40 minutes.',
   },
 
   /* ---- Q5 (no calculator): related rates in a trough ---- */

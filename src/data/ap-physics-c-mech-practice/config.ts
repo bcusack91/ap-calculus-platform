@@ -5,7 +5,7 @@ import { FRQS } from './frqs'
 export const config: FullLengthExamConfig = {
   subject: 'AP Physics C: Mechanics',
   description:
-    'Full-length practice exam modeled on the official College Board AP Physics C: Mechanics exam (2025+ CED). 42 calculus-based multiple-choice questions across all 7 units, plus 4 free-response questions covering mathematical routines, translation between representations, experimental design, and qualitative/quantitative translation. Calculator allowed throughout.',
+    'Full-length practice exam modeled on the official College Board AP Physics C: Mechanics exam (May 2027 format). 42 calculus-based multiple-choice questions across all 7 units, plus 4 free-response questions covering mathematical routines, translation between representations, experimental design, and qualitative/quantitative translation. Calculator allowed throughout.',
   backLink: { href: '/ap-physics-c-mechanics', label: 'AP Physics C: Mechanics' },
   ctaLinks: [
     { href: '/ap-physics-c-mech-diagnostic', label: 'Diagnostic Test' },
@@ -40,7 +40,7 @@ export const config: FullLengthExamConfig = {
     title: 'About the AP Physics C: Mechanics Exam',
     columns: [
       {
-        heading: 'Exam Structure (2025+)',
+        heading: 'Exam Structure (May 2027)',
         items: [
           'Section I: 42 MCQs (85 min, 50%)',
           'Section II: 4 FRQs (95 min, 50%)',

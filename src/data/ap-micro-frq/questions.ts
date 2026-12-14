@@ -79,7 +79,7 @@ const longFRQs: MicroFRQ[] = [
         rubric: [
           { points: 1, description: "Identifies entry of new firms (positive economic profit attracts entry)", keywords: ["entry", "new firms enter", "attracted by profit", "freely enter"] },
           { points: 1, description: "Industry: market SUPPLY shifts RIGHT, lowering equilibrium price", keywords: ["S shifts right", "supply increases", "lower price", "S2"] },
-          { points: 1, description: "Firm: D=MR shifts DOWN to P_LR = minimum ATC; firm earns ZERO economic profit", keywords: ["P falls to min ATC", "zero economic profit", "normal profit", "long-run equilibrium", "P = min ATC"] }
+          { points: 1, description: "Firm: D=MR shifts DOWN to $P_{\\text{LR}}$ = minimum ATC; firm earns ZERO economic profit", keywords: ["P falls to min ATC", "zero economic profit", "normal profit", "long-run equilibrium", "P = min ATC"] }
         ],
         sampleAnswer: "Positive short-run profits attract entry. New firms shift market supply right (S → S2). Equilibrium price falls until P equals minimum ATC for each firm. Each firm now produces at the bottom of its ATC, earning zero economic profit (normal profit).",
       },
@@ -117,14 +117,14 @@ const longFRQs: MicroFRQ[] = [
       },
       {
         label: "(b)",
-        prompt: "On a correctly labeled monopoly graph, show D, MR, MC = ATC (constant), the profit-maximizing quantity Q_m and price P_m, the deadweight loss (DWL), and the consumer surplus (CS) area.",
+        prompt: "On a correctly labeled monopoly graph, show D, MR, MC = ATC (constant), the profit-maximizing quantity $Q_m$ and price $P_m$, the deadweight loss (DWL), and the consumer surplus (CS) area.",
         maxPoints: 3,
         rubric: [
           { points: 1, description: "Draws downward-sloping D, MR (steeper, below D), horizontal MC = ATC at $10", keywords: ["D", "MR", "MC = ATC", "downward sloping", "MR below D", "horizontal MC"] },
-          { points: 1, description: "Identifies Q_m = 45 where MR = MC; P_m = $55 read off demand curve", keywords: ["Q_m = 45", "q_m=45", "P_m = $55", "MR = MC", "price from demand"] },
-          { points: 1, description: "Shades DWL triangle (between Q_m=45 and Q_eff=90 where D = MC) and CS triangle (above $55, below D)", keywords: ["DWL", "deadweight loss", "triangle", "Q = 90", "CS", "consumer surplus", "above price"] }
+          { points: 1, description: "Identifies $Q_m$ = 45 where MR = MC; $P_m$ = \\$55 read off demand curve", keywords: ["Q_m = 45", "q_m=45", "P_m = $55", "MR = MC", "price from demand"] },
+          { points: 1, description: "Shades DWL triangle (between $Q_m$=45 and $Q_{\\text{eff}}$=90 where D = MC) and CS triangle (above \\$55, below D)", keywords: ["DWL", "deadweight loss", "triangle", "Q = 90", "CS", "consumer surplus", "above price"] }
         ],
-        sampleAnswer: "Graph: D from \\$100 to \\$0 at Q=100; MR from \\$100 to \\$0 at Q=50 (twice as steep). MC=ATC horizontal at \\$10. Q_m=45 (MR=MC). P_m=\\$55. Allocative efficient Q_eff=90 (D=MC). DWL triangle: vertices (45,\\$10), (45,\\$55), (90,\\$10). Area = ½(90−45)(\\$55−\\$10) = \\$1,012.50 (thousand). CS triangle above \\$55.",
+        sampleAnswer: "Graph: D from \\$100 to \\$0 at Q=100; MR from \\$100 to \\$0 at Q=50 (twice as steep). MC=ATC horizontal at \\$10. $Q_m$=45 (MR=MC). $P_m$=\\$55. Allocative efficient $Q_{\\text{eff}}$=90 (D=MC). DWL triangle: vertices (45,\\$10), (45,\\$55), (90,\\$10). Area = ½(90−45)(\\$55−\\$10) = \\$1,012.50 (thousand). CS triangle above \\$55.",
       },
       {
         label: "(c)",
@@ -160,24 +160,24 @@ const longFRQs: MicroFRQ[] = [
     parts: [
       {
         label: "(a)",
-        prompt: "Draw a correctly labeled graph of the market for electricity. Show MSB = MPB (demand), MPC (private supply), and MSC (= MPC + MEC). Label the unregulated market quantity Q_M and the socially optimal quantity Q_S.",
+        prompt: "Draw a correctly labeled graph of the market for electricity. Show MSB = MPB (demand), MPC (private supply), and MSC (= MPC + MEC). Label the unregulated market quantity $Q_M$ and the socially optimal quantity $Q_S$.",
         maxPoints: 3,
         rubric: [
           { points: 1, description: "Correctly labels axes (P on Y, Q on X) with downward-sloping MSB=MPB and upward-sloping MPC; MSC parallel to MPC but $25 ABOVE it", keywords: ["price", "quantity", "MSB", "MPB", "MPC", "MSC", "downward demand", "upward supply", "MSC above MPC"] },
-          { points: 1, description: "Shows Q_M where MPB = MPC (free-market equilibrium)", keywords: ["Q_M", "private equilibrium", "MPB = MPC", "free market"] },
-          { points: 1, description: "Shows Q_S where MSB = MSC (socially optimal), with Q_S < Q_M", keywords: ["Q_S", "socially optimal", "MSB = MSC", "Q_S < Q_M", "less than market"] }
+          { points: 1, description: "Shows $Q_M$ where MPB = MPC (free-market equilibrium)", keywords: ["Q_M", "private equilibrium", "MPB = MPC", "free market"] },
+          { points: 1, description: "Shows $Q_S$ where MSB = MSC (socially optimal), with $Q_S$ < $Q_M$", keywords: ["Q_S", "socially optimal", "MSB = MSC", "Q_S < Q_M", "less than market"] }
         ],
-        sampleAnswer: "Market graph: P on Y, MWh on X. MSB=MPB slopes down. MPC slopes up. MSC = MPC + MEC, parallel and \\$25 above MPC. Free-market equilibrium Q_M at MPB ∩ MPC. Socially optimal Q_S at MSB ∩ MSC. Q_S < Q_M because the market overproduces when external costs are ignored.",
+        sampleAnswer: "Market graph: P on Y, MWh on X. MSB=MPB slopes down. MPC slopes up. MSC = MPC + MEC, parallel and \\$25 above MPC. Free-market equilibrium $Q_M$ at MPB ∩ MPC. Socially optimal $Q_S$ at MSB ∩ MSC. $Q_S$ < $Q_M$ because the market overproduces when external costs are ignored.",
       },
       {
         label: "(b)",
         prompt: "Identify the deadweight loss (DWL) on your graph and explain why a negative production externality creates DWL.",
         maxPoints: 2,
         rubric: [
-          { points: 1, description: "Shades the DWL triangle between Q_S and Q_M, bounded above by MSC and below by MSB", keywords: ["DWL triangle", "between Q_S and Q_M", "MSC and MSB", "shade"] },
-          { points: 1, description: "Explains: for units between Q_S and Q_M, MSC > MSB, so producing them creates net social loss (society values them less than they cost)", keywords: ["MSC > MSB", "net loss", "overproduction", "social cost exceeds benefit"] }
+          { points: 1, description: "Shades the DWL triangle between $Q_S$ and $Q_M$, bounded above by MSC and below by MSB", keywords: ["DWL triangle", "between Q_S and Q_M", "MSC and MSB", "shade"] },
+          { points: 1, description: "Explains: for units between $Q_S$ and $Q_M$, MSC > MSB, so producing them creates net social loss (society values them less than they cost)", keywords: ["MSC > MSB", "net loss", "overproduction", "social cost exceeds benefit"] }
         ],
-        sampleAnswer: "DWL triangle: between Q_S and Q_M, bounded above by MSC and below by MSB. For each unit in this range, MSC > MSB → net social loss. The market overproduces because firms ignore the \\$25 external cost imposed on residents.",
+        sampleAnswer: "DWL triangle: between $Q_S$ and $Q_M$, bounded above by MSC and below by MSB. For each unit in this range, MSC > MSB → net social loss. The market overproduces because firms ignore the \\$25 external cost imposed on residents.",
       },
       {
         label: "(c)",
@@ -185,18 +185,18 @@ const longFRQs: MicroFRQ[] = [
         maxPoints: 2,
         rubric: [
           { points: 1, description: "Tax shifts MPC up by $25, making it coincide with MSC (firms now internalize the external cost)", keywords: ["MPC shifts up $25", "internalize", "private cost = social cost", "MPC = MSC after tax"] },
-          { points: 1, description: "New private equilibrium occurs at Q_S where MPB = MPC + tax = MSC; DWL eliminated", keywords: ["new equilibrium at Q_S", "DWL eliminated", "socially optimal", "Pigouvian"] }
+          { points: 1, description: "New private equilibrium occurs at $Q_S$ where MPB = MPC + tax = MSC; DWL eliminated", keywords: ["new equilibrium at Q_S", "DWL eliminated", "socially optimal", "Pigouvian"] }
         ],
-        sampleAnswer: "A \\$25 per-MWh Pigouvian tax shifts MPC upward by exactly \\$25 to coincide with MSC. The new private equilibrium is at Q_S (MPB = MPC + tax). Firms now internalize the external cost; DWL is eliminated.",
+        sampleAnswer: "A \\$25 per-MWh Pigouvian tax shifts MPC upward by exactly \\$25 to coincide with MSC. The new private equilibrium is at $Q_S$ (MPB = MPC + tax). Firms now internalize the external cost; DWL is eliminated.",
       },
       {
         label: "(d)",
-        prompt: "Suppose that instead of taxing the plant, the government gives electricity buyers a per-unit subsidy. Will the market quantity move toward or away from the socially optimal quantity Q_S? Explain.",
+        prompt: "Suppose that instead of taxing the plant, the government gives electricity buyers a per-unit subsidy. Will the market quantity move toward or away from the socially optimal quantity $Q_S$? Explain.",
         maxPoints: 1,
         rubric: [
-          { points: 1, description: "AWAY from Q_S: the subsidy increases demand (MPB rises), so the market quantity rises above Q_M, increasing the overproduction and the deadweight loss", keywords: ["away", "further from", "farther from", "increases overproduction", "more overproduction", "larger deadweight loss", "deadweight loss increases", "increase the deadweight loss", "quantity increases further"] }
+          { points: 1, description: "AWAY from $Q_S$: the subsidy increases demand (MPB rises), so the market quantity rises above $Q_M$, increasing the overproduction and the deadweight loss", keywords: ["away", "further from", "farther from", "increases overproduction", "more overproduction", "larger deadweight loss", "deadweight loss increases", "increase the deadweight loss", "quantity increases further"] }
         ],
-        sampleAnswer: "Away from Q_S. The market already overproduces electricity (Q_M > Q_S). A subsidy to buyers increases demand, so the market quantity rises even further above Q_S, and the deadweight loss from overproduction gets larger.",
+        sampleAnswer: "Away from $Q_S$. The market already overproduces electricity ($Q_M$ > $Q_S$). A subsidy to buyers increases demand, so the market quantity rises even further above $Q_S$, and the deadweight loss from overproduction gets larger.",
       },
       {
         label: "(e)",
@@ -222,34 +222,34 @@ const longFRQs: MicroFRQ[] = [
     parts: [
       {
         label: "(a)",
-        prompt: "Draw a correctly labeled monopsony labor-market graph showing MRP, S_L (labor supply), and MFC (marginal factor cost). Indicate the profit-maximizing quantity of labor (L_M) and the wage paid (W_M).",
+        prompt: "Draw a correctly labeled monopsony labor-market graph showing MRP, $S_L$ (labor supply), and MFC (marginal factor cost). Indicate the profit-maximizing quantity of labor ($L_M$) and the wage paid ($W_M$).",
         maxPoints: 3,
         rubric: [
-          { points: 1, description: "Correctly labels axes (Wage on Y, Labor on X), upward-sloping S_L, MFC steeper than S_L (above S_L for L > 0), downward-sloping MRP", keywords: ["wage", "labor", "S_L", "MFC", "MRP", "MFC above S_L", "MFC steeper", "downward MRP"] },
-          { points: 1, description: "Identifies L_M where MFC = MRP (profit-maximization)", keywords: ["L_M", "MFC = MRP", "intersection"] },
-          { points: 1, description: "Identifies W_M from the LABOR SUPPLY curve at L_M (NOT from MFC) — wage is BELOW MRP", keywords: ["W_M from S_L", "W_M < MRP", "wage from supply", "below MRP"] }
+          { points: 1, description: "Correctly labels axes (Wage on Y, Labor on X), upward-sloping $S_L$, MFC steeper than $S_L$ (above $S_L$ for L > 0), downward-sloping MRP", keywords: ["wage", "labor", "S_L", "MFC", "MRP", "MFC above S_L", "MFC steeper", "downward MRP"] },
+          { points: 1, description: "Identifies $L_M$ where MFC = MRP (profit-maximization)", keywords: ["L_M", "MFC = MRP", "intersection"] },
+          { points: 1, description: "Identifies $W_M$ from the LABOR SUPPLY curve at $L_M$ (NOT from MFC) — wage is BELOW MRP", keywords: ["W_M from S_L", "W_M < MRP", "wage from supply", "below MRP"] }
         ],
-        sampleAnswer: "Monopsony graph: W on Y, L on X. S_L slopes up; MFC slopes up MORE steeply (above S_L). MRP slopes down. Hire L_M where MFC = MRP. Wage W_M is read off S_L at L_M (since the firm pays the lowest wage that supplies L_M workers) — W_M < MRP.",
+        sampleAnswer: "Monopsony graph: W on Y, L on X. $S_L$ slopes up; MFC slopes up MORE steeply (above $S_L$). MRP slopes down. Hire $L_M$ where MFC = MRP. Wage $W_M$ is read off $S_L$ at $L_M$ (since the firm pays the lowest wage that supplies $L_M$ workers) — $W_M$ < MRP.",
       },
       {
         label: "(b)",
-        prompt: "Calculate L_M and W_M using the equations provided. Show your work.",
+        prompt: "Calculate $L_M$ and $W_M$ using the equations provided. Show your work.",
         maxPoints: 2,
         rubric: [
-          { points: 1, description: "Sets MFC = MRP: 8 + 0.10L = 30 − 0.10L → 0.20L = 22 → L_M = 110", keywords: ["MFC = MRP", "8 + 0.10L = 30 - 0.10L", "L = 110", "0.20L = 22"] },
-          { points: 1, description: "W_M = 8 + 0.05(110) = $13.50 per hour", keywords: ["W = 8 + 0.05L", "$13.50", "13.50", "0.05 × 110"] }
+          { points: 1, description: "Sets MFC = MRP: 8 + 0.10L = 30 − 0.10L → 0.20L = 22 → $L_M$ = 110", keywords: ["MFC = MRP", "8 + 0.10L = 30 - 0.10L", "L = 110", "0.20L = 22"] },
+          { points: 1, description: "$W_M$ = 8 + 0.05(110) = \\$13.50 per hour", keywords: ["W = 8 + 0.05L", "$13.50", "13.50", "0.05 × 110"] }
         ],
-        sampleAnswer: "MFC = MRP: 8 + 0.10L = 30 − 0.10L → 0.20L = 22 → L_M = 110 workers. W_M from S_L: W = 8 + 0.05(110) = 8 + 5.50 = \\$13.50/hr.",
+        sampleAnswer: "MFC = MRP: 8 + 0.10L = 30 − 0.10L → 0.20L = 22 → $L_M$ = 110 workers. $W_M$ from $S_L$: W = 8 + 0.05(110) = 8 + 5.50 = \\$13.50/hr.",
       },
       {
         label: "(c)",
-        prompt: "Compare L_M and W_M to the COMPETITIVE labor-market outcome (where S_L = MRP). Calculate L_C and W_C.",
+        prompt: "Compare $L_M$ and $W_M$ to the COMPETITIVE labor-market outcome (where $S_L$ = MRP). Calculate $L_C$ and $W_C$.",
         maxPoints: 2,
         rubric: [
-          { points: 1, description: "Sets S_L = MRP: 8 + 0.05L = 30 − 0.10L → 0.15L = 22 → L_C ≈ 146.67", keywords: ["S_L = MRP", "0.15L = 22", "L_C ≈ 147", "146.67"] },
-          { points: 1, description: "W_C = 8 + 0.05(146.67) ≈ $15.33; both L and W higher than monopsony", keywords: ["W_C ≈ $15.33", "$15.33", "higher wage", "more workers", "competitive higher"] }
+          { points: 1, description: "Sets $S_L$ = MRP: 8 + 0.05L = 30 − 0.10L → 0.15L = 22 → $L_C$ ≈ 146.67", keywords: ["S_L = MRP", "0.15L = 22", "L_C ≈ 147", "146.67"] },
+          { points: 1, description: "$W_C$ = 8 + 0.05(146.67) ≈ \\$15.33; both L and W higher than monopsony", keywords: ["W_C ≈ $15.33", "$15.33", "higher wage", "more workers", "competitive higher"] }
         ],
-        sampleAnswer: "Competitive: S_L = MRP → 8 + 0.05L = 30 − 0.10L → 0.15L = 22 → L_C ≈ 146.67. W_C = 8 + 0.05(146.67) ≈ \\$15.33/hr. Compared to monopsony (L=110, W=\\$13.50), competition yields more workers AND a higher wage.",
+        sampleAnswer: "Competitive: $S_L$ = MRP → 8 + 0.05L = 30 − 0.10L → 0.15L = 22 → $L_C$ ≈ 146.67. $W_C$ = 8 + 0.05(146.67) ≈ \\$15.33/hr. Compared to monopsony (L=110, W=\\$13.50), competition yields more workers AND a higher wage.",
       },
       {
         label: "(d)",
@@ -369,27 +369,27 @@ const shortFRQs: MicroFRQ[] = [
         maxPoints: 2,
         rubric: [
           { points: 1, description: "%ΔQ = (4 − 5)/((4+5)/2) = −1/4.5 ≈ −22.2%; %ΔP = (14 − 10)/((14+10)/2) = 4/12 ≈ 33.3%", keywords: ["midpoint", "%ΔQ", "%ΔP", "−22.2%", "33.3%", "1/4.5", "4/12"] },
-          { points: 1, description: "E_d = |−22.2/33.3| ≈ 0.67", keywords: ["E_d ≈ 0.67", "0.67", "absolute value", "elasticity"] }
+          { points: 1, description: "$E_d$ = |−22.2/33.3| ≈ 0.67", keywords: ["E_d ≈ 0.67", "0.67", "absolute value", "elasticity"] }
         ],
-        sampleAnswer: "Midpoint formula: %ΔQ = (4−5)/4.5 = −22.2%. %ΔP = (14−10)/12 = 33.3%. E_d = |−22.2%/33.3%| ≈ 0.67.",
+        sampleAnswer: "Midpoint formula: %ΔQ = (4−5)/4.5 = −22.2%. %ΔP = (14−10)/12 = 33.3%. $E_d$ = |−22.2%/33.3%| ≈ 0.67.",
       },
       {
         label: "(b)",
         prompt: "Is demand elastic, inelastic, or unit elastic at this price range? Justify.",
         maxPoints: 1,
         rubric: [
-          { points: 1, description: "INELASTIC because |E_d| = 0.67 < 1 (quantity changes proportionally less than price)", keywords: ["inelastic", "less than 1", "0.67 < 1", "Q changes less than P"] }
+          { points: 1, description: "INELASTIC because |$E_d$| = 0.67 < 1 (quantity changes proportionally less than price)", keywords: ["inelastic", "less than 1", "0.67 < 1", "Q changes less than P"] }
         ],
-        sampleAnswer: "Inelastic: |E_d| = 0.67 < 1 → quantity demanded falls proportionally LESS than price rises.",
+        sampleAnswer: "Inelastic: |$E_d$| = 0.67 < 1 → quantity demanded falls proportionally LESS than price rises.",
       },
       {
         label: "(c)",
         prompt: "Calculate total revenue (TR) before and after the price increase. Did TR rise or fall? Explain why this is consistent with your elasticity answer.",
         maxPoints: 1,
         rubric: [
-          { points: 1, description: "TR_before = \\$10 × 5M = \\$50M; TR_after = \\$14 × 4M = \\$56M → TR ROSE; consistent because raising price in inelastic range increases TR", keywords: ["$50M", "$56M", "TR rose", "$50 million", "$56 million", "inelastic", "raise price"] }
+          { points: 1, description: "$\\text{TR}_{\\text{before}}$ = \\$10 × 5M = \\$50M; $\\text{TR}_{\\text{after}}$ = \\$14 × 4M = \\$56M → TR ROSE; consistent because raising price in inelastic range increases TR", keywords: ["$50M", "$56M", "TR rose", "$50 million", "$56 million", "inelastic", "raise price"] }
         ],
-        sampleAnswer: "TR_before = \\$10 × 5M = \\$50M. TR_after = \\$14 × 4M = \\$56M → TR rose by \\$6M. Consistent: when demand is inelastic, raising P increases TR (the price hike outweighs the quantity loss).",
+        sampleAnswer: "$\\text{TR}_{\\text{before}}$ = \\$10 × 5M = \\$50M. $\\text{TR}_{\\text{after}}$ = \\$14 × 4M = \\$56M → TR rose by \\$6M. Consistent: when demand is inelastic, raising P increases TR (the price hike outweighs the quantity loss).",
       },
       {
         label: "(d)",

@@ -5,7 +5,7 @@ import { FRQS } from './frqs'
 export const config: FullLengthExamConfig = {
   subject: 'AP Psychology',
   description:
-    'Full-length practice exam modeled on the revised 2024–25 College Board AP Psychology exam: 75 multiple-choice questions (Section I, 90 min) covering all five redesigned units, plus 2 free-response questions (Section II, 70 min) — an Article Analysis Question (AAQ) and an Evidence-Based Question (EBQ).',
+    'Full-length practice exam modeled on the College Board AP Psychology exam in the May 2027 format (the course redesigned in 2024–25): 75 multiple-choice questions (Section I, 90 min) covering all five units, plus 2 free-response questions (Section II, 70 min): an Article Analysis Question (AAQ) and an Evidence-Based Question (EBQ).',
   backLink: { href: '/ap-psychology', label: 'AP Psychology' },
   ctaLinks: [
     { href: '/ap-psych-diagnostic', label: 'Diagnostic Test' },
@@ -31,14 +31,14 @@ export const config: FullLengthExamConfig = {
       name: 'Section II',
       shortName: 'Free Response',
       description:
-        '2 FRQs in 70 minutes (14 points total): Q1 Article Analysis Question (AAQ, 7 pts, ~25 min) — analyze a study summary: method, operational definition, a statistic, an ethical guideline, generalizability, and whether the results support a hypothesis; Q2 Evidence-Based Question (EBQ, 7 pts, ~45 min) — make a claim and support it with evidence from two of three sources, each explained with a psychological concept. Self-graded against the rubric.',
+        '2 FRQs in 70 minutes (14 points total): Q1 Article Analysis Question (AAQ, 7 pts, ~25 min): analyze a study summary (method, operational definition, a statistic, an ethical guideline, generalizability, and whether the results support a hypothesis); Q2 Evidence-Based Question (EBQ, 7 pts, ~45 min): make a claim and support it with evidence from two of three sources, each explained with a psychological concept. Self-graded against the rubric.',
       timeLimitMinutes: 70,
       weight: 33.3, // May 2027: Section II is 33.3% (AAQ and EBQ equally)
       items: FRQS,
     },
   ],
   aboutInfo: {
-    title: 'About the AP Psychology Exam (Revised 2024–25)',
+    title: 'About the AP Psychology Exam (May 2027)',
     columns: [
       {
         heading: 'Exam Structure',

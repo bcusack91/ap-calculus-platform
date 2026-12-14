@@ -386,7 +386,7 @@ export const FL4_BIO_BIOCHEM_A_PASSAGES: MCATPassage[] = [
       },
       {
         question: 'A + strand RNA virus has a genome of 10,000 nucleotides, and its RdRp misincorporates one nucleotide per $2 \\times 10^4$ nucleotides copied. On average, about how many new mutations does each progeny genome carry relative to the genome that infected the cell?',
-        options: ['$5 \\times 10^{-5}$', '0.5', '1', '2'],
+        options: ['$5 \\times 10^{-5}$', '$0.5$', '$1$', '$2$'],
         correctAnswer: 2,
         explanation:
           'Each copying step introduces $10^4 / (2 \\times 10^4) = 0.5$ errors per genome length. A progeny + strand is made from a − strand template that was itself copied from the infecting + strand, so it passes through two copying steps, for about $2 \\times 0.5 = 1$ mutation. A value of 0.5 counts only one copying step. A value of 2 results from taking the error rate as one per $10^4$ nucleotides while also counting two copying steps. The value $5 \\times 10^{-5}$ is the error rate per nucleotide, not per genome.',

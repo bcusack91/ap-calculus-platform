@@ -125,33 +125,42 @@ export const MCQS: MCQItem[] = [
   {
     type: 'mcq',
     topic: 'unit-1-atomic-structure',
-    question: 'A ground-state atom of which element has exactly three unpaired electrons?',
-    options: ['scandium (Z = 21)', 'vanadium (Z = 23)', 'manganese (Z = 25)', 'zinc (Z = 30)'],
-    correctAnswer: 1,
-    explanation:
-      'V is $[\\text{Ar}]4s^2 3d^3$; by Hund\'s rule the three 3d electrons occupy separate orbitals, so all three are unpaired. Sc ($3d^1$) has one unpaired electron, Mn ($3d^5$) has five, and Zn ($3d^{10}$, with a filled 4s) has none.',
+    stimulus: 'The table gives the radii of four ions, each of which has 10 electrons.\n\n| Ion | $\\text{O}^{2-}$ | $\\text{F}^-$ | $\\text{Na}^+$ | $\\text{Mg}^{2+}$ |\n|---|---|---|---|---|\n| Ionic radius (pm) | 140 | 133 | 102 | 72 |',
+    question: 'Which statement best explains the trend in the data?',
+    options: [
+      'The ions have the same number of electrons, but the nuclear charge increases from O to Mg, so the electrons are pulled closer.',
+      'The ions have more occupied electron shells from O to Mg, so shielding of the outer electrons increases and the radius shrinks.',
+      'The number of electrons decreases from O to Mg, so repulsion among the electrons decreases and the electron cloud contracts.',
+      'The ions have the same nuclear charge, but $\\text{Na}^+$ and $\\text{Mg}^{2+}$ have lost their outer shell, so they are the smaller ions.',
+    ],
+    correctAnswer: 0,
+    explanation: 'All four ions are isoelectronic, with the configuration $1s^2 2s^2 2p^6$, so the same electrons occupy the same shells in each. What changes is the number of protons: 8 in O, 9 in F, 11 in Na and 12 in Mg. The Coulombic attraction between the nucleus and the same set of electrons grows with the nuclear charge, so the radius shrinks from $\\text{O}^{2-}$ to $\\text{Mg}^{2+}$.',
     optionExplanations: [
-      'Sc is $[\\text{Ar}]4s^2 3d^1$, with a single 3d electron, so it has only one unpaired electron.',
-      'V is $[\\text{Ar}]4s^2 3d^3$. By Hund\'s rule the three 3d electrons occupy separate orbitals with parallel spins, so all three are unpaired.',
-      'Mn is $[\\text{Ar}]4s^2 3d^5$, and by Hund\'s rule each of the five 3d electrons occupies its own orbital, giving five unpaired electrons.',
-      'Zn is $[\\text{Ar}]4s^2 3d^{10}$, with every 4s and 3d orbital filled, so it has no unpaired electrons.',
+      'Each ion has 10 electrons in the same configuration, $1s^2 2s^2 2p^6$, while the number of protons rises from 8 to 12. A larger nuclear charge pulls the same electron cloud in more tightly, so the radius decreases.',
+      'All four ions have the same two occupied shells, because each has the configuration $1s^2 2s^2 2p^6$. Shielding is about the same in each, so it cannot account for the trend.',
+      'Every ion in the table has exactly 10 electrons, so the number of electrons, and the repulsion among them, does not change across the series.',
+      'The nuclear charge is not the same: O has 8 protons and Mg has 12. Na and Mg do lose their third-shell electrons when they form ions, but that compares the ions with their atoms, not these ions with each other.',
     ],
   },
-
   /* ---- U2 Compound Structure & Properties (5) ---- */
   {
     type: 'mcq',
     topic: 'unit-2-molecular-ionic-structure',
-    question: 'Which of the following molecules has a nonzero dipole moment?',
-    options: ['$\\text{PF}_5$', '$\\text{SF}_4$', '$\\text{XeF}_4$', '$\\text{SF}_6$'],
-    correctAnswer: 1,
-    explanation:
-      'S in $\\text{SF}_4$ has four bonds and one lone pair, giving a seesaw shape in which the S–F bond dipoles do not cancel, so the molecule is polar. $\\text{PF}_5$ (trigonal bipyramidal), $\\text{XeF}_4$ (square planar, with its two lone pairs opposite each other) and $\\text{SF}_6$ (octahedral) are all symmetric, so their bond dipoles cancel.',
+    stimulus: 'The table gives the measured dipole moments of four molecules.\n\n| Molecule | $\\text{CO}_2$ | $\\text{SO}_2$ | $\\text{BF}_3$ | $\\text{NF}_3$ |\n|---|---|---|---|---|\n| Dipole moment (D) | 0 | 1.63 | 0 | 0.23 |',
+    question: 'Which statement best explains why $\\text{SO}_2$ has a dipole moment but $\\text{CO}_2$ does not?',
+    options: [
+      'The S atom has a lone pair, so $\\text{SO}_2$ is bent and its bond dipoles do not cancel; $\\text{CO}_2$ is linear, so its bond dipoles cancel.',
+      'S–O bonds are polar but C–O bonds are nonpolar, because carbon and oxygen atoms have nearly the same electronegativity.',
+      'The S atom is larger than the C atom, so the S–O bonds are longer and more polar, and their dipoles add to a nonzero total.',
+      '$\\text{SO}_2$ is linear like $\\text{CO}_2$, but its two S–O bond dipoles are unequal in size, so they do not cancel.',
+    ],
+    correctAnswer: 0,
+    explanation: 'In $\\text{SO}_2$ (18 valence electrons) the S atom has two bonding domains and one lone pair, giving a bent shape with a bond angle near 120°. The two polar S–O bond dipoles therefore do not cancel. In $\\text{CO}_2$ the C atom has two bonding domains and no lone pairs, so the molecule is linear and its two equal C=O bond dipoles point in opposite directions and cancel.',
     optionExplanations: [
-      '$\\text{PF}_5$ is trigonal bipyramidal with no lone pairs on P, so its five P–F bond dipoles cancel and the molecule is nonpolar.',
-      'S in $\\text{SF}_4$ has four bonds and one lone pair, giving a seesaw shape in which the S–F bond dipoles do not cancel, so the molecule is polar.',
-      '$\\text{XeF}_4$ is square planar, with its two lone pairs opposite each other, so the four Xe–F bond dipoles cancel and the molecule is nonpolar.',
-      '$\\text{SF}_6$ is octahedral with no lone pairs on S, so its six S–F bond dipoles cancel in pairs and the molecule is nonpolar.',
+      'Three electron domains around S (two bonding domains and a lone pair) make $\\text{SO}_2$ bent, so its polar S–O bonds add to a net dipole. $\\text{CO}_2$ has two domains around C and is linear, so its equal bond dipoles cancel.',
+      'Oxygen is considerably more electronegative than carbon (about 3.4 compared with 2.6), so C=O bonds are polar. $\\text{CO}_2$ is nonpolar because of its linear shape, not because its bonds are nonpolar.',
+      'Bond polarity depends on the electronegativity difference, not on atom size. Even very polar bonds give no net dipole when the shape places them symmetrically, as in linear $\\text{CO}_2$.',
+      'Two identical S–O bonds have bond dipoles of equal size, so a linear $\\text{SO}_2$ would be nonpolar. It has a dipole moment because the lone pair on S makes the molecule bent.',
     ],
   },
   {
@@ -219,7 +228,6 @@ export const MCQS: MCQItem[] = [
       'Cl in $\\text{ClF}_3$ has three bonds and two lone pairs, 10 electrons, which is more than an octet rather than fewer.',
     ],
   },
-
   /* ---- U3 Intermolecular Forces & Properties (13) ---- */
   {
     type: 'mcq',
@@ -391,31 +399,36 @@ export const MCQS: MCQItem[] = [
   {
     type: 'mcq',
     topic: 'unit-3-intermolecular-forces',
-    question: 'Which aqueous solution has the greatest total concentration of dissolved solute particles?',
-    options: ['0.10 M $\\text{Na}_3\\text{PO}_4$', '0.15 M $\\text{CaCl}_2$', '0.20 M NaCl', '0.30 M glucose'],
-    correctAnswer: 1,
-    explanation:
-      'Each formula unit of $\\text{CaCl}_2$ releases three ions, so 0.15 M $\\text{CaCl}_2$ gives 0.45 M of particles. $\\text{Na}_3\\text{PO}_4$ releases four ions per formula unit (0.40 M), NaCl releases two (0.40 M), and glucose is a nonelectrolyte that stays as 0.30 M of molecules.',
+    stimulus: 'A particle-level diagram represents a small volume of a 0.10 M aqueous solution of a soluble ionic compound. Apart from the water molecules, the diagram shows 4 cations, each with a charge of 2+, and 8 anions, each with a charge of 1−.',
+    question: 'Which compound could the solution contain, and how many ions would a diagram of the same small volume show after the solution is diluted with water to twice its original volume?',
+    options: [
+      '$\\text{MgCl}_2$; 2 cations and 4 anions',
+      '$\\text{MgCl}_2$; 4 cations and 8 anions',
+      '$\\text{Na}_2\\text{S}$; 2 cations and 4 anions',
+      '$\\text{MgSO}_4$; 2 cations and 4 anions',
+    ],
+    correctAnswer: 0,
+    explanation: 'A 2+ cation and 1− anions combine in a 1 : 2 ratio, as in $\\text{MgCl}_2$, which matches the count of 4 cations and 8 anions. Diluting to twice the volume halves the concentration of every ion, so a view of the same small volume contains half as many of each: 2 $\\text{Mg}^{2+}$ and 4 $\\text{Cl}^-$ ions.',
     optionExplanations: [
-      'Each $\\text{Na}_3\\text{PO}_4$ releases four ions, three $\\text{Na}^+$ and one $\\text{PO}_4^{3-}$, so 0.10 M gives 0.40 M of particles, less than the 0.45 M from $\\text{CaCl}_2$.',
-      'Each $\\text{CaCl}_2$ releases three ions, one $\\text{Ca}^{2+}$ and two $\\text{Cl}^-$, so 0.15 M $\\text{CaCl}_2$ gives 0.45 M of dissolved particles, the most of the four.',
-      'Each NaCl releases two ions, so 0.20 M NaCl gives 0.40 M of particles, less than the 0.45 M from $\\text{CaCl}_2$.',
-      'Glucose is a nonelectrolyte that dissolves as intact molecules, so 0.30 M glucose gives only 0.30 M of particles.',
+      '$\\text{Mg}^{2+}$ and $\\text{Cl}^-$ give the 1 : 2 ratio of 2+ cations to 1− anions shown. Doubling the volume halves each concentration, so the same-size view holds half as many ions: 2 and 4.',
+      'The same total number of ions is present after dilution, but they are spread through twice the volume. A view of the original small volume therefore shows only half as many ions.',
+      'In $\\text{Na}_2\\text{S}$ the cations are $\\text{Na}^+$ (1+) and the anion is $\\text{S}^{2-}$ (2−), with twice as many cations as anions. The diagram shows 2+ cations and twice as many 1− anions, the reverse pattern.',
+      '$\\text{MgSO}_4$ contains $\\text{Mg}^{2+}$ and $\\text{SO}_4^{2-}$ in a 1 : 1 ratio, and its anion has a 2− charge. The diagram shows twice as many anions as cations, each with a 1− charge.',
     ],
   },
   {
     type: 'mcq',
     topic: 'unit-3-intermolecular-forces',
-    question: 'An electron in an atom drops between two energy levels that differ by $3.03 \\times 10^{-19}$ J, and the atom emits one photon. What is the wavelength of the photon? ($h = 6.626 \\times 10^{-34}$ J·s; $c = 3.00 \\times 10^8$ m/s)',
-    options: ['$6.56 \\times 10^{-7}$ nm', '65.6 nm', '656 nm', '$4.57 \\times 10^{14}$ nm'],
-    correctAnswer: 2,
-    explanation:
-      'The photon carries the energy difference, so $\\lambda = \\dfrac{hc}{E} = \\dfrac{(6.626 \\times 10^{-34})(3.00 \\times 10^8)}{3.03 \\times 10^{-19}} = 6.56 \\times 10^{-7}$ m, or 656 nm, in the visible region. The value $6.56 \\times 10^{-7}$ is the wavelength in meters with the wrong unit, 65.6 nm misplaces the decimal point in converting meters to nanometers, and $4.57 \\times 10^{14}$ is the frequency in hertz, not a wavelength.',
+    stimulus: 'The table gives four energy levels of the electron in a hydrogen atom.\n\n| Level, n | 1 | 2 | 3 | 4 |\n|---|---|---|---|---|\n| Energy (J) | $-2.18 \\times 10^{-18}$ | $-5.45 \\times 10^{-19}$ | $-2.42 \\times 10^{-19}$ | $-1.36 \\times 10^{-19}$ |',
+    question: 'A hydrogen atom emits a photon with a wavelength of 486 nm. Which electron transition produces this photon? ($h = 6.626 \\times 10^{-34}$ J·s; $c = 3.00 \\times 10^8$ m/s)',
+    options: ['from n = 3 to n = 2', 'from n = 4 to n = 2', 'from n = 2 to n = 4', 'from n = 4 to n = 3'],
+    correctAnswer: 1,
+    explanation: 'The photon energy is $E = hc/\\lambda = (6.626 \\times 10^{-34})(3.00 \\times 10^{8})/(486 \\times 10^{-9}) = 4.09 \\times 10^{-19}$ J. Emission means the electron drops to a lower level and releases the energy difference. The drop from n = 4 to n = 2 releases $(-1.36 \\times 10^{-19}) - (-5.45 \\times 10^{-19}) = 4.09 \\times 10^{-19}$ J, which matches.',
     optionExplanations: [
-      '$6.56 \\times 10^{-7}$ is the wavelength in meters. Labeling it in nanometers without converting gives a value $10^9$ times too small.',
-      '65.6 nm misplaces the decimal point in converting meters to nanometers: $6.56 \\times 10^{-7}$ m is 656 nm.',
-      'The photon carries the energy difference, so $\\lambda = \\frac{hc}{E} = \\frac{(6.626 \\times 10^{-34})(3.00 \\times 10^8)}{3.03 \\times 10^{-19}} = 6.56 \\times 10^{-7}$ m, or 656 nm.',
-      '$4.57 \\times 10^{14}$ is the frequency of the photon in hertz, $E/h$, not a wavelength; the wavelength is $c$ divided by this frequency.',
+      'The drop from n = 3 to n = 2 releases $5.45 \\times 10^{-19} - 2.42 \\times 10^{-19} = 3.03 \\times 10^{-19}$ J, which corresponds to a longer wavelength, 656 nm.',
+      'The photon carries $hc/\\lambda = 4.09 \\times 10^{-19}$ J, exactly the energy released when the electron falls from n = 4 ($-1.36 \\times 10^{-19}$ J) to n = 2 ($-5.45 \\times 10^{-19}$ J).',
+      'The gap between n = 2 and n = 4 is the right size, but a move from n = 2 up to n = 4 absorbs a photon. Emission requires the electron to fall to a lower level.',
+      'The drop from n = 4 to n = 3 releases only $1.06 \\times 10^{-19}$ J, which corresponds to infrared light near 1880 nm, not to 486 nm.',
     ],
   },
   {
@@ -450,7 +463,6 @@ export const MCQS: MCQItem[] = [
       '2.00 atm treats the moles of gas as increasing, but the reaction turns 3 mol of gas into 2 mol, so the pressure must fall below 1.40 atm.',
     ],
   },
-
   /* ---- U4 Chemical Reactions (5) ---- */
   {
     type: 'mcq',
@@ -520,24 +532,17 @@ export const MCQS: MCQItem[] = [
   {
     type: 'mcq',
     topic: 'unit-4-chemical-reactions',
-    question: 'Which process is a chemical change in which covalent bonds within molecules are broken and new substances form?',
-    options: [
-      'boiling liquid water to form steam',
-      'dissolving sucrose crystals in water',
-      'decomposing water into $\\text{H}_2$ and $\\text{O}_2$',
-      'subliming solid carbon dioxide',
-    ],
-    correctAnswer: 2,
-    explanation:
-      'Electrolysis breaks the O–H bonds of water molecules and forms the new substances $\\text{H}_2$ and $\\text{O}_2$, which is a chemical change. Boiling water and subliming dry ice are phase changes that overcome only intermolecular attractions, and dissolving sucrose separates intact molecules from one another without breaking covalent bonds.',
+    question: 'A 0.500 g sample of iron ore is dissolved in acid, and all of its iron is converted to $\\text{Fe}^{2+}$. The solution is titrated with 0.0200 M $\\text{KMnO}_4$, which reacts according to $5\\text{Fe}^{2+}(aq) + \\text{MnO}_4^-(aq) + 8\\text{H}^+(aq) \\to 5\\text{Fe}^{3+}(aq) + \\text{Mn}^{2+}(aq) + 4\\text{H}_2\\text{O}(l)$. The endpoint is reached after 25.0 mL of titrant is added. What is the mass percent of iron (55.85 g/mol) in the ore?',
+    options: ['5.59%', '27.9%', '39.9%', '44.7%'],
+    correctAnswer: 1,
+    explanation: 'Moles of $\\text{MnO}_4^-$ = (0.0250 L)(0.0200 M) = $5.00 \\times 10^{-4}$ mol. The equation shows 5 mol of $\\text{Fe}^{2+}$ per mole of $\\text{MnO}_4^-$, so the ore contains $2.50 \\times 10^{-3}$ mol of Fe, with a mass of $(2.50 \\times 10^{-3}\\text{ mol})(55.85\\text{ g/mol}) = 0.140$ g. Mass percent = 0.140 g / 0.500 g = 27.9%.',
     optionExplanations: [
-      'Boiling water is a phase change that overcomes only the attractions between water molecules; the molecules stay intact and no new substance forms.',
-      'Dissolving sucrose separates intact molecules from one another and surrounds them with water. No covalent bonds within sucrose break, so no new substance forms.',
-      'Decomposing water breaks the O–H covalent bonds in water molecules and forms the new substances $\\text{H}_2$ and $\\text{O}_2$, which is a chemical change.',
-      'Sublimation of dry ice is a phase change from solid to gas that overcomes only intermolecular attractions; the $\\text{CO}_2$ molecules stay intact.',
+      '5.59% treats the reaction as 1 : 1. Each permanganate ion accepts 5 electrons and each $\\text{Fe}^{2+}$ gives up only 1, so 5 mol of iron react per mole of $\\text{MnO}_4^-$.',
+      '$5.00 \\times 10^{-4}$ mol of $\\text{MnO}_4^-$ reacts with $5(5.00 \\times 10^{-4}) = 2.50 \\times 10^{-3}$ mol of $\\text{Fe}^{2+}$, which is 0.140 g of iron, or 27.9% of the 0.500 g sample.',
+      '39.9% is the mass percent of $\\text{Fe}_2\\text{O}_3$ that would contain this much iron. The question asks for the mass percent of iron itself.',
+      '44.7% uses the 8 : 1 ratio of $\\text{H}^+$ to $\\text{MnO}_4^-$. The ratio needed is the one between $\\text{Fe}^{2+}$ and $\\text{MnO}_4^-$, which is 5 : 1.',
     ],
   },
-
   /* ---- U5 Kinetics (6) ---- */
   {
     type: 'mcq',
@@ -647,7 +652,6 @@ export const MCQS: MCQItem[] = [
       '0.40 divides the half-life by the elapsed time, 4.0/10.0, which is not how a first-order process decays. The fraction remaining is $(1/2)^{t/t_{1/2}}$.',
     ],
   },
-
   /* ---- U6 Thermodynamics (6) ---- */
   {
     type: 'mcq',
@@ -722,16 +726,16 @@ export const MCQS: MCQItem[] = [
   {
     type: 'mcq',
     topic: 'unit-6-thermodynamics',
-    question: 'Which process has a negative value of ΔH?',
-    options: ['melting ice', 'boiling water', 'subliming dry ice', 'freezing water'],
+    stimulus: 'A student dissolves a 0.0500 mol sample of each of two salts in 100.0 g of water in a coffee-cup calorimeter. Assume the solution has a mass of 100.0 g and a specific heat of 4.18 J/(g·°C), and that no heat is exchanged with the surroundings.\n\n| Salt | Initial temperature (°C) | Final temperature (°C) |\n|---|---|---|\n| LiCl | 22.00 | 26.43 |\n| $\\text{NH}_4\\text{Cl}$ | 22.00 | 20.23 |',
+    question: 'Based on the data, what is the molar enthalpy of solution of $\\text{NH}_4\\text{Cl}$?',
+    options: ['$-37.0$ kJ/mol', '$-14.8$ kJ/mol', '$+0.740$ kJ/mol', '$+14.8$ kJ/mol'],
     correctAnswer: 3,
-    explanation:
-      'Freezing forms attractions between water molecules as the liquid becomes a solid, so energy is released to the surroundings and ΔH is negative. Melting, boiling and sublimation each overcome intermolecular attractions, so they absorb energy and have positive ΔH values.',
+    explanation: 'The temperature of the solution falls by 1.77 °C, so the water loses $q = mc\\Delta T = (100.0\\text{ g})(4.18\\text{ J/(g·°C)})(1.77\\text{ °C}) = 740$ J, which the dissolving salt absorbs. Per mole, $740\\text{ J}/0.0500\\text{ mol} = 1.48 \\times 10^{4}$ J/mol, so $\\Delta H_{soln} = +14.8$ kJ/mol. The sign is positive because the process is endothermic.',
     optionExplanations: [
-      'Melting ice overcomes attractions between water molecules, so it absorbs energy from the surroundings and has a positive ΔH.',
-      'Boiling separates water molecules from one another against their attractions, so it absorbs energy and has a positive ΔH.',
-      'Sublimation overcomes the attractions holding $\\text{CO}_2$ molecules in the solid, so it absorbs energy and has a positive ΔH.',
-      'Freezing forms attractions between water molecules as the liquid becomes a solid, so energy is released to the surroundings and ΔH is negative.',
+      '−37.0 kJ/mol is the value for LiCl, whose solution warmed by 4.43 °C. The $\\text{NH}_4\\text{Cl}$ solution cooled, so its enthalpy of solution is positive.',
+      'The size is right, but the sign is not. The solution cooled, which means the dissolving salt absorbed heat from the water, so the process is endothermic and $\\Delta H$ is positive.',
+      '0.740 kJ is the heat absorbed by the whole 0.0500 mol sample. Dividing by 0.0500 mol gives the molar value, +14.8 kJ/mol.',
+      'The water cools by 1.77 °C, giving up (100.0)(4.18)(1.77) = 740 J to the dissolving salt. Divided by 0.0500 mol, that is +14.8 kJ/mol, positive for an endothermic process.',
     ],
   },
   {
@@ -749,7 +753,6 @@ export const MCQS: MCQItem[] = [
       '+1.75 kJ has the sign of the heat gained by the surroundings. The temperature rose, so the reaction released heat and $q_{rxn}$ is negative.',
     ],
   },
-
   /* ---- U7 Equilibrium (6) ---- */
   {
     type: 'mcq',
@@ -863,7 +866,6 @@ export const MCQS: MCQItem[] = [
       'Removing HCl, a product, lowers Q below K, so the forward reaction runs and more solid decomposes, decreasing the mass of $\\text{NH}_4\\text{Cl}$.',
     ],
   },
-
   /* ---- U8 Acids & Bases (8) ---- */
   {
     type: 'mcq',
@@ -1014,7 +1016,6 @@ export const MCQS: MCQItem[] = [
       'Sodium phosphate is soluble, as all sodium salts are, so no precipitate forms. The missing jump comes from the weakness of the third proton.',
     ],
   },
-
   /* ---- U9 Applications of Thermodynamics (5) ---- */
   {
     type: 'mcq',
@@ -1094,21 +1095,15 @@ export const MCQS: MCQItem[] = [
   {
     type: 'mcq',
     topic: 'unit-9-applications-thermodynamics',
-    question: 'For which process is $\\Delta S^\\circ$ negative?',
-    options: [
-      '$\\text{CH}_4(g) + 2\\text{O}_2(g) \\to \\text{CO}_2(g) + 2\\text{H}_2\\text{O}(l)$',
-      '$\\text{H}_2\\text{O}(l) \\to \\text{H}_2\\text{O}(g)$',
-      '$\\text{NaCl}(s) \\to \\text{Na}^+(aq) + \\text{Cl}^-(aq)$',
-      '$\\text{CaCO}_3(s) \\to \\text{CaO}(s) + \\text{CO}_2(g)$',
-    ],
-    correctAnswer: 0,
-    explanation:
-      'Burning methane turns 3 mol of gas into 1 mol of gas and 2 mol of liquid, so the matter becomes much less dispersed and $\\Delta S^\\circ < 0$. Vaporizing water and decomposing $\\text{CaCO}_3$ each produce a gas from a liquid or solid, and dissolving NaCl spreads ions that were fixed in a lattice through the solution, so all three have $\\Delta S^\\circ > 0$.',
+    question: 'A spoon is silver-plated in an electrolytic cell containing $\\text{Ag}^+(aq)$, using a constant current of 0.500 A for 30.0 minutes. What mass of silver (107.9 g/mol) is deposited? ($F = 96{,}485$ C/mol)',
+    options: ['0.0168 g', '0.503 g', '1.01 g', '60.4 g'],
+    correctAnswer: 2,
+    explanation: 'Charge = current × time = (0.500 A)(30.0 × 60 s) = 900. C. Moles of electrons = 900. C / 96,485 C/mol = $9.33 \\times 10^{-3}$ mol. The half-reaction $\\text{Ag}^+ + e^- \\to \\text{Ag}$ uses one electron per atom, so $9.33 \\times 10^{-3}$ mol of Ag deposits, with a mass of $(9.33 \\times 10^{-3}\\text{ mol})(107.9\\text{ g/mol}) = 1.01$ g.',
     optionExplanations: [
-      'Burning methane turns 3 mol of gas into 1 mol of gas and 2 mol of liquid, so the matter becomes much less dispersed and ΔS° is negative.',
-      'Vaporizing water turns a liquid into a gas, whose molecules are far more dispersed, so ΔS° is positive.',
-      'Dissolving NaCl spreads ions that were fixed in a lattice throughout the solution, which increases dispersal, so ΔS° is positive.',
-      'Decomposing $\\text{CaCO}_3$ produces a gas, $\\text{CO}_2$, from a solid, so the matter becomes more dispersed and ΔS° is positive.',
+      '0.0168 g uses 30.0 as the time in seconds. A current in amperes is coulombs per second, so the 30.0 minutes must first be converted to 1800 s.',
+      '0.503 g assumes two electrons per silver atom. The silver ion has a charge of 1+, so each Ag atom deposited needs only one electron.',
+      '(0.500 A)(1800 s) = 900. C, which is $9.33 \\times 10^{-3}$ mol of electrons and the same number of moles of Ag, or 1.01 g.',
+      '60.4 g converts 30.0 minutes to seconds by multiplying by 3600, the number of seconds in an hour. There are 60 seconds in a minute, so the time is 1800 s.',
     ],
   },
 ]

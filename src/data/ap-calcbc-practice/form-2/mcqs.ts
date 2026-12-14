@@ -2,7 +2,9 @@ import type { MCQItem } from '@/components/FullLengthPracticeExam'
 
 /**
  * AP Calculus BC practice exam, form 2: 42 MCQs (May 2027 Section I).
- *   U1 2 · U2 3 · U3 2 · U4 3 · U5 4 · U6 8 · U7 3 · U8 3 · U9 6 · U10 8
+ *   U1 3 · U2 3 · U3 3 · U4 3 · U5 5 · U6 7 · U7 3 · U8 3 · U9 5 · U10 7
+ * (W16b, Dec 2026: Q19 is now a U3 item, Q26 a U1 item and Q41 a U5 item, so
+ * every unit sits inside the 2026-27 BC ranges.)
  * Part A (Q1–Q29): no calculator, 62 minutes. Part B (Q30–Q42): graphing
  * calculator, 38 minutes; every Part B item is calculator-active. The runner
  * splits the parts by position, so Part B items must stay in positions 30–42.
@@ -284,7 +286,7 @@ export const MCQS: MCQItem[] = [
     ],
   },
 
-  // U6 (5 more)
+  // U6 (4 more) and U3 (Q19)
   {
     type: 'mcq',
     topic: 'unit-6-integration-accumulation',
@@ -342,17 +344,17 @@ export const MCQS: MCQItem[] = [
   },
   {
     type: 'mcq',
-    topic: 'unit-6-integration-accumulation',
-    question: 'Let $F(x) = \\displaystyle\\int_{2x}^{x^3} \\sqrt{1 + t^4}\\,dt$. What is the value of $F\'(1)$?',
-    options: ['$\\sqrt{2} - \\sqrt{17}$', '$3\\sqrt{2} - 2\\sqrt{17}$', '$3\\sqrt{2}$', '$\\sqrt{17} - \\sqrt{2}$'],
-    correctAnswer: 1,
+    topic: 'unit-3-composite-implicit-inverse',
+    question: 'The point $(1, 2)$ lies on the curve $x^2y + y^3 = 10$. What is the slope of the line tangent to the curve at this point?',
+    options: ['$-\\dfrac{4}{13}$', '$-\\dfrac{1}{3}$', '$-\\dfrac{2}{13}$', '$-\\dfrac{13}{4}$'],
+    correctAnswer: 0,
     explanation:
-      'By the Fundamental Theorem with the chain rule, $F\'(x) = \\sqrt{1 + x^{12}}\\cdot 3x^2 - \\sqrt{1 + 16x^4}\\cdot 2$, so $F\'(1) = 3\\sqrt{2} - 2\\sqrt{17}$. The value $\\sqrt{2} - \\sqrt{17}$ leaves out the chain-rule factors, $3\\sqrt{2}$ ignores the variable lower limit, and $\\sqrt{17} - \\sqrt{2}$ also reverses the order of subtraction.',
+      'Differentiating implicitly, the product rule on $x^2y$ gives $2xy + x^2\\frac{dy}{dx} + 3y^2\\frac{dy}{dx} = 0$, so $\\frac{dy}{dx} = -\\frac{2xy}{x^2 + 3y^2}$. At $(1, 2)$ this is $-\\frac{4}{1 + 12} = -\\frac{4}{13}$. The value $-\\frac{1}{3}$ drops the $x^2\\frac{dy}{dx}$ term of the product rule, $-\\frac{2}{13}$ differentiates $x^2$ as $x$, and $-\\frac{13}{4}$ is the reciprocal of the slope.',
     optionExplanations: [
-      'This evaluates the integrand at the limits $1$ and $2$ but leaves out the chain-rule factors $3x^2$ and $2$.',
-      '$F\'(x) = \\sqrt{1 + (x^3)^4}\\cdot3x^2 - \\sqrt{1 + (2x)^4}\\cdot2$. At $x = 1$ this is $3\\sqrt{2} - 2\\sqrt{17}$.',
-      'This keeps only the upper-limit term. The lower limit $2x$ also varies, so it contributes $-\\sqrt{1 + (2x)^4}\\cdot2$.',
-      'This subtracts in the wrong order and also drops the chain-rule factors. The upper limit contributes $+\\sqrt{2}\\cdot3$ and the lower limit $-\\sqrt{17}\\cdot2$.',
+      'From $2xy + x^2\\frac{dy}{dx} + 3y^2\\frac{dy}{dx} = 0$, $\\frac{dy}{dx} = -\\frac{2xy}{x^2 + 3y^2} = -\\frac{4}{13}$ at $(1, 2)$.',
+      'This treats $\\frac{d}{dx}(x^2y)$ as $2xy$ alone, losing the $x^2\\frac{dy}{dx}$ term, so the denominator is $3y^2 = 12$.',
+      'This uses $xy$ in place of $2xy$, as if the derivative of $x^2$ were $x$.',
+      'This is $-\\frac{x^2 + 3y^2}{2xy}$, the reciprocal of the slope.',
     ],
   },
   {
@@ -463,20 +465,20 @@ export const MCQS: MCQItem[] = [
     ],
   },
 
-  // U9 (1 more)
+  // U1 (1 more)
   {
     type: 'mcq',
-    topic: 'unit-9-parametric-polar-vector',
-    question: 'A curve is defined by the parametric equations $x = t^2 - 2t$ and $y = t^3 - 12t$. At which point on the curve is the tangent line vertical?',
-    options: ['$(0, -16)$', '$(-1, -11)$', '$(8, 16)$', '$(3, 11)$'],
-    correctAnswer: 1,
+    topic: 'unit-1-limits-continuity',
+    question: 'Let $f(x) = \\dfrac{x^2 + x - 6}{x^2 - 4}$. Which of the following describes the discontinuities of $f$?',
+    options: ['A removable discontinuity at $x = 2$ and a vertical asymptote at $x = -2$', 'Vertical asymptotes at both $x = 2$ and $x = -2$', 'A jump discontinuity at $x = 2$ and a vertical asymptote at $x = -2$', 'A removable discontinuity at $x = 2$ and no vertical asymptote'],
+    correctAnswer: 0,
     explanation:
-      'A vertical tangent needs $\\frac{dx}{dt} = 2t - 2 = 0$ with $\\frac{dy}{dt} \\ne 0$. At $t = 1$, $\\frac{dy}{dt} = 3 - 12 = -9 \\ne 0$, and the point is $(-1, -11)$. The points $(0, -16)$ and $(8, 16)$ come from $t = \\pm 2$, where $\\frac{dy}{dt} = 0$ and the tangent is horizontal, and $(3, 11)$ uses $t = -1$.',
+      'Factoring gives $f(x) = \\frac{(x + 3)(x - 2)}{(x - 2)(x + 2)}$. The factor $x - 2$ cancels, so $\\lim_{x \\to 2} f(x) = \\frac{5}{4}$ exists while $f(2)$ is undefined: a removable discontinuity. At $x = -2$ the denominator is $0$ but the numerator is $-4$, so $f$ is unbounded near $x = -2$ and the line $x = -2$ is a vertical asymptote. A zero of the denominator gives an asymptote only when it does not cancel, and a jump needs two different finite one-sided limits, which $f$ does not have at $x = 2$.',
     optionExplanations: [
-      'This is the point for $t = 2$, where $\\frac{dy}{dt} = 3t^2 - 12 = 0$. That gives a horizontal tangent, not a vertical one.',
-      'A vertical tangent needs $\\frac{dx}{dt} = 2t - 2 = 0$ and $\\frac{dy}{dt} \\ne 0$. At $t = 1$, $\\frac{dy}{dt} = -9$, and the point is $(1 - 2, 1 - 12) = (-1, -11)$.',
-      'This is the point for $t = -2$, where $\\frac{dy}{dt} = 0$. Setting $\\frac{dy}{dt} = 0$ finds horizontal tangents.',
-      'This uses $t = -1$, a sign error in solving $2t - 2 = 0$. The solution is $t = 1$.',
+      'The common factor $x - 2$ cancels, leaving $\\frac{x + 3}{x + 2}$: the limit at $x = 2$ is $\\frac{5}{4}$ (a hole), and $x = -2$ is a vertical asymptote.',
+      'Both values make the denominator $0$, but at $x = 2$ the numerator is also $0$ and the factor cancels, so the limit there is the finite value $\\frac{5}{4}$.',
+      'Both one-sided limits at $x = 2$ equal $\\frac{5}{4}$, so the discontinuity there is removable, not a jump.',
+      'At $x = -2$ the numerator is $-4$ while the denominator approaches $0$, so $f$ is unbounded there and $x = -2$ is a vertical asymptote.',
     ],
   },
 
@@ -691,7 +693,7 @@ export const MCQS: MCQItem[] = [
     ],
   },
 
-  // U10 (3)
+  // U10, U5, U10
   {
     type: 'mcq',
     topic: 'unit-10-infinite-series',
@@ -709,17 +711,17 @@ export const MCQS: MCQItem[] = [
   },
   {
     type: 'mcq',
-    topic: 'unit-10-infinite-series',
-    question: 'The function $f$ is defined by $f(x) = \\displaystyle\\sum_{n=1}^{\\infty} \\frac{x^n}{n\\cdot n!}$ for all real numbers $x$. What is the value of $f(1)$?',
-    options: ['$1.250$', '$1.318$', '$1.718$', '$1.306$'],
-    correctAnswer: 1,
+    topic: 'unit-5-analytical-applications-differentiation',
+    question: 'A function $f$ has derivative $f\'(x) = \\sin\\left(\\dfrac{x^2}{4}\\right) - 0.1x$. At which values of $x$ in the open interval $0 < x < 6$ does $f$ have a relative minimum?',
+    options: ['$x = 0.400$ and $x = 5.228$', '$x = 3.347$ and $x = 5.930$', '$x = 5.228$ only', '$x = 2.440$ and $x = 4.363$'],
+    correctAnswer: 0,
     explanation:
-      'The series equals $\\int_0^x\\frac{e^t - 1}{t}\\,dt$, since $\\frac{e^t - 1}{t} = \\sum_{n=1}^{\\infty}\\frac{t^{n-1}}{n!}$ integrates term by term to $\\sum\\frac{x^n}{n\\cdot n!}$. A calculator gives $f(1) = \\int_0^1\\frac{e^t - 1}{t}\\,dt \\approx 1.318$ (the partial sums agree). The value $1.718$ is $e - 1$, which drops the factor $\\frac{1}{n}$, and $1.250$ and $1.306$ are the sums of the first two and three terms.',
+      'A relative minimum occurs where $f\'$ changes from negative to positive. Graphing $f\'$ on $0 < x < 6$ shows zeros at $x \\approx 0.400$, $3.347$, $5.228$ and $5.930$. The sign of $f\'$ is negative, then positive, then negative, then positive, then negative, so $f\'$ changes from negative to positive at $x \\approx 0.400$ and $x \\approx 5.228$. At $3.347$ and $5.930$ the sign changes from positive to negative (relative maxima), and $2.440$ and $4.363$ are where $f\'$ itself has extrema (points of inflection of $f$). The zero near $0.400$ is easy to miss because $f\'$ is close to $0$ there.',
     optionExplanations: [
-      'This is $1 + \\frac{1}{4}$, the sum of the first two terms. The remaining terms add about $0.068$ more.',
-      'Term-by-term integration of $\\frac{e^t - 1}{t} = \\sum\\frac{t^{n-1}}{n!}$ gives $f(x) = \\int_0^x\\frac{e^t - 1}{t}\\,dt$. The calculator gives $f(1) \\approx 1.318$.',
-      'This is $e - 1 = \\sum\\frac{1}{n!}$, which leaves out the factor $\\frac{1}{n}$ in each term.',
-      'This is $1 + \\frac{1}{4} + \\frac{1}{18}$, the first three terms only. The series has infinitely many positive terms, so the sum is larger.',
+      '$f\'$ changes from negative to positive at both $x \\approx 0.400$ and $x \\approx 5.228$, so $f$ has a relative minimum at each.',
+      'At these zeros $f\'$ changes from positive to negative, so they are relative maxima.',
+      'This misses the zero near $x = 0.400$, where $f\'$ is slightly negative just before it and positive after.',
+      'These are where $f\'\'(x) = 0$, the extrema of $f\'$; they locate points of inflection of $f$, not extrema of $f$.',
     ],
   },
   {

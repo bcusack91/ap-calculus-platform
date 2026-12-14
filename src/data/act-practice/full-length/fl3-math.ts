@@ -147,7 +147,7 @@ export const ACT_FL3_MATH: ActFLQuestion[] = [
   {
     id: 'act-fl3-m-10',
     question: 'A printer prints 45 pages per minute. At this rate, how many seconds does it take the printer to print 30 pages?',
-    options: ['$\\frac{2}{3}$', '40', '90', '1,350'],
+    options: ['$\\frac{2}{3}$', '$40$', '$90$', '$1{,}350$'],
     correctIndex: 1,
     explanation: 'Thirty pages take $\\frac{30}{45} = \\frac{2}{3}$ of a minute, and $\\frac{2}{3} \\times 60 = 40$ seconds. Equivalently, the printer prints 0.75 page per second, and $30 \\div 0.75 = 40$.',
     optionExplanations: [
@@ -253,7 +253,7 @@ export const ACT_FL3_MATH: ActFLQuestion[] = [
   {
     id: 'act-fl3-m-17',
     question: 'A square has a diagonal of length 10 centimeters. What is the area of the square, in square centimeters?',
-    options: ['50', '$50\\sqrt{2}$', '100', '200'],
+    options: ['$50$', '$50\\sqrt{2}$', '$100$', '$200$'],
     correctIndex: 0,
     explanation: 'The diagonal splits the square into two 45°-45°-90° triangles, so each side is $\\frac{10}{\\sqrt{2}} = 5\\sqrt{2}$. The area is $(5\\sqrt{2})^2 = 50$; equivalently, a square’s area is half the square of its diagonal.',
     optionExplanations: [

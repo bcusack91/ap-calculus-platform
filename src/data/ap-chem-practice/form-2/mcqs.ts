@@ -131,7 +131,6 @@ export const MCQS: MCQItem[] = [
       '$\\text{C}_5\\text{H}_{12}\\text{O}$ has a molar mass of 88 g/mol, but its 5 : 12 : 1 ratio of atoms does not match the 2 : 4 : 1 ratio found from the mass percentages.',
     ],
   },
-
   /* ---- U2 Compound Structure & Properties (6) ---- */
   {
     type: 'mcq',
@@ -174,7 +173,7 @@ export const MCQS: MCQItem[] = [
     type: 'mcq',
     topic: 'unit-2-molecular-ionic-structure',
     question: 'In the acetate ion, $\\text{CH}_3\\text{COO}^-$, the two carbon–oxygen bonds are identical in length because of resonance. What is the bond order of each of these two bonds?',
-    options: ['1', '$\\frac{4}{3}$', '$\\frac{3}{2}$', '2'],
+    options: ['$1$', '$\\frac{4}{3}$', '$\\frac{3}{2}$', '$2$'],
     correctAnswer: 2,
     explanation:
       'Each resonance structure has one C=O double bond and one C–O single bond on the carboxylate carbon, so three bonding pairs are shared over two bonds, a bond order of 3/2. A bond order of 1 ignores the double bond, 4/3 is the value for three equivalent bonds sharing one double bond (as in the carbonate ion), and 2 treats both bonds as double bonds.',
@@ -240,7 +239,6 @@ export const MCQS: MCQItem[] = [
       'The formula masses are nearly equal, 103.6 g/mol for SrO and 104.5 g/mol for RbF, so mass cannot explain a difference of more than 1700 °C in melting point.',
     ],
   },
-
   /* ---- U3 Intermolecular Forces & Properties (13) ---- */
   {
     type: 'mcq',
@@ -501,7 +499,6 @@ export const MCQS: MCQItem[] = [
       'Molecular size does not account for such a large difference. Ammonia dissolves far better because it forms hydrogen bonds with water, which $\\text{PH}_3$ cannot.',
     ],
   },
-
   /* ---- U4 Chemical Reactions (6) ---- */
   {
     type: 'mcq',
@@ -600,7 +597,6 @@ export const MCQS: MCQItem[] = [
       '40.0 mL doubles the correct volume, supplying $4.0 \\times 10^{-3}$ mol $\\text{OH}^-$, four for each $\\text{Cu}^{2+}$, when only two are needed.',
     ],
   },
-
   /* ---- U5 Kinetics (6) ---- */
   {
     type: 'mcq',
@@ -720,7 +716,6 @@ export const MCQS: MCQItem[] = [
       'NO is a catalyst, but $\\text{NO}_2$ is not: it is absent at the start, produced in step 1 and consumed in step 2, which makes it an intermediate.',
     ],
   },
-
   /* ---- U7 Equilibrium (6) ---- */
   {
     type: 'mcq',
@@ -835,7 +830,6 @@ export const MCQS: MCQItem[] = [
       'A pure solid does not appear in the $K_{sp}$ expression, so adding more of it does not change $Q_{sp}$ and causes no shift; the solution is already saturated.',
     ],
   },
-
   /* ---- U8 Acids & Bases (8) ---- */
   {
     type: 'mcq',
@@ -919,16 +913,20 @@ export const MCQS: MCQItem[] = [
   {
     type: 'mcq',
     topic: 'unit-8-acids-bases',
-    question: 'In water, which of the following compounds is the strongest acid?',
-    options: ['$\\text{CH}_4$', '$\\text{NH}_3$', '$\\text{H}_2\\text{O}$', 'HF'],
-    correctAnswer: 3,
-    explanation:
-      'Across period 2 the atom bonded to H becomes more electronegative from C to F, so the H–X bond becomes more polar and the conjugate base holds a negative charge more readily. HF is therefore the strongest acid of the four (a weak acid with $K_a \\approx 7 \\times 10^{-4}$). Water ionizes only very slightly, $\\text{NH}_3$ acts as a base rather than an acid in water, and $\\text{CH}_4$ shows no measurable acidity.',
+    question: 'A 0.10 M solution of hydrofluoric acid, HF, has a pH of 2.10 at 25 °C. What percent of the HF molecules are ionized, and how does the percent ionization change when the solution is diluted to 0.010 M?',
+    options: [
+      'About 7.9%; it increases on dilution',
+      'About 7.9%; it decreases on dilution',
+      'About 2.1%; it increases on dilution',
+      'About 0.79%; it stays the same on dilution',
+    ],
+    correctAnswer: 0,
+    explanation: '$[\\text{H}_3\\text{O}^+] = 10^{-2.10} = 7.9 \\times 10^{-3}$ M, which equals the concentration of HF that ionized. Percent ionization = $(7.9 \\times 10^{-3}/0.10) \\times 100\\% = 7.9\\%$. Diluting a weak acid lowers Q for $\\text{HF} \\rightleftharpoons \\text{H}^+ + \\text{F}^-$ below $K_a$, so the equilibrium shifts toward the ions and a larger fraction ionizes: at 0.010 M, about 23% of the HF is ionized.',
     optionExplanations: [
-      'Carbon is the least electronegative of the four atoms bonded to H, so the C–H bond is nearly nonpolar and $\\text{CH}_4$ shows no measurable acidity in water.',
-      '$\\text{NH}_3$ accepts protons from water rather than donating them, so in water it acts as a base, not an acid.',
-      'Water ionizes only very slightly. F is more electronegative than O, so the H–F bond is more polar and HF gives up its proton more readily than water does.',
-      'Across period 2 the atom bonded to H becomes more electronegative from C to F, so the H–X bond grows more polar and the conjugate base holds the negative charge better; HF is the strongest acid of the four.',
+      '$[\\text{H}_3\\text{O}^+] = 10^{-2.10} = 7.9 \\times 10^{-3}$ M out of 0.10 M HF, so 7.9% is ionized. On dilution, Q drops below $K_a$ and more HF ionizes, raising the percentage (to about 23% at 0.010 M).',
+      'The percent ionization is right, but dilution increases it. Lowering every concentration by a factor of 10 makes $Q = [\\text{H}^+][\\text{F}^-]/[\\text{HF}]$ smaller than $K_a$, so more HF ionizes.',
+      '2.1% uses the pH value itself as the percent. Percent ionization compares $[\\text{H}_3\\text{O}^+] = 10^{-2.10}$ M with the initial 0.10 M of HF.',
+      '0.79% divides $7.9 \\times 10^{-3}$ M by 1.0 M instead of by the 0.10 M concentration of the acid. Percent ionization of a weak acid also rises, rather than staying the same, when the solution is diluted.',
     ],
   },
   {
@@ -981,7 +979,6 @@ export const MCQS: MCQItem[] = [
       'Near pH 8.3, $\\text{H}_2\\text{CO}_3$ and $\\text{CO}_3^{2-}$ are present in similar small amounts, but neither is the major species; $\\text{HCO}_3^-$ exceeds each of them about 100-fold.',
     ],
   },
-
   /* ---- U6 Thermodynamics (5, the last in the NaHCO3 set) ---- */
   {
     type: 'mcq',
@@ -1059,7 +1056,6 @@ export const MCQS: MCQItem[] = [
       '+815.2 kJ both leaves out the coefficient 2 on $\\text{NaHCO}_3$ and subtracts in the reverse order, products from reactants.',
     ],
   },
-
   /* ---- U9 Applications of Thermodynamics (5) ---- */
   {
     type: 'mcq',

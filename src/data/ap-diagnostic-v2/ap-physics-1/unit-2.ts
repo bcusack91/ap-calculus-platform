@@ -150,7 +150,7 @@ export const ITEMS: ApDiagV2Item[] = [
     options: ['2.0 m/s² upward', '2.0 m/s² downward', '12 m/s² upward', '10 m/s² downward'],
     correctIndex: 0,
     explanation:
-      'The scale pushes up with 720 N and gravity pulls down with mg = 600 N, so F_net = 120 N upward and a = 120/60 = 2.0 m/s² upward. Downward reverses the sign of the net force; 12 m/s² divides the scale reading alone by the mass, forgetting the weight; 10 m/s² downward is free fall, which would make the scale read zero.',
+      'The scale pushes up with 720 N and gravity pulls down with mg = 600 N, so $F_{\\text{net}}$ = 120 N upward and a = 120/60 = 2.0 m/s² upward. Downward reverses the sign of the net force; 12 m/s² divides the scale reading alone by the mass, forgetting the weight; 10 m/s² downward is free fall, which would make the scale read zero.',
   },
   {
     id: 'phys1-s007-q2',
@@ -197,7 +197,7 @@ export const ITEMS: ApDiagV2Item[] = [
     ],
     correctIndex: 0,
     explanation:
-      'Treat A and B as one 6.0 kg system along the string. Driving force: B’s weight, 30 N. Opposing force: kinetic friction on A, μk m_A g = (0.20)(30) = 6.0 N. a = (30 − 6.0)/6.0 = 4.0 m/s². 5.0 m/s² ignores friction; 8.0 m/s² divides the 24 N net force by A’s mass only; 10 m/s² is free fall, ignoring that B must drag A.',
+      'Treat A and B as one 6.0 kg system along the string. Driving force: B’s weight, 30 N. Opposing force: kinetic friction on A, μk $m_A$ g = (0.20)(30) = 6.0 N. a = (30 − 6.0)/6.0 = 4.0 m/s². 5.0 m/s² ignores friction; 8.0 m/s² divides the 24 N net force by A’s mass only; 10 m/s² is free fall, ignoring that B must drag A.',
   },
   {
     id: 'phys1-s008-q2',
@@ -214,7 +214,7 @@ export const ITEMS: ApDiagV2Item[] = [
     ],
     correctIndex: 0,
     explanation:
-      'For B alone: m_B g − T = m_B a, so T = (3.0)(10 − 4.0) = 18 N. Check with A: T − f = (18 − 6.0) = 12 N = (3.0)(4.0). 30 N assumes the tension equals B’s weight, which would leave B unaccelerated; 12 N is A’s net force, m_A a, which forgets that the string must also overcome friction; 24 N is the net force on the whole system.',
+      'For B alone: $m_B$ g − T = $m_B$ a, so T = (3.0)(10 − 4.0) = 18 N. Check with A: T − f = (18 − 6.0) = 12 N = (3.0)(4.0). 30 N assumes the tension equals B’s weight, which would leave B unaccelerated; 12 N is A’s net force, $m_A$ a, which forgets that the string must also overcome friction; 24 N is the net force on the whole system.',
   },
   // --- Set: friction versus applied force (phys1-s009) ---
   {
@@ -562,7 +562,7 @@ export const ITEMS: ApDiagV2Item[] = [
     options: ['25 N', '10 N', '15 N', '50 N'],
     correctIndex: 0,
     explanation:
-      'Static friction from the lower block is the only horizontal force on the top block, so the top block’s acceleration can be at most μs g = (0.50)(10) = 5.0 m/s². For both blocks to share that acceleration, F = (2.0 + 3.0)(5.0) = 25 N. 10 N is the maximum friction force itself (μs m_top g), which accelerates only the top block; 15 N uses only the lower block’s mass; 50 N treats the full system weight as the friction limit.',
+      'Static friction from the lower block is the only horizontal force on the top block, so the top block’s acceleration can be at most μs g = (0.50)(10) = 5.0 m/s². For both blocks to share that acceleration, F = (2.0 + 3.0)(5.0) = 25 N. 10 N is the maximum friction force itself (μs $m_{\\text{top}}$ g), which accelerates only the top block; 15 N uses only the lower block’s mass; 50 N treats the full system weight as the friction limit.',
   },
   {
     id: 'phys1-u2-021',

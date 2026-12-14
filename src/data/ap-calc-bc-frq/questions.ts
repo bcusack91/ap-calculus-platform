@@ -168,7 +168,7 @@ which converges for all real numbers $x$.`,
         prompt: 'Find the radius of convergence.',
         maxPoints: 3,
         rubric: [
-          { points: 1, description: 'Applies the Ratio Test: |a_{n+1}/a_n| with the general term correctly', keywords: ['ratio test', 'a_{n+1}', '|a_{n+1}/a_n|'] },
+          { points: 1, description: 'Applies the Ratio Test: $|a_{n+1}/a_n|$ with the general term correctly', keywords: ['ratio test', 'a_{n+1}', '|a_{n+1}/a_n|'] },
           { points: 1, description: 'Simplifies the ratio to |x − 3|/2 · n/(n+1)', keywords: ['|x - 3|/2', '|x − 3|/2', 'n/(n+1)'] },
           { points: 1, description: 'Takes the limit as n → ∞ to get |x − 3|/2 < 1, so R = 2', keywords: ['R = 2', 'radius = 2', '|x - 3| < 2'] },
         ],
@@ -445,7 +445,7 @@ const shortFRQs: CalcBCFRQ[] = [
         prompt: 'Use the Lagrange error bound to find the maximum error in approximating $e^{0.5}$ by $P_3(0.5)$.',
         maxPoints: 4,
         rubric: [
-          { points: 1, description: 'States the Lagrange error bound formula: |R_n(x)| ≤ M|x−c|^{n+1}/(n+1)!', keywords: ['Lagrange', 'R_n', 'M|x-c|^{n+1}', '(n+1)!'] },
+          { points: 1, description: 'States the Lagrange error bound formula: $|R_n(x)| \\le \\dfrac{M|x-c|^{n+1}}{(n+1)!}$', keywords: ['Lagrange', 'R_n', 'M|x-c|^{n+1}', '(n+1)!'] },
           { points: 1, description: 'Identifies n = 3, c = 0, x = 0.5, so need the 4th derivative bound', keywords: ['n = 3', 'x = 0.5', 'f^{(4)}'] },
           { points: 1, description: 'Finds M = max|$f^{(4)}(z)$| on [0, 0.5] = $e^{0.5}$ ≤ 2 (or uses exact $e^{0.5}$)', keywords: ['f^{(4)}', 'e^{0.5}', 'M = e^{0.5}', 'M ≤ 2'] },
           { points: 1, description: 'Computes error bound: $2(0.5)^{4}/4$! = 2(1/16)/24 = 1/192 ≈ 0.0052', keywords: ['1/192', '0.0052', '(0.5)^4/4!', '0.005'] },

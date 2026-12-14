@@ -495,6 +495,10 @@ const quizLoaders: Record<string, QuizLoader> = {
   // Optics
   'geometric-optics': () => import('./ap-physics-2'),
   'wave-optics': () => import('./ap-physics-2'),
+  // Waves and sound (Topic rows: prisma/add-ap-physics2-missing-topics.ts)
+  'wave-properties': () => import('./ap-physics-2'),
+  'sound-waves': () => import('./ap-physics-2'),
+  'standing-waves': () => import('./ap-physics-2'),
   // Modern Physics
   'quantum-mechanics': () => import('./ap-physics-2'),
   'nuclear-physics': () => import('./ap-physics-2'),

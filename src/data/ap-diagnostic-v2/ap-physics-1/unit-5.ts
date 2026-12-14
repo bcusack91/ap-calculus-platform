@@ -144,7 +144,7 @@ export const ITEMS: ApDiagV2Item[] = [
     options: ['0 m/s²', '0.40 m/s²', '7.2 m/s²', '1.2 m/s²'],
     correctIndex: 0,
     explanation:
-      'Tangential acceleration is a_t = rα, and from t = 3.0 s to 5.0 s the angular velocity is constant (α = 0), so a_t = 0. 0.40 m/s² uses the α of the first 3.0 s; 7.2 m/s² is the centripetal acceleration ω²r = (6.0)²(0.20), which is not tangential; 1.2 m/s² is the point’s speed ωr, not an acceleration.',
+      'Tangential acceleration is $a_t$ = rα, and from t = 3.0 s to 5.0 s the angular velocity is constant (α = 0), so $a_t$ = 0. 0.40 m/s² uses the α of the first 3.0 s; 7.2 m/s² is the centripetal acceleration ω²r = (6.0)²(0.20), which is not tangential; 1.2 m/s² is the point’s speed ωr, not an acceleration.',
   },
   // --- Set: wheel with a pulled string (phys1-s021) ---
   {
@@ -284,7 +284,7 @@ export const ITEMS: ApDiagV2Item[] = [
     options: ['16 kg·m²', '52 kg·m²', '10 kg·m²', '12 kg·m²'],
     correctIndex: 0,
     explanation:
-      'By the parallel-axis theorem, I = I_cm + Md², where d = 2.0 m is the distance from the center to the end: 4.0 + (3.0)(2.0)² = 4.0 + 12 = 16 kg·m². 52 kg·m² uses the full length as d; 10 kg·m² forgets to square d (Md = 6.0); 12 kg·m² keeps only the Md² term.',
+      'By the parallel-axis theorem, I = $I_{\\text{cm}}$ + Md², where d = 2.0 m is the distance from the center to the end: 4.0 + (3.0)(2.0)² = 4.0 + 12 = 16 kg·m². 52 kg·m² uses the full length as d; 10 kg·m² forgets to square d (Md = 6.0); 12 kg·m² keeps only the Md² term.',
   },
   {
     id: 'phys1-u5-008',

@@ -129,18 +129,21 @@ export const MCQS: MCQItem[] = [
   {
     type: 'mcq',
     topic: 'unit-2-force-translational-dynamics',
-    stimulus:
-      '**Figure.** A 2.0 kg block rests on a frictionless ramp inclined at 30° above the horizontal. It is held by a light spring of spring constant 200 N/m, attached to the top of the ramp and parallel to the ramp surface. The block is at rest. ($\\sin 30° = 0.50$, $\\cos 30° = 0.87$; $g = 10\\,\\text{m/s}^2$)',
-    question: 'By how much is the spring stretched from its natural length?',
-    options: ['0.0050 m', '0.050 m', '0.087 m', '0.10 m'],
-    correctAnswer: 1,
-    explanation:
-      'Along the ramp the spring force balances the gravitational component: $kx = mg\\sin 30° = 10$ N, so $x = 10/200 = 0.050$ m. Using $\\cos 30°$ gives 0.087 m, using the full weight gives 0.10 m, and 0.0050 m leaves $g$ out of the weight.',
+    stimulus: '**Figure.** A block rests on a frictionless ramp. It is held in place by a light spring that is parallel to the ramp surface and attached to a post at the top of the ramp. A student slowly raises one end of the ramp, increasing its angle from 20° to 40°, and the block stays at rest relative to the ramp the whole time.',
+    question: 'As the angle increases, how do the stretch of the spring and the normal force on the block change?',
+    options: [
+      'The stretch increases, while the normal force decreases.',
+      'The stretch increases, and the normal force increases.',
+      'The stretch decreases, but the normal force increases.',
+      'The stretch and the normal force both stay the same.',
+    ],
+    correctAnswer: 0,
+    explanation: 'With the block in equilibrium, the spring force balances $mg\\sin\\theta$ along the ramp and the normal force balances $mg\\cos\\theta$ perpendicular to it. Raising the angle increases the first and decreases the second, so the stretch increases and the normal force decreases. The other choices swap the sine and cosine components or assume the split of the weight does not depend on the angle.',
     optionExplanations: [
-      '0.0050 m leaves $g$ out of the weight, using $m\\sin 30° = 1.0$ instead of $mg\\sin 30° = 10$ N for the spring force.',
-      'Along the ramp the spring force balances the gravitational component: $kx = mg\\sin 30° = 10$ N, so $x = 10/200 = 0.050$ m.',
-      '0.087 m uses $mg\\cos 30°$, the component perpendicular to the ramp, which the normal force balances, not the spring.',
-      '0.10 m sets the spring force equal to the full 20 N weight, as for a vertical spring; on the ramp the spring balances only $mg\\sin 30°$.',
+      'Along the ramp the spring balances $mg\\sin\\theta$, which grows with the angle, so the spring stretches more. Perpendicular to the ramp the normal force balances $mg\\cos\\theta$, which shrinks as the ramp gets steeper.',
+      'The spring force does increase, but the normal force balances only the perpendicular component $mg\\cos\\theta$, which decreases as the angle grows. The spring is parallel to the ramp, so it does not press the block into the surface.',
+      'This swaps the components: the spring balances $mg\\sin\\theta$, which increases, and the normal force balances $mg\\cos\\theta$, which decreases.',
+      'The weight is unchanged, but how it splits between the two directions depends on the angle. A steeper ramp puts more of the weight along the ramp, onto the spring, and less into the surface.',
     ],
   },
   {
@@ -441,17 +444,21 @@ export const MCQS: MCQItem[] = [
   {
     type: 'mcq',
     topic: 'unit-4-linear-momentum',
-    question:
-      'Water leaves a hose horizontally at 10 m/s, at a rate of 2.0 kg/s, and strikes a vertical wall. The water does not bounce back; it runs straight down the wall. What is the magnitude of the average horizontal force the water exerts on the wall?',
-    options: ['2.0 N', '20 N', '40 N', '100 N'],
-    correctAnswer: 1,
-    explanation:
-      'Each second the wall stops 2.0 kg of water moving at 10 m/s, removing 20 kg·m/s of horizontal momentum, so the force is 20 N. The value 40 N would apply if the water rebounded at the same speed, 100 N is the rate of kinetic energy delivered ($\\tfrac{1}{2}\\dot{m}v^2$, in watts), and 2.0 N leaves out the speed.',
+    stimulus: 'Two identical 0.20 kg balls are at rest on a frictionless surface, and each is struck once. The force–time graph for ball 1 is a triangle: the force rises from 0 to a peak of 600 N at $t = 0.0050$ s and falls back to 0 at $t = 0.010$ s. The force–time graph for ball 2 is a rectangle: the force is a constant 150 N from $t = 0$ to $t = 0.020$ s.',
+    question: 'How do the balls\' speeds just after they are struck compare?',
+    options: [
+      'They are equal, because the graphs enclose equal areas.',
+      'Ball 1 is faster, because its peak force is four times as large.',
+      'Ball 2 is faster, because its force acts for twice as long.',
+      'Ball 1 is faster, because its average force is twice as large.',
+    ],
+    correctAnswer: 0,
+    explanation: 'The change in momentum equals the impulse, the area under the force–time graph: $\\tfrac{1}{2}(600)(0.010) = 3.0$ N·s for ball 1 and $150(0.020) = 3.0$ N·s for ball 2, so both reach 15 m/s. A larger peak or average force acting for less time, or a smaller force acting for longer, does not by itself give a larger impulse.',
     optionExplanations: [
-      '2.0 N is the mass flow rate in kg/s reported as a force; it leaves out the 10 m/s of speed that each kilogram of water loses.',
-      'Each second the wall stops 2.0 kg of water moving at 10 m/s, removing 20 kg·m/s of horizontal momentum, so the average force is 20 N.',
-      '40 N would apply if the water bounced straight back at 10 m/s, doubling the momentum change; here it runs down the wall and loses only its forward momentum.',
-      '100 is the rate of kinetic energy delivered, $\\tfrac{1}{2}(2.0)(10)^2$, in watts. Force equals the rate of change of momentum, not of energy.',
+      'Each ball\'s change in momentum equals the area under its force–time graph. Ball 1: $\\tfrac{1}{2}(600)(0.010) = 3.0$ N·s; ball 2: $150(0.020) = 3.0$ N·s. Equal impulses on equal masses give the same speed, 15 m/s.',
+      'The peak force alone does not set the change in momentum; the impulse, the area under the curve, does. Ball 1\'s large force acts only briefly, and its area matches ball 2\'s.',
+      'Ball 2\'s force does act twice as long, but it is smaller. The impulse is force times time, and the smaller force exactly offsets the longer time: both areas are 3.0 N·s.',
+      'Ball 1\'s average force, 300 N, is twice ball 2\'s, but it acts for half the time, so the impulses, $300(0.010)$ and $150(0.020)$ N·s, are equal.',
     ],
   },
   {
@@ -650,17 +657,21 @@ export const MCQS: MCQItem[] = [
   {
     type: 'mcq',
     topic: 'unit-7-oscillations',
-    question:
-      'A clockmaker wants a simple pendulum whose period is 2.0 s at a location where $g = 9.8\\,\\text{m/s}^2$. About how long should the pendulum be?',
-    options: ['0.99 m', '3.1 m', '4.0 m', '6.2 m'],
-    correctAnswer: 0,
-    explanation:
-      'From $T = 2\\pi\\sqrt{L/g}$, $L = gT^2/(4\\pi^2) = 9.8(4.0)/39.5 \\approx 0.99$ m. The value 3.1 m is $gT/(2\\pi)$, which forgets to square, 6.2 m uses $2\\pi$ instead of $4\\pi^2$, and 4.0 m comes from $T = \\pi\\sqrt{L/g}$, which drops the factor of 2.',
+    stimulus: 'To measure $g$, a student times small-angle oscillations of a simple pendulum for several string lengths $L$. She plots the square of the period, $T^2$, on the vertical axis against $L$ on the horizontal axis. The best-fit line passes through the origin and has a slope of 4.0 s²/m.',
+    question: 'What value of $g$ do the data give?',
+    options: [
+      '0.10 m/s²',
+      '1.6 m/s²',
+      '4.0 m/s²',
+      '9.9 m/s²',
+    ],
+    correctAnswer: 3,
+    explanation: 'Squaring the period formula gives $T^2 = (4\\pi^2/g)L$, a line through the origin with slope $4\\pi^2/g$. So $g = 4\\pi^2/(4.0\\text{ s}^2/\\text{m}) \\approx 9.9$ m/s². Reading the slope as $g$ gives 4.0, inverting the relation gives 0.10, and leaving the $2\\pi$ unsquared gives 1.6.',
     optionExplanations: [
-      'From $T = 2\\pi\\sqrt{L/g}$, $L = gT^2/(4\\pi^2) = 9.8(4.0)/39.5 \\approx 0.99$ m, which is why a two-second pendulum is about one meter long.',
-      '3.1 m is $gT/(2\\pi)$, which forgets to square both the period and the $2\\pi$ when solving $T = 2\\pi\\sqrt{L/g}$ for $L$.',
-      '4.0 m comes from $T = \\pi\\sqrt{L/g}$, dropping the factor of 2 from the period formula, which makes the computed length four times too long.',
-      '6.2 m squares the period but divides by $2\\pi$ instead of $4\\pi^2$; squaring both sides of $T = 2\\pi\\sqrt{L/g}$ squares the $2\\pi$ as well.',
+      '0.10 m/s² inverts the relation, computing the slope divided by $4\\pi^2$. The slope is $4\\pi^2/g$, so $g$ is $4\\pi^2$ divided by the slope.',
+      '1.6 m/s² divides $2\\pi$ by the slope, forgetting that squaring $T = 2\\pi\\sqrt{L/g}$ also squares the $2\\pi$, giving $T^2 = (4\\pi^2/g)L$.',
+      '4.0 is the slope itself, in s²/m. The slope is not $g$; it equals $4\\pi^2/g$, so its units are the reciprocal of an acceleration\'s.',
+      'Squaring $T = 2\\pi\\sqrt{L/g}$ gives $T^2 = (4\\pi^2/g)L$, so the slope is $4\\pi^2/g$ and $g = 4\\pi^2/4.0 \\approx 9.9$ m/s².',
     ],
   },
 
@@ -719,17 +730,20 @@ export const MCQS: MCQItem[] = [
   {
     type: 'mcq',
     topic: 'unit-8-fluids',
-    question:
-      'A nurse pushes the plunger of a syringe at a steady 0.50 cm/s. The barrel\'s inner cross-sectional area is 2.0 cm², and the needle\'s inner cross-sectional area is 0.010 cm². Treating the liquid as an ideal fluid, how fast does it move through the needle?',
-    options: ['0.0025 cm/s', '0.50 cm/s', '7.07 cm/s', '100 cm/s'],
-    correctAnswer: 3,
-    explanation:
-      'Continuity requires $A_1v_1 = A_2v_2$, so $v_2 = 0.50(2.0)/0.010 = 100$ cm/s. The value 0.50 cm/s assumes the speed is the same everywhere, 7.07 cm/s scales by the square root of the area ratio as if speed depended on the diameter ratio, and 0.0025 cm/s inverts the area ratio.',
+    question: 'Water flows steadily through a horizontal pipe that narrows smoothly, so that its inner diameter at point 2 is half its inner diameter at point 1. Treating the water as an ideal fluid, how do the water\'s speed and pressure at point 2 compare with those at point 1?',
+    options: [
+      '4 times as fast, at lower pressure',
+      '2 times as fast, at lower pressure',
+      '4 times as fast, at higher pressure',
+      '16 times as fast, at lower pressure',
+    ],
+    correctAnswer: 0,
+    explanation: 'The area depends on the diameter squared, so point 2 has one-fourth the area and, by continuity, 4 times the speed. Along a horizontal pipe, Bernoulli\'s equation says the faster-moving water has the lower pressure. A factor of 2 treats speed as scaling with diameter, 16 squares the area ratio, and a higher pressure reverses Bernoulli\'s relation.',
     optionExplanations: [
-      '0.0025 cm/s inverts the area ratio, slowing the liquid in the narrow needle; continuity requires faster flow where the cross-section is smaller.',
-      '0.50 cm/s assumes the speed is the same everywhere, but the same volume per second must pass through a needle with 1/200 of the barrel\'s area.',
-      '7.07 cm/s scales the speed by the square root of the area ratio, which is the diameter ratio, as if speed varied inversely with diameter; continuity uses the area ratio itself, 200.',
-      'Continuity requires $A_1v_1 = A_2v_2$, so $v_2 = 0.50(2.0)/0.010 = 100$ cm/s; the liquid moves much faster in the narrow needle.',
+      'Halving the diameter makes the area one-fourth as large, so continuity, $A_1v_1 = A_2v_2$, makes the speed 4 times as great. In a horizontal pipe, Bernoulli\'s equation then requires lower pressure where the water moves faster.',
+      'A factor of 2 assumes the speed scales with the diameter. The volume flow rate depends on the cross-sectional area, which goes as the diameter squared, so the area drops to one-fourth and the speed quadruples.',
+      'The speed does quadruple, but the water speeds up only because the pressure behind it is higher than the pressure ahead. By Bernoulli\'s equation, faster flow at the same height means lower pressure.',
+      '16 squares the area ratio. Halving the diameter makes the area $(1/2)^2 = 1/4$ as large, so the speed increases by a factor of 4, not 16.',
     ],
   },
   {

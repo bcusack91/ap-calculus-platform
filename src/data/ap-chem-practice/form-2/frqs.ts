@@ -142,7 +142,7 @@ At 298 K, $\\Delta G^\\circ = -67.7$ kJ/mol$_{rxn}$ for this reaction.`,
       },
     ],
     sampleResponse:
-      '(a) ΔS° < 0: 2 mol of gas become 1 mol of gas, so the particles are less dispersed. (b) ln K = 67,700/(8.314 × 298) = 27.3, so K ≈ 7 × 10¹¹. (c)(i) At a higher temperature a larger fraction of collisions have energy ≥ Eₐ, so the reaction is faster. (ii) The catalyst lowers Eₐ for both directions; it speeds up the reaction but does not change K. (d) K_c = [COCl₂]/([CO][Cl₂]). At equilibrium: 0.320 M COCl₂, 0.0800 M CO, 0.0800 M Cl₂, so K_c = 0.320/(0.0800)² = 50. (e) Increases. In 0.500 L, Q_c = 0.640/(0.160)² = 25 < 50, so the reaction proceeds forward. (f) Less than 50, because the forward reaction is exothermic and a higher temperature shifts the equilibrium toward CO and Cl₂.',
+      '(a) ΔS° < 0: 2 mol of gas become 1 mol of gas, so the particles are less dispersed. (b) ln K = 67,700/(8.314 × 298) = 27.3, so K ≈ 7 × 10¹¹. (c)(i) At a higher temperature a larger fraction of collisions have energy ≥ Eₐ, so the reaction is faster. (ii) The catalyst lowers Eₐ for both directions; it speeds up the reaction but does not change K. (d) $K_c$ = [COCl₂]/([CO][Cl₂]). At equilibrium: 0.320 M COCl₂, 0.0800 M CO, 0.0800 M Cl₂, so $K_c$ = 0.320/(0.0800)² = 50. (e) Increases. In 0.500 L, $Q_c$ = 0.640/(0.160)² = 25 < 50, so the reaction proceeds forward. (f) Less than 50, because the forward reaction is exothermic and a higher temperature shifts the equilibrium toward CO and Cl₂.',
   },
 
   /* ---- Q3 LONG: Acid-base + structure + IMF ---- */
@@ -201,7 +201,7 @@ Trimethylamine, $(\\text{CH}_3)_3\\text{N}$, is a weak base responsible for part
       },
     ],
     sampleResponse:
-      '(a) N in the center, single-bonded to three CH₃ groups, with one lone pair on N (26 valence electrons). The geometry around N is trigonal pyramidal. (b) (CH₃)₃N + H₂O ⇌ (CH₃)₃NH⁺ + OH⁻. (c) x²/0.250 = 6.3 × 10⁻⁵, so [OH⁻] = 3.97 × 10⁻³ M, pOH = 2.40, pH = 11.60. (d)(i) 6.25 × 10⁻³ mol ÷ 0.200 M = 31.3 mL. (ii) pOH = pK_b = 4.20, so pH = 9.80. (e) Acidic, because (CH₃)₃NH⁺ is a weak acid that donates H⁺ to water. (f) 1-Propanamine molecules hydrogen bond through their N–H bonds. Trimethylamine has no N–H bond, so its molecules have only dipole–dipole and dispersion attractions, which are weaker; the molar masses are equal, so the hydrogen bonding accounts for the higher boiling point of 1-propanamine.',
+      '(a) N in the center, single-bonded to three CH₃ groups, with one lone pair on N (26 valence electrons). The geometry around N is trigonal pyramidal. (b) (CH₃)₃N + H₂O ⇌ (CH₃)₃NH⁺ + OH⁻. (c) x²/0.250 = 6.3 × 10⁻⁵, so [OH⁻] = 3.97 × 10⁻³ M, pOH = 2.40, pH = 11.60. (d)(i) 6.25 × 10⁻³ mol ÷ 0.200 M = 31.3 mL. (ii) pOH = $pK_b$ = 4.20, so pH = 9.80. (e) Acidic, because (CH₃)₃NH⁺ is a weak acid that donates H⁺ to water. (f) 1-Propanamine molecules hydrogen bond through their N–H bonds. Trimethylamine has no N–H bond, so its molecules have only dipole–dipole and dispersion attractions, which are weaker; the molar masses are equal, so the hydrogen bonding accounts for the higher boiling point of 1-propanamine.',
   },
 
   /* ---- Q4 SHORT: Ionization energy ---- */

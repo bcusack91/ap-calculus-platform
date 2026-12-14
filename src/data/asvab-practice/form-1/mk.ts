@@ -23,7 +23,7 @@ export const MK_ITEMS: AsvabPracticeItem[] = [
     topic: 'asvab-mk-algebra-equations',
     difficulty: 'easy',
     question: 'If $x - 7 = 15$, what is $x$?',
-    options: ['$-8$', '8', '22', '105'],
+    options: ['$-8$', '$8$', '$22$', '$105$'],
     correctAnswer: 2,
     explanation: 'Undo the subtraction by adding 7 to both sides: $x = 15 + 7 = 22$. Check: $22 - 7 = 15$.',
     optionExplanations: [
@@ -99,7 +99,7 @@ export const MK_ITEMS: AsvabPracticeItem[] = [
     topic: 'asvab-mk-algebra-equations',
     difficulty: 'medium',
     question: 'Solve for $x$: $3(x - 2) = 2x + 5$',
-    options: ['$-1$', '$\\frac{11}{5}$', '7', '11'],
+    options: ['$-1$', '$\\frac{11}{5}$', '$7$', '$11$'],
     correctAnswer: 3,
     explanation: 'Distribute: $3x - 6 = 2x + 5$. Subtract $2x$ from both sides: $x - 6 = 5$. Add 6: $x = 11$. Check: $3(9) = 27$ and $2(11) + 5 = 27$.',
     optionExplanations: [
@@ -160,7 +160,7 @@ export const MK_ITEMS: AsvabPracticeItem[] = [
     topic: 'asvab-mk-number-properties',
     difficulty: 'medium',
     question: 'What is the value of $\\dfrac{(2^3)^2}{2^4}$?',
-    options: ['$\\frac{1}{4}$', '2', '4', '32'],
+    options: ['$\\frac{1}{4}$', '$2$', '$4$', '$32$'],
     correctAnswer: 2,
     explanation: 'A power of a power multiplies the exponents: $(2^3)^2 = 2^6$. Dividing subtracts exponents: $2^6 \\div 2^4 = 2^2 = 4$.',
     optionExplanations: [
@@ -205,7 +205,7 @@ export const MK_ITEMS: AsvabPracticeItem[] = [
     topic: 'asvab-mk-geometry-measurement',
     difficulty: 'hard',
     question: 'What is the distance between the points $(-2, 1)$ and $(4, 9)$ on a coordinate plane?',
-    options: ['$\\sqrt{68}$', '10', '14', '100'],
+    options: ['$\\sqrt{68}$', '$10$', '$14$', '$100$'],
     correctAnswer: 1,
     explanation: 'The horizontal change is $4 - (-2) = 6$ and the vertical change is $9 - 1 = 8$. By the Pythagorean theorem, distance $= \\sqrt{6^2 + 8^2} = \\sqrt{100} = 10$.',
     optionExplanations: [

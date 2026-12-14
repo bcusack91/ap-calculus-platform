@@ -215,7 +215,7 @@ export const EXIT_POOL: LessonExitItem[] = [
     part: 2,
   },
   {
-    question: `Enzyme P has kcat = 100 s^-1 and Km = 0.1 mM; enzyme Q has kcat = 1000 s^-1 and Km = 5 mM. When substrate is scarce, which enzyme performs better, and why?`,
+    question: `Enzyme P has kcat = 100 $\\text{s}^{-1}$ and Km = 0.1 mM; enzyme Q has kcat = 1000 $\\text{s}^{-1}$ and Km = 5 mM. When substrate is scarce, which enzyme performs better, and why?`,
     options: [
       `Q, because its kcat is ten times higher than P's`,
       `P, since kcat/Km is 1000 versus 200 for Q`,

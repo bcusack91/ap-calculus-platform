@@ -5,7 +5,7 @@ import { FRQS } from './frqs'
 export const config: FullLengthExamConfig = {
   subject: 'AP Computer Science A',
   description:
-    'Full-length practice exam modeled on the official College Board AP Computer Science A exam (2025–26 course). 42 Java multiple-choice questions covering objects and methods, selection and iteration, class creation, and data collections (arrays, ArrayList, 2D arrays, text files, wrapper classes, searching, sorting, and recursion), plus 4 free-response questions: Methods & Control Structures, Class Design, Data Analysis with ArrayList, and 2D Array. All Java code follows the AP CSA Java Quick Reference.',
+    'Full-length practice exam modeled on the official College Board AP Computer Science A exam in the May 2027 format. 42 Java multiple-choice questions covering objects and methods, selection and iteration, class creation, and data collections (arrays, ArrayList, 2D arrays, text files, wrapper classes, searching, sorting, and recursion), plus 4 free-response questions: Methods & Control Structures, Class Design, Data Analysis with ArrayList, and 2D Array. All Java code follows the AP CSA Java Quick Reference.',
   backLink: { href: '/ap-computer-science-a', label: 'AP Computer Science A' },
   ctaLinks: [
     { href: '/ap-csa-diagnostic', label: 'Diagnostic Test' },

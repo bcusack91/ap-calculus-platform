@@ -32,7 +32,7 @@ export const gapsWave2Questions: McatBankQuestion[] = [
     ],
     "correctAnswer": 2,
     "explanation": "The monoamine hypothesis holds that depression involves reduced serotonin and norepinephrine signaling, which is why reuptake inhibitors help. Excess dopamine is the classic account of schizophrenia's positive symptoms, and no monoamine theory of depression rests on elevated hippocampal acetylcholine.",
-    "difficulty": "medium"
+    "difficulty": "easy"
   },
   {
     "subtopicSlug": "mcat-psych-disorders-mcat",
@@ -45,7 +45,7 @@ export const gapsWave2Questions: McatBankQuestion[] = [
     ],
     "correctAnswer": 0,
     "explanation": "MDD shows a roughly 2:1 female-to-male prevalence ratio beginning in adolescence. Prevalence is not doubled in the elderly, and equal rates between the sexes better describe bipolar disorder.",
-    "difficulty": "medium"
+    "difficulty": "easy"
   },
   {
     "subtopicSlug": "mcat-psych-disorders-mcat",
@@ -58,7 +58,7 @@ export const gapsWave2Questions: McatBankQuestion[] = [
     ],
     "correctAnswer": 3,
     "explanation": "The therapeutic lag implies that slow adaptive changes such as receptor downregulation and increased neurogenesis, not the acute rise in synaptic serotonin, drive improvement. Serotonin is elevated, not depleted, so immediate depletion contradicts the drug's mechanism.",
-    "difficulty": "hard"
+    "difficulty": "medium"
   },
   {
     "subtopicSlug": "mcat-psych-disorders-mcat",
@@ -97,7 +97,7 @@ export const gapsWave2Questions: McatBankQuestion[] = [
     ],
     "correctAnswer": 0,
     "explanation": "Manic patients feel rested and energetic after only a few hours of sleep, which distinguishes mania from insomnia, where the person wants sleep and feels exhausted without it.",
-    "difficulty": "medium"
+    "difficulty": "easy"
   },
   {
     "subtopicSlug": "mcat-psych-disorders-mcat",
@@ -123,7 +123,7 @@ export const gapsWave2Questions: McatBankQuestion[] = [
     ],
     "correctAnswer": 1,
     "explanation": "Negative symptoms represent diminished normal functions: blunted emotion, avolition, and social withdrawal. Delusions, hallucinations, and disorganized speech add abnormal experiences, so they count as positive symptoms.",
-    "difficulty": "medium"
+    "difficulty": "easy"
   },
   {
     "subtopicSlug": "mcat-psych-disorders-mcat",
@@ -136,7 +136,7 @@ export const gapsWave2Questions: McatBankQuestion[] = [
     ],
     "correctAnswer": 0,
     "explanation": "Overactive mesolimbic dopamine transmission is the classic explanation for hallucinations and delusions, supported by the efficacy of dopamine-blocking antipsychotics. Dopamine loss in the nigrostriatal tract produces Parkinson disease, and forebrain acetylcholine loss is associated with Alzheimer disease.",
-    "difficulty": "medium"
+    "difficulty": "easy"
   },
   {
     "subtopicSlug": "mcat-psych-disorders-mcat",
@@ -149,7 +149,7 @@ export const gapsWave2Questions: McatBankQuestion[] = [
     ],
     "correctAnswer": 2,
     "explanation": "The refined dopamine hypothesis pairs mesolimbic hyperactivity, which drives positive symptoms, with mesocortical (prefrontal) hypoactivity, which drives negative and cognitive symptoms. Globally excessive dopamine cannot explain why D2 blockers help positive symptoms but do little for negative ones.",
-    "difficulty": "hard"
+    "difficulty": "easy"
   },
   {
     "subtopicSlug": "mcat-psych-disorders-mcat",
@@ -162,7 +162,7 @@ export const gapsWave2Questions: McatBankQuestion[] = [
     ],
     "correctAnswer": 1,
     "explanation": "First-generation agents like haloperidol antagonize D2 receptors, which relieves positive symptoms but produces motor side effects via the nigrostriatal pathway. Blockade of 5-HT2A receptors is the feature added by atypical antipsychotics, not the core mechanism of typicals.",
-    "difficulty": "medium"
+    "difficulty": "easy"
   },
   {
     "subtopicSlug": "mcat-psych-disorders-mcat",
@@ -188,7 +188,7 @@ export const gapsWave2Questions: McatBankQuestion[] = [
     ],
     "correctAnswer": 0,
     "explanation": "Recurrent unexpected attacks plus a month of anticipatory worry or behavior change defines panic disorder. Hyperthyroidism can mimic the attacks but would show thyroid signs and abnormal labs, and a phobia's attacks are cued by one feared object rather than arriving out of the blue.",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "subtopicSlug": "mcat-psych-disorders-mcat",
@@ -214,7 +214,7 @@ export const gapsWave2Questions: McatBankQuestion[] = [
     ],
     "correctAnswer": 1,
     "explanation": "Panic attacks are surges of sympathetic (fight-or-flight) arousal, often with fear of dying or losing control. Parasympathetic activity produces the opposite rest-and-digest profile, slowing the heart rather than racing it.",
-    "difficulty": "medium"
+    "difficulty": "easy"
   },
   {
     "subtopicSlug": "mcat-psych-disorders-mcat",
@@ -253,7 +253,7 @@ export const gapsWave2Questions: McatBankQuestion[] = [
     ],
     "correctAnswer": 3,
     "explanation": "OCD is linked to an overactive cortico-striato-thalamo-cortical loop running through the orbitofrontal cortex and caudate. The hippocampal and entorhinal pair serves memory and the occipital pair serves vision, so neither belongs to the OCD circuit.",
-    "difficulty": "hard"
+    "difficulty": "easy"
   },
   {
     "subtopicSlug": "mcat-psych-disorders-mcat",
@@ -266,7 +266,7 @@ export const gapsWave2Questions: McatBankQuestion[] = [
     ],
     "correctAnswer": 1,
     "explanation": "Trauma symptoms lasting 3 days to 1 month define acute stress disorder; post-traumatic stress disorder requires the symptoms to persist beyond one month. The duration, not the symptom content, separates the two diagnoses.",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "subtopicSlug": "mcat-psych-disorders-mcat",
@@ -279,7 +279,7 @@ export const gapsWave2Questions: McatBankQuestion[] = [
     ],
     "correctAnswer": 0,
     "explanation": "PTSD combines intrusions such as flashbacks and nightmares, avoidance of reminders, negative mood changes, and hyperarousal such as exaggerated startle. Obsessions with compulsions belong to OCD, and hallucinations with flat affect point to schizophrenia.",
-    "difficulty": "medium"
+    "difficulty": "easy"
   },
   {
     "subtopicSlug": "mcat-psych-disorders-mcat",
@@ -292,7 +292,7 @@ export const gapsWave2Questions: McatBankQuestion[] = [
     ],
     "correctAnswer": 2,
     "explanation": "Illness anxiety disorder is defined by preoccupation with having a disease when somatic symptoms are absent or mild. Somatic symptom disorder is the closer trap, but it requires distressing physical symptoms to be actually present and prominent, and factitious disorder requires deliberate deception.",
-    "difficulty": "hard"
+    "difficulty": "medium"
   },
   {
     "subtopicSlug": "mcat-psych-disorders-mcat",
@@ -305,7 +305,7 @@ export const gapsWave2Questions: McatBankQuestion[] = [
     ],
     "correctAnswer": 1,
     "explanation": "Conversion disorder (functional neurological symptom disorder) features neurological symptoms such as blindness or paralysis that are incompatible with recognized pathology, often following a stressor and produced without conscious intent. Malingering means deliberate faking for external gain and factitious disorder means deliberate faking to occupy the sick role, so neither fits symptoms produced unintentionally.",
-    "difficulty": "hard"
+    "difficulty": "medium"
   },
   {
     "subtopicSlug": "mcat-psych-disorders-mcat",
@@ -318,7 +318,7 @@ export const gapsWave2Questions: McatBankQuestion[] = [
     ],
     "correctAnswer": 3,
     "explanation": "The presence of two or more distinct personality states with memory gaps is understood as a dissociative response to overwhelming early trauma, usually chronic abuse. Head trauma causes amnesia through tissue damage, not the distinct identity states seen in this disorder.",
-    "difficulty": "medium"
+    "difficulty": "easy"
   },
   {
     "subtopicSlug": "mcat-psych-disorders-mcat",
@@ -357,7 +357,7 @@ export const gapsWave2Questions: McatBankQuestion[] = [
     ],
     "correctAnswer": 1,
     "explanation": "These four form the dramatic/erratic cluster, marked by emotional volatility and impulsivity. Anxious and inhibited describes the cluster holding avoidant, dependent, and obsessive-compulsive personality disorders, and odd or suspicious describes the paranoid-schizoid-schizotypal cluster.",
-    "difficulty": "medium"
+    "difficulty": "easy"
   },
   {
     "subtopicSlug": "mcat-psych-disorders-mcat",
@@ -370,7 +370,7 @@ export const gapsWave2Questions: McatBankQuestion[] = [
     ],
     "correctAnswer": 3,
     "explanation": "Borderline personality disorder features abandonment fear, identity instability, and splitting between idealizing and devaluing others. Paranoid personality disorder also strains relationships, but through pervasive distrust rather than fear of being left.",
-    "difficulty": "medium"
+    "difficulty": "easy"
   },
   {
     "subtopicSlug": "mcat-psych-disorders-mcat",
@@ -383,7 +383,7 @@ export const gapsWave2Questions: McatBankQuestion[] = [
     ],
     "correctAnswer": 0,
     "explanation": "Avoidant individuals long for connection but withdraw out of fear of criticism, whereas schizoid individuals feel no desire for closeness and are content alone. Odd beliefs and magical thinking point to schizotypal personality disorder, and entitlement points to narcissistic.",
-    "difficulty": "hard"
+    "difficulty": "medium"
   },
   {
     "subtopicSlug": "mcat-psych-disorders-mcat",
@@ -461,7 +461,7 @@ export const gapsWave2Questions: McatBankQuestion[] = [
     ],
     "correctAnswer": 1,
     "explanation": "Many depressed patients show cortisol hypersecretion and non-suppression on the dexamethasone test, indicating impaired negative feedback in the HPA axis. Chronically low cortisol is the pattern more often reported in PTSD, making it the reversed trap.",
-    "difficulty": "hard"
+    "difficulty": "easy"
   },
   {
     "subtopicSlug": "mcat-psych-disorders-mcat",
@@ -474,7 +474,7 @@ export const gapsWave2Questions: McatBankQuestion[] = [
     ],
     "correctAnswer": 3,
     "explanation": "Sustained glucocorticoid (stress hormone) elevation is neurotoxic to hippocampal neurons, linking chronic stress to the volume loss seen on imaging. Demyelination is the mechanism of disorders such as multiple sclerosis, not of stress-related atrophy.",
-    "difficulty": "hard"
+    "difficulty": "medium"
   },
   {
     "subtopicSlug": "mcat-psych-disorders-mcat",
@@ -487,7 +487,7 @@ export const gapsWave2Questions: McatBankQuestion[] = [
     ],
     "correctAnswer": 0,
     "explanation": "Benzodiazepines potentiate chloride influx through GABA-A receptors, increasing neural inhibition and calming arousal. Stimulating norepinephrine would do the opposite, amplifying the sympathetic symptoms of anxiety.",
-    "difficulty": "medium"
+    "difficulty": "easy"
   },
   {
     "subtopicSlug": "mcat-psych-disorders-mcat",
@@ -500,7 +500,7 @@ export const gapsWave2Questions: McatBankQuestion[] = [
     ],
     "correctAnswer": 3,
     "explanation": "Exposure therapy extinguishes the conditioned fear response and is the treatment of choice for specific phobias. Free association is a psychoanalytic technique aimed at unconscious conflict, not a first-line evidence-based phobia treatment.",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "subtopicSlug": "mcat-psych-disorders-mcat",
@@ -513,7 +513,7 @@ export const gapsWave2Questions: McatBankQuestion[] = [
     ],
     "correctAnswer": 1,
     "explanation": "CBT targets distorted automatic thoughts and the behaviors that maintain them, combining cognitive restructuring with behavioral activation. Uncovering repressed memories is the psychodynamic approach and unconditional positive regard is the humanistic one, each working from a different theory of symptom origin.",
-    "difficulty": "medium"
+    "difficulty": "easy"
   },
   {
     "subtopicSlug": "mcat-psych-disorders-mcat",
@@ -526,7 +526,7 @@ export const gapsWave2Questions: McatBankQuestion[] = [
     ],
     "correctAnswer": 2,
     "explanation": "SSRIs block the presynaptic transporter (SERT), leaving more serotonin in the cleft to act on receptors. Inhibiting monoamine oxidase is the mechanism of MAOIs, which raise monoamines by preventing their breakdown rather than their reuptake.",
-    "difficulty": "hard"
+    "difficulty": "medium"
   },
   {
     "subtopicSlug": "mcat-physics-mechanics-fluids-mcat",
@@ -552,7 +552,7 @@ export const gapsWave2Questions: McatBankQuestion[] = [
     ],
     "correctAnswer": 1,
     "explanation": "Clinical pressures are gauge pressures, read relative to atmospheric pressure rather than from vacuum, so the absolute value here would be roughly 880 mmHg. 120 mmHg is about 16 kPa, far more than 120 Pa.",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "subtopicSlug": "mcat-physics-mechanics-fluids-mcat",
@@ -565,7 +565,7 @@ export const gapsWave2Questions: McatBankQuestion[] = [
     ],
     "correctAnswer": 2,
     "explanation": "Apparent weight = true weight − buoyant force = 5 − 2 = 3 N. The buoyant force equals the weight of displaced water (2 N); adding instead of subtracting gives the 7 N trap.",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "subtopicSlug": "mcat-physics-mechanics-fluids-mcat",
@@ -578,7 +578,7 @@ export const gapsWave2Questions: McatBankQuestion[] = [
     ],
     "correctAnswer": 3,
     "explanation": "For floating, submerged fraction = object density / fluid density = 600/1000 = 60%. The 40% trap is the fraction ABOVE water.",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "subtopicSlug": "mcat-physics-mechanics-fluids-mcat",
@@ -591,7 +591,7 @@ export const gapsWave2Questions: McatBankQuestion[] = [
     ],
     "correctAnswer": 2,
     "explanation": "Continuity: $A_1 v_1 = A_2 v_2$, so $v_2 = (4 \\times 2)/2 = 4$ m/s. Halving the area doubles the speed; 1 m/s inverts the ratio.",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "subtopicSlug": "mcat-physics-mechanics-fluids-mcat",
@@ -604,7 +604,7 @@ export const gapsWave2Questions: McatBankQuestion[] = [
     ],
     "correctAnswer": 3,
     "explanation": "Area scales as $r^2$, so half the radius means one-quarter the area, and continuity requires speed to rise 4-fold. The 0.25 trap is the area factor itself; 2 assumes area scales linearly with radius.",
-    "difficulty": "hard"
+    "difficulty": "medium"
   },
   {
     "subtopicSlug": "mcat-physics-mechanics-fluids-mcat",
@@ -617,7 +617,7 @@ export const gapsWave2Questions: McatBankQuestion[] = [
     ],
     "correctAnswer": 1,
     "explanation": "Continuity forces the speed up in the throat, and Bernoulli's principle then requires the pressure to drop. Faster flow with higher pressure would violate energy conservation along the streamline.",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "subtopicSlug": "mcat-physics-mechanics-fluids-mcat",
@@ -656,7 +656,7 @@ export const gapsWave2Questions: McatBankQuestion[] = [
     ],
     "correctAnswer": 2,
     "explanation": "Poiseuille flow is inversely proportional to viscosity, so half the viscosity doubles the flow. Quadrupling would require viscosity to fall to one quarter.",
-    "difficulty": "medium"
+    "difficulty": "easy"
   },
   {
     "subtopicSlug": "mcat-physics-mechanics-fluids-mcat",
@@ -695,7 +695,7 @@ export const gapsWave2Questions: McatBankQuestion[] = [
     ],
     "correctAnswer": 2,
     "explanation": "Specific gravity is density relative to water ($1000\\ \\text{kg/m}^3$), so $13.6 \\times 1000 = 13{,}600\\ \\text{kg/m}^3$. The other values are factor-of-ten slips.",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "subtopicSlug": "mcat-physics-mechanics-fluids-mcat",
@@ -708,7 +708,7 @@ export const gapsWave2Questions: McatBankQuestion[] = [
     ],
     "correctAnswer": 2,
     "explanation": "With equal volumes, densities average directly: (0.8 + 1.2)/2 = 1.0. The 0.96 trap is the harmonic mean, which applies to equal MASSES, not equal volumes.",
-    "difficulty": "hard"
+    "difficulty": "medium"
   },
   {
     "subtopicSlug": "mcat-physics-mechanics-fluids-mcat",
@@ -734,7 +734,7 @@ export const gapsWave2Questions: McatBankQuestion[] = [
     ],
     "correctAnswer": 0,
     "explanation": "Reynolds number scales with density, speed, and diameter and inversely with viscosity; turbulence appears when it is large. High viscosity and low speed both push the flow toward laminar.",
-    "difficulty": "hard"
+    "difficulty": "easy"
   },
   {
     "subtopicSlug": "mcat-physics-mechanics-fluids-mcat",
@@ -773,7 +773,7 @@ export const gapsWave2Questions: McatBankQuestion[] = [
     ],
     "correctAnswer": 3,
     "explanation": "One atmosphere is 760 mmHg — the height at which the mercury column's weight per area equals atmospheric pressure. 380 mm would be half an atmosphere.",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "subtopicSlug": "mcat-physics-mechanics-fluids-mcat",
@@ -812,7 +812,7 @@ export const gapsWave2Questions: McatBankQuestion[] = [
     ],
     "correctAnswer": 1,
     "explanation": "Flow rate = volume/time = 300/60 = 5 mL/s. The other choices are factor-of-ten errors.",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "subtopicSlug": "mcat-physics-mechanics-fluids-mcat",
@@ -890,7 +890,7 @@ export const gapsWave2Questions: McatBankQuestion[] = [
     ],
     "correctAnswer": 0,
     "explanation": "Six hours is three half-lives: 80 → 40 → 20 → 10 mg. The 60 mg trap subtracts linearly (80 minus a quarter per interval) instead of halving.",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "subtopicSlug": "mcat-physics-atomic-nuclear-mcat",
@@ -903,7 +903,7 @@ export const gapsWave2Questions: McatBankQuestion[] = [
     ],
     "correctAnswer": 2,
     "explanation": "$1/32 = (1/2)^5$, so five half-lives have passed: $5 \\times 4 = 20$ days. The 32-day trap multiplies half-life by the denominator's value rather than the number of halvings.",
-    "difficulty": "hard"
+    "difficulty": "medium"
   },
   {
     "subtopicSlug": "mcat-physics-atomic-nuclear-mcat",
@@ -942,7 +942,7 @@ export const gapsWave2Questions: McatBankQuestion[] = [
     ],
     "correctAnswer": 2,
     "explanation": "Losing a proton's charge as a positron lowers the atomic number by one; the proton becomes a neutron, so the mass number is unchanged. Raising the atomic number with mass fixed describes beta-minus decay instead.",
-    "difficulty": "medium"
+    "difficulty": "easy"
   },
   {
     "subtopicSlug": "mcat-physics-atomic-nuclear-mcat",
@@ -955,7 +955,7 @@ export const gapsWave2Questions: McatBankQuestion[] = [
     ],
     "correctAnswer": 2,
     "explanation": "Capturing an inner-shell electron converts a proton to a neutron — exactly the positron-emission result (atomic number down one, mass number unchanged), just without emitting antimatter.",
-    "difficulty": "medium"
+    "difficulty": "easy"
   },
   {
     "subtopicSlug": "mcat-physics-atomic-nuclear-mcat",
@@ -968,7 +968,7 @@ export const gapsWave2Questions: McatBankQuestion[] = [
     ],
     "correctAnswer": 3,
     "explanation": "A gamma ray is a high-energy photon released as an excited nucleus relaxes — no particles leave, so both the atomic number and the mass number stay exactly where they were.",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "subtopicSlug": "mcat-physics-atomic-nuclear-mcat",
@@ -981,7 +981,7 @@ export const gapsWave2Questions: McatBankQuestion[] = [
     ],
     "correctAnswer": 0,
     "explanation": "Mass number drops by 4 (238 → 234) and atomic number by 2 (92 → 90) — the signature of an alpha particle. A beta particle would leave A unchanged.",
-    "difficulty": "medium"
+    "difficulty": "easy"
   },
   {
     "subtopicSlug": "mcat-physics-atomic-nuclear-mcat",
@@ -1007,7 +1007,7 @@ export const gapsWave2Questions: McatBankQuestion[] = [
     ],
     "correctAnswer": 0,
     "explanation": "The pair's rest mass converts entirely to two 511 keV gamma photons emitted in opposite directions, which conserves momentum; detecting them in coincidence localizes the tracer. A single photon could not conserve momentum.",
-    "difficulty": "hard"
+    "difficulty": "easy"
   },
   {
     "subtopicSlug": "mcat-physics-atomic-nuclear-mcat",
@@ -1033,7 +1033,7 @@ export const gapsWave2Questions: McatBankQuestion[] = [
     ],
     "correctAnswer": 0,
     "explanation": "A bound nucleus has LESS mass than its free nucleons; that mass defect times $c^2$ is the energy needed to pull it apart. Electron energies are chemistry-scale, orders of magnitude smaller.",
-    "difficulty": "medium"
+    "difficulty": "easy"
   },
   {
     "subtopicSlug": "mcat-physics-atomic-nuclear-mcat",
@@ -1046,7 +1046,7 @@ export const gapsWave2Questions: McatBankQuestion[] = [
     ],
     "correctAnswer": 3,
     "explanation": "Reactions that move nuclei toward the binding-energy-per-nucleon maximum, around iron-56, release the difference. Moving away from the peak in either direction costs energy instead.",
-    "difficulty": "hard"
+    "difficulty": "medium"
   },
   {
     "subtopicSlug": "mcat-physics-atomic-nuclear-mcat",
@@ -1111,7 +1111,7 @@ export const gapsWave2Questions: McatBankQuestion[] = [
     ],
     "correctAnswer": 2,
     "explanation": "Internally there is no dead skin layer to absorb them: the large charge and mass produce dense local ionization, concentrating damage in a small volume of living cells. Their range is short rather than long — that is exactly the problem.",
-    "difficulty": "hard"
+    "difficulty": "medium"
   },
   {
     "subtopicSlug": "mcat-physics-atomic-nuclear-mcat",
@@ -1150,7 +1150,7 @@ export const gapsWave2Questions: McatBankQuestion[] = [
     ],
     "correctAnswer": 2,
     "explanation": "Neutrons = A − Z = 14 − 6 = 8. The 6 trap is the proton count; 14 is the mass number itself.",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "subtopicSlug": "mcat-physics-atomic-nuclear-mcat",
@@ -1176,7 +1176,7 @@ export const gapsWave2Questions: McatBankQuestion[] = [
     ],
     "correctAnswer": 0,
     "explanation": "A transition absorbs exactly the photon energy it would emit going the other way — the level spacing is identical in both directions, so the line positions coincide.",
-    "difficulty": "hard"
+    "difficulty": "medium"
   },
   {
     "subtopicSlug": "mcat-physics-atomic-nuclear-mcat",
@@ -1189,7 +1189,7 @@ export const gapsWave2Questions: McatBankQuestion[] = [
     ],
     "correctAnswer": 2,
     "explanation": "$E = hf$ is linear in frequency, so double the frequency means double the energy. The period halves rather than doubles, and quadrupling would require energy to scale with the square of frequency.",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "subtopicSlug": "mcat-physics-atomic-nuclear-mcat",
@@ -1228,7 +1228,7 @@ export const gapsWave2Questions: McatBankQuestion[] = [
     ],
     "correctAnswer": 1,
     "explanation": "$KE_{max} = hf - \\phi = 5 - 2 = 3$ eV. The 7 eV trap adds the work function; 2 eV is the work function itself.",
-    "difficulty": "hard"
+    "difficulty": "medium"
   },
   {
     "subtopicSlug": "mcat-physics-atomic-nuclear-mcat",
@@ -1306,7 +1306,7 @@ export const gapsWave2Questions: McatBankQuestion[] = [
     ],
     "correctAnswer": 0,
     "explanation": "Decay is a nuclear process; temperature, pressure, and chemical bonding perturb electrons rather than the nucleus, so the half-life is essentially invariant (electron capture shows only minuscule chemical effects).",
-    "difficulty": "medium"
+    "difficulty": "easy"
   },
   {
     "subtopicSlug": "mcat-physics-atomic-nuclear-mcat",
@@ -1319,7 +1319,7 @@ export const gapsWave2Questions: McatBankQuestion[] = [
     ],
     "correctAnswer": 1,
     "explanation": "One becquerel is one decay per second. Activity equals the decay constant times the number of remaining atoms, so it falls with the same half-life as the atom count.",
-    "difficulty": "medium"
+    "difficulty": "easy"
   },
   {
     "subtopicSlug": "mcat-physics-atomic-nuclear-mcat",
@@ -1358,7 +1358,7 @@ export const gapsWave2Questions: McatBankQuestion[] = [
     ],
     "correctAnswer": 3,
     "explanation": "Physiological iodine uptake concentrates the isotope in the gland, and beta particles travel only millimeters in tissue, so the dose is deposited locally. Gamma rays are emitted as well but are not aimed at anything, and I-131 emits no alpha particles.",
-    "difficulty": "hard"
+    "difficulty": "medium"
   },
   {
     "subtopicSlug": "mcat-physics-atomic-nuclear-mcat",
@@ -1384,7 +1384,7 @@ export const gapsWave2Questions: McatBankQuestion[] = [
     ],
     "correctAnswer": 2,
     "explanation": "$v = f\\lambda = 50 \\times 4 = 200$ m/s.",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "subtopicSlug": "mcat-physics-waves-sound-mcat",
@@ -1397,7 +1397,7 @@ export const gapsWave2Questions: McatBankQuestion[] = [
     ],
     "correctAnswer": 0,
     "explanation": "Period is the reciprocal of frequency: $T = 1/f = 1/250 = 0.004$ s. 0.04 s and 0.0004 s are decimal-place slips; 0.25 s is the period of a 4 Hz vibration.",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "subtopicSlug": "mcat-physics-waves-sound-mcat",
@@ -1449,7 +1449,7 @@ export const gapsWave2Questions: McatBankQuestion[] = [
     ],
     "correctAnswer": 3,
     "explanation": "String harmonics are integer multiples of the fundamental: $f_2 = 2f_1 = 200$ Hz.",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "subtopicSlug": "mcat-physics-waves-sound-mcat",
@@ -1475,7 +1475,7 @@ export const gapsWave2Questions: McatBankQuestion[] = [
     ],
     "correctAnswer": 1,
     "explanation": "A receding observer crosses wavefronts less often each second, so the observed frequency drops below the emitted one.",
-    "difficulty": "medium"
+    "difficulty": "easy"
   },
   {
     "subtopicSlug": "mcat-physics-waves-sound-mcat",
@@ -1514,7 +1514,7 @@ export const gapsWave2Questions: McatBankQuestion[] = [
     ],
     "correctAnswer": 1,
     "explanation": "$v = \\sqrt{B/\\rho}$ — stiffer media speed sound up, denser media slow it down.",
-    "difficulty": "medium"
+    "difficulty": "easy"
   },
   {
     "subtopicSlug": "mcat-physics-waves-sound-mcat",
@@ -1527,7 +1527,7 @@ export const gapsWave2Questions: McatBankQuestion[] = [
     ],
     "correctAnswer": 3,
     "explanation": "Each 10 dB is a factor of 10 in intensity, so 30 dB is $10^{3} = 1000$; $10^{4}$ would be a 40 dB increase.",
-    "difficulty": "easy"
+    "difficulty": "medium"
   },
   {
     "subtopicSlug": "mcat-physics-waves-sound-mcat",
@@ -1540,7 +1540,7 @@ export const gapsWave2Questions: McatBankQuestion[] = [
     ],
     "correctAnswer": 3,
     "explanation": "The difference is 20 dB, and each 10 dB is a factor of 10 in intensity: $10^{2} = 100$. A factor of 1000 would need a 30 dB gap.",
-    "difficulty": "hard"
+    "difficulty": "medium"
   },
   {
     "subtopicSlug": "mcat-physics-waves-sound-mcat",
@@ -1605,7 +1605,7 @@ export const gapsWave2Questions: McatBankQuestion[] = [
     ],
     "correctAnswer": 1,
     "explanation": "Polarization selects one transverse oscillation direction, so only transverse waves like light qualify; sound in air is longitudinal.",
-    "difficulty": "medium"
+    "difficulty": "easy"
   },
   {
     "subtopicSlug": "mcat-physics-waves-sound-mcat",
@@ -1631,7 +1631,7 @@ export const gapsWave2Questions: McatBankQuestion[] = [
     ],
     "correctAnswer": 1,
     "explanation": "A path difference of a half-integer number of wavelengths ($\\lambda/2, 3\\lambda/2, \\ldots$) puts the waves $180°$ out of phase, so they cancel.",
-    "difficulty": "hard"
+    "difficulty": "medium"
   },
   {
     "subtopicSlug": "mcat-physics-waves-sound-mcat",
@@ -1670,7 +1670,7 @@ export const gapsWave2Questions: McatBankQuestion[] = [
     ],
     "correctAnswer": 3,
     "explanation": "Closed pipes resonate only at odd harmonics, so the resonance after $f_1 = 100$ Hz is $3f_1 = 300$ Hz.",
-    "difficulty": "hard"
+    "difficulty": "medium"
   },
   {
     "subtopicSlug": "mcat-physics-waves-sound-mcat",
@@ -1683,6 +1683,6 @@ export const gapsWave2Questions: McatBankQuestion[] = [
     ],
     "correctAnswer": 0,
     "explanation": "$\\lambda = v/f = 340/20{,}000 = 0.017$ m, or 1.7 cm. The 20 Hz lower limit gives 17 m — a thousandfold wavelength range.",
-    "difficulty": "hard"
+    "difficulty": "medium"
   }
 ]

@@ -1,0 +1,15 @@
+[
+  {
+    "id": "sat-agreement-new-1",
+    "question": "Many species of octopus can change the color and texture of their skin in a fraction of a second. The common octopus, for example, can match the rough surface of a coral reef by raising small bumps on ______ skin, making itself nearly invisible to predators.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "its",
+      "their",
+      "it's",
+      "its'"
+    ],
+    "correctIndex": 0,
+    "explanation": "The pronoun refers to \"the common octopus,\" a singular noun, so the singular possessive \"its\" is correct. \"Their\" is plural (it echoes the plural \"species\" in the first sentence), \"it's\" means \"it is,\" and \"its'\" is not a word.",
+    "difficulty": "easy"
+  }
+]

@@ -248,23 +248,13 @@ export const AP_REFERENCE_SHEETS: Record<string, APReferenceSheet> = {
         ],
       },
       {
-        title: 'Waves & Sound',
+        title: 'Fluid Mechanics',
         items: [
-          '$v = f\\lambda$',
-          '$f_{beat} = |f_1 - f_2|$',
-          'Open pipe: $f_n = nv/(2L)$  (n = 1, 2, 3, …)',
-          'Closed pipe: $f_n = nv/(4L)$  (n = 1, 3, 5, …)',
-        ],
-      },
-      {
-        title: 'Electrostatics & Circuits',
-        items: [
-          '$F_E = kq_1 q_2/r^2$  (Coulomb\'s Law)',
-          '$I = \\Delta Q/\\Delta t$  (current)',
-          '$V = IR$  (Ohm\'s Law)',
-          '$P = IV = I^2 R = V^2/R$',
-          'Series: $R_{total} = R_1 + R_2 + \\ldots$',
-          'Parallel: $1/R_{total} = 1/R_1 + 1/R_2 + \\ldots$',
+          '$P = F/A$  (pressure)',
+          '$P = P_0 + \\rho gh$  (fluid pressure at depth)',
+          '$F_{buoyant} = \\rho_{fluid} \\cdot V_{displaced} \\cdot g$  (Archimedes\' principle)',
+          '$A_1 v_1 = A_2 v_2$  (continuity equation)',
+          '$P_1 + \\frac{1}{2}\\rho v_1^2 + \\rho gy_1 = P_2 + \\frac{1}{2}\\rho v_2^2 + \\rho gy_2$  (Bernoulli\'s equation)',
         ],
       },
       {
@@ -283,16 +273,6 @@ export const AP_REFERENCE_SHEETS: Record<string, APReferenceSheet> = {
     courseName: 'AP Physics 2',
     emoji: '⚛️',
     sections: [
-      {
-        title: 'Fluid Mechanics',
-        items: [
-          '$P = F/A$  (pressure)',
-          '$P = P_0 + \\rho gh$  (fluid pressure at depth)',
-          '$F_{buoyant} = \\rho_{fluid} \\cdot V_{displaced} \\cdot g$  (Archimedes\' principle)',
-          '$A_1 v_1 = A_2 v_2$  (continuity equation)',
-          '$P_1 + \\frac{1}{2}\\rho v_1^2 + \\rho gy_1 = P_2 + \\frac{1}{2}\\rho v_2^2 + \\rho gy_2$  (Bernoulli\'s equation)',
-        ],
-      },
       {
         title: 'Thermodynamics',
         items: [
@@ -326,6 +306,7 @@ export const AP_REFERENCE_SHEETS: Record<string, APReferenceSheet> = {
           'Parallel: $1/R_{total} = 1/R_1 + 1/R_2 + \\ldots$  ;  $C_{total} = C_1 + C_2 + \\ldots$',
           'Kirchhoff\'s loop rule: $\\Sigma V = 0$',
           'Kirchhoff\'s junction rule: $\\Sigma I_{in} = \\Sigma I_{out}$',
+          '$\\tau = RC$  (RC time constant; about 63% of the change happens in one $\\tau$)',
         ],
       },
       {
@@ -335,6 +316,17 @@ export const AP_REFERENCE_SHEETS: Record<string, APReferenceSheet> = {
           '$F = BIL\\sin\\theta$  (force on current-carrying wire)',
           '$\\Phi_B = BA\\cos\\theta$  (magnetic flux)',
           '$EMF = -\\Delta\\Phi_B/\\Delta t$  (Faraday\'s law)',
+        ],
+      },
+      {
+        title: 'Waves & Sound',
+        items: [
+          '$v = f\\lambda$',
+          '$f_{beat} = |f_1 - f_2|$',
+          'Open pipe: $f_n = nv/(2L)$  (n = 1, 2, 3, …)',
+          'Closed pipe: $f_n = nv/(4L)$  (n = 1, 3, 5, …)',
+          'String fixed at both ends: $f_n = nv/(2L)$',
+          'Double slit or grating: $d\\sin\\theta = m\\lambda$',
         ],
       },
       {

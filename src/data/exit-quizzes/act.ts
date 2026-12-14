@@ -61,7 +61,7 @@ export const actQuestionPool: ActExitQuestion[] = [
   },
   {
     question: 'What is the value of sin(30°)?',
-    options: ['$\\sqrt{3}/2$', '1/2', '$\\sqrt{2}/2$', '1'],
+    options: ['$\\sqrt{3}/2$', '$1/2$', '$\\sqrt{2}/2$', '$1$'],
     correctAnswer: 1,
     explanation: 'sin(30°) = 1/2 is a standard unit-circle value.',
     difficulty: 'easy',
@@ -141,7 +141,7 @@ export const actQuestionPool: ActExitQuestion[] = [
   },
   {
     question: 'In a 30-60-90 triangle with the shortest side equal to 4, what is the length of the hypotenuse?',
-    options: ['$4\\sqrt{2}$', '$4\\sqrt{3}$', '8', '$8\\sqrt{3}$'],
+    options: ['$4\\sqrt{2}$', '$4\\sqrt{3}$', '$8$', '$8\\sqrt{3}$'],
     correctAnswer: 2,
     explanation: 'In a 30-60-90 triangle the hypotenuse is twice the shortest side: 2 × 4 = 8.',
     difficulty: 'medium',

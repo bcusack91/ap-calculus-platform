@@ -2,7 +2,9 @@ import type { MCQItem } from '@/components/FullLengthPracticeExam'
 
 /**
  * AP Calculus BC practice exam, form 1: 42 MCQs (May 2027 Section I).
- *   U1 3 · U2 3 · U3 2 · U4 3 · U5 4 · U6 8 · U7 3 · U8 3 · U9 5 · U10 8
+ *   U1 3 · U2 3 · U3 3 · U4 3 · U5 5 · U6 7 · U7 3 · U8 3 · U9 5 · U10 7
+ * (W16b, Dec 2026: Q35 is now a U3 item and Q42 a U5 item, so every unit sits
+ * inside the 2026-27 BC ranges; with 42 MCQs those counts are the only fit.)
  * (BC CED weighting: Units 1–8 are about 64% of the section, Units 9–10 the rest.)
  * Part A (Q1–Q29): no calculator, 62 minutes. Part B (Q30–Q42): graphing
  * calculator, 38 minutes; every Part B item is calculator-active. The runner
@@ -601,17 +603,17 @@ export const MCQS: MCQItem[] = [
 
   {
     type: 'mcq',
-    topic: 'unit-6-integration-accumulation',
-    question: 'For some constant $b > 1$, $\\displaystyle\\int_1^b \\ln\\left(1 + x^2\\right)dx = 3$. What is the value of $b$?',
-    options: ['$b \\approx 2.938$', '$b \\approx 4.369$', '$b \\approx 2.819$', '$b \\approx 1.938$'],
-    correctAnswer: 0,
+    topic: 'unit-3-composite-implicit-inverse',
+    question: 'The function $y = f(x)$ is defined implicitly by the equation $y^3 + 3y = x^2 + 1$. What is the value of $\\dfrac{dy}{dx}$ at the point on the curve where $x = 2$?',
+    options: ['$1.749$', '$0.572$', '$1.154$', '$1.001$'],
+    correctAnswer: 1,
     explanation:
-      'Graph $y = \\int_1^x \\ln(1 + t^2)\\,dt - 3$ (or use the calculator\'s solver with numerical integration) to get $b \\approx 2.938$. The value $4.369$ solves $\\ln(1 + b^2) = 3$, which sets the integrand equal to $3$, $2.819$ starts the integral at $0$ instead of $1$, and $1.938$ is $b - 1$, the length of the interval.',
+      'Differentiating implicitly gives $3y^2\\frac{dy}{dx} + 3\\frac{dy}{dx} = 2x$, so $\\frac{dy}{dx} = \\frac{2x}{3y^2 + 3}$. Where $x = 2$, the curve has $y^3 + 3y = 5$, and the calculator\'s solver gives $y \\approx 1.15417$. Then $\\frac{dy}{dx} = \\frac{4}{3(1.15417)^2 + 3} \\approx 0.572$. The value $1.749$ is the reciprocal $\\frac{3y^2 + 3}{2x}$, $1.154$ is the $y$-coordinate itself, and $1.001$ drops the $3\\frac{dy}{dx}$ term that comes from differentiating $3y$.',
     optionExplanations: [
-      'Solving $\\int_1^b \\ln(1 + x^2)\\,dx = 3$ with the calculator\'s numerical integration gives $b \\approx 2.938$.',
-      'This solves $\\ln(1 + b^2) = 3$, which sets the integrand, not the integral, equal to $3$.',
-      'This solves $\\int_0^b \\ln(1 + x^2)\\,dx = 3$, starting the accumulation at $0$ instead of $1$.',
-      'This is $b - 1 \\approx 1.938$, the length of the interval of integration, not the upper limit $b$.',
+      'This is $\\frac{3y^2 + 3}{2x}$, the reciprocal of $\\frac{dy}{dx}$ (it is $\\frac{dx}{dy}$).',
+      'With $\\frac{dy}{dx} = \\frac{2x}{3y^2 + 3}$ and $y \\approx 1.15417$ from solving $y^3 + 3y = 5$, the slope is $\\frac{4}{6.9963} \\approx 0.572$.',
+      'This is the $y$-coordinate of the point, the solution of $y^3 + 3y = 5$, not the slope there.',
+      'This uses $\\frac{2x}{3y^2}$, leaving out the $3\\frac{dy}{dx}$ that comes from differentiating $3y$.',
     ],
   },
   {
@@ -696,7 +698,7 @@ export const MCQS: MCQItem[] = [
     ],
   },
 
-  // U10 (2)
+  // U5, U10
   {
     type: 'mcq',
     topic: 'unit-10-infinite-series',
@@ -714,17 +716,17 @@ export const MCQS: MCQItem[] = [
   },
   {
     type: 'mcq',
-    topic: 'unit-10-infinite-series',
-    question: 'The fourth-degree Maclaurin polynomial for $f(x) = e^{2x}$ is used to approximate $f(0.3)$. Using the maximum of $\\left|f^{(5)}(x)\\right|$ on the interval $0 \\le x \\le 0.3$, what is the Lagrange error bound for this approximation?',
-    options: ['$0.00065$', '$0.00984$', '$0.00004$', '$0.00118$'],
-    correctAnswer: 3,
+    topic: 'unit-5-analytical-applications-differentiation',
+    question: 'The derivative of a function $f$ is given by $f\'(x) = x\\cos x$ for $0 < x < 5$. For which values of $x$ in this interval is the graph of $f$ concave down?',
+    options: ['$1.571 < x < 4.712$', '$0 < x < 0.860$ and $3.426 < x < 5$', '$0.860 < x < 3.426$', '$0 < x < 1.571$ and $4.712 < x < 5$'],
+    correctAnswer: 2,
     explanation:
-      'Here $f^{(5)}(x) = 32e^{2x}$, whose maximum on $[0, 0.3]$ is $M = 32e^{0.6} \\approx 58.31$. The bound is $\\frac{M}{5!}(0.3)^5 \\approx \\frac{58.31(0.00243)}{120} \\approx 0.00118$. The value $0.00065$ takes $M$ at $x = 0$, $0.00984$ uses the fourth derivative and $4!$, and $0.00004$ leaves out the factor $2^5$ in $f^{(5)}$.',
+      'The graph of $f$ is concave down where $f\'$ is decreasing, that is, where $f\'\'(x) = \\cos x - x\\sin x < 0$. Graphing $f\'\'$ (or locating the extrema of $f\'$) gives zeros at $x \\approx 0.860$ and $x \\approx 3.426$, with $f\'\' < 0$ between them, so the graph of $f$ is concave down for $0.860 < x < 3.426$. The interval $1.571 < x < 4.712$ is where $f\' < 0$ (where $f$ decreases), the pair of intervals split at $0.860$ and $3.426$ is where the graph is concave up, and the pair split at $1.571$ and $4.712$ is where $f$ increases.',
     optionExplanations: [
-      'This uses $M = 32$, the value of $f^{(5)}$ at $x = 0$. Since $32e^{2x}$ is increasing, its maximum on $[0, 0.3]$ is at $x = 0.3$.',
-      'This uses $f^{(4)}(0.3) = 16e^{0.6}$, $(0.3)^4$ and $4!$. A degree-4 polynomial\'s Lagrange bound uses the fifth derivative and $5!$.',
-      'This uses $M = e^{0.6}$, forgetting that each derivative of $e^{2x}$ multiplies by $2$, so $f^{(5)}(x) = 32e^{2x}$.',
-      '$f^{(5)}(x) = 32e^{2x}$, so $M = 32e^{0.6} \\approx 58.31$. The bound is $\\frac{M}{5!}(0.3)^5 \\approx \\frac{58.31\\cdot0.00243}{120} \\approx 0.00118$.',
+      'This is where $f\'(x) = x\\cos x < 0$, so it is where $f$ is decreasing, not where its graph is concave down.',
+      'Here $f\'\'(x) = \\cos x - x\\sin x > 0$, so $f\'$ is increasing and the graph of $f$ is concave up.',
+      'Concave down means $f\'$ is decreasing. $f\'\'(x) = \\cos x - x\\sin x$ is negative between its zeros $x \\approx 0.860$ and $x \\approx 3.426$.',
+      'This is where $f\' > 0$, so it is where $f$ is increasing; it says nothing about concavity.',
     ],
   },
 ]

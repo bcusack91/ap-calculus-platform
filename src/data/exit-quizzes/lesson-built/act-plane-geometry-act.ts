@@ -95,7 +95,7 @@ export const EXIT_POOL: LessonExitItem[] = [
   },
   {
     question: `In a 30°-60°-90° triangle, the leg opposite the 60° angle is 18 units long. What is the length of the hypotenuse?`,
-    options: [`$12\\sqrt{3}$`, `$6\\sqrt{3}$`, `36`, `9`],
+    options: [`$12\\sqrt{3}$`, `$6\\sqrt{3}$`, `$36$`, `$9$`],
     correctAnswer: 0,
     explanation: `Find the short leg first: the long leg is the short leg times √3, so the short leg is 18 ÷ √3 = 6√3, and the hypotenuse is twice the short leg, 12√3. The value 6√3 is the short leg itself. Doubling 18 to get 36 applies the doubling rule to the wrong leg, and 9 halves 18 as if it were the hypotenuse.`,
     difficulty: 'medium',
@@ -160,7 +160,7 @@ export const EXIT_POOL: LessonExitItem[] = [
   },
   {
     question: `An isosceles trapezoid has bases of length 9 and 23 and an area of 384 square units. What is the length of each of its legs?`,
-    options: [`24`, `$\\sqrt{193}$`, `25`, `$2\\sqrt{193}$`],
+    options: [`$24$`, `$\\sqrt{193}$`, `$25$`, `$2\\sqrt{193}$`],
     correctAnswer: 2,
     explanation: `From ½(9 + 23)h = 384, 16h = 384 and h = 24. Dropping perpendiculars leaves an overhang of (23 − 9) ÷ 2 = 7 on each side, so each leg is √(7² + 24²) = √625 = 25. The value 24 is the height, not the slanted leg. Leaving out the ½ makes the height 12 and the leg √193, and using the full difference 14 as the overhang gives √772 = 2√193.`,
     difficulty: 'hard',
@@ -207,7 +207,7 @@ export const EXIT_POOL: LessonExitItem[] = [
   },
   {
     question: `Triangle PQR is drawn inside a circle with all three vertices on the circle, and side PR is a diameter of the circle with length 34. If side PQ has length 16, what is the length of side QR?`,
-    options: [`30`, `$\\sqrt{33}$`, `$2\\sqrt{353}$`, `$17\\sqrt{2}$`],
+    options: [`$30$`, `$\\sqrt{33}$`, `$2\\sqrt{353}$`, `$17\\sqrt{2}$`],
     correctAnswer: 0,
     explanation: `Angle Q is inscribed in a semicircle, so it is 90° and PR is the hypotenuse. Then QR² = 34² − 16² = 1,156 − 256 = 900, so QR = 30 (the 8-15-17 triple doubled). Adding the squares (√1,412 = 2√353) treats PR as a leg, √33 uses the radius 17 as the hypotenuse (17² − 16² = 33), and 17√2 assumes a 45-45-90 triangle, which a leg of 16 rules out.`,
     difficulty: 'hard',
@@ -366,7 +366,7 @@ export const EXIT_POOL: LessonExitItem[] = [
   },
   {
     question: `A circle has an area of $100\\pi$ square units, and a chord of the circle is 12 units long. What is the distance from the center of the circle to the chord?`,
-    options: [`16`, `$2\\sqrt{91}$`, `8`, `$2\\sqrt{34}$`],
+    options: [`$16$`, `$2\\sqrt{91}$`, `$8$`, `$2\\sqrt{34}$`],
     correctAnswer: 2,
     explanation: `From πr² = 100π, the radius is 10. The perpendicular from the center bisects the chord, forming a right triangle with hypotenuse 10 (a radius) and leg 6 (half the chord), so the distance is √(100 − 36) = 8. Using the diameter 20 with the whole chord gives √(400 − 144) = 16, and using the diameter with the half-chord gives √364 = 2√91. Adding the squares, √136 = 2√34, treats the radius as a leg.`,
     difficulty: 'medium',

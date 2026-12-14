@@ -1,0 +1,15 @@
+[
+  {
+    "id": "sat-cross-text-agreement-new-1",
+    "question": "Text 1\nCities across Europe and North America have seen a boom in rooftop honeybee hives. Ecologist Ingrid Halvorsen warns that the trend may harm wild bees. Honeybees forage in large numbers, and in a city, where flowering plants are scarce, a crowd of hive bees can strip away the nectar and pollen that wild bee species also need.\n\nText 2\nBiologist Thabo Mbatha agrees that city bees compete for scarce food but doubts that hives are the main problem. In his surveys, wild bee numbers tracked the amount of flowering plants in a neighborhood far more closely than the number of hives nearby. Planting more flowers, Mbatha argues, would help wild bees more than limiting hives would.\n\nBased on the texts, both Halvorsen and Mbatha would most likely agree with which statement?",
+    "options": [
+      "Limiting the number of rooftop hives is the most effective way to protect wild bees in cities.",
+      "A shortage of food from flowers can limit how well wild bees do in cities.",
+      "Honeybees and wild bees in cities seldom visit the same kinds of flowering plants.",
+      "The number of hives in a neighborhood has little effect on the wild bees that live there."
+    ],
+    "correctIndex": 1,
+    "explanation": "Halvorsen worries that honeybees use up scarce nectar and pollen, and Mbatha agrees that city bees compete for scarce food and wants more flowers planted, so both see limited food as a constraint on wild bees. Limiting hives is Halvorsen's emphasis, which Mbatha rejects; the claim that hives hardly matter is closer to Mbatha's view and contradicts Halvorsen's; and both texts assume the bees share flowers.",
+    "difficulty": "hard"
+  }
+]

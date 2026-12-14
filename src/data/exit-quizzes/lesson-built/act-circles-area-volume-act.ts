@@ -146,7 +146,7 @@ export const EXIT_POOL: LessonExitItem[] = [
   },
   {
     question: `Triangle PQR is drawn inside a circle with all three vertices on the circle, and side PR is a diameter of the circle with length 34. If side PQ has length 16, what is the length of side QR?`,
-    options: [`30`, `$\\sqrt{33}$`, `$2\\sqrt{353}$`, `$17\\sqrt{2}$`],
+    options: [`$30$`, `$\\sqrt{33}$`, `$2\\sqrt{353}$`, `$17\\sqrt{2}$`],
     correctAnswer: 0,
     explanation: `Angle Q is inscribed in a semicircle, so it is 90° and PR is the hypotenuse. Then QR² = 34² − 16² = 1,156 − 256 = 900, so QR = 30 (the 8-15-17 triple doubled). Adding the squares (√1,412 = 2√353) treats PR as a leg, √33 uses the radius 17 as the hypotenuse (17² − 16² = 33), and 17√2 assumes a 45-45-90 triangle, which a leg of 16 rules out.`,
     difficulty: 'hard',
@@ -182,7 +182,7 @@ export const EXIT_POOL: LessonExitItem[] = [
   },
   {
     question: `A circular pond has a radius of 13 meters. A straight footbridge 24 meters long crosses the pond, with both of its ends on the edge of the pond. How far is the midpoint of the footbridge from the center of the pond, in meters?`,
-    options: [`5`, `11`, `12`, `$\\sqrt{313}$`],
+    options: [`$5$`, `$11$`, `$12$`, `$\\sqrt{313}$`],
     correctAnswer: 0,
     explanation: `The bridge is a chord, and the segment from the center to its midpoint is perpendicular to it. That makes a right triangle with hypotenuse 13 (a radius) and leg 12 (half the chord), so the distance is $\\sqrt{169 - 144} = 5$. The value 12 is half the chord, and 11 is $24 - 13$, which skips the right triangle. Adding the squares, $\\sqrt{169 + 144} = \\sqrt{313}$, treats the radius as a leg.`,
     difficulty: 'medium',

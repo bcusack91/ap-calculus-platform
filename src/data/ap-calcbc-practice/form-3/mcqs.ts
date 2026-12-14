@@ -2,12 +2,14 @@ import type { MCQItem } from '@/components/FullLengthPracticeExam'
 
 /**
  * AP Calculus BC practice exam, form 3: 42 MCQs (May 2027 Section I).
- *   U1 3 · U2 2 · U3 3 · U4 3 · U5 4 · U6 7 · U7 3 · U8 3 · U9 6 · U10 8
+ *   U1 3 · U2 3 · U3 3 · U4 3 · U5 5 · U6 7 · U7 3 · U8 3 · U9 5 · U10 7
+ * (W16b, Dec 2026: Q23 is now a U2 item and Q29 a U5 item, so every unit
+ * sits inside the 2026-27 BC ranges.)
  * Part A (Q1–Q29): no calculator, 62 minutes. Part B (Q30–Q42): graphing
  * calculator, 38 minutes; every Part B item is calculator-active. The runner
  * splits the parts by position, so Part B items must stay in positions 30–42.
  * Sets that share a stimulus are consecutive: Q9–Q12 (table of f and f'),
- * Q21–Q23 (particle in the plane), Q24–Q26 (Maclaurin series),
+ * Q21–Q22 (particle in the plane), Q24–Q26 (Maclaurin series),
  * Q33–Q34 (town population density), Q37–Q39 (polar loop).
  */
 
@@ -369,7 +371,7 @@ export const MCQS: MCQItem[] = [
     ],
   },
 
-  // Plane-position set: U9 ×3
+  // Plane-position set: U9 ×2, then U2 (Q23)
   {
     type: 'mcq',
     topic: 'unit-9-parametric-polar-vector',
@@ -404,18 +406,17 @@ export const MCQS: MCQItem[] = [
   },
   {
     type: 'mcq',
-    topic: 'unit-9-parametric-polar-vector',
-    stimulus: PLANE_POSITION,
-    question: 'What is the acceleration vector of the particle at time $t = 1$?',
-    options: ['$\\langle -3, 4\\rangle$', '$\\langle 6, 4\\rangle$', '$\\langle -5, 2\\rangle$', '$2\\sqrt{13}$'],
+    topic: 'unit-2-differentiation-definition',
+    question: 'What is $\\displaystyle\\lim_{h \\to 0} \\frac{\\sec\\left(\\frac{\\pi}{4} + h\\right) - \\sqrt{2}}{h}$?',
+    options: ['$1$', '$\\sqrt{2}$', '$0$', '$2$'],
     correctAnswer: 1,
     explanation:
-      'Differentiating the velocity $\\langle 3t^2 - 6, 4t\\rangle$ gives the acceleration $\\langle 6t, 4\\rangle$, which is $\\langle 6, 4\\rangle$ at $t = 1$. The vector $\\langle -3, 4\\rangle$ is the velocity, $\\langle -5, 2\\rangle$ is the position, and $2\\sqrt{13}$ is the magnitude of the acceleration, a number rather than a vector.',
+      'Since $\\sec\\frac{\\pi}{4} = \\sqrt{2}$, the limit is the definition of the derivative of $\\sec x$ at $x = \\frac{\\pi}{4}$. Because $\\frac{d}{dx}\\sec x = \\sec x\\tan x$, its value is $\\sqrt{2}\\cdot 1 = \\sqrt{2}$. The value $1$ is $\\tan\\frac{\\pi}{4}$ alone, $2$ is $\\sec^2\\frac{\\pi}{4}$ (the derivative of $\\tan x$), and $0$ treats the indeterminate form $\\frac{0}{0}$ as zero.',
     optionExplanations: [
-      'This is the velocity $\\langle 3t^2 - 6, 4t\\rangle$ at $t = 1$. Acceleration is the derivative of the velocity.',
-      'The velocity is $\\langle 3t^2 - 6, 4t\\rangle$, so the acceleration is $\\langle 6t, 4\\rangle$, which equals $\\langle 6, 4\\rangle$ at $t = 1$.',
-      'This is the position $\\left(1 - 6, 2\\right)$ at $t = 1$. Acceleration is the second derivative of the position.',
-      'This is $|\\langle 6, 4\\rangle| = \\sqrt{52}$, the magnitude of the acceleration. The question asks for the vector itself.',
+      'This is only $\\tan\\frac{\\pi}{4}$; the derivative of $\\sec x$ is $\\sec x\\tan x$, which also has the factor $\\sec\\frac{\\pi}{4} = \\sqrt{2}$.',
+      'The limit is the derivative of $\\sec x$ at $\\frac{\\pi}{4}$: $\\sec\\frac{\\pi}{4}\\tan\\frac{\\pi}{4} = \\sqrt{2}\\cdot 1 = \\sqrt{2}$.',
+      'Substitution gives $\\frac{0}{0}$, which is indeterminate; the limit is a derivative, not $0$.',
+      'This is $\\sec^2\\frac{\\pi}{4}$, the derivative of $\\tan x$, not of $\\sec x$.',
     ],
   },
 
@@ -469,7 +470,7 @@ export const MCQS: MCQItem[] = [
     ],
   },
 
-  // U10 (3 more)
+  // U10 (2 more), then U5 (Q29)
   {
     type: 'mcq',
     topic: 'unit-10-infinite-series',
@@ -502,17 +503,17 @@ export const MCQS: MCQItem[] = [
   },
   {
     type: 'mcq',
-    topic: 'unit-10-infinite-series',
-    question: 'What is the coefficient of $(x - 2)^3$ in the Taylor series for $f(x) = \\dfrac{1}{x}$ about $x = 2$?',
-    options: ['$-\\dfrac{3}{8}$', '$\\dfrac{1}{16}$', '$-\\dfrac{1}{8}$', '$-\\dfrac{1}{16}$'],
-    correctAnswer: 3,
+    topic: 'unit-5-analytical-applications-differentiation',
+    question: 'Let $f(x) = xe^{-x}$. Which of the following statements about the graph of $f$ is true?',
+    options: ['It has a relative minimum at $x = 1$ and a point of inflection at $x = 2$.', 'It has a relative maximum at $x = 1$ and a point of inflection at $x = 0$.', 'It has a relative maximum at $x = 1$ and a point of inflection at $x = 2$.', 'It has a relative maximum at $x = 2$ and a point of inflection at $x = 1$.'],
+    correctAnswer: 2,
     explanation:
-      'Here $f\'\'\'(x) = -\\frac{6}{x^4}$, so $f\'\'\'(2) = -\\frac{6}{16}$ and the coefficient is $\\frac{f\'\'\'(2)}{3!} = -\\frac{1}{16}$. The value $-\\frac{3}{8}$ forgets to divide by $3!$, $\\frac{1}{16}$ has a sign error, and $-\\frac{1}{8}$ uses $x^3$ instead of $x^4$ in $f\'\'\'$.',
+      'Here $f\'(x) = (1 - x)e^{-x}$, which changes from positive to negative at $x = 1$, so $f$ has a relative maximum there (also $f\'\'(1) = -e^{-1} < 0$). Then $f\'\'(x) = (x - 2)e^{-x}$ changes sign at $x = 2$, so the graph has a point of inflection at $x = 2$. Calling $x = 1$ a minimum reverses the sign change of $f\'$, $x = 0$ is a zero of $f$ rather than of $f\'\'$, and swapping $1$ and $2$ confuses the zero of $f\'$ with the zero of $f\'\'$.',
     optionExplanations: [
-      'This is $f\'\'\'(2) = -\\frac{6}{16}$ itself. The Taylor coefficient divides it by $3! = 6$.',
-      'This has the wrong sign. Each derivative of $x^{-1}$ alternates sign, and the third derivative $-6x^{-4}$ is negative.',
-      'This uses $f\'\'\'(x) = -\\frac{6}{x^3}$. Differentiating $x^{-1}$ three times gives $-6x^{-4}$, so the denominator is $2^4 = 16$.',
-      '$f\'\'\'(x) = -6x^{-4}$, so $f\'\'\'(2) = -\\frac{6}{16}$, and the coefficient is $\\frac{f\'\'\'(2)}{3!} = -\\frac{6}{16\\cdot6} = -\\frac{1}{16}$.',
+      '$f\'(x) = (1 - x)e^{-x}$ goes from positive to negative at $x = 1$, which makes $x = 1$ a relative maximum, not a minimum.',
+      '$x = 0$ is where $f(x) = 0$; the second derivative $f\'\'(x) = (x - 2)e^{-x}$ is zero and changes sign at $x = 2$, not $x = 0$.',
+      '$f\'$ changes from positive to negative at $x = 1$ (relative maximum), and $f\'\'(x) = (x - 2)e^{-x}$ changes sign at $x = 2$ (point of inflection).',
+      'This swaps the roles: $x = 1$ is the zero of $f\'$ (the extremum) and $x = 2$ is the zero of $f\'\'$ (the inflection point).',
     ],
   },
 

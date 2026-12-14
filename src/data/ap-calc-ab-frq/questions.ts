@@ -135,7 +135,7 @@ Water is simultaneously drained from the tank at a constant rate of 2 liters per
         maxPoints: 2,
         rubric: [
           { points: 1, description: 'Writes surface area A = $\\pi r^{2}$ = $\\pi (2h/5)^{2}$ = $4\\pi h^{2}/25$ and differentiates to get dA/dt = (8πh/25)(dh/dt)', keywords: ['A = πr²', '4πh²/25', 'dA/dt', '8πh/25'] },
-          { points: 1, description: 'Substitutes h = 5 and dh/dt = 1/(2π) to get dA/dt = 8(5)/(25·2) = 4/5 = 0.8 $m^{2}/min$', keywords: ['0.8', '4/5', 'm²/min', 'square meters'] },
+          { points: 1, description: 'Substitutes h = 5 and dh/dt = 1/(2π) to get dA/dt = 8(5)/(25·2) = 4/5 = 0.8 $\\text{m}^{2}/\\text{min}$', keywords: ['0.8', '4/5', 'm²/min', 'square meters'] },
         ],
         sampleAnswer: 'The surface area is $A = \\pi r^2 = \\pi\\left(\\frac{2h}{5}\\right)^2 = \\frac{4\\pi h^2}{25}$.\n\nDifferentiating:\n$$\\frac{dA}{dt} = \\frac{8\\pi h}{25} \\cdot \\frac{dh}{dt}$$\n\nSubstituting $h = 5$ and $\\frac{dh}{dt} = \\frac{1}{2\\pi}$:\n\n$$\\frac{dA}{dt} = \\frac{8\\pi(5)}{25} \\cdot \\frac{1}{2\\pi} = \\frac{40\\pi}{25} \\cdot \\frac{1}{2\\pi} = \\frac{40}{50} = \\frac{4}{5} = 0.8 \\text{ m}^2\\text{/min}$$',
       },

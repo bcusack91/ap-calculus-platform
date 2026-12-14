@@ -16,7 +16,7 @@ export const FRQS: SAQItem[] = [
     topic: 'frq-mathematical-routines',
     stimulus: `**Q1 — Mathematical Routines (Mechanics: Energy + Forces) (10 points)**
 
-A 2.0 kg block is released from rest at the top of a frictionless ramp of height $h = 1.5$ m and angle 30° above the horizontal. At the bottom of the ramp, it slides onto a horizontal surface where the coefficient of kinetic friction with the block is $\\mu_k = 0.25$. Use $g = 10$ $m/s^{2}$.`,
+A 2.0 kg block is released from rest at the top of a frictionless ramp of height $h = 1.5$ m and angle 30° above the horizontal. At the bottom of the ramp, it slides onto a horizontal surface where the coefficient of kinetic friction with the block is $\\mu_k = 0.25$. Use $g = 10$ $\\text{m/s}^{2}$.`,
     parts: [
       {
         prompt: '**(a)** Find the speed of the block at the bottom of the ramp. Show your work.',
@@ -29,7 +29,7 @@ A 2.0 kg block is released from rest at the top of a frictionless ramp of height
         prompt: '**(b)** Find the deceleration of the block on the rough horizontal surface.',
         rubric: [
           { id: 'b1', label: '1 pt — Friction force', description: 'Normal force $= mg = 20$ N, so $f_k = \\mu_k mg = 0.25(2)(10) = 5$ N.' },
-          { id: 'b2', label: '1 pt — Newton\'s second law and answer', description: '$a = f_k/m = 5/2 = 2.5$ $m/s^{2}$, directed opposite the motion.' },
+          { id: 'b2', label: '1 pt — Newton\'s second law and answer', description: '$a = f_k/m = 5/2 = 2.5$ $\\text{m/s}^{2}$, directed opposite the motion.' },
         ],
       },
       {
@@ -65,9 +65,9 @@ A cart moves along a straight horizontal track. Its velocity-time graph consists
       {
         prompt: '**(a)** Sketch the corresponding acceleration-time graph for $0 \\le t \\le 12$ s. Indicate values.',
         rubric: [
-          { id: 'a1', label: '1 pt — Interval $0$ to $4$ s', description: 'Horizontal segment at $a = +2$ $m/s^{2}$ (slope of the $v$-$t$ graph, $8/4$).' },
+          { id: 'a1', label: '1 pt — Interval $0$ to $4$ s', description: 'Horizontal segment at $a = +2$ $\\text{m/s}^{2}$ (slope of the $v$-$t$ graph, $8/4$).' },
           { id: 'a2', label: '1 pt — Interval $4$ to $8$ s', description: 'Horizontal segment at $a = 0$.' },
-          { id: 'a3', label: '1 pt — Interval $8$ to $12$ s', description: 'Horizontal segment at $a = -2$ $m/s^{2}$.' },
+          { id: 'a3', label: '1 pt — Interval $8$ to $12$ s', description: 'Horizontal segment at $a = -2$ $\\text{m/s}^{2}$.' },
         ],
       },
       {
@@ -121,7 +121,7 @@ A student wants to experimentally determine the spring constant $k$ of an unknow
         ],
       },
       {
-        prompt: '**(c)** A student\'s data:\n\n| Mass (kg) | Stretch (m) |\n|---|---|\n| 0.10 | 0.025 |\n| 0.20 | 0.052 |\n| 0.50 | 0.124 |\n| 1.00 | 0.250 |\n\nUse two well-separated points to estimate $k$ (use $g = 10$ $m/s^{2}$).',
+        prompt: '**(c)** A student\'s data:\n\n| Mass (kg) | Stretch (m) |\n|---|---|\n| 0.10 | 0.025 |\n| 0.20 | 0.052 |\n| 0.50 | 0.124 |\n| 1.00 | 0.250 |\n\nUse two well-separated points to estimate $k$ (use $g = 10$ $\\text{m/s}^{2}$).',
         rubric: [
           { id: 'c1', label: '1 pt — Converts masses to forces', description: '$F = mg$: 1.0 N for 0.10 kg and 10 N for 1.00 kg.' },
           { id: 'c2', label: '1 pt — Slope from two well-separated points', description: '$\\dfrac{10 - 1}{0.250 - 0.025} = \\dfrac{9}{0.225}$.' },

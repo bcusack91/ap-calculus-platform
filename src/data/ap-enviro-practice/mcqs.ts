@@ -32,11 +32,11 @@ export const MCQS: MCQItem[] = [
   {
     type: 'mcq',
     topic: 'unit-1-living-world-ecosystems',
-    stimulus: 'In a pond ecosystem, gross primary productivity (GPP) is 8,000 $kcal/m^{2}/yr$, and respiration by the primary producers is 3,000 $kcal/m^{2}/yr$.',
+    stimulus: 'In a pond ecosystem, gross primary productivity (GPP) is 8,000 $\\text{kcal/m}^{2}/\\text{yr}$, and respiration by the primary producers is 3,000 $\\text{kcal/m}^{2}/\\text{yr}$.',
     question: 'What is the net primary productivity (NPP) of the pond?',
-    options: ['3,000 $kcal/m^{2}/yr$', '5,000 $kcal/m^{2}/yr$', '8,000 $kcal/m^{2}/yr$', '11,000 $kcal/m^{2}/yr$'],
+    options: ['3,000 $\\text{kcal/m}^{2}/\\text{yr}$', '5,000 $\\text{kcal/m}^{2}/\\text{yr}$', '8,000 $\\text{kcal/m}^{2}/\\text{yr}$', '11,000 $\\text{kcal/m}^{2}/\\text{yr}$'],
     correctAnswer: 1,
-    explanation: 'NPP = GPP − respiration = 8,000 − 3,000 = 5,000 $kcal/m^{2}/yr$. Adding the two values to get 11,000 confuses respiration, an energy loss, with a gain.',
+    explanation: 'NPP = GPP − respiration = 8,000 − 3,000 = 5,000 $\\text{kcal/m}^{2}/\\text{yr}$. Adding the two values to get 11,000 confuses respiration, an energy loss, with a gain.',
   },
   {
     type: 'mcq',

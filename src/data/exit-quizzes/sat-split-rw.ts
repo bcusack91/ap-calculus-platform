@@ -7,9 +7,14 @@
  *    reading each stem; an item belongs to exactly one topic). Rule-recall,
  *    strategy and terminology items, items on points the lessons leave out
  *    (who/whom, pronoun case, sentence-type names) and items with a debatable
- *    key are in no topic;
- *  - the items written for the topic where the old pools were thin
- *    (sat-rw-authored/<slug>.json);
+ *    key are in no topic. On 2026-12-14 (site review) 33 more sorted items
+ *    were taken out: old lesson checks with a non-SAT stem ("Best evidence
+ *    that...:", "The central idea is:"), several questions on one passage,
+ *    or a one-sentence text with no passage;
+ *  - the items written for the topic where the old pools were thin or where
+ *    those 33 items left a gap (sat-rw-authored/<slug>.json; each written
+ *    item is a short text plus an official-style stem, literary quotations
+ *    checked against Project Gutenberg);
  *  - its share of the 700-800 tiers, blended in by index.ts through
  *    hardTierFor, which reads the same JSON file.
  *
@@ -35,6 +40,11 @@ import evidenceTextualAuthored from './sat-rw-authored/sat-evidence-textual.json
 import evidenceQuantitativeAuthored from './sat-rw-authored/sat-evidence-quantitative.json'
 import wordsMeaningAuthored from './sat-rw-authored/sat-words-in-context-meaning.json'
 import textPurposeAuthored from './sat-rw-authored/sat-text-purpose.json'
+import centralIdeasAuthored from './sat-rw-authored/sat-central-ideas.json'
+import crossTextAgreementAuthored from './sat-rw-authored/sat-cross-text-agreement.json'
+import boundariesClausesAuthored from './sat-rw-authored/sat-boundaries-clauses.json'
+import agreementAuthored from './sat-rw-authored/sat-agreement.json'
+import verbsModifiersAuthored from './sat-rw-authored/sat-verbs-modifiers-parallelism.json'
 import { makeSplitExitQuiz, type SplitDraw as Draw, type SplitTier } from './sat-split-core'
 
 /** Only the pools that hold an official-format item (transitions, both punctuation pools: none). */
@@ -59,13 +69,18 @@ type AuthoredItem = { id: string; question: string; options: string[]; correctIn
 const authored = (items: AuthoredItem[], category: string): ExitQuizQuestion[] =>
   items.map((q) => ({ id: q.id, question: q.question, options: [...q.options], correctIndex: q.correctIndex, explanation: q.explanation, category, difficulty: q.difficulty as SplitTier }))
 
-/** Items written for a topic (2026-12-07), by topic slug. */
+/** Items written for a topic (2026-12-07, more on 2026-12-14), by topic slug. */
 export const SAT_RW_AUTHORED: Record<string, ExitQuizQuestion[]> = {
+  'sat-central-ideas': authored(centralIdeasAuthored, 'Central Ideas'),
   'sat-inferences': authored(inferencesAuthored, 'Inferences'),
   'sat-evidence-textual': authored(evidenceTextualAuthored, 'Command of Evidence: Textual'),
   'sat-evidence-quantitative': authored(evidenceQuantitativeAuthored, 'Command of Evidence: Quantitative'),
   'sat-words-in-context-meaning': authored(wordsMeaningAuthored, 'Words in Context'),
   'sat-text-purpose': authored(textPurposeAuthored, 'Text Structure and Purpose'),
+  'sat-cross-text-agreement': authored(crossTextAgreementAuthored, 'Cross-Text Connections'),
+  'sat-boundaries-clauses': authored(boundariesClausesAuthored, 'Sentence Boundaries'),
+  'sat-agreement': authored(agreementAuthored, 'Pronoun Usage'),
+  'sat-verbs-modifiers-parallelism': authored(verbsModifiersAuthored, 'Parallel Structure'),
 }
 
 export const generateExitQuiz = makeSplitExitQuiz(BASE_POOLS, {

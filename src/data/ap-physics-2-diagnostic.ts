@@ -132,7 +132,7 @@ export const PHYSICS2_ITEM_TOPIC_EXCEPTIONS: Record<string, string | null> = {
   '44ee228a': 'lenses', // Magnification $m = -d_i/d_o$. If $m = -2$:
   '67243c42': 'lenses', // For a thin converging lens, if the object is at 2f, the image is:
   '5261c080': 'lenses', // A virtual image:
-  '0f83681b': 'lenses', // The magnification equation for a mirror/lens is m = −d_i/d_o. If m = −
+  '0f08be83': 'lenses', // The magnification equation for a mirror/lens is m = −$d_i$/$d_o$. If m
   'a8ba4270': 'temperature-thermal-expansion', // Temperature measures:
   '789b0765': 'temperature-thermal-expansion', // 0 K (absolute zero) corresponds to:
   'beb6ea3c': 'temperature-thermal-expansion', // Two blocks of different materials, one at 20°C and one at 80°C, are pl

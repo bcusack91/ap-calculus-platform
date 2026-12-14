@@ -403,17 +403,17 @@ export const STANDARDS_BY_COURSE: Record<string, StandardEntry[]> = {
     {
       "code": "Unit 1",
       "name": "Limits and Continuity",
-      "weight": "10-12%"
+      "weight": "10-15%"
     },
     {
       "code": "Unit 2",
       "name": "Differentiation: Definition and Fundamental Properties",
-      "weight": "10-12%"
+      "weight": "10-15%"
     },
     {
       "code": "Unit 3",
       "name": "Differentiation: Composite, Implicit, and Inverse Functions",
-      "weight": "9-13%"
+      "weight": "5-10%"
     },
     {
       "code": "Unit 4",
@@ -423,17 +423,17 @@ export const STANDARDS_BY_COURSE: Record<string, StandardEntry[]> = {
     {
       "code": "Unit 5",
       "name": "Analytical Applications of Differentiation",
-      "weight": "15-18%"
+      "weight": "15-20%"
     },
     {
       "code": "Unit 6",
       "name": "Integration and Accumulation of Change",
-      "weight": "17-20%"
+      "weight": "15-20%"
     },
     {
       "code": "Unit 7",
       "name": "Differential Equations",
-      "weight": "6-12%"
+      "weight": "5-10%"
     },
     {
       "code": "Unit 8",
@@ -445,99 +445,79 @@ export const STANDARDS_BY_COURSE: Record<string, StandardEntry[]> = {
     {
       "code": "Unit 1",
       "name": "Limits and Continuity",
-      "weight": "4-7%"
+      "weight": "5-10%"
     },
     {
       "code": "Unit 2",
       "name": "Differentiation: Definition and Fundamental Properties",
-      "weight": "4-7%"
+      "weight": "5-10%"
     },
     {
       "code": "Unit 3",
       "name": "Differentiation: Composite, Implicit, and Inverse Functions",
-      "weight": "4-7%"
+      "weight": "5-10%"
     },
     {
       "code": "Unit 4",
       "name": "Contextual Applications of Differentiation",
-      "weight": "6-9%"
+      "weight": "5-10%"
     },
     {
       "code": "Unit 5",
       "name": "Analytical Applications of Differentiation",
-      "weight": "8-11%"
+      "weight": "10-15%"
     },
     {
       "code": "Unit 6",
       "name": "Integration and Accumulation of Change",
-      "weight": "17-20%"
+      "weight": "15-20%"
     },
     {
       "code": "Unit 7",
       "name": "Differential Equations",
-      "weight": "6-9%"
+      "weight": "5-10%"
     },
     {
       "code": "Unit 8",
       "name": "Applications of Integration",
-      "weight": "6-9%"
+      "weight": "5-10%"
     },
     {
       "code": "Unit 9",
       "name": "Parametric Equations, Polar Coordinates, and Vector-Valued Functions",
-      "weight": "11-12%"
+      "weight": "10-15%"
     },
     {
       "code": "Unit 10",
       "name": "Infinite Sequences and Series",
-      "weight": "17-18%"
+      "weight": "15-20%"
     }
   ],
   "AP Statistics": [
     {
       "code": "Unit 1",
-      "name": "Exploring One-Variable Data",
-      "weight": "15-23%"
+      "name": "Exploring One-Variable Data and Collecting Data",
+      "weight": "20-30%"
     },
     {
       "code": "Unit 2",
-      "name": "Exploring Two-Variable Data",
-      "weight": "5-7%"
+      "name": "Probability, Random Variables, and Probability Distributions",
+      "weight": "15-25%"
     },
     {
       "code": "Unit 3",
-      "name": "Collecting Data",
-      "weight": "12-15%"
+      "name": "Inference for Categorical Data: Proportions",
+      "weight": "15-25%"
     },
     {
       "code": "Unit 4",
-      "name": "Probability, Random Variables, and Probability Distributions",
+      "name": "Inference for Quantitative Data: Means",
       "weight": "10-20%"
     },
     {
       "code": "Unit 5",
-      "name": "Sampling Distributions",
-      "weight": "7-12%"
-    },
-    {
-      "code": "Unit 6",
-      "name": "Inference for Categorical Data: Proportions",
-      "weight": "12-15%"
-    },
-    {
-      "code": "Unit 7",
-      "name": "Inference for Quantitative Data: Means",
-      "weight": "10-18%"
-    },
-    {
-      "code": "Unit 8",
-      "name": "Inference for Categorical Data: Chi-Square",
-      "weight": "2-5%"
-    },
-    {
-      "code": "Unit 9",
-      "name": "Inference for Quantitative Data: Slopes",
-      "weight": "2-5%"
+      "name": "Regression Analysis",
+      "weight": "10-20%"
     }
   ],
   "AP Precalculus": [
@@ -1241,6 +1221,12 @@ const norm = (s: string) => (s || '').toLowerCase().replace(/&/g,' and ').replac
 // function falls through to the fuzzy path unchanged — so every existing
 // course resolves exactly as before. (For "MCAT Prep" the fuzzy path returns
 // null for every category, which is the pre-alias behavior anyway.)
+/** Old AP Statistics DB category name -> index into the 2027 five-unit list. */
+function statsAliases(map: Record<string, number>): Record<string, StandardEntry> {
+  const units = STANDARDS_BY_COURSE["AP Statistics"]
+  return Object.fromEntries(Object.entries(map).map(([cat, i]) => [cat, units[i]]))
+}
+
 const COURSE_ALIASES: Record<string, Record<string, StandardEntry | null>> = {
   "MCAT Prep": {
     "Chemical & Physical Foundations": {
@@ -1266,6 +1252,35 @@ const COURSE_ALIASES: Record<string, Record<string, StandardEntry | null>> = {
     // No AAMC standard exists for test-day strategy content.
     "MCAT Strategy & Test Day": null,
   },
+  // AP Statistics: the 2026-27 course (May 2027 exam) has 5 units, but the DB
+  // categories still carry the old 9-unit CED names
+  // (prisma/migrate-ap-stats-to-ced-9-units.ts, with or without the em dash)
+  // or the original 6 names. The fuzzy matcher cannot route those to the new
+  // unit names, so each maps explicitly to the 2027 unit that now holds it.
+  // Old Unit 5 (sampling distributions) is first taught with proportions, so
+  // it maps to Unit 3; slope inference left the course, so old Unit 9 maps to
+  // Unit 5 Regression Analysis.
+  "AP Statistics": statsAliases({
+    "Unit 1: Exploring One-Variable Data": 0,
+    "Unit 2: Exploring Two-Variable Data": 4,
+    "Unit 3: Collecting Data": 0,
+    "Unit 4: Probability, Random Variables, and Probability Distributions": 1,
+    "Unit 5: Sampling Distributions": 2,
+    "Unit 6: Inference for Categorical Data — Proportions": 2,
+    "Unit 6: Inference for Categorical Data: Proportions": 2,
+    "Unit 7: Inference for Quantitative Data — Means": 3,
+    "Unit 7: Inference for Quantitative Data: Means": 3,
+    "Unit 8: Inference for Categorical Data — Chi-Square": 2,
+    "Unit 8: Inference for Categorical Data: Chi-Square": 2,
+    "Unit 9: Inference for Quantitative Data — Slopes": 4,
+    "Unit 9: Inference for Quantitative Data: Slopes": 4,
+    "Exploring Data": 0,
+    "Sampling and Experimentation": 0,
+    "Probability": 1,
+    "Statistical Inference: Confidence Intervals": 2,
+    "Statistical Inference: Hypothesis Testing": 2,
+    "Regression and Correlation": 4,
+  }),
 }
 
 // Best-effort match of an app (courseName, categoryName) to an official standard,

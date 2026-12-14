@@ -633,7 +633,7 @@ export const EXIT_POOL: LessonExitItem[] = [
       `Stevens' power law, with an exponent below 1`,
     ],
     correctAnswer: 1,
-    explanation: `Stevens' power law, S = k I^n, fits modalities that Fechner's law handles poorly; for electric shock the exponent n is greater than 1, so sensation accelerates with intensity. An exponent below 1 would compress sensation instead. Fechner's logarithmic law also predicts compression, and Weber's Law concerns the JND rather than overall sensation growth.`,
+    explanation: `Stevens' power law, S = k $I^{n}$, fits modalities that Fechner's law handles poorly; for electric shock the exponent n is greater than 1, so sensation accelerates with intensity. An exponent below 1 would compress sensation instead. Fechner's logarithmic law also predicts compression, and Weber's Law concerns the JND rather than overall sensation growth.`,
     difficulty: 'medium',
     yield: 'LOW',
     part: 1,

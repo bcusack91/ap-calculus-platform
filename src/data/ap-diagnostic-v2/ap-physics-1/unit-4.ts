@@ -94,7 +94,7 @@ export const ITEMS: ApDiagV2Item[] = [
     ],
     correctIndex: 0,
     explanation:
-      'The same final speed means the same change in momentum, so the impulse (area) must stay 3.0 N·s. Doubling the time of a triangle with the same area halves its height: ½(0.020)(F_peak) = 3.0 gives F_peak = 300 N. Keeping the peak would double the impulse and the speed; a larger peak over a longer time would increase the impulse further; and halving the area would halve the final speed.',
+      'The same final speed means the same change in momentum, so the impulse (area) must stay 3.0 N·s. Doubling the time of a triangle with the same area halves its height: ½(0.020)($F_{\\text{peak}}$) = 3.0 gives $F_{\\text{peak}}$ = 300 N. Keeping the peak would double the impulse and the speed; a larger peak over a longer time would increase the impulse further; and halving the area would halve the final speed.',
   },
   // --- Set: collision trials table (phys1-s017) ---
   {
@@ -149,7 +149,7 @@ export const ITEMS: ApDiagV2Item[] = [
     options: ['15 N', '5.0 N', '0.60 N', '30 N'],
     correctIndex: 0,
     explanation:
-      'Cart B’s momentum changes from 0 to (3.0 kg)(1.0 m/s) = 3.0 kg·m/s over 0.20 s, so F_avg = Δp/Δt = 3.0/0.20 = 15 N. (Cart A’s change, (1.0)(−1.0 − 2.0) = −3.0 kg·m/s, gives the same 15 N in the opposite direction, as the third law requires.) 5.0 N uses B’s velocity change without its mass; 0.60 N multiplies Δp by Δt; 30 N uses only 0.10 s of the interaction.',
+      'Cart B’s momentum changes from 0 to (3.0 kg)(1.0 m/s) = 3.0 kg·m/s over 0.20 s, so $F_{\\text{avg}}$ = Δp/Δt = 3.0/0.20 = 15 N. (Cart A’s change, (1.0)(−1.0 − 2.0) = −3.0 kg·m/s, gives the same 15 N in the opposite direction, as the third law requires.) 5.0 N uses B’s velocity change without its mass; 0.60 N multiplies Δp by Δt; 30 N uses only 0.10 s of the interaction.',
   },
   {
     id: 'phys1-s018-q2',
@@ -216,7 +216,7 @@ export const ITEMS: ApDiagV2Item[] = [
     ],
     correctIndex: 0,
     explanation:
-      'Impulse equals the change in momentum, p_final − p_initial = (north) − (east) = (north) + (west), which points northwest with magnitude √2 mv. Northeast adds the two momenta instead of subtracting; north is the final momentum, not the change; east is the initial direction.',
+      'Impulse equals the change in momentum, $p_{\\text{final}}$ − $p_{\\text{initial}}$ = (north) − (east) = (north) + (west), which points northwest with magnitude √2 mv. Northeast adds the two momenta instead of subtracting; north is the final momentum, not the change; east is the initial direction.',
   },
   {
     id: 'phys1-u4-003',
@@ -243,7 +243,7 @@ export const ITEMS: ApDiagV2Item[] = [
     options: ['x = 3.0 m', 'x = 2.0 m', 'x = 1.0 m', 'x = 4.0 m'],
     correctIndex: 0,
     explanation:
-      'x_cm = (m₁x₁ + m₂x₂)/(m₁ + m₂) = (2.0 × 0 + 6.0 × 4.0)/8.0 = 3.0 m, closer to the heavier particle. 2.0 m is the midpoint, which ignores the masses; 1.0 m measures 3.0 m from the wrong end (or weights the positions inversely); 4.0 m places it at the heavier particle itself.',
+      '$x_{\\text{cm}}$ = (m₁x₁ + m₂x₂)/(m₁ + m₂) = (2.0 × 0 + 6.0 × 4.0)/8.0 = 3.0 m, closer to the heavier particle. 2.0 m is the midpoint, which ignores the masses; 1.0 m measures 3.0 m from the wrong end (or weights the positions inversely); 4.0 m places it at the heavier particle itself.',
   },
   {
     id: 'phys1-u4-005',

@@ -5,7 +5,7 @@ import { FRQS } from './frqs'
 export const config: FullLengthExamConfig = {
   subject: 'AP Physics 2',
   description:
-    'Full-length practice exam modeled on the official College Board AP Physics 2: Algebra-Based exam. 42 multiple-choice questions across all 7 units of the 2024+ course (thermodynamics, electric force/field/potential, circuits, magnetism and induction, geometric optics, waves/sound/physical optics, modern physics), plus 4 free-response questions. Calculator allowed throughout.',
+    'Full-length practice exam modeled on the official College Board AP Physics 2: Algebra-Based exam (May 2027 format). 42 multiple-choice questions across all 7 units (thermodynamics, electric force/field/potential, circuits, magnetism and induction, geometric optics, waves/sound/physical optics, modern physics), plus 4 free-response questions. Calculator allowed throughout.',
   backLink: { href: '/ap-physics-2', label: 'AP Physics 2' },
   ctaLinks: [
     { href: '/physics2-diagnostic', label: 'Diagnostic Test' },

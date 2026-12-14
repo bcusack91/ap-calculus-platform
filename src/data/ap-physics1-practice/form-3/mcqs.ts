@@ -412,18 +412,21 @@ export const MCQS: MCQItem[] = [
   {
     type: 'mcq',
     topic: 'unit-4-linear-momentum',
-    stimulus:
-      '**Figure.** On a level track with negligible friction, cart A (1.0 kg) moves to the right at 2.0 m/s and cart B (2.0 kg) moves to the left at 1.0 m/s. Just after they collide, cart A moves to the left at 1.0 m/s.',
-    question: 'What is cart B\'s velocity just after the collision?',
-    options: ['0.50 m/s to the right', '0.50 m/s to the left', '1.5 m/s to the right', '2.5 m/s to the right'],
+    stimulus: '**Figure.** On a level track with negligible friction, cart A (1.0 kg) moves to the right at 2.0 m/s and cart B (2.0 kg) moves to the left at 1.0 m/s. Just after they collide, cart A moves to the left at 1.0 m/s and cart B moves to the right at 0.50 m/s.',
+    question: 'Which statement correctly describes the collision?',
+    options: [
+      'Momentum is conserved, and 2.25 J of the kinetic energy is transformed.',
+      'Momentum is conserved, and the collision is perfectly elastic.',
+      'Momentum is not conserved, because both carts reverse direction.',
+      'Momentum is conserved, and all 3.0 J of kinetic energy is transformed.',
+    ],
     correctAnswer: 0,
-    explanation:
-      'The total momentum is $1.0(2.0) + 2.0(-1.0) = 0$, so afterward $1.0(-1.0) + 2.0v_B = 0$ and $v_B = +0.50$ m/s, to the right. The value 1.5 m/s is B\'s change in velocity, not its final velocity, 2.5 m/s treats B\'s initial velocity as rightward, and 0.50 m/s to the left has the sign reversed.',
+    explanation: 'The system momentum is $1.0(2.0) + 2.0(-1.0) = 0$ before and $1.0(-1.0) + 2.0(0.50) = 0$ after, so it is conserved, and the kinetic energy falls from 3.0 J to 0.75 J, so 2.25 J is transformed. The collision is therefore not elastic, reversing directions is consistent with conserved momentum, and zero total momentum does not require the carts to stop.',
     optionExplanations: [
-      'The total momentum is $1.0(2.0) + 2.0(-1.0) = 0$, so afterward $1.0(-1.0) + 2.0v_B = 0$ and $v_B = +0.50$ m/s, to the right.',
-      '0.50 m/s to the left has the right magnitude but the wrong direction. With cart A moving left afterward and zero total momentum, cart B must move right.',
-      '1.5 m/s is cart B\'s change in velocity, from −1.0 to +0.50 m/s, not its final velocity.',
-      '2.5 m/s to the right treats cart B\'s initial velocity as rightward, which gives a total momentum of 4.0 kg·m/s instead of zero.',
+      'Total momentum is $1.0(2.0) + 2.0(-1.0) = 0$ before and $1.0(-1.0) + 2.0(0.50) = 0$ after. Kinetic energy drops from $2.0 + 1.0 = 3.0$ J to $0.50 + 0.25 = 0.75$ J, so 2.25 J is transformed into other forms.',
+      'Momentum is conserved, but the kinetic energy falls from 3.0 J to 0.75 J, so the collision is not elastic. In an elastic collision the carts would separate at 3.0 m/s, as fast as they approached, not at 1.5 m/s.',
+      'Reversing direction does not violate momentum conservation. The total momentum is zero before and zero after, $-1.0 + 1.0 = 0$ kg·m/s, as it must be with no net external force.',
+      'A total momentum of zero does not mean the carts must stop. They still move after the collision with 0.75 J, so only 2.25 J of the 3.0 J is transformed.',
     ],
   },
   {
@@ -466,18 +469,21 @@ export const MCQS: MCQItem[] = [
   {
     type: 'mcq',
     topic: 'unit-4-linear-momentum',
-    stimulus:
-      '**Figure.** A 0.010 kg bullet moving horizontally at 400 m/s passes straight through a 2.0 kg wooden block that is initially at rest on a frictionless surface. The bullet leaves the block moving at 250 m/s in the same direction.',
-    question: 'What is the block\'s speed just after the bullet exits?',
-    options: ['0.75 m/s', '1.25 m/s', '2.0 m/s', '3.25 m/s'],
+    stimulus: '**Figure.** A bullet of mass $m$ moving horizontally at speed $v$ embeds itself in a wooden block of mass $M$ that hangs at rest from light strings. The block and bullet then swing up together, rising a maximum height $h$. Air resistance is negligible.',
+    question: 'Which expression gives the bullet\'s initial speed $v$?',
+    options: [
+      '$\\dfrac{m+M}{m}\\sqrt{2gh}$',
+      '$\\dfrac{M}{m}\\sqrt{2gh}$',
+      '$\\sqrt{\\dfrac{m+M}{m}\\,2gh}$',
+      '$\\sqrt{2gh}$',
+    ],
     correctAnswer: 0,
-    explanation:
-      'The block gains the momentum the bullet loses: $2.0v = 0.010(400 - 250)$, so $v = 0.75$ m/s. The value 2.0 m/s gives the block all of the bullet\'s initial momentum, 1.25 m/s uses the bullet\'s final momentum, and 3.25 m/s adds the two speeds.',
+    explanation: 'Treat the motion in two stages. The swing conserves mechanical energy, so the block and bullet leave the bottom at $V = \\sqrt{2gh}$; the collision conserves momentum, so $mv = (m+M)V$ and $v = \\tfrac{m+M}{m}\\sqrt{2gh}$. Conserving kinetic energy through the inelastic collision gives the square-root expression, using $M$ alone ignores the embedded bullet, and $\\sqrt{2gh}$ is the speed just after the collision.',
     optionExplanations: [
-      'The block gains the momentum the bullet loses: $2.0v = 0.010(400 - 250) = 1.5$ kg·m/s, so $v = 0.75$ m/s.',
-      '1.25 m/s uses the bullet\'s final momentum, $0.010(250)$; the block receives only the momentum the bullet loses in passing through.',
-      '2.0 m/s gives the block all of the bullet\'s initial momentum, which would apply only if the bullet stopped inside the block instead of passing through.',
-      '3.25 m/s adds the two speeds, $0.010(400 + 250)/2.0$, but the bullet keeps moving forward, so its momentum change is the difference.',
+      'During the swing, energy is conserved: $\\tfrac{1}{2}(m+M)V^2 = (m+M)gh$, so the block and bullet start at $V = \\sqrt{2gh}$. During the brief collision, momentum is conserved: $mv = (m+M)V$, so $v = \\tfrac{m+M}{m}\\sqrt{2gh}$.',
+      'This uses only the block\'s mass after the collision, $mv = MV$. The bullet is embedded in the block, so the combined mass $m + M$ moves at $V$.',
+      'This conserves kinetic energy through the collision, $\\tfrac{1}{2}mv^2 = (m+M)gh$. A bullet embedding in a block is a perfectly inelastic collision that transforms most of the kinetic energy, so only momentum is conserved there.',
+      '$\\sqrt{2gh}$ is the speed of the block and bullet together just after the collision. The bullet alone must have been much faster, by the factor $(m+M)/m$.',
     ],
   },
 
@@ -519,17 +525,21 @@ export const MCQS: MCQItem[] = [
   {
     type: 'mcq',
     topic: 'unit-5-torque-rotational-dynamics',
-    question:
-      'A car with tires of radius 0.30 m speeds up from rest with a constant acceleration of 2.0 m/s², and its tires roll without slipping. What is the angular acceleration of each tire?',
-    options: ['0.15 rad/s²', '0.60 rad/s²', '2.0 rad/s²', '6.7 rad/s²'],
-    correctAnswer: 3,
-    explanation:
-      'Rolling without slipping links the linear and angular accelerations by $a = \\alpha r$, so $\\alpha = 2.0/0.30 \\approx 6.7$ rad/s². The value 0.60 rad/s² multiplies by the radius, 0.15 rad/s² inverts the ratio, and 2.0 rad/s² reuses the linear acceleration.',
+    stimulus: 'A wheel turns about a fixed axle. Its angular velocity–time graph is a straight line from 0 at $t = 0$ to 12 rad/s at $t = 4.0$ s, followed by a horizontal line at 12 rad/s from $t = 4.0$ s to $t = 8.0$ s.',
+    question: 'Which description of the net torque on the wheel is consistent with the graph?',
+    options: [
+      'Constant and nonzero from 0 to 4.0 s, then zero from 4.0 s to 8.0 s',
+      'Increasing steadily from 0 to 4.0 s, then constant and nonzero',
+      'Zero from 0 to 4.0 s, then constant and nonzero until 8.0 s',
+      'Constant and nonzero for the entire interval from 0 to 8.0 s',
+    ],
+    correctAnswer: 0,
+    explanation: 'Net torque is $I\\alpha$, and α is the slope of the angular velocity–time graph: a constant 3.0 rad/s² until 4.0 s and zero after. A torque that grows with ω, a torque only in the second interval, or a torque throughout all treat a constant angular velocity as needing a net torque.',
     optionExplanations: [
-      '0.15 rad/s² inverts the ratio, $r/a = 0.30/2.0$; the angular acceleration is the linear acceleration divided by the radius.',
-      '0.60 rad/s² multiplies the linear acceleration by the radius; the relation $a = \\alpha r$ means $\\alpha = a/r$.',
-      '2.0 rad/s² reuses the linear acceleration, ignoring the 0.30 m radius that converts the linear quantity to an angular one.',
-      'Rolling without slipping links the linear and angular accelerations by $a = \\alpha r$, so $\\alpha = 2.0/0.30 \\approx 6.7$ rad/s².',
+      'The net torque is $I\\alpha$, and α is the slope of the angular velocity graph: a constant 3.0 rad/s² for the first 4.0 s and zero once the graph is flat. So the torque is constant and nonzero, then zero.',
+      'This makes the torque follow the angular velocity itself. The torque depends on the slope of the graph, which is constant from 0 to 4.0 s, and it drops to zero when the wheel stops speeding up.',
+      'This reverses the two intervals. The wheel speeds up, which takes a net torque, only from 0 to 4.0 s; spinning at a steady 12 rad/s needs no net torque.',
+      'A wheel spinning at constant angular velocity needs no net torque to keep turning, the rotational form of Newton\'s first law. Torque is needed only while ω changes.',
     ],
   },
   {
@@ -761,17 +771,21 @@ export const MCQS: MCQItem[] = [
   {
     type: 'mcq',
     topic: 'unit-8-fluids',
-    question:
-      'The air pressure inside a sealed jar is $0.70 \\times 10^5$ Pa, and the atmospheric pressure outside is $1.0 \\times 10^5$ Pa. The jar\'s lid has an area of $4.0 \\times 10^{-3}$ m². What is the magnitude of the net force that the air inside and outside exerts on the lid?',
-    options: ['120 N', '280 N', '400 N', '680 N'],
+    stimulus: '**Figure.** Three open containers have flat bottoms of the same area and are filled with water to the same depth. Container 1 has vertical sides, container 2 widens toward the top, and container 3 narrows toward the top, so container 2 holds the most water and container 3 the least.',
+    question: 'How do the water pressures on the bottoms, and the forces the water exerts on the bottoms, compare?',
+    options: [
+      'The pressures are equal, and the forces are equal.',
+      'The pressures are equal, but the force is greatest in container 2.',
+      'The pressure and the force are both greatest in container 2.',
+      'The pressure and the force are both greatest in container 3.',
+    ],
     correctAnswer: 0,
-    explanation:
-      'The net force comes from the pressure difference: $(1.0 - 0.70) \\times 10^5 \\times 4.0 \\times 10^{-3} = 120$ N, pushing the lid in. The values 280 N and 400 N use only the inside or only the outside pressure, and 680 N adds the two forces although they point in opposite directions.',
+    explanation: 'Fluid pressure depends only on depth, $P = P_0 + \\rho gh$, so the three bottoms have equal pressures, and equal areas then give equal forces, $F = PA$. The extra water in container 2 is held up by its sloping walls, and the walls of container 3 push down on the water, so neither the amount of water nor the container\'s shape changes the force on the bottom.',
     optionExplanations: [
-      'The net force comes from the pressure difference: $(1.0 - 0.70) \\times 10^5 \\times 4.0 \\times 10^{-3} = 120$ N, pushing the lid inward.',
-      '280 N is the force from the inside air alone, $0.70 \\times 10^5 \\times 4.0 \\times 10^{-3}$; the outside air pushes the opposite way with a larger force.',
-      '400 N is the force from the outside air alone; the air inside the jar pushes outward with 280 N, offsetting most of it.',
-      '680 N adds the inside and outside forces, but they push on opposite faces of the lid in opposite directions, so they subtract.',
+      'Pressure at a depth depends only on the depth and the fluid\'s density, $P = P_0 + \\rho gh$, so all three bottoms feel the same pressure. Equal pressure on equal areas gives equal forces, $F = PA$.',
+      'The pressures are equal, and since the bottoms have the same area, $F = PA$ makes the forces equal too. In container 2 the sloping walls hold up the extra water.',
+      'More water does not mean more pressure at the bottom; only the depth matters. The sloping walls of container 2 carry part of the weight of its extra water.',
+      'Narrowing the container does not concentrate the pressure. At the same depth the pressure is the same, and in container 3 the walls push down on the water, making up for the smaller amount of water above the bottom.',
     ],
   },
 ]

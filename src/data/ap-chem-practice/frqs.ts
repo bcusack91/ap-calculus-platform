@@ -130,7 +130,7 @@ The reaction $2\\text{NO}(g) + \\text{O}_2(g) \\to 2\\text{NO}_2(g)$ was studied
         rubric: [
           { id: 'b1', label: '1 pt — Correct rate law', description: 'Rate $= k[\\text{NO}]^2[\\text{O}_2]$ (consistent with part (a)).' },
           { id: 'b2', label: '1 pt — Correct value of k', description: 'Trial 1: $4.0 \\times 10^{-3} = k(0.020)^2(0.010) = k(4.0 \\times 10^{-6})$, so $k = 1.0 \\times 10^3$.' },
-          { id: 'b3', label: '1 pt — Correct units of k', description: '$M^{-2}\\cdot s^{-1}$ (equivalently $L^{2}\\cdot mol^{-2}\\cdot s^{-1}$).' },
+          { id: 'b3', label: '1 pt — Correct units of k', description: '$\\text{M}^{-2}\\cdot \\text{s}^{-1}$ (equivalently $\\text{L}^{2}\\cdot \\text{mol}^{-2}\\cdot \\text{s}^{-1}$).' },
         ],
       },
       {

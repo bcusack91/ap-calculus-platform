@@ -186,7 +186,7 @@ const questionPool: MCATQuizQuestion[] = [
     subtopicSlug: 'mcat-general-chemistry-thermodynamics-mcat',
   },
   {
-    question: 'A first-order reaction has k = 0.035 $s^{-1}$. What fraction of reactant remains after 40 s?',
+    question: 'A first-order reaction has k = 0.035 $\\text{s}^{-1}$. What fraction of reactant remains after 40 s?',
     options: ['0.25', '0.37', '0.50', '0.14'],
     correctAnswer: 0,
     explanation: 'For first-order decay: [A]t/[A]0 = $e^{-kt}$ = $e^{-0.035\\times 40}$ = $e^{-1.4}$ ≈ 0.247, about 0.25 remains.',

@@ -461,7 +461,7 @@ export const CHEM_PHYS_PASSAGES_2: MCATPassage[] = [
           "48 mg/L"
         ],
         "correctAnswer": 3,
-        "explanation": "Henry's law gives C = k_H × P(N₂) = (15 mg·L⁻¹·atm⁻¹)(3.2 atm) = 48 mg/L. The 12 mg/L value is the surface loading (15 × 0.8 atm). The 24 mg/L value corresponds to equilibration at 10 m, where the total pressure is 2 atm and P(N₂) = 1.6 atm (15 × 1.6 = 24). The 36 mg/L value corresponds to 20 m, where P(N₂) = 0.80 × 3 atm = 2.4 atm (15 × 2.4 = 36).",
+        "explanation": "Henry's law gives C = $k_H$ × P(N₂) = (15 mg·L⁻¹·atm⁻¹)(3.2 atm) = 48 mg/L. The 12 mg/L value is the surface loading (15 × 0.8 atm). The 24 mg/L value corresponds to equilibration at 10 m, where the total pressure is 2 atm and P(N₂) = 1.6 atm (15 × 1.6 = 24). The 36 mg/L value corresponds to 20 m, where P(N₂) = 0.80 × 3 atm = 2.4 atm (15 × 2.4 = 36).",
         "skill": "Henry's law"
       },
       {
@@ -1423,7 +1423,7 @@ export const CHEM_PHYS_PASSAGES_2: MCATPassage[] = [
         "skill": "Gibbs energy"
       },
       {
-        "question": "In this experiment, ΔH_cal was determined from which feature of the thermogram?",
+        "question": "In this experiment, $\\Delta H_{\\text{cal}}$ was determined from which feature of the thermogram?",
         "options": [
           "The height of the Cp peak maximum",
           "The temperature at which the peak occurs",
@@ -1447,7 +1447,7 @@ export const CHEM_PHYS_PASSAGES_2: MCATPassage[] = [
         "skill": "Heat capacity"
       },
       {
-        "question": "The mutant's ratio ΔH_vH/ΔH_cal = 0.5 most strongly suggests:",
+        "question": "The mutant's ratio $\\Delta H_{\\text{vH}}$/$\\Delta H_{\\text{cal}}$ = 0.5 most strongly suggests:",
         "options": [
           "Unfolding through a populated intermediate or independently unfolding domains, violating the two-state model",
           "Irreversible aggregation of the unfolded protein during the scan",
@@ -1455,11 +1455,11 @@ export const CHEM_PHYS_PASSAGES_2: MCATPassage[] = [
           "A calorimeter calibration error, since the ratio must always equal 1"
         ],
         "correctAnswer": 0,
-        "explanation": "ΔH_vH is computed by assuming all molecules switch between exactly two states; when parts of the molecule unfold semi-independently or an intermediate is populated, each cooperative unit contributes less heat than the whole, the transition broadens (as observed), and ΔH_vH falls below ΔH_cal, giving a ratio under 1. Aggregation typically sharpens the apparent transition through intermolecular cooperativity and pushes the ratio above 1, not below. A two-state protein gives a ratio of 1.0 — the wild type's behavior — so 0.5 indicates a departure from, not stricter adherence to, that model. The ratio is a diagnostic that legitimately deviates from 1; a deviation is information about mechanism, not evidence of miscalibration.",
+        "explanation": "$\\Delta H_{\\text{vH}}$ is computed by assuming all molecules switch between exactly two states; when parts of the molecule unfold semi-independently or an intermediate is populated, each cooperative unit contributes less heat than the whole, the transition broadens (as observed), and $\\Delta H_{\\text{vH}}$ falls below $\\Delta H_{\\text{cal}}$, giving a ratio under 1. Aggregation typically sharpens the apparent transition through intermolecular cooperativity and pushes the ratio above 1, not below. A two-state protein gives a ratio of 1.0 — the wild type's behavior — so 0.5 indicates a departure from, not stricter adherence to, that model. The ratio is a diagnostic that legitimately deviates from 1; a deviation is information about mechanism, not evidence of miscalibration.",
         "skill": "Experimental design"
       },
       {
-        "question": "Using the measured ΔH_cal and the ΔS from the Tm condition, ΔG for unfolding at 340 K is closest to:",
+        "question": "Using the measured $\\Delta H_{\\text{cal}}$ and the ΔS from the Tm condition, ΔG for unfolding at 340 K is closest to:",
         "options": [
           "−12 kJ/mol",
           "−6 kJ/mol",

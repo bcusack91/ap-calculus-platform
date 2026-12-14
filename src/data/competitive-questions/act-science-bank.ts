@@ -868,7 +868,7 @@ const allQuestions: ActScienceQuestion[] = [
   },
   {
     id: 107,
-    question: 'A scientist measures the gravitational acceleration on a planet and finds it is 4.9 $m/s^{2}$. If Earth\'s gravity is 9.8 $m/s^{2}$, a 10 kg object on this planet weighs:',
+    question: 'A scientist measures the gravitational acceleration on a planet and finds it is 4.9 $\\text{m/s}^{2}$. If Earth\'s gravity is 9.8 $\\text{m/s}^{2}$, a 10 kg object on this planet weighs:',
     options: ['49 N', '98 N', '10 N', '4.9 N'],
     correctAnswer: 0,
     explanation: 'Weight = mass × gravity = 10 × 4.9 = 49 N.',
@@ -1327,7 +1327,7 @@ const allQuestions: ActScienceQuestion[] = [
     question: 'What is the SI unit of force?',
     options: ['Newton (N)', 'Joule (J)', 'Watt (W)', 'Pascal (Pa)'],
     correctAnswer: 0,
-    explanation: 'The newton is the SI unit of force (1 N = 1 $kg\\cdot m/s^{2}$).',
+    explanation: 'The newton is the SI unit of force (1 N = 1 $\\text{kg·m/s}^{2}$).',
     difficulty: 'easy',
   },
   {

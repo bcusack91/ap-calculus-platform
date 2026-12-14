@@ -2221,12 +2221,12 @@ const apesFRQs: APESFRQ[] = [
           },
           {
             points: 1,
-            description: 'Yearly savings = 7,300 kWh × $0.15/kWh = $1,095; payback time = $10,950 / $1,095 per year = 10 years.',
+            description: 'Yearly savings = 7,300 kWh × \\$0.15/kWh = \\$1,095; payback time = \\$10,950 / \\$1,095 per year = 10 years.',
             keywords: ['10 years', '10 yr', '= 10', 'ten years', '10,950/1,095', '10950/1095', '10,950 / 1,095', '10950 / 1095'],
           },
         ],
         sampleAnswer:
-          'Solar generation = 5 kW × 4 hours/day × 365 days/year = 7,300 kWh per year.\n\nYearly savings = 7,300 kWh × $0.15/kWh = $1,095 per year.\n\nPayback time = $10,950 ÷ $1,095 per year = 10 years.',
+          'Solar generation = 5 kW × 4 hours/day × 365 days/year = 7,300 kWh per year.\n\nYearly savings = 7,300 kWh × \\$0.15/kWh = \\$1,095 per year.\n\nPayback time = \\$10,950 ÷ \\$1,095 per year = 10 years.',
       },
       {
         label: '(d)',

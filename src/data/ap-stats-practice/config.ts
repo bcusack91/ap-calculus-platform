@@ -20,7 +20,7 @@ export const config: FullLengthExamConfig = {
       name: 'Section I',
       shortName: 'Multiple Choice',
       description:
-        '42 multiple-choice questions (4 choices each) across all 5 units: One-Variable Data and Collecting Data; Probability, Random Variables, and Probability Distributions; Inference for Proportions (including chi-square); Inference for Means; and Regression Analysis. Includes two 3-question sets that share a scenario. Calculator allowed.',
+        '42 multiple-choice questions (4 choices each) across all 5 units: One-Variable Data and Collecting Data; Probability, Random Variables, and Probability Distributions; Inference for Proportions (including chi-square tests for homogeneity and independence); Inference for Means; and Regression Analysis. Includes two 3-question sets that share a scenario. Graphing calculator expected.',
       timeLimitMinutes: 90,
       weight: 50, // May 2027: Section I is 50% of the AP score
       items: MCQS,

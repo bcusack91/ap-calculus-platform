@@ -112,7 +112,7 @@ export const EXIT_POOL: LessonExitItem[] = [
   },
   {
     question: `Two sides of a triangle measure 8 and 15, and the angle between those two sides measures 60°. (Law of Cosines: $c^2 = a^2 + b^2 - 2ab\\cos C$.) What is the length of the third side?`,
-    options: [`17`, `$\\sqrt{409}$`, `13`, `$\\sqrt{229}$`],
+    options: [`$17$`, `$\\sqrt{409}$`, `$13$`, `$\\sqrt{229}$`],
     correctAnswer: 2,
     explanation: `With two sides and the included angle (SAS), use the Law of Cosines: c² = 64 + 225 − 2(8)(15)cos 60° = 289 − 120 = 169, so c = 13. 17 leaves out the cosine term entirely, treating the 60° angle as a right angle; √409 adds the term instead of subtracting it; and √229 forgets the factor of 2.`,
     difficulty: 'medium',
@@ -121,7 +121,7 @@ export const EXIT_POOL: LessonExitItem[] = [
   },
   {
     question: `Two sides of a triangular garden measure 10 meters and 14 meters, and the angle between them measures 150°. Using Area = $\\frac{1}{2}ab\\sin C$, what is the area of the garden, in square meters?`,
-    options: [`$70\\sqrt{3}$`, `35`, `$35\\sqrt{3}$`, `140`],
+    options: [`$70\\sqrt{3}$`, `$35$`, `$35\\sqrt{3}$`, `$140$`],
     correctAnswer: 1,
     explanation: `sin 150° = sin 30° = 1/2 (Quadrant II, where sine is positive), so the area is (1/2)(10)(14)(1/2) = 35. 140 just multiplies the two sides, leaving out both the 1/2 in front and the sine. 35√3 uses √3/2, which is the size of cos 150°, not its sine, and 70√3 also drops the 1/2 in front.`,
     difficulty: 'medium',

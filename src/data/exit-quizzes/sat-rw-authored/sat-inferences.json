@@ -206,5 +206,18 @@
     "correctIndex": 3,
     "explanation": "Membership had already halved before the first mill opened, so mills cannot have started the decline; the slightly faster fall after 1815 suggests they added to it. \"No effect whatever\" is too strong given that faster fall. The original-cause option restates the historians' view that the dates contradict, and the canal is said to have drawn trade away, not to have brought in mill cloth.",
     "difficulty": "hard"
+  },
+  {
+    "id": "sat-inferences-new-17",
+    "question": "In the year a town library began staying open until 9 p.m., the number of books checked out by teenagers rose sharply. That same year, however, the town's only other evening gathering place for teens, a community center, was closed for renovations. When the center reopened the next year, teen checkouts at the library fell back to their earlier level, even though the library kept its later hours. These observations suggest that ______\n\nWhich choice most logically completes the text?",
+    "options": [
+      "the library's later hours probably led teens in the town to read far more than they had before.",
+      "the rise in teen checkouts may have resulted more from the center's closing than from the longer hours.",
+      "the community center's renovations were finished sooner than town officials had originally planned.",
+      "other towns could probably raise teen checkouts by keeping their libraries open until 9 p.m. as well."
+    ],
+    "correctIndex": 1,
+    "explanation": "Checkouts rose when the center closed and fell when it reopened, while the later hours stayed the same, so the hours alone cannot explain the rise; the center's closing is the better explanation. The text gives no reason to credit the hours, no information about the renovation schedule, and no basis for advising other towns.",
+    "difficulty": "medium"
   }
 ]

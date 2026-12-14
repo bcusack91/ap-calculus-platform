@@ -552,7 +552,7 @@ export const FL2_BIO_BIOCHEM_A_DISCRETES: MCATDiscreteQuestion[] = [
     optionExplanations: [
       'Continuous insulin release would require channels that are permanently closed, keeping the cell depolarized. Channels that cannot close keep the cell hyperpolarized, which blocks insulin release.',
       'The mutation is in β cells, not α cells, and nothing in the stem affects glucagon secretion. Hypoglycemia is also the wrong direction for a loss of insulin.',
-      'Correct. Closing K_ATP channels depolarizes the β cell, opening voltage-gated Ca²⁺ channels, and Ca²⁺ influx triggers insulin exocytosis. Channels that stay open keep the membrane hyperpolarized, so insulin is not released after meals and glucose rises.',
+      'Correct. Closing the ATP-sensitive K⁺ channels depolarizes the β cell, opening voltage-gated Ca²⁺ channels, and Ca²⁺ influx triggers insulin exocytosis. Channels that stay open keep the membrane hyperpolarized, so insulin is not released after meals and glucose rises.',
       'Target-tissue unresponsiveness to insulin is insulin resistance, a receptor or post-receptor defect. The mutation described is in the β cell’s secretion machinery, not in target tissues.',
     ],
     skill: '3B endocrine pancreas',

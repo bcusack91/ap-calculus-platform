@@ -1944,7 +1944,7 @@ export const calcABQuestionPool: CalcABQuestion[] = [
   },
   {
     question: 'A balloon is inflated so its radius increases at $2$ cm/s. How fast is the volume increasing when $r = 5$ cm?',
-    options: ['$200\\pi$ $cm^{3}/s$', '$100\\pi$ $cm^{3}/s$', '$50\\pi$ $cm^{3}/s$', '$500\\pi$ $cm^{3}/s$'],
+    options: ['$200\\pi$ $\\text{cm}^{3}/\\text{s}$', '$100\\pi$ $\\text{cm}^{3}/\\text{s}$', '$50\\pi$ $\\text{cm}^{3}/\\text{s}$', '$500\\pi$ $\\text{cm}^{3}/\\text{s}$'],
     correctAnswer: 0,
     explanation: '$V = \\frac{4}{3}\\pi r^3$. $\\frac{dV}{dt} = 4\\pi r^2 \\frac{dr}{dt} = 4\\pi(25)(2) = 200\\pi$.',
     difficulty: 'medium',
@@ -2009,7 +2009,7 @@ export const calcABQuestionPool: CalcABQuestion[] = [
     part: 1,
   },
   {
-    question: 'A cone-shaped tank fills with water at $2$ $m^{3}/min$. If the tank has radius $3$ m and height $6$ m, how fast is the water level rising when $h = 2$ m?',
+    question: 'A cone-shaped tank fills with water at $2$ $\\text{m}^{3}/\\text{min}$. If the tank has radius $3$ m and height $6$ m, how fast is the water level rising when $h = 2$ m?',
     options: ['$\\dfrac{2}{\\pi}$ m/min', '$\\dfrac{8}{\\pi}$ m/min', '$\\dfrac{1}{\\pi}$ m/min', '$\\dfrac{4}{\\pi}$ m/min'],
     correctAnswer: 0,
     explanation: 'Similar triangles: $r = h/2$. $V = \\frac{\\pi}{3}(h/2)^2 h = \\frac{\\pi h^3}{12}$. $\\frac{dV}{dt} = \\frac{\\pi h^2}{4}\\frac{dh}{dt}$. $2 = \\pi \\cdot \\frac{dh}{dt}$, $\\frac{dh}{dt} = \\frac{2}{\\pi}$.',
@@ -2042,7 +2042,7 @@ export const calcABQuestionPool: CalcABQuestion[] = [
     part: 7,
   },
   {
-    question: 'A stone is thrown upward from $s_0 = 0$ with $v_0 = 64$ ft/s. If $a = -32$ $ft/s^{2}$, the maximum height is:',
+    question: 'A stone is thrown upward from $s_0 = 0$ with $v_0 = 64$ ft/s. If $a = -32$ $\\text{ft/s}^{2}$, the maximum height is:',
     options: ['$32$ ft', '$64$ ft', '$128$ ft', '$96$ ft'],
     correctAnswer: 1,
     explanation: '$v(t) = 64 - 32t = 0 \\Rightarrow t = 2$. $s(2) = 64(2) - 16(4) = 128 - 64 = 64$ ft.',
@@ -2086,7 +2086,7 @@ export const calcABQuestionPool: CalcABQuestion[] = [
     part: 2,
   },
   {
-    question: 'Oil spills in a circle. If the area increases at $6\\pi$ $m^{2}/min$, how fast is the radius increasing when $r = 3$ m?',
+    question: 'Oil spills in a circle. If the area increases at $6\\pi$ $\\text{m}^{2}/\\text{min}$, how fast is the radius increasing when $r = 3$ m?',
     options: ['$1$ m/min', '$2$ m/min', '$3$ m/min', '$\\dfrac{1}{3}$ m/min'],
     correctAnswer: 0,
     explanation: '$A = \\pi r^2$. $\\frac{dA}{dt} = 2\\pi r \\frac{dr}{dt}$. $6\\pi = 2\\pi(3)\\frac{dr}{dt}$. $\\frac{dr}{dt} = 1$ m/min.',
@@ -2109,7 +2109,7 @@ export const calcABQuestionPool: CalcABQuestion[] = [
   },
   {
     question: 'A farmer has 120 m of fencing. What is the maximum area of a rectangular pen built against a barn (fence on 3 sides)?',
-    options: ['$900$ $m^{2}$', '$1800$ $m^{2}$', '$3600$ $m^{2}$', '$1200$ $m^{2}$'],
+    options: ['$900$ $\\text{m}^{2}$', '$1800$ $\\text{m}^{2}$', '$3600$ $\\text{m}^{2}$', '$1200$ $\\text{m}^{2}$'],
     correctAnswer: 1,
     explanation: '$2x + y = 120$, $A = xy = x(120 - 2x)$. $A\' = 120 - 4x = 0 \\Rightarrow x = 30$. $A = 30(60) = 1800$.',
     difficulty: 'medium',
@@ -4423,7 +4423,7 @@ export const calcABQuestionPool: CalcABQuestion[] = [
     difficulty: 'easy', domain: 'applications-derivatives', topicSlug: 'related-rates-calcab', formSet: 'both', part: 1,
   },
   {
-    question: 'Air is pumped into a spherical balloon at $\\dfrac{dV}{dt} = 100$ $cm^{3}/s$. Find $\\dfrac{dr}{dt}$ when $r = 5$ cm.',
+    question: 'Air is pumped into a spherical balloon at $\\dfrac{dV}{dt} = 100$ $\\text{cm}^{3}/\\text{s}$. Find $\\dfrac{dr}{dt}$ when $r = 5$ cm.',
     options: ['$1/(5\\pi)$ cm/s', '$4/\\pi$ cm/s', '$1/\\pi$ cm/s', '$5/\\pi$ cm/s'],
     correctAnswer: 2,
     explanation: '$100 = 4\\pi(5)^2 \\dfrac{dr}{dt} = 100\\pi \\dfrac{dr}{dt} \\Rightarrow \\dfrac{dr}{dt} = 1/\\pi$ cm/s.',
@@ -4437,7 +4437,7 @@ export const calcABQuestionPool: CalcABQuestion[] = [
     difficulty: 'medium', domain: 'applications-derivatives', topicSlug: 'related-rates-calcab', formSet: 'both', part: 2,
   },
   {
-    question: 'Water fills a conical tank (vertex down, $r = h/2$) at $5$ $m^{3}/min$. Find $\\dfrac{dh}{dt}$ when $h = 4$ m.',
+    question: 'Water fills a conical tank (vertex down, $r = h/2$) at $5$ $\\text{m}^{3}/\\text{min}$. Find $\\dfrac{dh}{dt}$ when $h = 4$ m.',
     options: ['$\\dfrac{5}{4\\pi}$ m/min', '$\\dfrac{5}{\\pi}$ m/min', '$\\dfrac{5}{16\\pi}$ m/min', '$\\dfrac{5}{8\\pi}$ m/min'],
     correctAnswer: 0,
     explanation: '$V = \\tfrac{1}{3}\\pi r^2 h = \\tfrac{1}{3}\\pi (h/2)^2 h = \\tfrac{\\pi h^3}{12}$. $\\dfrac{dV}{dt} = \\tfrac{\\pi h^2}{4} \\dfrac{dh}{dt}$. At $h = 4$: $5 = 4\\pi \\dfrac{dh}{dt} \\Rightarrow \\dfrac{dh}{dt} = \\tfrac{5}{4\\pi}$.',

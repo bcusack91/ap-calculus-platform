@@ -18,7 +18,7 @@ const questionPool: MCATQuizQuestion[] = [
     subtopicSlug: 'mcat-physics-mechanics-kinematics-mcat',
   },
   {
-    question: 'A 5 kg box is pushed across a floor with a coefficient of kinetic friction of 0.3. What is the frictional force? (g = 9.8 $m/s^{2}$)',
+    question: 'A 5 kg box is pushed across a floor with a coefficient of kinetic friction of 0.3. What is the frictional force? (g = 9.8 $\\text{m/s}^{2}$)',
     options: ['1.5 N', '2.9 N', '14.7 N', '50 N'],
     correctAnswer: 2,
     explanation: 'fk = μk × N = μk × mg = 0.3 × 5 × 9.8 = 14.7 N.',
@@ -26,7 +26,7 @@ const questionPool: MCATQuizQuestion[] = [
     subtopicSlug: 'mcat-physics-mechanics-forces-newton-laws-mcat',
   },
   {
-    question: 'A ball is thrown straight up with an initial velocity of 20 m/s. How high does it go? (g = 10 $m/s^{2}$)',
+    question: 'A ball is thrown straight up with an initial velocity of 20 m/s. How high does it go? (g = 10 $\\text{m/s}^{2}$)',
     options: ['10 m', '20 m', '40 m', '200 m'],
     correctAnswer: 1,
     explanation: 'Using $v^{2}$ = $v_{0}^{2}$ - 2gh, at max height v = 0: 0 = 400 - 2(10)h → h = 400/20 = 20 m.',
@@ -42,7 +42,7 @@ const questionPool: MCATQuizQuestion[] = [
     subtopicSlug: 'mcat-physics-mechanics-momentum-collisions-mcat',
   },
   {
-    question: 'A submarine is at a depth of 100 m in seawater (ρ = 1025 $kg/m^{3}$). What is the gauge pressure? (g = 9.8 $m/s^{2}$)',
+    question: 'A submarine is at a depth of 100 m in seawater (ρ = 1025 $\\text{kg/m}^{3}$). What is the gauge pressure? (g = 9.8 $\\text{m/s}^{2}$)',
     options: ['$1.106 \\times 10^{6}$ Pa', '$1.005 \\times 10^{6}$ Pa', '$2.01 \\times 10^{6}$ Pa', '$1.0 \\times 10^{5}$ Pa'],
     correctAnswer: 1,
     explanation: 'Gauge pressure = ρgh = 1025 × 9.8 × 100 = 1,004,500 Pa ≈ $1.005 \\times 10^{6}$ Pa. This is the pressure due to the water column above, not including atmospheric pressure.',
@@ -74,7 +74,7 @@ const questionPool: MCATQuizQuestion[] = [
     subtopicSlug: 'mcat-physics-mechanics-work-energy-power-mcat',
   },
   {
-    question: 'What is the gravitational potential energy of a 3 kg object at a height of 10 m? (g = 10 $m/s^{2}$)',
+    question: 'What is the gravitational potential energy of a 3 kg object at a height of 10 m? (g = 10 $\\text{m/s}^{2}$)',
     options: ['30 J', '150 J', '300 J', '3000 J'],
     correctAnswer: 2,
     explanation: 'PE = mgh = 3 × 10 × 10 = 300 J.',
@@ -109,15 +109,15 @@ const questionPool: MCATQuizQuestion[] = [
     question: 'A 1000 kg car accelerates from 0 to 30 m/s in 6 seconds. What is the average net force?',
     options: ['500 N', '5000 N', '180 N', '18000 N'],
     correctAnswer: 1,
-    explanation: 'a = Δv/Δt = 30/6 = 5 $m/s^{2}$. F = ma = 1000 × 5 = 5000 N.',
+    explanation: 'a = Δv/Δt = 30/6 = 5 $\\text{m/s}^{2}$. F = ma = 1000 × 5 = 5000 N.',
     difficulty: 'easy',
     subtopicSlug: 'mcat-physics-mechanics-forces-newton-laws-mcat',
   },
   {
     question: 'An object floats in water with 60% of its volume submerged. What is its density?',
-    options: ['400 $kg/m^{3}$', '600 $kg/m^{3}$', '1000 $kg/m^{3}$', '1667 $kg/m^{3}$'],
+    options: ['400 $\\text{kg/m}^{3}$', '600 $\\text{kg/m}^{3}$', '1000 $\\text{kg/m}^{3}$', '1667 $\\text{kg/m}^{3}$'],
     correctAnswer: 1,
-    explanation: 'For a floating object, ρ_object/ρ_fluid = fraction submerged. So ρ_object = 0.6 × 1000 = 600 $kg/m^{3}$.',
+    explanation: 'For a floating object, ρ_object/ρ_fluid = fraction submerged. So ρ_object = 0.6 × 1000 = 600 $\\text{kg/m}^{3}$.',
     difficulty: 'medium',
     subtopicSlug: 'mcat-physics-mechanics-fluids-waves-mcat',
   },
@@ -130,10 +130,10 @@ const questionPool: MCATQuizQuestion[] = [
     subtopicSlug: 'mcat-physics-mechanics-work-energy-power-mcat',
   },
   {
-    question: 'A 2.0 kg block slides down a 30° incline for 4.0 m with μk = 0.20. What is its speed at the bottom? (g = 9.8 $m/s^{2}$)',
+    question: 'A 2.0 kg block slides down a 30° incline for 4.0 m with μk = 0.20. What is its speed at the bottom? (g = 9.8 $\\text{m/s}^{2}$)',
     options: ['4.3 m/s', '5.1 m/s', '6.8 m/s', '8.1 m/s'],
     correctAnswer: 1,
-    explanation: 'Use work-energy: mgh − W_fr = $\\tfrac{1}{2} mv^{2}$. h = 4sin30° = 2 m, so mgh = (2.0)(9.8)(2) = 39.2 J. Friction force = μk·mg·cos30° = (0.20)(2.0)(9.8)(0.866) ≈ 3.39 N, so W_fr ≈ 3.39 × 4.0 = 13.6 J. Net KE = 39.2 − 13.6 = 25.6 J = $\\tfrac{1}{2} (2.0)v^{2}$ → v = $\\sqrt{25.6}$ ≈ 5.1 m/s.',
+    explanation: 'Use work-energy: mgh − $W_{\\text{fr}}$ = $\\tfrac{1}{2} mv^{2}$. h = 4sin30° = 2 m, so mgh = (2.0)(9.8)(2) = 39.2 J. Friction force = μk·mg·cos30° = (0.20)(2.0)(9.8)(0.866) ≈ 3.39 N, so $W_{\\text{fr}}$ ≈ 3.39 × 4.0 = 13.6 J. Net KE = 39.2 − 13.6 = 25.6 J = $\\tfrac{1}{2} (2.0)v^{2}$ → v = $\\sqrt{25.6}$ ≈ 5.1 m/s.',
     difficulty: 'hard',
     subtopicSlug: 'mcat-physics-mechanics-work-energy-power-mcat',
   },
@@ -160,7 +160,7 @@ const questionPool: MCATQuizQuestion[] = [
 // to this slug in mcat-authored-pool.ts as well).
 const fluidsWavesPool: MCATQuizQuestion[] = [
   {
-    question: 'A hydraulic lift has a small piston of area 0.01 $m^{2}$ and a large piston of area 0.5 $m^{2}$. A 100 N force on the small piston can support a load of:',
+    question: 'A hydraulic lift has a small piston of area 0.01 $\\text{m}^{2}$ and a large piston of area 0.5 $\\text{m}^{2}$. A 100 N force on the small piston can support a load of:',
     options: ['5,000 N', '2 N', '100 N', '50,000 N'],
     correctAnswer: 0,
     explanation: 'Pascal\'s principle: pressure is transmitted undiminished, so $F_{2}$ = $F_{1}(A_{2}/A_{1})$ = 100 × (0.5/0.01) = 100 × 50 = 5,000 N. The trade-off is distance: the large piston moves only 1/50 as far, so work is conserved.',
@@ -208,7 +208,7 @@ const fluidsWavesPool: MCATQuizQuestion[] = [
     subtopicSlug: 'mcat-physics-mechanics-fluids-waves-mcat',
   },
   {
-    question: 'Water drains from a small hole 5 m below the free surface of a large open tank. The exit speed of the water is approximately (g = 10 $m/s^{2}$):',
+    question: 'Water drains from a small hole 5 m below the free surface of a large open tank. The exit speed of the water is approximately (g = 10 $\\text{m/s}^{2}$):',
     options: ['10 m/s', '5 m/s', '50 m/s', '100 m/s'],
     correctAnswer: 0,
     explanation: 'Torricelli\'s theorem follows from Bernoulli\'s equation with atmospheric pressure at both the surface and the hole and a negligible surface velocity: v = $\\sqrt{2gh}$ = $\\sqrt{2 \\times 10 \\times 5}$ = $\\sqrt{100}$ = 10 m/s, the same speed an object would have after falling 5 m.',

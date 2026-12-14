@@ -576,7 +576,7 @@ const shortFRQs: BioFRQ[] = [
         rubric: [
           { points: 1, description: 'Explains that with ~10% transfer efficiency, energy rapidly diminishes (20,000 → 2,000 → 200 → 20) and by the 5th level there is insufficient energy to support a viable population', keywords: ['10%', 'diminish', 'insufficient', 'not enough', 'support', 'population', 'limit'] },
         ],
-        sampleAnswer: 'With only ~10% energy transfer at each level, energy decreases by an order of magnitude per step: 20,000 → 2,000 → 200 → 20. A 5th trophic level would have only ~2 $kcal/m^{2}/yr$ — far too little to sustain a population of apex predators. The progressive energy loss imposes an energetic ceiling on food chain length.',
+        sampleAnswer: 'With only ~10% energy transfer at each level, energy decreases by an order of magnitude per step: 20,000 → 2,000 → 200 → 20. A 5th trophic level would have only ~2 $\\text{kcal/m}^{2}/\\text{yr}$ — far too little to sustain a population of apex predators. The progressive energy loss imposes an energetic ceiling on food chain length.',
       },
       {
         label: '(c)',

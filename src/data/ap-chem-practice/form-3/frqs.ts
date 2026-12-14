@@ -68,7 +68,7 @@ A student determines $K_{sp}$ for calcium hydroxide at 25 °C. Excess solid $\\t
       },
     ],
     sampleResponse:
-      '(a) Ca(OH)₂(s) ⇌ Ca²⁺(aq) + 2OH⁻(aq); K_sp = [Ca²⁺][OH⁻]². (b) (0.02140 L)(0.0500 M) = 1.07 × 10⁻³ mol HCl = mol OH⁻; [OH⁻] = 1.07 × 10⁻³/0.02500 = 0.0428 M. (c) [Ca²⁺] = 0.0214 M; K_sp = (0.0214)(0.0428)² = 3.92 × 10⁻⁵. (d) pOH = 1.37, pH = 12.63. (e) Too high: the solid particles also neutralize HCl, so the calculated [OH⁻] and K_sp are too large. (f)(i) Less soluble, because OH⁻ from NaOH is a common ion that shifts the dissolution equilibrium toward the solid. (ii) s = 3.92 × 10⁻⁵/(0.50)² = 1.6 × 10⁻⁴ M.',
+      '(a) Ca(OH)₂(s) ⇌ Ca²⁺(aq) + 2OH⁻(aq); $K_{\\text{sp}}$ = [Ca²⁺][OH⁻]². (b) (0.02140 L)(0.0500 M) = 1.07 × 10⁻³ mol HCl = mol OH⁻; [OH⁻] = 1.07 × 10⁻³/0.02500 = 0.0428 M. (c) [Ca²⁺] = 0.0214 M; $K_{\\text{sp}}$ = (0.0214)(0.0428)² = 3.92 × 10⁻⁵. (d) pOH = 1.37, pH = 12.63. (e) Too high: the solid particles also neutralize HCl, so the calculated [OH⁻] and $K_{\\text{sp}}$ are too large. (f)(i) Less soluble, because OH⁻ from NaOH is a common ion that shifts the dissolution equilibrium toward the solid. (ii) s = 3.92 × 10⁻⁵/(0.50)² = 1.6 × 10⁻⁴ M.',
   },
 
   /* ---- Q2 LONG: Galvanic cell + electrochemical stoichiometry ---- */

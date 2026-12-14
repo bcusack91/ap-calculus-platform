@@ -205,7 +205,7 @@ export const AP_CHEMISTRY_UNIT_SUPPLEMENT: UnitPoolQuestion[] = [
   {
     domain: 'thermochemistry',
     topicSlug: 'enthalpy-calorimetry',
-    question: 'How much energy is required to melt 45.0 g of ice at 0 °C? (ΔH_fus of water = 6.01 kJ/mol; molar mass of water = 18.0 g/mol)',
+    question: 'How much energy is required to melt 45.0 g of ice at 0 °C? ($\\Delta H_{\\text{fus}}$ of water = 6.01 kJ/mol; molar mass of water = 18.0 g/mol)',
     options: [
       '270 kJ',
       '2.40 kJ',
@@ -218,7 +218,7 @@ export const AP_CHEMISTRY_UNIT_SUPPLEMENT: UnitPoolQuestion[] = [
   {
     domain: 'thermochemistry',
     topicSlug: 'enthalpy-calorimetry',
-    question: 'How much energy is needed to convert 10.0 g of ice at −10.0 °C into liquid water at 20.0 °C? (c of ice = 2.09 J/g·°C; ΔH_fus = 334 J/g; c of liquid water = 4.18 J/g·°C)',
+    question: 'How much energy is needed to convert 10.0 g of ice at −10.0 °C into liquid water at 20.0 °C? (c of ice = 2.09 J/g·°C; $\\Delta H_{\\text{fus}}$ = 334 J/g; c of liquid water = 4.18 J/g·°C)',
     options: [
       '4.18 kJ',
       '1.05 kJ',
@@ -231,7 +231,7 @@ export const AP_CHEMISTRY_UNIT_SUPPLEMENT: UnitPoolQuestion[] = [
   {
     domain: 'thermochemistry',
     topicSlug: 'enthalpy-calorimetry',
-    question: 'For water, ΔH_vap (40.7 kJ/mol) is much larger than ΔH_fus (6.01 kJ/mol). Which statement best explains this difference?',
+    question: 'For water, $\\Delta H_{\\text{vap}}$ (40.7 kJ/mol) is much larger than $\\Delta H_{\\text{fus}}$ (6.01 kJ/mol). Which statement best explains this difference?',
     options: [
       'Vaporization must break the covalent O–H bonds within molecules, while melting only separates whole molecules',
       'Vaporization must supply the far greater kinetic energy that gas particles have compared with liquid particles',

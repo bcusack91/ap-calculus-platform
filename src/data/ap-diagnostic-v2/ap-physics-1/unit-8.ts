@@ -69,7 +69,7 @@ export const ITEMS: ApDiagV2Item[] = [
     options: ['1.25 × 10⁴ Pa', '8.0 × 10³ Pa', '1.1 × 10⁵ Pa', '2.05 × 10⁴ Pa'],
     correctIndex: 0,
     explanation:
-      'Gauge pressure depends on the depth below the open surface: P_gauge = ρgh = (1000)(10)(1.25) = 1.25 × 10⁴ Pa. 8.0 × 10³ Pa uses the 0.80 m height above the ground, which is not a depth; 1.1 × 10⁵ Pa is the ABSOLUTE pressure (atmospheric plus gauge); 2.05 × 10⁴ Pa uses the full water depth to the bottom of the tank.',
+      'Gauge pressure depends on the depth below the open surface: $P_{\\text{gauge}}$ = ρgh = (1000)(10)(1.25) = 1.25 × 10⁴ Pa. 8.0 × 10³ Pa uses the 0.80 m height above the ground, which is not a depth; 1.1 × 10⁵ Pa is the ABSOLUTE pressure (atmospheric plus gauge); 2.05 × 10⁴ Pa uses the full water depth to the bottom of the tank.',
   },
   {
     id: 'phys1-s024-q2',
@@ -93,7 +93,7 @@ export const ITEMS: ApDiagV2Item[] = [
     options: ['2.0 m', '2.5 m', '1.4 m', '1.0 m'],
     correctIndex: 0,
     explanation:
-      'The water leaves horizontally at 5.0 m/s and then moves as a projectile. It falls 0.80 m: 0.80 = ½(10)t², so t = 0.40 s, and it travels x = (5.0)(0.40) = 2.0 m. 2.5 m uses the 1.25 m depth as the fall height (t = 0.50 s); 1.4 m drops the ½ in the fall (t = √(h/g) ≈ 0.28 s); 1.0 m uses √(1.25 × 0.80), leaving out the factor of 2 in x = 2√(h_depth h_hole).',
+      'The water leaves horizontally at 5.0 m/s and then moves as a projectile. It falls 0.80 m: 0.80 = ½(10)t², so t = 0.40 s, and it travels x = (5.0)(0.40) = 2.0 m. 2.5 m uses the 1.25 m depth as the fall height (t = 0.50 s); 1.4 m drops the ½ in the fall (t = √(h/g) ≈ 0.28 s); 1.0 m uses √(1.25 × 0.80), leaving out the factor of 2 in x = 2√($h_{\\text{depth}}$ $h_{\\text{hole}}$).',
   },
   // --- Set: cylinder lowered into water (phys1-s025) ---
   {
@@ -237,7 +237,7 @@ export const ITEMS: ApDiagV2Item[] = [
     ],
     correctIndex: 0,
     explanation:
-      'The buoyant force is the weight of the displaced air: (1.2)(0.010)(10) = 0.12 N. The balloon’s weight is (0.0040)(10) = 0.040 N. At rest, F_b = W + T, so T = 0.12 − 0.040 = 0.080 N. 0.12 N is the buoyant force alone; 0.040 N is the balloon’s weight; 0.16 N adds the weight to the buoyant force, as if the string pushed up.',
+      'The buoyant force is the weight of the displaced air: (1.2)(0.010)(10) = 0.12 N. The balloon’s weight is (0.0040)(10) = 0.040 N. At rest, $F_b$ = W + T, so T = 0.12 − 0.040 = 0.080 N. 0.12 N is the buoyant force alone; 0.040 N is the balloon’s weight; 0.16 N adds the weight to the buoyant force, as if the string pushed up.',
   },
   {
     id: 'phys1-u8-007',
@@ -270,7 +270,7 @@ export const ITEMS: ApDiagV2Item[] = [
     options: ['88%', '56%', '70%', '63%'],
     correctIndex: 0,
     explanation:
-      'A floating buoy displaces its own weight of fluid. In water, 70% is submerged, so its average density is 0.70 × 1000 = 700 kg/m³. In oil, the submerged fraction is ρ_buoy/ρ_oil = 700/800 ≈ 0.88 (88%). 56% multiplies 70% by 0.80 instead of dividing; 70% assumes the fraction does not depend on the fluid; 63% scales the 30% ABOVE the surface (30%/0.80 ≈ 37% above) instead of the submerged fraction.',
+      'A floating buoy displaces its own weight of fluid. In water, 70% is submerged, so its average density is 0.70 × 1000 = 700 kg/m³. In oil, the submerged fraction is $\\rho_{\\text{buoy}}$/$\\rho_{\\text{oil}}$ = 700/800 ≈ 0.88 (88%). 56% multiplies 70% by 0.80 instead of dividing; 70% assumes the fraction does not depend on the fluid; 63% scales the 30% ABOVE the surface (30%/0.80 ≈ 37% above) instead of the submerged fraction.',
   },
   {
     id: 'phys1-u8-010',
@@ -329,7 +329,7 @@ export const ITEMS: ApDiagV2Item[] = [
     options: ['4600 Pa', '5000 Pa', '3000 Pa', '4000 Pa'],
     correctIndex: 0,
     explanation:
-      'Pressure adds layer by layer: ρ_oil g h_oil + ρ_water g h_water = (800)(10)(0.20) + (1000)(10)(0.30) = 1600 + 3000 = 4600 Pa. 5000 Pa treats the whole 0.50 m as water; 3000 Pa ignores the oil layer; 4000 Pa treats the whole 0.50 m as oil.',
+      'Pressure adds layer by layer: $\\rho_{\\text{oil}}$ g $h_{\\text{oil}}$ + $\\rho_{\\text{water}}$ g $h_{\\text{water}}$ = (800)(10)(0.20) + (1000)(10)(0.30) = 1600 + 3000 = 4600 Pa. 5000 Pa treats the whole 0.50 m as water; 3000 Pa ignores the oil layer; 4000 Pa treats the whole 0.50 m as oil.',
   },
   {
     id: 'phys1-u8-014',

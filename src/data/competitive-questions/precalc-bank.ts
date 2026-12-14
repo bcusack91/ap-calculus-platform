@@ -102,7 +102,7 @@ const allQuestions: PreCalcQuestion[] = [
   { id: 45, question: '$\\cos(60°) = $?', options: ['$\\frac{1}{2}$', '$\\frac{\\sqrt{3}}{2}$', '$0$', '$1$'], correctAnswer: 0, explanation: '$\\cos(60°) = 1/2$.', difficulty: 'easy', topicSlug: 'trigonometric-ratios-unit-circle' },
   { id: 46, question: '$\\tan(45°) = $?', options: ['$1$', '$0$', '$\\sqrt{2}$', '$\\frac{\\sqrt{3}}{3}$'], correctAnswer: 0, explanation: '$\\sin(45°)/\\cos(45°) = 1$.', difficulty: 'easy', topicSlug: 'trigonometric-ratios-unit-circle' },
   { id: 47, question: 'On the unit circle, the coordinates of $\\pi/6$ are:', options: ['$(\\frac{\\sqrt{3}}{2}, \\frac{1}{2})$', '$(\\frac{1}{2}, \\frac{\\sqrt{3}}{2})$', '$(\\frac{\\sqrt{2}}{2}, \\frac{\\sqrt{2}}{2})$', '$(1, 0)$'], correctAnswer: 0, explanation: '$\\cos(\\pi/6) = \\sqrt{3}/2$, $\\sin(\\pi/6) = 1/2$.', difficulty: 'easy', topicSlug: 'trigonometric-ratios-unit-circle' },
-  { id: 48, question: '$\\sin(\\pi) = $?', options: ['$0$', '$1$', '$-1$', '$\\frac{1}{2}$'], correctAnswer: 0, explanation: 'Point $(−1, 0)$ on unit circle → $\\sin = 0$.', difficulty: 'easy', topicSlug: 'trigonometric-ratios-unit-circle' },
+  { id: 48, question: '$\\sin(\\pi) = $?', options: ['$0$', '$1$', '$-1$', '$\\frac{1}{2}$'], correctAnswer: 0, explanation: 'Point $(-1, 0)$ on unit circle → $\\sin = 0$.', difficulty: 'easy', topicSlug: 'trigonometric-ratios-unit-circle' },
 
   // ============ GRAPHS OF SINE & COSINE ============
   { id: 49, question: 'Period of $y = \\sin(x)$:', options: ['$2\\pi$', '$\\pi$', '$\\pi/2$', '$4\\pi$'], correctAnswer: 0, explanation: 'Standard sine has period $2\\pi$.', difficulty: 'easy', topicSlug: 'graphs-of-sine-and-cosine' },

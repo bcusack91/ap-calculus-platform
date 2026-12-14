@@ -395,9 +395,9 @@ export const MCQS: MCQItem[] = [
     ced: '2.12',
     question: 'What is the value of $\\log_2 80 - \\log_2 5$?',
     options: [
-      '4',
+      '$4$',
       '$\\log_2 75$',
-      '16',
+      '$16$',
       '$\\log_2 400$',
     ],
     correctAnswer: 0,

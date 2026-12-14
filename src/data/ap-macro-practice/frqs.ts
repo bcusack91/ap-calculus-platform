@@ -79,8 +79,8 @@ export const FRQS: SAQItem[] = [
       '(B) The Reserve Bank should conduct an open-market PURCHASE of government bonds.\n\n' +
       '(C) Money market graph: axes labeled (i, M). Vertical $MS_{1}$ shifts RIGHT to $MS_{2}$; downward-sloping MD unchanged. New equilibrium has lower nominal interest rate $i_{2}$ < $i_{1}$.\n\n' +
       '(D) The lower nominal interest rate reduces real interest rates, lowering the cost of borrowing for firms. This increases business investment spending (a component of AD).\n\n' +
-      '(E) Money multiplier = 1 / RR = 1 / 0.10 = 10. Maximum money-supply increase = $200M × 10 = $2,000M ($2 billion).\n\n' +
-      '(F) Spending multiplier = 1 / (1 − MPC) = 1 / (1 − 0.75) = 1 / 0.25 = 4. Maximum ΔReal GDP = $100M × 4 = $400M.\n\n' +
+      '(E) Money multiplier = 1 / RR = 1 / 0.10 = 10. Maximum money-supply increase = \\$200M × 10 = \\$2,000M (\\$2 billion).\n\n' +
+      '(F) Spending multiplier = 1 / (1 − MPC) = 1 / (1 − 0.75) = 1 / 0.25 = 4. Maximum ΔReal GDP = \\$100M × 4 = \\$400M.\n\n' +
       '(G) Once expansionary monetary policy shifts AD right and Westland reaches full-employment output $Y_{e}$, the new equilibrium price level is HIGHER than $PL_{1}$. LRAS itself is unchanged — it is determined by the country\'s potential output, not by AD-side policy.',
   },
 
@@ -96,7 +96,7 @@ export const FRQS: SAQItem[] = [
         letter: 'A',
         question: 'Using a correctly labeled graph of the loanable funds market in Eastland, show the effect of the increased deficit-financed government spending on the real interest rate. Label the original real interest rate $(r_{1})$ and the new real interest rate $(r_{2})$.',
         rubric: [
-          { id: 'a1', label: '1 pt — Correctly labeled loanable funds graph showing D_LF shifting RIGHT and r₂ > r₁', description: 'Axes labeled (real interest rate; quantity of loanable funds), demand for loanable funds (D_LF) downward sloping, supply (S_LF) upward sloping, AND higher government borrowing shown as a rightward shift of D_LF that raises the real interest rate from $r_{1}$ to $r_{2}$. Both the labeled graph and the shift are needed for the point.' },
+          { id: 'a1', label: '1 pt — Correctly labeled loanable funds graph showing $D_{\\text{LF}}$ shifting RIGHT and r₂ > r₁', description: 'Axes labeled (real interest rate; quantity of loanable funds), demand for loanable funds ($D_{\\text{LF}}$) downward sloping, supply ($S_{\\text{LF}}$) upward sloping, AND higher government borrowing shown as a rightward shift of $D_{\\text{LF}}$ that raises the real interest rate from $r_{1}$ to $r_{2}$. Both the labeled graph and the shift are needed for the point.' },
         ],
       },
       {
@@ -129,7 +129,7 @@ export const FRQS: SAQItem[] = [
       },
     ],
     sampleResponse:
-      '(A) Loanable funds market: axes (r, Q_LF). Increased government borrowing shifts D_LF right; r rises from $r_{1}$ to $r_{2}$.\n\n' +
+      '(A) Loanable funds market: axes (r, $Q_{\\text{LF}}$). Increased government borrowing shifts $D_{\\text{LF}}$ right; r rises from $r_{1}$ to $r_{2}$.\n\n' +
       '(B) The higher real interest rate raises the cost of borrowing for firms, so private investment spending falls — the crowding-out effect.\n\n' +
       '(C) Higher real interest rates in Eastland attract foreign financial capital. Foreigners must buy Eastland\'s currency to invest, raising demand for the currency and causing it to APPRECIATE.\n\n' +
       '(D) An appreciated currency makes Eastland\'s exports more expensive abroad and imports cheaper at home, so NET EXPORTS decrease.\n\n' +

@@ -261,10 +261,10 @@ const quantitativeSkillsPool: MCATQuizQuestion[] = [
     subtopicSlug: 'mcat-quantitative-skills-mcat',
   },
   {
-    question: 'A drug shrinks a tumor from 80 $cm^{3}$ to 60 $cm^{3}$; after therapy stops it regrows to 80 $cm^{3}$. The percent decrease and the subsequent percent increase are, respectively:',
+    question: 'A drug shrinks a tumor from 80 $\\text{cm}^{3}$ to 60 $\\text{cm}^{3}$; after therapy stops it regrows to 80 $\\text{cm}^{3}$. The percent decrease and the subsequent percent increase are, respectively:',
     options: ['25% and 33%', '25% and 25%', '20% and 25%', '33% and 25%'],
     correctAnswer: 0,
-    explanation: 'Decrease: (80 − 60)/80 = 25%. Regrowth: (80 − 60)/60 = 33%. The same 20 $cm^{3}$ change is a different percent in each direction because the denominator is always the STARTING value of that step. Percent changes are not symmetric.',
+    explanation: 'Decrease: (80 − 60)/80 = 25%. Regrowth: (80 − 60)/60 = 33%. The same 20 $\\text{cm}^{3}$ change is a different percent in each direction because the denominator is always the STARTING value of that step. Percent changes are not symmetric.',
     difficulty: 'medium',
     subtopicSlug: 'mcat-quantitative-skills-mcat',
   },

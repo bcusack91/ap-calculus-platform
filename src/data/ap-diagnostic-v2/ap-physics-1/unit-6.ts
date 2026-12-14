@@ -53,7 +53,7 @@ export const ITEMS: ApDiagV2Item[] = [
     options: ['4.0 J', '8.0 J', '2.0 J', '1.0 J'],
     correctIndex: 0,
     explanation:
-      'K_rot = ½Iω² = ½(0.50)(4.0)² = 4.0 J. 8.0 J drops the ½; 2.0 J forgets to square ω, giving the angular momentum Iω in the wrong unit; 1.0 J is ½Iω.',
+      '$K_{\\text{rot}}$ = ½Iω² = ½(0.50)(4.0)² = 4.0 J. 8.0 J drops the ½; 2.0 J forgets to square ω, giving the angular momentum Iω in the wrong unit; 1.0 J is ½Iω.',
   },
   {
     id: 'phys1-u6-002',

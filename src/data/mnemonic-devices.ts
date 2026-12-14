@@ -184,7 +184,7 @@ export const MNEMONIC_DEVICES: MnemonicDevice[] = [
     subject: 'AP Physics',
     topic: 'Circuits',
     mnemonic: '"Series adds, Parallel parks"',
-    meaning: 'Series: R_total = R₁+R₂. Parallel: 1/R_total = 1/R₁ + 1/R₂',
+    meaning: 'Series: R(total) = R₁ + R₂. Parallel: 1/R(total) = 1/R₁ + 1/R₂',
     explanation: 'In series, resistances add directly. In parallel, reciprocals add.',
   },
   {

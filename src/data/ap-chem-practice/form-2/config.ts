@@ -20,7 +20,7 @@ export const config: FullLengthExamConfig = {
       name: 'Section I',
       shortName: 'Multiple Choice',
       description:
-        '60 multiple-choice questions across all 9 units (Atomic Structure, Bonding, IMFs, Reactions, Kinetics, Thermodynamics, Equilibrium, Acids/Bases, Applications of Thermodynamics). Calculator allowed.',
+        '60 multiple-choice questions across all 9 units (Atomic Structure, Compound Structure, Properties of Substances and Mixtures, Reactions, Kinetics, Thermochemistry, Equilibrium, Acids and Bases, Thermodynamics and Electrochemistry). Calculator allowed.',
       timeLimitMinutes: 90,
       weight: 50, // May 2027: Section I is 50% of the AP score
       items: MCQS,
@@ -55,13 +55,13 @@ export const config: FullLengthExamConfig = {
         items: [
           'U1 Atomic Structure & Properties (7–9%)',
           'U2 Compound Structure & Properties (7–9%)',
-          'U3 IMFs & Properties (18–22%)',
+          'U3 Properties of Substances & Mixtures (18–22%)',
           'U4 Chemical Reactions (7–9%)',
           'U5 Kinetics (7–9%)',
-          'U6 Thermodynamics (7–9%)',
+          'U6 Thermochemistry (7–9%)',
           'U7 Equilibrium (7–9%)',
           'U8 Acids & Bases (11–15%)',
-          'U9 Applications of Thermodynamics (7–9%)',
+          'U9 Thermodynamics & Electrochemistry (7–9%)',
         ],
       },
     ],

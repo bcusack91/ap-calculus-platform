@@ -1084,7 +1084,7 @@ export const ELECTROSTATICS_PART_PASSAGES: PartPassage[] = [
         sirs: 2,
         skill: 'Energy conservation for a pair of charges',
         question: 'In an explosion that produces Cl²⁺ + Cl⁺, the two ions have a total kinetic energy of 10.8 eV at the instant when their separation is what multiple of its initial value?',
-        options: [String.raw`$\frac{4}{3}$`, '2', '4', '16'],
+        options: [String.raw`$\frac{4}{3}$`, '$2$', '$4$', '$16$'],
         correctAnswer: 2,
         explanation: String.raw`The ions start at rest with a potential energy equal to the KER of this pair, 14.4 eV, and the total energy stays at 14.4 eV. When the kinetic energy is 10.8 eV, the potential energy is $14.4 - 10.8 = 3.6$ eV, one-fourth of its initial value. Potential energy varies as $1/r$, so the separation is 4 times its initial value.`,
         optionExplanations: [

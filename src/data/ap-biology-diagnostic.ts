@@ -1007,7 +1007,7 @@ export const BIO_ITEM_TOPIC_EXCEPTIONS: Record<string, string | null> = {
   '143a77f3': 'cell-signaling', // Gap junctions allow:
   '42f9f90a': 'prokaryotic-eukaryotic-cells', // Prokaryotic cells lack:
   '9af140f8': 'prokaryotic-eukaryotic-cells', // Structures found in both prokaryotic and eukaryotic cells include:
-  '4a002570': 'prokaryotic-eukaryotic-cells', // Plant cells, unlike animal cells, have:
+  '9d0a6cc4': 'prokaryotic-eukaryotic-cells', // A cell has a cell wall, ribosomes and a plasma membrane, but no nucleus … (replaced "Plant cells, unlike animal cells, have:" 2026-12-14)
   'f652bd0c': 'enzyme-kinetics', // Feedback inhibition occurs when:
   '75fd53b0': 'carbohydrates', // In dehydration synthesis, a water molecule is released as the reaction
   '38168a3f': 'carbohydrates', // What type of reaction breaks polymers into monomers?
@@ -1022,7 +1022,7 @@ export const BIO_ITEM_TOPIC_EXCEPTIONS: Record<string, string | null> = {
   '08baa745': 'enzyme-kinetics', // Noncompetitive inhibitors bind to the:
   'e4a408a0': 'lipids', // Saturated fats have:
   'd6b564c1': 'lipids', // Phospholipids are amphipathic because they have:
-  '737e57c6': 'nucleic-acids', // Which macromolecule stores genetic information?
+  'c4350db0': 'nucleic-acids', // A polymer contains both nitrogen and phosphorus … (replaced "Which macromolecule stores genetic information?" 2026-12-14)
   'deae033c': 'nucleic-acids', // Which bond holds the two strands of DNA together?
   '2ee4d542': 'nucleic-acids', // Nucleotides within a single strand of DNA are linked by:
   'bf204d49': 'proteins', // Which functional group is found in all amino acids?

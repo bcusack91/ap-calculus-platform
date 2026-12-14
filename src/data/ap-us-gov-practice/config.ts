@@ -61,14 +61,15 @@ export const config: FullLengthExamConfig = {
         ],
       },
       {
-        heading: 'Required Foundational Documents',
+        heading: 'Required Foundational Documents (May 2027)',
         items: [
-          'Federalist Nos. 10, 51, 70, 78',
+          'Federalist Nos. 10, 39, 51, 70, 78',
           'Brutus No. 1',
           'Declaration of Independence',
+          'Articles of Confederation',
           'U.S. Constitution',
           'Letter from a Birmingham Jail',
-          'Articles of Confederation',
+          'Added for 2026–27: Emancipation Proclamation, Gettysburg Address, Adam Smith\'s The Wealth of Nations, and Federalist No. 39',
         ],
       },
     ],

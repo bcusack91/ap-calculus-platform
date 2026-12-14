@@ -264,7 +264,7 @@ export const EXIT_POOL: LessonExitItem[] = [
   },
   {
     question: `Two sides of a triangle measure 8 and 15, and the angle between those two sides measures 60°. (Law of Cosines: $c^2 = a^2 + b^2 - 2ab\\cos C$.) What is the length of the third side?`,
-    options: [`17`, `$\\sqrt{409}$`, `13`, `$\\sqrt{229}$`],
+    options: [`$17$`, `$\\sqrt{409}$`, `$13$`, `$\\sqrt{229}$`],
     correctAnswer: 2,
     explanation: `With two sides and the included angle (SAS), use the Law of Cosines: c² = 64 + 225 − 2(8)(15)cos 60° = 289 − 120 = 169, so c = 13. 17 leaves out the cosine term entirely, treating the 60° angle as a right angle; √409 adds the term instead of subtracting it; and √229 forgets the factor of 2.`,
     difficulty: 'medium',

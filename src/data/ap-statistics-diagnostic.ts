@@ -1,8 +1,8 @@
 /**
  * AP Statistics Diagnostic Test Generator
  *
- * Produces 10 alternate forms (1–10) each with ~36 questions spanning
- * all 9 AP Statistics CED units.  Each form uses a seeded PRNG to
+ * Produces 10 alternate forms (1–10) each with 35 questions spanning
+ * the 5 units of the 2026-27 AP Statistics course (May 2027 exam).  Each form uses a seeded PRNG to
  * deterministically select a different subset of questions from the pool.
  * After each test, weak domains are mapped to 3-5 specific topic slugs
  * the student should review.
@@ -77,13 +77,28 @@ export interface APStatsDiagnosticResults {
 }
 
 /* ------------------------------------------------------------------ */
-/*  Domain definitions (9 AP Statistics CED units)                     */
+/*  Domain definitions (5 AP Statistics units, May 2027 exam)          */
 /* ------------------------------------------------------------------ */
 
+/**
+ * The 2026-27 AP Statistics course (first exam May 2027) consolidated the old
+ * nine units into five and removed departures from linearity, combining
+ * random variables, the geometric distribution, the chi-square goodness-of-fit
+ * test and inference for slopes. MC weights: Unit 1 20-30%, Unit 2 15-25%,
+ * Unit 3 15-25%, Unit 4 10-20%, Unit 5 10-20%; questionTarget follows them
+ * (9/7/8/6/5 = 35 questions).
+ *
+ * Saved results are self-describing: each stored domain result carries its
+ * own domainName and the review carries a domainNames map, so attempts saved
+ * under the old nine-unit ids (unit-5-sampling-distributions,
+ * unit-8-inference-categorical-chi-square, ...) still display unchanged and
+ * nothing looks their ids up here. LEGACY_AP_STATS_DOMAIN_MAP below records
+ * where each old id now lives, for any future reader that needs it.
+ */
 const AP_STATS_DOMAINS: APStatsDomain[] = [
   {
-    id: 'unit-1-exploring-one-variable',
-    name: 'Unit 1: Exploring One-Variable Data',
+    id: 'unit-1-one-variable-data-collecting',
+    name: 'Unit 1: Exploring One-Variable Data and Collecting Data',
     topicSlugs: [
       'types-data-sampling',
       'displaying-distributions-graphs',
@@ -91,34 +106,16 @@ const AP_STATS_DOMAINS: APStatsDomain[] = [
       'measures-of-center',
       'measures-of-spread',
       'normal-distributions',
-    ],
-    questionTarget: 4,
-  },
-  {
-    id: 'unit-2-exploring-two-variable',
-    name: 'Unit 2: Exploring Two-Variable Data',
-    topicSlugs: [
-      'scatterplots-correlation',
-      'least-squares-regression',
-      'residuals-residual-plots',
-      'coefficient-determination',
-    ],
-    questionTarget: 4,
-  },
-  {
-    id: 'unit-3-collecting-data',
-    name: 'Unit 3: Collecting Data',
-    topicSlugs: [
       'sampling-methods',
       'observational-vs-experiments',
       'experimental-design',
       'bias-sampling-surveys',
     ],
-    questionTarget: 4,
+    questionTarget: 9,
   },
   {
-    id: 'unit-4-probability-distributions',
-    name: 'Unit 4: Probability, Random Variables, and Probability Distributions',
+    id: 'unit-2-probability-distributions',
+    name: 'Unit 2: Probability, Random Variables, and Probability Distributions',
     topicSlugs: [
       'basic-probability-rules',
       'conditional-probability',
@@ -127,64 +124,65 @@ const AP_STATS_DOMAINS: APStatsDomain[] = [
       'binomial-distribution',
       'continuous-random-variables',
     ],
-    questionTarget: 5,
+    questionTarget: 7,
   },
   {
-    id: 'unit-5-sampling-distributions',
-    name: 'Unit 5: Sampling Distributions',
-    topicSlugs: [
-      'sampling-distributions',
-      'central-limit-theorem',
-    ],
-    questionTarget: 5,
-  },
-  {
-    id: 'unit-6-inference-categorical-proportions',
-    name: 'Unit 6: Inference for Categorical Data: Proportions',
+    id: 'unit-3-inference-proportions',
+    name: 'Unit 3: Inference for Categorical Data: Proportions',
     topicSlugs: [
       'ci-proportions',
-      'hypothesis-testing-framework',
       'tests-proportions',
+      'hypothesis-testing-framework',
       'type-errors',
+      'interpreting-ci',
+      'sampling-distributions',
+      'chi-square-tests',
     ],
-    questionTarget: 4,
+    questionTarget: 8,
   },
   {
-    id: 'unit-7-inference-quantitative-means',
-    name: 'Unit 7: Inference for Quantitative Data: Means',
+    id: 'unit-4-inference-means',
+    name: 'Unit 4: Inference for Quantitative Data: Means',
     topicSlugs: [
       'ci-means',
-      'interpreting-ci',
-      'hypothesis-testing-framework',
       'tests-means',
       'paired-data',
-      'type-errors',
-    ],
-    questionTarget: 4,
-  },
-  {
-    id: 'unit-8-inference-categorical-chi-square',
-    name: 'Unit 8: Inference for Categorical Data: Chi-Square',
-    topicSlugs: [
-      'chi-square-tests',
+      'central-limit-theorem',
+      'interpreting-ci',
       'hypothesis-testing-framework',
-      'type-errors',
+      'sampling-distributions',
     ],
-    questionTarget: 3,
+    questionTarget: 6,
   },
   {
-    // id kept from the old Unit 9 (stored in saved results); slope inference left
-    // the course in the 2026-27 revision, so this domain now covers regression analysis.
-    id: 'unit-9-inference-quantitative-slopes',
-    name: 'Regression Analysis',
+    id: 'unit-5-regression-analysis',
+    name: 'Unit 5: Regression Analysis',
     topicSlugs: [
+      'scatterplots-correlation',
       'least-squares-regression',
       'residuals-residual-plots',
       'coefficient-determination',
     ],
-    questionTarget: 3,
+    questionTarget: 5,
   },
 ]
+
+/**
+ * Old nine-unit domain id (stored in attempts saved before Dec 2026) to the
+ * 2027 unit that now holds that content. Old Unit 5 (sampling distributions)
+ * split: p-hat items went to Unit 3 and x-bar items to Unit 4.
+ */
+export const LEGACY_AP_STATS_DOMAIN_MAP: Record<string, string> = {
+  'unit-1-exploring-one-variable': 'unit-1-one-variable-data-collecting',
+  'unit-2-exploring-two-variable': 'unit-5-regression-analysis',
+  'unit-3-collecting-data': 'unit-1-one-variable-data-collecting',
+  'unit-4-probability-distributions': 'unit-2-probability-distributions',
+  'unit-5-sampling-distributions': 'unit-4-inference-means',
+  'unit-6-inference-categorical-proportions': 'unit-3-inference-proportions',
+  'unit-7-inference-quantitative-means': 'unit-4-inference-means',
+  'unit-8-inference-categorical-chi-square': 'unit-3-inference-proportions',
+  'unit-9-inference-quantitative-slopes': 'unit-5-regression-analysis',
+}
 
 export { AP_STATS_DOMAINS }
 
@@ -193,7 +191,8 @@ export { AP_STATS_DOMAINS }
 /* ------------------------------------------------------------------ */
 
 const apStatsEmbeddedPool: APStatsPoolQuestion[] = [
-  // ========== UNIT 1: EXPLORING ONE-VARIABLE DATA ==========
+  // ========== UNIT 1: EXPLORING ONE-VARIABLE DATA AND COLLECTING DATA ==========
+  // (old Unit 1)
 
   {
     question:
@@ -202,7 +201,7 @@ const apStatsEmbeddedPool: APStatsPoolQuestion[] = [
     correctAnswer: 1,
     explanation:
       'The median is the middle value and is not pulled toward the outlier. The mean is pulled down by the outlier on the left, so the median is more resistant to this extreme value.',
-    domain: 'unit-1-exploring-one-variable',
+    domain: 'unit-1-one-variable-data-collecting',
     topicSlug: 'measures-of-center',
     formSet: 'A',
   },
@@ -213,7 +212,7 @@ const apStatsEmbeddedPool: APStatsPoolQuestion[] = [
     correctAnswer: 1,
     explanation:
       'A histogram displays the frequency distribution of a continuous quantitative variable (height) across intervals, allowing you to see the overall shape of the data.',
-    domain: 'unit-1-exploring-one-variable',
+    domain: 'unit-1-one-variable-data-collecting',
     topicSlug: 'displaying-distributions-graphs',
     formSet: 'A',
   },
@@ -224,7 +223,7 @@ const apStatsEmbeddedPool: APStatsPoolQuestion[] = [
     correctAnswer: 1,
     explanation:
       'z = (x − μ) / σ. If z = −0.5, then −0.5 = (x − 75) / 8, so x = 75 − 4 = 71.',
-    domain: 'unit-1-exploring-one-variable',
+    domain: 'unit-1-one-variable-data-collecting',
     topicSlug: 'normal-distributions',
     formSet: 'B',
   },
@@ -235,7 +234,7 @@ const apStatsEmbeddedPool: APStatsPoolQuestion[] = [
     correctAnswer: 2,
     explanation:
       'Box plots are best for quantitative data (discrete or continuous), showing the five-number summary: min, Q1, median, Q3, max.',
-    domain: 'unit-1-exploring-one-variable',
+    domain: 'unit-1-one-variable-data-collecting',
     topicSlug: 'describing-distributions',
     formSet: 'B',
   },
@@ -246,7 +245,7 @@ const apStatsEmbeddedPool: APStatsPoolQuestion[] = [
     correctAnswer: 3,
     explanation:
       'The responses are categories with a clear natural order from very positive to very negative, making this a categorical ordinal variable.',
-    domain: 'unit-1-exploring-one-variable',
+    domain: 'unit-1-one-variable-data-collecting',
     topicSlug: 'types-data-sampling',
     formSet: 'A',
   },
@@ -262,12 +261,12 @@ const apStatsEmbeddedPool: APStatsPoolQuestion[] = [
     correctAnswer: 0,
     explanation:
       'The IQR (18) represents the spread of the middle 50%. The range (45) represents the total spread. Since 18 < 45, the middle 50% is less spread out.',
-    domain: 'unit-1-exploring-one-variable',
+    domain: 'unit-1-one-variable-data-collecting',
     topicSlug: 'measures-of-spread',
     formSet: 'both',
   },
 
-  // ========== UNIT 2: EXPLORING TWO-VARIABLE DATA ==========
+  // ========== UNIT 5: REGRESSION ANALYSIS (old Unit 2) ==========
 
   {
     question:
@@ -281,18 +280,18 @@ const apStatsEmbeddedPool: APStatsPoolQuestion[] = [
     correctAnswer: 1,
     explanation:
       'The coefficient of determination $R^{2}$ = $r^{2}$ = $(0.82)^{2}$ ≈ 0.6724, meaning about 67.24% of variation in exam scores is explained by study hours.',
-    domain: 'unit-2-exploring-two-variable',
+    domain: 'unit-5-regression-analysis',
     topicSlug: 'coefficient-determination',
     formSet: 'A',
   },
   {
     question:
-      'A regression analysis predicts house price (in $1000s) from square footage. The equation is: Predicted Price = 50 + 0.15 × (Square Footage). A house with 2,000 sq ft is predicted to cost how much?',
-    options: ['$50,000', '$300,000', '$350,000', '$450,000'],
+      'A regression analysis predicts house price (in \\$1000s) from square footage. The equation is: Predicted Price = 50 + 0.15 × (Square Footage). A house with 2,000 sq ft is predicted to cost how much?',
+    options: ['\\$50,000', '\\$300,000', '\\$350,000', '\\$450,000'],
     correctAnswer: 2,
     explanation:
-      'Predicted Price = 50 + 0.15(2000) = 50 + 300 = 350 (in thousands), so $350,000.',
-    domain: 'unit-2-exploring-two-variable',
+      'Predicted Price = 50 + 0.15(2000) = 50 + 300 = 350 (in thousands), so \\$350,000.',
+    domain: 'unit-5-regression-analysis',
     topicSlug: 'least-squares-regression',
     formSet: 'A',
   },
@@ -308,7 +307,7 @@ const apStatsEmbeddedPool: APStatsPoolQuestion[] = [
     correctAnswer: 0,
     explanation:
       'If Observed > Predicted, then Residual > 0, meaning the actual value was higher than predicted — the line underpredicts.',
-    domain: 'unit-2-exploring-two-variable',
+    domain: 'unit-5-regression-analysis',
     topicSlug: 'residuals-residual-plots',
     formSet: 'B',
   },
@@ -324,7 +323,7 @@ const apStatsEmbeddedPool: APStatsPoolQuestion[] = [
     correctAnswer: 1,
     explanation:
       'r ≈ 0 indicates essentially no linear relationship. The correlation is so weak that rainfall and plant height are not linearly associated.',
-    domain: 'unit-2-exploring-two-variable',
+    domain: 'unit-5-regression-analysis',
     topicSlug: 'scatterplots-correlation',
     formSet: 'both',
   },
@@ -340,12 +339,12 @@ const apStatsEmbeddedPool: APStatsPoolQuestion[] = [
     correctAnswer: 1,
     explanation:
       'A curved (U-shaped) pattern means the line underpredicts at both ends and overpredicts in the middle, so the relationship is not linear and a linear model is not appropriate. An appropriate linear model leaves residuals randomly scattered around 0.',
-    domain: 'unit-2-exploring-two-variable',
+    domain: 'unit-5-regression-analysis',
     topicSlug: 'residuals-residual-plots',
     formSet: 'A',
   },
 
-  // ========== UNIT 3: COLLECTING DATA ==========
+  // ========== UNIT 1: COLLECTING DATA (old Unit 3) ==========
 
   {
     question:
@@ -354,7 +353,7 @@ const apStatsEmbeddedPool: APStatsPoolQuestion[] = [
     correctAnswer: 1,
     explanation:
       'Stratified sampling divides the population into strata (regions) and randomly samples from each stratum. This ensures representation across all regions.',
-    domain: 'unit-3-collecting-data',
+    domain: 'unit-1-one-variable-data-collecting',
     topicSlug: 'sampling-methods',
     formSet: 'A',
   },
@@ -370,7 +369,7 @@ const apStatsEmbeddedPool: APStatsPoolQuestion[] = [
     correctAnswer: 1,
     explanation:
       'Random assignment reduces selection bias; blinding (double-blind) prevents placebo effect bias. Together, they allow causal conclusions about treatment effect.',
-    domain: 'unit-3-collecting-data',
+    domain: 'unit-1-one-variable-data-collecting',
     topicSlug: 'experimental-design',
     formSet: 'A',
   },
@@ -386,7 +385,7 @@ const apStatsEmbeddedPool: APStatsPoolQuestion[] = [
     correctAnswer: 1,
     explanation:
       'In observational studies, groups differ in many ways. Causation requires ruling out confounders — difficult without randomization.',
-    domain: 'unit-3-collecting-data',
+    domain: 'unit-1-one-variable-data-collecting',
     topicSlug: 'observational-vs-experiments',
     formSet: 'B',
   },
@@ -402,12 +401,12 @@ const apStatsEmbeddedPool: APStatsPoolQuestion[] = [
     correctAnswer: 1,
     explanation:
       'The phrase "Don\'t you think" and "wasteful" bias respondents toward answering "yes." Neutral wording: "How do you view the highway project?" is better.',
-    domain: 'unit-3-collecting-data',
+    domain: 'unit-1-one-variable-data-collecting',
     topicSlug: 'bias-sampling-surveys',
     formSet: 'A',
   },
 
-  // ========== UNIT 4: PROBABILITY, RANDOM VARIABLES, AND PROBABILITY DISTRIBUTIONS ==========
+  // ========== UNIT 2: PROBABILITY, RANDOM VARIABLES, AND PROBABILITY DISTRIBUTIONS ==========
 
   {
     question:
@@ -416,7 +415,7 @@ const apStatsEmbeddedPool: APStatsPoolQuestion[] = [
     correctAnswer: 1,
     explanation:
       'Total marbles = 20. Red or Blue = 8 + 5 = 13. P(Red or Blue) = 13/20.',
-    domain: 'unit-4-probability-distributions',
+    domain: 'unit-2-probability-distributions',
     topicSlug: 'basic-probability-rules',
     formSet: 'A',
   },
@@ -427,7 +426,7 @@ const apStatsEmbeddedPool: APStatsPoolQuestion[] = [
     correctAnswer: 0,
     explanation:
       'P(Spade | Black) = P(Spade AND Black) / P(Black) = (13/52) / (26/52) = 13/26 = 1/2. Half of black cards are spades.',
-    domain: 'unit-4-probability-distributions',
+    domain: 'unit-2-probability-distributions',
     topicSlug: 'conditional-probability',
     formSet: 'A',
   },
@@ -438,7 +437,7 @@ const apStatsEmbeddedPool: APStatsPoolQuestion[] = [
     correctAnswer: 0,
     explanation:
       'For independent events, P(A and B) = P(A) × P(B) = 0.6 × 0.4 = 0.24.',
-    domain: 'unit-4-probability-distributions',
+    domain: 'unit-2-probability-distributions',
     topicSlug: 'independence',
     formSet: 'B',
   },
@@ -454,7 +453,7 @@ const apStatsEmbeddedPool: APStatsPoolQuestion[] = [
     correctAnswer: 0,
     explanation:
       'With 3 coin flips: P(0H)=$(1/2)^{3}$=1/8, P(1H)=3/8, P(2H)=3/8, P(3H)=1/8. These match answer (A).',
-    domain: 'unit-4-probability-distributions',
+    domain: 'unit-2-probability-distributions',
     topicSlug: 'discrete-random-variables',
     formSet: 'A',
   },
@@ -465,7 +464,7 @@ const apStatsEmbeddedPool: APStatsPoolQuestion[] = [
     correctAnswer: 1,
     explanation:
       'This is binomial: n=5, p=0.25, k=2. P(X=2) = C(5,2) × $(0.25)^{2}$ × $(0.75)^{3}$ = 10 × 0.0625 × 0.421875 ≈ 0.264.',
-    domain: 'unit-4-probability-distributions',
+    domain: 'unit-2-probability-distributions',
     topicSlug: 'binomial-distribution',
     formSet: 'B',
   },
@@ -476,7 +475,7 @@ const apStatsEmbeddedPool: APStatsPoolQuestion[] = [
     correctAnswer: 3,
     explanation:
       'X = number defective is binomial with n = 10 and p = 0.02. P(X = 1) = C(10,1) × $(0.02)^{1}$ × $(0.98)^{9}$ = 10 × 0.02 × 0.8337 ≈ 0.167. (0.817 is P(X = 0), and 0.200 leaves out the $(0.98)^{9}$ factor.)',
-    domain: 'unit-4-probability-distributions',
+    domain: 'unit-2-probability-distributions',
     topicSlug: 'binomial-distribution',
     formSet: 'A',
   },
@@ -487,12 +486,12 @@ const apStatsEmbeddedPool: APStatsPoolQuestion[] = [
     correctAnswer: 0,
     explanation:
       'Uniform on [0, 10]: P(X > 6) = (10 − 6) / (10 − 0) = 4 / 10 = 0.4.',
-    domain: 'unit-4-probability-distributions',
+    domain: 'unit-2-probability-distributions',
     topicSlug: 'continuous-random-variables',
     formSet: 'both',
   },
 
-  // ========== UNIT 5: SAMPLING DISTRIBUTIONS ==========
+  // ========== SAMPLING DISTRIBUTIONS (old Unit 5): x-bar items in Unit 4, p-hat in Unit 3 ==========
 
   {
     question:
@@ -506,7 +505,7 @@ const apStatsEmbeddedPool: APStatsPoolQuestion[] = [
     correctAnswer: 1,
     explanation:
       'The sampling distribution of X̄ has mean μ = 100 and standard error SE = $\\sigma /\\sqrt{n}$ = $15/\\sqrt{25}$ = 15/5 = 3.',
-    domain: 'unit-5-sampling-distributions',
+    domain: 'unit-4-inference-means',
     topicSlug: 'sampling-distributions',
     formSet: 'A',
   },
@@ -522,7 +521,7 @@ const apStatsEmbeddedPool: APStatsPoolQuestion[] = [
     correctAnswer: 1,
     explanation:
       'The CLT enables us to construct confidence intervals and perform hypothesis tests based on the normal distribution without knowing the population distribution.',
-    domain: 'unit-5-sampling-distributions',
+    domain: 'unit-4-inference-means',
     topicSlug: 'central-limit-theorem',
     formSet: 'A',
   },
@@ -533,7 +532,7 @@ const apStatsEmbeddedPool: APStatsPoolQuestion[] = [
     correctAnswer: 1,
     explanation:
       'SE(p̂) = √[p(1−p)/n] = √[0.4 × 0.6 / 100] = $\\sqrt{0.0024}$ ≈ 0.049.',
-    domain: 'unit-5-sampling-distributions',
+    domain: 'unit-3-inference-proportions',
     topicSlug: 'sampling-distributions',
     formSet: 'B',
   },
@@ -549,12 +548,12 @@ const apStatsEmbeddedPool: APStatsPoolQuestion[] = [
     correctAnswer: 1,
     explanation:
       '$SE_{1}$ = $\\sigma /\\sqrt{100}$ = σ/10. $SE_{2}$ = $\\sigma /\\sqrt{400}$ = σ/20. The new SE is half the old SE.',
-    domain: 'unit-5-sampling-distributions',
+    domain: 'unit-4-inference-means',
     topicSlug: 'sampling-distributions',
     formSet: 'A',
   },
 
-  // ========== UNIT 6: INFERENCE FOR CATEGORICAL DATA: PROPORTIONS ==========
+  // ========== UNIT 3: INFERENCE FOR CATEGORICAL DATA: PROPORTIONS ==========
 
   {
     question:
@@ -563,7 +562,7 @@ const apStatsEmbeddedPool: APStatsPoolQuestion[] = [
     correctAnswer: 1,
     explanation:
       'The sample proportion p̂ is the midpoint of the CI: (0.52 + 0.68) / 2 = 0.60.',
-    domain: 'unit-6-inference-categorical-proportions',
+    domain: 'unit-3-inference-proportions',
     topicSlug: 'ci-proportions',
     formSet: 'A',
   },
@@ -579,7 +578,7 @@ const apStatsEmbeddedPool: APStatsPoolQuestion[] = [
     correctAnswer: 1,
     explanation:
       'Since p-value (0.08) > α (0.05), we fail to reject $H_{0}$. We do not have enough evidence to conclude the coin is unfair. (Note: we never "prove" $H_{0}$ is true.)',
-    domain: 'unit-6-inference-categorical-proportions',
+    domain: 'unit-3-inference-proportions',
     topicSlug: 'hypothesis-testing-framework',
     formSet: 'A',
   },
@@ -595,7 +594,7 @@ const apStatsEmbeddedPool: APStatsPoolQuestion[] = [
     correctAnswer: 2,
     explanation:
       'The null hypothesis is the status quo (the claim to be proven false). The alternative is the claim being tested. Here, $H_{a}$: p > 0.6 (the company\'s claim).',
-    domain: 'unit-6-inference-categorical-proportions',
+    domain: 'unit-3-inference-proportions',
     topicSlug: 'tests-proportions',
     formSet: 'B',
   },
@@ -611,12 +610,12 @@ const apStatsEmbeddedPool: APStatsPoolQuestion[] = [
     correctAnswer: 0,
     explanation:
       'Type I error: reject $H_{0}$ when $H_{0}$ is true. $H_{0}$: the drug doesn\'t work. Type I: we reject that and approve a drug that doesn\'t actually work.',
-    domain: 'unit-6-inference-categorical-proportions',
+    domain: 'unit-3-inference-proportions',
     topicSlug: 'type-errors',
     formSet: 'A',
   },
 
-  // ========== UNIT 7: INFERENCE FOR QUANTITATIVE DATA: MEANS ==========
+  // ========== UNIT 4: INFERENCE FOR QUANTITATIVE DATA: MEANS ==========
 
   {
     question:
@@ -625,7 +624,7 @@ const apStatsEmbeddedPool: APStatsPoolQuestion[] = [
     correctAnswer: 0,
     explanation:
       'Margin of error = (upper − lower) / 2 = (88 − 82) / 2 = 3.',
-    domain: 'unit-7-inference-quantitative-means',
+    domain: 'unit-4-inference-means',
     topicSlug: 'ci-means',
     formSet: 'A',
   },
@@ -641,7 +640,7 @@ const apStatsEmbeddedPool: APStatsPoolQuestion[] = [
     correctAnswer: 1,
     explanation:
       'Paired t-test compares means of dependent samples (before vs. after on the same subjects). Data are naturally paired.',
-    domain: 'unit-7-inference-quantitative-means',
+    domain: 'unit-4-inference-means',
     topicSlug: 'paired-data',
     formSet: 'A',
   },
@@ -657,7 +656,7 @@ const apStatsEmbeddedPool: APStatsPoolQuestion[] = [
     correctAnswer: 1,
     explanation:
       'A lower confidence level uses a smaller critical value (e.g., 1.645 for 90% vs. 1.96 for 95%), yielding a narrower interval. Higher confidence requires a wider interval.',
-    domain: 'unit-7-inference-quantitative-means',
+    domain: 'unit-4-inference-means',
     topicSlug: 'interpreting-ci',
     formSet: 'B',
   },
@@ -673,12 +672,12 @@ const apStatsEmbeddedPool: APStatsPoolQuestion[] = [
     correctAnswer: 0,
     explanation:
       'p-value (0.03) < α (0.05), so we reject $H_{0}$ and conclude the mean is significantly greater than 25.',
-    domain: 'unit-7-inference-quantitative-means',
+    domain: 'unit-4-inference-means',
     topicSlug: 'tests-means',
     formSet: 'A',
   },
 
-  // ========== UNIT 8: INFERENCE FOR CATEGORICAL DATA: CHI-SQUARE ==========
+  // ========== UNIT 3: CHI-SQUARE TESTS FOR INDEPENDENCE AND HOMOGENEITY ==========
 
   {
     question:
@@ -692,7 +691,7 @@ const apStatsEmbeddedPool: APStatsPoolQuestion[] = [
     correctAnswer: 1,
     explanation:
       '$H_{0}$: the variables are independent. p-value (0.02) < α (0.05), so we reject $H_{0}$ and conclude they are associated (not independent).',
-    domain: 'unit-8-inference-categorical-chi-square',
+    domain: 'unit-3-inference-proportions',
     topicSlug: 'chi-square-tests',
     formSet: 'A',
   },
@@ -703,7 +702,7 @@ const apStatsEmbeddedPool: APStatsPoolQuestion[] = [
     correctAnswer: 0,
     explanation:
       'Expected count = (row total)(column total) / (table total) = (80)(50) / 200 = 20.',
-    domain: 'unit-8-inference-categorical-chi-square',
+    domain: 'unit-3-inference-proportions',
     topicSlug: 'chi-square-tests',
     formSet: 'B',
   },
@@ -714,12 +713,12 @@ const apStatsEmbeddedPool: APStatsPoolQuestion[] = [
     correctAnswer: 2,
     explanation:
       'For a two-way table, df = (rows − 1)(cols − 1) = (3 − 1)(3 − 1) = 2 × 2 = 4.',
-    domain: 'unit-8-inference-categorical-chi-square',
+    domain: 'unit-3-inference-proportions',
     topicSlug: 'chi-square-tests',
     formSet: 'A',
   },
 
-  // ========== REGRESSION ANALYSIS (domain id kept from the old Unit 9) ==========
+  // ========== UNIT 5: REGRESSION ANALYSIS ==========
 
   {
     question:
@@ -733,7 +732,7 @@ const apStatsEmbeddedPool: APStatsPoolQuestion[] = [
     correctAnswer: 2,
     explanation:
       'The slope is the change in the PREDICTED response for a one-unit increase in the explanatory variable: each extra year of age lowers the predicted price by 1,850 dollars. Actual prices vary around the line, so "exactly" is wrong, and the slope does not describe how age changes with price.',
-    domain: 'unit-9-inference-quantitative-slopes',
+    domain: 'unit-5-regression-analysis',
     topicSlug: 'least-squares-regression',
     formSet: 'A',
   },
@@ -749,7 +748,7 @@ const apStatsEmbeddedPool: APStatsPoolQuestion[] = [
     correctAnswer: 3,
     explanation:
       '$r^{2}$ is the proportion of the variation in the response (sales) that is explained by the least-squares line using temperature. The correlation would be r = ±0.8, not 0.64, and an observational association does not show causation.',
-    domain: 'unit-9-inference-quantitative-slopes',
+    domain: 'unit-5-regression-analysis',
     topicSlug: 'coefficient-determination',
     formSet: 'B',
   },
@@ -760,7 +759,7 @@ const apStatsEmbeddedPool: APStatsPoolQuestion[] = [
     correctAnswer: 1,
     explanation:
       'Predicted score: ŷ = 52 + 6(5) = 82. Residual = actual − predicted = 78 − 82 = −4, so the line overpredicted this student\'s score by 4 points.',
-    domain: 'unit-9-inference-quantitative-slopes',
+    domain: 'unit-5-regression-analysis',
     topicSlug: 'residuals-residual-plots',
     formSet: 'A',
   },
@@ -774,7 +773,7 @@ const apStatsEmbeddedPool: APStatsPoolQuestion[] = [
     correctAnswer: 0,
     explanation:
       'By the empirical rule, 95% of data fall within 2σ of the mean: 1200 ± 2(100) = [1000, 1400].',
-    domain: 'unit-1-exploring-one-variable',
+    domain: 'unit-1-one-variable-data-collecting',
     topicSlug: 'normal-distributions',
     formSet: 'B',
   },
@@ -785,7 +784,7 @@ const apStatsEmbeddedPool: APStatsPoolQuestion[] = [
     correctAnswer: 1,
     explanation:
       'Both variables are categorical. Chi-square tests independence between two categorical variables.',
-    domain: 'unit-8-inference-categorical-chi-square',
+    domain: 'unit-3-inference-proportions',
     topicSlug: 'chi-square-tests',
     formSet: 'both',
   },
@@ -796,7 +795,7 @@ const apStatsEmbeddedPool: APStatsPoolQuestion[] = [
     correctAnswer: 0,
     explanation:
       'p̂ = 0.65, SE = √[0.65(0.35)/100] ≈ 0.048. CI = 0.65 ± 1.96(0.048) = 0.65 ± 0.094 ≈ (0.556, 0.744) ≈ (0.5541, 0.7459).',
-    domain: 'unit-6-inference-categorical-proportions',
+    domain: 'unit-3-inference-proportions',
     topicSlug: 'ci-proportions',
     formSet: 'A',
   },
@@ -812,7 +811,7 @@ const apStatsEmbeddedPool: APStatsPoolQuestion[] = [
     correctAnswer: 1,
     explanation:
       'z-test for proportion uses the large-sample normal approximation, valid when np ≥ 10 and n(1−p) ≥ 10.',
-    domain: 'unit-6-inference-categorical-proportions',
+    domain: 'unit-3-inference-proportions',
     topicSlug: 'tests-proportions',
     formSet: 'B',
   },
@@ -828,7 +827,7 @@ const apStatsEmbeddedPool: APStatsPoolQuestion[] = [
     correctAnswer: 1,
     explanation:
       'Observational data cannot establish causation. Students who choose tutoring may differ in motivation or ability from those who do not.',
-    domain: 'unit-3-collecting-data',
+    domain: 'unit-1-one-variable-data-collecting',
     topicSlug: 'observational-vs-experiments',
     formSet: 'A',
   },
@@ -844,7 +843,7 @@ const apStatsEmbeddedPool: APStatsPoolQuestion[] = [
     correctAnswer: 2,
     explanation:
       'p-value (0.15) > α (0.05), so we fail to reject $H_{0}$. We cannot conclude the means differ. Note: we never prove $H_{0}$ true, only fail to reject it.',
-    domain: 'unit-7-inference-quantitative-means',
+    domain: 'unit-4-inference-means',
     topicSlug: 'hypothesis-testing-framework',
     formSet: 'A',
   },
@@ -860,7 +859,7 @@ const apStatsEmbeddedPool: APStatsPoolQuestion[] = [
     correctAnswer: 0,
     explanation:
       'Predicting for an x-value far outside the range of the data is extrapolation; there is no evidence the linear pattern continues past age 10 (growth levels off). Predicting at unobserved ages inside 3 to 10 (interpolation) is reasonable.',
-    domain: 'unit-9-inference-quantitative-slopes',
+    domain: 'unit-5-regression-analysis',
     topicSlug: 'least-squares-regression',
     formSet: 'B',
   },
@@ -871,7 +870,7 @@ const apStatsEmbeddedPool: APStatsPoolQuestion[] = [
     correctAnswer: 3,
     explanation:
       'Ways to get sum = 7: (1,6), (2,5), (3,4), (4,3), (5,2), (6,1) = 6 ways. Total outcomes = 36. P(X=7) = 6/36 = 1/6.',
-    domain: 'unit-4-probability-distributions',
+    domain: 'unit-2-probability-distributions',
     topicSlug: 'discrete-random-variables',
     formSet: 'A',
   },
@@ -882,7 +881,7 @@ const apStatsEmbeddedPool: APStatsPoolQuestion[] = [
     correctAnswer: 1,
     explanation:
       'n = $(z\\cdot )^{2}$ × p(1−p) / $E^{2}$ = $(1.96)^{2}$ × 0.5 × 0.5 / $(0.04)^{2}$ ≈ 600.',
-    domain: 'unit-6-inference-categorical-proportions',
+    domain: 'unit-3-inference-proportions',
     topicSlug: 'ci-proportions',
     formSet: 'A',
   },
@@ -898,7 +897,7 @@ const apStatsEmbeddedPool: APStatsPoolQuestion[] = [
     correctAnswer: 1,
     explanation:
       'A z-score measures how many standard deviations a value is from the mean. z = 1.5 means 1.5σ above μ.',
-    domain: 'unit-1-exploring-one-variable',
+    domain: 'unit-1-one-variable-data-collecting',
     topicSlug: 'normal-distributions',
     formSet: 'A',
   },
@@ -909,7 +908,7 @@ const apStatsEmbeddedPool: APStatsPoolQuestion[] = [
     correctAnswer: 3,
     explanation:
       'Perfect positive linear relationship → r ≈ 1. Perfect negative → r ≈ −1. No relationship → r ≈ 0.',
-    domain: 'unit-2-exploring-two-variable',
+    domain: 'unit-5-regression-analysis',
     topicSlug: 'scatterplots-correlation',
     formSet: 'A',
   },
@@ -925,7 +924,7 @@ const apStatsEmbeddedPool: APStatsPoolQuestion[] = [
     correctAnswer: 2,
     explanation:
       'A confidence interval reflects our confidence that the procedure captures the true population parameter, not the sample or future samples.',
-    domain: 'unit-6-inference-categorical-proportions',
+    domain: 'unit-3-inference-proportions',
     topicSlug: 'interpreting-ci',
     formSet: 'both',
   },
@@ -941,7 +940,7 @@ const apStatsEmbeddedPool: APStatsPoolQuestion[] = [
     correctAnswer: 1,
     explanation:
       'Two-sample t-test compares means of two independent groups. The other options require a one-sample test or chi-square test.',
-    domain: 'unit-7-inference-quantitative-means',
+    domain: 'unit-4-inference-means',
     topicSlug: 'tests-means',
     formSet: 'A',
   },
@@ -957,7 +956,7 @@ const apStatsEmbeddedPool: APStatsPoolQuestion[] = [
     correctAnswer: 0,
     explanation:
       'p-value (0.045) < α (0.05), so we reject $H_{0}$. The result is statistically significant at the 0.05 level.',
-    domain: 'unit-6-inference-categorical-proportions',
+    domain: 'unit-3-inference-proportions',
     topicSlug: 'hypothesis-testing-framework',
     formSet: 'A',
   },
@@ -973,7 +972,7 @@ const apStatsEmbeddedPool: APStatsPoolQuestion[] = [
     correctAnswer: 2,
     explanation:
       'Simple random sampling ensures every possible sample of size n has an equal probability of being chosen, reducing selection bias.',
-    domain: 'unit-3-collecting-data',
+    domain: 'unit-1-one-variable-data-collecting',
     topicSlug: 'sampling-methods',
     formSet: 'A',
   },
@@ -989,7 +988,7 @@ const apStatsEmbeddedPool: APStatsPoolQuestion[] = [
     correctAnswer: 0,
     explanation:
       'The null hypothesis reflects the claim (average delay = 5 min). The alternative is the suspicion that delays are greater: μ > 5 (one-sided test).',
-    domain: 'unit-7-inference-quantitative-means',
+    domain: 'unit-4-inference-means',
     topicSlug: 'hypothesis-testing-framework',
     formSet: 'B',
   },
@@ -1000,7 +999,7 @@ const apStatsEmbeddedPool: APStatsPoolQuestion[] = [
     correctAnswer: 1,
     explanation:
       'When mean > median > mode, the distribution is right-skewed. The right tail pulls the mean upward.',
-    domain: 'unit-1-exploring-one-variable',
+    domain: 'unit-1-one-variable-data-collecting',
     topicSlug: 'describing-distributions',
     formSet: 'A',
   },
@@ -1016,7 +1015,7 @@ const apStatsEmbeddedPool: APStatsPoolQuestion[] = [
     correctAnswer: 1,
     explanation:
       'A very small p-value indicates strong evidence against $H_{0}$, but it does not prove $H_{0}$ is false. Effect size is separate from statistical significance.',
-    domain: 'unit-6-inference-categorical-proportions',
+    domain: 'unit-3-inference-proportions',
     topicSlug: 'hypothesis-testing-framework',
     formSet: 'A',
   },

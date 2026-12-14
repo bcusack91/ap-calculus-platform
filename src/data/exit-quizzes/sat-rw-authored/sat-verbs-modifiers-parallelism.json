@@ -1,0 +1,28 @@
+[
+  {
+    "id": "sat-verbs-modifiers-parallelism-new-1",
+    "question": "To protect the historic manuscripts in its collection, the library keeps its reading room cool and dry, limits the time that each document may be handled, and ______ researchers to wear cotton gloves when they turn the pages.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "requires",
+      "requiring",
+      "to require",
+      "required"
+    ],
+    "correctIndex": 0,
+    "explanation": "The sentence lists three things the library does, and the first two verbs are present tense (\"keeps,\" \"limits\"), so the third must match: \"requires.\" \"Requiring\" and \"to require\" break the parallel series, and \"required\" shifts to the past tense.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-verbs-modifiers-parallelism-new-2",
+    "question": "During her residency at the botanical garden, illustrator Maren Holt spent her mornings sketching seedlings in the greenhouse, her afternoons ______ and her evenings painting the finished plates in her studio.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+    "options": [
+      "labeling dried specimens in the herbarium,",
+      "she labeled dried specimens in the herbarium,",
+      "to label dried specimens in the herbarium,",
+      "labeled dried specimens in the herbarium,"
+    ],
+    "correctIndex": 0,
+    "explanation": "The series pairs each time of day with an -ing phrase (\"her mornings sketching,\" \"her evenings painting\"), so the middle item must match: \"her afternoons labeling.\" A new clause with \"she labeled,\" the infinitive \"to label,\" and the past form \"labeled\" all break the parallel structure.",
+    "difficulty": "medium"
+  }
+]

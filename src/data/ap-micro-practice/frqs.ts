@@ -37,17 +37,17 @@ export const FRQS: SAQItem[] = [
       {
         letter: 'B',
         question:
-          'On your graph from part (A), label the profit-maximizing quantity as Q_M and the price the monopolist charges as P_M.',
+          'On your graph from part (A), label the profit-maximizing quantity as $Q_M$ and the price the monopolist charges as $P_M$.',
         rubric: [
-          { id: 'b1', label: '1 pt — Q_M shown where MR = MC; P_M shown on the demand curve directly above Q_M', description: 'Profit-maximization rule MR = MC determines Q_M; price is read off the demand curve.' },
+          { id: 'b1', label: '1 pt — $Q_M$ shown where MR = MC; $P_M$ shown on the demand curve directly above $Q_M$', description: 'Profit-maximization rule MR = MC determines $Q_M$; price is read off the demand curve.' },
         ],
       },
       {
         letter: 'C',
         question:
-          'Calculate the profit-maximizing price (P_M) and quantity (Q_M). Show your work.',
+          'Calculate the profit-maximizing price ($P_M$) and quantity ($Q_M$). Show your work.',
         rubric: [
-          { id: 'c1', label: '1 pt — Q_M = 300 bottles; P_M = $5', description: 'Demand: P = 8 − 0.01Q. TR = (8 − 0.01Q)Q = 8Q − 0.01Q². MR = 8 − 0.02Q. Set MR = MC: 8 − 0.02Q = 2 → Q_M = 300. P_M = 8 − 0.01(300) = $5.' },
+          { id: 'c1', label: '1 pt — $Q_M$ = 300 bottles; $P_M$ = \\$5', description: 'Demand: P = 8 − 0.01Q. TR = (8 − 0.01Q)Q = 8Q − 0.01Q². MR = 8 − 0.02Q. Set MR = MC: 8 − 0.02Q = 2 → $Q_M$ = 300. $P_M$ = 8 − 0.01(300) = \\$5.' },
         ],
       },
       {
@@ -63,8 +63,8 @@ export const FRQS: SAQItem[] = [
         question:
           'On your graph from part (A), shade the deadweight loss (DWL) created by the monopoly (compared to the perfectly competitive outcome). Calculate the dollar value of the DWL. Show your work.',
         rubric: [
-          { id: 'e1', label: '1 pt — DWL triangle correctly shaded between Q_M and Q_C, bounded above by the demand curve and below by MC', description: 'Triangle bounded by D above, MC below, between Q_M = 300 and Q_C = 600.' },
-          { id: 'e2', label: '1 pt — DWL = $450', description: 'Competitive Q_C where P = MC: 8 − 0.01Q = 2 → Q_C = 600. DWL = ½ × base × height = ½ × (600 − 300) × (\\$5 − \\$2) = ½ × 300 × 3 = \\$450.' },
+          { id: 'e1', label: '1 pt — DWL triangle correctly shaded between $Q_M$ and $Q_C$, bounded above by the demand curve and below by MC', description: 'Triangle bounded by D above, MC below, between $Q_M$ = 300 and $Q_C$ = 600.' },
+          { id: 'e2', label: '1 pt — DWL = $450', description: 'Competitive $Q_C$ where P = MC: 8 − 0.01Q = 2 → $Q_C$ = 600. DWL = ½ × base × height = ½ × (600 − 300) × (\\$5 − \\$2) = ½ × 300 × 3 = \\$450.' },
         ],
       },
       {
@@ -72,7 +72,7 @@ export const FRQS: SAQItem[] = [
         question:
           'Suppose the government considers two regulatory options: (i) a price ceiling set at MC = \\$2 per bottle, OR (ii) a price ceiling set at average total cost = \\$2 per bottle (which here is the same as MC since there are no fixed costs). Identify which regulation produces the socially efficient (allocatively efficient) quantity and explain why.',
         rubric: [
-          { id: 'f1', label: '1 pt — A price ceiling at MC = $2 produces the allocatively efficient quantity', description: 'Allocative efficiency requires P = MC, which equals the competitive Q_C = 600 in this case. The ceiling at MC eliminates DWL.' },
+          { id: 'f1', label: '1 pt — A price ceiling at MC = $2 produces the allocatively efficient quantity', description: 'Allocative efficiency requires P = MC, which equals the competitive $Q_C$ = 600 in this case. The ceiling at MC eliminates DWL.' },
         ],
       },
       {
@@ -87,12 +87,12 @@ export const FRQS: SAQItem[] = [
       },
     ],
     sampleResponse:
-      '(A) Monopoly graph: axes (Price/Cost vs. Quantity). D downward sloping (intercepts $8 at Q=0, $0 at Q=800). MR below D, twice as steep (intercepts $8 at Q=0, $0 at Q=400). MC = ATC horizontal at $2 (no fixed costs).\n\n' +
-      '(B) Q_M is at the MR=MC intersection; P_M is read on the demand curve directly above Q_M.\n\n' +
-      '(C) Inverse demand: P = 8 − 0.01Q. TR = 8Q − 0.01Q²; MR = 8 − 0.02Q. Set MR = MC = 2: 8 − 0.02Q = 2 → 0.02Q = 6 → Q_M = 300. P_M = 8 − 0.01(300) = 8 − 3 = $5.\n\n' +
-      '(D) Profit = (P − ATC) × Q = (5 − 2) × 300 = $900.\n\n' +
-      '(E) Competitive Q_C: 8 − 0.01Q = 2 → Q_C = 600. DWL = ½ × (Q_C − Q_M) × (P_M − MC) = ½ × 300 × 3 = $450. Shade the triangle bounded by D above, MC below, between Q_M = 300 and Q_C = 600.\n\n' +
-      '(F) A price ceiling at MC = $2 produces the allocatively efficient quantity. With P = MC = $2, firms produce Q_C = 600 (where the demand price equals marginal cost), eliminating DWL.\n\n' +
+      '(A) Monopoly graph: axes (Price/Cost vs. Quantity). D downward sloping (intercepts \\$8 at Q=0, \\$0 at Q=800). MR below D, twice as steep (intercepts \\$8 at Q=0, \\$0 at Q=400). MC = ATC horizontal at \\$2 (no fixed costs).\n\n' +
+      '(B) $Q_M$ is at the MR=MC intersection; $P_M$ is read on the demand curve directly above $Q_M$.\n\n' +
+      '(C) Inverse demand: P = 8 − 0.01Q. TR = 8Q − 0.01Q²; MR = 8 − 0.02Q. Set MR = MC = 2: 8 − 0.02Q = 2 → 0.02Q = 6 → $Q_M$ = 300. $P_M$ = 8 − 0.01(300) = 8 − 3 = \\$5.\n\n' +
+      '(D) Profit = (P − ATC) × Q = (5 − 2) × 300 = \\$900.\n\n' +
+      '(E) Competitive $Q_C$: 8 − 0.01Q = 2 → $Q_C$ = 600. DWL = ½ × ($Q_C$ − $Q_M$) × ($P_M$ − MC) = ½ × 300 × 3 = \\$450. Shade the triangle bounded by D above, MC below, between $Q_M$ = 300 and $Q_C$ = 600.\n\n' +
+      '(F) A price ceiling at MC = \\$2 produces the allocatively efficient quantity. With P = MC = \\$2, firms produce $Q_C$ = 600 (where the demand price equals marginal cost), eliminating DWL.\n\n' +
       '(G) (i) Quantity INCREASES from 300 to 600 (allocatively efficient). (ii) Consumer surplus DECREASES to zero — all surplus is captured by the firm. (iii) DWL DECREASES to zero — every unit for which MB ≥ MC is produced.',
   },
 
@@ -147,7 +147,7 @@ export const FRQS: SAQItem[] = [
     ],
     sampleResponse:
       '(A) Market graph: $D_{1}$ shifts right to $D_{2}$ along upward-sloping S; new equilibrium has higher P and higher Q. Firm graph: D = MR is horizontal at the new (higher) market price, above ATC at the profit-max quantity q* where MC crosses MR from below.\n\n' +
-      '(B) Profit rectangle: width = q*, height = P_new − ATC at q*. Shade this rectangle on the firm graph.\n\n' +
+      '(B) Profit rectangle: width = q*, height = $P_{\\text{new}}$ − ATC at q*. Shade this rectangle on the firm graph.\n\n' +
       '(C) Positive short-run economic profit attracts new firms into the industry. Market supply shifts RIGHT, lowering price. Entry continues until economic profit returns to zero.\n\n' +
       '(D) In long-run equilibrium, P = MC = min ATC.\n\n' +
       '(E) Yes — both productively efficient (P = min ATC, so the firm produces at lowest possible average cost) and allocatively efficient (P = MC, so the marginal benefit to consumers equals the marginal cost of production).',
@@ -164,10 +164,10 @@ export const FRQS: SAQItem[] = [
       {
         letter: 'A',
         question:
-          'Draw a correctly labeled graph of the market for steel showing: demand (D = MSB), marginal private cost (MPC = market supply), and marginal social cost (MSC). Label the market quantity (Q_M) and the socially optimal quantity (Q*).',
+          'Draw a correctly labeled graph of the market for steel showing: demand (D = MSB), marginal private cost (MPC = market supply), and marginal social cost (MSC). Label the market quantity ($Q_M$) and the socially optimal quantity (Q*).',
         rubric: [
           { id: 'a1', label: '1 pt — Axes labeled (Price/Cost vs. Quantity); D downward sloping (= MSB); MPC upward sloping (= S); MSC above MPC by the per-unit external cost', description: 'Externality graph with MSC > MPC.' },
-          { id: 'a2', label: '1 pt — Q_M at D ∩ MPC; Q* at D ∩ MSC; Q* < Q_M', description: 'Market quantity is greater than the socially optimal quantity.' },
+          { id: 'a2', label: '1 pt — $Q_M$ at D ∩ MPC; Q* at D ∩ MSC; Q* < $Q_M$', description: 'Market quantity is greater than the socially optimal quantity.' },
         ],
       },
       {
@@ -175,7 +175,7 @@ export const FRQS: SAQItem[] = [
         question:
           'On your graph from part (A), shade the area representing the deadweight loss caused by this negative externality.',
         rubric: [
-          { id: 'b1', label: '1 pt — DWL triangle shaded between Q* and Q_M, bounded above by MSC and below by D (= MSB)', description: 'Standard DWL triangle for overproduction with a negative externality.' },
+          { id: 'b1', label: '1 pt — DWL triangle shaded between Q* and $Q_M$, bounded above by MSC and below by D (= MSB)', description: 'Standard DWL triangle for overproduction with a negative externality.' },
         ],
       },
       {
@@ -196,8 +196,8 @@ export const FRQS: SAQItem[] = [
       },
     ],
     sampleResponse:
-      '(A) Steel-market graph: axes (Price/Cost, Q). D (= MSB) downward sloping. MPC = market supply, upward sloping. MSC = MPC + per-unit external cost (vertically above MPC). Q_M at D ∩ MPC; Q* at D ∩ MSC. Q* lies to the LEFT of Q_M.\n\n' +
-      '(B) Shade the DWL triangle bounded above by MSC, below by D (= MSB), between Q* on the left and Q_M on the right.\n\n' +
+      '(A) Steel-market graph: axes (Price/Cost, Q). D (= MSB) downward sloping. MPC = market supply, upward sloping. MSC = MPC + per-unit external cost (vertically above MPC). $Q_M$ at D ∩ MPC; Q* at D ∩ MSC. Q* lies to the LEFT of $Q_M$.\n\n' +
+      '(B) Shade the DWL triangle bounded above by MSC, below by D (= MSB), between Q* on the left and $Q_M$ on the right.\n\n' +
       '(C) Impose a per-unit Pigouvian TAX on steel equal to the marginal external cost. The tax raises producers\' marginal cost by exactly that external damage, so MPC + tax = MSC. Market supply shifts up to coincide with MSC, and the new equilibrium quantity equals the socially optimal Q*.\n\n' +
       '(D) The free-market quantity will be LESS THAN the socially optimal quantity. Producers ignore the external benefit (MSB > MPB), so they underproduce. The standard remedy is a per-unit Pigouvian subsidy equal to the marginal external benefit, which shifts demand (or MPB) up to MSB.',
   },

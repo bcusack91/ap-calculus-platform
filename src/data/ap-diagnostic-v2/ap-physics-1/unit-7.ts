@@ -120,7 +120,7 @@ export const ITEMS: ApDiagV2Item[] = [
     ],
     correctIndex: 0,
     explanation:
-      'For SHM, v_max = Aω, so ω = 2.0/0.10 = 20 rad/s and T = 2π/ω = 2π/20 ≈ 0.31 s. 0.050 s is A/v_max, which leaves out the 2π; 3.1 s divides 2π by v_max alone (2π/2.0), ignoring the amplitude; 20 s reports ω as if it were the period.',
+      'For SHM, $v_{\\text{max}}$ = Aω, so ω = 2.0/0.10 = 20 rad/s and T = 2π/ω = 2π/20 ≈ 0.31 s. 0.050 s is A/$v_{\\text{max}}$, which leaves out the 2π; 3.1 s divides 2π by $v_{\\text{max}}$ alone (2π/2.0), ignoring the amplitude; 20 s reports ω as if it were the period.',
   },
   {
     id: 'phys1-u7-005',
@@ -152,7 +152,7 @@ export const ITEMS: ApDiagV2Item[] = [
     ],
     correctIndex: 0,
     explanation:
-      'In an upward-accelerating frame the string must supply m(g + a) to support the bob at rest, so the bob behaves as if the gravitational field were g + a. With T = 2π√(L/g_eff), a larger g_eff gives a shorter period. The length is unchanged but g_eff is not; the mass indeed does not matter, but that is not the variable that changed.',
+      'In an upward-accelerating frame the string must supply m(g + a) to support the bob at rest, so the bob behaves as if the gravitational field were g + a. With T = 2π√(L/$g_{\\text{eff}}$), a larger $g_{\\text{eff}}$ gives a shorter period. The length is unchanged but $g_{\\text{eff}}$ is not; the mass indeed does not matter, but that is not the variable that changed.',
   },
   {
     id: 'phys1-u7-008',
@@ -170,7 +170,7 @@ export const ITEMS: ApDiagV2Item[] = [
     unit: 'unit-7',
     topicSlug: 'energy-in-shm',
     difficulty: 'hard',
-    stem: 'A block on a horizontal spring oscillates with amplitude A and maximum speed v_max. Friction is negligible. At what distance from equilibrium is the block’s speed v_max/2?',
+    stem: 'A block on a horizontal spring oscillates with amplitude A and maximum speed $v_{\\text{max}}$. Friction is negligible. At what distance from equilibrium is the block’s speed $v_{\\text{max}}$/2?',
     options: ['0.87A', '0.50A', '0.71A', '0.25A'],
     correctIndex: 0,
     explanation:

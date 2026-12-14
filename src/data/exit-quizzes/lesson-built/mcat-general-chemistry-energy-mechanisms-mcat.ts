@@ -241,7 +241,7 @@ export const EXIT_POOL: LessonExitItem[] = [
   },
   {
     question: `For the elementary reversible step A ⇌ B, $k_f = 6.0 \\times 10^{-2}\\;\\text{s}^{-1}$ and $k_r = 2.0 \\times 10^{-3}\\;\\text{s}^{-1}$. What is the equilibrium constant $K$?`,
-    options: [`0.033`, `30`, `$6.2 \\times 10^{-2}$`, `$1.2 \\times 10^{-4}$`],
+    options: [`$0.033$`, `$30$`, `$6.2 \\times 10^{-2}$`, `$1.2 \\times 10^{-4}$`],
     correctAnswer: 1,
     explanation: `At equilibrium $k_f[\\text{A}] = k_r[\\text{B}]$, so $K = [\\text{B}]/[\\text{A}] = k_f/k_r = (6.0 \\times 10^{-2})/(2.0 \\times 10^{-3}) = 30$. 0.033 is the inverse ratio, $k_r/k_f$. $6.2 \\times 10^{-2}$ adds the constants and $1.2 \\times 10^{-4}$ multiplies them.`,
     difficulty: 'medium',

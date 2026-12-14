@@ -102,5 +102,161 @@
     "correctIndex": 2,
     "explanation": "The claim ranks two things: the loved one's happiness comes above being remembered. Only the lines beginning \"Better by far\" make that comparison, preferring that the loved one forget and smile over remembering and being sad. The lines beginning \"Remember me\" and \"Only remember me\" ask to be remembered, which is the wish the claim says the speaker finally sets aside, and the lines about holding hands describe the parting itself.",
     "difficulty": "hard"
+  },
+  {
+    "id": "sat-evidence-textual-new-9",
+    "question": "Along parts of the Pacific coast of North America, sea otters were hunted almost to extinction by the early 1900s. Sea otters eat sea urchins, and sea urchins graze on kelp. Ecologists hypothesize that by keeping urchin populations in check, sea otters help kelp forests thrive.\n\nWhich finding, if true, would most directly support the ecologists' hypothesis?",
+    "options": [
+      "Sea otters spend more of their time resting in kelp forests than in any other coastal habitat.",
+      "Sea urchins in areas without sea otters feed on kelp mainly at night rather than during the day.",
+      "Sea otters returned to some areas only after the kelp forests there had already recovered.",
+      "Sea urchin numbers fell and kelp forests grew denser in areas where sea otters returned."
+    ],
+    "correctIndex": 3,
+    "explanation": "The hypothesis links otters to more kelp through fewer urchins, so a finding that urchins fell and kelp grew denser where otters returned supports it directly. Kelp recovering BEFORE otters returned would suggest otters are not the cause. Where otters rest and when urchins feed say nothing about whether otters help kelp.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-evidence-textual-new-10",
+    "question": "Psychologist Rhea Okafor claims that students remember material longer when they practice recalling it than when they simply reread it, even though rereading often feels more effective at the time. Okafor notes that rereading makes material look familiar, which students can mistake for having learned it.\n\nWhich finding, if true, would most directly support Okafor's claim?",
+    "options": [
+      "Students who reread the material recalled more of it a week later than students who quizzed themselves.",
+      "Students who quizzed themselves spent less total time studying than the students who reread the material.",
+      "Students who quizzed themselves recalled more a week later, though they had rated rereading as more helpful.",
+      "Rereaders said rereading felt easier, though both groups recalled about the same amount a week later."
+    ],
+    "correctIndex": 2,
+    "explanation": "Okafor's claim has two parts: recall practice works better, and rereading feels more effective. Self-quizzers remembering more even though they rated rereading as more helpful matches both parts. Rereaders recalling more, or both groups recalling the same, would weaken the claim, and study time is not what the claim is about.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-evidence-textual-new-11",
+    "question": "After a city eliminated fares on its buses, ridership rose by about a third. Economist Lucas Brandt argues that the new riders were mostly people who had previously walked or biked to their destinations, not people who had previously driven, so the policy probably did little to reduce traffic.\n\nWhich finding, if true, would most directly support Brandt's argument?",
+    "options": [
+      "A survey found that most new riders had driven alone on those trips before fares were eliminated.",
+      "Most new riders said that before fares were eliminated, they had made those trips on foot or by bike.",
+      "Bus ridership in the city rose more on weekends than on weekdays in the year after fares were eliminated.",
+      "Several other cities that eliminated bus fares also saw their ridership rise by roughly one third."
+    ],
+    "correctIndex": 1,
+    "explanation": "Brandt's argument rests on who the new riders were: former walkers and bikers rather than former drivers. A survey showing most new riders had walked or biked supports it directly; one showing they had driven would undercut it. Weekend patterns and other cities' ridership do not tell us who switched from what.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-evidence-textual-new-12",
+    "question": "Divers recovered dozens of ceramic jars, called amphorae, from a merchant ship that sank in the Black Sea in the fourth century BCE. Jars of this shape were most often used to carry wine. Archaeologist Mira Hovan hypothesizes, however, that the jars on this ship held olive oil.\n\nWhich finding, if true, would most directly support Hovan's hypothesis?",
+    "options": [
+      "The jars share a shape and type of clay with amphorae known to have been made on the island of Chios.",
+      "Residue inside the jars contained compounds found in olive oil but none of the compounds found in wine.",
+      "Traces of wine compounds were found inside the jars, along with the resin used to seal them.",
+      "Other ships sunk along the same coast carried both olive oil and wine, in jars of other shapes."
+    ],
+    "correctIndex": 1,
+    "explanation": "Hovan's hypothesis is about what the jars held, so chemical residue of olive oil and no trace of wine supports it most directly. Wine residue would weaken it. Where the jars were made says nothing about their contents, and other ships carrying oil in differently shaped jars, if anything, makes oil in these wine-type jars look less likely.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "sat-evidence-textual-new-13",
+    "question": "Some birds that hide food to eat later, such as scrub jays, will move their hidden food to a new spot after another bird has watched them hide it. Researchers hypothesize that the birds do this to keep the birds that watched them from stealing the food.\n\nWhich finding, if true, would most directly weaken the researchers' hypothesis?",
+    "options": [
+      "Jays moved their hidden food just as often when no other bird was present as when one had watched.",
+      "When the watching bird had stolen from them before, jays moved their hidden food more often.",
+      "Jays that were watched while hiding food later moved it to spots out of other birds' view.",
+      "Jays hid more food in the autumn months than they did during any other season of the year."
+    ],
+    "correctIndex": 0,
+    "explanation": "If jays move food just as often when no one watched, being watched is not what prompts the moving, which weakens the theft-prevention explanation. Moving food more often after watchers who have stolen before, and moving it out of view, both fit the hypothesis. The season of hiding is unrelated.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-evidence-textual-new-14",
+    "question": "The population of the mountain town of Ridgeford fell by nearly half between 1950 and 1970. Historian Dana Whitlock argues that the decline was caused mainly by the closing of the town's copper mine in 1952, which had employed most of the town's workers.\n\nWhich finding, if true, would most directly weaken Whitlock's argument?",
+    "options": [
+      "Most families who left Ridgeford after 1952 moved to towns where mines were still hiring.",
+      "The copper mine employed more than two thirds of Ridgeford's workers in the year before it closed.",
+      "Several nearby mountain towns also lost many residents after their own mines closed in the 1950s.",
+      "Town records show Ridgeford's population falling at the same rate for twenty years before 1952."
+    ],
+    "correctIndex": 3,
+    "explanation": "If the population was already falling at the same rate long before the mine closed, the closing did not change the trend, so it is unlikely to be the main cause. Families following mining jobs, the mine's large share of jobs, and similar declines in other mining towns all support Whitlock.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-evidence-textual-new-15",
+    "question": "In many lakes, a small fish called the threespine stickleback has lost most of the bony armor plates that its ocean-dwelling ancestors carry. Biologist Petra Lindgren proposes that the plates were lost because lakes hold fewer of the large predatory fish that armor protects against, so carrying the plates no longer paid off.\n\nWhich finding, if true, would most directly weaken Lindgren's proposal?",
+    "options": [
+      "Sticklebacks in lakes with many large predatory fish have lost their plates as fully as those in lakes with few such fish.",
+      "Where large predatory fish are common, lake sticklebacks have kept more of their plates than they have elsewhere.",
+      "Ocean sticklebacks with fewer plates are eaten by predatory fish more often than those with a full set of plates.",
+      "Adult sticklebacks in lakes grow to about the same length as adult sticklebacks living in the ocean."
+    ],
+    "correctIndex": 0,
+    "explanation": "The proposal ties plate loss to a lack of large predators. If sticklebacks lost their plates just as fully in lakes full of such predators, predators are not what decides whether plates are kept, which weakens the proposal. Keeping more plates where predators are common, and plates protecting ocean fish, both fit the proposal; adult length is unrelated.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "sat-evidence-textual-new-16",
+    "question": "A species of wildflower grows both in sunny meadows and at shaded forest edges, and meadow plants produce far more seeds. Botanist Ines Carvalho argues that the difference is caused by pollinators, which visit meadow plants more often, and not by the greater amount of sunlight that meadow plants receive.\n\nWhich finding, if true, would most directly support Carvalho's argument?",
+    "options": [
+      "Meadow plants that were shaded but left open to pollinators produced far fewer seeds than unshaded meadow plants.",
+      "Forest-edge plants that were pollinated by hand produced as many seeds as the meadow plants did.",
+      "Pollinators visited meadow plants more often in the morning hours than they did in the afternoon.",
+      "On average, forest-edge plants grew taller than meadow plants did but produced fewer flowers."
+    ],
+    "correctIndex": 1,
+    "explanation": "If forest-edge plants make as many seeds as meadow plants once pollination is supplied by hand, shade was not holding them back; pollination was. Shaded meadow plants making fewer seeds while still visited by pollinators would point to sunlight instead. The timing of visits and plant height do not separate the two explanations.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "sat-evidence-textual-new-17",
+    "question": "In Louisa May Alcott's 1868 novel Little Women, Jo March is frustrated by the limits that being a girl places on what she is allowed to do.\n\nWhich quotation from Little Women most effectively illustrates the claim?",
+    "options": [
+      "\"We haven't got Father, and shall not have him for a long time.\"",
+      "\"I'm dying to go and fight with Papa. And I can only stay home and knit, like a poky old woman!\"",
+      "\"I agree not to expect anything from Mother or you, but I do want to buy Undine and Sintran for myself.\"",
+      "\"Let's each buy what we want, and have a little fun; I'm sure we work hard enough to earn it.\""
+    ],
+    "correctIndex": 1,
+    "explanation": "Jo wants to go to war like her father but \"can only stay home and knit,\" which shows her frustration at what she is allowed to do as a girl. The other quotations show her missing her father, wanting a book, and wanting to spend her money, none of which concerns the limits placed on girls.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "sat-evidence-textual-new-18",
+    "question": "In Paul Laurence Dunbar's 1896 poem \"We Wear the Mask,\" the speaker suggests that although the people who wear the mask hide their pain from the world, they express that pain when they appeal to God.\n\nWhich quotation from \"We Wear the Mask\" most effectively illustrates the claim?",
+    "options": [
+      "\"Why should the world be over-wise, / In counting all our tears and sighs?\"",
+      "\"We smile, but, O great Christ, our cries / To thee from tortured souls arise.\"",
+      "\"We wear the mask that grins and lies, / It hides our cheeks and shades our eyes,\"",
+      "\"This debt we pay to human guile;\""
+    ],
+    "correctIndex": 1,
+    "explanation": "The claim has two parts: pain hidden from the world and pain expressed to God. Only the lines that set the smile beside cries rising \"to thee,\" addressed to Christ, show both. The question about the world counting tears shows the hiding but not the appeal to God, and the other two lines describe the mask and why it is worn.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-evidence-textual-new-19",
+    "question": "In Willa Cather's 1913 novel O Pioneers!, Alexandra Bergson stays confident in the future of her family's farmland on the high prairie, even though many of her neighbors are giving up on it and moving away.\n\nWhich quotation from O Pioneers! most effectively illustrates the claim?",
+    "options": [
+      "\"If only poor people could learn a little from rich people!\"",
+      "\"We must have faith in the high land, Emil. I want to hold on harder than ever.\"",
+      "\"You don't have to go if you don't want to.\"",
+      "\"maybe I am too set against making a change\""
+    ],
+    "correctIndex": 1,
+    "explanation": "Alexandra urges \"faith in the high land\" and wants to \"hold on harder than ever,\" which is confidence in the land's future while others leave. Her remark about rich and poor people is about learning business sense, her words to her mother promise she need not move, and wondering if she is \"too set against making a change\" shows doubt rather than confidence.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "sat-evidence-textual-new-20",
+    "question": "In Jane Austen's 1817 novel Northanger Abbey, the narrator presents Catherine Morland as an unlikely heroine, partly because of the things she liked to do as a child.\n\nWhich quotation from Northanger Abbey most effectively illustrates the claim?",
+    "options": [
+      "\"Her father was a clergyman, without being neglected, or poor, and a very respectable man, though his name was Richard\"",
+      "\"She was fond of all boys' plays, and greatly preferred cricket not merely to dolls, but to the more heroic enjoyments of infancy\"",
+      "\"Her mother was a woman of useful plain sense, with a good temper, and, what is more remarkable, with a good constitution.\"",
+      "\"She had a thin awkward figure, a sallow skin without colour, dark lank hair, and strong features\""
+    ],
+    "correctIndex": 1,
+    "explanation": "The claim is about Catherine's own childhood pastimes, and only the quotation about her preferring cricket and boys' games to dolls describes what she liked to do. The descriptions of her father, her mother, and her looks also make her an unlikely heroine, but none of them concerns her interests.",
+    "difficulty": "hard"
   }
 ]

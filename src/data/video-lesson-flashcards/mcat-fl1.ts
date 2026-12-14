@@ -34,7 +34,7 @@ export const decks: Record<number, ReviewCard[]> = {
   // 2 · Density and Specific Gravity: Worked Examples
   2: [
     { front: r`A problem gives a sample's mass and volume, then asks about a larger piece of the same material. What do you find first?`, back: r`The density, $\rho = m/V$, in the units given. Here $m$ is the sample's mass and $V$ its volume. The density is the same for any piece of the material, so it carries over to the larger piece.` },
-    { front: r`What is the common trap when computing a density from a mass and a volume?`, back: r`Flipping the ratio and computing $V/m$. Mass goes on top: $\rho = m/V$, where $m$ is the mass and $V$ the volume.` },
+    { front: r`What is the common trap when computing a density from a mass and a volume?`, back: r`Flipping the ratio and computing $\frac{V}{m}$. Mass goes on top: $\rho = m/V$, where $m$ is the mass and $V$ the volume.` },
     { front: r`Which unit pairs match when you use $m = \rho V$?`, back: r`kg/m³ with m³ gives kilograms; g/cm³ with cm³ (or g/mL with mL) gives grams. Here $m$ is the mass, $\rho$ the density and $V$ the volume. Mixing g/cm³ with m³, or kg/m³ with liters, is the trap.` },
     { front: r`How many cubic centimeters, and how many cubic meters, are in one liter?`, back: r`1 L $= 1000$ cm³ $= 10^{-3}$ m³. So 2.0 L is 2000 cm³, or $2.0 \times 10^{-3}$ m³.` },
     { front: r`A question asks for a sample's weight, and you have found its mass. What is left to do?`, back: r`Multiply by $g$: $W = mg$, in newtons. Here $m$ is the mass (kg) and $g$ is about 10 m/s². Stopping at the mass in kilograms is a common trap.` },

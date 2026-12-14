@@ -89,7 +89,7 @@ export const mcatKinematicsDeck: { title: string; slides: Slide[] } = {
     },
     {
       kind: 'poll',
-      question: 'A ball is thrown straight up with an initial velocity of 20 m/s. How high does it go? (g = 10 $m/s^{2}$)',
+      question: 'A ball is thrown straight up with an initial velocity of 20 m/s. How high does it go? (g = 10 $\\text{m/s}^{2}$)',
       options: ['10 m', '20 m', '40 m', '200 m'],
       correctIndex: 1,
       explanation:

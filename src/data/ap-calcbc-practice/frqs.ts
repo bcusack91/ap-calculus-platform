@@ -136,7 +136,7 @@ Let $R$ be the region in the first quadrant enclosed by the graphs of $y = \\sqr
       },
     ],
     sampleResponse:
-      '(a) √x = x/2 gives x² = 4x, so x = 0 or x = 4: the curves meet at (0, 0) and (4, 2), and √x ≥ x/2 on [0, 4]. (b) A = ∫₀⁴ (√x − x/2) dx = [(2/3)x^(3/2) − x²/4]₀⁴ = 16/3 − 4 = 4/3. (c) V = π∫₀⁴ ((√x)² − (x/2)²) dx = π∫₀⁴ (x − x²/4) dx = π[x²/2 − x³/12]₀⁴ = π(8 − 16/3) = 8π/3. (d) y′ = 1/(2√x), so the length is ∫₀⁴ √(1 + 1/(4x)) dx.',
+      '(a) √x = x/2 gives x² = 4x, so x = 0 or x = 4: the curves meet at (0, 0) and (4, 2), and √x ≥ x/2 on [0, 4]. (b) A = ∫₀⁴ (√x − x/2) dx = [(2/3)$x^{3/2}$ − x²/4]₀⁴ = 16/3 − 4 = 4/3. (c) V = π∫₀⁴ ((√x)² − (x/2)²) dx = π∫₀⁴ (x − x²/4) dx = π[x²/2 − x³/12]₀⁴ = π(8 − 16/3) = 8π/3. (d) y′ = 1/(2√x), so the length is ∫₀⁴ √(1 + 1/(4x)) dx.',
   },
 
   /* ============== Q4 — NO CALCULATOR (Function defined by integral) ============== */

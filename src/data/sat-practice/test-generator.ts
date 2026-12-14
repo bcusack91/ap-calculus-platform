@@ -43,6 +43,9 @@ import { SAT_FORM_V2_EXCLUDED } from './form-v2-exclusions'
 import { SAT_FORM_V3_EXCLUDED } from './form-v3-exclusions'
 import { SAT_FORM_V4_EXCLUDED } from './form-v4-exclusions'
 import { SAT_V3_CONVENTIONS } from './v3-bank/conventions'
+// Practice Test 6 is a fixed form of items written only for it (form v5):
+// tests 1-5 and their versions are untouched.
+import { buildSatFormV5, SAT_FORM_V5_TEST_NUMBER, satFormV5Module2 } from './form-v5'
 
 /* ------------------------------------------------------------------ */
 /*  Types                                                              */
@@ -799,6 +802,7 @@ export async function generateFullTest(
   testNumber: number,
   version: SatFormVersion = CURRENT_SAT_FORM_VERSION,
 ): Promise<SATFullTest> {
+  if (testNumber === SAT_FORM_V5_TEST_NUMBER) return buildSatFormV5('full', version)
   // One context across all four modules: no passage or question repeats
   // within the test.
   return assembleFullTest(testNumber, newContext(testNumber, 'full', version))
@@ -867,6 +871,9 @@ export async function regenerateModule2(
   exam: SatExam = 'sat',
   version: SatFormVersion = CURRENT_SAT_FORM_VERSION,
 ): Promise<SATTestSection> {
+  if (exam === 'sat' && testNumber === SAT_FORM_V5_TEST_NUMBER) {
+    return satFormV5Module2(section.section, tier === 'easy' ? 'easier' : 'harder')
+  }
   const salt = `m2-${section.section}-${tier}`
   const ctx: BuildContext = {
     ...(exam === 'psat'
@@ -898,6 +905,7 @@ export async function generateMiniTest(
   testNumber: number,
   version: SatFormVersion = CURRENT_SAT_FORM_VERSION,
 ): Promise<SATFullTest> {
+  if (testNumber === SAT_FORM_V5_TEST_NUMBER) return buildSatFormV5('mini', version)
   const ctx = newContext(testNumber, 'mini', version)
   const sections: SATTestSection[] = [
     { id: 'rw-1', name: 'Reading & Writing', section: 'reading-writing', moduleNum: 1, questionCount: 27, timeLimitSeconds: 32 * 60, questions: await generateRWModule(27, ctx) },
@@ -1078,6 +1086,8 @@ export const PRACTICE_TESTS = [
   { id: 3, title: 'Practice Test 3', description: 'Full-length Digital SAT simulation with all sections', difficulty: 'Standard' },
   { id: 4, title: 'Practice Test 4', description: 'Full-length Digital SAT simulation with all sections', difficulty: 'Standard' },
   { id: 5, title: 'Practice Test 5', description: 'Full-length Digital SAT simulation with all sections', difficulty: 'Standard' },
+  // Form v5 (./form-v5): every question is new, used nowhere else on the site.
+  { id: 6, title: 'Practice Test 6', description: 'Full-length Digital SAT simulation with all-new questions you have not seen in lessons or quizzes', difficulty: 'Standard' },
 ] as const
 
 /** The adaptive PSAT/NMSQT practice forms (fixed; see buildPsatForm). */

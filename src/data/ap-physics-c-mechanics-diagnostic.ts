@@ -104,13 +104,13 @@ function seededShuffle<T>(arr: T[], rng: () => number): T[] {
 export const PCMECH_ITEM_TOPIC_EXCEPTIONS: Record<string, string | null> = {
   'c7819760': 'physics-c-variable-acceleration', // The acceleration of a particle is a(t) = 4t. If v(0) = 2 m/s, what is
   '57aa1b0c': 'physics-c-variable-acceleration', // A car accelerates from rest with a(t) = 6 − 2t $(m/s^{2})$. What is th
-  '1eab6b4d': 'physics-c-variable-acceleration', // The acceleration of a particle is a = 4 − 2t $m/s^{2}$. With v(0) = 0,
+  '6803d23a': 'physics-c-variable-acceleration', // The acceleration of a particle is a = 4 − 2t $\text{m/s}^{2}$. With v(0)
   '75cb894c': 'physics-c-circular-motion', // A particle moves in a circle of radius 2 m. Its angular position is θ(
   'fa9ecd6a': 'physics-c-circular-motion', // A particle has position r(t) = (R cos ωt)î + (R sin ωt)ĵ. What is the
   '150d4f20': null, // The thrust of a rocket is given by: [rockets / falling chain: off the CED (4.2.B.2.iii covers only constant velocity with changing mass)]
   'c2c10da1': null, // A chain of linear density λ hangs vertically. If it falls under gravit [rockets / falling chain: off the CED (4.2.B.2.iii covers only constant velocity with changing mass)]
   'a51824ea': null, // A rocket has initial mass 1000 kg and burns fuel at 10 kg/s with exhau [rockets / falling chain: off the CED (4.2.B.2.iii covers only constant velocity with changing mass)]
-  '8ddd055e': null, // A 400 kg rocket hovers motionless just above the ground (g = 10 $m/s^{ [rockets / falling chain: off the CED (4.2.B.2.iii covers only constant velocity with changing mass)]
+  '6f6c1663': null, // A 400 kg rocket hovers motionless just above the ground (g = 10 $\text [rockets / falling chain: off the CED (4.2.B.2.iii covers only constant velocity with changing mass)]
 }
 
 /**

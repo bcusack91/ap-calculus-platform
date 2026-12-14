@@ -98,7 +98,7 @@ A particle moves along the $x$-axis. Its velocity is $v(t) = \\left(t^2 - 4t + 2
       },
     ],
     sampleResponse:
-      '(a) a(2) = v′(2) ≈ 0.342 m/s². v(2) ≈ −1.027 < 0 while a(2) > 0, so the speed is decreasing. (b) e^(−t/3) > 0, so v has the sign of t² − 4t + 2, which is 0 at t = 2 ± √2. v changes sign at t ≈ 0.586 and t ≈ 3.414, so the particle changes direction at both times. (c) x(t) = 3 + ∫₀ᵗ v(s) ds. The particle moves left only on (0.586, 3.414), so the candidates are x(0) = 3 and x(3.414) ≈ 1.539 (also x(0.586) ≈ 3.519, x(5) ≈ 2.635). The particle is farthest left at t ≈ 3.414 s, at x ≈ 1.539 m. (d) ∫₀⁵ |v(t)| dt ≈ 3.594 m.',
+      '(a) a(2) = v′(2) ≈ 0.342 m/s². v(2) ≈ −1.027 < 0 while a(2) > 0, so the speed is decreasing. (b) $e^{-t/3}$ > 0, so v has the sign of t² − 4t + 2, which is 0 at t = 2 ± √2. v changes sign at t ≈ 0.586 and t ≈ 3.414, so the particle changes direction at both times. (c) x(t) = 3 + ∫₀ᵗ v(s) ds. The particle moves left only on (0.586, 3.414), so the candidates are x(0) = 3 and x(3.414) ≈ 1.539 (also x(0.586) ≈ 3.519, x(5) ≈ 2.635). The particle is farthest left at t ≈ 3.414 s, at x ≈ 1.539 m. (d) ∫₀⁵ |v(t)| dt ≈ 3.594 m.',
   },
 
   /* ---- Q3 (no calculator): accumulation function from a graph ---- */
@@ -190,7 +190,7 @@ Consider the differential equation $\\dfrac{dy}{dx} = x^2(y - 2)$.`,
       },
     ],
     sampleResponse:
-      '(a) At (0, 1) and (0, 3) the slope is 0 (horizontal segments). At (−1, 1) and (1, 1) the slope is (1)(−1) = −1; at (−1, 3) and (1, 3) it is (1)(1) = 1. (b) d²y/dx² = 2x(y − 2) + x²(dy/dx) = 2x(y − 2) + x⁴(y − 2). At (0, 3) both derivatives are 0, so the Second Derivative Test is inconclusive. Near (0, 3), y > 2, so dy/dx = x²(y − 2) > 0 for x ≠ 0 and f is increasing on both sides of 0: neither a minimum nor a maximum. (c) dy/(y − 2) = x² dx, so ln|y − 2| = x³/3 + C. With (0, 3): ln 1 = C, so C = 0. Then y − 2 = e^(x³/3), so y = 2 + e^(x³/3).',
+      '(a) At (0, 1) and (0, 3) the slope is 0 (horizontal segments). At (−1, 1) and (1, 1) the slope is (1)(−1) = −1; at (−1, 3) and (1, 3) it is (1)(1) = 1. (b) d²y/dx² = 2x(y − 2) + x²(dy/dx) = 2x(y − 2) + x⁴(y − 2). At (0, 3) both derivatives are 0, so the Second Derivative Test is inconclusive. Near (0, 3), y > 2, so dy/dx = x²(y − 2) > 0 for x ≠ 0 and f is increasing on both sides of 0: neither a minimum nor a maximum. (c) dy/(y − 2) = x² dx, so ln|y − 2| = x³/3 + C. With (0, 3): ln 1 = C, so C = 0. Then y − 2 = $e^{x^{3}/3}$, so y = 2 + $e^{x^{3}/3}$.',
   },
 
   /* ---- Q5 (no calculator): implicitly defined curve ---- */
@@ -211,7 +211,7 @@ Consider the curve given by the equation $y^3 - xy = 2$. The point $(-1, 1)$ lie
       },
       {
         letter: 'b',
-        question: '(b) Write an equation for the line tangent to the curve at the point $(-1, 1)$. Use it to approximate the $y$-coordinate of the point on the curve near $(-1, 1)$ whose $x$-coordinate is $-0.8$.',
+        question: '(b) Find an equation of the tangent line to the curve at the point $(-1, 1)$. Use it to approximate the $y$-coordinate of the point on the curve near $(-1, 1)$ whose $x$-coordinate is $-0.8$.',
         rubric: [
           { id: 'b1', label: '1 pt — Tangent line', description: 'Slope $\\dfrac{1}{3(1)^2 - (-1)} = \\dfrac{1}{4}$, so $y = 1 + \\dfrac{1}{4}(x + 1)$.' },
           { id: 'b2', label: '1 pt — Approximation', description: '$y \\approx 1 + \\dfrac{1}{4}(0.2) = 1.05$.' },
