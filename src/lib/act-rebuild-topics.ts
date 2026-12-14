@@ -27,6 +27,11 @@ export const ACT_REBUILD_TOPICS: { slug: string; title: string; section: ActSect
   { slug: 'act-english-commas-act', title: 'Commas', section: 'english' },
   { slug: 'act-english-punctuation-marks-act', title: 'Semicolons, Colons, Dashes & Apostrophes', section: 'english' },
   { slug: 'act-english-agreement-act', title: 'Subject-Verb & Pronoun Agreement', section: 'english' },
+  { slug: 'act-english-verbs-modifiers-act', title: 'Verbs, Modifiers & Parallelism', section: 'english' },
+  { slug: 'act-english-word-choice-concision-act', title: 'Word Choice & Concision', section: 'english' },
+  { slug: 'act-english-transitions-organization-act', title: 'Transitions & Organization', section: 'english' },
+  { slug: 'act-english-adding-deleting-purpose-act', title: 'Adding, Deleting & Writer\'s Purpose', section: 'english' },
+  { slug: 'act-english-pacing-strategy-act', title: 'English Strategy & Pacing', section: 'english' },
 ]
 
 const SLUGS = new Set(ACT_REBUILD_TOPICS.map((t) => t.slug))

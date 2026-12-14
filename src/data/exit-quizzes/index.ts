@@ -965,6 +965,11 @@ const quizLoaders: Record<string, QuizLoader> = {
   'act-english-commas-act': () => import('./lesson-built/act-english-commas-act'),
   'act-english-punctuation-marks-act': () => import('./lesson-built/act-english-punctuation-marks-act'),
   'act-english-agreement-act': () => import('./lesson-built/act-english-agreement-act'),
+  'act-english-verbs-modifiers-act': () => import('./lesson-built/act-english-verbs-modifiers-act'),
+  'act-english-word-choice-concision-act': () => import('./lesson-built/act-english-word-choice-concision-act'),
+  'act-english-transitions-organization-act': () => import('./lesson-built/act-english-transitions-organization-act'),
+  'act-english-adding-deleting-purpose-act': () => import('./lesson-built/act-english-adding-deleting-purpose-act'),
+  'act-english-pacing-strategy-act': () => import('./lesson-built/act-english-pacing-strategy-act'),
   // ── end ACT rebuild ──
   // ═══════════════════════════════════════════════════
   // AP Human Geography Exit Quizzes

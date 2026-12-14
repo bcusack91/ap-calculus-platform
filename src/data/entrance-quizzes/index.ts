@@ -309,6 +309,11 @@ const entranceQuizLoaders: Record<string, EntranceQuizLoader> = {
   'act-english-commas-act': () => import('./act-english-commas-act'),
   'act-english-punctuation-marks-act': () => import('./act-english-punctuation-marks-act'),
   'act-english-agreement-act': () => import('./act-english-agreement-act'),
+  'act-english-verbs-modifiers-act': () => import('./act-english-verbs-modifiers-act'),
+  'act-english-word-choice-concision-act': () => import('./act-english-word-choice-concision-act'),
+  'act-english-transitions-organization-act': () => import('./act-english-transitions-organization-act'),
+  'act-english-adding-deleting-purpose-act': () => import('./act-english-adding-deleting-purpose-act'),
+  'act-english-pacing-strategy-act': () => import('./act-english-pacing-strategy-act'),
   // ── end ACT rebuild ──
 
   // ═══════════════════════════════════════════════════

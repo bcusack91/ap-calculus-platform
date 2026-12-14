@@ -127,6 +127,11 @@ export const LESSON_BUILT_EXIT_TOPICS = [
   'act-english-commas-act',
   'act-english-punctuation-marks-act',
   'act-english-agreement-act',
+  'act-english-verbs-modifiers-act',
+  'act-english-word-choice-concision-act',
+  'act-english-transitions-organization-act',
+  'act-english-adding-deleting-purpose-act',
+  'act-english-pacing-strategy-act',
   // ── end ACT rebuild ──
   'act-pre-algebra-basics-act',
   'act-reading-main-ideas-act',

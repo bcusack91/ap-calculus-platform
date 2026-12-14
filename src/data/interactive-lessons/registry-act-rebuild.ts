@@ -159,4 +159,39 @@ export const registryActRebuild: Record<string, InteractiveTopicConfig> = {
       { title: 'Clear Pronouns, Consistent Person and Pronoun Case', loader: () => import('./act-act-english-agreement-act-part3').then(m => m.actEngAgreePart3Data) },
     ],
   },
+  'act-english-verbs-modifiers-act': {
+    parts: [
+      { title: 'Verb Tense and Verb Forms', loader: () => import('./act-act-english-verbs-modifiers-act-part1').then(m => m.actEngVerbsModPart1Data) },
+      { title: 'Modifiers', loader: () => import('./act-act-english-verbs-modifiers-act-part2').then(m => m.actEngVerbsModPart2Data) },
+      { title: 'Parallelism and Logical Comparisons', loader: () => import('./act-act-english-verbs-modifiers-act-part3').then(m => m.actEngVerbsModPart3Data) },
+    ],
+  },
+  'act-english-word-choice-concision-act': {
+    parts: [
+      { title: 'Concision: Redundancy and Wordiness', loader: () => import('./act-act-english-word-choice-concision-act-part1').then(m => m.actEngWordsPart1Data) },
+      { title: 'The Right Word: Confused Pairs, Idioms and Precision', loader: () => import('./act-act-english-word-choice-concision-act-part2').then(m => m.actEngWordsPart2Data) },
+      { title: 'Style, Tone and Combining Sentences', loader: () => import('./act-act-english-word-choice-concision-act-part3').then(m => m.actEngWordsPart3Data) },
+    ],
+  },
+  'act-english-transitions-organization-act': {
+    parts: [
+      { title: 'Transition Words', loader: () => import('./act-act-english-transitions-organization-act-part1').then(m => m.actEngTransOrgPart1Data) },
+      { title: 'Opening and Closing Sentences', loader: () => import('./act-act-english-transitions-organization-act-part2').then(m => m.actEngTransOrgPart2Data) },
+      { title: 'Sentence and Paragraph Order', loader: () => import('./act-act-english-transitions-organization-act-part3').then(m => m.actEngTransOrgPart3Data) },
+    ],
+  },
+  'act-english-adding-deleting-purpose-act': {
+    parts: [
+      { title: 'Should the Writer Add or Delete It?', loader: () => import('./act-act-english-adding-deleting-purpose-act-part1').then(m => m.actEngAddDelPart1Data) },
+      { title: 'What a Sentence or Phrase Does', loader: () => import('./act-act-english-adding-deleting-purpose-act-part2').then(m => m.actEngAddDelPart2Data) },
+      { title: 'Meeting a Stated Goal', loader: () => import('./act-act-english-adding-deleting-purpose-act-part3').then(m => m.actEngAddDelPart3Data) },
+    ],
+  },
+  'act-english-pacing-strategy-act': {
+    parts: [
+      { title: 'Read in Context, Read the Choices', loader: () => import('./act-act-english-pacing-strategy-act-part1').then(m => m.actEngPacingPart1Data) },
+      { title: 'NO CHANGE and the Shortest Answer', loader: () => import('./act-act-english-pacing-strategy-act-part2').then(m => m.actEngPacingPart2Data) },
+      { title: 'Pacing and Common Traps', loader: () => import('./act-act-english-pacing-strategy-act-part3').then(m => m.actEngPacingPart3Data) },
+    ],
+  },
 }

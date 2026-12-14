@@ -2,6 +2,7 @@
  * Wire the rebuilt ACT topics that exist on disk into the lesson registry,
  * the entrance and exit quiz loaders and LESSON_BUILT_EXIT_TOPICS.
  * Idempotent: rewrites registry-act-rebuild.ts and the marked blocks.
+ * A topic is wired only once it is listed in lesson-yield-pipeline/act-rebuild/verified.json.
  *
  *   npx tsx scripts/act-rebuild/register.ts
  */
@@ -31,11 +32,14 @@ function block(file: string, anchor: string, lines: string[], indent = '  ') {
   writeFileSync(p, s)
 }
 
+const verified = JSON.parse(readFileSync(path.join(PIPE, 'verified.json'), 'utf8')) as Record<string, number[]>
 const done: { section: string; spec: Spec; slug: string; parts: string[] }[] = []
 for (const section of ['math', 'english', 'reading', 'science']) {
   const f = path.join(PIPE, `${section}-topics.json`)
   if (!existsSync(f)) continue
   for (const spec of JSON.parse(readFileSync(f, 'utf8')) as Spec[]) {
+    // Only topics whose questions were blind-solved and agreed with the key.
+    if (!(verified[section] ?? []).includes(spec.n)) continue
     const slug = `act-${spec.name}-act`
     const files = [1, 2, 3].map((p) => path.join(ROOT, `src/data/interactive-lessons/act-${slug}-part${p}.ts`))
     if (!files.every(existsSync) || !existsSync(path.join(ROOT, `src/data/entrance-quizzes/${slug}.ts`)) || !existsSync(path.join(ROOT, `src/data/exit-quizzes/lesson-built/${slug}.ts`))) continue
