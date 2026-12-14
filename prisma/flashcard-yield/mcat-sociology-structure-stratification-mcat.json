@@ -12,8 +12,8 @@
   "why": "Absolute vs relative poverty is named on 10A and tested every year"
  },
  {
-  "front": "{{c1::Cultural capital}} (Bourdieu): nonfinancial assets — tastes, manners, credentials, speech — conferring status advantage, transmitted by family and school.",
-  "fp": "335b90292342",
+  "front": "{{c1::Cultural capital}} (Bourdieu): nonfinancial assets (tastes, manners, credentials, speech) conferring status advantage, transmitted by family and school.",
+  "fp": "2fb10d1eeb9c",
   "yield": "ULTRA_HIGH",
   "why": "Cultural capital is tested on essentially every administration"
  },
@@ -60,8 +60,8 @@
   "why": "Race as social construct vs ethnicity is tested every year"
  },
  {
-  "front": "{{c1::Social capital}} is advantage derived from networks and connections — who you know and the resources those ties can mobilize.",
-  "fp": "1a05864da21a",
+  "front": "{{c1::Social capital}} is advantage derived from networks and connections, who you know and the resources those ties can mobilize.",
+  "fp": "9901ba314199",
   "yield": "ULTRA_HIGH",
   "why": "Social capital is AAMC-listed and tested every administration"
  },
@@ -72,8 +72,8 @@
   "why": "Social reproduction is AAMC-listed; commonly tested"
  },
  {
-  "front": "{{c1::Structural}} mobility comes from economy-wide change — factory automation, tech booms — moving whole groups regardless of individual effort.",
-  "fp": "cb4daa56b43b",
+  "front": "{{c1::Structural}} mobility comes from economy-wide change (factory automation, tech booms) moving whole groups regardless of individual effort.",
+  "fp": "8b6da8498468",
   "yield": "HIGH",
   "why": "Structural mobility is a commonly tested mobility pattern"
  },
@@ -84,20 +84,20 @@
   "why": "World-systems core/periphery is the standard global-inequality item"
  },
  {
-  "front": "A {{c1::caste}} system is closed — status ascribed at birth, endogamy enforced, no mobility; a {{c2::class}} system is open, mixing ascription with achievement.",
-  "fp": "82c0445c4d42",
+  "front": "A {{c1::caste}} system is closed; status ascribed at birth, endogamy enforced, no mobility; a {{c2::class}} system is open, mixing ascription with achievement.",
+  "fp": "fa228af1cb3f",
   "yield": "ULTRA_HIGH",
   "why": "Caste vs class (closed vs open) is core stratification, tested every year"
  },
  {
-  "front": "A reference group is one that:",
-  "fp": "bac12c1317cf",
+  "front": "What role does a reference group play for an individual?",
+  "fp": "e8c17485609f",
   "yield": "HIGH",
   "why": "Reference group is commonly tested; also carded in the groups deck"
  },
  {
   "front": "A surgeon's son becomes a struggling artist. Classify the mobility.",
-  "fp": "2b99ac59ff49",
+  "fp": "882f75caeee7",
   "yield": "HIGH",
   "why": "Classifying mobility from a scenario is how mobility gets tested"
  },
@@ -139,7 +139,7 @@
  },
  {
   "front": "Contrast modernization theory and dependency theory of global inequality.",
-  "fp": "baff745c8979",
+  "fp": "8948e6533f1c",
   "yield": "MEDIUM",
   "why": "Modernization vs dependency is second-tier global inequality theory"
  },
@@ -157,7 +157,7 @@
  },
  {
   "front": "Distinguish class consciousness from false consciousness (Marx).",
-  "fp": "e70c9260a4ea",
+  "fp": "74e3521ab3a5",
   "yield": "HIGH",
   "why": "Class vs false consciousness is AAMC-listed; commonly tested"
  },
@@ -187,7 +187,7 @@
  },
  {
   "front": "How does cultural capital shape medical school admissions?",
-  "fp": "51da4e5bcdb7",
+  "fp": "5031f624b4e6",
   "yield": "LOW",
   "why": "Application restating the cultural capital card"
  },
@@ -211,7 +211,7 @@
  },
  {
   "front": "How would Weber analyze a lottery winner who is snubbed by old-money elites?",
-  "fp": "773e7fe3bd0e",
+  "fp": "db6e3f07cb02",
   "yield": "LOW",
   "why": "Restates the status inconsistency cloze card"
  },
@@ -228,8 +228,8 @@
   "why": "Restates the world-systems card with country examples"
  },
  {
-  "front": "Manifest vs. latent functions are:",
-  "fp": "4f416d8e70cc",
+  "front": "What is the difference between manifest and latent functions?",
+  "fp": "04647f4f2cca",
   "yield": "ULTRA_HIGH",
   "why": "Manifest vs latent function is tested every administration"
  },
@@ -246,8 +246,8 @@
   "why": "SES components (income, education, occupation) are tested every year"
  },
  {
-  "front": "The {{c1::feminization of poverty}}: women — especially single mothers and elderly women — are disproportionately represented among the poor.",
-  "fp": "0f246691e493",
+  "front": "The {{c1::feminization of poverty}}: women (especially single mothers and elderly women) are disproportionately represented among the poor.",
+  "fp": "4b9ca2df0192",
   "yield": "HIGH",
   "why": "Feminization of poverty is a named, commonly tested pattern"
  },
@@ -264,14 +264,14 @@
   "why": "Glass ceiling/escalator are commonly tested gender-stratification terms"
  },
  {
-  "front": "The sick role (Parsons) includes the obligation to:",
-  "fp": "2edc2e600c5a",
+  "front": "In Parsons's sick role, what obligation does the sick person have?",
+  "fp": "303d74cef272",
   "yield": "ULTRA_HIGH",
   "why": "Parsons' sick role obligations are tested every administration"
  },
  {
-  "front": "Weber applied: a professor is high in {{c1::prestige}} but modest in property; a kingpin is rich but scorned — {{c2::status inconsistency}}.",
-  "fp": "80d4cf3c03be",
+  "front": "Weber applied: a professor is high in {{c1::prestige}} but modest in property; a kingpin is rich but scorned; {{c2::status inconsistency}}.",
+  "fp": "13921f739763",
   "yield": "MEDIUM",
   "why": "Status inconsistency illustrates Weber's dimensions; second step"
  },
@@ -283,7 +283,7 @@
  },
  {
   "front": "Weber's three components of stratification are {{c1::class, status, and party (power)}}.",
-  "fp": "a2baa3a7ae99",
+  "fp": "74180499da3c",
   "yield": "HIGH",
   "why": "Weber's class/status/party is core stratification theory; commonly tested"
  },
@@ -325,7 +325,7 @@
  },
  {
   "front": "What is opportunity hoarding, and how does it undercut meritocracy claims?",
-  "fp": "beb594cf5a84",
+  "fp": "51143cee9c23",
   "yield": "LOW",
   "why": "Opportunity hoarding is not on the AAMC outline"
  },
@@ -337,7 +337,7 @@
  },
  {
   "front": "What is social exclusion?",
-  "fp": "f1bbfb88d02d",
+  "fp": "65e6b745d0b1",
   "yield": "HIGH",
   "why": "Social exclusion is named on 10A under poverty"
  },
@@ -349,7 +349,7 @@
  },
  {
   "front": "What is the meritocracy paradox in education?",
-  "fp": "b29c482064c5",
+  "fp": "c8bdeae3f764",
   "yield": "MEDIUM",
   "why": "Meritocracy as ideology is a plausible but secondary frame"
  },
@@ -385,7 +385,7 @@
  },
  {
   "front": "Why do wealth gaps exceed income gaps, and why does the distinction matter?",
-  "fp": "d55fa70df5e8",
+  "fp": "392f53fd424f",
   "yield": "MEDIUM",
   "why": "Wealth vs income gap is plausible passage reasoning"
  },
@@ -397,7 +397,7 @@
  },
  {
   "front": "Why was apartheid South Africa described as a caste-like system?",
-  "fp": "9f1b341e7ca3",
+  "fp": "c8f970c42fc7",
   "yield": "LOW",
   "why": "Restates the caste card's apartheid example"
  },
@@ -408,8 +408,8 @@
   "why": "Named scholar's specific mechanisms; trivia-grade"
  },
  {
-  "front": "World systems theory divides nations into:",
-  "fp": "1d4c0ea603b2",
+  "front": "Into which three categories does world systems theory divide nations?",
+  "fp": "b7ded047b436",
   "yield": "LOW",
   "why": "Restates the world-systems cloze card"
  }

@@ -80,19 +80,19 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 3,
     explanation: r`The enolate carbon (C2 of one propanal) attacks the carbonyl carbon of another, and heating removes water to give the conjugated enal CH₃CH₂CH=C(CH₃)CHO. The C=C must lie between C2 and C3 with the methyl branch on C2, because C2 is the old alpha carbon that carried the methyl. Placing the methyl on C3 or C4, or an ethyl on C2, connects the two propanal units through the wrong carbons.`,
   },
-  [r`Amide hydrolysis requires:`]: {
+  [r`What conditions does amide hydrolysis require?`]: {
     question: r`Which conditions will convert N-methylbenzamide into benzoic acid and methylammonium ion?`,
     options: [r`6 M HCl at reflux for several hours`, r`Pure water at 25 °C for several minutes`, r`Dilute NaHCO₃ at 25 °C for an hour`, r`NaBH₄ in methanol at 0 °C for an hour`],
     correctAnswer: 0,
     explanation: r`Amides are the least reactive acyl derivatives, so hydrolysis needs strong acid (or strong base) and prolonged heating. Neutral water or weak bicarbonate at room temperature leaves an amide untouched. NaBH₄ is a mild hydride donor that does not react with amides and would not hydrolyze one anyway.`,
   },
-  [r`The thermodynamic enolate is formed using:`]: {
+  [r`What conditions are used to form the thermodynamic enolate?`]: {
     question: r`2-Methylcyclohexanone (C1 is the carbonyl carbon, C2 bears the methyl group) is equilibrated with sodium ethoxide in ethanol at room temperature. The major enolate has its C=C between:`,
     options: [r`C1 and C6, the unsubstituted CH₂ carbon`, r`C2 and C3, away from the carbonyl carbon`, r`C1 and C2, the carbon bearing the methyl`, r`C5 and C6, away from the carbonyl carbon`],
     correctAnswer: 2,
     explanation: r`A weaker base at higher temperature deprotonates reversibly, so the more stable, more substituted enolate (C1=C2) accumulates. The C1=C6 enolate is the kinetic one that LDA at low temperature would trap. An enolate double bond must include the carbonyl carbon, which rules out C2=C3 and C5=C6.`,
   },
-  [r`A Grignard reagent (RMgBr) reacts with a ketone followed by acid workup to produce:`]: {
+  [r`What does a Grignard reagent (RMgBr) produce when it reacts with a ketone followed by acid workup?`]: {
     question: r`Which combination, followed by aqueous acid workup, gives 2-phenyl-2-propanol, C₆H₅C(OH)(CH₃)₂?`,
     options: [r`Phenylmagnesium bromide and acetaldehyde`, r`Methylmagnesium bromide and benzaldehyde`, r`Phenylmagnesium bromide and acetone`, r`Phenylmagnesium bromide and formaldehyde`],
     correctAnswer: 2,

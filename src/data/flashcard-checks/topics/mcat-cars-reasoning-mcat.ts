@@ -107,7 +107,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 2,
     explanation: r`That seawalls are a common coastal defense is true in the real world, but nothing in the passage says or implies it, so it is the trap. The other three can each be pointed to in the text: built in 1950, flooding stopped afterward, and the wall came before the flooding ended.`,
   },
-  [r`A "weaken the argument" question asks you to find the choice that:`]: {
+  [r`In a "weaken the argument" question, what should the correct answer choice do?`]: {
     question: r`A museum sold 10,000 tickets last year. Its director argues: "If we double the ticket price, our ticket revenue will double." Which statement, if true, most weakens the argument?`,
     options: [
       r`The museum's ticket price has stayed unchanged for the last decade`,
@@ -118,7 +118,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 1,
     explanation: r`The argument depends on the unstated assumption that just as many people will buy tickets at double the price, and the survey result knocks out that assumption. How long the price has been unchanged, what other museums sold and how the revenue is spent are facts about the topic that leave the link between price and revenue untouched.`,
   },
-  [r`When a question asks what the author "most likely means" by a phrase, you should:`]: {
+  [r`When a question asks what the author "most likely means" by a phrase, what should you use to interpret it?`]: {
     question: r`A reviewer writes: "The director's latest film is a quiet one. There are no car chases and no grand speeches, just two people slowly learning to forgive each other." As used here, "quiet" most nearly means:`,
     options: [
       r`recorded at a very low sound volume`,
@@ -140,7 +140,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`The opening names a long-running disagreement and the two sides, which gives context and poses the question. It does not take a side, so it does not state the conclusion. It offers no evidence for the railway view and answers no objection; those jobs fall to the later paragraphs.`,
   },
-  [r`An author describes two conflicting theories and then states "the truth likely lies somewhere between these extremes." This approach is best characterized as:`]: {
+  [r`An author describes two conflicting theories and then states "the truth likely lies somewhere between these extremes." What is this approach best called?`]: {
     question: r`One committee member says the footbridge needs no new support beams. Another says it needs twelve. The chair concludes: "Six beams must be the right number, since it is halfway between the two views." Which flaw does the chair commit?`,
     options: [
       r`False dichotomy: assuming that only two views could possibly exist`,
@@ -162,7 +162,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 1,
     explanation: r`The sentence says the clock has stopped and that residents still set their routines by it, which matches the keyed statement in meaning. The choices about keeping time and about silence reuse the words of the sentence but change what it says. A wish to repair the tower appears nowhere in the text.`,
   },
-  [r`A CARS answer choice that is "too strong" typically:`]: {
+  [r`What does a CARS answer choice that is "too strong" typically do?`]: {
     question: r`An author writes that regular reading "may, in some children, be associated with larger vocabularies." Which answer choice should be rejected as too strong for this author?`,
     options: [
       r`Reading might be linked to larger vocabularies for some children`,

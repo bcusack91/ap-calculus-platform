@@ -18,8 +18,8 @@
   "why": "Competitive inhibitor raises KM; biochem content covered in the enzymes deck"
  },
  {
-  "front": "A heterogeneous catalyst is one that:",
-  "fp": "d3af8fbdaaac",
+  "front": "What defines a heterogeneous catalyst?",
+  "fp": "8281b91fb3b8",
   "yield": "LOW",
   "why": "Heterogeneous catalyst definition; restated with examples on another card"
  },
@@ -36,8 +36,8 @@
   "why": "Arrhenius ratio for a 20 kJ/mol drop; the exponential arithmetic is beyond exam calculations"
  },
  {
-  "front": "A reaction intermediate:",
-  "fp": "545f9ffeed49",
+  "front": "What defines a reaction intermediate?",
+  "fp": "3c49b441399f",
   "yield": "HIGH",
   "why": "Intermediate is produced then consumed; common definition"
  },
@@ -84,8 +84,8 @@
   "why": "Enzyme rate crashes past optimum from denaturation; biochem-flavored nuance"
  },
  {
-  "front": "Enzymes are biological catalysts that:",
-  "fp": "57665c4c2724",
+  "front": "How do enzymes, as biological catalysts, speed up reactions?",
+  "fp": "6b2615cfcf03",
   "yield": "MEDIUM",
   "why": "Enzymes lower Ea without being consumed; restates the catalyst cards in enzyme terms"
  },
@@ -211,7 +211,7 @@
  },
  {
   "front": "What determines the experimental rate law?",
-  "fp": "baeb6eae53a4",
+  "fp": "b13dd0de0bfd",
   "yield": "ULTRA_HIGH",
   "why": "Rate law set by the rate-determining step; foundational every year"
  },

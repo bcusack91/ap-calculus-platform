@@ -7,7 +7,7 @@
  },
  {
   "front": "A {{c1::chemostat}} continuously adds fresh medium and removes spent culture, holding cells in log phase indefinitely.",
-  "fp": "42c1defbf121",
+  "fp": "6d4b6f364d72",
   "yield": "LOW",
   "why": "Chemostat is a lab apparatus not on the AAMC outline; restated by another card"
  },
@@ -31,13 +31,13 @@
  },
  {
   "front": "Acid-fast organisms like Mycobacterium resist Gram staining because of waxy {{c1::mycolic acids}} in their cell walls.",
-  "fp": "61d96af389fc",
+  "fp": "f1abc7bedf1c",
   "yield": "MEDIUM",
   "why": "Mycolic acid acid-fast wall is a second-tier Gram exception"
  },
  {
-  "front": "Alternative splicing allows one gene to:",
-  "fp": "ac286f33ee45",
+  "front": "What does alternative splicing allow a single gene to produce?",
+  "fp": "0ded93203ef8",
   "yield": "LOW",
   "why": "Misfiled: alternative splicing is gene expression, not microbiology"
  },
@@ -55,7 +55,7 @@
  },
  {
   "front": "An autoclave sterilizes at {{c1::121 C and about 15 psi}} of saturated steam for roughly 15 minutes.",
-  "fp": "fddf21da53d1",
+  "fp": "01aa89c31387",
   "yield": "LOW",
   "why": "Exact autoclave temperature/pressure/time is numeric trivia"
  },
@@ -85,7 +85,7 @@
  },
  {
   "front": "Cell-wall-targeting antibiotics kill best during the {{c1::log (exponential)}} phase.",
-  "fp": "68d6c14db5a3",
+  "fp": "5aa81aa78b0a",
   "yield": "HIGH",
   "why": "Wall antibiotics needing growing cells is a common growth-phase inference"
  },
@@ -121,13 +121,13 @@
  },
  {
   "front": "Fastidious organisms require {{c1::enriched}} media such as blood or chocolate agar.",
-  "fp": "e475af0fe835",
+  "fp": "386a19ec7f57",
   "yield": "LOW",
   "why": "Enriched media and hemolysis types are lab-media trivia"
  },
  {
   "front": "Flexible spiral bacteria that move using internal {{c1::endoflagella (axial filaments)}} are the spirochetes.",
-  "fp": "d4879d88cb50",
+  "fp": "e7d86f0e2b78",
   "yield": "LOW",
   "why": "Endoflagella of spirochetes is organism-specific structural trivia"
  },
@@ -138,8 +138,8 @@
   "why": "Ergosterol as antifungal target is the standard fungi vs bacteria application"
  },
  {
-  "front": "Gap junctions permit:",
-  "fp": "8c95695f9c44",
+  "front": "What do gap junctions allow to pass between adjacent cells?",
+  "fp": "a0979a919498",
   "yield": "LOW",
   "why": "Misfiled: gap junctions are cell biology, not microbiology"
  },
@@ -168,14 +168,14 @@
   "why": "0.22 micrometer filter pore size is numeric lab trivia"
  },
  {
-  "front": "Homologous chromosomes differ from sister chromatids in that homologs:",
-  "fp": "618c72a1f173",
+  "front": "How do homologous chromosomes differ from sister chromatids in their origin and allele content?",
+  "fp": "13c146e5eff3",
   "yield": "LOW",
   "why": "Misfiled: homologs vs sister chromatids belongs to cell cycle/genetics"
  },
  {
   "front": "How do fungi differ from bacteria?",
-  "fp": "5a2fb9acb9aa",
+  "fp": "45cc630e1148",
   "yield": "ULTRA_HIGH",
   "why": "Fungi vs bacteria (eukaryote, chitin, ergosterol) is tested every year"
  },
@@ -205,13 +205,13 @@
  },
  {
   "front": "In bacterial chemotaxis, what motion results from counterclockwise versus clockwise flagellar rotation?",
-  "fp": "fba596e27dec",
+  "fp": "fd4862cc3cb9",
   "yield": "HIGH",
   "why": "Run/tumble chemotaxis is the outline's flagellar-propulsion mechanism"
  },
  {
   "front": "In quorum sensing, each cell secretes {{c1::autoinducers}}; when population density pushes their concentration past threshold, group behaviors switch on.",
-  "fp": "d428e6749a7f",
+  "fp": "31e4b29866be",
   "yield": "MEDIUM",
   "why": "Quorum-sensing autoinducers are plausible passage mechanism"
  },
@@ -228,14 +228,14 @@
   "why": "Selective vs differential media is lab context a time-pressed student can skip"
  },
  {
-  "front": "MacConkey agar is both selective and differential — explain each property.",
-  "fp": "9f3127e2a71c",
+  "front": "MacConkey agar is both selective and differential: explain each property.",
+  "fp": "fd3c12620a48",
   "yield": "LOW",
   "why": "Restates the MacConkey selective/differential card"
  },
  {
   "front": "Mycoplasma is untouched by all beta-lactam antibiotics because it {{c1::lacks a cell wall entirely}}.",
-  "fp": "88ae16cc67e3",
+  "fp": "59203706e141",
   "yield": "MEDIUM",
   "why": "Mycoplasma lacking a wall is a second-tier beta-lactam exception"
  },
@@ -252,8 +252,8 @@
   "why": "Vitamin K/B synthesis by flora supports the mutualism card"
  },
  {
-  "front": "Order the secretory pathway correctly:",
-  "fp": "fd76ee0c7b46",
+  "front": "What is the correct order of steps in the secretory pathway, from synthesis to the cell membrane?",
+  "fp": "55651c166233",
   "yield": "LOW",
   "why": "Misfiled: secretory pathway is cell biology, not microbiology"
  },
@@ -270,20 +270,20 @@
   "why": "NAG/NAM peptidoglycan composition is commonly asked with penicillin action"
  },
  {
-  "front": "Prokaryotes lack:",
-  "fp": "5a96582bbbba",
+  "front": "What defining structure that eukaryotes have do prokaryotes lack?",
+  "fp": "25c1d94ec0c1",
   "yield": "ULTRA_HIGH",
   "why": "No membrane-bound nucleus is the defining prokaryote fact, tested every year"
  },
  {
   "front": "The death phase declines exponentially, yet a small dormant subpopulation of {{c1::persister}} cells survives without any resistance mutation.",
-  "fp": "59ba97d57e11",
+  "fp": "fc72bd76bdc0",
   "yield": "MEDIUM",
   "why": "Persisters vs genetic resistance is plausible passage reasoning"
  },
  {
   "front": "The decisive Gram stain step is {{c1::alcohol decolorization}}: it dehydrates thick G+ peptidoglycan to trap dye but strips the G- outer membrane.",
-  "fp": "540829e216e4",
+  "fp": "8008f46f5797",
   "yield": "LOW",
   "why": "Decolorization step restates the Gram stain mechanism card"
  },
@@ -295,19 +295,19 @@
  },
  {
   "front": "The polysaccharide {{c1::capsule}} is antiphagocytic and serves as the antigen in conjugate vaccines.",
-  "fp": "b775ef4de5dd",
+  "fp": "212300477c6f",
   "yield": "HIGH",
   "why": "Capsule as antiphagocytic virulence factor is commonly tested"
  },
  {
   "front": "UV light damages DNA by creating {{c1::pyrimidine (thymine) dimers}}, which stall replication.",
-  "fp": "e9fef1e509bf",
+  "fp": "c33a8dfdc6f8",
   "yield": "HIGH",
   "why": "UV thymine dimers is a tested DNA-damage mechanism"
  },
  {
   "front": "Vaginal Lactobacillus protects its niche by fermenting glycogen to lactic acid, holding the pH near {{c1::4}}.",
-  "fp": "e6c003ec0c1c",
+  "fp": "62f085a52921",
   "yield": "LOW",
   "why": "Vaginal pH value is numeric trivia; the flora concept is covered elsewhere"
  },
@@ -373,7 +373,7 @@
  },
  {
   "front": "Which temperature class contains nearly all human pathogens, and why?",
-  "fp": "e0e6310fd391",
+  "fp": "c1c95cb0aacb",
   "yield": "LOW",
   "why": "Mesophile/psychrophile/thermophile classes are not on the outline"
  },
@@ -397,7 +397,7 @@
  },
  {
   "front": "Why is pasteurization not the same as sterilization?",
-  "fp": "49f6bfd9d8c3",
+  "fp": "69e98e6853b3",
   "yield": "LOW",
   "why": "Restates the pasteurization vs sterilization card"
  }

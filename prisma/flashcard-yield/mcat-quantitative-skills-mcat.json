@@ -1,7 +1,7 @@
 [
  {
   "front": "How do you approach proportional reasoning questions?",
-  "fp": "4f5f329ce088",
+  "fp": "11f04fecd576",
   "yield": "ULTRA_HIGH",
   "why": "Ratio/proportional reasoning underlies most C/P calculation questions"
  },
@@ -13,7 +13,7 @@
  },
  {
   "front": "How do you handle calculations without a calculator?",
-  "fp": "e7610deb2792",
+  "fp": "3f53c0e18462",
   "yield": "HIGH",
   "why": "No-calculator rounding and exponent arithmetic used on every C/P section"
  },
@@ -25,7 +25,7 @@
  },
  {
   "front": "How should you handle unit conversions?",
-  "fp": "dc621e69366d",
+  "fp": "40b1c1dd68ee",
   "yield": "HIGH",
   "why": "Dimensional analysis is a routine step; unit traps are common in choices"
  },
@@ -43,7 +43,7 @@
  },
  {
   "front": "What common values are worth memorizing for estimation?",
-  "fp": "6aa6ef2da2af",
+  "fp": "bb01121c0f3a",
   "yield": "MEDIUM",
   "why": "Handy estimation constants; useful but secondary to the log rules themselves"
  }

@@ -1,19 +1,19 @@
 [
  {
-  "front": "A \"weaken the argument\" question asks you to find the choice that:",
-  "fp": "dcefb6a75fcf",
+  "front": "In a \"weaken the argument\" question, what should the correct answer choice do?",
+  "fp": "504c522993e5",
   "yield": "ULTRA_HIGH",
   "why": "Weaken-by-attacking-the-assumption is asked on nearly every passage"
  },
  {
-  "front": "A CARS answer choice that is \"too strong\" typically:",
-  "fp": "298d0e6a494c",
+  "front": "What does a CARS answer choice that is \"too strong\" typically do?",
+  "fp": "5a844ff8174a",
   "yield": "ULTRA_HIGH",
   "why": "Too-strong/absolute wording is the most frequent wrong-answer type"
  },
  {
-  "front": "An author describes two conflicting theories and then states \"the truth likely lies somewhere between these extremes.\" This approach is best characterized as:",
-  "fp": "5b8e57bbb40c",
+  "front": "An author describes two conflicting theories and then states \"the truth likely lies somewhere between these extremes.\" What is this approach best called?",
+  "fp": "a002cd9a0612",
   "yield": "LOW",
   "why": "Naming the golden mean vs dialectical synthesis is off-outline jargon"
  },
@@ -25,7 +25,7 @@
  },
  {
   "front": "How does a counterexample function?",
-  "fp": "ac5c26bc6589",
+  "fp": "2e06bc003d4c",
   "yield": "HIGH",
   "why": "Counterexample against universal claims is a common weaken pattern"
  },
@@ -37,7 +37,7 @@
  },
  {
   "front": "What are the components of an argument?",
-  "fp": "28d9f554bf5c",
+  "fp": "eb1d9386f30a",
   "yield": "HIGH",
   "why": "Premise/conclusion/assumption vocabulary is needed for every reasoning question"
  },
@@ -72,8 +72,8 @@
   "why": "Valid-but-unsound is formal-logic jargon rarely needed on CARS"
  },
  {
-  "front": "When a question asks what the author \"most likely means\" by a phrase, you should:",
-  "fp": "bdb2ae6d5fa5",
+  "front": "When a question asks what the author \"most likely means\" by a phrase, what should you use to interpret it?",
+  "fp": "03e9d0ffb9db",
   "yield": "HIGH",
   "why": "Contextual meaning questions are common on most administrations"
  },
@@ -85,7 +85,7 @@
  },
  {
   "front": "Which is the strongest sign an answer choice is a CARS trap?",
-  "fp": "f069f210ac85",
+  "fp": "e4286d5dd769",
   "yield": "ULTRA_HIGH",
   "why": "True-but-unsupported is the classic trap on every passage"
  }

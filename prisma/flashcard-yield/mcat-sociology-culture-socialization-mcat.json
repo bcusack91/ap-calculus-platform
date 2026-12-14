@@ -25,7 +25,7 @@
  },
  {
   "front": "{{c1::Cultural lag}} (Ogburn): material culture changes faster than nonmaterial culture, e.g., laws and ethics trailing genetic testing technology.",
-  "fp": "cb699aea2a9d",
+  "fp": "3bd3c749776d",
   "yield": "LOW",
   "why": "Restates the plain cultural-lag card with Ogburn attribution"
  },
@@ -37,7 +37,7 @@
  },
  {
   "front": "{{c1::Folkways}} are everyday norms of custom and politeness; violations (facing backward in an elevator) draw only mild disapproval.",
-  "fp": "c4df06057092",
+  "fp": "ba738e2a711e",
   "yield": "ULTRA_HIGH",
   "why": "Folkways within the norm hierarchy are tested essentially every year"
  },
@@ -54,8 +54,8 @@
   "why": "Mores and taboos are the core norm hierarchy, tested every year"
  },
  {
-  "front": "{{c1::Multiculturalism}} (pluralism) endorses distinct cultures coexisting with equal standing — the 'salad bowl' rather than the melting pot.",
-  "fp": "8fc9c16f1776",
+  "front": "{{c1::Multiculturalism}} (pluralism) endorses distinct cultures coexisting with equal standing; the 'salad bowl' rather than the melting pot.",
+  "fp": "b6136381ae60",
   "yield": "HIGH",
   "why": "Multiculturalism/pluralism is outline content, commonly tested"
  },
@@ -84,8 +84,8 @@
   "why": "Formal/informal sanctions are the core of social control, tested every year"
  },
  {
-  "front": "{{c1::Sex}} refers to biological characteristics and {{c2::gender}} to socially constructed roles; gender identity is internal, orientation is attraction.",
-  "fp": "16fc03d45265",
+  "front": "{{c1::Sex}} refers to biological characteristics and {{c2::gender}} to socially constructed roles; identity is an internal sense of self, orientation is attraction.",
+  "fp": "c8d286fb3a36",
   "yield": "HIGH",
   "why": "Sex vs gender distinction is commonly tested identity content"
  },
@@ -96,8 +96,8 @@
   "why": "Subculture vs counterculture is tested on essentially every exam"
  },
  {
-  "front": "A {{c1::total institution}} (Goffman) controls every aspect of residents' lives — prisons, asylums, boot camps — cut off from wider society.",
-  "fp": "d33c18657ba8",
+  "front": "A {{c1::total institution}} (Goffman) controls every aspect of residents' lives (prisons, asylums, boot camps) cut off from wider society.",
+  "fp": "4e2529bc1737",
   "yield": "HIGH",
   "why": "Goffman total institution is commonly tested"
  },
@@ -127,7 +127,7 @@
  },
  {
   "front": "Define cultural capital.",
-  "fp": "2c439cc9bb2b",
+  "fp": "b5adb9ce3dbc",
   "yield": "ULTRA_HIGH",
   "why": "Cultural capital is tested on essentially every exam"
  },
@@ -138,14 +138,14 @@
   "why": "Socialization definition and primary/secondary phases are tested every year"
  },
  {
-  "front": "Dependency theory argues underdevelopment results from:",
-  "fp": "2a04fc747384",
+  "front": "According to dependency theory, what causes underdevelopment?",
+  "fp": "29dc6b792955",
   "yield": "MEDIUM",
   "why": "Dependency theory belongs to globalization topic; secondary here"
  },
  {
-  "front": "Display rules refer to:",
-  "fp": "d9576f92c67b",
+  "front": "What are display rules?",
+  "fp": "7fde2111efca",
   "yield": "HIGH",
   "why": "Display rules are a commonly tested emotion-culture discrete"
  },
@@ -193,7 +193,7 @@
  },
  {
   "front": "How does acculturation differ from assimilation?",
-  "fp": "e836a614a3ab",
+  "fp": "2ece5d6e5d56",
   "yield": "ULTRA_HIGH",
   "why": "Acculturation vs assimilation distinction is tested nearly every year"
  },
@@ -205,13 +205,13 @@
  },
  {
   "front": "How does the workplace act as an agent of socialization?",
-  "fp": "1f2ed9ea1ab1",
+  "fp": "5a609906d170",
   "yield": "LOW",
   "why": "Restates the agents-of-socialization and professional-socialization cards"
  },
  {
-  "front": "Identity is influenced by all EXCEPT:",
-  "fp": "86b592d558c7",
+  "front": "Which factor, despite popular belief in some cultures, has no evidence of influencing identity or personality?",
+  "fp": "f88a44e92106",
   "yield": "LOW",
   "why": "Junk EXCEPT item with no reasoning content"
  },
@@ -229,7 +229,7 @@
  },
  {
   "front": "In Mead's theory, what are the 'I' and the 'me'?",
-  "fp": "21fac2245ade",
+  "fp": "c0a17008079b",
   "yield": "ULTRA_HIGH",
   "why": "Mead I and me is core self-development theory tested every year"
  },
@@ -246,8 +246,8 @@
   "why": "Hidden curriculum and professional socialization are commonly tested"
  },
  {
-  "front": "Modernization theory proposes societies develop by:",
-  "fp": "1f3e47ba349d",
+  "front": "According to modernization theory, how do societies develop?",
+  "fp": "1724e6b314b9",
   "yield": "MEDIUM",
   "why": "Modernization theory belongs to globalization topic; secondary here"
  },
@@ -270,20 +270,20 @@
   "why": "Gender socialization from birth is a common passage reasoning step"
  },
  {
-  "front": "Resocialization is most dramatic in:",
-  "fp": "c28fbd179f20",
+  "front": "In what settings is resocialization most dramatic?",
+  "fp": "d8e049f9df4e",
   "yield": "LOW",
   "why": "Restates the resocialization and total-institution cards"
  },
  {
-  "front": "Role exit involves:",
-  "fp": "70a8a84e30ff",
+  "front": "What does role exit involve?",
+  "fp": "a94ca7bb093e",
   "yield": "HIGH",
   "why": "Role exit is named on the outline and commonly tested"
  },
  {
-  "front": "Socialization is the process by which people:",
-  "fp": "2f0d1c1c4c2f",
+  "front": "What do people do through the process of socialization?",
+  "fp": "c1a130b5d1bd",
   "yield": "LOW",
   "why": "Restates the socialization definition card"
  },
@@ -301,19 +301,19 @@
  },
  {
   "front": "What are agents of socialization?",
-  "fp": "1e30eefd8551",
+  "fp": "93954f86618d",
   "yield": "ULTRA_HIGH",
   "why": "Agents of socialization roster is foundational, tested every year"
  },
  {
   "front": "What are Mead's three stages in developing the self?",
-  "fp": "60eb3428b13e",
+  "fp": "c3ca070f9d49",
   "yield": "ULTRA_HIGH",
   "why": "Mead preparatory/play/game stages and generalized other are tested every year"
  },
  {
   "front": "What are the phases of a rite of passage?",
-  "fp": "a076c190d45d",
+  "fp": "3e1add4fe02a",
   "yield": "MEDIUM",
   "why": "Rite of passage phases and liminality are second-tier detail"
  },
@@ -331,13 +331,13 @@
  },
  {
   "front": "What is a cultural universal? Give examples.",
-  "fp": "dfe105c9e680",
+  "fp": "fea10384cb91",
   "yield": "MEDIUM",
   "why": "Cultural universals are secondary culture content"
  },
  {
   "front": "What is a degradation ceremony?",
-  "fp": "754454d260f5",
+  "fp": "9b7ce584a061",
   "yield": "LOW",
   "why": "Degradation ceremony (Garfinkel) is named-term trivia"
  },
@@ -367,13 +367,13 @@
  },
  {
   "front": "What is xenocentrism?",
-  "fp": "b38c71b62e6a",
+  "fp": "a905b4fb6389",
   "yield": "LOW",
   "why": "Xenocentrism is pure vocabulary rarely asked"
  },
  {
   "front": "What makes something a symbol in the cultural sense?",
-  "fp": "b82ae288a5c3",
+  "fp": "5107ad07e931",
   "yield": "HIGH",
   "why": "Symbolic culture is named on the outline and commonly tested"
  },

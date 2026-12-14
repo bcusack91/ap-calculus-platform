@@ -14,7 +14,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 3,
     explanation: r`U = kq₁q₂/r. Replacing a proton with an electron flips the sign of the product of the charges, and tripling r divides the size of U by 3: −2 eV. +2 eV keeps the sign of like charges, −18 eV multiplies by 3 instead of dividing, and −0.67 eV divides by 9, the 1/r² rule that belongs to the force.`,
   },
-  [r`The electric field between two parallel plates separated by 2 cm with a potential difference of 200 V is:`]: {
+  [r`What is the electric field between two parallel plates separated by 2 cm with a potential difference of 200 V?`]: {
     question: r`An electrophoresis gel is 25 cm long, and a power supply holds 100 V across its two ends. Treating the electric field in the gel as uniform, what is its strength?`,
     options: [r`25 V/m`, r`400 V/m`, r`4.0 V/m`, r`0.0025 V/m`],
     correctAnswer: 1,
@@ -26,7 +26,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 3,
     explanation: r`U = ½CV² = ½(4 × 10⁻⁶)(50)² = ½(4 × 10⁻⁶)(2500) = 5 × 10⁻³ J. 1 × 10⁻² J leaves out the factor of ½, 1 × 10⁻⁴ J forgets to square the voltage, and 2 × 10⁻⁴ is CV, the charge in coulombs rather than the energy.`,
   },
-  [r`Capacitance of a parallel-plate capacitor increases when:`]: {
+  [r`Besides changing plate area or separation, what increases the capacitance of a parallel-plate capacitor?`]: {
     question: r`A parallel-plate capacitor is connected to a battery. Which single change would increase its capacitance?`,
     options: [r`Pulling the plates farther apart`, r`Sliding a glass sheet into the gap`, r`Doubling the battery's voltage`, r`Trimming the plates' overlap area`],
     correctAnswer: 1,

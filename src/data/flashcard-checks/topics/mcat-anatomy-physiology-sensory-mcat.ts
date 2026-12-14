@@ -102,7 +102,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`Sensory pathways (except smell) synapse in the thalamus before reaching cortex, so losing the relay cuts intact cortex off from intact receptors. Transduction happens in the receptors, not the thalamus. Touch fibers cross in the medulla, and the thalamus is not a motor center commanding the skin.`,
   },
-  [r`The vagus nerve is primarily:`]: {
+  [r`Which division of the autonomic nervous system does the vagus nerve primarily belong to?`]: {
     question: r`During surgery, a physician electrically stimulates a patient's vagus nerve in the neck. Which pair of effects is expected?`,
     options: [
       r`the heart rate rises and gut motility decreases`,
@@ -113,7 +113,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 2,
     explanation: r`The vagus is mainly parasympathetic, so stimulating it gives "rest and digest" effects: a slower heart and more gut activity. A faster heart with a quieter gut is the sympathetic pattern. The two mixed answers each get one organ right and assign the other a sympathetic effect.`,
   },
-  [r`The sympathetic nervous system produces:`]: {
+  [r`What type of responses does the sympathetic nervous system produce?`]: {
     question: r`A hiker rounds a bend and comes face to face with a bear. Which set of changes does the surge of sympathetic activity produce?`,
     options: [
       r`pupils constrict, bronchioles dilate, heart rate rises`,
@@ -124,7 +124,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 1,
     explanation: r`Sympathetic "fight or flight" output dilates the pupils, widens the bronchioles and speeds the heart. Constricted pupils, constricted bronchioles and a falling heart rate are each parasympathetic effects, so every other answer mixes one parasympathetic response into the sympathetic set.`,
   },
-  [r`The enteric nervous system is notable for:`]: {
+  [r`What makes the enteric nervous system notable in its relationship to the CNS?`]: {
     question: r`A segment of intestine is removed from an animal, so all nerves from the brain and spinal cord are cut, and placed in an oxygenated bath. A pellet placed inside is still pushed along by coordinated waves, and a toxin that blocks neuronal action potentials stops the movement. The best explanation is that:`,
     options: [
       r`the vagus nerve keeps firing after it has been cut`,

@@ -116,7 +116,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`An approaching source crowds its wavefronts, so the observed frequency is above 500 Hz; a receding source stretches them, so it is below. 530 Hz then 472 Hz means approach followed by recession. The reversed order would give the low reading first, approach alone never gives a reading below 500 Hz, and recession alone never gives one above.`,
   },
-  [r`Ultrasound imaging relies on:`]: {
+  [r`What physical process does ultrasound imaging rely on?`]: {
     question: r`On an ultrasound image, a cyst filled with uniform fluid appears black inside, with a bright outline at its wall. Why?`,
     options: [r`the fluid absorbs all of the sound, but the wall emits sound of its own`, r`the fluid carries sound too fast to time, but the wall slows it down`, r`the fluid shifts the echo's frequency, but the wall shifts it back again`, r`the fluid has no internal boundaries, but the wall is an impedance change`],
     correctAnswer: 3,

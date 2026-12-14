@@ -286,7 +286,7 @@ export const checks: Record<string, CardCheck> = {
   },
   [r`How do you find energy use in kilowatt-hours, and the cost?`]: {
     question: r`An 800 W rice cooker is on for 45 minutes in a town where power is billed at 20 cents per kWh. How much does this add to the bill?`,
-    options: [r`16 cents`, r`12 cents`, r`$7.20`, r`$120`],
+    options: [r`16 cents`, r`12 cents`, r`\$7.20`, r`\$120`],
     correctAnswer: 1,
     explanation: r`Convert first: 800 W = 0.8 kW and 45 minutes = 0.75 h, so the energy is 0.6 kWh and the cost is 0.6 × 20 = 12 cents. The 16 cent answer leaves out the time, 7.20 dollars multiplies by 45 without converting minutes to hours, and 120 dollars leaves the power in watts.`,
   },

@@ -12,7 +12,7 @@ export const checks: Record<string, CardCheck> = {
     question: r`Two balls leave level ground at the same instant (g = 10 m/s², no air resistance). Ball P is kicked at 20 m/s at 30° above the horizontal (sin 30° = 0.5). Ball Q is thrown straight up at 10 m/s. How long is each ball in the air?`,
     options: [r`P for 4 s and Q for 2 s`, r`P for 2 s and Q for 1 s`, r`P for 1 s and Q for 2 s`, r`P for 2 s and Q for 2 s`],
     correctAnswer: 3,
-    explanation: r`Hang time depends only on the vertical launch velocity: t = 2v_y/g. P has v_y = 20 × 0.5 = 10 m/s and Q has 10 m/s, so both stay up for 2 × 10/10 = 2 s. Giving P 4 s uses its full 20 m/s instead of the vertical part. Giving Q 1 s is only the time to the peak, and giving P 1 s halves its time for no reason.`,
+    explanation: r`Hang time depends only on the vertical launch velocity: t = 2v_y/g. P has $v_y$ = 20 × 0.5 = 10 m/s and Q has 10 m/s, so both stay up for 2 × 10/10 = 2 s. Giving P 4 s uses its full 20 m/s instead of the vertical part. Giving Q 1 s is only the time to the peak, and giving P 1 s halves its time for no reason.`,
   },
   [r`State the Big 5 kinematic equations and how to pick between them.`]: {
     question: r`A sled slides across level snow while slowing at a constant 2 m/s². At the end of a 3 s interval its speed is 4 m/s. How far did it travel during those 3 s?`,
@@ -44,7 +44,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`R = v₀² sin(2θ)/g = (100)(sin 30°)/10 = (100)(0.50)/10 = 5 m. An answer of 10 m is the maximum range, which needs a 45° launch. 2.6 m uses sin θ instead of sin 2θ, and 50 m forgets to divide by g.`,
   },
-  [r`On the MCAT, what value of $g$ should you use, and who falls faster — heavy or light objects?`]: {
+  [r`On the MCAT, what value of $g$ should you use, and who falls faster: heavy or light objects?`]: {
     question: r`A 2 kg steel ball and a 0.5 kg steel ball are released together from rest, 20 m above the ground (g = 10 m/s², no air resistance). What happens?`,
     options: [r`Both land together, after 4 s`, r`Both land together, after 2 s`, r`The 2 kg ball lands first, after 2 s`, r`The 2 kg ball lands first, after 1 s`],
     correctAnswer: 1,
@@ -74,19 +74,19 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 2,
     explanation: r`Speed is a scalar and the speedometer shows it is fixed at 20 m/s. Velocity is a vector, so it changes whenever the direction of travel changes, as it does all the way round the track. Saying the velocity is constant ignores direction, and saying the speed changes contradicts the steady speedometer reading.`,
   },
-  [r`Doubling the height of a free fall changes impact speed by a factor of:`]: {
+  [r`By what factor does doubling the height of a free fall change the impact speed?`]: {
     question: r`A diver who steps off a platform of height h reaches the water at 10 m/s. Ignoring air resistance, how fast would she reach the water after stepping off a platform of height 4h?`,
     options: [r`40 m/s`, r`160 m/s`, r`20 m/s`, r`14 m/s`],
     correctAnswer: 2,
     explanation: r`Impact speed is v = √(2gh), so it grows with the square root of the height: four times the height gives √4 = 2 times the speed, 20 m/s. 40 m/s treats speed as proportional to height, and 160 m/s squares the factor instead of taking its root. 14 m/s is the result for doubling the height, not quadrupling it.`,
   },
-  [r`A ball thrown upward returns to its launch height with speed:`]: {
+  [r`Ignoring air resistance, how does a ball's velocity when it returns to its launch height compare with its launch velocity?`]: {
     question: r`A juggler tosses a ball straight up at 12 m/s and catches it at the same height. Taking up as positive and ignoring air resistance, what is the ball's velocity as it is caught?`,
     options: [r`−12 m/s`, r`+12 m/s`, r`−24 m/s`, r`0 m/s`],
     correctAnswer: 0,
     explanation: r`With no air resistance the flight is symmetric, so the ball returns to its launch height with the same speed, now directed downward: −12 m/s. +12 m/s has the right size but the wrong direction. 0 m/s is the velocity at the top, not at the catch, and −24 m/s doubles the speed as if the fall added to the launch speed.`,
   },
-  [r`Air resistance causes a falling object to:`]: {
+  [r`What does air resistance cause the speed of a falling object to do over time?`]: {
     question: r`A raindrop falls 2000 m from a cloud. With no air, v = √(2gh) predicts about 200 m/s at the ground, yet real raindrops arrive at about 9 m/s. Which statement explains this?`,
     options: [r`Drag stayed fixed and slowed the drop all the way`, r`Drag grew with speed until it balanced the weight`, r`Drag grew with speed until it exceeded the weight`, r`Gravity weakened steadily as the drop came lower`],
     correctAnswer: 1,
@@ -122,7 +122,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 2,
     explanation: r`The average velocity is the chord slope, 32/4 = 8 m/s. The instantaneous velocity is the tangent slope, and on a curve that keeps steepening the tangent at the end is steeper than the chord, so it is above 8 m/s. The two are equal only when velocity is constant. A point on a curve still has a tangent slope, so the velocity there is not zero.`,
   },
-  [r`The unit $m/s^2$ reads as {{c1::meters per second, per second}}.`]: {
+  [r`The unit $\text{m/s}^{2}$ reads as {{c1::meters per second, per second}}.`]: {
     question: r`A lab report states that a cart has a constant acceleration of 3 m/s² along a straight track. Which statement says what that number means?`,
     options: [r`Its position changes by 3 m during each second`, r`Its velocity is 3 m/s at the end of each second`, r`Its velocity changes by 3 m/s over each metre`, r`Its velocity changes by 3 m/s during each second`],
     correctAnswer: 3,
@@ -134,7 +134,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 1,
     explanation: r`The signed area is (3)(2) + (−1)(4) = +2 m. That is only the change in position, so add it to the starting position: 4 + 2 = +6 m. An answer of +2 m forgets the starting position. +14 m adds the area below the axis instead of subtracting it, and +10 m does that and also drops the starting position.`,
   },
-  [r`On a position-time graph the slope is {{c1::velocity}}; on a velocity-time graph the slope is {{c1::acceleration}}.`]: {
+  [r`On a position-time graph the slope is {{c1::velocity}}; on a graph of that quantity versus time the slope is {{c1::acceleration}}.`]: {
     question: r`A position-time graph is a straight line that passes through the points (2 s, 4 m) and (6 s, 12 m). What does the slope of this line tell you about the object?`,
     options: [r`Its velocity is 2 m/s`, r`Its acceleration is 2 m/s²`, r`Its velocity is 8 m/s`, r`Its displacement is 2 m`],
     correctAnswer: 0,
@@ -180,7 +180,7 @@ export const checks: Record<string, CardCheck> = {
     question: r`Cyclist A rides east at 9 m/s and cyclist B rides east on the same road at 5 m/s. What is the velocity of B as measured by A?`,
     options: [r`4 m/s west`, r`4 m/s east`, r`14 m/s west`, r`14 m/s east`],
     correctAnswer: 0,
-    explanation: r`The velocity of B relative to A is v_B − v_A = 5 − 9 = −4 m/s, which is 4 m/s west: A sees B dropping behind. 4 m/s east is the velocity of A relative to B, the subtraction done in the wrong order. The 14 m/s answers add the speeds, which applies only when the two move in opposite directions.`,
+    explanation: r`The velocity of B relative to A is $v_B$ − $v_A$ = 5 − 9 = −4 m/s, which is 4 m/s west: A sees B dropping behind. 4 m/s east is the velocity of A relative to B, the subtraction done in the wrong order. The 14 m/s answers add the speeds, which applies only when the two move in opposite directions.`,
   },
   [r`A boat aims straight across a flowing river. What sets its crossing time and landing point?`]: {
     question: r`A river is 120 m wide and flows at 3 m/s. A boat that moves at 4 m/s relative to the water keeps its bow pointed straight at the far bank. How long does the crossing take, and how far downstream does the boat land?`,
@@ -222,7 +222,7 @@ export const checks: Record<string, CardCheck> = {
     question: r`A gymnast leaves a trampoline with an upward velocity of 8 m/s and a horizontal velocity of 3 m/s (g = 10 m/s²). How high does she rise above the point where she left the bed?`,
     options: [r`6.4 m`, r`0.8 m`, r`3.7 m`, r`3.2 m`],
     correctAnswer: 3,
-    explanation: r`At the top v_y = 0, so v_y² = v₀y² − 2gh gives h = 64/20 = 3.2 m with no need for the time. 6.4 m leaves out the 2 in 2g. 0.8 m is v/g, the time to the top in seconds. 3.7 m uses the total speed squared, 64 + 9, although the horizontal part does nothing for height.`,
+    explanation: r`At the top $v_y$ = 0, so $v_y$² = v₀y² − 2gh gives h = 64/20 = 3.2 m with no need for the time. 6.4 m leaves out the 2 in 2g. 0.8 m is v/g, the time to the top in seconds. 3.7 m uses the total speed squared, 64 + 9, although the horizontal part does nothing for height.`,
   },
   [r`Why is a projectile's path parabolic?`]: {
     question: r`A marble is fired horizontally from a table edge. By the time it has moved 2 m horizontally it has dropped 0.2 m. Ignoring air resistance, how far has it dropped by the time it has moved 6 m horizontally?`,

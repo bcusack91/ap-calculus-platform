@@ -469,7 +469,7 @@ export const mcatEmfCapacitorsExtraFigures: DeckFigurePlacement[] = [
       svg: ssSvg,
       alt:
         'The worked example’s circuit drawn twice. A 12 V battery drives R₁ = 2.0 Ω on the top wire, then R₂ = 4.0 Ω from the top wire to the bottom wire; a side branch across R₂ holds R₃ = 4.0 Ω in series with a 5.0 μF capacitor C. Left, at t = 0: the empty capacitor acts like a wire. Blue arrows show 3.0 A leaving the battery, 1.5 A going down through R₂ and 1.5 A going down the capacitor branch. R₂ ∥ R₃ = 2.0 Ω, total 4.0 Ω, so I₀ = 12/4.0 = 3.0 A, split 1.5 A + 1.5 A; V_C = 0 at first because it cannot jump. Right, steady state: the capacitor branch is open, marked I = 0, and R₃ drops 0 V. Blue arrows show 2.0 A from the battery and 2.0 A through R₂. In red, R₂ has 8.0 V across it and the capacitor sits at V_C = 8.0 V. I = 12/(2.0 + 4.0) = 2.0 A; V₂ = (2.0)(4.0) = 8.0 V = V_C; Q = (5.0 μF)(8.0 V) = 40 μC.',
-      caption: 'The worked example at t = 0 (capacitor = wire, 3.0 A splits 1.5 A + 1.5 A) and at steady state (branch open, 2.0 A, V_C = 8.0 V).',
+      caption: 'The worked example at t = 0 (capacitor = wire, 3.0 A splits 1.5 A + 1.5 A) and at steady state (branch open, 2.0 A, $V_C$ = 8.0 V).',
     },
     blocks: [
       '- $t = 0$: the empty capacitor is a wire, so $R_2 \\parallel R_3 = 2.0\\;\\Omega$ and $I_0 = 12/4.0 = 3.0$ A',

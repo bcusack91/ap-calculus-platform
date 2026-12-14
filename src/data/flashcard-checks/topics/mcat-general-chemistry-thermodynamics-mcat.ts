@@ -62,7 +62,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 1,
     explanation: r`Negative ΔG means the forward direction is spontaneous, zero means equilibrium, and positive means the reverse direction is spontaneous. Swapping forward and reverse flips the sign rule, a positive ΔG does not stop all reaction because the reverse runs, and ΔG says nothing about speed.`,
   },
-  [r`The first law of thermodynamics states:`]: {
+  [r`What does the first law of thermodynamics state?`]: {
     question: r`Using the form ΔU = q − w, where w is the work done BY the system, a gas absorbs 300 J of heat and does 120 J of work on its surroundings. What is ΔU?`,
     options: [r`+420 J`, r`−180 J`, r`+180 J`, r`−420 J`],
     correctAnswer: 2,
@@ -86,13 +86,13 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 3,
     explanation: r`Heat absorbed per gram per degree is the specific heat, and water's is unusually high because of its hydrogen bonding. Dense metals such as mercury have low specific heats, a low boiling point is not a specific heat, and oils warm about twice as easily as water.`,
   },
-  [r`Enthalpy of reaction from bond energies equals:`]: {
+  [r`How is the enthalpy of reaction calculated from bond energies?`]: {
     question: r`In the chlorination of methane, CH₄(g) + Cl₂(g) → CH₃Cl(g) + HCl(g), one C–H bond and the Cl–Cl bond break while one C–Cl bond and one H–Cl bond form. The bond energies in kJ/mol are C–H 410, Cl–Cl 240, C–Cl 330 and H–Cl 430. What is the approximate heat of reaction?`,
     options: [r`+110 kJ`, r`−110 kJ`, r`−350 kJ`, r`+1410 kJ`],
     correctAnswer: 1,
     explanation: r`Bonds broken: 410 + 240 = 650. Bonds formed: 330 + 430 = 760. ΔH = 650 − 760 = −110 kJ. +110 kJ subtracts in the wrong order (formed minus broken), −350 kJ leaves out the Cl–Cl bond that breaks, and +1410 kJ adds all four values.`,
   },
-  [r`If $\Delta G^\circ$ is positive, then $K$ is:`]: {
+  [r`If $\Delta G^\circ$ is positive, what is the value of $K$ relative to 1?`]: {
     question: r`The reaction A ⇌ B has ΔG° = +3 kJ/mol. A mixture starts with 1 M of each and is left to reach equilibrium. Which result is expected?`,
     options: [r`[B] < [A], because K is less than 1`, r`[B] > [A], because K is more than 1`, r`[B] = [A], because K is equal to 1`, r`[B] = 0, because K is less than 0`],
     correctAnswer: 0,

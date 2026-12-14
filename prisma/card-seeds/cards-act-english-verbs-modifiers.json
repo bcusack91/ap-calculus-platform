@@ -2,81 +2,81 @@
  {
   "topicSlug": "act-english-verbs-modifiers-act",
   "front": "Every choice is a form of the same verb (walks, walked, has walked, will walk). How do you choose?",
-  "back": "Match the time frame. Find the verbs in the sentence and the sentences around it, and look for time clues such as 'last year' or 'every morning.' Keep their tense unless a clue says the time changes; never judge the verb by its own sentence alone."
+  "back": "**Match the time frame of the surrounding verbs and time clues**\n\nKeep their tense unless a clue such as \"last year\" says the time changes."
  },
  {
   "topicSlug": "act-english-verbs-modifiers-act",
   "front": "'The mill closed in 1970, but the building still stands today.' Why is the change from past to present correct?",
-  "back": "The time really changes: 'in 1970' is then and 'still ... today' is now. A tense shift is right only when a time clue marks it. A fact that is still true stays in the present: 'Galileo showed that Jupiter has moons.'"
+  "back": "**The time really changes: \"in 1970\" is then, and \"still ... today\" is now**\n\nA tense shift is right only when a time clue marks it."
  },
  {
   "topicSlug": "act-english-verbs-modifiers-act",
   "front": "'By the time the bus arrived, the rain ___ stopped.' Which helping verb fills the blank, and why?",
-  "back": "'Had.' When one past action happened before another past action, the earlier one takes had. Signals: by the time, before, already."
+  "back": "**\"Had\": the earlier of two past actions takes \"had\"**\n\nSignals: by the time, before, already."
  },
  {
   "topicSlug": "act-english-verbs-modifiers-act",
   "front": "'Rafael has lived here since 2019' but 'Rafael moved here in 2019.' What decides between has and the simple past?",
-  "back": "Since or for, with a period that reaches the present, takes has or have. A finished time ('in 2019', 'last year') takes the simple past, with no has."
+  "back": "**\"Since\" or \"for\" with a period reaching the present takes has; a finished time takes the simple past**\n\nFinished times: \"in 2019,\" \"last year.\""
  },
  {
   "topicSlug": "act-english-verbs-modifiers-act",
   "front": "'The crew had went home' and 'They begun late.' What verb-form rule does each break?",
-  "back": "After has, have or had (and after was or were in a passive), use the past participle: 'had gone.' The participle never stands alone as the verb: 'They began late.' Check the form first; it usually removes two choices."
+  "back": "**After has, have or had, use the past participle (\"had gone\"); the participle never stands alone (\"They began late\")**\n\nCheck the form first; it usually removes two choices."
  },
  {
   "topicSlug": "act-english-verbs-modifiers-act",
   "front": "'If they had checked the forecast, they would of chose a different trail.' What are the two errors?",
-  "back": "'Would of' is never correct: the helping verb is have (would have, could have, should have). After have, the verb takes its past participle: 'would have chosen.'"
+  "back": "**\"Would of\" should be \"would have,\" and \"chose\" should be \"chosen\": \"would have chosen\"**\n\nAfter \"have,\" the verb takes its past participle."
  },
  {
   "topicSlug": "act-english-verbs-modifiers-act",
   "front": "A sentence opens 'Hoping to win the scholarship,'. What must come right after the comma?",
-  "back": "The person the phrase describes, as the very first noun: 'Hoping to win the scholarship, Maria sent the application early.' Anything else dangles. A possessive does not count: in 'Maria's application', the noun is the application."
+  "back": "**The person the phrase describes, as the first noun: \"Hoping to win the scholarship, Maria sent ...\"**\n\nAnything else dangles; a possessive like \"Maria's application\" does not count."
  },
  {
   "topicSlug": "act-english-verbs-modifiers-act",
   "front": "'The waiter served a steak to the customer that was undercooked.' What is wrong, and how is it fixed?",
-  "back": "A describing phrase must sit next to the word it describes, and here it touches 'customer.' Fix: 'served the customer a steak that was undercooked.' Limiting words (only, nearly, almost, just) likewise go right before what they limit."
+  "back": "**The phrase touches \"customer\"; fix: \"served the customer a steak that was undercooked\"**\n\nA describing phrase must sit next to the word it describes."
  },
  {
   "topicSlug": "act-english-verbs-modifiers-act",
   "front": "The choices differ only by -ly ('quick' or 'quickly'). How do you decide?",
-  "back": "Find the word being described. A noun takes the adjective (a quick answer). A verb, an adjective or an adverb takes the adverb (answered quickly, surprisingly quickly)."
+  "back": "**Find the word being described: a noun takes \"quick\"; a verb, adjective or adverb takes \"quickly\"**"
  },
  {
   "topicSlug": "act-english-verbs-modifiers-act",
   "front": "'The soup tastes good' or 'tastes well'? 'I feel bad' or 'I feel badly'?",
-  "back": "'Tastes good' and 'feel bad.' After a linking verb (is, seems, becomes, feels, looks, tastes, smells), the word describes the subject, a noun, so it takes the adjective, never -ly."
+  "back": "**\"Tastes good\" and \"feel bad\"**\n\nAfter a linking verb, the word describes the subject, so it takes the adjective, never -ly."
  },
  {
   "topicSlug": "act-english-verbs-modifiers-act",
   "front": "'Of the two routes, the coast road is the ___.' Shorter or shortest, and what is the rule?",
-  "back": "'Shorter.' Two things take -er or more; three or more take -est or most. Long words and -ly adverbs use more or most (more useful, more quickly), and never both at once: 'more faster' is always wrong."
+  "back": "**\"Shorter\": two things take -er or more; three or more take -est or most**\n\nNever both at once: \"more faster\" is always wrong."
  },
  {
   "topicSlug": "act-english-verbs-modifiers-act",
   "front": "'The camp offers hiking, swimming, and to canoe.' How do you fix a list?",
-  "back": "Every item takes the same form, and the items that are not bracketed set the pattern: 'hiking, swimming, and canoeing.' An opening 'to' must carry the same way each time: 'to plan, to shop, and to cook' or 'to plan, shop, and cook.'"
+  "back": "**Match the form of the unbracketed items: \"hiking, swimming, and canoeing\"**\n\nAn opening \"to\" goes on every item or only on the first."
  },
  {
   "topicSlug": "act-english-verbs-modifiers-act",
   "front": "'Noor is not only a talented singer but also dances well.' What rule does it break?",
-  "back": "Two-part connectors (both ... and, either ... or, not only ... but also) need the same form after each part: 'not only a talented singer but also a skilled dancer.' The same holds for than and as: 'easier than following', not 'than to follow.'"
+  "back": "**Unmatched parts: \"not only a talented singer but also a skilled dancer\"**\n\nTwo-part connectors need the same form after each part."
  },
  {
   "topicSlug": "act-english-verbs-modifiers-act",
   "front": "'The streets of Lisbon are steeper than Madrid.' What is wrong, and what fixes it?",
-  "back": "It compares streets with a city; a comparison must set two things of the same kind side by side. Fix: 'than those of Madrid.' 'That of' stands for a singular noun and 'those of' for a plural one."
+  "back": "**It compares streets with a city; fix: \"than those of Madrid\"**\n\n\"Those of\" stands for a plural noun; \"that of\" for a singular one."
  },
  {
   "topicSlug": "act-english-verbs-modifiers-act",
   "front": "'Mia runs faster than any player on the team.' Mia is on the team. What word is missing?",
-  "back": "'Other': 'than any other player.' Without it, Mia is compared with a group that includes Mia. Use other or else when comparing one member with the rest of its own group."
+  "back": "**\"Other\": \"than any other player\"**\n\nWithout it, Mia is compared with a group that includes Mia."
  },
  {
   "topicSlug": "act-english-verbs-modifiers-act",
   "front": "'Unlike most desert plants, the roots of the mesquite reach deep water.' What is wrong?",
-  "back": "An opening Like or Unlike phrase needs a match of the same kind right after the comma, and here plants are compared with roots. Fix: 'Unlike most desert plants, the mesquite has roots that reach deep water.'"
+  "back": "**It compares plants with roots; fix: \"Unlike most desert plants, the mesquite has roots that reach deep water\"**\n\nThe noun right after an opening \"Like\" or \"Unlike\" phrase must be the same kind of thing."
  }
 ]

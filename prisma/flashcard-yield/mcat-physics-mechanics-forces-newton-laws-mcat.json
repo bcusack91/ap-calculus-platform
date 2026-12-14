@@ -7,7 +7,7 @@
  },
  {
   "front": "A 1000 kg car accelerates from 0 to 30 m/s in 6 seconds. What is the average net force?",
-  "fp": "5d06b5091943",
+  "fp": "ca008bd8259b",
   "yield": "HIGH",
   "why": "Net force from kinematics then F=ma; standard two-step calculation"
  },
@@ -18,8 +18,8 @@
   "why": "Torque tau=rF calculation; tested every year"
  },
  {
-  "front": "A 5 kg box is pushed across a floor with a coefficient of kinetic friction of 0.3. What is the frictional force? (g = 9.8 $m/s^{2}$)",
-  "fp": "566b4c1c0d5d",
+  "front": "A 5 kg box is pushed across a floor with a coefficient of kinetic friction of 0.3. What is the frictional force? (g = 9.8 $\\text{m/s}^{2}$)",
+  "fp": "a337d02ad466",
   "yield": "ULTRA_HIGH",
   "why": "Kinetic friction f=mu*N calculation; appears every year"
  },
@@ -60,8 +60,8 @@
   "why": "Crate in truck restates the mu_s*g maximum-acceleration card"
  },
  {
-  "front": "A force applied at the pivot produces torque of:",
-  "fp": "a178d3e06577",
+  "front": "How much torque does a force applied directly at the pivot produce?",
+  "fp": "45bed89cbc80",
   "yield": "HIGH",
   "why": "Force at pivot gives zero torque; common torque discrete"
  },
@@ -102,8 +102,8 @@
   "why": "Rope tension rises as ropes approach horizontal; common tension conceptual"
  },
  {
-  "front": "A system is in translational equilibrium when:",
-  "fp": "354f45998c69",
+  "front": "What condition must be met for a system to be in translational equilibrium?",
+  "fp": "e859a61d5c02",
   "yield": "ULTRA_HIGH",
   "why": "Translational equilibrium sum F=0 with rotational sum tau=0; foundational"
  },
@@ -187,7 +187,7 @@
  },
  {
   "front": "How do you calculate friction force, and how do static and kinetic friction differ?",
-  "fp": "807329633c14",
+  "fp": "2f65e79925d2",
   "yield": "ULTRA_HIGH",
   "why": "Static vs kinetic friction with f_s <= mu_s N; core friction model"
  },
@@ -216,8 +216,8 @@
   "why": "Friction independent of area and speed; secondary model assumption"
  },
  {
-  "front": "Inertia depends on:",
-  "fp": "cfc841c484ad",
+  "front": "What property of an object does its inertia depend on?",
+  "fp": "25c5c5524c42",
   "yield": "HIGH",
   "why": "Inertia depends on mass; common discrete"
  },
@@ -265,7 +265,7 @@
  },
  {
   "front": "State Newton's second law and what it says about net force and acceleration.",
-  "fp": "053ad4010df0",
+  "fp": "4d6fc7caadb0",
   "yield": "ULTRA_HIGH",
   "why": "Newton's second law F=ma statement; foundational"
  },
@@ -282,8 +282,8 @@
   "why": "Normal force and weight are not a third-law pair; tested nearly every year"
  },
  {
-  "front": "The SI unit of force is equivalent to:",
-  "fp": "e24b71bb7b6c",
+  "front": "What combination of SI base units is equivalent to the SI unit of force?",
+  "fp": "5f52bc803917",
   "yield": "ULTRA_HIGH",
   "why": "Newton in SI base units; discrete asked every year"
  },

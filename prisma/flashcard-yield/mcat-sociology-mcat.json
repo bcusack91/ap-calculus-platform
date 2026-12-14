@@ -7,13 +7,13 @@
  },
  {
   "front": "{{c1::Demographic transition}} theory: industrializing societies shift from high birth and death rates to low ones, with rapid growth in stage 2.",
-  "fp": "cfbaf8eb4f40",
+  "fp": "490c0a0867d5",
   "yield": "ULTRA_HIGH",
   "why": "Demographic transition is core 9B, tested every year"
  },
  {
   "front": "{{c1::Differential association}} theory (Sutherland): deviance is learned through interaction with others whose attitudes favor norm violation.",
-  "fp": "6745e63e612b",
+  "fp": "23e930ecc46b",
   "yield": "HIGH",
   "why": "Differential association is a named deviance theory; commonly tested"
  },
@@ -42,8 +42,8 @@
   "why": "Labeling theory and secondary deviance are tested every year"
  },
  {
-  "front": "{{c1::Power}} is the ability to impose one's will despite resistance; {{c2::authority}} is power accepted as legitimate; coercion is power without legitimacy.",
-  "fp": "6b3a072526c0",
+  "front": "{{c1::Power}} is the ability to impose one's will despite resistance; {{c2::authority}} is that ability accepted as legitimate; coercion is its use without legitimacy.",
+  "fp": "c492b8570ee9",
   "yield": "MEDIUM",
   "why": "Power vs authority vs coercion supports the Weber authority card"
  },
@@ -114,8 +114,8 @@
   "why": "Pure vocabulary; push/pull card carries the migration reasoning"
  },
  {
-  "front": "Delta waves characterize:",
-  "fp": "4d8b7ec20421",
+  "front": "Which sleep stage is characterized by delta waves?",
+  "fp": "05f0f0b56fff",
   "yield": "HIGH",
   "why": "Delta waves = stage 3 is commonly tested sleep content, served only here"
  },
@@ -187,13 +187,13 @@
  },
  {
   "front": "How can deviance be functional for society, per Durkheim?",
-  "fp": "e56c86196453",
+  "fp": "2ac802856749",
   "yield": "MEDIUM",
   "why": "Functions of deviance support the functionalism card"
  },
  {
   "front": "How do peer groups differ from family as agents of socialization?",
-  "fp": "ffa52ba0ed78",
+  "fp": "0b09d5dedc4e",
   "yield": "LOW",
   "why": "Elaboration of the agents-of-socialization card (52)"
  },
@@ -223,7 +223,7 @@
  },
  {
   "front": "In labeling theory, what distinguishes primary from secondary deviance (Lemert)?",
-  "fp": "55498948fb14",
+  "fp": "36794395fc10",
   "yield": "LOW",
   "why": "Restates primary/secondary deviance from labeling card (6)"
  },
@@ -235,7 +235,7 @@
  },
  {
   "front": "In Merton's strain theory, how does a rebel differ from a retreatist?",
-  "fp": "4da66bb13414",
+  "fp": "a9cb467e449a",
   "yield": "LOW",
   "why": "Restates rebel/retreatist from cards 40 and 57"
  },
@@ -289,13 +289,13 @@
  },
  {
   "front": "The {{c1::family}} is the earliest and most influential agent of socialization, transmitting language, norms, and class-linked values.",
-  "fp": "88eba7aec524",
+  "fp": "76fe6c5f5cc6",
   "yield": "LOW",
   "why": "Restates the family-as-first-agent point from card 52"
  },
  {
-  "front": "The {{c1::hidden curriculum}} is schooling's unspoken lessons — obedience, punctuality, competition — taught alongside formal academics.",
-  "fp": "06bbcef5523e",
+  "front": "The {{c1::hidden curriculum}} is schooling's unspoken lessons (obedience, punctuality, competition) taught alongside formal academics.",
+  "fp": "b0cc7a8e2220",
   "yield": "HIGH",
   "why": "Hidden curriculum is named on the outline; commonly tested"
  },
@@ -337,7 +337,7 @@
  },
  {
   "front": "What are total fertility rate, crude mortality rate, and replacement-level fertility?",
-  "fp": "516c525ca738",
+  "fp": "2d4e10cb83ad",
   "yield": "HIGH",
   "why": "TFR, crude mortality and replacement 2.1 are commonly tested demography"
  },
@@ -349,7 +349,7 @@
  },
  {
   "front": "What is a social fact, per Durkheim?",
-  "fp": "e17723020fe7",
+  "fp": "a237b438cf50",
   "yield": "MEDIUM",
   "why": "Social fact is Durkheim background, rarely asked itself"
  },
@@ -373,7 +373,7 @@
  },
  {
   "front": "What is stigma (Goffman), and how does it connect to labeling theory?",
-  "fp": "3adb125bfd99",
+  "fp": "82b776c3b52f",
   "yield": "MEDIUM",
   "why": "Stigma-labeling link is supporting; stigma carded elsewhere"
  },

@@ -131,7 +131,7 @@ export const variants: Record<string, CardCheckVariants> = {
       },
     ],
   },
-  [r`$(x + 3)^{2} + (y - 4)^{2} = 36$ — what is the center?`]: {
+  [r`$(x + 3)^{2} + (y - 4)^{2} = 36$: what is the center?`]: {
     kind: 'concept',
     more: [
       {
@@ -312,7 +312,7 @@ export const variants: Record<string, CardCheckVariants> = {
       },
     ],
   },
-  [r`Two parallel chords in a circle — when do you add their distances from the center, and when do you subtract?`]: {
+  [r`Two parallel chords in a circle: when do you add their distances from the center, and when do you subtract?`]: {
     kind: 'calc',
     more: [
       {

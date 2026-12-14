@@ -91,7 +91,7 @@ The student wants to emphasize the trade-off involved in choosing a heat pump ov
     correctAnswer: 2,
     explanation: r`A trade-off sets the gain against the cost of the same choice, and only the a-third-but-three-times option holds both. The three-times-to-install option is the cost alone and the a-third-of-the-energy option is the gain alone. The outside-air option explains how heat pumps work and names neither a gain nor a cost.`,
   },
-  [r`Goal says 'emphasize the advantage X holds over Y' — and one option has the passage's most vivid number`]: {
+  [r`Goal says 'emphasize the advantage X holds over Y', and one option has the passage's most vivid number`]: {
     question: r`While researching a topic, a student has taken the following notes:
 - An e-reader can store thousands of books in a device weighing about 200 grams.
 - Printed books never need charging.

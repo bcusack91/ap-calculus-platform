@@ -13,7 +13,7 @@
  },
  {
   "front": "Should you review flagged questions if time remains?",
-  "fp": "0c21b4011a95",
+  "fp": "004e414e40a2",
   "yield": "MEDIUM",
   "why": "Flag-review rule is secondary pacing advice"
  },
@@ -25,13 +25,13 @@
  },
  {
   "front": "What is the CARS section structure and timing?",
-  "fp": "6c1f17bb5a52",
+  "fp": "845057f2d2e5",
   "yield": "LOW",
   "why": "Section structure numbers are logistics"
  },
  {
   "front": "What is the risk of spending 15 minutes on a hard passage?",
-  "fp": "d79c49ffd780",
+  "fp": "6f97619119f9",
   "yield": "MEDIUM",
   "why": "Sunk-cost warning is pacing advice with some value"
  },

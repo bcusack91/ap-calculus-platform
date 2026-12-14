@@ -7,7 +7,7 @@
  },
  {
   "front": "Give an example of a thermodynamically favorable process and its ΔG°.",
-  "fp": "8012f1f6e374",
+  "fp": "795ab4e1693e",
   "yield": "LOW",
   "why": "ATP hydrolysis example; biology trivia"
  },
@@ -19,7 +19,7 @@
  },
  {
   "front": "How does reaction coupling drive a process with $\\Delta G > 0$?",
-  "fp": "271edb4a8f02",
+  "fp": "48c0f053ce7c",
   "yield": "HIGH",
   "why": "CED 9.6 coupled reactions"
  },

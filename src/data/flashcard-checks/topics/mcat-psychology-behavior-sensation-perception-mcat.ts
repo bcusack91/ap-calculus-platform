@@ -104,7 +104,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`The pathway is photoreceptor to bipolar cell to ganglion cell, and ganglion cell axons form the optic nerve. Bipolar cells are the middle link and never leave the retina. Photoreceptors do feed bipolar cells, but they do not synapse directly on ganglion cells.`,
   },
-  [r`Conductive hearing loss results from:`]: {
+  [r`What part of the ear is affected in conductive hearing loss?`]: {
     question: r`A patient hears a tuning fork faintly through the air but clearly when its stem is pressed against the skull. An exam shows stiffened ossicles; the cochlea and auditory nerve test as normal. How should this hearing loss be classified?`,
     options: [
       r`Sensorineural, a fault in the hair cells or nerve`,
@@ -115,7 +115,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 1,
     explanation: r`The ossicles are in the middle ear, and a problem that stops sound reaching a healthy cochlea is conductive hearing loss. Sensorineural loss means damaged hair cells or nerve, which were normal here, and bone conduction would then be poor too. The two mixed answers attach each label to the wrong site.`,
   },
-  [r`Sound localization relies primarily on:`]: {
+  [r`What cues does sound localization primarily rely on?`]: {
     question: r`A listener with one ear plugged still detects a bell and names its pitch, but he can no longer tell whether it is on his left or his right. Why is the left-right judgment the one that fails?`,
     options: [
       r`Place coding along the cochlea requires input from two ears`,
@@ -126,13 +126,13 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 2,
     explanation: r`Left-right position is found by comparing when and how loudly a sound reaches each ear, so it fails with one ear. Place coding and volley firing code pitch within a single cochlea and nerve, which is why he still names the pitch. Ossicle conduction also happens separately in each ear.`,
   },
-  [r`Opponent-process theory explains:`]: {
+  [r`What visual phenomena does opponent-process theory explain?`]: {
     question: r`A student stares at a bright yellow circle for 30 seconds and then looks at a blank white wall. According to opponent-process theory, what does she see on the wall?`,
     options: [r`A faint red circle`, r`A faint blue circle`, r`A faint green circle`, r`A faint yellow circle`],
     correctAnswer: 1,
     explanation: r`Opponent-process theory pairs blue with yellow, so after the yellow side is fatigued the afterimage is blue. Red and green are opponents of each other, not of yellow. A yellow afterimage would be the same color as the stimulus, but negative afterimages appear in the opposing color.`,
   },
-  [r`Place theory best explains perception of:`]: {
+  [r`Perception of which sounds does place theory best explain?`]: {
     question: r`A single auditory neuron cannot fire much faster than about 1,000 times per second, yet people hear a 12,000 Hz whistle as a clear, very high pitch. How is the pitch of this whistle coded?`,
     options: [
       r`By how fast each auditory nerve fiber fires`,
@@ -398,7 +398,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 2,
     explanation: r`Reporting a signal when none is present is a false alarm, and the rate is taken over the noise-only trials: 30/100 = 30%. A miss is failing to alert on a drug suitcase, which happened 10 times. A rate of 25% wrongly divides the 30 by all 120 alerts rather than by the 100 clean suitcases.`,
   },
-  [r`In signal detection theory, {{c1::d-prime (d')}} indexes sensitivity, while the {{c2::criterion}} reflects response bias — the strategy for saying yes.`]: {
+  [r`In signal detection theory, {{c1::d-prime (d')}} indexes sensitivity, while the {{c2::criterion}} reflects response bias; the strategy for saying yes.`]: {
     question: r`In a taste test, participants first earn a prize for each correct detection of a faint flavor with no penalty for errors. The rules then change so that every wrong "yes" costs a prize. Hits and false alarms both drop. Which measure changed?`,
     options: [
       r`The criterion moved, while d′ stayed about the same`,
@@ -475,7 +475,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 1,
     explanation: r`The fovea holds only cones, and each connects to roughly its own bipolar and ganglion cell, so the position of each point of light is preserved. There are no rods in the fovea, which rules out both rod answers. Pooling many receptors onto one ganglion cell raises sensitivity but blurs detail.`,
   },
-  [r`You group an array of dots into columns because dots in each column share a color. Which gestalt principle — and which one would grouping by nearness be?`]: {
+  [r`You group an array of dots into columns because dots in each column share a color. Which gestalt principle: and which one would grouping by nearness be?`]: {
     question: r`Display 1 shows identical black dots with 2 mm gaps across and 8 mm gaps down, and viewers see rows. Display 2 shows evenly spaced dots in which whole columns alternate between red and blue, and viewers see columns. Which principles explain displays 1 and 2, in that order?`,
     options: [
       r`Similarity, then proximity`,

@@ -12,8 +12,8 @@
   "why": "Signal-sequence deletion/addition experiment is the classic protein-targeting question"
  },
  {
-  "front": "Autophagy involves:",
-  "fp": "3186ec7eb2e1",
+  "front": "What process does autophagy involve?",
+  "fp": "c3ac3b82b502",
   "yield": "HIGH",
   "why": "Autophagy as lysosomal self-digestion is standard organelle function content"
  },
@@ -121,7 +121,7 @@
  },
  {
   "front": "How is a protein marked for proteasomal degradation, and which linkage is decisive?",
-  "fp": "a2d37f308865",
+  "fp": "71e3444e1904",
   "yield": "HIGH",
   "why": "Ubiquitin-E3-proteasome tagging appears often as discrete or passage step"
  },
@@ -139,7 +139,7 @@
  },
  {
   "front": "In I-cell disease (mucolipidosis II), why do lysosomal enzymes appear in the blood?",
-  "fp": "1c7ed647242f",
+  "fp": "704be710923c",
   "yield": "HIGH",
   "why": "I-cell disease is the canonical test of mannose-6-phosphate sorting logic"
  },
@@ -151,7 +151,7 @@
  },
  {
   "front": "Match mitochondrial compartments to contents: matrix vs intermembrane space.",
-  "fp": "a7b9bea026d3",
+  "fp": "62dadbea381a",
   "yield": "ULTRA_HIGH",
   "why": "Matrix vs intermembrane space contents underpin every ETC/oxphos question"
  },
@@ -163,13 +163,13 @@
  },
  {
   "front": "Name two synthetic (anabolic) contributions of peroxisomes.",
-  "fp": "dd0d423d872b",
+  "fp": "8682aedaff5e",
   "yield": "LOW",
   "why": "Plasmalogen/bile acid synthesis in peroxisomes is trivia"
  },
  {
   "front": "Nuclear localization signals are short stretches rich in {{c1::basic residues (Lys/Arg)}}, are never cleaved, and are read by {{c2::importins}}.",
-  "fp": "91314c7e40b1",
+  "fp": "161f69b6a0a4",
   "yield": "HIGH",
   "why": "NLS basic residues read by importins; standard nuclear-transport fact"
  },
@@ -180,8 +180,8 @@
   "why": "Pore size cutoff is a number a passage would supply"
  },
  {
-  "front": "Nuclear pores regulate:",
-  "fp": "a04427a71b33",
+  "front": "What do nuclear pores regulate?",
+  "fp": "16b2b1f2984a",
   "yield": "ULTRA_HIGH",
   "why": "Nuclear pore regulation of RNA/protein traffic is a foundational nucleus fact"
  },
@@ -193,7 +193,7 @@
  },
  {
   "front": "Peroxisomal matrix proteins carry the C-terminal tripeptide {{c1::Ser-Lys-Leu (SKL)}} and are imported {{c2::already folded}}.",
-  "fp": "d6b55c61c499",
+  "fp": "a617e33bb5ee",
   "yield": "LOW",
   "why": "PTS1/SKL and Pex5 are trivia-grade specificity"
  },
@@ -222,20 +222,20 @@
   "why": "Secretory pathway order; restates the ultra-high trace card"
  },
  {
-  "front": "Receptor-mediated endocytosis is characterized by:",
-  "fp": "75f0075992b7",
+  "front": "What characterizes receptor-mediated endocytosis, and which membrane structures carry it out?",
+  "fp": "ecf5c5c30e3a",
   "yield": "ULTRA_HIGH",
   "why": "Receptor-mediated endocytosis via clathrin pits is tested every year"
  },
  {
   "front": "State the general logic of a lysosomal storage disease, using Tay-Sachs as the example.",
-  "fp": "a1c8682d9ebd",
+  "fp": "d02ce2f34890",
   "yield": "MEDIUM",
   "why": "Lysosomal storage logic with Tay-Sachs; passage would supply the enzyme"
  },
  {
-  "front": "Tay-Sachs and Niemann-Pick both show a cherry-red macula, but only {{c1::Niemann-Pick}} adds hepatosplenomegaly.",
-  "fp": "84fd5dcc2807",
+  "front": "Of the two sphingolipidoses with a cherry-red macula, Tay-Sachs spares the liver and spleen, while {{c1::Niemann-Pick}} adds hepatosplenomegaly.",
+  "fp": "d186346a8ea2",
   "yield": "LOW",
   "why": "Tay-Sachs vs Niemann-Pick differentiation is clinical trivia"
  },
@@ -253,13 +253,13 @@
  },
  {
   "front": "The lysosomal lumen is held at pH {{c1::4.5-5.0}} by the {{c2::V-type H+ ATPase}}.",
-  "fp": "d83000f30c53",
+  "fp": "83b12f58fea2",
   "yield": "HIGH",
   "why": "Lysosomal pH and V-ATPase acidification are commonly tested"
  },
  {
-  "front": "The nucleolus is the site of:",
-  "fp": "e706ef855eeb",
+  "front": "What processes take place in the nucleolus?",
+  "fp": "f1ba07241710",
   "yield": "ULTRA_HIGH",
   "why": "Nucleolus as site of rRNA synthesis/ribosome assembly is a perennial discrete"
  },
@@ -319,13 +319,13 @@
  },
  {
   "front": "What does the nucleolus do, and what accumulates there?",
-  "fp": "02a4275c185b",
+  "fp": "98de08e3eeba",
   "yield": "LOW",
   "why": "Restatement of the nucleolus card"
  },
  {
   "front": "What fails in Zellweger syndrome?",
-  "fp": "f86c88985663",
+  "fp": "78dc8bd8c2de",
   "yield": "LOW",
   "why": "Zellweger syndrome is named-disease trivia"
  },
@@ -349,7 +349,7 @@
  },
  {
   "front": "What is the function of the mitochondrion and why is it unusual?",
-  "fp": "6385d65631b5",
+  "fp": "6ba7a9b786fe",
   "yield": "ULTRA_HIGH",
   "why": "Mitochondrial function plus its own DNA/maternal inheritance is tested every year"
  },

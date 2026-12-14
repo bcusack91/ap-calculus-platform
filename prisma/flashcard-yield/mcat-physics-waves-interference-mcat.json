@@ -48,8 +48,8 @@
   "why": "Sound only longitudinal in fluids; supporting detail for the wave-type card"
  },
  {
-  "front": "Sound travels fastest in:",
-  "fp": "378f4932db3f",
+  "front": "In which type of medium does sound travel fastest?",
+  "fp": "082c74c4bd74",
   "yield": "HIGH",
   "why": "Sound fastest in solids, none in vacuum; common discrete"
  },
@@ -96,8 +96,8 @@
   "why": "The 'denser means faster' misconception is commonly tested."
  },
  {
-  "front": "A standing wave forms when:",
-  "fp": "3c6fb8f6954d",
+  "front": "Under what conditions does a standing wave form?",
+  "fp": "c359cc8418c9",
   "yield": "HIGH",
   "why": "Standing wave from counter-propagating waves; common discrete"
  },

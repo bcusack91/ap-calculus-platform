@@ -7,7 +7,7 @@
  },
  {
   "front": "A cell rests at Vm = -70 mV and has $E_{Cl} = -70$ mV. What is the net Cl- flux through open Cl- channels?",
-  "fp": "1e00a8802a74",
+  "fp": "edfb9cfa9a92",
   "yield": "HIGH",
   "why": "Driving force Vm - E_ion = 0 meaning no net flux is standard neuro reasoning"
  },
@@ -67,13 +67,13 @@
  },
  {
   "front": "Define the driving force on an ion and use it to predict Ca2+ movement through an open channel at rest.",
-  "fp": "8a9b55aa68c3",
+  "fp": "7e72ea623e8b",
   "yield": "HIGH",
   "why": "Driving force definition and predicting ion movement is required neuro reasoning"
  },
  {
   "front": "Depolarization means Vm becomes {{c1::less negative}}; opening Cl- channels near rest mainly {{c2::stabilizes}} Vm rather than changing it.",
-  "fp": "e1a396eeefdd",
+  "fp": "079861a6448a",
   "yield": "HIGH",
   "why": "Depolarization definition is core; Cl- shunting is a common neuro reasoning point"
  },
@@ -96,8 +96,8 @@
   "why": "Primary vs secondary active transport is tested every year"
  },
  {
-  "front": "During oxidative phosphorylation, the final electron acceptor in the electron transport chain is:",
-  "fp": "55e23be079ef",
+  "front": "During oxidative phosphorylation, what is the final electron acceptor in the electron transport chain?",
+  "fp": "c1dab10fa728",
   "yield": "ULTRA_HIGH",
   "why": "O2 as final electron acceptor is tested every administration"
  },
@@ -115,7 +115,7 @@
  },
  {
   "front": "GLUT{{c1::4}} is the insulin-responsive transporter of muscle and adipose; GLUT{{c2::2}} is the high-Km glucose sensor of liver and pancreatic beta cells.",
-  "fp": "4e8490a86ac1",
+  "fp": "b04d2b33e0dd",
   "yield": "ULTRA_HIGH",
   "why": "GLUT4 insulin-responsive vs GLUT2 sensor is a yearly discrete"
  },
@@ -133,25 +133,25 @@
  },
  {
   "front": "How do the kinetics of carrier-mediated (facilitated) transport differ from simple diffusion?",
-  "fp": "ee95e2f4cde2",
+  "fp": "f590f496e240",
   "yield": "ULTRA_HIGH",
   "why": "Saturable carrier kinetics vs linear diffusion is a perennial graph question"
  },
  {
   "front": "How does the $Na^{+}/K^{+}$ ATPase work?",
-  "fp": "4ceb4559aa33",
+  "fp": "93b390420bbc",
   "yield": "ULTRA_HIGH",
   "why": "Na+/K+ ATPase 3:2 electrogenic pump is the single most tested transporter"
  },
  {
   "front": "How does the thyroid concentrate iodide?",
-  "fp": "cce1ac9bf11d",
+  "fp": "af4db07e18e4",
   "yield": "MEDIUM",
   "why": "NIS iodide symport is a second-tier secondary active transport example"
  },
  {
   "front": "Hyperkalemia {{c1::depolarizes}} the resting membrane because raising extracellular K+ makes $E_{K}$ {{c2::less negative}}.",
-  "fp": "ffcfffd87756",
+  "fp": "e021b5063d56",
   "yield": "HIGH",
   "why": "Hyperkalemia depolarizing via E_K is classic Nernst reasoning"
  },
@@ -163,19 +163,19 @@
  },
  {
   "front": "In Goldman (GHK) terms, what happens to Vm when ACh opens nicotinic channels permeable to both Na+ and K+?",
-  "fp": "b896acb894b1",
+  "fp": "d026b734cb87",
   "yield": "MEDIUM",
   "why": "GHK weighted-permeability at the end plate is second-step reasoning"
  },
  {
   "front": "In the renal collecting duct, {{c1::vasopressin (ADH)}} raises water permeability by driving {{c2::aquaporin-2}} insertion into the apical membrane.",
-  "fp": "decc5157391b",
+  "fp": "796bf04104f9",
   "yield": "HIGH",
   "why": "ADH driving AQP2 insertion is a commonly tested hormone-transport mechanism"
  },
  {
-  "front": "Integral membrane proteins are characterized by:",
-  "fp": "9675067b0a12",
+  "front": "What structural feature characterizes integral membrane proteins?",
+  "fp": "9599be694cb3",
   "yield": "ULTRA_HIGH",
   "why": "Integral vs peripheral membrane proteins is foundational"
  },
@@ -192,20 +192,20 @@
   "why": "Lipid rafts are supporting detail on membrane organization"
  },
  {
-  "front": "Osmolarity differs from tonicity because tonicity considers:",
-  "fp": "dc3b780f2901",
+  "front": "Which solutes does tonicity take into account, unlike osmolarity?",
+  "fp": "6404a2808a6a",
   "yield": "ULTRA_HIGH",
   "why": "Tonicity counting only non-penetrating solutes is tested every year"
  },
  {
   "front": "Osmotic pressure is colligative. What does $\\pi = iMRT$ imply when comparing solutions across a membrane?",
-  "fp": "0c674af98dba",
+  "fp": "355afd70bb10",
   "yield": "HIGH",
   "why": "Applying pi = iMRT to compare solutions is a standard calculation"
  },
  {
   "front": "Predict red cell shape in 100 mM NaCl versus 400 mM NaCl, and name each response.",
-  "fp": "427587f090e6",
+  "fp": "80d40c99972c",
   "yield": "MEDIUM",
   "why": "Worked RBC tonicity example supports the plainer hypertonic/hypotonic card"
  },
@@ -217,13 +217,13 @@
  },
  {
   "front": "Resting membrane potential lies closest to $E_{K}$ because the resting membrane is most permeable to {{c1::K+}} through leak channels.",
-  "fp": "d09d26523277",
+  "fp": "ca35fd9ebe79",
   "yield": "ULTRA_HIGH",
   "why": "Resting potential near E_K from K+ leak is tested every administration"
  },
  {
-  "front": "SGLT1 moves glucose {{c1::against}} its gradient by coupling it to {{c2::Na+}} flowing downhill — apical membrane of intestine and proximal tubule.",
-  "fp": "e6883587be23",
+  "front": "SGLT1 moves glucose {{c1::against}} its gradient by coupling it to {{c2::Na+}} flowing downhill; apical membrane of intestine and proximal tubule.",
+  "fp": "08753a2f1c52",
   "yield": "ULTRA_HIGH",
   "why": "SGLT1 Na+-coupled uphill glucose is the canonical secondary active example"
  },
@@ -234,14 +234,14 @@
   "why": "Single-channel patch clamp interpretation is passage technique, secondary"
  },
  {
-  "front": "The endosymbiotic theory proposes that mitochondria evolved from:",
-  "fp": "729bd9d4a40d",
+  "front": "According to the endosymbiotic theory, what did mitochondria evolve from?",
+  "fp": "3baba2e0d7c3",
   "yield": "ULTRA_HIGH",
   "why": "Endosymbiotic origin of mitochondria is tested every year"
  },
  {
-  "front": "The glycocalyx functions in:",
-  "fp": "bc830154b5c6",
+  "front": "What cellular functions does the glycocalyx serve?",
+  "fp": "21f892b54db9",
   "yield": "MEDIUM",
   "why": "Glycocalyx function is definition-level, occasionally asked"
  },
@@ -265,13 +265,13 @@
  },
  {
   "front": "Trace transcellular glucose absorption across an enterocyte, naming the transporter and energetics at each membrane.",
-  "fp": "77564f50b262",
+  "fp": "60e36e5605c0",
   "yield": "HIGH",
   "why": "Transcellular glucose absorption with polarized transporters is a classic question"
  },
  {
   "front": "Transporter classes: {{c1::uniporters}} move one solute (GLUT1); {{c2::symporters}} couple two in the same direction (SGLT1); antiporters swap them (NCX).",
-  "fp": "cc17fd640552",
+  "fp": "274abca70c34",
   "yield": "ULTRA_HIGH",
   "why": "Uniport/symport/antiport with canonical examples is core vocabulary tested every year"
  },
@@ -289,7 +289,7 @@
  },
  {
   "front": "Typical neuronal equilibrium potentials: $E_{K} \\approx$ {{c1::-90}} mV and $E_{Na} \\approx$ {{c2::+60}} mV.",
-  "fp": "5e6a8a16c50e",
+  "fp": "ea259eadadab",
   "yield": "HIGH",
   "why": "E_K and E_Na values are used constantly in neuro questions"
  },
@@ -301,13 +301,13 @@
  },
  {
   "front": "What distinguishes primary from secondary active transport? Give an example of each.",
-  "fp": "6261689c9e98",
+  "fp": "fedd4fdfdd2b",
   "yield": "MEDIUM",
   "why": "Examples for primary/secondary transport are supporting detail on the core card"
  },
  {
   "front": "What do ABC transporters do? Name two medically important members with different mechanisms.",
-  "fp": "dafc54abcbcc",
+  "fp": "69d4deb52035",
   "yield": "MEDIUM",
   "why": "ABC transporters and CFTR appear in passages as supplied context"
  },
@@ -355,7 +355,7 @@
  },
  {
   "front": "Why do red blood cells and the blood-brain barrier rely on GLUT1?",
-  "fp": "56f9d026de79",
+  "fp": "1eed7b050dce",
   "yield": "MEDIUM",
   "why": "GLUT1 low-Km reasoning supports the GLUT distinction card"
  },
@@ -379,7 +379,7 @@
  },
  {
   "front": "Why does ouabain poisoning stop secondary active transport, even though those transporters use no ATP?",
-  "fp": "1949682f53d4",
+  "fp": "6930164c247b",
   "yield": "HIGH",
   "why": "Ouabain collapsing the Na+ gradient for all coupled transport is classic reasoning"
  },

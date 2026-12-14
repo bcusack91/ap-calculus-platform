@@ -46,8 +46,8 @@
  },
  {
   "topicSlug": "intro-equilibrium",
-  "front": "How do you write K_c expression for aA + bB ⇌ cC + dD?",
-  "back": "K_c = [C]^c[D]^d / [A]^a[B]^b. Products in numerator, reactants in denominator. Coefficients become exponents. Use equilibrium concentrations (mol/L). Temperature dependent."
+  "front": "How do you write $K_c$ expression for aA + bB ⇌ cC + dD?",
+  "back": "$K_c$ = [C]^c[D]^d / [A]^a[B]^b. Products in numerator, reactants in denominator. Coefficients become exponents. Use equilibrium concentrations (mol/L). Temperature dependent."
  },
  {
   "topicSlug": "intro-equilibrium",
@@ -57,12 +57,12 @@
  {
   "topicSlug": "intro-equilibrium",
   "front": "What happens to K when you multiply a reaction by a factor n?",
-  "back": "K_new = (K_original)^n. Example: if A ⇌ B has K = 10, then 2A ⇌ 2B has K = 10² = 100. All exponents in K expression multiply by n."
+  "back": "$K_{\\text{new}}$ = ($K_{\\text{original}}$)^n. Example: if A ⇌ B has K = 10, then 2A ⇌ 2B has K = 10² = 100. All exponents in K expression multiply by n."
  },
  {
   "topicSlug": "intro-equilibrium",
   "front": "What happens to K when you reverse a reaction?",
-  "back": "K_reverse = 1/K_forward. Example: if forward K = 100, reverse K = 0.01. Products and reactants swap positions in expression. Large K becomes small K."
+  "back": "$K_{\\text{reverse}}$ = 1/$K_{\\text{forward}}$. Example: if forward K = 100, reverse K = 0.01. Products and reactants swap positions in expression. Large K becomes small K."
  },
  {
   "topicSlug": "intro-equilibrium",
@@ -77,7 +77,7 @@
  {
   "topicSlug": "reaction-quotient-le-chatelier",
   "front": "For $\\text{N}_2(g) + 3\\text{H}_2(g) \\rightleftharpoons 2\\text{NH}_3(g)$ with $\\Delta H < 0$, which way does equilibrium shift if you (a) raise the temperature, (b) decrease the volume, (c) remove $\\text{NH}_3$?",
-  "back": "(a) Left — heat behaves as a product, and K itself decreases. (b) Right — toward the side with fewer moles of gas (4 → 2). (c) Right — the system replaces the removed product; K is unchanged."
+  "back": "(a) Left: heat behaves as a product, and K itself decreases. (b) Right: toward the side with fewer moles of gas (4 → 2). (c) Right: the system replaces the removed product; K is unchanged."
  },
  {
   "topicSlug": "reaction-quotient-le-chatelier",
@@ -147,7 +147,7 @@
  {
   "topicSlug": "solubility-equilibrium",
   "front": "$Q < K_{sp}$ means…",
-  "back": "The solution is unsaturated — more solid can dissolve. No precipitate forms.",
+  "back": "The solution is unsaturated: more solid can dissolve. No precipitate forms.",
   "lessonPart": 4
  },
  {
@@ -158,8 +158,8 @@
  },
  {
   "topicSlug": "solubility-equilibrium",
-  "front": "AgCl vs. AgI — which precipitates first when $\\text{Ag}^{+}$ is added to a Cl⁻/I⁻ mix?",
-  "back": "AgI ($K_{sp} = 8.5 \\times 10^{-17}$) — far smaller than AgCl ($K_{sp} = 1.8 \\times 10^{-10}$).",
+  "front": "AgCl vs. AgI: which precipitates first when $\\text{Ag}^{+}$ is added to a Cl⁻/I⁻ mix?",
+  "back": "AgI ($K_{sp} = 8.5 \\times 10^{-17}$): far smaller than AgCl ($K_{sp} = 1.8 \\times 10^{-10}$).",
   "lessonPart": 5
  },
  {
@@ -170,14 +170,14 @@
  },
  {
   "topicSlug": "solubility-equilibrium",
-  "front": "Common-ion effect — which way does solubility move?",
+  "front": "Common-ion effect: which way does solubility move?",
   "back": "Solubility decreases. Adding a common ion shifts the dissolution equilibrium to the left (Le Châtelier).",
   "lessonPart": 3
  },
  {
   "topicSlug": "solubility-equilibrium",
   "front": "Critical step when mixing two solutions to compute $Q$",
-  "back": "Account for **dilution** — divide each starting concentration by the appropriate volume factor before computing $Q$.",
+  "back": "Account for **dilution**: divide each starting concentration by the appropriate volume factor before computing $Q$.",
   "lessonPart": 4
  },
  {
@@ -195,7 +195,7 @@
  {
   "topicSlug": "solubility-equilibrium",
   "front": "Effect of low pH on AgCl solubility",
-  "back": "Essentially **no effect** — $\\text{Cl}^{-}$ is the conjugate base of strong acid HCl and does not react with $\\text{H}^{+}$.",
+  "back": "Essentially **no effect**: $\\text{Cl}^{-}$ is the conjugate base of strong acid HCl and does not react with $\\text{H}^{+}$.",
   "lessonPart": 6
  },
  {
@@ -213,7 +213,7 @@
  {
   "topicSlug": "solubility-equilibrium",
   "front": "How does raising the temperature change $K_{sp}$ for a salt that dissolves endothermically?",
-  "back": "$K_{sp}$ increases — heat behaves as a reactant, so dissolution shifts right and molar solubility rises. $K_{sp}$ is constant only at a fixed temperature.",
+  "back": "$K_{sp}$ increases: heat behaves as a reactant, so dissolution shifts right and molar solubility rises. $K_{sp}$ is constant only at a fixed temperature.",
   "lessonPart": 7
  },
  {
@@ -260,33 +260,33 @@
  },
  {
   "topicSlug": "solubility-ksp",
-  "front": "How do you calculate molar solubility from K_sp?",
-  "back": "1) Write dissolution equation, 2) Express ion concentrations in terms of s (use stoichiometry!), 3) Write K_sp expression, 4) Substitute and solve. Example: Ag₂CrO₄: [Ag⁺]=2s, [CrO₄²⁻]=s, so K_sp=4s³."
+  "front": "How do you calculate molar solubility from $K_{\\text{sp}}$?",
+  "back": "1) Write dissolution equation, 2) Express ion concentrations in terms of s (use stoichiometry!), 3) Write $K_{\\text{sp}}$ expression, 4) Substitute and solve. Example: Ag₂CrO₄: [Ag⁺]=2s, [CrO₄²⁻]=s, so $K_{\\text{sp}}$=4s³."
  },
  {
   "topicSlug": "solubility-ksp",
   "front": "How do you perform selective precipitation to separate ions?",
-  "back": "Add precipitating reagent slowly. Compound with smaller K_sp precipitates first (at equal cation concentrations). Calculate [anion] for each precipitation. Control addition to window where one precipitates but not other."
+  "back": "Add precipitating reagent slowly. Compound with smaller $K_{\\text{sp}}$ precipitates first (at equal cation concentrations). Calculate [anion] for each precipitation. Control addition to window where one precipitates but not other."
  },
  {
   "topicSlug": "solubility-ksp",
   "front": "How does pH affect solubility of salts?",
-  "back": "Salts with basic anions (conjugate bases of weak acids: F⁻, OH⁻, CO₃²⁻, S²⁻, PO₄³⁻) are more soluble in acid, since H⁺ removes the anion — e.g. CaF₂ dissolves better in acid because H⁺ + F⁻ → HF. Anions of strong acids (Cl⁻, NO₃⁻, ClO₄⁻) do not react with H⁺, so those salts are pH-independent. Added base makes hydroxides less soluble (common ion), except amphoteric ones like Al(OH)₃ and Zn(OH)₂, which dissolve in excess OH⁻ as complex ions."
+  "back": "Salts with basic anions (conjugate bases of weak acids: F⁻, OH⁻, CO₃²⁻, S²⁻, PO₄³⁻) are more soluble in acid, since H⁺ removes the anion; e.g. CaF₂ dissolves better in acid because H⁺ + F⁻ → HF. Anions of strong acids (Cl⁻, NO₃⁻, ClO₄⁻) do not react with H⁺, so those salts are pH-independent. Added base makes hydroxides less soluble (common ion), except amphoteric ones like Al(OH)₃ and Zn(OH)₂, which dissolve in excess OH⁻ as complex ions."
  },
  {
   "topicSlug": "solubility-ksp",
-  "front": "What is K_sp and how do you write the expression for M_aX_b(s)?",
-  "back": "K_sp = solubility product constant for saturated solution. For M_aX_b(s) ⇌ aM^b+ + bX^a-: K_sp = [M^b+]^a[X^a-]^b. Pure solid NOT included. Only dissolved ions. Temperature dependent."
+  "front": "What is $K_{\\text{sp}}$ and how do you write the expression for $\\text{M}_a\\text{X}_b(s)$?",
+  "back": "$K_{\\text{sp}}$ is the solubility product constant for a saturated solution. For $\\text{M}_a\\text{X}_b(s) \\rightleftharpoons a\\,\\text{M}^{b+} + b\\,\\text{X}^{a-}$: $K_{\\text{sp}} = [\\text{M}^{b+}]^a[\\text{X}^{a-}]^b$. The pure solid is NOT included, only dissolved ions. Temperature dependent."
  },
  {
   "topicSlug": "solubility-ksp",
-  "front": "What is molar solubility and how does it relate to K_sp?",
-  "back": "Molar solubility (s) = max moles dissolving per liter (mol/L). Different from K_sp. Relationship depends on stoichiometry. Example: AgCl, K_sp = s². PbI₂, K_sp = 4s³. Must consider ion ratios."
+  "front": "What is molar solubility and how does it relate to $K_{\\text{sp}}$?",
+  "back": "Molar solubility (s) = max moles dissolving per liter (mol/L). Different from $K_{\\text{sp}}$. Relationship depends on stoichiometry. Example: AgCl, $K_{\\text{sp}}$ = s². PbI₂, $K_{\\text{sp}}$ = 4s³. Must consider ion ratios."
  },
  {
   "topicSlug": "solubility-ksp",
-  "front": "What is Q_sp and how do you use it to predict precipitation?",
-  "back": "Q_sp = ion product (like Q for solubility), uses current concentrations. Q_sp < K_sp: unsaturated, no precipitate. Q_sp = K_sp: saturated, equilibrium. Q_sp > K_sp: supersaturated, PRECIPITATE forms."
+  "front": "What is $Q_{\\text{sp}}$ and how do you use it to predict precipitation?",
+  "back": "$Q_{\\text{sp}}$ = ion product (like Q for solubility), uses current concentrations. $Q_{\\text{sp}}$ < $K_{\\text{sp}}$: unsaturated, no precipitate. $Q_{\\text{sp}}$ = $K_{\\text{sp}}$: saturated, equilibrium. $Q_{\\text{sp}}$ > $K_{\\text{sp}}$: supersaturated, PRECIPITATE forms."
  },
  {
   "topicSlug": "solubility-ksp",

@@ -6,8 +6,8 @@
   "why": "Ball tossed from a moving cart lands in the hand; classic independence-of-components question"
  },
  {
-  "front": "A ball thrown upward returns to its launch height with speed:",
-  "fp": "b8feeab6c456",
+  "front": "Ignoring air resistance, how does a ball's velocity when it returns to its launch height compare with its launch velocity?",
+  "fp": "fb8ffa82be1d",
   "yield": "HIGH",
   "why": "Symmetric vertical throw returns at equal speed; commonly tested free-fall fact"
  },
@@ -72,8 +72,8 @@
   "why": "v-t graph crossing zero means reversal; commonly tested graph interpretation"
  },
  {
-  "front": "Air resistance causes a falling object to:",
-  "fp": "479c8c43652a",
+  "front": "What does air resistance cause the speed of a falling object to do over time?",
+  "fp": "5b64d3812b69",
   "yield": "MEDIUM",
   "why": "Air resistance leading to terminal velocity; the definition card is higher, this restates it"
  },
@@ -138,8 +138,8 @@
   "why": "Range and height scale with v0^2; commonly tested proportional reasoning"
  },
  {
-  "front": "Doubling the height of a free fall changes impact speed by a factor of:",
-  "fp": "4251409fc34f",
+  "front": "By what factor does doubling the height of a free fall change the impact speed?",
+  "fp": "6f4b2a7a369e",
   "yield": "HIGH",
   "why": "Impact speed scales with sqrt(h); commonly tested proportionality"
  },
@@ -169,7 +169,7 @@
  },
  {
   "front": "How do you choose which Big 5 kinematic equation to use?",
-  "fp": "f1163491f70a",
+  "fp": "89db3b4ff35a",
   "yield": "MEDIUM",
   "why": "Choosing a Big 5 equation by the missing variable is strategy supporting the equations card"
  },
@@ -193,7 +193,7 @@
  },
  {
   "front": "How should you estimate free-fall numbers quickly on the exam?",
-  "fp": "bdf6e582a0ab",
+  "fp": "696b3f609e07",
   "yield": "MEDIUM",
   "why": "Using g = 10 for quick free-fall numbers is useful estimation advice"
  },
@@ -216,8 +216,8 @@
   "why": "Acceleration g sin(theta) on a frictionless incline is a calculation used on essentially every exam"
  },
  {
-  "front": "On a position-time graph the slope is {{c1::velocity}}; on a velocity-time graph the slope is {{c1::acceleration}}.",
-  "fp": "f0b2b4a03602",
+  "front": "On a position-time graph the slope is {{c1::velocity}}; on a graph of that quantity versus time the slope is {{c1::acceleration}}.",
+  "fp": "01d5af85be90",
   "yield": "ULTRA_HIGH",
   "why": "Slope of x-t is velocity and slope of v-t is acceleration; tested every year"
  },
@@ -234,8 +234,8 @@
   "why": "Signed area below the axis vs total distance restates the area card with more nuance"
  },
  {
-  "front": "On the MCAT, what value of $g$ should you use, and who falls faster — heavy or light objects?",
-  "fp": "ea2f6835b751",
+  "front": "On the MCAT, what value of $g$ should you use, and who falls faster: heavy or light objects?",
+  "fp": "c0e4b124a8c4",
   "yield": "LOW",
   "why": "g = 10 advice plus all objects fall alike restates other cards in this deck"
  },
@@ -247,7 +247,7 @@
  },
  {
   "front": "Projectile range: formula, and which launch angle maximizes it?",
-  "fp": "40c233717eec",
+  "fp": "cdea444721b5",
   "yield": "ULTRA_HIGH",
   "why": "Range formula with 45-degree maximum and complementary angles is tested every year"
  },
@@ -276,8 +276,8 @@
   "why": "Horizontal and vertical motions linked only by time; commonly needed setup step"
  },
  {
-  "front": "The unit $m/s^2$ reads as {{c1::meters per second, per second}}.",
-  "fp": "1f1c9e42b5c7",
+  "front": "The unit $\\text{m/s}^{2}$ reads as {{c1::meters per second, per second}}.",
+  "fp": "2cf77d7133d8",
   "yield": "LOW",
   "why": "Reading m/s^2 as meters per second per second is generic unit advice"
  },
@@ -313,7 +313,7 @@
  },
  {
   "front": "What implicit values do \"dropped\", \"comes to rest\", \"at the peak\", and \"constant velocity\" give you?",
-  "fp": "6744ed316af0",
+  "fp": "2d9d03621c14",
   "yield": "HIGH",
   "why": "Implicit values from wording like dropped or at the peak are needed on most kinematics problems"
  },
@@ -325,7 +325,7 @@
  },
  {
   "front": "What is the FIRST step in any kinematics problem?",
-  "fp": "bd4b40b3ff85",
+  "fp": "e660961d23a5",
   "yield": "LOW",
   "why": "Generic first-step problem-solving advice"
  },

@@ -471,7 +471,7 @@ export const mcatForcesFigures: DeckFigurePlacement[] = [
       svg: lawsSvg,
       alt:
         'Three panels. First law: a puck slides along an ice line with earlier positions ghosted at equal spacing; its normal force up and weight down are equal, and a blue arrow labelled v constant points along the motion — ΣF = 0 so a = 0, velocity stays constant, no force is needed to keep moving. Second law: two identical blocks m; a red force F gives a short dashed acceleration arrow a, a force 2F twice as long gives an acceleration 2a twice as long — a = F_net/m, along the net force, not the motion. Third law: two touching boxes A and B; a blue arrow on B labelled on B, by A points right and an equal red arrow on A labelled on A, by B points left — equal magnitude, opposite direction, on different objects, so they never cancel in one free-body diagram. Note: Earth pulls book ⇄ book pulls Earth; the table’s normal force is not the pair.',
-      caption: 'Newton’s three laws as pictures: no net force → constant velocity; a = F_net/m along the net force; action–reaction pairs act on two different bodies.',
+      caption: 'Newton’s three laws as pictures: no net force → constant velocity; a = $F_{\\text{net}}$/m along the net force; action–reaction pairs act on two different bodies.',
     },
     blocks: [
       '- **1st:** $\\Sigma F = 0 \\Rightarrow$ constant velocity (rest counts) · **2nd:** $F_{net} = ma$, along the NET force',

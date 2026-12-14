@@ -30,8 +30,8 @@
   "why": "Oxidation-level equivalence of acetal and aldehyde is supporting reasoning"
  },
  {
-  "front": "A hemiacetal forms from an aldehyde plus:",
-  "fp": "68634444c73f",
+  "front": "What does an aldehyde react with to form a hemiacetal?",
+  "fp": "de91cc517ff0",
   "yield": "LOW",
   "why": "Restates the hemiacetal vs acetal card"
  },
@@ -265,13 +265,13 @@
  },
  {
   "front": "Rank acidity: phenol, ethanol, acetic acid.",
-  "fp": "7ec9281e62ca",
+  "fp": "84d564d4bafe",
   "yield": "ULTRA_HIGH",
   "why": "Acetic acid, phenol, ethanol acidity ranking is tested every year"
  },
  {
-  "front": "Rank reactivity toward nucleophilic acyl substitution (most to least):",
-  "fp": "b3ba478412cb",
+  "front": "How do acid chlorides, anhydrides, esters, and amides rank in reactivity toward nucleophilic acyl substitution, from most to least?",
+  "fp": "cb410489d658",
   "yield": "ULTRA_HIGH",
   "why": "Acyl derivative reactivity ranking is tested every year"
  },
@@ -385,7 +385,7 @@
  },
  {
   "front": "Which functional groups can hydrogen-bond, and how does that show up in boiling points?",
-  "fp": "336f8fbe2e2c",
+  "fp": "0219af3438c8",
   "yield": "ULTRA_HIGH",
   "why": "H-bond donors vs acceptors and boiling points is tested every year"
  },

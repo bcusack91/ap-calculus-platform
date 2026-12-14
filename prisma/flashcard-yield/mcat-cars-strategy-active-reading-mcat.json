@@ -1,13 +1,13 @@
 [
  {
   "front": "How do you identify the thesis when it is not stated plainly?",
-  "fp": "59fea213fc50",
+  "fp": "11d1e6692d88",
   "yield": "HIGH",
   "why": "Finding an unstated thesis is needed on most main-idea questions"
  },
  {
   "front": "How should you handle dense or confusing sentences?",
-  "fp": "b6dd314f4159",
+  "fp": "24dd11c83439",
   "yield": "MEDIUM",
   "why": "Keep-moving on dense sentences is pacing advice with some value"
  },
@@ -37,7 +37,7 @@
  },
  {
   "front": "What question should you ask at the end of each paragraph?",
-  "fp": "5bf6c986d590",
+  "fp": "d09da87c08cd",
   "yield": "HIGH",
   "why": "Paragraph-function check is applied on every passage"
  },

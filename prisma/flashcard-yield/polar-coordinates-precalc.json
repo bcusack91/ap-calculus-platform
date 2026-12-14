@@ -43,13 +43,13 @@
  },
  {
   "front": "What formulas convert rectangular coordinates $(x,y)$ to polar coordinates $(r,\\theta)$?",
-  "fp": "8281ecdc8ae9",
+  "fp": "99b02df42386",
   "yield": "ULTRA_HIGH",
   "why": "CED 3.13 rectangular to polar with the quadrant adjustment; tested every administration."
  },
  {
   "front": "What is the general equation of a cardioid, and how do you recognize one?",
-  "fp": "5e0248fe0824",
+  "fp": "12131da86ccd",
   "yield": "HIGH",
   "why": "CED 3.14 cardioid as the limacon with equal coefficients; regularly assessed."
  },

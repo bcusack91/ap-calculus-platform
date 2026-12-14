@@ -503,7 +503,7 @@ export const variants: Record<string, CardCheckVariants> = {
         question: r`At one airspeed, the pressure difference across a wing is 200 Pa. The pilot speeds up until the air speeds over the top and beneath the wing are both twice as large, in air of the same density. What is the pressure difference now?`,
         options: [r`800 Pa`, r`400 Pa`, r`1600 Pa`, r`280 Pa`],
         correctAnswer: 0,
-        explanation: r`ΔP = ½ρ(v_top² − v_bottom²). Doubling both speeds makes each squared term 4 times as large, so their difference is 4 times as large: 200 × 4 = 800 Pa. The value 400 Pa scales linearly, 1600 Pa uses a factor of 8, and 280 Pa uses the square root of 2.`,
+        explanation: r`ΔP = ½ρ($v_{\text{top}}$² − $v_{\text{bottom}}$²). Doubling both speeds makes each squared term 4 times as large, so their difference is 4 times as large: 200 × 4 = 800 Pa. The value 400 Pa scales linearly, 1600 Pa uses a factor of 8, and 280 Pa uses the square root of 2.`,
       },
       {
         question: r`An ultralight flies through air of density 1.2 kg/m³. The air moves at 108 km/h over the top of its wing and at 72 km/h beneath it. Treating the air as ideal and ignoring the wing's thickness, what is the pressure difference across the wing?`,

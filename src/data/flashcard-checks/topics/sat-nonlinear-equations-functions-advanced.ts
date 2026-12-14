@@ -98,7 +98,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`From $100 - 5|t - 12| \ge 80$, $-5|t - 12| \ge -20$, and dividing by $-5$ flips the sign: $|t - 12| \le 4$, so $8 \le t \le 16$. Without the flip you get the outside of the interval, $t \le 8$ or $t \ge 16$. $-4 \le t \le 4$ never adds the $12$ back, and $12 \le t \le 16$ covers only one side of the peak.`,
   },
-  [r`$|x - c| \leq r$: which number is the answer — 4 candidates in the choices`]: {
+  [r`$|x - c| \leq r$: which number is the answer; 4 candidates in the choices`]: {
     question: r`How many integers $x$ satisfy $|x - 10| \le 4$?`,
     options: [r`$4$`, r`$8$`, r`$14$`, r`$9$`],
     correctAnswer: 3,

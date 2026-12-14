@@ -80,19 +80,19 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`The basic residues are lysine, arginine and histidine; histidine's side chain has a pKa near 6, so it is only partly protonated but still counts. Asparagine and glutamine contain nitrogen, but as amides they do not accept a proton at these pH values, so sets that include them are wrong.`,
   },
-  [r`An essential amino acid is one that:`]: {
+  [r`What makes an amino acid essential?`]: {
     question: r`Cultured human cells stop making protein when leucine is left out of the medium, but grow normally when alanine is left out. What explains the difference?`,
     options: [r`Leucine is essential: human cells cannot synthesize it at all`, r`Leucine is essential: it is the most abundant residue in protein`, r`Alanine is essential: human cells make it, so none is required`, r`Leucine is nonessential: cells make it only when it is absent`],
     correctAnswer: 0,
     explanation: r`An essential amino acid is one that human cells cannot synthesize, so it must be supplied, here by the medium. Being essential has nothing to do with how abundant the residue is. Alanine is made by the cells themselves, which is the definition of nonessential, and leucine cannot be made under any condition.`,
   },
-  [r`A chaperone protein functions to:`]: {
+  [r`What is the function of a chaperone protein?`]: {
     question: r`Cells shifted from 37 °C to 42 °C sharply increase their production of heat shock proteins. In a mutant cell unable to do this, what is the most likely result of the temperature shift?`,
     options: [r`Partly unfolded proteins expose nonpolar patches and clump together`, r`Ribosomes misread codons and insert the wrong amino acids in chains`, r`Peptide bonds hydrolyze quickly, cutting proteins into short pieces`, r`Disulfide bonds can no longer form, so secreted proteins lose links`],
     correctAnswer: 0,
     explanation: r`Chaperones such as heat shock proteins bind exposed hydrophobic regions of unfolded proteins, which prevents aggregation and allows refolding. Without them, heat-unfolded proteins aggregate. Chaperones do not proofread translation, protect peptide bonds from hydrolysis, or carry out disulfide formation.`,
   },
-  [r`At physiological pH (7.4), a typical amino acid exists as a:`]: {
+  [r`At physiological pH (7.4), in what form does a typical amino acid exist?`]: {
     question: r`A solution of free alanine at pH 7.4 is acidified to pH 1. What happens to the predominant form of the molecule?`,
     options: [r`The carboxylate gains a proton, taking the net charge from 0 to +1`, r`The amino group gains a proton, taking the net charge from 0 to +1`, r`The amino group loses a proton, taking the net charge from 0 to −1`, r`The carboxylate loses a proton, taking the net charge from +1 to 0`],
     correctAnswer: 0,
@@ -296,7 +296,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`N and Q are the amides asparagine and glutamine, and D and E are the acids aspartate and glutamate. Converting two neutral amides into two carboxylates adds two negative charges, so the net charge falls by 2. The wrong choices either read the letters backwards or treat a new carboxylate as a positive charge.`,
   },
-  [r`Side-chain $pK_a$ values: aspartate {{c1::~3.9}}, glutamate {{c2::~4.2}} — both fully deprotonated at physiological pH.`]: {
+  [r`Side-chain $pK_a$ values: aspartate {{c1::~3.9}}, glutamate {{c2::~4.2}}; both fully deprotonated at physiological pH.`]: {
     question: r`A protein passes from blood (pH 7.4) into a compartment at pH 2.2. What is the state of its glutamate side chains, which have a pKa of about 4.2, in the acidic compartment?`,
     options: [r`Mostly protonated and neutral, since the pH is below the pKa`, r`Mostly deprotonated and −1, since the pH is below the pKa`, r`Half protonated on average, since the pH equals the pKa`, r`Mostly protonated and +1, since the pH is below the pKa`],
     correctAnswer: 0,

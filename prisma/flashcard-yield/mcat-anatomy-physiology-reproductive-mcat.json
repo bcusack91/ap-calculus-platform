@@ -18,8 +18,8 @@
   "why": "Exact spermatogenesis duration is numeric trivia not on the outline"
  },
  {
-  "front": "A secondary oocyte completes meiosis II only:",
-  "fp": "3703bd0e5f80",
+  "front": "When does a secondary oocyte complete meiosis II?",
+  "fp": "02cb283b0882",
   "yield": "ULTRA_HIGH",
   "why": "Secondary oocyte completing meiosis II only at fertilization is asked on essentially every exam"
  },
@@ -30,20 +30,20 @@
   "why": "Peripheral aromatase is supporting detail with clinical flavor"
  },
  {
-  "front": "After the luteal-placental shift (weeks 8-10), the {{c1::placenta}} becomes the main source of pregnancy progesterone and estrogen.",
-  "fp": "ce51d5b05f07",
+  "front": "Once the corpus luteum hands off at weeks 8-10, the {{c1::placenta}} becomes the main source of pregnancy progesterone and estrogen.",
+  "fp": "3d37eae30251",
   "yield": "HIGH",
   "why": "Luteal-placental shift is a named pregnancy-hormone concept; commonly tested"
  },
  {
-  "front": "Androgen insensitivity syndrome produces:",
-  "fp": "640d69ec5f29",
+  "front": "What karyotype and external phenotype does androgen insensitivity syndrome produce?",
+  "fp": "b289638a45b3",
   "yield": "HIGH",
   "why": "AIS is the classic sex-determination/receptor question"
  },
  {
   "front": "Androgen-binding protein from Sertoli cells keeps {{c1::intratesticular testosterone}} concentrated at the high levels spermatogenesis requires.",
-  "fp": "1ea5d3ef1b7e",
+  "fp": "f731a950181e",
   "yield": "MEDIUM",
   "why": "ABP is supporting detail behind the anabolic-steroid feedback card"
  },
@@ -55,13 +55,13 @@
  },
  {
   "front": "By the two-cell theory, theca cells respond to LH by making {{c1::androgens}}, which granulosa cells aromatize to estradiol under FSH.",
-  "fp": "3e7e07f44f06",
+  "fp": "fc192c1d5c71",
   "yield": "HIGH",
   "why": "Two-cell theory of estrogen synthesis is a favorite exam construct"
  },
  {
-  "front": "Capacitation refers to:",
-  "fp": "2932b334f415",
+  "front": "What does capacitation refer to in reproductive physiology?",
+  "fp": "b6d7f9e2e103",
   "yield": "ULTRA_HIGH",
   "why": "Capacitation is explicitly on the outline and asked nearly every year"
  },
@@ -84,8 +84,8 @@
   "why": "Parasympathetic erection / sympathetic ejaculation is a commonly tested autonomic fact"
  },
  {
-  "front": "Estrogen surge before ovulation causes:",
-  "fp": "577cf41145a4",
+  "front": "What type of feedback does the estrogen surge before ovulation exert, and what does it trigger?",
+  "fp": "492860b04934",
   "yield": "ULTRA_HIGH",
   "why": "Estrogen positive feedback triggering the LH surge is the core cycle mechanism, tested every year"
  },
@@ -97,7 +97,7 @@
  },
  {
   "front": "How do combined oral contraceptives prevent pregnancy?",
-  "fp": "aa1cbbcfc37a",
+  "fp": "9e02c09ca937",
   "yield": "HIGH",
   "why": "OCP mechanism is the standard feedback application question"
  },
@@ -109,7 +109,7 @@
  },
  {
   "front": "In development without SRY (and without gonadal hormones), which duct system and phenotype result?",
-  "fp": "71f492710b3b",
+  "fp": "304273a47366",
   "yield": "HIGH",
   "why": "Default female development without SRY is core sex determination"
  },
@@ -139,7 +139,7 @@
  },
  {
   "front": "Male internal ducts need testosterone (Wolffian), but external genitalia need {{c1::DHT}}, made by 5-alpha-reductase.",
-  "fp": "4d365c120c22",
+  "fp": "9766787fe360",
   "yield": "HIGH",
   "why": "Testosterone (Wolffian) vs DHT (external genitalia) is core sex differentiation"
  },
@@ -151,7 +151,7 @@
  },
  {
   "front": "Milk secretion begins after delivery because expelling the placenta removes {{c1::progesterone and estrogen}}, unblocking prolactin's action.",
-  "fp": "f0b99bd52a67",
+  "fp": "ff99744cf839",
   "yield": "MEDIUM",
   "why": "Lactation onset after placental steroid withdrawal is supporting detail"
  },
@@ -169,7 +169,7 @@
  },
  {
   "front": "Ovulation is enzymatic, not explosive: LH induces {{c1::prostaglandins and proteases}} that digest the follicular wall.",
-  "fp": "9ce9a4d6727f",
+  "fp": "2c6a785c79da",
   "yield": "LOW",
   "why": "Enzymatic mechanism of follicle rupture is detail beyond what AAMC tests"
  },
@@ -216,26 +216,26 @@
   "why": "Oocyte arrest points (prophase I, metaphase II) are asked every year"
  },
  {
-  "front": "Sertoli cells are stimulated by:",
-  "fp": "06187d6f16ee",
+  "front": "Which pituitary hormone stimulates Sertoli cells?",
+  "fp": "1817ad70d16f",
   "yield": "MEDIUM",
   "why": "Restates the fuller LH/FSH target-cell card"
  },
  {
   "front": "Sertoli cells secrete {{c1::inhibin B}}, which selectively suppresses pituitary FSH; testosterone handles GnRH and LH feedback.",
-  "fp": "9c0f2fae6eb3",
+  "fp": "433bd3af9e12",
   "yield": "ULTRA_HIGH",
   "why": "Inhibin selectively suppressing FSH is core feedback tested every year"
  },
  {
   "front": "Sperm gain motility in the {{c1::epididymis}} but become fertilization-competent only after capacitation in the female tract.",
-  "fp": "867776a96d75",
+  "fp": "f6e625056d04",
   "yield": "HIGH",
   "why": "Epididymal maturation vs capacitation is commonly tested sperm-pathway content"
  },
  {
   "front": "Suckling sustains lactation by two arms: reduced dopamine permits {{c1::prolactin}} (milk production) while a neural reflex triggers oxytocin (letdown).",
-  "fp": "4d43da24733c",
+  "fp": "c8fe48de6adb",
   "yield": "HIGH",
   "why": "Prolactin (production) vs oxytocin (letdown) is a common discrete"
  },
@@ -246,26 +246,26 @@
   "why": "Threshold/duration detail on the LH surge; the plain positive-feedback card is core"
  },
  {
-  "front": "Testosterone is responsible for all EXCEPT:",
-  "fp": "4a3b74df1875",
+  "front": "The uterus develops with no need for testosterone. Which embryonic duct system forms it?",
+  "fp": "197bcee199da",
   "yield": "MEDIUM",
   "why": "Testosterone-vs-Mullerian distinction supports the duct-fate card"
  },
  {
   "front": "The {{c1::luteal}} phase is fixed at about 14 days; cycle length variability comes almost entirely from the follicular phase.",
-  "fp": "df12c32c3be2",
+  "fp": "65e063a6ed6e",
   "yield": "HIGH",
   "why": "Fixed 14-day luteal phase is the standard cycle-timing calculation trap"
  },
  {
   "front": "The dominant follicle survives falling FSH because it has the most {{c1::FSH receptors}} (and gains LH receptors on its granulosa cells).",
-  "fp": "cfc28c41f2a9",
+  "fp": "39a276289e68",
   "yield": "MEDIUM",
   "why": "Dominant follicle selection is supporting follicular-phase detail"
  },
  {
   "front": "The Ferguson reflex is {{c1::positive feedback}}: cervical stretch triggers oxytocin release, strengthening contractions and further stretch, until delivery.",
-  "fp": "8fc59304c248",
+  "fp": "2684a0a5b9ce",
   "yield": "ULTRA_HIGH",
   "why": "Ferguson reflex is the textbook positive-feedback example, asked every year"
  },
@@ -289,7 +289,7 @@
  },
  {
   "front": "What are three Sertoli cell functions beyond secreting inhibin and ABP?",
-  "fp": "85c2008aa2c1",
+  "fp": "f9c88817c57a",
   "yield": "HIGH",
   "why": "Blood-testis barrier and Sertoli nursing roles are commonly tested"
  },
@@ -319,25 +319,25 @@
  },
  {
   "front": "What immune protection does breast milk provide, and how does it complement placental antibody transfer?",
-  "fp": "ea31d5275111",
+  "fp": "a416db452f30",
   "yield": "MEDIUM",
   "why": "Breast milk IgA is immunology content kept as passage context"
  },
  {
   "front": "What is human placental lactogen (hPL), and why does it matter metabolically?",
-  "fp": "28d5095df656",
+  "fp": "f4ad87aef8b5",
   "yield": "MEDIUM",
   "why": "hPL is a second-tier pregnancy hormone"
  },
  {
   "front": "What is the role of hCG in pregnancy?",
-  "fp": "f4d99fb80838",
+  "fp": "f8de8567e6ff",
   "yield": "ULTRA_HIGH",
   "why": "hCG role (luteal rescue, pregnancy test) is asked every year"
  },
  {
   "front": "What three structural changes convert a spermatid into a spermatozoon during spermiogenesis?",
-  "fp": "71564f05dd7b",
+  "fp": "09ffd2166ffe",
   "yield": "HIGH",
   "why": "Acrosome, flagellum and midpiece mitochondria are commonly tested sperm structure"
  },
@@ -355,7 +355,7 @@
  },
  {
   "front": "Where is oxytocin synthesized versus released?",
-  "fp": "783b1c64b0ec",
+  "fp": "eca3cb049389",
   "yield": "MEDIUM",
   "why": "Hypothalamic synthesis / posterior pituitary release is covered in the endocrine deck"
  },
@@ -372,8 +372,8 @@
   "why": "Epiphyseal closure by estrogen is skeletal/endocrine detail kept as context"
  },
  {
-  "front": "Which ovarian hormone builds each endometrial phase — proliferative versus secretory?",
-  "fp": "bae94f6f76f3",
+  "front": "Which ovarian hormone builds each endometrial phase: proliferative versus secretory?",
+  "fp": "6574e01961b0",
   "yield": "ULTRA_HIGH",
   "why": "Estrogen proliferative / progesterone secretory phases are asked every year"
  },
@@ -385,13 +385,13 @@
  },
  {
   "front": "Why does exclusive breastfeeding suppress fertility (lactational amenorrhea)?",
-  "fp": "9e595ee3bf25",
+  "fp": "edb6d727a0f7",
   "yield": "MEDIUM",
   "why": "Prolactin suppressing GnRH is a feedback application with clinical flavor"
  },
  {
   "front": "Why does FSH rise at the very start of each menstrual cycle?",
-  "fp": "8f6ac1fdd1e9",
+  "fp": "bc9d24f12e5c",
   "yield": "HIGH",
   "why": "Cycle-start FSH rise from loss of negative feedback is a commonly tested step"
  },

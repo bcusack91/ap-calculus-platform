@@ -6,8 +6,8 @@
   "why": "Inverse-square scaling of Coulomb force is a perennial calculation step"
  },
  {
-  "front": "Charge is always:",
-  "fp": "e41cbcb05218",
+  "front": "Which two properties does electric charge always have?",
+  "fp": "df2c56246187",
   "yield": "HIGH",
   "why": "Charge conservation and quantization are outline fundamentals"
  },
@@ -24,8 +24,8 @@
   "why": "Numeric value of epsilon_0 is trivia; the exam supplies k"
  },
  {
-  "front": "Like charges ___ and opposite charges ___:",
-  "fp": "f13865d56075",
+  "front": "What do like charges and opposite charges do to each other?",
+  "fp": "f1e18ebe59a3",
   "yield": "ULTRA_HIGH",
   "why": "Like repel, opposite attract: the foundational electrostatics fact"
  },
@@ -48,8 +48,8 @@
   "why": "Coulomb calculation that teaches the scale of a coulomb"
  },
  {
-  "front": "Two point charges of +2 μC and -4 μC are separated by 0.3 m. Is the force attractive or repulsive, and what is its magnitude? (k = $9 \\times 10^{9}$ $N\\cdot m^{2}/C^{2}$)",
-  "fp": "1287083616e6",
+  "front": "Two point charges of +2 μC and -4 μC are separated by 0.3 m. Is the force attractive or repulsive, and what is its magnitude? (k = $9 \\times 10^{9}$ $\\text{N·m}^{2}/\\text{C}^{2}$)",
+  "fp": "54674478d84b",
   "yield": "ULTRA_HIGH",
   "why": "Full Coulomb law numeric calculation with sign reasoning"
  },

@@ -110,7 +110,7 @@
  {
   "topicSlug": "inverse-functions-derivatives-calcab",
   "front": "If $f$ is differentiable and $f(a) = b$, what is $(f^{-1})'(b)$?",
-  "back": "$(f^{-1})'(b) = \\frac{1}{f'(a)}$ — the derivative of the inverse at $b$ is the reciprocal of $f'$ at the matching input $a$ (requires $f'(a) \\ne 0$).",
+  "back": "$(f^{-1})'(b) = \\frac{1}{f'(a)}$: the derivative of the inverse at $b$ is the reciprocal of $f'$ at the matching input $a$ (requires $f'(a) \\ne 0$).",
   "hint": "Think about the key characteristic"
  },
  {

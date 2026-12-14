@@ -56,7 +56,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 3,
     explanation: r`Pentane has only dispersion forces, butanal adds a polar carbonyl that can accept but not donate hydrogen bonds, and 1-butanol has an O–H that donates them to its neighbors. Boiling point rises in that order. The wrong orders either rate the carbonyl above an O–H or treat hydrogen bonding as lowering the boiling point.`,
   },
-  [r`A hemiacetal forms from an aldehyde plus:`]: {
+  [r`What does an aldehyde react with to form a hemiacetal?`]: {
     question: r`Acetaldehyde (CH₃CHO) reacts with exactly one equivalent of methanol under acid catalysis. In the product, the former carbonyl carbon is bonded to:`,
     options: [r`two OCH₃ groups, one H and one CH₃`, r`two OH groups, one H and one CH₃`, r`one OH, one OCH₃, one H and one CH₃`, r`one OCH₃, one =O and one CH₃`],
     correctAnswer: 2,
@@ -86,7 +86,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 2,
     explanation: r`Every amino acid carries both an amino group and a carboxyl group on its α-carbon, whatever the side chain is, so leucine shows two ionizations. Answering none or one forgets a backbone group, and answering three credits the hydrocarbon side chain with a proton it cannot lose.`,
   },
-  [r`Rank reactivity toward nucleophilic acyl substitution (most to least):`]: {
+  [r`How do acid chlorides, anhydrides, esters, and amides rank in reactivity toward nucleophilic acyl substitution, from most to least?`]: {
     question: r`Which of these conversions goes readily in one step, with no activating reagent, because it moves down the acyl reactivity series?`,
     options: [r`acetyl chloride + ethanol → ethyl acetate`, r`acetamide + ethanol → ethyl acetate`, r`ethyl acetate + chloride → acetyl chloride`, r`acetamide + acetate → acetic anhydride`],
     correctAnswer: 0,

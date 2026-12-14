@@ -31,19 +31,19 @@
  },
  {
   "front": "What is the equation relating photon energy, ionization energy, and kinetic energy in PES?",
-  "fp": "f40d8ff85c31",
+  "fp": "12a09974e6b8",
   "yield": "LOW",
   "why": "BE = hv - KE; owner-borderline (C) item"
  },
  {
   "front": "Which peak has the highest binding energy in a PES spectrum?",
-  "fp": "3ebb73eefa3b",
+  "fp": "426c59d9f843",
   "yield": "MEDIUM",
   "why": "1s peak highest BE; restates PES cards"
  },
  {
   "front": "Why do 2s electrons show a higher binding energy than 2p electrons?",
-  "fp": "da4959e73466",
+  "fp": "a63b1895fa6c",
   "yield": "HIGH",
   "why": "CED 1.6 2s vs 2p binding energy"
  }

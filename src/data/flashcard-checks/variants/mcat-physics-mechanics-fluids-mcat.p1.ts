@@ -226,7 +226,7 @@ export const variants: Record<string, CardCheckVariants> = {
         question: r`A gas line has a gauge pressure of +3000 Pa. It is joined to an open-tube water manometer. What is the difference in height between the two water levels? (Water: 1000 kg/m³, g = 10 m/s²)`,
         options: [r`3.0 cm`, r`0.30 cm`, r`30 cm`, r`3.0 m`],
         correctAnswer: 2,
-        explanation: r`Δh = P_gauge / (ρg) = 3000 / (1000 × 10) = 0.30 m = 30 cm. The other three answers are the same digits with the decimal point moved, from dropping g, dropping the density's factor of 1000, or mishandling the metres to centimetres step.`,
+        explanation: r`Δh = $P_{\text{gauge}}$ / (ρg) = 3000 / (1000 × 10) = 0.30 m = 30 cm. The other three answers are the same digits with the decimal point moved, from dropping g, dropping the density's factor of 1000, or mishandling the metres to centimetres step.`,
       },
       {
         question: r`A gas at a gauge pressure of 2700 Pa pushes the liquid in an open-tube manometer to a level difference of 2.0 cm. What is the density of the manometer liquid? (g = 10 m/s²)`,
@@ -273,7 +273,7 @@ export const variants: Record<string, CardCheckVariants> = {
         question: r`In an open vat of solvent, the gauge pressure 0.50 m below the surface is 4000 Pa. What is the density of the solvent? (g = 10 m/s²)`,
         options: [r`800 kg/m³`, r`8000 kg/m³`, r`200 kg/m³`, r`2000 kg/m³`],
         correctAnswer: 0,
-        explanation: r`ρ = P_gauge / (gh) = 4000 / (10 × 0.50) = 4000 / 5.0 = 800 kg/m³. 8000 kg/m³ divides by the depth but not by g, 2000 kg/m³ multiplies by the depth instead of dividing, and 200 kg/m³ multiplies by the depth and then divides by g.`,
+        explanation: r`ρ = $P_{\text{gauge}}$ / (gh) = 4000 / (10 × 0.50) = 4000 / 5.0 = 800 kg/m³. 8000 kg/m³ divides by the depth but not by g, 2000 kg/m³ multiplies by the depth instead of dividing, and 200 kg/m³ multiplies by the depth and then divides by g.`,
       },
       {
         question: r`A wide open vat and a narrow open tube are both filled with water to a depth of 0.30 m. The gauge pressure at the bottom of the vat is 3000 Pa. The tube holds one tenth as much water as the vat. What is the gauge pressure at the bottom of the tube?`,
@@ -295,7 +295,7 @@ export const variants: Record<string, CardCheckVariants> = {
       },
     ],
   },
-  [r`A submarine is at a depth of 100 m in seawater (ρ = 1025 $kg/m^{3}$). What is the gauge pressure? (g = 9.8 $m/s^{2}$)`]: {
+  [r`A submarine is at a depth of 100 m in seawater (ρ = 1025 $\text{kg/m}^{3}$). What is the gauge pressure? (g = 9.8 $\text{m/s}^{2}$)`]: {
     kind: 'calc',
     more: [
       {
@@ -308,7 +308,7 @@ export const variants: Record<string, CardCheckVariants> = {
         question: r`A dive watch is rated for a gauge pressure of up to 5.0 × 10⁵ Pa. To what depth in fresh water can it be taken? (Water: 1000 kg/m³, g = 10 m/s²)`,
         options: [r`40 m`, r`500 m`, r`5.0 m`, r`50 m`],
         correctAnswer: 3,
-        explanation: r`h = P_gauge / (ρg) = 5.0 × 10⁵ / (1000 × 10) = 50 m. 5.0 m and 500 m slip a power of ten, and 40 m subtracts an atmosphere first, which is wrong because a gauge pressure already leaves the atmosphere out.`,
+        explanation: r`h = $P_{\text{gauge}}$ / (ρg) = 5.0 × 10⁵ / (1000 × 10) = 50 m. 5.0 m and 500 m slip a power of ten, and 40 m subtracts an atmosphere first, which is wrong because a gauge pressure already leaves the atmosphere out.`,
       },
       {
         question: r`A storage drum is filled with oil of density 900 kg/m³ to a depth of 250 cm and is open at the top. What is the gauge pressure at the bottom of the drum? (g = 10 m/s²)`,

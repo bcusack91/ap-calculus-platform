@@ -46,7 +46,7 @@ export const checks: Record<string, CardCheck> = {
   },
   [r`Solve $3x + 4y = 10$ and $2x - y = 14$ by elimination. What must you do before adding, and when do you subtract instead?`]: {
     question: r`To eliminate $x$ from $4x + 3y = 5$ and $3x + 2y = 4$, both equations are scaled so that each $x$-term becomes $12x$. What is $y$?`,
-    options: [r`2`, r`1`, r`$-11$`, r`$-1$`],
+    options: [r`$2$`, r`$1$`, r`$-11$`, r`$-1$`],
     correctAnswer: 3,
     explanation: r`Multiply every term: $12x + 9y = 15$ and $12x + 8y = 16$. The $x$-terms have the same sign, so subtract: $y = -1$ (and $x = 2$). 2 is $x$. 1 comes from scaling the left sides but leaving 5 and 4 unchanged, and $-11$ scales the second equation fully but leaves the 5 in the first.`,
   },
@@ -58,7 +58,7 @@ export const checks: Record<string, CardCheck> = {
   },
   [r`If $3x + 2y = 19$ and $2x + 3y = 16$, how do you find $x + y$ without solving for $x$ or $y$?`]: {
     question: r`Given $2x + 7y = 30$ and $4x + 5y = 24$, find $x + 2y$ in as few steps as possible. What is it?`,
-    options: [r`27`, r`9`, r`4`, r`$-3$`],
+    options: [r`$27$`, r`$9$`, r`$4$`, r`$-3$`],
     correctAnswer: 1,
     explanation: r`Adding the equations gives $6x + 12y = 54$, and dividing by 6 gives $x + 2y = 9$. Check: $x = 1$ and $y = 4$ solve the system, and $1 + 8 = 9$. 27 divides 54 by 2 instead of 6, 4 is $y$ alone, and $-3$ is $x - y$, from subtracting.`,
   },

@@ -2,81 +2,81 @@
  {
   "topicSlug": "act-systems-word-problems-act",
   "front": "Translate \"7 less than 4 times a number\" and \"3 times the sum of a number and 5\". What two traps do these phrases set?",
-  "back": "$4n - 7$ and $3(n + 5)$. \"Less than\" reverses the English order, so $7 - 4n$ is wrong. \"Times the sum\" needs parentheses, while $3n + 5$ is \"the sum of 3 times a number and 5\"."
+  "back": "**$4n - 7$ and $3(n + 5)$**\n\nTraps: \"less than\" reverses the order ($7 - 4n$), and \"times the sum\" needs parentheses."
  },
  {
   "topicSlug": "act-systems-word-problems-act",
   "front": "A van rents for a flat 30 dollars plus 12 dollars per day. Which expression gives the cost for $d$ days, and what is the usual wrong one?",
-  "back": "$30 + 12d$: total = fixed amount + (rate)(number of units), and $(30 + 12)d$ wrongly charges the flat fee every day. Test a number: 2 days should cost 54 dollars. If a fee covers the first unit, the rate applies to one fewer unit, so 8 dollars for the first pound and 2 for each additional pound is $8 + 2(w - 1)$."
+  "back": "**$30 + 12d$; the usual wrong one is $(30 + 12)d$, which charges the flat fee every day**\n\nTest a number: 2 days should cost 54 dollars."
  },
  {
   "topicSlug": "act-systems-word-problems-act",
   "front": "Ana is 4 times as old as her son. In 6 years she will be 3 times as old as he is then. What equation do you write, and what is the trap?",
-  "back": "$4s + 6 = 3(s + 6)$, so $s = 12$ and Ana is 48. Add the 6 years to both people (for \"years ago,\" subtract from both). The trap is answering 12, the son's age, when the question asks for Ana's."
+  "back": "**$4s + 6 = 3(s + 6)$, so $s = 12$ and Ana is 48**\n\nAdd the 6 years to both people; the trap is answering 12, the son's age."
  },
  {
   "topicSlug": "act-systems-word-problems-act",
   "front": "How do you write three consecutive integers, and three consecutive odd (or even) integers?",
-  "back": "Consecutive integers: $n$, $n + 1$, $n + 2$. Consecutive odd or even integers: $n$, $n + 2$, $n + 4$, because odd numbers are also 2 apart. Three consecutive odd integers that sum to 51 give $3n + 6 = 51$, so the smallest is 15."
+  "back": "**Consecutive: $n$, $n + 1$, $n + 2$. Consecutive odd or even: $n$, $n + 2$, $n + 4$**\n\nOdd numbers are 2 apart, just like even numbers."
  },
  {
   "topicSlug": "act-systems-word-problems-act",
   "front": "A 20% cocoa mix and a 60% cocoa mix make 10 pounds of a 30% blend. What equation finds $x$, the pounds of the 20% mix?",
-  "back": "(amount)(strength) for each part adds up to (total amount)(final strength): $0.20x + 0.60(10 - x) = 0.30(10)$, so $x = 7.5$. The two amounts are $x$ and $10 - x$, not $x$ and $x$. If the total is not given it is $x$ plus the known amount, and pure juice counts as 100% while water counts as 0%."
+  "back": "**$0.20x + 0.60(10 - x) = 0.30(10)$, so $x = 7.5$**\n\nThe two amounts are $x$ and $10 - x$, not $x$ and $x$."
  },
  {
   "topicSlug": "act-systems-word-problems-act",
   "front": "If $y = 3x - 2$ and $2x + y = 13$, which method is fastest, and what are its two traps?",
-  "back": "Substitution, since $y$ is already alone: $2x + (3x - 2) = 13$ gives $x = 3$ and $y = 7$. Keep the parentheses, because a minus sign in front must reach both terms. Then answer for the variable asked: 3 is $x$, not $y$."
+  "back": "**Substitution: $2x + (3x - 2) = 13$ gives $x = 3$ and $y = 7$**\n\nTraps: dropping the parentheses, and answering with $x$ when $y$ is asked."
  },
  {
   "topicSlug": "act-systems-word-problems-act",
   "front": "Solve $3x + 4y = 10$ and $2x - y = 14$ by elimination. What must you do before adding, and when do you subtract instead?",
-  "back": "Multiply the second equation by 4, every term including the 14: $8x - 4y = 56$. Adding gives $11x = 66$, so $x = 6$ and $y = -2$. If the matching terms have the same sign, subtract the equations instead of adding."
+  "back": "**Multiply the whole second equation by 4, including the 14: $8x - 4y = 56$; adding gives $x = 6$, $y = -2$**\n\nIf the matching terms have the same sign, subtract instead of adding."
  },
  {
   "topicSlug": "act-systems-word-problems-act",
   "front": "The choices are ordered pairs, or a system's solution $(x, y)$ is given. What must that pair do, and what is the planted wrong answer?",
-  "back": "The solution makes both equations true, so substitute it into both. A pair that works in only one equation is a planted wrong answer. If the solution is given and a coefficient is unknown, substitute the pair into that equation to find the coefficient."
+  "back": "**It must make both equations true, so substitute it into both; a pair that works in only one is the planted wrong answer**"
  },
  {
   "topicSlug": "act-systems-word-problems-act",
   "front": "If $3x + 2y = 19$ and $2x + 3y = 16$, how do you find $x + y$ without solving for $x$ or $y$?",
-  "back": "Add the whole equations: $5x + 5y = 35$, so $x + y = 7$. Subtracting them gives $x - y = 3$. When a question asks for a combination, try adding or subtracting the equations before solving for anything."
+  "back": "**Add the equations: $5x + 5y = 35$, so $x + y = 7$**\n\nWhen asked for a combination, try adding or subtracting the equations first."
  },
  {
   "topicSlug": "act-systems-word-problems-act",
   "front": "How do you decide whether a system such as $2x - 3y = 5$ and $6x - 9y = 20$ has one, no, or infinitely many solutions?",
-  "back": "Scale one equation so the $x$- and $y$-terms match, then compare the right sides. Here $6x - 9y = 15$ against $6x - 9y = 20$: same left sides with different right sides means no solution, and same right sides would mean infinitely many. If the left sides cannot be made to match, there is exactly one solution."
+  "back": "**Scale to match the left sides, then compare the right sides: $6x - 9y = 15$ against 20, so no solution**\n\nSame right sides would mean infinitely many; left sides that cannot match mean exactly one."
  },
  {
   "topicSlug": "act-systems-word-problems-act",
   "front": "While solving a system, every variable cancels and you are left with $0 = 0$, or with $0 = 5$. What does each result mean?",
-  "back": "A true statement such as $0 = 0$ means infinitely many solutions, and a false statement such as $0 = 5$ means no solution. Neither one means the answer is 0. In $y = mx + b$ form, the same $m$ with a different $b$ is no solution, and the same $m$ with the same $b$ is infinitely many."
+  "back": "**$0 = 0$ means infinitely many solutions; $0 = 5$ means no solution**\n\nNeither one means the answer is 0."
  },
  {
   "topicSlug": "act-systems-word-problems-act",
   "front": "A food truck sold 90 tacos and burritos; tacos cost 3 dollars, burritos 7 dollars, and sales were 390 dollars. What two equations find the burritos, and what shortcut works?",
-  "back": "Count: $t + b = 90$. Value: $3t + 7b = 390$, which gives $b = 30$. Shortcut: all tacos would bring 270 dollars, and each burrito adds 4 dollars more, so $120 \\div 4 = 30$; answer for the item named, not the 60 tacos."
+  "back": "**$t + b = 90$ and $3t + 7b = 390$, giving 30 burritos**\n\nShortcut: all tacos bring 270 dollars, and each burrito adds 4 more: $120 \\div 4 = 30$."
  },
  {
   "topicSlug": "act-systems-word-problems-act",
   "front": "A question asks which system models a count-and-value situation. What do the correct equations look like, and what are the usual wrong patterns?",
-  "back": "The count equation has plain variables ($t + b = 90$), and the value equation attaches each price to its own item ($3t + 7b = 390$). Wrong choices swap the two totals, attach the prices to the wrong letters, or add the prices as in $10(t + b)$. Keep one unit throughout (cents for coins), and a value that is lost is negative, as in $5r - 2w$."
+  "back": "**A count equation with plain variables ($t + b = 90$) and a value equation with each price on its own item ($3t + 7b = 390$)**\n\nWrong choices swap the totals, attach prices to the wrong letters, or write $10(t + b)$."
  },
  {
   "topicSlug": "act-systems-word-problems-act",
   "front": "The sum of two numbers is 40 and their difference is 14. What is the fastest route to the larger number, and how do you write \"the larger is 4 less than 3 times the smaller\"?",
-  "back": "Add $x + y = 40$ and $x - y = 14$: $2x = 54$, so the larger is 27. A comparison sentence becomes an equation that is ready for substitution: $L = 3s - 4$, and \"three times as many dimes as quarters\" is $d = 3q$."
+  "back": "**Add the equations: $2x = 54$, so the larger is 27; the sentence becomes $L = 3s - 4$**"
  },
  {
   "topicSlug": "act-systems-word-problems-act",
   "front": "Company A charges 50 dollars plus 15 dollars per hour, and Company B charges 20 dollars plus 21 dollars per hour. When do they cost the same, and what is the trap?",
-  "back": "Set the plans equal: $50 + 15h = 20 + 21h$, so $30 = 6h$ and $h = 5$. Divide the gap in fixed fees by the difference of the rates, not by one rate or by their sum. Past 5 hours, the plan with the lower rate (Company A) costs less."
+  "back": "**At 5 hours: $50 + 15h = 20 + 21h$, so $30 = 6h$**\n\nThe trap divides the fee gap by one rate or the sum of rates, not their difference."
  },
  {
   "topicSlug": "act-systems-word-problems-act",
   "front": "Three notebooks and 2 pens cost 13.50 dollars, and 1 notebook and 4 pens cost 9.50 dollars. How do you find the cost of one notebook, and when does adding the equations finish faster?",
-  "back": "Multiply the first equation by 2 ($6n + 4p = 27$) and subtract the second: $5n = 17.50$, so a notebook costs 3.50 dollars. If the question asks for one of each item and adding the equations gives equal numbers of each, add and divide once."
+  "back": "**3.50 dollars: double the first ($6n + 4p = 27$) and subtract the second, so $5n = 17.50$**\n\nIf one of each is asked and adding gives equal counts of each, add and divide once."
  }
 ]

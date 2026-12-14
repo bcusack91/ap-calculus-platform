@@ -12,8 +12,8 @@
   "why": "Helical path is a secondary case beyond the perpendicular circle"
  },
  {
-  "front": "A magnetic field cannot change a particle's:",
-  "fp": "49a403129f97",
+  "front": "Which property of a moving charged particle can a magnetic field never change?",
+  "fp": "50126454e49e",
   "yield": "ULTRA_HIGH",
   "why": "Magnetic force never changes kinetic energy: tested nearly every year"
  },
@@ -55,7 +55,7 @@
  },
  {
   "front": "Give the magnetic force on a moving charge.",
-  "fp": "f8e89480b3fb",
+  "fp": "359092bf14c3",
   "yield": "ULTRA_HIGH",
   "why": "F = qvB sin(theta) is the foundational magnetic force equation"
  },
@@ -90,20 +90,20 @@
   "why": "Solenoid B = mu0 n I is prep-book detail, rarely calculated"
  },
  {
-  "front": "Magnetic force is maximum when velocity and field are:",
-  "fp": "efbb4fd8dfa2",
+  "front": "What orientation of velocity relative to the magnetic field gives the maximum magnetic force on a moving charge?",
+  "fp": "ce469d6d3865",
   "yield": "HIGH",
   "why": "Max force when perpendicular follows from sin(theta); common discrete"
  },
  {
-  "front": "The magnetic field inside a long straight wire's center is:",
-  "fp": "4900d059cb21",
+  "front": "What is the magnetic field at the exact center of a long straight current-carrying wire?",
+  "fp": "ce09e42890df",
   "yield": "LOW",
   "why": "Field at the exact center of a wire is trivia"
  },
  {
-  "front": "The strength of a wire's magnetic field varies with distance as:",
-  "fp": "c2328e6a77bd",
+  "front": "How does the strength of a long straight wire's magnetic field vary with distance r from the wire?",
+  "fp": "8e5d140185ef",
   "yield": "ULTRA_HIGH",
   "why": "B = mu0 I/(2 pi r) with 1/r falloff is the standard wire-field equation"
  },
@@ -115,7 +115,7 @@
  },
  {
   "front": "What path does a charge take entering a uniform $B$ field perpendicular?",
-  "fp": "3fe4c1f3f1d3",
+  "fp": "c8019aaeada3",
   "yield": "ULTRA_HIGH",
   "why": "Circular path for perpendicular entry is the foundational case"
  },
@@ -133,7 +133,7 @@
  },
  {
   "front": "Why does the magnetic force do no work?",
-  "fp": "4a1b721d6b13",
+  "fp": "16d49927e276",
   "yield": "HIGH",
   "why": "Why magnetic force does no work; restates the no-KE-change card"
  }

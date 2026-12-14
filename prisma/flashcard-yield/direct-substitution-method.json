@@ -7,7 +7,7 @@
  },
  {
   "front": "What does it mean if direct substitution gives a nonzero number over zero, such as $\\frac{5}{0}$?",
-  "fp": "f406053aeccb",
+  "fp": "b43c93a2bfe2",
   "yield": "HIGH",
   "why": "CED 1.14 nonzero over zero means asymptote"
  },

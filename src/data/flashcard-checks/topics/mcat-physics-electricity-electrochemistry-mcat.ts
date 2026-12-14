@@ -56,7 +56,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 2,
     explanation: r`E = 0.80 − (0.06/2)(4) = 0.80 − 0.12 = 0.68 V. The value 0.56 V forgets to divide by n = 2, 0.92 V adds the correction instead of subtracting it, and 1.04 V makes both mistakes. A Q above 1 always pulls E below E°.`,
   },
-  [r`Overpotential refers to:`]: {
+  [r`What does overpotential refer to?`]: {
     question: r`Splitting water has a theoretical minimum of 1.23 V, but on a certain pair of electrodes gas does not form at a useful rate until 1.80 V is applied. The extra 0.57 V is best described as:`,
     options: [r`standard potential, fixed by the two half-reactions in the table`, r`a Nernst shift, caused by the ion concentrations being nonstandard`, r`junction potential, caused by electrons crossing the salt bridge`, r`overpotential, needed to beat kinetic barriers at the electrodes`],
     correctAnswer: 3,
@@ -68,7 +68,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 1,
     explanation: r`Oxidation occurs at the anode, and in a galvanic cell the anode is the negative terminal because it releases electrons into the circuit. A positive anode is the electrolytic convention. The cathode is where reduction happens, so the terminal where zinc is oxidized cannot be the cathode.`,
   },
-  [r`A rechargeable battery operates as:`]: {
+  [r`How does a rechargeable battery operate when discharging and when charging?`]: {
     question: r`A phone's lithium-ion battery powers the phone during the day and is plugged into a charger at night. How does the battery operate in these two situations?`,
     options: [r`Galvanic while powering the phone, electrolytic while charging`, r`Electrolytic while powering the phone, galvanic while charging`, r`Galvanic while powering the phone and also while it is charging`, r`Electrolytic while powering the phone and also while charging`],
     correctAnswer: 0,
@@ -80,19 +80,19 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 2,
     explanation: r`Sn²⁺ going to Sn⁴⁺ is oxidation, which always occurs at the anode, and a spontaneous galvanic cell always has a positive cell potential. Calling M the cathode puts oxidation at the wrong electrode, and a negative cell potential would describe a reaction that needs an external power source.`,
   },
-  [r`Increasing product concentration in a galvanic cell causes $E$ to:`]: {
+  [r`How does increasing product concentration in a galvanic cell affect $E$?`]: {
     question: r`A galvanic cell runs Sn(s) + Pb²⁺(aq) → Sn²⁺(aq) + Pb(s). Solid Sn(NO₃)₂ is dissolved in the anode compartment. What happens to Q and to the cell voltage E?`,
     options: [r`Q increases, so E increases`, r`Q increases, so E decreases`, r`Q decreases, so E decreases`, r`Q decreases, so E increases`],
     correctAnswer: 1,
     explanation: r`Sn²⁺ is a product, and Q = [Sn²⁺]/[Pb²⁺], so adding it raises Q. The Nernst equation subtracts a term in log Q, so a larger Q lowers E. The choices with Q decreasing treat Sn²⁺ as a reactant, and a rising Q never raises the voltage.`,
   },
-  [r`In a galvanic cell, electrons flow through the external circuit from:`]: {
+  [r`In a galvanic cell, in which direction do electrons flow through the external circuit?`]: {
     question: r`A galvanic cell is built from Mn²⁺/Mn (E° = −1.18 V) and Co²⁺/Co (E° = −0.28 V) half-cells. While it runs, electrons flow:`,
     options: [r`through the wire from the Co electrode to the Mn electrode`, r`through the salt bridge from the Mn side to the Co side`, r`through the salt bridge from the Co side to the Mn side`, r`through the wire from the Mn electrode to the Co electrode`],
     correctAnswer: 3,
     explanation: r`Manganese has the lower reduction potential, so Mn is oxidized and is the anode; electrons leave it and travel through the external wire to the Co cathode. Flow from Co to Mn reverses anode and cathode. Electrons never travel through the salt bridge, which carries only ions.`,
   },
-  [r`Electroplating deposits metal at the:`]: {
+  [r`At which electrode does electroplating deposit metal?`]: {
     question: r`A jeweler plates a ring with gold from a solution of Au³⁺ using a DC power supply. How must the ring be connected?`,
     options: [r`To the positive terminal, so the ring is the cathode`, r`To the negative terminal, so the ring is the cathode`, r`To the negative terminal, so the ring is the anode`, r`To the positive terminal, so the ring is the anode`],
     correctAnswer: 1,
@@ -302,7 +302,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 1,
     explanation: r`Reduction at the cathode gives H₂, and oxidation at the anode gives O₂. Each O₂ needs 4 electrons while each H₂ needs 2, so hydrogen forms in twice the volume: 30 mL of H₂ goes with 15 mL of O₂. The 60 mL answer inverts the ratio, 30 mL ignores it, and H₂ does not form at the anode.`,
   },
-  [r`Cells wired in series add their {{c1::voltages}}, while cells in parallel keep one cell's voltage but supply current for longer.`]: {
+  [r`Cells wired in series add their {{c1::voltages}}, while cells in parallel deliver no more than one cell would but supply current for longer.`]: {
     question: r`A device needs 9 V and only 1.5 V cells are available. Which arrangement supplies the required voltage?`,
     options: [r`Six cells wired in parallel`, r`Nine cells wired in parallel`, r`Six cells wired in series`, r`Three cells wired in series`],
     correctAnswer: 2,
@@ -328,9 +328,9 @@ export const checks: Record<string, CardCheck> = {
   },
   [r`Why does resting membrane potential sit near $E_K$ rather than near $E_{Na}$ of about $+60$ mV?`]: {
     question: r`At the peak of an action potential, voltage-gated Na⁺ channels are open and Na⁺ permeability far exceeds K⁺ permeability. The membrane potential moves:`,
-    options: [r`toward E_K, because K⁺ still has the steeper concentration ratio`, r`toward E_Na, because Na⁺ now dominates membrane permeability`, r`toward 0 mV, because open channels abolish both ion gradients`, r`toward −70 mV, because the Na⁺/K⁺ pump resets the potential`],
+    options: [r`toward $E_K$, because K⁺ still has the steeper concentration ratio`, r`toward $E_{\text{Na}}$, because Na⁺ now dominates membrane permeability`, r`toward 0 mV, because open channels abolish both ion gradients`, r`toward −70 mV, because the Na⁺/K⁺ pump resets the potential`],
     correctAnswer: 1,
-    explanation: r`Membrane potential is a permeability-weighted blend of equilibrium potentials, so it moves toward the potential of whichever ion crosses most easily, here sodium. That same rule is why it sits near E_K at rest. Gradient size alone does not set the potential, the few ions that cross barely change the gradients, and the pump does not act on this time scale.`,
+    explanation: r`Membrane potential is a permeability-weighted blend of equilibrium potentials, so it moves toward the potential of whichever ion crosses most easily, here sodium. That same rule is why it sits near $E_K$ at rest. Gradient size alone does not set the potential, the few ions that cross barely change the gradients, and the pump does not act on this time scale.`,
   },
   [r`Electrons falling from NADH ($-0.32$ V) to oxygen ($+0.82$ V) traverse {{c1::1.14 V}}, releasing about $220$ kJ/mol.`]: {
     question: r`A bacterium passes electrons from H₂ (E°′ = −0.42 V) to nitrate (E°′ = +0.42 V). What potential difference do the electrons fall through?`,
@@ -370,9 +370,9 @@ export const checks: Record<string, CardCheck> = {
   },
   [r`A neuron's membrane is essentially a {{c1::concentration cell}}: its voltage comes from an ion gradient, with $E^{\circ} = 0$.`]: {
     question: r`Suppose a neuron's Na⁺/K⁺ pumps stop and every ion gradient across its membrane fully dissipates. Treating the membrane as an electrochemical cell, its voltage becomes:`,
-    options: [r`−70 mV, because E° of the membrane does not depend on gradients`, r`−90 mV, because the potential settles at the old value of E_K`, r`+60 mV, because the potential settles at the old value of E_Na`, r`0 mV, because E° is zero and no gradient is left to drive it`],
+    options: [r`−70 mV, because E° of the membrane does not depend on gradients`, r`−90 mV, because the potential settles at the old value of $E_K$`, r`+60 mV, because the potential settles at the old value of $E_{\text{Na}}$`, r`0 mV, because E° is zero and no gradient is left to drive it`],
     correctAnswer: 3,
-    explanation: r`The membrane is a concentration cell: the same ions are on both sides, so E° is zero and all of the voltage comes from the concentration term, which vanishes when the gradients do. There is no standard potential to hold it at −70 mV. With equal concentrations inside and outside, E_K and E_Na are themselves zero.`,
+    explanation: r`The membrane is a concentration cell: the same ions are on both sides, so E° is zero and all of the voltage comes from the concentration term, which vanishes when the gradients do. There is no standard potential to hold it at −70 mV. With equal concentrations inside and outside, $E_K$ and $E_{\text{Na}}$ are themselves zero.`,
   },
   [r`How many grams of silver plate out when $1.5$ A flows for $10$ minutes through $Ag^+$ solution? ($M = 108$ g/mol)`]: {
     question: r`A current of 9.65 A flows for 10 minutes through a Cu²⁺ solution. Taking F ≈ 96,500 C/mol and M = 63.5 g/mol for copper, about what mass of copper plates out?`,

@@ -8,13 +8,13 @@ import type { CardCheck } from '@/lib/flashcard-check-core'
 const r = String.raw
 
 export const checks: Record<string, CardCheck> = {
-  [r`System with constant $k$ has NO solution — fastest method?`]: {
+  [r`System with constant $k$ has NO solution: fastest method?`]: {
     question: r`For what value of the constant $k$ are the lines $3x + 5y = 8$ and $12x + ky = 9$ parallel, so that no point lies on both?`,
     options: [r`$20$`, r`$4$`, r`$15$`, r`$-20$`],
     correctAnswer: 0,
     explanation: r`The $x$-coefficients give the factor $12 \div 3 = 4$, so $k = 5 \cdot 4 = 20$, and the constants break the pattern because $8 \cdot 4 = 32 \ne 9$. The value $4$ is the factor itself, $15$ is the product $3 \cdot 5$ of the first equation's coefficients, and $-20$ adds a negative sign that nothing in the system supports.`,
   },
-  [r`System has infinitely many solutions — what's the structure?`]: {
+  [r`System has infinitely many solutions: what's the structure?`]: {
     question: r`The equations $6x - 15y = 9$ and $ax + by = -3$ describe the same line in the $xy$-plane, where $a$ and $b$ are constants. What is the value of $ab$?`,
     options: [r`$10$`, r`$-10$`, r`$3$`, r`$-90$`],
     correctAnswer: 1,
@@ -56,7 +56,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 3,
     explanation: r`All $70$ at the student price is $350$ dollars, so the shortfall of $210$ divided by $7$ gives $30$ adult tickets and $40$ student tickets. Adult tickets brought in $30 \cdot 12 = 360$ dollars. The value $30$ is a count, not dollars, $200$ is the student money, and $480$ is the adult price times the student count.`,
   },
-  [r`'A exceeds B by 15' — which subtraction?`]: {
+  [r`'A exceeds B by 15': which subtraction?`]: {
     question: r`Two positive integers total $36$, and the bigger one exceeds double the other by $6$. What is the smaller integer?`,
     options: [r`$10$`, r`$14$`, r`$26$`, r`$20$`],
     correctAnswer: 0,

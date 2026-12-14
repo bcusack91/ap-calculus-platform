@@ -36,7 +36,7 @@
  {
   "topicSlug": "direct-substitution-method",
   "front": "What does it mean if direct substitution gives a nonzero number over zero, such as $\\frac{5}{0}$?",
-  "back": "That form is not indeterminate — it signals a vertical asymptote, so the function grows without bound. Check the one-sided limits to decide whether the limit is $+\\infty$, $-\\infty$, or does not exist because the two sides disagree in sign.",
+  "back": "That form is not indeterminate: it signals a vertical asymptote, so the function grows without bound. Check the one-sided limits to decide whether the limit is $+\\infty$, $-\\infty$, or does not exist because the two sides disagree in sign.",
   "hint": "0/0 = indeterminate, need other method"
  },
  {
@@ -85,7 +85,7 @@
  {
   "topicSlug": "estimating-limits-tables",
   "front": "A table shows $f(x) \\to 2$ as $x \\to 3^-$ and $f(x) \\to 5$ as $x \\to 3^+$. What is $\\lim_{x \\to 3} f(x)$?",
-  "back": "It does not exist — a two-sided limit requires the left- and right-hand values to approach the same number.",
+  "back": "It does not exist: a two-sided limit requires the left- and right-hand values to approach the same number.",
   "hint": "Left = right?"
  },
  {
@@ -190,7 +190,7 @@
  },
  {
   "topicSlug": "limits-continuity-calcab",
-  "front": "\"Limit equals $+\\infty$\" — does the limit exist?",
+  "front": "\"Limit equals $+\\infty$\": does the limit exist?",
   "back": "On the AP exam: **no**, the limit does not exist (in the formal sense). The notation $\\lim = \\pm\\infty$ describes vertical-asymptote behavior.",
   "lessonPart": 3
  },
@@ -256,7 +256,7 @@
  },
  {
   "topicSlug": "limits-continuity-calcab",
-  "front": "Rational function as $x \\to \\infty$ — degree(num) = degree(den)",
+  "front": "Rational function as $x \\to \\infty$: degree(num) = degree(den)",
   "back": "Limit = ratio of leading coefficients. Horizontal asymptote at that value.",
   "lessonPart": 4
  },
@@ -380,7 +380,7 @@
  {
   "topicSlug": "what-is-a-limit",
   "front": "If $f(2) = 10$ but $f(x) = 3$ for every $x \\neq 2$, what is $\\lim_{x \\to 2} f(x)$?",
-  "back": "$3$. The limit depends only on the values of $f$ near $x = 2$, never on $f(2)$ itself — the single out-of-place value at $x = 2$ creates a removable discontinuity but does not change the limit.",
+  "back": "$3$. The limit depends only on the values of $f$ near $x = 2$, never on $f(2)$ itself: the single out-of-place value at $x = 2$ creates a removable discontinuity but does not change the limit.",
   "hint": "Near vs. at"
  },
  {
@@ -392,7 +392,7 @@
  {
   "topicSlug": "what-is-a-limit",
   "front": "Why can't you evaluate $\\lim_{x \\to 1} \\frac{x^2 - 1}{x - 1}$ by substituting $x = 1$, and what is the limit?",
-  "back": "Substituting gives the indeterminate form $\\frac{0}{0}$ — the expression is undefined at $x = 1$. But for every $x \\neq 1$, $\\frac{x^2 - 1}{x - 1} = \\frac{(x-1)(x+1)}{x-1} = x + 1$, so the values approach $2$: the limit is $2$.",
+  "back": "Substituting gives the indeterminate form $\\frac{0}{0}$: the expression is undefined at $x = 1$. But for every $x \\neq 1$, $\\frac{x^2 - 1}{x - 1} = \\frac{(x-1)(x+1)}{x-1} = x + 1$, so the values approach $2$: the limit is $2$.",
   "hint": "Describes nearby behavior"
  }
 ]

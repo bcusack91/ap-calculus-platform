@@ -56,7 +56,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`The buoyant force is the weight of the displaced fluid: 800 × 0.002 × 10 = 16 N. Using the block's own density gives 54 N, which is its weight. The 38 N answer is the weight minus the buoyant force, and 20 N uses the density of water instead of the oil.`,
   },
-  [r`An object floats when its density is:`]: {
+  [r`How must an object's density compare with the fluid's density for the object to float?`]: {
     question: r`A solid plastic toy has a volume of 40 cm³ and a mass of 44 g. In which of these liquids will the toy float?`,
     options: [r`Glycerin, density 1.26 g/cm³`, r`Fresh water, density 1.00 g/cm³`, r`Olive oil, density 0.92 g/cm³`, r`Ethanol, density 0.79 g/cm³`],
     correctAnswer: 0,

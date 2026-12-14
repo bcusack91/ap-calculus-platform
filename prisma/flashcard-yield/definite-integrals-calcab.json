@@ -1,7 +1,7 @@
 [
  {
   "front": "Approximate $\\int_0^4 x^2\\,dx$ with a right Riemann sum using $n = 4$.",
-  "fp": "522077f4f26c",
+  "fp": "151fb9c61f83",
   "yield": "HIGH",
   "why": "CED 6.2 right Riemann sum example"
  },
@@ -13,7 +13,7 @@
  },
  {
   "front": "Evaluate $\\int_1^2 x^3\\,dx$.",
-  "fp": "19f752b7a871",
+  "fp": "60a7979826a3",
   "yield": "MEDIUM",
   "why": "Definite integral of x^3; practice"
  },
@@ -25,25 +25,25 @@
  },
  {
   "front": "How are $\\int_a^b f(x)\\,dx$ and $\\int_b^a f(x)\\,dx$ related?",
-  "fp": "e12a11e67494",
+  "fp": "9c5cf3082abc",
   "yield": "HIGH",
   "why": "CED 6.6 reversing limits flips sign"
  },
  {
   "front": "How does concavity tell you whether the Trapezoidal Rule and Midpoint Rule over- or under-estimate?",
-  "fp": "6b3d7308b2d1",
+  "fp": "fd3c329288b6",
   "yield": "MEDIUM",
   "why": "Trapezoid/midpoint over/under from concavity; secondary"
  },
  {
   "front": "If $g(x) = \\int_a^{u(x)} f(t)\\,dt$, what is $g'(x)$?",
-  "fp": "633bffe21db8",
+  "fp": "9e5986eca83b",
   "yield": "HIGH",
   "why": "CED 6.4 FTC with variable upper limit"
  },
  {
   "front": "State the Fundamental Theorem of Calculus (Part 1).",
-  "fp": "01306696cc45",
+  "fp": "2b02e438a095",
   "yield": "ULTRA_HIGH",
   "why": "CED 6.4 FTC part 1 (core card in this topic)"
  },

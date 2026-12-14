@@ -56,13 +56,13 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 3,
     explanation: r`Engulfing a large particle into a vesicle is phagocytosis, a form of endocytosis, and fusing granules with the plasma membrane to release their contents is exocytosis. Pinocytosis is uptake of fluid droplets, not a whole bacterium, and it is not a way to release material. The reversed order names the two events backwards.`,
   },
-  [r`Osmolarity differs from tonicity because tonicity considers:`]: {
+  [r`Which solutes does tonicity take into account, unlike osmolarity?`]: {
     question: r`Cells whose cytoplasm holds 300 mOsm/L of impermeant solute are placed in a solution of 300 mOsm/L NaCl plus 100 mOsm/L ethanol, which crosses the membrane freely. How is the solution described, and what is the final cell volume?`,
     options: [r`Hyperosmotic and hypertonic; the cells stay shrunken`, r`Hyperosmotic but isotonic; the volume ends up unchanged`, r`Isosmotic and isotonic; the volume never changes at all`, r`Hyperosmotic but hypotonic; the cells swell and burst`],
     correctAnswer: 1,
     explanation: r`Total solute is 400 mOsm/L, so the solution is hyperosmotic, but tonicity counts only the non-penetrating NaCl, 300 mOsm/L, which matches the cell. Ethanol equilibrates across the membrane and exerts no lasting pull, so the volume returns to normal. Calling it hypertonic counts ethanol as an effective solute, calling it isosmotic ignores ethanol, and hypotonic would need less than 300 mOsm/L of impermeant solute.`,
   },
-  [r`The glycocalyx functions in:`]: {
+  [r`What cellular functions does the glycocalyx serve?`]: {
     question: r`Cultured white blood cells are treated with an enzyme that strips the carbohydrate chains from their surface proteins and lipids. Which ability of the cells is lost most directly?`,
     options: [r`Keeping their bilayer fluid when chilled`, r`Pumping Na⁺ out against its gradient`, r`Being recognized and bound by other cells`, r`Passing ions directly to adjacent cells`],
     correctAnswer: 2,
@@ -74,13 +74,13 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`Secondary active transport moves a solute uphill using an ion gradient that a primary pump established, so it works only while that gradient exists. Uphill movement tied to the transporter's own ATP hydrolysis is primary active transport. Downhill movement with saturation is facilitated diffusion, and without saturation it is simple diffusion.`,
   },
-  [r`Integral membrane proteins are characterized by:`]: {
+  [r`What structural feature characterizes integral membrane proteins?`]: {
     question: r`Sequence analysis of a new membrane-associated protein shows seven separate stretches of about 20 hydrophobic residues, each predicted to form an α-helix. The protein is most likely:`,
     options: [r`a peripheral protein bound to seven lipid head groups`, r`a secreted protein that folds around seven lipid tails`, r`an anchored protein held by seven GPI lipid linkages`, r`an integral protein that crosses the bilayer seven times`],
     correctAnswer: 3,
     explanation: r`A stretch of about 20 hydrophobic residues in an α-helix is the right length and character to span the bilayer core, so seven of them indicate an integral protein with seven transmembrane domains. Peripheral proteins sit on the surface and lack such domains. A secreted protein is soluble, and GPI anchors are attached lipids, not hydrophobic helices.`,
   },
-  [r`During oxidative phosphorylation, the final electron acceptor in the electron transport chain is:`]: {
+  [r`During oxidative phosphorylation, what is the final electron acceptor in the electron transport chain?`]: {
     question: r`Respiring mitochondria are suddenly deprived of O₂ while NADH is still plentiful. What happens to the electron transport chain?`,
     options: [r`Carriers stay oxidized and flow stops, as no donor remains`, r`Carriers stay reduced and flow stops, as no acceptor remains`, r`Flow continues, with NAD⁺ now taking the electrons at the end`, r`Flow continues, with H₂O now taking the electrons at the end`],
     correctAnswer: 1,
@@ -92,7 +92,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`A gradient that survives removal of the outer membrane must be held by the inner membrane, which is impermeable to most ions. The outer membrane has porins and is freely permeable to small molecules, so it could not hold protons. A gradient needs a membrane to separate two compartments, and porins in the inner membrane would collapse it.`,
   },
-  [r`The endosymbiotic theory proposes that mitochondria evolved from:`]: {
+  [r`According to the endosymbiotic theory, what did mitochondria evolve from?`]: {
     question: r`An antibiotic blocks bacterial-type ribosomes but not eukaryotic cytosolic ribosomes. Based on the origin of organelles, which process in a human cell is it most likely to disturb as a side effect?`,
     options: [r`Translation on ribosomes bound to the rough ER`, r`Translation on free ribosomes in the cytosol`, r`Translation on ribosomes inside the mitochondria`, r`Transcription by RNA polymerase in the nucleus`],
     correctAnswer: 2,
@@ -110,7 +110,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`Two solutes carried in the same direction make P a symporter, and a single solute moving down its gradient makes Q a uniporter. An antiporter would move its two solutes in opposite directions, which neither transporter does. Calling P a uniporter ignores that it carries two solutes.`,
   },
-  [r`SGLT1 moves glucose {{c1::against}} its gradient by coupling it to {{c2::Na+}} flowing downhill — apical membrane of intestine and proximal tubule.`]: {
+  [r`SGLT1 moves glucose {{c1::against}} its gradient by coupling it to {{c2::Na+}} flowing downhill; apical membrane of intestine and proximal tubule.`]: {
     question: r`Late in digestion the glucose concentration in the gut lumen is 1 mM, while it is 5 mM inside the enterocytes. Glucose still enters the cells across the apical membrane. What makes this possible?`,
     options: [r`ATP is split by the glucose carrier on each cycle`, r`K⁺ moves down its gradient through the same carrier`, r`Na⁺ moves down its gradient through the same carrier`, r`Glucose moves down its gradient through the carrier`],
     correctAnswer: 2,

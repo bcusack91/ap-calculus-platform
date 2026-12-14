@@ -1,7 +1,7 @@
 [
  {
   "front": "How do you solve the separable differential equation $\\frac{dy}{dx} = ky$?",
-  "fp": "96ea7a8db57d",
+  "fp": "fedc364ca0d1",
   "yield": "HIGH",
   "why": "CED 7.6 separating dy/dx = ky"
  },

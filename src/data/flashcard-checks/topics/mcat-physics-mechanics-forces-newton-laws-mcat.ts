@@ -26,7 +26,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 3,
     explanation: r`From m = F/a the masses are F/6 and F/3, which add to F/2, so the same force gives a = 2 m/s². Adding the accelerations gives 9 m/s², averaging them gives 4.5 m/s², and 3 m/s² ignores cart A. The acceleration of the pair must be smaller than either cart's alone because the mass is larger.`,
   },
-  [r`A 5 kg box is pushed across a floor with a coefficient of kinetic friction of 0.3. What is the frictional force? (g = 9.8 $m/s^{2}$)`]: {
+  [r`A 5 kg box is pushed across a floor with a coefficient of kinetic friction of 0.3. What is the frictional force? (g = 9.8 $\text{m/s}^{2}$)`]: {
     question: r`An 8.0 kg sled slides across level packed snow with a coefficient of kinetic friction of 0.25 (g = 10 m/s²). What is the friction force on the sled?`,
     options: [r`2.0 N`, r`80 N`, r`20 N`, r`32 N`],
     correctAnswer: 2,
@@ -38,7 +38,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`Her acceleration is Δv/Δt = 9.0/1.5 = 6.0 m/s², so F = ma = (60)(6.0) = 360 N. The 540 N answer multiplies mass by the final speed, 810 N multiplies mass, speed and time together, and 90 N multiplies mass by the time. Only mass times acceleration is a force.`,
   },
-  [r`The SI unit of force is equivalent to:`]: {
+  [r`What combination of SI base units is equivalent to the SI unit of force?`]: {
     question: r`A student multiplies a fluid density in kg/m³ by an area in m² and by the square of a speed in m/s. The unit of the result is equivalent to which SI unit?`,
     options: [r`The joule (J)`, r`The pascal (Pa)`, r`The watt (W)`, r`The newton (N)`],
     correctAnswer: 3,
@@ -50,13 +50,13 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`Torque is the force times its distance from the pivot: (60 N)(0.50 m) = 30 N·m. The 180 N·m answer uses the full beam length, 150 N·m uses the distance to the far end of the beam, and 120 N·m divides the force by the distance. The length of the beam itself does not matter.`,
   },
-  [r`Inertia depends on:`]: {
+  [r`What property of an object does its inertia depend on?`]: {
     question: r`Two sealed canisters of the same size float at rest inside an orbiting station. One is empty and one is packed with lead. An astronaut gives each the same brief push, and the lead-filled one moves away more slowly. Why?`,
     options: [r`It has more weight pressing it down`, r`It has more momentum before the push`, r`It has more volume, and so more drag`, r`It has more mass, and so more inertia`],
     correctAnswer: 3,
     explanation: r`Resistance to a change in motion is inertia, and inertia is set by mass alone, so the lead-filled canister gains less speed from the same push. Nothing presses the floating canisters down, both start at rest with zero momentum, and the canisters are the same size, so volume cannot explain the difference.`,
   },
-  [r`A force applied at the pivot produces torque of:`]: {
+  [r`How much torque does a force applied directly at the pivot produce?`]: {
     question: r`A seesaw pivots at its center. A 300 N child stands on the board directly over the pivot, and a 200 N child sits 1.5 m from the pivot. What is the magnitude of the net torque about the pivot from the two children?`,
     options: [r`300 N·m`, r`750 N·m`, r`150 N·m`, r`0 N·m`],
     correctAnswer: 0,
@@ -68,7 +68,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 1,
     explanation: r`The only horizontal force is the 8.0 N pull, so a = F/m = 8.0/2.0 = 4.0 m/s². The 16 m/s² answer multiplies force by mass, 0.25 m/s² divides mass by force, and 14 m/s² adds g, even though gravity is vertical and is cancelled by the normal force.`,
   },
-  [r`A system is in translational equilibrium when:`]: {
+  [r`What condition must be met for a system to be in translational equilibrium?`]: {
     question: r`Which of these objects is in translational equilibrium at the moment described?`,
     options: [r`A crate sliding in a straight line at a steady 3 m/s`, r`A ball at the top of its flight, momentarily at rest`, r`A car rounding a level curve at a steady 20 m/s`, r`A stone at the instant it is released from rest`],
     correctAnswer: 0,

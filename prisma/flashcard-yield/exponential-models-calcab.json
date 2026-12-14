@@ -25,7 +25,7 @@
  },
  {
   "front": "Which differential equation models exponential growth or decay, and what is its solution?",
-  "fp": "3121fce57b41",
+  "fp": "5700e6442223",
   "yield": "ULTRA_HIGH",
   "why": "CED 7.8 dy/dt = ky and its solution"
  }

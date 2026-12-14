@@ -66,8 +66,8 @@
   "why": "Pulse oximeter wavelengths are trivia-grade detail far off the outline"
  },
  {
-  "front": "A real image is one that:",
-  "fp": "e3ac811be1d8",
+  "front": "What property defines a real image?",
+  "fp": "281fbcd6b760",
   "yield": "HIGH",
   "why": "Real vs virtual image (projectable) is a core optics distinction that shows up often"
  },
@@ -156,8 +156,8 @@
   "why": "U = kQq/r and V = kQ/r are core equations used in calculations on essentially every exam"
  },
  {
-  "front": "Force on a charge moving in a magnetic field is:",
-  "fp": "e142e3f928f4",
+  "front": "What is the equation for the force on a charge moving in a magnetic field?",
+  "fp": "ba72ce1d1833",
   "yield": "ULTRA_HIGH",
   "why": "F = qvB sin(theta) is the one magnetism equation tested every year"
  },
@@ -204,8 +204,8 @@
   "why": "c = f lambda across the EM spectrum is foundational and used in calculations every year"
  },
  {
-  "front": "In a plane mirror, the image is:",
-  "fp": "1c847c939cad",
+  "front": "What are the characteristics of the image formed by a plane mirror (real or virtual, orientation, and size)?",
+  "fp": "b354e77db3cf",
   "yield": "HIGH",
   "why": "Plane mirror image properties are a common optics discrete"
  },
@@ -240,14 +240,14 @@
   "why": "C' = kappa C is a commonly tested capacitor relation"
  },
  {
-  "front": "Kirchhoff's junction rule is based on conservation of:",
-  "fp": "4400e3d7ac36",
+  "front": "Kirchhoff's junction rule is based on conservation of which quantity?",
+  "fp": "5112411bcdb9",
   "yield": "HIGH",
   "why": "Junction rule as conservation of charge is a common discrete"
  },
  {
-  "front": "Kirchhoff's loop rule expresses conservation of:",
-  "fp": "18c4e7573b39",
+  "front": "Kirchhoff's loop rule expresses conservation of which quantity?",
+  "fp": "64307a61d6fd",
   "yield": "HIGH",
   "why": "Loop rule as conservation of energy is a common discrete"
  },
@@ -276,8 +276,8 @@
   "why": "E = hf = hc/lambda is a calculation equation tested every year"
  },
  {
-  "front": "Resistors in SERIES have:",
-  "fp": "8eef6da5b32e",
+  "front": "What is true of the current through, and the total resistance of, resistors connected in SERIES?",
+  "fp": "cdb6f97b768a",
   "yield": "LOW",
   "why": "Series resistors card restates the series/parallel comparison card in this deck"
  },
@@ -312,12 +312,6 @@
   "why": "E = V/d for parallel plates is a calculation used on essentially every exam"
  },
  {
-  "front": "Two point charges of +2 μC and -4 μC are separated by 0.3 m. Is the force attractive or repulsive, and what is its magnitude? (k = $9 \\times 10^{9}$ $N\\cdot m^{2}/C^{2}$)",
-  "fp": "1287083616e6",
-  "yield": "HIGH",
-  "why": "Coulomb's law calculation with sign reasoning; a common numeric discrete"
- },
- {
   "front": "What does conductive gel accomplish under an ECG electrode?",
   "fp": "9a5f5c7a7601",
   "yield": "LOW",
@@ -331,7 +325,7 @@
  },
  {
   "front": "What is the field inside a conductor at electrostatic equilibrium?",
-  "fp": "b0dfb9bf8a25",
+  "fp": "016b45f899de",
   "yield": "HIGH",
   "why": "Zero field inside a conductor at equilibrium is a commonly tested concept"
  },

@@ -1,7 +1,7 @@
 [
  {
   "topicSlug": "mcat-biochemistry-amino-acids-proteins-mcat",
-  "front": "A chaperone protein functions to:",
+  "front": "What is the function of a chaperone protein?",
   "back": "**Assist proper folding and prevent aggregation**\n\nHeat shock proteins are a major family."
  },
  {
@@ -26,7 +26,7 @@
  },
  {
   "topicSlug": "mcat-biochemistry-amino-acids-proteins-mcat",
-  "front": "An essential amino acid is one that:",
+  "front": "What makes an amino acid essential?",
   "back": "**Cannot be synthesized and must be obtained from diet**\n\nNine are essential in humans."
  },
  {
@@ -51,7 +51,7 @@
  },
  {
   "topicSlug": "mcat-biochemistry-amino-acids-proteins-mcat",
-  "front": "At physiological pH (7.4), a typical amino acid exists as a:",
+  "front": "At physiological pH (7.4), in what form does a typical amino acid exist?",
   "back": "**Zwitterion**\n\nAt physiological pH, amino acids exist as zwitterions with the amino group protonated $(NH_{3}^{+})$ and the carboxyl group deprotonated $(COO^{-})$, giving a net charge that depends on the side chain."
  },
  {
@@ -87,7 +87,7 @@
  {
   "topicSlug": "mcat-biochemistry-amino-acids-proteins-mcat",
   "front": "How do molecular chaperones such as Hsp60/GroEL assist protein folding?",
-  "back": "They use ATP-dependent binding-and-release cycles to sequester aggregation-prone hydrophobic intermediates and give them repeated chances to fold. Chaperones do not dictate the final structure — the sequence does."
+  "back": "They use ATP-dependent binding-and-release cycles to sequester aggregation-prone hydrophobic intermediates and give them repeated chances to fold. Chaperones do not dictate the final structure: the sequence does."
  },
  {
   "topicSlug": "mcat-biochemistry-amino-acids-proteins-mcat",
@@ -122,7 +122,7 @@
  {
   "topicSlug": "mcat-biochemistry-amino-acids-proteins-mcat",
   "front": "In prion disease, PrP converts from an {{c1::$\\alpha$-helical}} conformation to a {{c2::$\\beta$-sheet}}-rich one that aggregates.",
-  "back": "Misfolded PrP-Sc is beta-sheet-rich, protease-resistant, and templates the conversion of normal alpha-helical PrP-C — an example of infectious conformational (not sequence) change."
+  "back": "Misfolded PrP-Sc is beta-sheet-rich, protease-resistant, and templates the conversion of normal alpha-helical PrP-C: an example of infectious conformational (not sequence) change."
  },
  {
   "topicSlug": "mcat-biochemistry-amino-acids-proteins-mcat",
@@ -186,7 +186,7 @@
  },
  {
   "topicSlug": "mcat-biochemistry-amino-acids-proteins-mcat",
-  "front": "Side-chain $pK_a$ values: aspartate {{c1::~3.9}}, glutamate {{c2::~4.2}} — both fully deprotonated at physiological pH.",
+  "front": "Side-chain $pK_a$ values: aspartate {{c1::~3.9}}, glutamate {{c2::~4.2}}; both fully deprotonated at physiological pH.",
   "back": "Asp ~3.9 and Glu ~4.2. Since pH 7.4 is far above both values, these carboxylates carry a $-1$ charge in vivo, which is why they dominate negative surface charge and salt bridges."
  },
  {
@@ -232,7 +232,7 @@
  {
   "topicSlug": "mcat-biochemistry-amino-acids-proteins-mcat",
   "front": "Urea vs $\\beta$-mercaptoethanol as denaturants: what does each disrupt?",
-  "back": "Urea (and guanidinium) disrupt noncovalent interactions — H-bonds and the hydrophobic effect — while $\\beta$-ME or DTT reduce covalent disulfide bonds. Fully unfolding a disulfide-containing protein requires both."
+  "back": "Urea (and guanidinium) disrupt noncovalent interactions (H-bonds and the hydrophobic effect) while $\\beta$-ME or DTT reduce covalent disulfide bonds. Fully unfolding a disulfide-containing protein requires both."
  },
  {
   "topicSlug": "mcat-biochemistry-amino-acids-proteins-mcat",
@@ -298,31 +298,31 @@
   "topicSlug": "mcat-biochemistry-amino-acids-proteins-mcat",
   "front": "Which amino acid one-letter codes are NOT just the first letter of the name?",
   "back": "**W** = tryptophan (tWo rings), **K** = lysine, **R** = arginine, **D** = aspartate (aspartic aciD), **E** = glutamate (glutamatE), **N** = asparagine, **Q** = glutamine, **F** = phenylalanine (Fenylalanine), **Y** = tyrosine (tYrosine).\n\nEvery other standard amino acid uses its own first letter.",
-  "hint": "Some one-letter codes are non-obvious — memorize the exceptions."
+  "hint": "Some one-letter codes are non-obvious: memorize the exceptions."
  },
  {
   "topicSlug": "mcat-biochemistry-amino-acids-proteins-mcat",
   "front": "Which amino acids are aromatic?",
-  "back": "**Phenylalanine (F)** — benzene ring, nonpolar\n**Tyrosine (Y)** — hydroxylated benzene, polar\n**Tryptophan (W)** — indole ring, largest, absorbs UV at 280 nm",
-  "hint": "FYW — all have ring structures."
+  "back": "**Phenylalanine (F)**: benzene ring, nonpolar\n**Tyrosine (Y)**: hydroxylated benzene, polar\n**Tryptophan (W)**: indole ring, largest, absorbs UV at 280 nm",
+  "hint": "FYW: all have ring structures."
  },
  {
   "topicSlug": "mcat-biochemistry-amino-acids-proteins-mcat",
   "front": "Which amino acids are negatively charged (acidic) at pH 7?",
-  "back": "**Aspartate (D)** — pKa ~3.7\n**Glutamate (E)** — pKa ~4.1\n\nBoth have carboxyl groups in side chains.",
-  "hint": "DE — \"Darn Electrons\" (negative)"
+  "back": "**Aspartate (D)**: pKa ~3.7\n**Glutamate (E)**: pKa ~4.1\n\nBoth have carboxyl groups in side chains.",
+  "hint": "DE: \"Darn Electrons\" (negative)"
  },
  {
   "topicSlug": "mcat-biochemistry-amino-acids-proteins-mcat",
   "front": "Which amino acids are positively charged (basic) at pH 7?",
-  "back": "**Lysine (K)** — pKa ~10.5\n**Arginine (R)** — pKa ~12.5\n**Histidine (H)** — pKa ~6.0 (partially charged at pH 7)\n\nAll have nitrogen-containing side chains.",
-  "hint": "KRH — \"Kinda Really Happy\" (positive)"
+  "back": "**Lysine (K)**: pKa ~10.5\n**Arginine (R)**: pKa ~12.5\n**Histidine (H)**: pKa ~6.0 (partially charged at pH 7)\n\nAll have nitrogen-containing side chains.",
+  "hint": "KRH: \"Kinda Really Happy\" (positive)"
  },
  {
   "topicSlug": "mcat-biochemistry-amino-acids-proteins-mcat",
   "front": "Which amino acids have nonpolar, aliphatic side chains?",
-  "back": "**Glycine (G)** — H side chain, achiral\n**Alanine (A)** — methyl\n**Valine (V), Leucine (L), Isoleucine (I)** — branched chains\n**Methionine (M)** — thioether; **Proline (P)** — cyclic\n\nAll are **hydrophobic** and pack into the protein interior.",
-  "hint": "GAVLI — think \"Gavel I\""
+  "back": "**Glycine (G)**: H side chain, achiral\n**Alanine (A)**: methyl\n**Valine (V), Leucine (L), Isoleucine (I)**: branched chains\n**Methionine (M)** (thioether; **Proline (P)**) cyclic\n\nAll are **hydrophobic** and pack into the protein interior.",
+  "hint": "GAVLI: think \"Gavel I\""
  },
  {
   "topicSlug": "mcat-biochemistry-amino-acids-proteins-mcat",
@@ -372,7 +372,7 @@
  {
   "topicSlug": "mcat-biochemistry-bioenergetics-mcat",
   "front": "$\\Delta G^{\\circ\\prime} = -RT\\ln K_{eq}$: a negative $\\Delta G^{\\circ\\prime}$ means $K_{eq}$ {{c1::greater than 1}}; at equilibrium $\\Delta G =$ {{c2::0}}.",
-  "back": "Standard free energy is just a logarithmic restatement of the equilibrium constant. At equilibrium the actual $\\Delta G$ (not $\\Delta G^{\\circ\\prime}$) is zero and no useful work can be extracted — which is why cells keep key reactions far from equilibrium."
+  "back": "Standard free energy is just a logarithmic restatement of the equilibrium constant. At equilibrium the actual $\\Delta G$ (not $\\Delta G^{\\circ\\prime}$) is zero and no useful work can be extracted, which is why cells keep key reactions far from equilibrium."
  },
  {
   "topicSlug": "mcat-biochemistry-bioenergetics-mcat",
@@ -406,7 +406,7 @@
  },
  {
   "topicSlug": "mcat-biochemistry-bioenergetics-mcat",
-  "front": "ATP synthase generates ATP by using energy from:",
+  "front": "What energy source does ATP synthase use to generate ATP?",
   "back": "**A proton gradient across the inner mitochondrial membrane**\n\nATP synthase is driven by proton flow down the electrochemical gradient established by the electron transport chain across the inner mitochondrial membrane."
  },
  {
@@ -442,7 +442,7 @@
  {
   "topicSlug": "mcat-biochemistry-bioenergetics-mcat",
   "front": "Complex II ({{c1::succinate dehydrogenase}}) pumps {{c2::no}} protons and is the only ETC complex that is also a citric acid cycle enzyme.",
-  "back": "Its covalently bound FAD receives electrons from succinate oxidation and passes them to CoQ without proton pumping — the structural reason FADH$_2$ yields less ATP than NADH."
+  "back": "Its covalently bound FAD receives electrons from succinate oxidation and passes them to CoQ without proton pumping: the structural reason FADH$_2$ yields less ATP than NADH."
  },
  {
   "topicSlug": "mcat-biochemistry-bioenergetics-mcat",
@@ -466,7 +466,7 @@
  },
  {
   "topicSlug": "mcat-biochemistry-bioenergetics-mcat",
-  "front": "Electron leak at Complexes {{c1::I and III}} generates {{c2::superoxide}}, which superoxide dismutase converts to hydrogen peroxide.",
+  "front": "Electron leak at Complexes {{c1::I and III}} generates {{c2::superoxide}}, which a dismutase enzyme converts to hydrogen peroxide.",
   "back": "Catalase and glutathione peroxidase then destroy the peroxide; the peroxidase needs selenium and is regenerated by NADPH from the pentose phosphate pathway. Oxidative metabolism and reductive defense are therefore coupled."
  },
  {
@@ -492,7 +492,7 @@
  {
   "topicSlug": "mcat-biochemistry-bioenergetics-mcat",
   "front": "How does energetic coupling allow glutamine synthesis (unfavorable) to proceed?",
-  "back": "Glutamine synthetase couples the endergonic amidation of glutamate to ATP hydrolysis through a shared gamma-glutamyl phosphate intermediate. Because the reactions share an intermediate, their $\\Delta G$ values sum, and the combined process is exergonic — the general template for ATP-driven biosynthesis."
+  "back": "Glutamine synthetase couples the endergonic amidation of glutamate to ATP hydrolysis through a shared gamma-glutamyl phosphate intermediate. Because the reactions share an intermediate, their $\\Delta G$ values sum, and the combined process is exergonic: the general template for ATP-driven biosynthesis."
  },
  {
   "topicSlug": "mcat-biochemistry-bioenergetics-mcat",
@@ -513,7 +513,7 @@
  {
   "topicSlug": "mcat-biochemistry-bioenergetics-mcat",
   "front": "In the binding-change mechanism, what step actually consumes most of the proton-motive energy?",
-  "back": "Releasing ATP from the tight site — not forming the phosphoanhydride bond, which is nearly isoenergetic on the enzyme. Rotation of the gamma subunit cycles each beta site through open, loose, and tight conformations, costing roughly 4 H$^+$ per ATP delivered."
+  "back": "Releasing ATP from the tight site, not forming the phosphoanhydride bond, which is nearly isoenergetic on the enzyme. Rotation of the gamma subunit cycles each beta site through open, loose, and tight conformations, costing roughly 4 H$^+$ per ATP delivered."
  },
  {
   "topicSlug": "mcat-biochemistry-bioenergetics-mcat",
@@ -588,11 +588,11 @@
  {
   "topicSlug": "mcat-biochemistry-bioenergetics-mcat",
   "front": "Standard reduction potentials: NAD$^+$/NADH $=$ {{c1::$-0.32$ V}}; $O_2$/H$_2$O $=$ {{c2::$+0.82$ V}}.",
-  "back": "Electrons falling from NADH to O$_2$ span $\\Delta E^{\\circ\\prime} = 1.14$ V, corresponding to about $-220$ kJ/mol — enough to power the pumping that yields ~2.5 ATP with the remainder lost as heat."
+  "back": "Electrons falling from NADH to O$_2$ span $\\Delta E^{\\circ\\prime} = 1.14$ V, corresponding to about $-220$ kJ/mol: enough to power the pumping that yields ~2.5 ATP with the remainder lost as heat."
  },
  {
   "topicSlug": "mcat-biochemistry-bioenergetics-mcat",
-  "front": "The ATP-ADP translocase antiports matrix {{c1::ATP}} outward for cytosolic {{c2::ADP}} inward, driven partly by the membrane potential.",
+  "front": "The adenine nucleotide translocase antiports matrix {{c1::ATP}} outward for cytosolic {{c2::ADP}} inward, driven partly by the membrane potential.",
   "back": "ATP$^{4-}$ out for ADP$^{3-}$ in moves one net negative charge out of the matrix, so the positive-outside membrane potential favors export. This transport cost is why ~4 protons are counted per cytosolic ATP."
  },
  {
@@ -602,17 +602,17 @@
  },
  {
   "topicSlug": "mcat-biochemistry-bioenergetics-mcat",
-  "front": "The electron transport chain generates a proton gradient across the:",
+  "front": "Across which membrane does the electron transport chain generate a proton gradient?",
   "back": "**Inner mitochondrial membrane**\n\nThe ETC complexes pump $H^{+}$ from the matrix to the intermembrane space across the inner mitochondrial membrane, creating the proton motive force used by ATP synthase."
  },
  {
   "topicSlug": "mcat-biochemistry-bioenergetics-mcat",
-  "front": "The energy charge of a cell is defined using:",
+  "front": "Which quantities are used to define the energy charge of a cell?",
   "back": "**Relative amounts of ATP, ADP, and AMP**\n\nHigh energy charge inhibits catabolic pathways."
  },
  {
   "topicSlug": "mcat-biochemistry-bioenergetics-mcat",
-  "front": "The malate-aspartate shuttle delivers cytosolic NADH electrons as matrix {{c1::NADH}}; the glycerol 3-phosphate shuttle delivers them as {{c2::FADH$_2$}}.",
+  "front": "The malate-aspartate shuttle delivers cytosolic reducing equivalents as matrix {{c1::NADH}}; the glycerol 3-phosphate shuttle delivers them as {{c2::FADH$_2$}}.",
   "back": "Malate-aspartate (liver, heart, kidney) preserves the full ~2.5 ATP per cytosolic NADH; the glycerol 3-phosphate shuttle (muscle, brain) hands electrons to a FAD-linked dehydrogenase, yielding only ~1.5 but operating faster and irreversibly."
  },
  {
@@ -638,7 +638,7 @@
  {
   "topicSlug": "mcat-biochemistry-bioenergetics-mcat",
   "front": "Uncouplers such as {{c1::2,4-dinitrophenol}} are lipid-soluble {{c2::protonophores}} that release the gradient's energy as {{c3::heat}}.",
-  "back": "They ferry protons across the inner membrane, bypassing ATP synthase. Electron transport and O$_2$ consumption accelerate while ATP synthesis collapses — oxidation is 'uncoupled' from phosphorylation."
+  "back": "They ferry protons across the inner membrane, bypassing ATP synthase. Electron transport and O$_2$ consumption accelerate while ATP synthesis collapses: oxidation is 'uncoupled' from phosphorylation."
  },
  {
   "topicSlug": "mcat-biochemistry-bioenergetics-mcat",
@@ -660,7 +660,7 @@
  {
   "topicSlug": "mcat-biochemistry-bioenergetics-mcat",
   "front": "What is thermogenin (UCP1), and where does it function?",
-  "back": "A regulated proton channel in the inner mitochondrial membrane of brown adipose tissue that physiologically uncouples oxidative phosphorylation. The dissipated gradient produces heat — nonshivering thermogenesis in newborns and hibernating animals."
+  "back": "A regulated proton channel in the inner mitochondrial membrane of brown adipose tissue that physiologically uncouples oxidative phosphorylation. The dissipated gradient produces heat: nonshivering thermogenesis in newborns and hibernating animals."
  },
  {
   "topicSlug": "mcat-biochemistry-bioenergetics-mcat",
@@ -675,7 +675,7 @@
  {
   "topicSlug": "mcat-biochemistry-bioenergetics-mcat",
   "front": "Which ETC complexes pump protons, and how many total per matrix NADH?",
-  "back": "Complexes I (4 H$^+$), III (4 H$^+$), and IV (2 H$^+$) pump — 10 protons total per NADH. Complex II pumps none, so succinate-derived electrons drive only 6."
+  "back": "Complexes I (4 H$^+$), III (4 H$^+$), and IV (2 H$^+$) pump: 10 protons total per NADH. Complex II pumps none, so succinate-derived electrons drive only 6."
  },
  {
   "topicSlug": "mcat-biochemistry-bioenergetics-mcat",
@@ -745,7 +745,7 @@
  {
   "topicSlug": "mcat-biochemistry-carbohydrate-metabolism-mcat",
   "front": "A cell needs ribose 5-phosphate but no NADPH (rapid division, ample reducing power). How does the PPP accommodate this?",
-  "back": "The nonoxidative branch runs in reverse: transketolase and transaldolase convert glycolytic F6P and G3P directly into ribose 5-phosphate, skipping the oxidative NADPH-producing steps entirely. Modes of the PPP flex to match NADPH versus ribose demand — a favorite exam logic point."
+  "back": "The nonoxidative branch runs in reverse: transketolase and transaldolase convert glycolytic F6P and G3P directly into ribose 5-phosphate, skipping the oxidative NADPH-producing steps entirely. Modes of the PPP flex to match NADPH versus ribose demand: a favorite exam logic point."
  },
  {
   "topicSlug": "mcat-biochemistry-carbohydrate-metabolism-mcat",
@@ -786,7 +786,7 @@
  {
   "topicSlug": "mcat-biochemistry-carbohydrate-metabolism-mcat",
   "front": "Fructose: {{c1::fructokinase}} makes F1P, {{c2::aldolase B}} cleaves it, and the carbons enter glycolysis below {{c3::PFK-1}}.",
-  "back": "Aldolase B yields DHAP plus glyceraldehyde (then G3P via triose kinase). Because fructose bypasses both glucokinase and PFK-1 regulation, its carbons flood the lower pathway unchecked — the mechanistic basis for fructose's strong lipogenic effect in liver."
+  "back": "Aldolase B yields DHAP plus glyceraldehyde (then G3P via triose kinase). Because fructose bypasses both glucokinase and PFK-1 regulation, its carbons flood the lower pathway unchecked: the mechanistic basis for fructose's strong lipogenic effect in liver."
  },
  {
   "topicSlug": "mcat-biochemistry-carbohydrate-metabolism-mcat",
@@ -836,7 +836,7 @@
  {
   "topicSlug": "mcat-biochemistry-carbohydrate-metabolism-mcat",
   "front": "How do insulin and glucagon oppositely regulate blood glucose?",
-  "back": "**Insulin** (from beta cells, high glucose): lowers blood glucose — promotes uptake (GLUT4), glycogenesis, lipogenesis.\n\n**Glucagon** (from alpha cells, low glucose): raises blood glucose — promotes glycogenolysis and gluconeogenesis.",
+  "back": "**Insulin** (from beta cells, high glucose): lowers blood glucose; promotes uptake (GLUT4), glycogenesis, lipogenesis.\n\n**Glucagon** (from alpha cells, low glucose): raises blood glucose; promotes glycogenolysis and gluconeogenesis.",
   "hint": "Insulin lowers glucose (stores it); glucagon raises it (releases it)."
  },
  {
@@ -847,7 +847,7 @@
  {
   "topicSlug": "mcat-biochemistry-carbohydrate-metabolism-mcat",
   "front": "How does liver glycogen phosphorylase a itself act as a blood-glucose sensor?",
-  "back": "Glucose binds an allosteric site on phosphorylase a, shifting its conformation so PP1 can dephosphorylate and inactivate it. Rising glucose therefore shuts glycogenolysis directly, and the freed PP1 goes on to activate glycogen synthase — an elegant enzyme-level switchover."
+  "back": "Glucose binds an allosteric site on phosphorylase a, shifting its conformation so PP1 can dephosphorylate and inactivate it. Rising glucose therefore shuts glycogenolysis directly, and the freed PP1 goes on to activate glycogen synthase: an elegant enzyme-level switchover."
  },
  {
   "topicSlug": "mcat-biochemistry-carbohydrate-metabolism-mcat",
@@ -958,7 +958,7 @@
  {
   "topicSlug": "mcat-biochemistry-carbohydrate-metabolism-mcat",
   "front": "The UDP-glucose pyrophosphorylase reaction is nearly isoenergetic. What actually makes UDP-glucose formation irreversible in vivo?",
-  "back": "G1P + UTP gives UDP-glucose + PPi with a near-zero standard free energy change; ubiquitous inorganic pyrophosphatase then hydrolyzes PPi to 2 Pi. Removing the product pulls the reaction forward — a recurring strategy in biosynthesis (also in DNA synthesis and fatty acid activation)."
+  "back": "G1P + UTP gives UDP-glucose + PPi with a near-zero standard free energy change; ubiquitous inorganic pyrophosphatase then hydrolyzes PPi to 2 Pi. Removing the product pulls the reaction forward: a recurring strategy in biosynthesis (also in DNA synthesis and fatty acid activation)."
  },
  {
   "topicSlug": "mcat-biochemistry-carbohydrate-metabolism-mcat",
@@ -1002,7 +1002,7 @@
  {
   "topicSlug": "mcat-biochemistry-carbohydrate-metabolism-mcat",
   "front": "What is gluconeogenesis and which tissues perform it?",
-  "back": "Synthesis of **glucose from non-carbohydrate precursors** (lactate, glycerol, glucogenic amino acids).\n\nOccurs mainly in the **liver** (and kidney). It is NOT simply reverse glycolysis — it bypasses the 3 irreversible steps with unique enzymes (e.g., PEP carboxykinase, fructose-1,6-bisphosphatase, glucose-6-phosphatase).",
+  "back": "Synthesis of **glucose from non-carbohydrate precursors** (lactate, glycerol, glucogenic amino acids).\n\nOccurs mainly in the **liver** (and kidney). It is NOT simply reverse glycolysis: it bypasses the 3 irreversible steps with unique enzymes (e.g., PEP carboxykinase, fructose-1,6-bisphosphatase, glucose-6-phosphatase).",
   "hint": "Liver makes glucose from lactate/glycerol/amino acids; bypasses 3 irreversible steps."
  },
  {
@@ -1094,7 +1094,7 @@
  {
   "topicSlug": "mcat-biochemistry-carbohydrate-metabolism-mcat",
   "front": "Why does Pompe disease damage the heart while leaving blood glucose normal?",
-  "back": "Pompe (type II) is a deficiency of lysosomal acid alpha-1,4-glucosidase, so glycogen taken into lysosomes accumulates and disrupts cardiac and skeletal muscle. The cytosolic glycogenolysis and gluconeogenesis machinery is untouched, so glucose homeostasis is preserved — a lysosomal storage disease in disguise."
+  "back": "Pompe (type II) is a deficiency of lysosomal acid alpha-1,4-glucosidase, so glycogen taken into lysosomes accumulates and disrupts cardiac and skeletal muscle. The cytosolic glycogenolysis and gluconeogenesis machinery is untouched, so glucose homeostasis is preserved: a lysosomal storage disease in disguise."
  },
  {
   "topicSlug": "mcat-biochemistry-carbohydrate-metabolism-mcat",
@@ -1103,7 +1103,7 @@
  },
  {
   "topicSlug": "mcat-biochemistry-carbohydrate-metabolism-mcat",
-  "front": "Why is glycogen branched at all — what do the alpha-1,6 linkages accomplish?",
+  "front": "Why is glycogen branched at all: what do the alpha-1,6 linkages accomplish?",
   "back": "Branching (4:6 transferase moves ~7-residue blocks) increases solubility and multiplies nonreducing ends, so phosphorylase and synthase can work on many chains simultaneously. This makes glycogen a rapidly mobilizable store, unlike the mostly linear plant starch amylose."
  },
  {
@@ -1149,7 +1149,7 @@
  {
   "topicSlug": "mcat-biochemistry-enzymes-kinetics-mcat",
   "front": "An uncompetitive inhibitor produces {{c1::parallel}} lines on a Lineweaver-Burk plot.",
-  "back": "Uncompetitive inhibitors lower Vmax and Km by the same factor, so the slope $K_m/V_{max}$ is unchanged — the lines are parallel with a raised y-intercept."
+  "back": "Uncompetitive inhibitors lower Vmax and Km by the same factor, so the slope $K_m/V_{max}$ is unchanged: the lines are parallel with a raised y-intercept."
  },
  {
   "topicSlug": "mcat-biochemistry-enzymes-kinetics-mcat",
@@ -1164,12 +1164,12 @@
  {
   "topicSlug": "mcat-biochemistry-enzymes-kinetics-mcat",
   "front": "At $[S] = 10K_m$, what fraction of $V_{max}$ is achieved?",
-  "back": "$v = V_{max}(10)/(11) \\approx 91$ percent. Saturation is approached asymptotically — even tenfold excess over Km does not reach Vmax, a frequent trap in graph questions."
+  "back": "$v = V_{max}(10)/(11) \\approx 91$ percent. Saturation is approached asymptotically, even tenfold excess over Km does not reach Vmax, a frequent trap in graph questions."
  },
  {
   "topicSlug": "mcat-biochemistry-enzymes-kinetics-mcat",
   "front": "At which substrate concentrations is an uncompetitive inhibitor most effective?",
-  "back": "At high $[S]$, because its target — the ES complex — is most abundant then. This is the mirror image of competitive inhibition, which is overcome by high substrate."
+  "back": "At high $[S]$, because its target (the ES complex) is most abundant then. This is the mirror image of competitive inhibition, which is overcome by high substrate."
  },
  {
   "topicSlug": "mcat-biochemistry-enzymes-kinetics-mcat",
@@ -1205,21 +1205,21 @@
  {
   "topicSlug": "mcat-biochemistry-enzymes-kinetics-mcat",
   "front": "Enzyme classes: a kinase is a {{c1::transferase}}; a phosphatase is a {{c2::hydrolase}}.",
-  "back": "Kinases transfer a phosphoryl group from ATP to a substrate (transferase); phosphatases remove phosphate by hydrolysis with water (hydrolase). The pair is not simply 'reverse reactions' — they belong to different classes."
+  "back": "Kinases transfer a phosphoryl group from ATP to a substrate (transferase); phosphatases remove phosphate by hydrolysis with water (hydrolase). The pair is not simply 'reverse reactions': they belong to different classes."
  },
  {
   "topicSlug": "mcat-biochemistry-enzymes-kinetics-mcat",
   "front": "Enzyme X has $k_{cat}/K_m = 10^7$ for substrate A and $10^5$ for substrate B. What does this mean?",
-  "back": "At subsaturating substrate levels the enzyme processes A 100-fold more efficiently — kcat/Km, not Km alone, is the correct specificity comparison because it folds together binding and catalysis."
+  "back": "At subsaturating substrate levels the enzyme processes A 100-fold more efficiently: kcat/Km, not Km alone, is the correct specificity comparison because it folds together binding and catalysis."
  },
  {
   "topicSlug": "mcat-biochemistry-enzymes-kinetics-mcat",
   "front": "Hill coefficient: $n_H > 1$ means {{c1::positive cooperativity}}; $n_H < 1$ means {{c2::negative cooperativity}}; hemoglobin's is about {{c3::2.8}}.",
-  "back": "n = 1 indicates independent sites (myoglobin). Hemoglobin's n of ~2.8 (with 4 sites) shows strong but incomplete positive cooperativity — the Hill coefficient is a lower bound on the number of interacting sites."
+  "back": "n = 1 indicates independent sites (myoglobin). Hemoglobin's n of ~2.8 (with 4 sites) shows strong but incomplete positive cooperativity: the Hill coefficient is a lower bound on the number of interacting sites."
  },
  {
   "topicSlug": "mcat-biochemistry-enzymes-kinetics-mcat",
-  "front": "Homotropic vs heterotropic allosteric effectors — what distinguishes them?",
+  "front": "Homotropic vs heterotropic allosteric effectors: what distinguishes them?",
   "back": "A homotropic effector is the substrate/ligand itself acting at other identical sites (O$_2$ on hemoglobin); a heterotropic effector is a different molecule binding a separate regulatory site (2,3-BPG on hemoglobin, ATP on ATCase)."
  },
  {
@@ -1249,13 +1249,13 @@
  {
   "topicSlug": "mcat-biochemistry-enzymes-kinetics-mcat",
   "front": "How does an enzyme speed up a reaction, and what does it NOT change?",
-  "back": "It **lowers the activation energy ($E_a$)** by stabilizing the **transition state**.\n\nIt does **NOT** change $\\Delta G$, $K_{eq}$, or the position of equilibrium — only the rate, and it speeds the forward and reverse directions equally.",
+  "back": "It **lowers the activation energy ($E_a$)** by stabilizing the **transition state**.\n\nIt does **NOT** change $\\Delta G$, $K_{eq}$, or the position of equilibrium, only the rate, and it speeds the forward and reverse directions equally.",
   "hint": "Enzymes lower Ea / stabilize transition state; they don't change ΔG or Keq."
  },
  {
   "topicSlug": "mcat-biochemistry-enzymes-kinetics-mcat",
   "front": "How does an irreversible inhibitor like aspirin (on cyclooxygenase) appear kinetically?",
-  "back": "Covalent modification permanently removes active enzyme, so the measured Vmax falls while Km of remaining enzyme is normal — mimicking noncompetitive inhibition. Activity returns only when new enzyme is synthesized."
+  "back": "Covalent modification permanently removes active enzyme, so the measured Vmax falls while Km of remaining enzyme is normal: mimicking noncompetitive inhibition. Activity returns only when new enzyme is synthesized."
  },
  {
   "topicSlug": "mcat-biochemistry-enzymes-kinetics-mcat",
@@ -1286,7 +1286,7 @@
  },
  {
   "topicSlug": "mcat-biochemistry-enzymes-kinetics-mcat",
-  "front": "Ligase vs lyase — the classic naming trap.",
+  "front": "Ligase vs lyase: the classic naming trap.",
   "back": "A ligase JOINS two molecules using ATP hydrolysis (e.g., DNA ligase). A lyase BREAKS or forms bonds without water or redox chemistry, often generating a double bond or ring (e.g., aldolase, fumarase run in reverse)."
  },
  {
@@ -1297,7 +1297,7 @@
  {
   "topicSlug": "mcat-biochemistry-enzymes-kinetics-mcat",
   "front": "Mechanistically, how does phosphorylation change an enzyme's activity?",
-  "back": "The transferred phosphoryl group adds two negative charges and a bulky moiety, forming new salt bridges/H-bonds that shift the conformational equilibrium. It can either activate or inhibit — the direction depends on the enzyme."
+  "back": "The transferred phosphoryl group adds two negative charges and a bulky moiety, forming new salt bridges/H-bonds that shift the conformational equilibrium. It can either activate or inhibit: the direction depends on the enzyme."
  },
  {
   "topicSlug": "mcat-biochemistry-enzymes-kinetics-mcat",
@@ -1316,7 +1316,7 @@
  },
  {
   "topicSlug": "mcat-biochemistry-enzymes-kinetics-mcat",
-  "front": "NADH and NADPH absorb at {{c1::340}} nm while the oxidized forms do not, so a falling $A_{340}$ reports {{c2::oxidation}} of NADH.",
+  "front": "NADH and NADPH absorb at {{c1::340}} nm while NAD$^+$ and NADP$^+$ do not, so a falling absorbance at that wavelength reports {{c2::oxidation}} of NADH.",
   "back": "Nearly every dehydrogenase assay in a passage is read this way because reduced and oxidized carriers differ optically. A rising $A_{340}$ means NADH is being made, as when lactate dehydrogenase runs toward pyruvate."
  },
  {
@@ -1361,8 +1361,8 @@
  },
  {
   "topicSlug": "mcat-biochemistry-enzymes-kinetics-mcat",
-  "front": "Serine proteases are irreversibly inhibited by {{c1::DIPF}}, which covalently modifies the active-site {{c2::serine}}.",
-  "back": "Diisopropyl fluorophosphate phosphorylates the uniquely reactive Ser of serine proteases (and acetylcholinesterase) — the classic experiment identifying an active-site residue. Organophosphate nerve agents act the same way."
+  "front": "Proteases such as trypsin and chymotrypsin are irreversibly inhibited by {{c1::DIPF}}, which covalently modifies the active-site {{c2::serine}}.",
+  "back": "Diisopropyl fluorophosphate phosphorylates the uniquely reactive Ser of serine proteases (and acetylcholinesterase): the classic experiment identifying an active-site residue. Organophosphate nerve agents act the same way."
  },
  {
   "topicSlug": "mcat-biochemistry-enzymes-kinetics-mcat",
@@ -1373,7 +1373,7 @@
  {
   "topicSlug": "mcat-biochemistry-enzymes-kinetics-mcat",
   "front": "Synthase vs synthetase: what is the difference?",
-  "back": "A synthetase is a ligase that joins two molecules with direct ATP (nucleoside triphosphate) hydrolysis; a synthase forms bonds without direct NTP use (lyase-type). ATP synthase is the famous naming exception — it makes ATP rather than spending it."
+  "back": "A synthetase is a ligase that joins two molecules with direct ATP (nucleoside triphosphate) hydrolysis; a synthase forms bonds without direct NTP use (lyase-type). ATP synthase is the famous naming exception: it makes ATP rather than spending it."
  },
  {
   "topicSlug": "mcat-biochemistry-enzymes-kinetics-mcat",
@@ -1416,7 +1416,7 @@
  {
   "topicSlug": "mcat-biochemistry-enzymes-kinetics-mcat",
   "front": "What is a zymogen, and why are digestive proteases made as zymogens?",
-  "back": "An inactive precursor activated by irreversible proteolytic cleavage — e.g., trypsinogen (activated by enteropeptidase), pepsinogen (autoactivated at low pH), chymotrypsinogen. This prevents the protease from digesting the tissue that made it."
+  "back": "An inactive precursor activated by irreversible proteolytic cleavage: e.g., trypsinogen (activated by enteropeptidase), pepsinogen (autoactivated at low pH), chymotrypsinogen. This prevents the protease from digesting the tissue that made it."
  },
  {
   "topicSlug": "mcat-biochemistry-enzymes-kinetics-mcat",
@@ -1427,7 +1427,7 @@
  {
   "topicSlug": "mcat-biochemistry-enzymes-kinetics-mcat",
   "front": "What is the difference between zero-order and first-order regions of an enzyme curve?",
-  "back": "At **low [S]**: rate is **first-order** in [S] (proportional to substrate) — the rising part of the curve.\n\nAt **high [S]** (saturating): rate is **zero-order** (independent of [S]), plateauing at $V_{max}$ because all active sites are occupied.",
+  "back": "At **low [S]**: rate is **first-order** in [S] (proportional to substrate); the rising part of the curve.\n\nAt **high [S]** (saturating): rate is **zero-order** (independent of [S]), plateauing at $V_{max}$ because all active sites are occupied.",
   "hint": "Low [S] = first order; saturated = zero order plateau at Vmax."
  },
  {
@@ -1448,7 +1448,7 @@
  {
   "topicSlug": "mcat-biochemistry-enzymes-kinetics-mcat",
   "front": "Why are transition-state analogs often far more potent inhibitors than substrate analogs?",
-  "back": "Enzymes are complementary to — and bind most tightly — the transition state, not the substrate. A stable molecule mimicking transition-state geometry exploits that maximal binding energy, often with Ki values orders of magnitude below substrate Km."
+  "back": "Enzymes are complementary to (and bind most tightly) the transition state, not the substrate. A stable molecule mimicking transition-state geometry exploits that maximal binding energy, often with Ki values orders of magnitude below substrate Km."
  },
  {
   "topicSlug": "mcat-biochemistry-enzymes-kinetics-mcat",
@@ -1478,7 +1478,7 @@
  {
   "topicSlug": "mcat-biochemistry-foundations-mcat",
   "front": "{{c1::Pyrophosphate}}-releasing reactions become irreversible because {{c2::inorganic pyrophosphatase}} destroys the PPi.",
-  "back": "Fatty acid activation, aminoacyl-tRNA charging, DNA/RNA polymerization, and UDP-glucose formation all use the ATP (or NTP) to AMP + PPi route. Committing two phosphoanhydride bonds and destroying the product pulls equilibrium essentially to completion — the cell's standard trick for fidelity-critical steps."
+  "back": "Fatty acid activation, aminoacyl-tRNA charging, DNA/RNA polymerization, and UDP-glucose formation all use the ATP (or NTP) to AMP + PPi route. Committing two phosphoanhydride bonds and destroying the product pulls equilibrium essentially to completion: the cell's standard trick for fidelity-critical steps."
  },
  {
   "topicSlug": "mcat-biochemistry-foundations-mcat",
@@ -1487,8 +1487,8 @@
  },
  {
   "topicSlug": "mcat-biochemistry-foundations-mcat",
-  "front": "$\\Delta G = \\Delta G^{\\circ\\prime} + RT\\ln Q$: a positive {{c1::$\\Delta G^{\\circ\\prime}$}} step proceeds if {{c2::Q}} is kept low.",
-  "back": "Cells routinely run standard-unfavorable steps (e.g., glycolytic aldolase, +23.8 kJ/mol) by keeping product concentrations tiny. Only delta G, not the standard value, determines direction in vivo — the single most tested thermodynamics distinction."
+  "front": "In the relation between actual and standard free energy, a step with positive {{c1::$\\Delta G^{\\circ\\prime}$}} still proceeds if {{c2::Q}} is kept low, since the log term then makes $\\Delta G$ negative.",
+  "back": "Cells routinely run standard-unfavorable steps (e.g., glycolytic aldolase, +23.8 kJ/mol) by keeping product concentrations tiny. Only delta G, not the standard value, determines direction in vivo: the single most tested thermodynamics distinction."
  },
  {
   "topicSlug": "mcat-biochemistry-foundations-mcat",
@@ -1498,7 +1498,7 @@
  {
   "topicSlug": "mcat-biochemistry-foundations-mcat",
   "front": "A nucleoside is base + sugar joined by a beta-{{c1::N-glycosidic}} bond; adding phosphate at the {{c2::5'}} carbon makes a nucleotide.",
-  "back": "Purines attach through N9, pyrimidines through N1, always in the beta configuration above the sugar plane. Numbering with primes distinguishes sugar carbons from base atoms — the 3'-OH is the growing point in nucleic acid synthesis while the 5' end carries the phosphates."
+  "back": "Purines attach through N9, pyrimidines through N1, always in the beta configuration above the sugar plane. Numbering with primes distinguishes sugar carbons from base atoms: the 3'-OH is the growing point in nucleic acid synthesis while the 5' end carries the phosphates."
  },
  {
   "topicSlug": "mcat-biochemistry-foundations-mcat",
@@ -1513,12 +1513,12 @@
  {
   "topicSlug": "mcat-biochemistry-foundations-mcat",
   "front": "Adenylate kinase makes {{c1::AMP}} an amplified low-energy signal, sensed chiefly by {{c2::AMPK}}.",
-  "back": "Because ATP is buffered near-constant, a small fractional ATP drop produces a proportionally much larger rise in AMP — the cell's most sensitive energy gauge. That is why AMP, not ADP, activates PFK-1, glycogen phosphorylase b, and AMPK."
+  "back": "Because ATP is buffered near-constant, a small fractional ATP drop produces a proportionally much larger rise in AMP: the cell's most sensitive energy gauge. That is why AMP, not ADP, activates PFK-1, glycogen phosphorylase b, and AMPK."
  },
  {
   "topicSlug": "mcat-biochemistry-foundations-mcat",
-  "front": "Allosteric regulation involves binding:",
-  "back": "**At a site other than the active site**\n\nConformational change alters activity — the basis of feedback inhibition."
+  "front": "Where does a regulator bind in allosteric regulation?",
+  "back": "**At a site other than the active site**\n\nConformational change alters activity: the basis of feedback inhibition."
  },
  {
   "topicSlug": "mcat-biochemistry-foundations-mcat",
@@ -1532,7 +1532,7 @@
  },
  {
   "topicSlug": "mcat-biochemistry-foundations-mcat",
-  "front": "At physiological pH (7.4), a typical amino acid exists as a:",
+  "front": "At physiological pH (7.4), in what form does a typical amino acid exist?",
   "back": "**Zwitterion**\n\nAt physiological pH, amino acids exist as zwitterions with the amino group protonated $(NH_{3}^{+})$ and the carboxyl group deprotonated $(COO^{-})$, giving a net charge that depends on the side chain."
  },
  {
@@ -1563,7 +1563,7 @@
  {
   "topicSlug": "mcat-biochemistry-foundations-mcat",
   "front": "Carrier code: {{c1::UDP}}-sugars for glycogen, {{c2::CDP}} intermediates for phospholipids, {{c3::SAM}} (from ATP) for methylation.",
-  "back": "Activating a building block on a specific nucleotide tags it for a pathway and makes transfer exergonic. The pattern — UTP for sugars, CTP for lipids, ATP for methyl via S-adenosylmethionine — is a memorizable code that shows up across synthesis questions."
+  "back": "Activating a building block on a specific nucleotide tags it for a pathway and makes transfer exergonic. The pattern (UTP for sugars, CTP for lipids, ATP for methyl via S-adenosylmethionine) is a memorizable code that shows up across synthesis questions."
  },
  {
   "topicSlug": "mcat-biochemistry-foundations-mcat",
@@ -1602,7 +1602,7 @@
  },
  {
   "topicSlug": "mcat-biochemistry-foundations-mcat",
-  "front": "HDL is considered \"good\" cholesterol because it:",
+  "front": "Why is HDL considered \"good\" cholesterol?",
   "back": "**Performs reverse cholesterol transport to the liver**\n\nIt removes cholesterol from peripheral tissue."
  },
  {
@@ -1618,7 +1618,7 @@
  {
   "topicSlug": "mcat-biochemistry-foundations-mcat",
   "front": "How do cortisol and epinephrine divide the counter-regulatory labor against hypoglycemia?",
-  "back": "Epinephrine acts in seconds through cAMP: glycogenolysis in liver and muscle, lipolysis in adipose. Cortisol acts over hours through transcription: inducing PEPCK and G6Pase, mobilizing amino acids from muscle, and permissively amplifying catecholamine action — a fast lever and a slow lever on the same problem."
+  "back": "Epinephrine acts in seconds through cAMP: glycogenolysis in liver and muscle, lipolysis in adipose. Cortisol acts over hours through transcription: inducing PEPCK and G6Pase, mobilizing amino acids from muscle, and permissively amplifying catecholamine action; a fast lever and a slow lever on the same problem."
  },
  {
   "topicSlug": "mcat-biochemistry-foundations-mcat",
@@ -1633,7 +1633,7 @@
  {
   "topicSlug": "mcat-biochemistry-foundations-mcat",
   "front": "How is S-adenosylmethionine formed, and what regenerates methionine after the methyl group is donated?",
-  "back": "Methionine attacks ATP at the 5' carbon, displacing all three phosphates (as Pi + PPi) to form SAM, whose sulfonium methyl is highly activated. After donation, S-adenosylhomocysteine hydrolyzes to homocysteine, which is remethylated by B12-dependent methionine synthase (or betaine) — tying methylation to folate/B12 status."
+  "back": "Methionine attacks ATP at the 5' carbon, displacing all three phosphates (as Pi + PPi) to form SAM, whose sulfonium methyl is highly activated. After donation, S-adenosylhomocysteine hydrolyzes to homocysteine, which is remethylated by B12-dependent methionine synthase (or betaine): tying methylation to folate/B12 status."
  },
  {
   "topicSlug": "mcat-biochemistry-foundations-mcat",
@@ -1657,13 +1657,13 @@
  },
  {
   "topicSlug": "mcat-biochemistry-foundations-mcat",
-  "front": "Ketone bodies are produced during:",
+  "front": "Under what conditions are ketone bodies produced?",
   "back": "**Prolonged fasting or low-carbohydrate states**\n\nExcess acetyl-CoA from fat breakdown becomes fuel the brain can use."
  },
  {
   "topicSlug": "mcat-biochemistry-foundations-mcat",
   "front": "List the five cofactors of the pyruvate dehydrogenase complex and the vitamin behind each.",
-  "back": "Thiamine pyrophosphate (B1), lipoic acid (no vitamin precursor), coenzyme A (B5), FAD (B2), and NAD+ (B3) — the first three handle decarboxylation and acyl transfer, the last two carry the electrons out. The same set serves alpha-ketoglutarate and branched-chain ketoacid dehydrogenases; arsenite poisons the lipoamide."
+  "back": "Thiamine pyrophosphate (B1), lipoic acid (no vitamin precursor), coenzyme A (B5), FAD (B2), and NAD+ (B3): the first three handle decarboxylation and acyl transfer, the last two carry the electrons out. The same set serves alpha-ketoglutarate and branched-chain ketoacid dehydrogenases; arsenite poisons the lipoamide."
  },
  {
   "topicSlug": "mcat-biochemistry-foundations-mcat",
@@ -1688,12 +1688,12 @@
  {
   "topicSlug": "mcat-biochemistry-foundations-mcat",
   "front": "Paired opposing reactions like PFK-1/FBPase-1 seem wasteful. What regulatory advantage justifies substrate cycling?",
-  "back": "When both enzymes are partly active, a small percentage change in either activity produces a large percentage change in NET flux — the cycle is a sensitivity amplifier. Some tissues also exploit the ATP hydrolysis deliberately for thermogenesis, as in bumblebee flight muscle."
+  "back": "When both enzymes are partly active, a small percentage change in either activity produces a large percentage change in NET flux: the cycle is a sensitivity amplifier. Some tissues also exploit the ATP hydrolysis deliberately for thermogenesis, as in bumblebee flight muscle."
  },
  {
   "topicSlug": "mcat-biochemistry-foundations-mcat",
   "front": "Pantothenate (B5) is built into which two acyl-carrying structures, and what is the actual reactive group?",
-  "back": "Coenzyme A and the phosphopantetheine arm of acyl carrier protein both terminate in a thiol that forms high-energy thioesters with acyl groups. Thioesters resist resonance stabilization, keeping the acyl group activated for transfer or Claisen condensation — the chemical reason acetyl-CoA is so versatile."
+  "back": "Coenzyme A and the phosphopantetheine arm of acyl carrier protein both terminate in a thiol that forms high-energy thioesters with acyl groups. Thioesters resist resonance stabilization, keeping the acyl group activated for transfer or Claisen condensation: the chemical reason acetyl-CoA is so versatile."
  },
  {
   "topicSlug": "mcat-biochemistry-foundations-mcat",
@@ -1702,7 +1702,7 @@
  },
  {
   "topicSlug": "mcat-biochemistry-foundations-mcat",
-  "front": "Quaternary structure refers to:",
+  "front": "What does quaternary structure refer to?",
   "back": "**Assembly of multiple polypeptide subunits**\n\nHemoglobin's four subunits are the classic example."
  },
  {
@@ -1713,7 +1713,7 @@
  {
   "topicSlug": "mcat-biochemistry-foundations-mcat",
   "front": "Rank the phosphoryl-transfer potentials: PEP, 1,3-BPG, phosphocreatine, ATP, glucose 6-phosphate. Why is ATP's middle position functionally essential?",
-  "back": "PEP > 1,3-BPG > phosphocreatine > ATP > G6P. Sitting mid-scale lets ATP be phosphorylated by the super-high-energy compounds (substrate-level phosphorylation) and still phosphorylate lower-energy acceptors like glucose — the currency must be neither the richest nor the poorest compound."
+  "back": "PEP > 1,3-BPG > phosphocreatine > ATP > G6P. Sitting mid-scale lets ATP be phosphorylated by the super-high-energy compounds (substrate-level phosphorylation) and still phosphorylate lower-energy acceptors like glucose: the currency must be neither the richest nor the poorest compound."
  },
  {
   "topicSlug": "mcat-biochemistry-foundations-mcat",
@@ -1723,7 +1723,7 @@
  {
   "topicSlug": "mcat-biochemistry-foundations-mcat",
   "front": "State the relationship between the standard free energy change and the equilibrium constant, and what a tenfold change in $K_{eq}$ is worth at 25 °C.",
-  "back": "$\\Delta G^{\\circ\\prime} = -RT\\ln K_{eq}$; each factor of 10 in Keq corresponds to about 5.7 kJ/mol. So even modest free-energy differences produce large equilibrium ratios — useful for quick estimates of whether a reaction is effectively one-way."
+  "back": "$\\Delta G^{\\circ\\prime} = -RT\\ln K_{eq}$; each factor of 10 in Keq corresponds to about 5.7 kJ/mol. So even modest free-energy differences produce large equilibrium ratios: useful for quick estimates of whether a reaction is effectively one-way."
  },
  {
   "topicSlug": "mcat-biochemistry-foundations-mcat",
@@ -1732,13 +1732,13 @@
  },
  {
   "topicSlug": "mcat-biochemistry-foundations-mcat",
-  "front": "The {{c1::anomeric}} carbon is the former carbonyl carbon, and in D-glucopyranose the {{c2::beta}} anomer places its hydroxyl equatorial.",
+  "front": "The {{c1::anomeric}} carbon is the former carbonyl carbon, and in D-glucopyranose the {{c2::beta}} ring form places that carbon's hydroxyl equatorial.",
   "back": "The equatorial position is less crowded, which is why beta-D-glucose predominates at equilibrium. Alpha and beta forms interconvert through the open-chain aldehyde in a process called mutarotation."
  },
  {
   "topicSlug": "mcat-biochemistry-foundations-mcat",
   "front": "The hydrophobic effect is driven mainly by {{c1::entropy}}: aggregation of nonpolar groups releases ordered {{c2::water}} molecules from clathrate-like shells.",
-  "back": "Burying hydrophobic surface increases the entropy of the solvent, which dominates the free energy of protein folding and membrane assembly. Trap: it is not a strong attraction between nonpolar groups themselves — van der Waals contacts are secondary."
+  "back": "Burying hydrophobic surface increases the entropy of the solvent, which dominates the free energy of protein folding and membrane assembly. Trap: it is not a strong attraction between nonpolar groups themselves; van der Waals contacts are secondary."
  },
  {
   "topicSlug": "mcat-biochemistry-foundations-mcat",
@@ -1753,11 +1753,11 @@
  {
   "topicSlug": "mcat-biochemistry-foundations-mcat",
   "front": "Trace the life cycle of cAMP: what makes it, what destroys it, and how do methylxanthines like caffeine perturb the system?",
-  "back": "Adenylyl cyclase (activated by Gs-alpha, inhibited by Gi) cyclizes ATP to cAMP, which activates PKA by binding its regulatory subunits; phosphodiesterase hydrolyzes cAMP to AMP, terminating the signal. Methylxanthines inhibit PDE, prolonging cAMP signaling — mimicking or amplifying glucagon/epinephrine effects."
+  "back": "Adenylyl cyclase (activated by Gs-alpha, inhibited by Gi) cyclizes ATP to cAMP, which activates PKA by binding its regulatory subunits; phosphodiesterase hydrolyzes cAMP to AMP, terminating the signal. Methylxanthines inhibit PDE, prolonging cAMP signaling: mimicking or amplifying glucagon/epinephrine effects."
  },
  {
   "topicSlug": "mcat-biochemistry-foundations-mcat",
-  "front": "Vitamin B12 works in exactly two human enzymes: {{c1::methylmalonyl-CoA mutase}} and {{c2::methionine synthase}} — the latter explains the folate {{c3::trap}}.",
+  "front": "Vitamin B12 works in exactly two human enzymes: {{c1::methylmalonyl-CoA mutase}} and {{c2::methionine synthase}}; the latter explains the folate {{c3::trap}}.",
   "back": "Without B12, folate accumulates as unusable 5-methyl-THF, so B12 deficiency mimics folate deficiency hematologically but adds neurologic degeneration (via methylmalonic acid and impaired methylation). Absorption requires intrinsic factor and terminal-ileum uptake; pernicious anemia is the classic cause."
  },
  {
@@ -1768,7 +1768,7 @@
  {
   "topicSlug": "mcat-biochemistry-foundations-mcat",
   "front": "What drives protein folding in water?",
-  "back": "The hydrophobic effect — nonpolar side chains bury in the core to avoid water, maximizing solvent entropy."
+  "back": "The hydrophobic effect: nonpolar side chains bury in the core to avoid water, maximizing solvent entropy."
  },
  {
   "topicSlug": "mcat-biochemistry-foundations-mcat",
@@ -1788,7 +1788,7 @@
  {
   "topicSlug": "mcat-biochemistry-foundations-mcat",
   "front": "What makes energetic coupling through a shared intermediate legitimate, and give the textbook glutamine example.",
-  "back": "Standard free energies of sequential reactions are additive, so an exergonic step can pay for an endergonic one if they share an intermediate on the same enzyme. Glutamine synthetase first forms glutamyl phosphate from ATP, then ammonia attacks it — direct ATP hydrolysis alone would just release heat."
+  "back": "Standard free energies of sequential reactions are additive, so an exergonic step can pay for an endergonic one if they share an intermediate on the same enzyme. Glutamine synthetase first forms glutamyl phosphate from ATP, then ammonia attacks it: direct ATP hydrolysis alone would just release heat."
  },
  {
   "topicSlug": "mcat-biochemistry-foundations-mcat",
@@ -1798,12 +1798,12 @@
  {
   "topicSlug": "mcat-biochemistry-foundations-mcat",
   "front": "Which hydroxylation reactions require vitamin C, and what is its chemical role there?",
-  "back": "Prolyl and lysyl hydroxylases in collagen maturation, plus dopamine beta-hydroxylase and carnitine synthesis; ascorbate keeps the enzymes' iron in the reduced Fe2+ state. Scurvy reflects unhydroxylated collagen that cannot form stable triple helices — bleeding gums, poor wound healing, corkscrew hairs."
+  "back": "Prolyl and lysyl hydroxylases in collagen maturation, plus dopamine beta-hydroxylase and carnitine synthesis; ascorbate keeps the enzymes' iron in the reduced Fe2+ state. Scurvy reflects unhydroxylated collagen that cannot form stable triple helices: bleeding gums, poor wound healing, corkscrew hairs."
  },
  {
   "topicSlug": "mcat-biochemistry-foundations-mcat",
   "front": "Why are digestive proteases and caspases made as zymogens, and what distinguishes this from phosphorylation control?",
-  "back": "Proteolytic activation is irreversible and often autocatalytic, providing an all-or-nothing switch with built-in amplification — appropriate for dangerous activities like protein digestion, clotting, and apoptosis. Phosphorylation is reversible and tunable; zymogen activation is a commitment, so it is guarded by inhibitors like SERPINs."
+  "back": "Proteolytic activation is irreversible and often autocatalytic, providing an all-or-nothing switch with built-in amplification: appropriate for dangerous activities like protein digestion, clotting, and apoptosis. Phosphorylation is reversible and tunable; zymogen activation is a commitment, so it is guarded by inhibitors like SERPINs."
  },
  {
   "topicSlug": "mcat-biochemistry-foundations-mcat",
@@ -1848,7 +1848,7 @@
  {
   "topicSlug": "mcat-biochemistry-lipid-metabolism-mcat",
   "front": "{{c1::Phospholipase $A_2$}} frees arachidonate; {{c2::COX}} yields prostaglandins/thromboxanes, {{c3::lipoxygenase}} yields leukotrienes.",
-  "back": "Corticosteroids act highest, inducing lipase inhibition (annexin) and blocking all branches; NSAIDs inhibit only COX, and aspirin does so irreversibly by acetylation. These C20 local hormones act briefly on nearby cells — contrast with true endocrine signaling."
+  "back": "Corticosteroids act highest, inducing lipase inhibition (annexin) and blocking all branches; NSAIDs inhibit only COX, and aspirin does so irreversibly by acetylation. These C20 local hormones act briefly on nearby cells: contrast with true endocrine signaling."
  },
  {
   "topicSlug": "mcat-biochemistry-lipid-metabolism-mcat",
@@ -1882,7 +1882,7 @@
  },
  {
   "topicSlug": "mcat-biochemistry-lipid-metabolism-mcat",
-  "front": "Beta-oxidation of fatty acids produces:",
+  "front": "Which three products does beta-oxidation of fatty acids produce?",
   "back": "**Acetyl-CoA, NADH, and $FADH_{2}$**\n\nβ-oxidation sequentially cleaves 2-carbon units from fatty acids as acetyl-CoA, generating NADH and $FADH_{2}$ in each cycle. These feed into the TCA cycle and ETC."
  },
  {
@@ -1893,17 +1893,17 @@
  {
   "topicSlug": "mcat-biochemistry-lipid-metabolism-mcat",
   "front": "Carnitine shuttle order: {{c1::CPT-1}} (outer membrane), {{c2::translocase}}, then {{c3::CPT-2}} regenerating acyl-CoA in the matrix.",
-  "back": "Long-chain acyl-CoAs cannot cross the inner membrane, so the acyl group rides on carnitine. Short and medium chains (under ~12 carbons) diffuse in without the shuttle — the key to understanding why MCAD deficiency is not rescued by carnitine."
+  "back": "Long-chain acyl-CoAs cannot cross the inner membrane, so the acyl group rides on carnitine. Short and medium chains (under ~12 carbons) diffuse in without the shuttle: the key to understanding why MCAD deficiency is not rescued by carnitine."
  },
  {
   "topicSlug": "mcat-biochemistry-lipid-metabolism-mcat",
-  "front": "Cholesterol in the plasma membrane:",
+  "front": "How does cholesterol in the plasma membrane affect membrane fluidity?",
   "back": "**Buffers fluidity across temperatures**\n\nRestrains movement at high temperature, prevents tight packing at low."
  },
  {
   "topicSlug": "mcat-biochemistry-lipid-metabolism-mcat",
   "front": "Chylomicrons: {{c1::apoB-48}} structural, {{c2::apoC-II}} activates LPL, {{c3::apoE}} mediates remnant uptake.",
-  "back": "They assemble in enterocytes, enter lymph via lacteals (bypassing first-pass portal circulation), and shrink as LPL strips fatty acids for tissues. ApoB-48 is the same gene as apoB-100, truncated by intestinal mRNA editing — a favorite molecular-biology crossover."
+  "back": "They assemble in enterocytes, enter lymph via lacteals (bypassing first-pass portal circulation), and shrink as LPL strips fatty acids for tissues. ApoB-48 is the same gene as apoB-100, truncated by intestinal mRNA editing: a favorite molecular-biology crossover."
  },
  {
   "topicSlug": "mcat-biochemistry-lipid-metabolism-mcat",
@@ -1933,7 +1933,7 @@
  {
   "topicSlug": "mcat-biochemistry-lipid-metabolism-mcat",
   "front": "FA synthesis: {{c1::cytosol}}, {{c2::NADPH}}, ACP carrier; beta-oxidation: {{c3::mitochondria}}, FAD/$NAD^+$, CoA carrier.",
-  "back": "The pathways are near mirror images separated by compartment, carrier, and redox currency, plus the malonyl-CoA/CPT-1 interlock. Synthesis peaks fed (insulin, citrate); oxidation peaks fasting (glucagon, AMPK) — expect discrete questions contrasting any one of these axes."
+  "back": "The pathways are near mirror images separated by compartment, carrier, and redox currency, plus the malonyl-CoA/CPT-1 interlock. Synthesis peaks fed (insulin, citrate); oxidation peaks fasting (glucagon, AMPK): expect discrete questions contrasting any one of these axes."
  },
  {
   "topicSlug": "mcat-biochemistry-lipid-metabolism-mcat",
@@ -1968,7 +1968,7 @@
  {
   "topicSlug": "mcat-biochemistry-lipid-metabolism-mcat",
   "front": "How does the SREBP-SCAP-Insig system sense cholesterol levels?",
-  "back": "When ER cholesterol is high, Insig pins the SCAP-SREBP complex in the ER. When cholesterol falls, SCAP escorts SREBP to the Golgi, where two proteases release the transcription-factor domain that enters the nucleus and induces HMG-CoA reductase and the LDL receptor — negative feedback via regulated proteolysis."
+  "back": "When ER cholesterol is high, Insig pins the SCAP-SREBP complex in the ER. When cholesterol falls, SCAP escorts SREBP to the Golgi, where two proteases release the transcription-factor domain that enters the nucleus and induces HMG-CoA reductase and the LDL receptor: negative feedback via regulated proteolysis."
  },
  {
   "topicSlug": "mcat-biochemistry-lipid-metabolism-mcat",
@@ -1979,7 +1979,7 @@
  {
   "topicSlug": "mcat-biochemistry-lipid-metabolism-mcat",
   "front": "In HDL, {{c1::LCAT}} (apoA-I-activated) esterifies cholesterol; {{c2::CETP}} trades cholesteryl esters to apoB particles.",
-  "back": "Nascent discoidal HDL accepts free cholesterol from cells via ABCA1; esterification drives it into the core, maturing the sphere. Delivery to the liver happens directly through SR-B1 or indirectly via CETP transfer to VLDL/LDL — the pathway that lets peripheral cholesterol reach bile."
+  "back": "Nascent discoidal HDL accepts free cholesterol from cells via ABCA1; esterification drives it into the core, maturing the sphere. Delivery to the liver happens directly through SR-B1 or indirectly via CETP transfer to VLDL/LDL: the pathway that lets peripheral cholesterol reach bile."
  },
  {
   "topicSlug": "mcat-biochemistry-lipid-metabolism-mcat",
@@ -1988,13 +1988,13 @@
  },
  {
   "topicSlug": "mcat-biochemistry-lipid-metabolism-mcat",
-  "front": "Insulin promotes lipid storage by:",
+  "front": "Through which enzyme effects does insulin promote lipid storage?",
   "back": "**Activating lipoprotein lipase and inhibiting hormone-sensitive lipase**\n\nThe anabolic fed-state signal."
  },
  {
   "topicSlug": "mcat-biochemistry-lipid-metabolism-mcat",
   "front": "Ketogenesis occurs only in {{c1::liver mitochondria}}, with {{c2::mitochondrial HMG-CoA synthase}} as the rate-limiting enzyme.",
-  "back": "Two acetyl-CoA condense (thiolase), HMG-CoA synthase adds a third, and HMG-CoA lyase releases acetoacetate. The cytosolic HMG-CoA synthase isoform belongs to cholesterol synthesis — compartment separation of the identical intermediate is a classic trap."
+  "back": "Two acetyl-CoA condense (thiolase), HMG-CoA synthase adds a third, and HMG-CoA lyase releases acetoacetate. The cytosolic HMG-CoA synthase isoform belongs to cholesterol synthesis: compartment separation of the identical intermediate is a classic trap."
  },
  {
   "topicSlug": "mcat-biochemistry-lipid-metabolism-mcat",
@@ -2009,12 +2009,12 @@
  {
   "topicSlug": "mcat-biochemistry-lipid-metabolism-mcat",
   "front": "Mechanistically, why does fasting (or diabetic) liver divert acetyl-CoA into ketones rather than the TCA cycle?",
-  "back": "Gluconeogenesis drains oxaloacetate, and the high NADH from beta-oxidation converts remaining OAA to malate, so citrate synthase is starved of its partner. Acetyl-CoA accumulates beyond TCA capacity and overflows into ketogenesis — supply-demand logic, not a hormonal switch per se."
+  "back": "Gluconeogenesis drains oxaloacetate, and the high NADH from beta-oxidation converts remaining OAA to malate, so citrate synthase is starved of its partner. Acetyl-CoA accumulates beyond TCA capacity and overflows into ketogenesis: supply-demand logic, not a hormonal switch per se."
  },
  {
   "topicSlug": "mcat-biochemistry-lipid-metabolism-mcat",
   "front": "Mitochondrial acetyl-CoA reaches the cytosol for fatty acid synthesis as {{c1::citrate}}, cleaved there by {{c2::ATP-citrate lyase}}.",
-  "back": "Acetyl-CoA cannot cross the inner membrane, so it condenses with OAA to citrate, exits, and is cleaved back at ATP cost. Citrate export happens when TCA flux is saturated — the same citrate that signals abundance also feeds and allosterically activates lipogenesis."
+  "back": "Acetyl-CoA cannot cross the inner membrane, so it condenses with OAA to citrate, exits, and is cleaved back at ATP cost. Citrate export happens when TCA flux is saturated: the same citrate that signals abundance also feeds and allosterically activates lipogenesis."
  },
  {
   "topicSlug": "mcat-biochemistry-lipid-metabolism-mcat",
@@ -2038,17 +2038,17 @@
  },
  {
   "topicSlug": "mcat-biochemistry-lipid-metabolism-mcat",
-  "front": "Phospholipids are amphipathic, meaning they have:",
+  "front": "What structural feature makes phospholipids amphipathic?",
   "back": "**A polar head and nonpolar tails**\n\nThis dual nature spontaneously forms bilayers in water."
  },
  {
   "topicSlug": "mcat-biochemistry-lipid-metabolism-mcat",
   "front": "Sphingolipids share a {{c1::ceramide}} core: + phosphocholine = {{c2::sphingomyelin}}; + sialylated sugars = {{c3::gangliosides}}.",
-  "back": "Ceramide is sphingosine plus an amide-linked fatty acid — note there is no glycerol backbone. Sphingomyelin enriches myelin and the outer plasma-membrane leaflet; glycosphingolipids on the cell surface form blood-group antigens and lipid-raft components."
+  "back": "Ceramide is sphingosine plus an amide-linked fatty acid: note there is no glycerol backbone. Sphingomyelin enriches myelin and the outer plasma-membrane leaflet; glycosphingolipids on the cell surface form blood-group antigens and lipid-raft components."
  },
  {
   "topicSlug": "mcat-biochemistry-lipid-metabolism-mcat",
-  "front": "Statins raise {{c1::SREBP-2}} activity in hepatocytes, upregulating {{c2::LDL receptors}} — the main mechanism lowering plasma LDL.",
+  "front": "Statins raise {{c1::SREBP-2}} activity in hepatocytes, upregulating {{c2::LDL receptors}}; the main mechanism lowering plasma LDL.",
   "back": "The direct synthesis block matters less than the compensatory response: cholesterol-starved hepatocytes activate SREBP-2, express more LDL receptors, and clear more LDL from blood. This is why statins fail in homozygous familial hypercholesterolemia, where functional receptors cannot be induced."
  },
  {
@@ -2059,7 +2059,7 @@
  {
   "topicSlug": "mcat-biochemistry-lipid-metabolism-mcat",
   "front": "Summarize insulin's coordinated lipid actions in the fed state versus the counter-regulatory fasting pattern.",
-  "back": "Fed: insulin activates ACC and adipose LPL, induces FAS and SREBP targets, and inhibits HSL and CPT-1 flux (via malonyl-CoA) — net storage. Fasting: glucagon/epinephrine and AMPK reverse each point, activating lipolysis and beta-oxidation and enabling hepatic ketogenesis. Each hormone hits multiple steps of the same pathway in the same direction."
+  "back": "Fed: insulin activates ACC and adipose LPL, induces FAS and SREBP targets, and inhibits HSL and CPT-1 flux (via malonyl-CoA); net storage. Fasting: glucagon/epinephrine and AMPK reverse each point, activating lipolysis and beta-oxidation and enabling hepatic ketogenesis. Each hormone hits multiple steps of the same pathway in the same direction."
  },
  {
   "topicSlug": "mcat-biochemistry-lipid-metabolism-mcat",
@@ -2069,7 +2069,7 @@
  {
   "topicSlug": "mcat-biochemistry-lipid-metabolism-mcat",
   "front": "The {{c1::beta-hydroxybutyrate}}/acetoacetate ratio mirrors mitochondrial {{c2::NADH}}; {{c3::acetone}} is exhaled unmetabolized.",
-  "back": "Beta-hydroxybutyrate dehydrogenase equilibrates the two main ketone bodies with the redox state, so heavy fat oxidation (high NADH) favors beta-hydroxybutyrate — which is technically not a ketone. Acetone from spontaneous acetoacetate decarboxylation gives the fruity breath of ketoacidosis."
+  "back": "Beta-hydroxybutyrate dehydrogenase equilibrates the two main ketone bodies with the redox state, so heavy fat oxidation (high NADH) favors beta-hydroxybutyrate, which is technically not a ketone. Acetone from spontaneous acetoacetate decarboxylation gives the fruity breath of ketoacidosis."
  },
  {
   "topicSlug": "mcat-biochemistry-lipid-metabolism-mcat",
@@ -2078,22 +2078,22 @@
  },
  {
   "topicSlug": "mcat-biochemistry-lipid-metabolism-mcat",
-  "front": "The Friedewald estimate is LDL = total cholesterol - HDL - {{c1::triglycerides}}/5, and it fails once triglycerides exceed about {{c2::400}} mg/dL.",
+  "front": "The Friedewald estimate is LDL = total cholesterol - HDL - {{c1::triglycerides}}/5, and it fails once that lipid exceeds about {{c2::400}} mg/dL.",
   "back": "Dividing triglycerides by five approximates VLDL cholesterol in mg/dL. Very high triglycerides or a nonfasting sample break that assumption, so LDL must then be measured directly."
  },
  {
   "topicSlug": "mcat-biochemistry-lipid-metabolism-mcat",
-  "front": "The primary product released in each cycle of beta-oxidation is:",
+  "front": "What is the primary product released in each cycle of beta-oxidation?",
   "back": "**Acetyl-CoA**\n\nEach beta-oxidation cycle cleaves a two-carbon unit from the fatty acyl chain as acetyl-CoA, while also producing NADH and FADH2."
  },
  {
   "topicSlug": "mcat-biochemistry-lipid-metabolism-mcat",
   "front": "Trace the VLDL to LDL conversion: what is removed, what remains, and which apolipoprotein persists throughout?",
-  "back": "Hepatic VLDL exports endogenous triacylglycerol; LPL removes TG to give IDL, and further TG loss (hepatic lipase) plus transfer of apoC/apoE back to HDL leaves cholesteryl ester-rich LDL. ApoB-100 stays throughout — one molecule per particle, and the sole ligand for the LDL receptor."
+  "back": "Hepatic VLDL exports endogenous triacylglycerol; LPL removes TG to give IDL, and further TG loss (hepatic lipase) plus transfer of apoC/apoE back to HDL leaves cholesteryl ester-rich LDL. ApoB-100 stays throughout: one molecule per particle, and the sole ligand for the LDL receptor."
  },
  {
   "topicSlug": "mcat-biochemistry-lipid-metabolism-mcat",
-  "front": "Trans fats are harmful partly because they:",
+  "front": "What effect do trans fats have on LDL and HDL levels?",
   "back": "**Raise LDL and lower HDL**\n\nTheir straight chains pack like saturated fats."
  },
  {
@@ -2126,7 +2126,7 @@
  {
   "topicSlug": "mcat-biochemistry-lipid-metabolism-mcat",
   "front": "What two extra enzymes are needed to beta-oxidize unsaturated fatty acids, and what is the energetic consequence?",
-  "back": "Enoyl-CoA isomerase repositions cis double bonds into the trans-2 configuration, and 2,4-dienoyl-CoA reductase (using NADPH) handles double bonds at even positions. Each preexisting double bond skips an acyl-CoA dehydrogenase step, so one fewer FADH2 is made — unsaturated fats yield slightly less ATP."
+  "back": "Enoyl-CoA isomerase repositions cis double bonds into the trans-2 configuration, and 2,4-dienoyl-CoA reductase (using NADPH) handles double bonds at even positions. Each preexisting double bond skips an acyl-CoA dehydrogenase step, so one fewer FADH2 is made: unsaturated fats yield slightly less ATP."
  },
  {
   "topicSlug": "mcat-biochemistry-lipid-metabolism-mcat",
@@ -2176,12 +2176,12 @@
  {
   "topicSlug": "mcat-biochemistry-lipid-metabolism-mcat",
   "front": "Why is complete oxidation of palmitate worth roughly 106 ATP, and what activation cost is already subtracted?",
-  "back": "Seven beta-oxidation cycles give 7 FADH2 and 7 NADH, plus 8 acetyl-CoA through the TCA cycle; using ~1.5 and ~2.5 ATP per FADH2/NADH yields ~108 ATP gross. Activation to palmitoyl-CoA spends ATP to AMP plus PPi — two phosphoanhydride bonds, hence about 106 net."
+  "back": "Seven beta-oxidation cycles give 7 FADH2 and 7 NADH, plus 8 acetyl-CoA through the TCA cycle; using ~1.5 and ~2.5 ATP per FADH2/NADH yields ~108 ATP gross. Activation to palmitoyl-CoA spends ATP to AMP plus PPi: two phosphoanhydride bonds, hence about 106 net."
  },
  {
   "topicSlug": "mcat-biochemistry-lipid-metabolism-mcat",
   "front": "Why must adipose tissue obtain glycerol 3-phosphate from glucose (or glyceroneogenesis) to re-esterify fatty acids?",
-  "back": "Adipocytes lack glycerol kinase, so the glycerol released by lipolysis cannot be reused locally; G3P must come from glycolytic DHAP or, in fasting, from glyceroneogenesis via PEPCK. This makes triglyceride storage partly glucose-dependent — a link exploited by insulin's promotion of adipose glucose uptake."
+  "back": "Adipocytes lack glycerol kinase, so the glycerol released by lipolysis cannot be reused locally; G3P must come from glycolytic DHAP or, in fasting, from glyceroneogenesis via PEPCK. This makes triglyceride storage partly glucose-dependent: a link exploited by insulin's promotion of adipose glucose uptake."
  },
  {
   "topicSlug": "mcat-general-chemistry-acid-base-equilibrium-mcat",
@@ -2230,12 +2230,12 @@
  },
  {
   "topicSlug": "mcat-general-chemistry-titrations-equilibrium-mcat",
-  "front": "Adding a common ion to a saturated solution:",
+  "front": "How does adding a common ion to a saturated solution affect solubility?",
   "back": "**Decreases solubility**\n\nLe Chatelier shifts toward the solid; $K_{sp}$ is a constant at fixed temperature."
  },
  {
   "topicSlug": "mcat-general-chemistry-titrations-equilibrium-mcat",
-  "front": "Adding an inert gas at constant volume:",
+  "front": "How does adding an inert gas at constant volume affect a gas-phase equilibrium?",
   "back": "**Does not shift the equilibrium**\n\nPartial pressures of the reacting species are unchanged."
  },
  {
@@ -2280,7 +2280,7 @@
  },
  {
   "topicSlug": "mcat-general-chemistry-acid-base-equilibrium-mcat",
-  "front": "Autoionization of water produces:",
+  "front": "Which ions does the autoionization of water produce?",
   "back": "**$H_{3}O^{+}$ and $OH^{-}$**\n\nWater is amphoteric, acting as both acid and base."
  },
  {
@@ -2305,7 +2305,7 @@
  },
  {
   "topicSlug": "mcat-general-chemistry-acid-base-equilibrium-mcat",
-  "front": "Complex ion formation is a Lewis acid-base reaction where the metal is the {{c1::Lewis acid}} and the ligand is the {{c2::Lewis base}}.",
+  "front": "Complex ion formation is a coordinate covalent bonding reaction where the metal is the {{c1::Lewis acid}} and the ligand is the {{c2::Lewis base}}.",
   "back": "Ligands donate a lone pair into empty metal orbitals. This is why $NH_3$, $CN^-$, and $OH^-$ are the classic solubilizing ligands tested on the MCAT."
  },
  {
@@ -2375,7 +2375,7 @@
  },
  {
   "topicSlug": "mcat-general-chemistry-acid-base-equilibrium-mcat",
-  "front": "In a solution of an acid and its conjugate base, the {{c1::conjugate base}} predominates whenever the pH is above the $pK_a$.",
+  "front": "In a buffer of a weak acid and its salt, the {{c1::conjugate base}} predominates whenever the pH is above the $pK_a$.",
   "back": "Above the $pK_a$ the deprotonated form wins; below it the protonated form does. This single rule handles amino acid charge states, drug absorption, and buffer composition alike."
  },
  {
@@ -2436,7 +2436,7 @@
  {
   "topicSlug": "mcat-general-chemistry-titrations-equilibrium-mcat",
   "front": "What is the pH at the equivalence point of a weak acid–strong base titration?",
-  "back": "Greater than 7 — only the conjugate base remains, and it hydrolyzes water."
+  "back": "Greater than 7, only the conjugate base remains, and it hydrolyzes water."
  },
  {
   "topicSlug": "mcat-general-chemistry-acid-base-equilibrium-mcat",
@@ -2446,7 +2446,7 @@
  {
   "topicSlug": "mcat-general-chemistry-titrations-equilibrium-mcat",
   "front": "What is true at the half-equivalence point?",
-  "back": "$[HA] = [A^{-}]$, so $pH = pK_a$ — the most useful point for reading $pK_a$ off a titration curve."
+  "back": "$[HA] = [A^{-}]$, so $pH = pK_a$: the most useful point for reading $pK_a$ off a titration curve."
  },
  {
   "topicSlug": "mcat-general-chemistry-acid-base-equilibrium-mcat",
@@ -2505,7 +2505,7 @@
  },
  {
   "topicSlug": "mcat-general-chemistry-spectra-nuclear-mcat",
-  "front": "A photon ejects an electron only above a threshold frequency. This shows:",
+  "front": "A photon ejects an electron only above a threshold frequency. What does this show about energy?",
   "back": "**Energy is quantized ($E = h\\nu$)**\n\nPhotoelectric effect: one photon of energy $h\\nu$ must exceed the work function; intensity changes count, not energy."
  },
  {
@@ -2530,7 +2530,7 @@
  },
  {
   "topicSlug": "mcat-general-chemistry-spectra-nuclear-mcat",
-  "front": "An emission spectrum line results from an electron:",
+  "front": "What must an electron do to produce a line in an emission spectrum?",
   "back": "**Dropping to a lower energy level**\n\nEnergy released equals $\\Delta E = h\\nu$."
  },
  {
@@ -2735,7 +2735,7 @@
  },
  {
   "topicSlug": "mcat-general-chemistry-spectra-nuclear-mcat",
-  "front": "The Heisenberg uncertainty principle states you cannot simultaneously know:",
+  "front": "According to the Heisenberg uncertainty principle, which two quantities cannot be known precisely at the same time?",
   "back": "**Position and momentum precisely**\n\nMotivates the probabilistic orbital model."
  },
  {
@@ -2845,7 +2845,7 @@
  },
  {
   "topicSlug": "mcat-general-chemistry-energy-mechanisms-mcat",
-  "front": "A heterogeneous catalyst is one that:",
+  "front": "What defines a heterogeneous catalyst?",
   "back": "**Is in a different phase than the reactants**\n\nA solid catalyst with gaseous reactants, as in a catalytic converter."
  },
  {
@@ -2870,7 +2870,7 @@
  },
  {
   "topicSlug": "mcat-general-chemistry-energy-mechanisms-mcat",
-  "front": "A reaction intermediate:",
+  "front": "What defines a reaction intermediate?",
   "back": "**Is produced then consumed, never appearing in the overall equation**\n\nIntermediates sit in energy wells between transition states and cancel when steps are summed."
  },
  {
@@ -2920,7 +2920,7 @@
  },
  {
   "topicSlug": "mcat-general-chemistry-kinetics-mcat",
-  "front": "Doubling [A] doubles the rate. The order in A is:",
+  "front": "Doubling [A] doubles the rate. What is the reaction order in A?",
   "back": "**First**\n\n$2^{1} = 2$."
  },
  {
@@ -2930,7 +2930,7 @@
  },
  {
   "topicSlug": "mcat-general-chemistry-energy-mechanisms-mcat",
-  "front": "Enzymes are biological catalysts that:",
+  "front": "How do enzymes, as biological catalysts, speed up reactions?",
   "back": "**Lower $E_a$ without being consumed**\n\nThey accelerate forward and reverse rates equally."
  },
  {
@@ -2950,7 +2950,7 @@
  },
  {
   "topicSlug": "mcat-general-chemistry-kinetics-mcat",
-  "front": "For a zero-order reaction, half-life:",
+  "front": "For a zero-order reaction, what does the half-life depend on?",
   "back": "**Depends on initial concentration**\n\n$t_{1/2} = [A]_0/(2k)$."
  },
  {
@@ -2971,7 +2971,7 @@
  {
   "topicSlug": "mcat-general-chemistry-kinetics-mcat",
   "front": "Give the first-order half-life formula.",
-  "back": "$t_{1/2} = \\frac{0.693}{k}$ — independent of starting concentration."
+  "back": "$t_{1/2} = \\frac{0.693}{k}$: independent of starting concentration."
  },
  {
   "topicSlug": "mcat-general-chemistry-energy-mechanisms-mcat",
@@ -3070,8 +3070,8 @@
  },
  {
   "topicSlug": "mcat-general-chemistry-kinetics-mcat",
-  "front": "The units of $k$ are {{c1::$s^{-1}$}} for a first-order reaction and {{c2::$M^{-1}s^{-1}$}} for a second-order reaction.",
-  "back": "In general $k$ carries units of $M^{1-n}s^{-1}$. Because rate itself is always $M/s$, being handed the units of $k$ silently tells you the overall order."
+  "front": "The units of $k$ are {{c1::$\\text{s}^{-1}$}} for a first-order reaction and {{c2::$M^{-1}s^{-1}$}} for a second-order reaction.",
+  "back": "In general $k$ carries units of $M^{1-n}s^{-1}$. Because rate itself is always $\\text{M/s}$, being handed the units of $k$ silently tells you the overall order."
  },
  {
   "topicSlug": "mcat-general-chemistry-kinetics-mcat",
@@ -3091,7 +3091,7 @@
  {
   "topicSlug": "mcat-general-chemistry-energy-mechanisms-mcat",
   "front": "What determines the experimental rate law?",
-  "back": "The rate-determining (slowest) step, plus any fast equilibria preceding it — not the balanced overall equation."
+  "back": "The rate-determining (slowest) step, plus any fast equilibria preceding it, not the balanced overall equation."
  },
  {
   "topicSlug": "mcat-general-chemistry-energy-mechanisms-mcat",
@@ -3160,7 +3160,7 @@
  },
  {
   "topicSlug": "mcat-general-chemistry-mcat",
-  "front": "As bond order increases, bond length {{c1::decreases}} and bond energy {{c2::increases}}.",
+  "front": "As bond order rises, bond length {{c1::decreases}} and bond energy {{c2::increases}}.",
   "back": "A triple bond is shorter and stronger than a double, which beats a single. Pi bonds also lock rotation, because the overlapping p orbitals must stay parallel, which is what creates cis and trans isomers."
  },
  {
@@ -3210,7 +3210,7 @@
  },
  {
   "topicSlug": "mcat-general-chemistry-mcat",
-  "front": "First ionization energy is LOWEST for:",
+  "front": "Which element has the LOWEST first ionization energy?",
   "back": "**$Cs$**\n\nIE decreases down a group; Cs has the most shielded, farthest valence electron."
  },
  {
@@ -3244,7 +3244,7 @@
   "topicSlug": "mcat-general-chemistry-mcat",
   "front": "How do the four quantum numbers describe an electron?",
   "back": "**n** (principal) = energy level/shell (1, 2, 3...)\n**l** (azimuthal) = subshell shape (0=s, 1=p, 2=d, 3=f)\n**$m_l$** (magnetic) = orbital orientation (−l to +l)\n**$m_s$** (spin) = +½ or −½\n\nPauli exclusion: no two electrons share all four.",
-  "hint": "n, l, ml, ms — shell, shape, orientation, spin."
+  "hint": "n, l, ml, ms: shell, shape, orientation, spin."
  },
  {
   "topicSlug": "mcat-general-chemistry-mcat",
@@ -3399,7 +3399,7 @@
  {
   "topicSlug": "mcat-general-chemistry-mcat",
   "front": "What are the relationships between Ka, pKa, and acid strength?",
-  "back": "$pK_a = -\\log K_a$, so a **lower $pK_a$ means a larger $K_a$ and a stronger acid** — and a correspondingly **weaker** conjugate base.\n\nEach 1-unit drop in $pK_a$ is a 10-fold larger $K_a$. Strong acids (HCl, $\\text{H}_2\\text{SO}_4$) have $pK_a < 0$; a carboxylic acid is ~4.8, an ammonium ~9-10.",
+  "back": "$pK_a = -\\log K_a$, so a **lower $pK_a$ means a larger $K_a$ and a stronger acid**: and a correspondingly **weaker** conjugate base.\n\nEach 1-unit drop in $pK_a$ is a 10-fold larger $K_a$. Strong acids (HCl, $\\text{H}_2\\text{SO}_4$) have $pK_a < 0$; a carboxylic acid is ~4.8, an ammonium ~9-10.",
   "hint": "Smaller pKa = stronger acid. pH = pKa at half-equivalence."
  },
  {
@@ -3534,7 +3534,7 @@
  },
  {
   "topicSlug": "mcat-general-chemistry-solutions-gases-mcat",
-  "front": "Away from STP you must use {{c1::$n = PV/RT$}}; the 22.4 L per mole shortcut is valid only at {{c2::STP}}.",
+  "front": "Under general conditions you must use {{c1::$n = PV/RT$}}; the 22.4 L per mole shortcut is valid only at {{c2::STP}}.",
   "back": "Temperature must be in kelvin and R chosen to match the pressure units. Assuming 22.4 L per mole at body temperature or at elevated pressure is a frequent error in gas stoichiometry items."
  },
  {
@@ -3664,13 +3664,13 @@
  },
  {
   "topicSlug": "mcat-general-chemistry-solutions-gases-mcat",
-  "front": "In a redox reaction, the oxidizing agent:",
+  "front": "In a redox reaction, what happens to the oxidizing agent itself?",
   "back": "**Is itself reduced**\n\nIt accepts electrons from the species being oxidized."
  },
  {
   "topicSlug": "mcat-general-chemistry-solutions-gases-mcat",
   "front": "In an electrochemical cell, which process occurs at the cathode?",
-  "back": "**Reduction**\n\nReduction always occurs at the cathode. Remember \"An Ox, Red Cat\" — Anode = Oxidation, Cathode = Reduction."
+  "back": "**Reduction**\n\nReduction always occurs at the cathode. Remember \"An Ox, Red Cat\": Anode = Oxidation, Cathode = Reduction."
  },
  {
   "topicSlug": "mcat-general-chemistry-solutions-gases-mcat",
@@ -3694,7 +3694,7 @@
  },
  {
   "topicSlug": "mcat-general-chemistry-solutions-gases-mcat",
-  "front": "Molality differs from molarity because it uses:",
+  "front": "How does molality differ from molarity in what it divides moles of solute by?",
   "back": "**kg of solvent, not L of solution**\n\nMolality (mol/kg solvent) is temperature-independent since mass does not expand."
  },
  {
@@ -3740,7 +3740,7 @@
  {
   "topicSlug": "mcat-general-chemistry-solutions-gases-mcat",
   "front": "State the dilution equation.",
-  "back": "$M_1V_1 = M_2V_2$ — moles of solute are conserved when solvent is added."
+  "back": "$M_1V_1 = M_2V_2$: moles of solute are conserved when solvent is added."
  },
  {
   "topicSlug": "mcat-general-chemistry-solutions-gases-mcat",
@@ -3790,7 +3790,7 @@
  {
   "topicSlug": "mcat-general-chemistry-stoichiometry-mcat",
   "front": "What is the molar volume of an ideal gas at STP?",
-  "back": "22.4 L/mol at 0°C and 1 atm — independent of gas identity."
+  "back": "22.4 L/mol at 0°C and 1 atm: independent of gas identity."
  },
  {
   "topicSlug": "mcat-general-chemistry-stoichiometry-mcat",
@@ -3889,7 +3889,7 @@
  },
  {
   "topicSlug": "mcat-general-chemistry-thermodynamics-mcat",
-  "front": "Enthalpy of reaction from bond energies equals:",
+  "front": "How is the enthalpy of reaction calculated from bond energies?",
   "back": "**Bonds broken minus bonds formed**\n\nBreaking costs energy (positive), forming releases it (negative)."
  },
  {
@@ -3969,7 +3969,7 @@
  },
  {
   "topicSlug": "mcat-general-chemistry-thermodynamics-mcat",
-  "front": "If $\\Delta G^\\circ$ is positive, then $K$ is:",
+  "front": "If $\\Delta G^\\circ$ is positive, what is the value of $K$ relative to 1?",
   "back": "**Less than 1**\n\n$\\Delta G^\\circ = -RT\\ln K$; positive $\\Delta G^\\circ$ means $\\ln K < 0$, so $K < 1$ (reactant-favored)."
  },
  {
@@ -4059,7 +4059,7 @@
  },
  {
   "topicSlug": "mcat-general-chemistry-thermodynamics-mcat",
-  "front": "The first law of thermodynamics states:",
+  "front": "What does the first law of thermodynamics state?",
   "back": "**$\\Delta U = q - w$, with $w$ the work done BY the system; energy is conserved**\n\nEnergy changes form but is neither created nor destroyed. Chemistry texts often write $\\Delta U = q + w$ with $w$ the work done ON the system: the same law with the sign of $w$ flipped."
  },
  {
@@ -4100,12 +4100,12 @@
  {
   "topicSlug": "mcat-general-chemistry-thermodynamics-mcat",
   "front": "What is the sign of $\\Delta S$ for a gas condensing?",
-  "back": "Negative — the system becomes more ordered as positional freedom is lost."
+  "back": "Negative: the system becomes more ordered as positional freedom is lost."
  },
  {
   "topicSlug": "mcat-general-chemistry-thermodynamics-mcat",
   "front": "When is a reaction spontaneous at ALL temperatures?",
-  "back": "When $\\Delta H < 0$ and $\\Delta S > 0$ — both terms drive $\\Delta G$ negative."
+  "back": "When $\\Delta H < 0$ and $\\Delta S > 0$: both terms drive $\\Delta G$ negative."
  },
  {
   "topicSlug": "mcat-general-chemistry-thermodynamics-mcat",
@@ -4335,7 +4335,7 @@
  {
   "topicSlug": "mcat-lab-methods-spectroscopy-assays-mcat",
   "front": "State Beer's law.",
-  "back": "$A = \\varepsilon lc$ — absorbance is linear in path length and concentration, enabling spectrophotometric quantification."
+  "back": "$A = \\varepsilon lc$: absorbance is linear in path length and concentration, enabling spectrophotometric quantification."
  },
  {
   "topicSlug": "mcat-lab-methods-mcat",
@@ -4370,12 +4370,12 @@
  {
   "topicSlug": "mcat-lab-methods-mcat",
   "front": "What does gel electrophoresis separate by, and which way does DNA move?",
-  "back": "By size — smaller fragments travel farther. DNA is uniformly negative, so it migrates toward the positive electrode."
+  "back": "By size: smaller fragments travel farther. DNA is uniformly negative, so it migrates toward the positive electrode."
  },
  {
   "topicSlug": "mcat-lab-methods-mcat",
   "front": "What does SDS-PAGE separate by?",
-  "back": "Molecular weight only — SDS denatures proteins and imparts uniform negative charge, masking native charge and shape."
+  "back": "Molecular weight only: SDS denatures proteins and imparts uniform negative charge, masking native charge and shape."
  },
  {
   "topicSlug": "mcat-lab-methods-mcat",
@@ -4385,12 +4385,12 @@
  {
   "topicSlug": "mcat-lab-methods-mcat",
   "front": "What is the principle of size-exclusion chromatography?",
-  "back": "Large molecules elute FIRST — they cannot enter the porous beads and take a shorter path."
+  "back": "Large molecules elute FIRST: they cannot enter the porous beads and take a shorter path."
  },
  {
   "topicSlug": "mcat-lab-methods-spectroscopy-assays-mcat",
   "front": "What key reagent makes PCR possible?",
-  "back": "Taq polymerase — heat-stable, so it survives the ~95°C denaturation step of each cycle."
+  "back": "Taq polymerase: heat-stable, so it survives the ~95°C denaturation step of each cycle."
  },
  {
   "topicSlug": "mcat-lab-methods-spectroscopy-assays-mcat",
@@ -4464,7 +4464,7 @@
  },
  {
   "topicSlug": "mcat-organic-chemistry-carbonyls-mcat",
-  "front": "A Grignard reagent (RMgBr) reacts with a ketone followed by acid workup to produce:",
+  "front": "What does a Grignard reagent (RMgBr) produce when it reacts with a ketone followed by acid workup?",
   "back": "**A tertiary alcohol**\n\nGrignard reagents add to ketones (which already have two C substituents on the carbonyl carbon), producing a tertiary alcohol after protonation."
  },
  {
@@ -4499,7 +4499,7 @@
  },
  {
   "topicSlug": "mcat-organic-chemistry-carbonyls-mcat",
-  "front": "Amide hydrolysis requires:",
+  "front": "What conditions does amide hydrolysis require?",
   "back": "**Strong acid or base and heat**\n\nAmides are the most stable acyl derivatives, which is why proteins persist."
  },
  {
@@ -4650,7 +4650,7 @@
  },
  {
   "topicSlug": "mcat-organic-chemistry-carbonyls-mcat",
-  "front": "The thermodynamic enolate is formed using:",
+  "front": "What conditions are used to form the thermodynamic enolate?",
   "back": "**A weaker base at higher temperature with reversibility**\n\nIt is the more substituted, more stable enolate."
  },
  {
@@ -4697,7 +4697,7 @@
  {
   "topicSlug": "mcat-organic-chemistry-carbonyls-mcat",
   "front": "What is saponification?",
-  "back": "Base-promoted ester hydrolysis — hydroxide is consumed stoichiometrically, not catalytic — giving a carboxylate salt plus an alcohol.\n\nWith a triglyceride it gives soap (fatty acid salts) plus glycerol. It is irreversible because the product carboxylate is deprotonated and no longer electrophilic."
+  "back": "Base-promoted ester hydrolysis (hydroxide is consumed stoichiometrically, not catalytic) giving a carboxylate salt plus an alcohol.\n\nWith a triglyceride it gives soap (fatty acid salts) plus glycerol. It is irreversible because the product carboxylate is deprotonated and no longer electrophilic."
  },
  {
   "topicSlug": "mcat-organic-chemistry-carbonyls-mcat",
@@ -4734,7 +4734,7 @@
  {
   "topicSlug": "mcat-organic-chemistry-carbonyls-mcat",
   "front": "Which is more reactive toward nucleophilic addition: aldehyde or ketone?",
-  "back": "Aldehyde — less steric hindrance and only one electron-donating alkyl group."
+  "back": "Aldehyde: less steric hindrance and only one electron-donating alkyl group."
  },
  {
   "topicSlug": "mcat-organic-chemistry-carbonyls-mcat",
@@ -4749,7 +4749,7 @@
  {
   "topicSlug": "mcat-organic-chemistry-carbonyls-mcat",
   "front": "Why do $\\beta$-keto acids decarboxylate easily?",
-  "back": "A cyclic six-membered transition state lets $CO_{2}$ leave with the enol stabilizing the product — seen in the citric acid cycle."
+  "back": "A cyclic six-membered transition state lets $CO_{2}$ leave with the enol stabilizing the product: seen in the citric acid cycle."
  },
  {
   "topicSlug": "mcat-organic-chemistry-carbonyls-mcat",
@@ -4818,7 +4818,7 @@
  },
  {
   "topicSlug": "mcat-organic-chemistry-functional-groups-mcat",
-  "front": "A hemiacetal forms from an aldehyde plus:",
+  "front": "What does an aldehyde react with to form a hemiacetal?",
   "back": "**One equivalent of alcohol**\n\nA second alcohol gives the full acetal."
  },
  {
@@ -5016,11 +5016,11 @@
  {
   "topicSlug": "mcat-organic-chemistry-functional-groups-mcat",
   "front": "Rank acidity: phenol, ethanol, acetic acid.",
-  "back": "**Acetic acid > phenol > ethanol**\n\n$pK_a$ ~5, ~10, ~16 — resonance stabilization of the conjugate base drives the order."
+  "back": "**Acetic acid > phenol > ethanol**\n\n$pK_a$ ~5, ~10, ~16: resonance stabilization of the conjugate base drives the order."
  },
  {
   "topicSlug": "mcat-organic-chemistry-functional-groups-mcat",
-  "front": "Rank reactivity toward nucleophilic acyl substitution (most to least):",
+  "front": "How do acid chlorides, anhydrides, esters, and amides rank in reactivity toward nucleophilic acyl substitution, from most to least?",
   "back": "**Acid chloride > anhydride > ester > amide**\n\nBetter leaving groups and less donation into the carbonyl mean higher reactivity; amide N donates strongly, making it least reactive."
  },
  {
@@ -5074,7 +5074,7 @@
   "topicSlug": "mcat-organic-chemistry-functional-groups-mcat",
   "front": "What functional groups result from oxidizing 1° vs 2° vs 3° alcohols?",
   "back": "**1° alcohol** → aldehyde (PCC) → carboxylic acid (strong oxidant).\n**2° alcohol** → ketone.\n**3° alcohol** → **no reaction** (no H on the carbinol carbon to remove).",
-  "hint": "3° alcohols can't be oxidized — no alpha-H on the C–OH carbon."
+  "hint": "3° alcohols can't be oxidized: no alpha-H on the C–OH carbon."
  },
  {
   "topicSlug": "mcat-organic-chemistry-functional-groups-mcat",
@@ -5119,7 +5119,7 @@
  {
   "topicSlug": "mcat-organic-chemistry-functional-groups-mcat",
   "front": "Which functional groups can hydrogen-bond, and how does that show up in boiling points?",
-  "back": "O-H and N-H groups (alcohols, carboxylic acids, amines, amides) donate H-bonds — highest boiling points. Carbonyls and ethers only ACCEPT H-bonds (intermediate). Alkanes/alkenes cannot H-bond (lowest)."
+  "back": "O-H and N-H groups (alcohols, carboxylic acids, amines, amides) donate H-bonds: highest boiling points. Carbonyls and ethers only ACCEPT H-bonds (intermediate). Alkanes/alkenes cannot H-bond (lowest)."
  },
  {
   "topicSlug": "mcat-organic-chemistry-functional-groups-mcat",
@@ -5188,7 +5188,7 @@
  },
  {
   "topicSlug": "mcat-organic-chemistry-mcat",
-  "front": "A racemic mixture:",
+  "front": "What is the composition and optical activity of a racemic mixture?",
   "back": "**Is 50:50 enantiomers and optically inactive**\n\nEqual and opposite rotations cancel, giving zero net optical rotation."
  },
  {
@@ -5203,13 +5203,8 @@
  },
  {
   "topicSlug": "mcat-organic-chemistry-mcat",
-  "front": "An ester results from a carboxylic acid plus:",
+  "front": "What does a carboxylic acid react with to form an ester?",
   "back": "**An alcohol**\n\nFischer esterification, acid-catalyzed and reversible."
- },
- {
-  "topicSlug": "mcat-organic-chemistry-mcat",
-  "front": "An SN2 reaction is favored by which combination of conditions?",
-  "back": "**Primary substrate, strong nucleophile, polar aprotic solvent**\n\nSN2 reactions are favored by primary (unhindered) substrates, strong nucleophiles, and polar aprotic solvents (like DMSO, acetone) that don't solvate the nucleophile."
  },
  {
   "topicSlug": "mcat-organic-chemistry-mcat",
@@ -5313,7 +5308,7 @@
  },
  {
   "topicSlug": "mcat-organic-chemistry-mcat",
-  "front": "Markovnikov's rule states that in HX addition to an alkene:",
+  "front": "According to Markovnikov's rule, where does H add in HX addition to an alkene?",
   "back": "**H adds to the less substituted carbon**\n\nMarkovnikov's rule: the hydrogen adds to the carbon with more hydrogens (less substituted), and X adds to the more substituted carbon, forming the more stable carbocation intermediate."
  },
  {
@@ -5484,7 +5479,7 @@
  {
   "topicSlug": "mcat-organic-chemistry-mcat",
   "front": "Why is an amide the least reactive acyl derivative?",
-  "back": "The nitrogen lone pair donates strongly into the carbonyl, and $NH_{2}^{-}$ is a terrible leaving group — which is why peptide bonds are stable."
+  "back": "The nitrogen lone pair donates strongly into the carbonyl, and $NH_{2}^{-}$ is a terrible leaving group, which is why peptide bonds are stable."
  },
  {
   "topicSlug": "mcat-organic-chemistry-sn1-sn2-e1-e2-mcat",
@@ -5523,7 +5518,7 @@
  },
  {
   "topicSlug": "mcat-organic-chemistry-sn1-sn2-e1-e2-mcat",
-  "front": "A carbocation rearrangement occurs to:",
+  "front": "Why does a carbocation rearrangement occur?",
   "back": "**Form a more stable cation via hydride or methyl shift**\n\nPossible in SN1/E1 but not SN2/E2, which avoid free cations."
  },
  {
@@ -5693,7 +5688,7 @@
  },
  {
   "topicSlug": "mcat-organic-chemistry-sn1-sn2-e1-e2-mcat",
-  "front": "Polar aprotic solvents (DMSO, acetone) favor:",
+  "front": "Which substitution mechanism do polar aprotic solvents (DMSO, acetone) favor?",
   "back": "**SN2**\n\nThey solvate cations but leave the nucleophile \"naked\" and highly reactive."
  },
  {
@@ -5754,7 +5749,7 @@
  {
   "topicSlug": "mcat-organic-chemistry-sn1-sn2-e1-e2-mcat",
   "front": "What distinguishes a good leaving group, and rank common ones.",
-  "back": "A **good leaving group** is a weak base — the conjugate base of a strong acid, stable while carrying the negative charge.\n\nBest → worst: tosylate/mesylate $\\approx \\text{I}^- > \\text{Br}^- > \\text{Cl}^- \\gg \\text{F}^- \\gg \\text{OH}^-, \\text{NH}_2^-$.\n\n$\\text{OH}^-$ is poor: protonate it (or convert the alcohol to a tosylate) before substitution.",
+  "back": "A **good leaving group** is a weak base: the conjugate base of a strong acid, stable while carrying the negative charge.\n\nBest → worst: tosylate/mesylate $\\approx \\text{I}^- > \\text{Br}^- > \\text{Cl}^- \\gg \\text{F}^- \\gg \\text{OH}^-, \\text{NH}_2^-$.\n\n$\\text{OH}^-$ is poor: protonate it (or convert the alcohol to a tosylate) before substitution.",
   "hint": "Weak base = good leaving group. Iodide is the best halide."
  },
  {
@@ -5765,7 +5760,7 @@
  {
   "topicSlug": "mcat-organic-chemistry-sn1-sn2-e1-e2-mcat",
   "front": "What makes a good leaving group?",
-  "back": "A weak base — the conjugate of a strong acid. $I^{-} > Br^{-} > Cl^{-} \\gg F^{-}$; $OH^{-}$ is poor unless protonated."
+  "back": "A weak base: the conjugate of a strong acid. $I^{-} > Br^{-} > Cl^{-} \\gg F^{-}$; $OH^{-}$ is poor unless protonated."
  },
  {
   "topicSlug": "mcat-organic-chemistry-sn1-sn2-e1-e2-mcat",
@@ -5874,8 +5869,8 @@
  },
  {
   "topicSlug": "mcat-organic-chemistry-spectroscopy-mcat",
-  "front": "A sharp narrow peak near {{c1::2250}} $cm^{-1}$ indicates a {{c1::nitrile, $C\\equiv N$}}.",
-  "back": "Terminal alkynes appear near 2100-2260 $cm^{-1}$ but come with a sharp alkyne C-H just above 3300. The 2100-2300 window is otherwise nearly empty, so any peak there is diagnostic."
+  "front": "A sharp narrow peak near {{c1::2250}} $\\text{cm}^{-1}$ indicates a {{c1::nitrile, $C\\equiv N$}}.",
+  "back": "Terminal alkynes appear near 2100-2260 $\\text{cm}^{-1}$ but come with a sharp alkyne C-H just above 3300. The 2100-2300 window is otherwise nearly empty, so any peak there is diagnostic."
  },
  {
   "topicSlug": "mcat-organic-chemistry-spectroscopy-mcat",
@@ -5884,8 +5879,8 @@
  },
  {
   "topicSlug": "mcat-organic-chemistry-spectroscopy-mcat",
-  "front": "Alcohol O-H stretches near {{c1::3200-3600}} $cm^{-1}$; carboxylic acid O-H spans {{c1::2500-3300}} $cm^{-1}$.",
-  "back": "Hydrogen bonding broadens both. The acid's band is so wide it rides over the C-H region as a hump, and it always comes paired with a strong C=O near 1710 $cm^{-1}$."
+  "front": "Alcohol O-H stretches near {{c1::3200-3600}} $\\text{cm}^{-1}$; carboxylic acid O-H spans {{c1::2500-3300}} $\\text{cm}^{-1}$.",
+  "back": "Hydrogen bonding broadens both. The acid's band is so wide it rides over the C-H region as a hump, and it always comes paired with a strong C=O near 1710 $\\text{cm}^{-1}$."
  },
  {
   "topicSlug": "mcat-organic-chemistry-spectroscopy-mcat",
@@ -5905,7 +5900,7 @@
  {
   "topicSlug": "mcat-organic-chemistry-spectroscopy-mcat",
   "front": "Conjugation {{c1::lowers}} a carbonyl's IR frequency; small-ring strain {{c1::raises}} it.",
-  "back": "Conjugation gives the C=O partial single-bond character, dropping it by roughly 20-40 $cm^{-1}$. Ring strain increases s-character and stiffens the bond, so cyclopentanone sits near 1745 and cyclobutanone near 1780 $cm^{-1}$."
+  "back": "Conjugation gives the C=O partial single-bond character, dropping it by roughly 20-40 $\\text{cm}^{-1}$. Ring strain increases s-character and stiffens the bond, so cyclopentanone sits near 1745 and cyclobutanone near 1780 $\\text{cm}^{-1}$."
  },
  {
   "topicSlug": "mcat-organic-chemistry-spectroscopy-mcat",
@@ -5955,7 +5950,7 @@
  {
   "topicSlug": "mcat-organic-chemistry-spectroscopy-mcat",
   "front": "How does IR separate an ester, a ketone, and an amide?",
-  "back": "Ester C=O near 1740 $cm^{-1}$ plus a strong C-O near 1200; ketone near 1715; amide near 1650 with N-H stretches. Higher wavenumber means a stiffer carbonyl bond."
+  "back": "Ester C=O near 1740 $\\text{cm}^{-1}$ plus a strong C-O near 1200; ketone near 1715; amide near 1650 with N-H stretches. Higher wavenumber means a stiffer carbonyl bond."
  },
  {
   "topicSlug": "mcat-organic-chemistry-spectroscopy-mcat",
@@ -5991,12 +5986,12 @@
  },
  {
   "topicSlug": "mcat-organic-chemistry-spectroscopy-mcat",
-  "front": "IR 1735 $cm^{-1}$; H-NMR 3H triplet, 2H quartet at 4.1 ppm, 3H singlet at 2.0 ppm. What is it?",
+  "front": "IR 1735 $\\text{cm}^{-1}$; H-NMR 3H triplet, 2H quartet at 4.1 ppm, 3H singlet at 2.0 ppm. What is it?",
   "back": "Ethyl acetate. The ester carbonyl plus the downfield quartet places the ethyl group on oxygen, and the isolated three-proton singlet is the acetyl methyl with no neighbors."
  },
  {
   "topicSlug": "mcat-organic-chemistry-spectroscopy-mcat",
-  "front": "IR shows 1710 $cm^{-1}$ with no O-H; H-NMR is a single 6H singlet at 2.1 ppm. Identify it.",
+  "front": "IR shows 1710 $\\text{cm}^{-1}$ with no O-H; H-NMR is a single 6H singlet at 2.1 ppm. Identify it.",
   "back": "Acetone. The carbonyl with no hydroxyl rules out an acid, and all six methyl protons are chemically equivalent with no neighbors, giving one singlet. Symmetry collapsing signals is the inference being tested."
  },
  {
@@ -6047,8 +6042,8 @@
  },
  {
   "topicSlug": "mcat-organic-chemistry-spectroscopy-mcat",
-  "front": "Two sharp peaks near 3300 $cm^{-1}$ - what functional group?",
-  "back": "A primary amine, which has symmetric and asymmetric N-H stretches. A secondary amine gives one peak, and an amide gives N-H plus a C=O near 1650 $cm^{-1}$. Amine N-H bands are sharper and weaker than alcohol O-H."
+  "front": "Two sharp peaks near 3300 $\\text{cm}^{-1}$ - what functional group?",
+  "back": "A primary amine, which has symmetric and asymmetric N-H stretches. A secondary amine gives one peak, and an amide gives N-H plus a C=O near 1650 $\\text{cm}^{-1}$. Amine N-H bands are sharper and weaker than alcohol O-H."
  },
  {
   "topicSlug": "mcat-organic-chemistry-spectroscopy-mcat",
@@ -6091,7 +6086,7 @@
  {
   "topicSlug": "mcat-organic-chemistry-spectroscopy-mcat",
   "front": "What does the molecular ion peak (M⁺) tell you in mass spectrometry?",
-  "back": "The **M⁺ peak** (highest m/z, the radical cation) gives the **molecular weight** of the intact molecule.\n\nThe largest, most stable fragment is often the **base peak** (tallest, set to 100% relative abundance) — not necessarily M⁺.",
+  "back": "The **M⁺ peak** (highest m/z, the radical cation) gives the **molecular weight** of the intact molecule.\n\nThe largest, most stable fragment is often the **base peak** (tallest, set to 100% relative abundance), not necessarily M⁺.",
   "hint": "M⁺ = molecular weight; base peak = tallest (most stable fragment)."
  },
  {
@@ -6148,12 +6143,12 @@
  {
   "topicSlug": "mcat-organic-chemistry-spectroscopy-mcat",
   "front": "Which IR features separate an alkene from an aromatic ring?",
-  "back": "Alkene: C=C near 1650 $cm^{-1}$ with vinyl C-H just above 3000. Aromatic: a pair of ring stretches in 1450-1600 with sp2 C-H above 3000. The 3000 $cm^{-1}$ line splitting sp2 from sp3 C-H is the fastest check."
+  "back": "Alkene: C=C near 1650 $\\text{cm}^{-1}$ with vinyl C-H just above 3000. Aromatic: a pair of ring stretches in 1450-1600 with sp2 C-H above 3000. The 3000 $\\text{cm}^{-1}$ line splitting sp2 from sp3 C-H is the fastest check."
  },
  {
   "topicSlug": "mcat-organic-chemistry-spectroscopy-mcat",
   "front": "Which protons typically appear as broad, variable singlets in ¹H NMR?",
-  "back": "**O–H and N–H protons** (alcohols, acids, amines).\n\nThey are **exchangeable** — broad, with variable chemical shift, and they generally do **not** show n+1 coupling. They disappear on $\\text{D}_2\\text{O}$ exchange.",
+  "back": "**O–H and N–H protons** (alcohols, acids, amines).\n\nThey are **exchangeable**: broad, with variable chemical shift, and they generally do **not** show n+1 coupling. They disappear on $\\text{D}_2\\text{O}$ exchange.",
   "hint": "OH/NH = broad, variable, no splitting, vanish with D₂O."
  },
  {
@@ -6213,7 +6208,7 @@
  },
  {
   "topicSlug": "mcat-organic-chemistry-stereochemistry-mcat",
-  "front": "A racemic mixture can be separated by:",
+  "front": "How can a racemic mixture be separated?",
   "back": "**Reaction with a chiral resolving agent**\n\nForming diastereomeric salts creates physical property differences."
  },
  {
@@ -6223,7 +6218,7 @@
  },
  {
   "topicSlug": "mcat-organic-chemistry-stereochemistry-mcat",
-  "front": "A solution with 50% enantiomeric excess contains:",
+  "front": "What composition does a solution with 50% enantiomeric excess have?",
   "back": "**75% one enantiomer, 25% the other**\n\nee = |%R − %S|."
  },
  {
@@ -6258,7 +6253,7 @@
  },
  {
   "topicSlug": "mcat-organic-chemistry-stereochemistry-mcat",
-  "front": "Anomers are a special case of:",
+  "front": "Anomers are a special case of what type of stereoisomer?",
   "back": "**Epimers differing at the new carbonyl-derived carbon**\n\nCyclizing a sugar creates the anomeric carbon, giving $\\alpha$ and $\\beta$ forms that interconvert by mutarotation."
  },
  {
@@ -6288,7 +6283,7 @@
  },
  {
   "topicSlug": "mcat-organic-chemistry-stereochemistry-mcat",
-  "front": "Constitutional isomers differ in {{c1::connectivity}}; stereoisomers share connectivity and differ in {{c2::spatial arrangement}}.",
+  "front": "Constitutional isomers differ in {{c1::connectivity}}; stereoisomers have identical atom-to-atom bonding and differ in {{c2::spatial arrangement}}.",
   "back": "Butane and isobutane are constitutional isomers, while cis- and trans-2-butene are stereoisomers. The first split on any isomer question is connectivity versus arrangement."
  },
  {
@@ -6338,7 +6333,7 @@
  },
  {
   "topicSlug": "mcat-organic-chemistry-stereochemistry-mcat",
-  "front": "Glucose and mannose differ at C2 only, making them:",
+  "front": "Glucose and mannose differ at C2 only. What is the relationship between them?",
   "back": "**Epimers**\n\nEpimers differ at exactly one stereocenter."
  },
  {
@@ -6354,7 +6349,7 @@
  {
   "topicSlug": "mcat-organic-chemistry-stereochemistry-mcat",
   "front": "How many stereoisomers can $n$ stereocenters produce?",
-  "back": "At most $2^{n}$ — fewer when meso forms exist."
+  "back": "At most $2^{n}$: fewer when meso forms exist."
  },
  {
   "topicSlug": "mcat-organic-chemistry-stereochemistry-mcat",
@@ -6383,7 +6378,7 @@
  },
  {
   "topicSlug": "mcat-organic-chemistry-stereochemistry-mcat",
-  "front": "Optical rotation of a racemic mixture is:",
+  "front": "What is the optical rotation of a racemic mixture?",
   "back": "**Zero**\n\nEqual and opposite contributions cancel."
  },
  {
@@ -6418,7 +6413,7 @@
  },
  {
   "topicSlug": "mcat-organic-chemistry-stereochemistry-mcat",
-  "front": "Sugars differing at exactly one carbon are {{c1::epimers}}; if that carbon is the anomeric carbon they are {{c2::anomers}}.",
+  "front": "Sugars differing at exactly one carbon are {{c1::epimers}}; if that carbon is the former carbonyl carbon of the ring form, they are {{c2::anomers}}.",
   "back": "Epimers are a subclass of diastereomers. Glucose and galactose are C-4 epimers, while alpha- and beta-glucose are anomers that interconvert through the open-chain aldehyde."
  },
  {
@@ -6479,7 +6474,7 @@
  {
   "topicSlug": "mcat-organic-chemistry-stereochemistry-mcat",
   "front": "What is the relationship between (R)-2-bromobutane and (S)-2-bromobutane?",
-  "back": "**Enantiomers**\n\nR and S configurations at the same stereocenter make these molecules non-superimposable mirror images — the definition of enantiomers."
+  "back": "**Enantiomers**\n\nR and S configurations at the same stereocenter make these molecules non-superimposable mirror images: the definition of enantiomers."
  },
  {
   "topicSlug": "mcat-organic-chemistry-stereochemistry-mcat",
@@ -6568,7 +6563,7 @@
  },
  {
   "topicSlug": "mcat-physics-electricity-kirchhoff-power-mcat",
-  "front": "A fuse protects a circuit by:",
+  "front": "How does a fuse protect a circuit?",
   "back": "**Melting and breaking the circuit at excess current**\n\nCircuit breakers serve the same function reusably."
  },
  {
@@ -6588,7 +6583,7 @@
  },
  {
   "topicSlug": "mcat-physics-electricity-dc-circuits-mcat",
-  "front": "A short circuit is dangerous because:",
+  "front": "Why is a short circuit dangerous?",
   "back": "**Very low resistance allows very high current**\n\nHigh current generates heat and fire risk."
  },
  {
@@ -6608,7 +6603,7 @@
  },
  {
   "topicSlug": "mcat-physics-electricity-rc-circuits-mcat",
-  "front": "After a long time in a DC circuit, current through a capacitor is:",
+  "front": "After a long time in a DC circuit, what is the current through a capacitor?",
   "back": "**Zero (fully charged)**\n\nIt behaves like an open circuit at steady state."
  },
  {
@@ -6628,7 +6623,7 @@
  },
  {
   "topicSlug": "mcat-physics-electricity-rc-circuits-mcat",
-  "front": "At the instant an uncharged capacitor is connected, it behaves like:",
+  "front": "At the instant an uncharged capacitor is connected, what does it behave like?",
   "back": "**A wire (short circuit)**\n\nZero voltage across it initially permits maximum current."
  },
  {
@@ -6638,8 +6633,8 @@
  },
  {
   "topicSlug": "mcat-physics-electricity-rc-circuits-mcat",
-  "front": "Capacitors in parallel:",
-  "back": "**Add directly ($C_{total} = C_1 + C_2$)**\n\nOpposite of resistors — parallel capacitors effectively increase plate area."
+  "front": "How do capacitors in parallel combine?",
+  "back": "**Add directly ($C_{total} = C_1 + C_2$)**\n\nOpposite of resistors: parallel capacitors effectively increase plate area."
  },
  {
   "topicSlug": "mcat-physics-electricity-rc-circuits-mcat",
@@ -6699,7 +6694,7 @@
  {
   "topicSlug": "mcat-physics-electricity-dc-circuits-mcat",
   "front": "In a series circuit with a 12 V battery and three 4 Ω resistors, what is the current?",
-  "back": "**1 A**\n\nIn series: R_total = 4 + 4 + 4 = 12 Ω. I = V/R = 12/12 = 1 A."
+  "back": "**1 A**\n\nIn series: $R_{\\text{total}}$ = 4 + 4 + 4 = 12 Ω. I = V/R = 12/12 = 1 A."
  },
  {
   "topicSlug": "mcat-physics-electricity-rc-circuits-mcat",
@@ -6713,7 +6708,7 @@
  },
  {
   "topicSlug": "mcat-physics-electricity-kirchhoff-power-mcat",
-  "front": "Kirchhoff's junction rule is based on conservation of:",
+  "front": "Kirchhoff's junction rule is based on conservation of what quantity?",
   "back": "**Charge**\n\nKirchhoff's junction (current) rule states that the total current entering a junction equals the total current leaving it, based on conservation of charge."
  },
  {
@@ -6750,7 +6745,7 @@
  {
   "topicSlug": "mcat-physics-electricity-dc-circuits-mcat",
   "front": "State Ohm's law and identify what each variable means.",
-  "back": "$V = IR$ — voltage (volts, V) equals current (amps, A) times resistance (ohms, $\\Omega$).\n\nRearranged, $I = V/R$: at fixed voltage, current falls as resistance rises.",
+  "back": "$V = IR$: voltage (volts, V) equals current (amps, A) times resistance (ohms, $\\Omega$).\n\nRearranged, $I = V/R$: at fixed voltage, current falls as resistance rises.",
   "hint": "The foundation of circuit analysis."
  },
  {
@@ -6765,7 +6760,7 @@
  },
  {
   "topicSlug": "mcat-physics-electricity-kirchhoff-power-mcat",
-  "front": "The power dissipated by a 100 Ω resistor carrying 0.5 A of current is:",
+  "front": "What is the power dissipated by a 100 Ω resistor carrying 0.5 A of current?",
   "back": "**25 W**\n\nP = $I^{2}R$ = $(0.5)^{2}$ × 100 = 0.25 × 100 = 25 W."
  },
  {
@@ -6776,7 +6771,7 @@
  {
   "topicSlug": "mcat-physics-electricity-dc-circuits-mcat",
   "front": "Three resistors of 6 Ω each are connected in parallel. What is the total resistance?",
-  "back": "**2 Ω**\n\n1/R_total = 1/6 + 1/6 + 1/6 = 3/6 = 1/2. So R_total = 2 Ω. For n identical resistors R in parallel, R_total = R/n."
+  "back": "**2 Ω**\n\n1/$R_{\\text{total}}$ = 1/6 + 1/6 + 1/6 = 3/6 = 1/2. So $R_{\\text{total}}$ = 2 Ω. For n identical resistors R in parallel, $R_{\\text{total}}$ = R/n."
  },
  {
   "topicSlug": "mcat-physics-electricity-kirchhoff-power-mcat",
@@ -6785,7 +6780,7 @@
  },
  {
   "topicSlug": "mcat-physics-electricity-dc-circuits-mcat",
-  "front": "Two 6 Ω resistors in series give:",
+  "front": "What is the equivalent resistance of two 6 Ω resistors in series?",
   "back": "**12 Ω**\n\nSeries resistances add directly."
  },
  {
@@ -7041,7 +7036,7 @@
  },
  {
   "topicSlug": "mcat-physics-electricity-dc-circuits-mcat",
-  "front": "Conductance is $G =$ {{c1::$1/R$}}, measured in siemens, and for resistors in parallel the {{c2::conductances}} add.",
+  "front": "The quantity $G =$ {{c1::$1/R$}} is measured in siemens, and for resistors in parallel the {{c2::conductances}} add.",
   "back": "More conductance means more current per volt. Parallel branches act like added cross-sectional area, which is why $1/R_{eq}$ is a sum."
  },
  {
@@ -7166,7 +7161,7 @@
  },
  {
   "topicSlug": "mcat-physics-electricity-electrochemistry-mcat",
-  "front": "A rechargeable battery operates as:",
+  "front": "How does a rechargeable battery operate when discharging and when charging?",
   "back": "**Galvanic when discharging, electrolytic when charging**\n\nCharging reverses the spontaneous reaction."
  },
  {
@@ -7191,7 +7186,7 @@
  },
  {
   "topicSlug": "mcat-physics-electricity-electrochemistry-mcat",
-  "front": "Cells wired in series add their {{c1::voltages}}, while cells in parallel keep one cell's voltage but supply current for longer.",
+  "front": "Cells wired in series add their {{c1::voltages}}, while cells in parallel deliver no more than one cell would but supply current for longer.",
   "back": "Four $1.5$ V cells in series give $6$ V. The same four in parallel give $1.5$ V with roughly four times the capacity and lower effective internal resistance, so they sag less under load."
  },
  {
@@ -7221,7 +7216,7 @@
  },
  {
   "topicSlug": "mcat-physics-electricity-electrochemistry-mcat",
-  "front": "Electroplating deposits metal at the:",
+  "front": "At which electrode does electroplating deposit metal?",
   "back": "**Cathode**\n\nMetal cations are reduced onto the object being plated."
  },
  {
@@ -7237,7 +7232,7 @@
  {
   "topicSlug": "mcat-physics-electricity-electrochemistry-mcat",
   "front": "Give the Nernst equation.",
-  "back": "$E = E^\\circ - \\frac{RT}{nF}\\ln Q$ — how concentration shifts potential. Underlies neuronal resting membrane potential."
+  "back": "$E = E^\\circ - \\frac{RT}{nF}\\ln Q$: how concentration shifts potential. Underlies neuronal resting membrane potential."
  },
  {
   "topicSlug": "mcat-physics-electricity-electrochemistry-mcat",
@@ -7291,7 +7286,7 @@
  },
  {
   "topicSlug": "mcat-physics-electricity-electrochemistry-mcat",
-  "front": "In a galvanic cell, electrons flow through the external circuit from:",
+  "front": "In a galvanic cell, in which direction do electrons flow through the external circuit?",
   "back": "**Anode to cathode**\n\nIons move through the salt bridge to balance charge."
  },
  {
@@ -7321,12 +7316,12 @@
  },
  {
   "topicSlug": "mcat-physics-electricity-electrochemistry-mcat",
-  "front": "Increasing product concentration in a galvanic cell causes $E$ to:",
+  "front": "How does increasing product concentration in a galvanic cell affect $E$?",
   "back": "**Decrease**\n\nBy the Nernst equation, larger $Q$ lowers $E$."
  },
  {
   "topicSlug": "mcat-physics-electricity-electrochemistry-mcat",
-  "front": "Overpotential refers to:",
+  "front": "What does overpotential refer to?",
   "back": "**Extra voltage needed beyond the theoretical value**\n\nArises from kinetic barriers at the electrode surface."
  },
  {
@@ -7357,12 +7352,12 @@
  {
   "topicSlug": "mcat-physics-electricity-electrochemistry-mcat",
   "front": "What does a high standard reduction potential indicate?",
-  "back": "A strong oxidizing agent that readily accepts electrons — like $O_{2}$ terminating the electron transport chain."
+  "back": "A strong oxidizing agent that readily accepts electrons: like $O_{2}$ terminating the electron transport chain."
  },
  {
   "topicSlug": "mcat-physics-electricity-electrochemistry-mcat",
   "front": "What happens to $E_{cell}$ as a battery discharges?",
-  "back": "It falls toward zero. At equilibrium $Q = K$ and $E = 0$ — the battery is dead."
+  "back": "It falls toward zero. At equilibrium $Q = K$ and $E = 0$: the battery is dead."
  },
  {
   "topicSlug": "mcat-physics-electricity-electrochemistry-mcat",
@@ -7382,12 +7377,12 @@
  {
   "topicSlug": "mcat-physics-electricity-electrochemistry-mcat",
   "front": "Where do oxidation and reduction occur in any cell?",
-  "back": "\"An Ox, Red Cat\" — oxidation at the anode, reduction at the cathode, in both galvanic and electrolytic cells."
+  "back": "\"An Ox, Red Cat\": oxidation at the anode, reduction at the cathode, in both galvanic and electrolytic cells."
  },
  {
   "topicSlug": "mcat-physics-electricity-electrochemistry-mcat",
   "front": "Which direction do electrons flow in the electron transport chain?",
-  "back": "From carriers with LOWER reduction potential to HIGHER, ending at oxygen — downhill in free energy."
+  "back": "From carriers with LOWER reduction potential to HIGHER, ending at oxygen: downhill in free energy."
  },
  {
   "topicSlug": "mcat-physics-electricity-electrochemistry-mcat",
@@ -7481,8 +7476,8 @@
  },
  {
   "topicSlug": "mcat-physics-electricity-electric-fields-mcat",
-  "front": "An electric dipole moment points from:",
-  "back": "**Negative to positive charge (physics convention)**\n\nChemistry often uses the opposite convention — read carefully."
+  "front": "In which direction does an electric dipole moment point?",
+  "back": "**Negative to positive charge (physics convention)**\n\nChemistry often uses the opposite convention: read carefully."
  },
  {
   "topicSlug": "mcat-physics-electricity-electric-fields-mcat",
@@ -7506,7 +7501,7 @@
  },
  {
   "topicSlug": "mcat-physics-electricity-electric-potential-mcat",
-  "front": "Capacitance of a parallel-plate capacitor increases when:",
+  "front": "Besides changing plate area or separation, what increases the capacitance of a parallel-plate capacitor?",
   "back": "**A dielectric is inserted**\n\n$C = \\kappa\\varepsilon_0 A/d$; dielectrics reduce the internal field, storing more charge per volt."
  },
  {
@@ -7516,7 +7511,7 @@
  },
  {
   "topicSlug": "mcat-physics-electricity-electrostatics-mcat",
-  "front": "Charge is always:",
+  "front": "Which two properties does electric charge always have?",
   "back": "**Conserved and quantized**\n\nIt comes in integer multiples of the elementary charge."
  },
  {
@@ -7551,12 +7546,12 @@
  },
  {
   "topicSlug": "mcat-physics-electricity-electric-fields-mcat",
-  "front": "Electric field lines never:",
+  "front": "What can electric field lines never do?",
   "back": "**Cross each other**\n\nCrossing would imply two field directions at one point."
  },
  {
   "topicSlug": "mcat-physics-electricity-electric-fields-mcat",
-  "front": "Excess charge on an isolated conductor resides:",
+  "front": "Where does excess charge on an isolated conductor reside?",
   "back": "**On the surface**\n\nMutual repulsion pushes charges as far apart as possible."
  },
  {
@@ -7602,7 +7597,7 @@
  },
  {
   "topicSlug": "mcat-physics-electricity-electric-fields-mcat",
-  "front": "If one charge has three times the magnitude of another, it has {{c1::three times}} as many field lines drawn on it.",
+  "front": "A $6$ μC charge has {{c1::three times}} as many field lines drawn on it as a $2$ μC charge.",
   "back": "Line count is proportional to charge magnitude, which keeps line density proportional to field strength everywhere in the diagram."
  },
  {
@@ -7617,7 +7612,7 @@
  },
  {
   "topicSlug": "mcat-physics-electricity-electrostatics-mcat",
-  "front": "Like charges ___ and opposite charges ___:",
+  "front": "What do like charges and opposite charges do to each other?",
   "back": "**Repel; attract**\n\nFundamental to ionic bonding and membrane potentials."
  },
  {
@@ -7653,7 +7648,7 @@
  },
  {
   "topicSlug": "mcat-physics-electricity-electric-potential-mcat",
-  "front": "The electric field between two parallel plates separated by 2 cm with a potential difference of 200 V is:",
+  "front": "What is the electric field between two parallel plates separated by 2 cm with a potential difference of 200 V?",
   "back": "**10000 V/m**\n\nE = V/d = 200/(0.02) = 10,000 V/m. The electric field between parallel plates is uniform."
  },
  {
@@ -7693,7 +7688,7 @@
  },
  {
   "topicSlug": "mcat-physics-electricity-electrostatics-mcat",
-  "front": "Two point charges of +2 μC and -4 μC are separated by 0.3 m. Is the force attractive or repulsive, and what is its magnitude? (k = $9 \\times 10^{9}$ $N\\cdot m^{2}/C^{2}$)",
+  "front": "Two point charges of +2 μC and -4 μC are separated by 0.3 m. Is the force attractive or repulsive, and what is its magnitude? (k = $9 \\times 10^{9}$ $\\text{N·m}^{2}/\\text{C}^{2}$)",
   "back": "**Attractive, 0.8 N**\n\nOpposite charges attract. F = k|$q_{1}q_{2}$|/$r^{2}$ = $9\\times 10^{9}$ × $(2\\times 10^{-6})(4\\times 10^{-6})/(0.3)^{2}$ = $9\\times 10^{9}$ × $8\\times 10^{-12}/0.09$ = 0.8 N."
  },
  {
@@ -7714,8 +7709,8 @@
  {
   "topicSlug": "mcat-physics-electricity-electric-potential-mcat",
   "front": "What is the electric potential energy of two point charges, and what does its sign mean?",
-  "back": "$U = k\\frac{q_1q_2}{r}$ — note $1/r$, not $1/r^{2}$ (that is the force).\n\n$U > 0$ for like charges (energy stored by pushing them together); $U < 0$ for opposite charges (bound — work is required to pull them apart).",
-  "hint": "No square in the denominator — unlike force."
+  "back": "$U = k\\frac{q_1q_2}{r}$: note $1/r$, not $1/r^{2}$ (that is the force).\n\n$U > 0$ for like charges (energy stored by pushing them together); $U < 0$ for opposite charges (bound: work is required to pull them apart).",
+  "hint": "No square in the denominator, unlike force."
  },
  {
   "topicSlug": "mcat-physics-electricity-electric-potential-mcat",
@@ -7909,7 +7904,7 @@
  },
  {
   "topicSlug": "mcat-physics-electricity-induction-mcat",
-  "front": "A current-carrying wire in a magnetic field experiences a force. The direction of this force is determined by:",
+  "front": "A current-carrying wire in a magnetic field experiences a force. What rule determines the direction of this force?",
   "back": "**The right-hand rule (F = IL × B)**\n\nThe force on a current-carrying wire in a magnetic field is F = IL × B. The direction is found using the right-hand rule: point fingers in the direction of current (I), curl toward B, and the thumb points in the direction of force."
  },
  {
@@ -7919,7 +7914,7 @@
  },
  {
   "topicSlug": "mcat-physics-electricity-magnetism-mcat",
-  "front": "A magnetic field cannot change a particle's:",
+  "front": "Which property of a moving charged particle can a magnetic field never change?",
   "back": "**Kinetic energy**\n\nForce is always perpendicular to velocity."
  },
  {
@@ -7995,7 +7990,7 @@
  {
   "topicSlug": "mcat-physics-electricity-magnetism-mcat",
   "front": "Give the magnetic force on a moving charge.",
-  "back": "$F = qvB\\sin\\theta$ — maximal when $v \\perp B$, zero when parallel."
+  "back": "$F = qvB\\sin\\theta$: maximal when $v \\perp B$, zero when parallel."
  },
  {
   "topicSlug": "mcat-physics-electricity-magnetism-mcat",
@@ -8049,7 +8044,7 @@
  },
  {
   "topicSlug": "mcat-physics-electricity-induction-mcat",
-  "front": "Magnetic flux is given by:",
+  "front": "What is the equation for the magnetic flux through a surface?",
   "back": "**$\\Phi = BA\\cos\\theta$**\n\nMaximum when the field is perpendicular to the surface."
  },
  {
@@ -8059,7 +8054,7 @@
  },
  {
   "topicSlug": "mcat-physics-electricity-magnetism-mcat",
-  "front": "Magnetic force is maximum when velocity and field are:",
+  "front": "What orientation of velocity relative to the magnetic field gives the maximum magnetic force on a moving charge?",
   "back": "**Perpendicular**\n\n$\\sin 90° = 1$."
  },
  {
@@ -8074,7 +8069,7 @@
  },
  {
   "topicSlug": "mcat-physics-electricity-induction-mcat",
-  "front": "MRI relies primarily on:",
+  "front": "What physical phenomenon does MRI primarily rely on?",
   "back": "**Nuclear spin alignment in a strong magnetic field**\n\nHydrogen nuclei precess and emit detectable radiofrequency signals."
  },
  {
@@ -8095,7 +8090,7 @@
  {
   "topicSlug": "mcat-physics-electricity-induction-mcat",
   "front": "State Faraday's law.",
-  "back": "Induced EMF equals the negative rate of change of magnetic flux: $\\text{EMF} = -N\\frac{\\Delta\\Phi_B}{\\Delta t}$, where $\\Phi_B = BA\\cos\\theta$ and $\\theta$ is measured from the normal to the loop.\n\nOnly a *changing* flux induces EMF — vary $B$, the loop area, or its orientation; a static field induces nothing."
+  "back": "Induced EMF equals the negative rate of change of magnetic flux: $\\text{EMF} = -N\\frac{\\Delta\\Phi_B}{\\Delta t}$, where $\\Phi_B = BA\\cos\\theta$ and $\\theta$ is measured from the normal to the loop.\n\nOnly a *changing* flux induces EMF: vary $B$, the loop area, or its orientation; a static field induces nothing."
  },
  {
   "topicSlug": "mcat-physics-electricity-induction-mcat",
@@ -8105,16 +8100,16 @@
  {
   "topicSlug": "mcat-physics-electricity-induction-mcat",
   "front": "State Lenz's law.",
-  "back": "Induced current opposes the flux change that created it — a consequence of energy conservation."
+  "back": "Induced current opposes the flux change that created it: a consequence of energy conservation."
  },
  {
   "topicSlug": "mcat-physics-electricity-magnetism-mcat",
-  "front": "The magnetic field inside a long straight wire's center is:",
+  "front": "What is the magnetic field at the exact center of a long straight current-carrying wire?",
   "back": "**Zero at the exact center**\n\nBy symmetry, contributions cancel."
  },
  {
   "topicSlug": "mcat-physics-electricity-magnetism-mcat",
-  "front": "The strength of a wire's magnetic field varies with distance as:",
+  "front": "How does the strength of a long straight wire's magnetic field vary with distance r from the wire?",
   "back": "**$1/r$**\n\n$B = \\mu_0 I/(2\\pi r)$."
  },
  {
@@ -8155,7 +8150,7 @@
  {
   "topicSlug": "mcat-physics-electricity-magnetism-mcat",
   "front": "What path does a charge take entering a uniform $B$ field perpendicular?",
-  "back": "A circle — the constant perpendicular force is centripetal. This is the basis of mass spectrometry."
+  "back": "A circle: the constant perpendicular force is centripetal. This is the basis of mass spectrometry."
  },
  {
   "topicSlug": "mcat-physics-electricity-induction-mcat",
@@ -8190,7 +8185,7 @@
  {
   "topicSlug": "mcat-physics-electricity-magnetism-mcat",
   "front": "Why does the magnetic force do no work?",
-  "back": "It is always perpendicular to velocity, so it changes direction but not speed — producing circular motion."
+  "back": "It is always perpendicular to velocity, so it changes direction but not speed, producing circular motion."
  },
  {
   "topicSlug": "mcat-physics-electricity-induction-mcat",
@@ -8254,7 +8249,7 @@
  },
  {
   "topicSlug": "mcat-physics-electricity-mcat",
-  "front": "A real image is one that:",
+  "front": "What property defines a real image?",
   "back": "**Can be projected onto a screen**\n\nVirtual images cannot be projected."
  },
  {
@@ -8329,7 +8324,7 @@
  },
  {
   "topicSlug": "mcat-physics-electricity-mcat",
-  "front": "Force on a charge moving in a magnetic field is:",
+  "front": "What is the equation for the force on a charge moving in a magnetic field?",
   "back": "**$F = qvB\\sin\\theta$**\n\nMaximum when velocity is perpendicular to $B$; zero when parallel."
  },
  {
@@ -8369,7 +8364,7 @@
  },
  {
   "topicSlug": "mcat-physics-electricity-mcat",
-  "front": "In a plane mirror, the image is:",
+  "front": "What are the characteristics of the image formed by a plane mirror (real or virtual, orientation, and size)?",
   "back": "**Virtual, upright, same size**\n\nImage distance equals object distance behind the mirror."
  },
  {
@@ -8399,12 +8394,12 @@
  },
  {
   "topicSlug": "mcat-physics-electricity-mcat",
-  "front": "Kirchhoff's junction rule is based on conservation of:",
+  "front": "Kirchhoff's junction rule is based on conservation of which quantity?",
   "back": "**Charge**\n\nKirchhoff's junction (current) rule states that the total current entering a junction equals the total current leaving it, based on conservation of charge."
  },
  {
   "topicSlug": "mcat-physics-electricity-mcat",
-  "front": "Kirchhoff's loop rule expresses conservation of:",
+  "front": "Kirchhoff's loop rule expresses conservation of which quantity?",
   "back": "**Energy**\n\nVoltage gains and drops around any closed loop sum to zero."
  },
  {
@@ -8429,7 +8424,7 @@
  },
  {
   "topicSlug": "mcat-physics-electricity-mcat",
-  "front": "Resistors in SERIES have:",
+  "front": "What is true of the current through, and the total resistance of, resistors connected in SERIES?",
   "back": "**The same current, resistances adding**\n\n$R_{total} = R_1 + R_2 + \\ldots$; one path means identical current."
  },
  {
@@ -8459,11 +8454,6 @@
  },
  {
   "topicSlug": "mcat-physics-electricity-mcat",
-  "front": "Two point charges of +2 μC and -4 μC are separated by 0.3 m. Is the force attractive or repulsive, and what is its magnitude? (k = $9 \\times 10^{9}$ $N\\cdot m^{2}/C^{2}$)",
-  "back": "**Attractive, 0.8 N**\n\nOpposite charges attract. F = k|$q_{1}q_{2}$|/$r^{2}$ = $9\\times 10^{9}$ × $(2\\times 10^{-6})(4\\times 10^{-6})/(0.3)^{2}$ = $9\\times 10^{9}$ × $8\\times 10^{-12}/0.09$ = 0.8 N."
- },
- {
-  "topicSlug": "mcat-physics-electricity-mcat",
   "front": "What does conductive gel accomplish under an ECG electrode?",
   "back": "It lowers the skin-electrode contact resistance. Electrode and amplifier form a voltage divider, so high contact resistance both attenuates the millivolt signal and lets ambient noise dominate the trace."
  },
@@ -8475,7 +8465,7 @@
  {
   "topicSlug": "mcat-physics-electricity-mcat",
   "front": "What is the field inside a conductor at electrostatic equilibrium?",
-  "back": "Zero — charges redistribute to the surface. This is Faraday cage shielding."
+  "back": "Zero: charges redistribute to the surface. This is Faraday cage shielding."
  },
  {
   "topicSlug": "mcat-physics-electricity-mcat",
@@ -8539,7 +8529,7 @@
  },
  {
   "topicSlug": "mcat-physics-electricity-optics-mcat",
-  "front": "A concave lens is also called:",
+  "front": "What is another name for a concave lens?",
   "back": "**Diverging**\n\nIt has negative focal length and power."
  },
  {
@@ -8554,7 +8544,7 @@
  },
  {
   "topicSlug": "mcat-physics-electricity-optics-mcat",
-  "front": "A diverging (concave) lens always produces an image that is:",
+  "front": "What kind of image does a diverging (concave) lens always produce (real or virtual, orientation, and size)?",
   "back": "**Virtual, upright, reduced**\n\nUsed to correct myopia."
  },
  {
@@ -8579,7 +8569,7 @@
  },
  {
   "topicSlug": "mcat-physics-electricity-optics-mcat",
-  "front": "An object is placed 30 cm in front of a converging lens with focal length 15 cm. Image distance is:",
+  "front": "An object is placed 30 cm in front of a converging lens with focal length 15 cm. What is the image distance?",
   "back": "**30 cm**\n\nLens equation: 1/f = 1/do + 1/di => 1/15 = 1/30 + 1/di => 1/di = 1/30 => di = 30 cm."
  },
  {
@@ -8604,7 +8594,7 @@
  },
  {
   "topicSlug": "mcat-physics-electricity-optics-mcat",
-  "front": "Diffraction is most noticeable when the aperture is:",
+  "front": "How must the aperture size compare with the wavelength for diffraction to be most noticeable?",
   "back": "**Comparable to the wavelength**\n\nWhy sound diffracts around doorways but light does not."
  },
  {
@@ -8724,7 +8714,7 @@
  },
  {
   "topicSlug": "mcat-physics-electricity-optics-mcat",
-  "front": "Presbyopia results from:",
+  "front": "What causes presbyopia?",
   "back": "**Loss of lens flexibility with age**\n\nReading glasses compensate for reduced accommodation."
  },
  {
@@ -8734,7 +8724,7 @@
  },
  {
   "topicSlug": "mcat-physics-electricity-optics-mcat",
-  "front": "Spherical aberration occurs because:",
+  "front": "Why does spherical aberration occur in a lens?",
   "back": "**Peripheral rays focus at a different point than central rays**\n\nReduced by using only the central portion of the lens."
  },
  {
@@ -8751,7 +8741,7 @@
  },
  {
   "topicSlug": "mcat-physics-electricity-optics-mcat",
-  "front": "The critical angle satisfies:",
+  "front": "What equation does the critical angle satisfy?",
   "back": "**$\\sin\\theta_c = n_2/n_1$**\n\nRequires $n_1 > n_2$."
  },
  {
@@ -8771,8 +8761,8 @@
  },
  {
   "topicSlug": "mcat-physics-electricity-optics-mcat",
-  "front": "Total internal reflection occurs when:",
-  "back": "**The angle of incidence equals the critical angle or exceeds it, going from a denser to less dense medium**\n\nTotal internal reflection occurs when light travels from a higher to lower refractive index medium and the angle of incidence exceeds the critical angle (sin θc = $n_{2}/n_{1}$)."
+  "front": "Under what conditions does total internal reflection occur?",
+  "back": "**Light travels from a higher to a lower refractive index and the angle of incidence exceeds the critical angle**\n\nAt exactly the critical angle (sin θc = $n_{2}/n_{1}$) the refracted ray grazes the surface; beyond it, all light reflects."
  },
  {
   "topicSlug": "mcat-physics-electricity-optics-mcat",
@@ -8871,12 +8861,12 @@
  },
  {
   "topicSlug": "mcat-physics-waves-interference-mcat",
-  "front": "A standing wave forms when:",
+  "front": "Under what conditions does a standing wave form?",
   "back": "**Two identical waves travel in opposite directions**\n\nInterference creates fixed nodes and antinodes."
  },
  {
   "topicSlug": "mcat-physics-mechanics-fluids-mcat",
-  "front": "A submarine is at a depth of 100 m in seawater (ρ = 1025 $kg/m^{3}$). What is the gauge pressure? (g = 9.8 $m/s^{2}$)",
+  "front": "A submarine is at a depth of 100 m in seawater (ρ = 1025 $\\text{kg/m}^{3}$). What is the gauge pressure? (g = 9.8 $\\text{m/s}^{2}$)",
   "back": "**$1.005 \\times 10^{6}$ Pa**\n\nGauge pressure = ρgh = 1025 × 9.8 × 100 = 1,004,500 Pa ≈ $1.005 \\times 10^{6}$ Pa. This is the pressure due to the water column above, not including atmospheric pressure."
  },
  {
@@ -8896,7 +8886,7 @@
  },
  {
   "topicSlug": "mcat-physics-mechanics-buoyancy-mcat",
-  "front": "An object floats when its density is:",
+  "front": "How must an object's density compare with the fluid's density for the object to float?",
   "back": "**Less than the fluid density**\n\nIt sinks when denser and hovers when equal."
  },
  {
@@ -8942,7 +8932,7 @@
  {
   "topicSlug": "mcat-physics-mechanics-fluid-dynamics-mcat",
   "front": "Give the continuity equation.",
-  "back": "$A_1v_1 = A_2v_2$ — fluid speeds up where the pipe narrows, since volumetric flow rate is constant."
+  "back": "$A_1v_1 = A_2v_2$: fluid speeds up where the pipe narrows, since volumetric flow rate is constant."
  },
  {
   "topicSlug": "mcat-physics-waves-interference-mcat",
@@ -8977,7 +8967,7 @@
  {
   "topicSlug": "mcat-physics-mechanics-viscosity-mcat",
   "front": "How does vessel radius affect flow (Poiseuille)?",
-  "back": "Flow $\\propto r^{4}$ — halving the radius cuts flow to $\\frac{1}{16}$. Small arterial narrowing has outsized effect."
+  "back": "Flow $\\propto r^{4}$: halving the radius cuts flow to $\\frac{1}{16}$. Small arterial narrowing has outsized effect."
  },
  {
   "topicSlug": "mcat-physics-waves-sound-mcat",
@@ -9041,7 +9031,7 @@
  },
  {
   "topicSlug": "mcat-physics-waves-interference-mcat",
-  "front": "Sound travels fastest in:",
+  "front": "In which type of medium does sound travel fastest?",
   "back": "**Solids**\n\nStiffer media transmit compressions faster; sound cannot travel in vacuum."
  },
  {
@@ -9081,7 +9071,7 @@
  },
  {
   "topicSlug": "mcat-physics-waves-sound-mcat",
-  "front": "Ultrasound imaging relies on:",
+  "front": "What physical process does ultrasound imaging rely on?",
   "back": "**Reflection at tissue interfaces of differing impedance**\n\nEcho timing localizes structures."
  },
  {
@@ -9462,7 +9452,7 @@
  {
   "topicSlug": "mcat-physics-mechanics-forces-newton-laws-mcat",
   "front": "A 1000 kg car accelerates from 0 to 30 m/s in 6 seconds. What is the average net force?",
-  "back": "**5000 N**\n\na = Δv/Δt = 30/6 = 5 $m/s^{2}$. F = ma = 1000 × 5 = 5000 N."
+  "back": "**5000 N**\n\na = Δv/Δt = 30/6 = 5 $\\text{m/s}^{2}$. F = ma = 1000 × 5 = 5000 N."
  },
  {
   "topicSlug": "mcat-physics-mechanics-forces-newton-laws-mcat",
@@ -9471,7 +9461,7 @@
  },
  {
   "topicSlug": "mcat-physics-mechanics-forces-newton-laws-mcat",
-  "front": "A 5 kg box is pushed across a floor with a coefficient of kinetic friction of 0.3. What is the frictional force? (g = 9.8 $m/s^{2}$)",
+  "front": "A 5 kg box is pushed across a floor with a coefficient of kinetic friction of 0.3. What is the frictional force? (g = 9.8 $\\text{m/s}^{2}$)",
   "back": "**14.7 N**\n\nfk = μk × N = μk × mg = 0.3 × 5 × 9.8 = 14.7 N."
  },
  {
@@ -9506,7 +9496,7 @@
  },
  {
   "topicSlug": "mcat-physics-mechanics-forces-newton-laws-mcat",
-  "front": "A force applied at the pivot produces torque of:",
+  "front": "How much torque does a force applied directly at the pivot produce?",
   "back": "**Zero**\n\nLever arm $r = 0$."
  },
  {
@@ -9541,7 +9531,7 @@
  },
  {
   "topicSlug": "mcat-physics-mechanics-forces-newton-laws-mcat",
-  "front": "A system is in translational equilibrium when:",
+  "front": "What condition must be met for a system to be in translational equilibrium?",
   "back": "**$\\Sigma F = 0$**\n\nNet force zero (may still move at constant velocity). Rotational equilibrium separately requires $\\Sigma\\tau = 0$."
  },
  {
@@ -9612,7 +9602,7 @@
  {
   "topicSlug": "mcat-physics-mechanics-forces-newton-laws-mcat",
   "front": "How do you calculate friction force, and how do static and kinetic friction differ?",
-  "back": "Kinetic: $f_k = \\mu_k N$, constant while sliding. Static: $f_s \\le \\mu_s N$ — it matches the applied force up to a maximum of $\\mu_s N$.\n\nBecause $\\mu_s > \\mu_k$, breaking an object loose takes more force than keeping it moving. $N$ is the normal force ($mg\\cos\\theta$ on an incline).",
+  "back": "Kinetic: $f_k = \\mu_k N$, constant while sliding. Static: $f_s \\le \\mu_s N$; it matches the applied force up to a maximum of $\\mu_s N$.\n\nBecause $\\mu_s > \\mu_k$, breaking an object loose takes more force than keeping it moving. $N$ is the normal force ($mg\\cos\\theta$ on an incline).",
   "hint": "Static friction prevents motion; kinetic friction opposes motion."
  },
  {
@@ -9637,7 +9627,7 @@
  },
  {
   "topicSlug": "mcat-physics-mechanics-forces-newton-laws-mcat",
-  "front": "Inertia depends on:",
+  "front": "What property of an object does its inertia depend on?",
   "back": "**Mass**\n\nMass measures resistance to acceleration."
  },
  {
@@ -9678,7 +9668,7 @@
  {
   "topicSlug": "mcat-physics-mechanics-forces-newton-laws-mcat",
   "front": "State Newton's second law and what it says about net force and acceleration.",
-  "back": "$F_{\\text{net}} = ma$ — acceleration is proportional to the net force, inversely proportional to mass, and points along the net force.\n\nUnits: $1\\ \\text{N} = 1\\ \\text{kg}\\cdot\\text{m/s}^{2}$. Zero net force means zero *acceleration*, not zero velocity.",
+  "back": "$F_{\\text{net}} = ma$: acceleration is proportional to the net force, inversely proportional to mass, and points along the net force.\n\nUnits: $1\\ \\text{N} = 1\\ \\text{kg}\\cdot\\text{m/s}^{2}$. Zero net force means zero *acceleration*, not zero velocity.",
   "hint": "The most important equation in mechanics."
  },
  {
@@ -9693,8 +9683,8 @@
  },
  {
   "topicSlug": "mcat-physics-mechanics-forces-newton-laws-mcat",
-  "front": "The SI unit of force is equivalent to:",
-  "back": "**$kg\\cdot m/s^{2}$**\n\nOne newton accelerates 1 kg at 1 m/s²."
+  "front": "What combination of SI base units is equivalent to the SI unit of force?",
+  "back": "**$\\text{kg·m/s}^{2}$**\n\nOne newton accelerates 1 kg at 1 m/s²."
  },
  {
   "topicSlug": "mcat-physics-mechanics-forces-newton-laws-mcat",
@@ -9794,7 +9784,7 @@
  },
  {
   "topicSlug": "mcat-physics-mechanics-kinematics-mcat",
-  "front": "A ball thrown upward returns to its launch height with speed:",
+  "front": "Ignoring air resistance, how does a ball's velocity when it returns to its launch height compare with its launch velocity?",
   "back": "**Equal in magnitude, opposite in direction**\n\nEnergy conservation with no air resistance makes the motion symmetric."
  },
  {
@@ -9849,7 +9839,7 @@
  },
  {
   "topicSlug": "mcat-physics-mechanics-kinematics-mcat",
-  "front": "Air resistance causes a falling object to:",
+  "front": "What does air resistance cause the speed of a falling object to do over time?",
   "back": "**Approach terminal velocity**\n\nDrag grows with speed until it balances weight."
  },
  {
@@ -9904,7 +9894,7 @@
  },
  {
   "topicSlug": "mcat-physics-mechanics-kinematics-mcat",
-  "front": "Doubling the height of a free fall changes impact speed by a factor of:",
+  "front": "By what factor does doubling the height of a free fall change the impact speed?",
   "back": "**$\\sqrt{2}$**\n\n$v = \\sqrt{2gh}$, so $v \\propto \\sqrt{h}$."
  },
  {
@@ -9930,7 +9920,7 @@
  {
   "topicSlug": "mcat-physics-mechanics-kinematics-mcat",
   "front": "How do you choose which Big 5 kinematic equation to use?",
-  "back": "Find the variable that is neither given nor asked — exactly one of ($\\Delta x$, $v_0$, $v$, $a$, $t$) will be. Use the equation that does NOT contain it: one equation, one unknown."
+  "back": "Find the variable that is neither given nor asked: exactly one of ($\\Delta x$, $v_0$, $v$, $a$, $t$) will be. Use the equation that does NOT contain it: one equation, one unknown."
  },
  {
   "topicSlug": "mcat-physics-mechanics-kinematics-mcat",
@@ -9950,7 +9940,7 @@
  {
   "topicSlug": "mcat-physics-mechanics-kinematics-mcat",
   "front": "How should you estimate free-fall numbers quickly on the exam?",
-  "back": "Use $g \\approx 10$ $m/s^2$: after 1 s an object has fallen about 5 m at 10 $m/s$; after 2 s, about 20 m at 20 $m/s$. Answer choices are spaced far enough apart that rounding is expected."
+  "back": "Use $g \\approx 10$ $\\text{m/s}^{2}$: after 1 s an object has fallen about 5 m at 10 $\\text{m/s}$; after 2 s, about 20 m at 20 $\\text{m/s}$. Answer choices are spaced far enough apart that rounding is expected."
  },
  {
   "topicSlug": "mcat-physics-mechanics-kinematics-mcat",
@@ -9969,7 +9959,7 @@
  },
  {
   "topicSlug": "mcat-physics-mechanics-kinematics-mcat",
-  "front": "On a position-time graph the slope is {{c1::velocity}}; on a velocity-time graph the slope is {{c1::acceleration}}.",
+  "front": "On a position-time graph the slope is {{c1::velocity}}; on a graph of that quantity versus time the slope is {{c1::acceleration}}.",
   "back": "Curvature on a position graph therefore signals changing velocity, meaning nonzero acceleration. A straight sloped position graph means constant velocity and zero acceleration."
  },
  {
@@ -9984,7 +9974,7 @@
  },
  {
   "topicSlug": "mcat-physics-mechanics-kinematics-mcat",
-  "front": "On the MCAT, what value of $g$ should you use, and who falls faster — heavy or light objects?",
+  "front": "On the MCAT, what value of $g$ should you use, and who falls faster: heavy or light objects?",
   "back": "Use $g \\approx 10\\;\\text{m/s}^2$ for fast mental math. Ignoring air resistance, ALL objects fall at the same rate regardless of mass."
  },
  {
@@ -9996,13 +9986,13 @@
  {
   "topicSlug": "mcat-physics-mechanics-kinematics-mcat",
   "front": "Projectile range: formula, and which launch angle maximizes it?",
-  "back": "$R = \\frac{v_0^2 \\sin(2\\theta)}{g}$ — maximum at $45°$; complementary angles (e.g. $30°$ and $60°$) give equal range."
+  "back": "$R = \\frac{v_0^2 \\sin(2\\theta)}{g}$: maximum at $45°$; complementary angles (e.g. $30°$ and $60°$) give equal range."
  },
  {
   "topicSlug": "mcat-physics-mechanics-kinematics-mcat",
   "front": "State the Big 5 kinematic equations and how to pick between them.",
   "back": "The Big 5 each omit one variable: $v = v_0 + at$ (no $\\Delta x$); $\\Delta x = v_0t + \\frac{1}{2}at^{2}$ (no $v$); $v^{2} = v_0^{2} + 2a\\Delta x$ (no $t$); $\\Delta x = \\frac{1}{2}(v_0+v)t$ (no $a$); $\\Delta x = vt - \\frac{1}{2}at^{2}$ (no $v_0$).\n\nPick the one that omits the variable you neither know nor need. All five assume constant $a$.",
-  "hint": "Three key equations — pick the one missing the variable you don't know."
+  "hint": "Three key equations: pick the one missing the variable you don't know."
  },
  {
   "topicSlug": "mcat-physics-mechanics-kinematics-mcat",
@@ -10021,8 +10011,8 @@
  },
  {
   "topicSlug": "mcat-physics-mechanics-kinematics-mcat",
-  "front": "The unit $m/s^2$ reads as {{c1::meters per second, per second}}.",
-  "back": "Unit reasoning checks formulas fast: $\\sqrt{gr}$ yields $m/s$ and $v^2/r$ yields $m/s^2$. If your derived expression has the wrong units, the algebra is wrong and no arithmetic will fix it."
+  "front": "The unit $\\text{m/s}^{2}$ reads as {{c1::meters per second, per second}}.",
+  "back": "Unit reasoning checks formulas fast: $\\sqrt{gr}$ yields $\\text{m/s}$ and $v^2/r$ yields $\\text{m/s}^{2}$. If your derived expression has the wrong units, the algebra is wrong and no arithmetic will fix it."
  },
  {
   "topicSlug": "mcat-physics-mechanics-kinematics-mcat",
@@ -10052,7 +10042,7 @@
  {
   "topicSlug": "mcat-physics-mechanics-kinematics-mcat",
   "front": "What implicit values do \"dropped\", \"comes to rest\", \"at the peak\", and \"constant velocity\" give you?",
-  "back": "\"Dropped\"/\"starts from rest\": $v_0 = 0$. \"Comes to rest\": $v = 0$. \"At the peak\": $v_y = 0$. \"Constant velocity\": $a = 0$. The wording is data — add it to your inventory."
+  "back": "\"Dropped\"/\"starts from rest\": $v_0 = 0$. \"Comes to rest\": $v = 0$. \"At the peak\": $v_y = 0$. \"Constant velocity\": $a = 0$. The wording is data: add it to your inventory."
  },
  {
   "topicSlug": "mcat-physics-mechanics-kinematics-mcat",
@@ -10062,7 +10052,7 @@
  {
   "topicSlug": "mcat-physics-mechanics-kinematics-mcat",
   "front": "What is the FIRST step in any kinematics problem?",
-  "back": "Take an inventory: list every variable given (explicit AND implicit) and mark the one asked for. In 2D, build one inventory per axis — x and y share only time $t$."
+  "back": "Take an inventory: list every variable given (explicit AND implicit) and mark the one asked for. In 2D, build one inventory per axis: x and y share only time $t$."
  },
  {
   "topicSlug": "mcat-physics-mechanics-kinematics-mcat",
@@ -10091,12 +10081,7 @@
  },
  {
   "topicSlug": "mcat-physics-mechanics-mcat",
-  "front": "A 1000 kg car accelerates from 0 to 30 m/s in 6 seconds. What is the average net force?",
-  "back": "**5000 N**\n\na = Δv/Δt = 30/6 = 5 $m/s^{2}$. F = ma = 1000 × 5 = 5000 N."
- },
- {
-  "topicSlug": "mcat-physics-mechanics-mcat",
-  "front": "A 2 kg ball at 5 m/s has momentum of:",
+  "front": "What is the momentum of a 2 kg ball moving at 5 m/s?",
   "back": "**10 kg·m/s**\n\n$p = mv$."
  },
  {
@@ -10121,7 +10106,7 @@
  },
  {
   "topicSlug": "mcat-physics-mechanics-mcat",
-  "front": "A book rests on a table. The reaction force to its weight (per the third law) acts on:",
+  "front": "A book rests on a table. Per the third law, what object does the reaction force to the book's weight act on?",
   "back": "**The Earth, pulled up by the book**\n\nAction–reaction pairs act on DIFFERENT objects; the normal force is a separate interaction."
  },
  {
@@ -10151,11 +10136,6 @@
  },
  {
   "topicSlug": "mcat-physics-mechanics-mcat",
-  "front": "A projectile is launched at 30° above the horizontal at 20 m/s. What is the horizontal component of its initial velocity?",
-  "back": "**17.3 m/s**\n\n$v_{x}$ = $v_{0}\\cos (\\theta )$ = 20 × cos(30°) = 20 × 0.866 = 17.3 m/s. The horizontal velocity remains constant throughout the flight (ignoring air resistance)."
- },
- {
-  "topicSlug": "mcat-physics-mechanics-mcat",
   "front": "A uniform beam rests on two supports. Where does its weight act in the torque equation?",
   "back": "At its center of mass, which for a uniform beam is the geometric center. Distributed weight is modeled as one downward force there; a nonuniform beam shifts that point toward the heavier end."
  },
@@ -10181,7 +10161,7 @@
  },
  {
   "topicSlug": "mcat-physics-mechanics-mcat",
-  "front": "Centripetal acceleration must carry units of m/s$^2$, so of $v^2/r$ and $v/r^2$ only {{c1::$v^2/r$}} is possible.",
+  "front": "Centripetal acceleration must carry units of m/s$^2$, so if it is built from $v$ and $r$ alone it must be {{c1::$v^2/r$}}.",
   "back": "Dimensional screening kills wrong choices fastest. $v^2/r$ gives (m$^2$/s$^2$) divided by m, which is m/s$^2$. The expression $v/r^2$ gives 1 per meter-second, which is not an acceleration. Check units before any arithmetic."
  },
  {
@@ -10192,11 +10172,11 @@
  {
   "topicSlug": "mcat-physics-mechanics-mcat",
   "front": "Define torque and when it is maximized.",
-  "back": "$\\tau = rF\\sin\\theta$ — maximal when force is perpendicular to the lever arm and applied far from the pivot."
+  "back": "$\\tau = rF\\sin\\theta$: maximal when force is perpendicular to the lever arm and applied far from the pivot."
  },
  {
   "topicSlug": "mcat-physics-mechanics-mcat",
-  "front": "Equilibrium requires:",
+  "front": "What two conditions does equilibrium require?",
   "back": "**Net force AND net torque both zero**\n\nStatic equilibrium also requires the object be at rest."
  },
  {
@@ -10256,8 +10236,8 @@
  },
  {
   "topicSlug": "mcat-physics-mechanics-mcat",
-  "front": "Kinetic energy equals:",
-  "back": "**$\\frac{1}{2}mv^{2}$**\n\nQuadratic in speed — doubling speed quadruples KE (and braking distance)."
+  "front": "What is the formula for kinetic energy?",
+  "back": "**$\\frac{1}{2}mv^{2}$**\n\nQuadratic in speed: doubling speed quadruples KE (and braking distance)."
  },
  {
   "topicSlug": "mcat-physics-mechanics-mcat",
@@ -10338,11 +10318,6 @@
   "topicSlug": "mcat-physics-mechanics-mcat",
   "front": "True weight is {{c1::$mg$}}, while apparent weight equals {{c1::the normal force}}.",
   "back": "In an elevator accelerating upward $N = m(g + a)$ and you feel heavier; accelerating downward gives $N = m(g - a)$. In free fall the normal force is zero and apparent weight vanishes."
- },
- {
-  "topicSlug": "mcat-physics-mechanics-mcat",
-  "front": "Two objects have equal kinetic energy but different masses. The heavier one has:",
-  "back": "**Greater momentum**\n\n$p = \\sqrt{2mKE}$, so at fixed KE momentum grows with $\\sqrt{m}$."
  },
  {
   "topicSlug": "mcat-physics-mechanics-mcat",
@@ -10496,7 +10471,7 @@
  },
  {
   "topicSlug": "mcat-physics-mechanics-momentum-collisions-mcat",
-  "front": "Angular velocity relates to linear velocity by:",
+  "front": "What equation relates angular velocity to linear velocity?",
   "back": "**$v = r\\omega$**\n\nPoints farther from the axis move faster."
  },
  {
@@ -10557,7 +10532,7 @@
  {
   "topicSlug": "mcat-physics-mechanics-momentum-collisions-mcat",
   "front": "How does the center of mass of an isolated system move?",
-  "back": "At constant velocity — no external force means no acceleration of the center of mass."
+  "back": "At constant velocity: no external force means no acceleration of the center of mass."
  },
  {
   "topicSlug": "mcat-physics-mechanics-momentum-collisions-mcat",
@@ -10586,7 +10561,7 @@
  },
  {
   "topicSlug": "mcat-physics-mechanics-momentum-collisions-mcat",
-  "front": "In a head-on elastic collision between equal masses, they:",
+  "front": "What happens to the velocities of two equal masses in a head-on elastic collision?",
   "back": "**Exchange velocities**\n\nA classic result illustrated by Newton's cradle."
  },
  {
@@ -10607,7 +10582,7 @@
  {
   "topicSlug": "mcat-physics-mechanics-momentum-collisions-mcat",
   "front": "In an explosion or recoil that starts from rest, how do the two fragments' momenta compare?",
-  "back": "Equal in magnitude and opposite in direction, because total momentum must stay zero: $m_1v_1 = m_2v_2$.\n\nThe lighter fragment therefore moves much faster — a bullet leaves at hundreds of m/s while the far heavier rifle recoils slowly."
+  "back": "Equal in magnitude and opposite in direction, because total momentum must stay zero: $m_1v_1 = m_2v_2$.\n\nThe lighter fragment therefore moves much faster: a bullet leaves at hundreds of m/s while the far heavier rifle recoils slowly."
  },
  {
   "topicSlug": "mcat-physics-mechanics-momentum-collisions-mcat",
@@ -10621,7 +10596,7 @@
  },
  {
   "topicSlug": "mcat-physics-mechanics-momentum-collisions-mcat",
-  "front": "Moment of inertia depends on:",
+  "front": "What does an object's moment of inertia depend on?",
   "back": "**Mass distribution relative to the axis**\n\nMass farther from the axis contributes more ($I = \\sum mr^{2}$)."
  },
  {
@@ -10631,8 +10606,8 @@
  },
  {
   "topicSlug": "mcat-physics-mechanics-momentum-collisions-mcat",
-  "front": "Momentum units are:",
-  "back": "**$kg\\cdot m/s$**\n\nEquivalently N·s, matching impulse."
+  "front": "What are the SI units of momentum?",
+  "back": "**$\\text{kg·m/s}$**\n\nEquivalently N·s, matching impulse."
  },
  {
   "topicSlug": "mcat-physics-mechanics-momentum-collisions-mcat",
@@ -10671,12 +10646,12 @@
  },
  {
   "topicSlug": "mcat-physics-mechanics-momentum-collisions-mcat",
-  "front": "Two objects collide and stick together. This is an example of:",
+  "front": "What type of collision occurs when two objects collide and stick together?",
   "back": "**Perfectly inelastic collision**\n\nWhen objects stick together after collision, it is a perfectly inelastic collision. Momentum is conserved, but kinetic energy is not (maximum KE is lost)."
  },
  {
   "topicSlug": "mcat-physics-mechanics-momentum-collisions-mcat",
-  "front": "Two objects have equal kinetic energy but different masses. The heavier one has:",
+  "front": "Two objects have equal kinetic energy but different masses. How does the heavier object's momentum compare with the lighter object's?",
   "back": "**Greater momentum**\n\n$p = \\sqrt{2mKE}$, so at fixed KE momentum grows with $\\sqrt{m}$."
  },
  {
@@ -10736,7 +10711,7 @@
  },
  {
   "topicSlug": "mcat-physics-mechanics-work-energy-power-mcat",
-  "front": "A 2 kg mass falls 5 m. Its speed on impact (g = 10) is:",
+  "front": "A 2 kg mass falls 5 m. What is its speed on impact (g = 10)?",
   "back": "**10 m/s**\n\n$mgh = \\frac{1}{2}mv^{2} \\Rightarrow v = \\sqrt{2gh} = \\sqrt{100} = 10$ m/s. Mass cancels."
  },
  {
@@ -10882,7 +10857,7 @@
  {
   "topicSlug": "mcat-physics-mechanics-work-energy-power-mcat",
   "front": "How is work calculated, and when does a force do zero work?",
-  "back": "$W = Fd\\cos\\theta$, in joules, where $\\theta$ is the angle between the force and the displacement.\n\nZero work when the force is perpendicular to the motion ($\\cos 90^\\circ = 0$) — e.g. the normal force on a level floor, or the centripetal force in uniform circular motion.",
+  "back": "$W = Fd\\cos\\theta$, in joules, where $\\theta$ is the angle between the force and the displacement.\n\nZero work when the force is perpendicular to the motion ($\\cos 90^\\circ = 0$): e.g. the normal force on a level floor, or the centripetal force in uniform circular motion.",
   "hint": "Only the component of force along displacement does work."
  },
  {
@@ -10897,7 +10872,7 @@
  },
  {
   "topicSlug": "mcat-physics-mechanics-work-energy-power-mcat",
-  "front": "Human metabolic efficiency in converting food energy to work is roughly:",
+  "front": "Roughly what is the human body's metabolic efficiency in converting food energy to work?",
   "back": "**20–25%**\n\nMost is released as heat."
  },
  {
@@ -10952,7 +10927,7 @@
  },
  {
   "topicSlug": "mcat-physics-mechanics-work-energy-power-mcat",
-  "front": "Spring potential energy is:",
+  "front": "What is the expression for spring potential energy?",
   "back": "**$\\frac{1}{2}kx^{2}$**\n\nFrom integrating Hooke's law $F = -kx$."
  },
  {
@@ -10972,7 +10947,7 @@
  },
  {
   "topicSlug": "mcat-physics-mechanics-work-energy-power-mcat",
-  "front": "Two objects with equal KE but different mass: the lighter one has:",
+  "front": "Two objects have equal kinetic energy but different masses. How does the lighter object's speed compare with the heavier object's?",
   "back": "**Greater speed**\n\n$v = \\sqrt{2KE/m}$."
  },
  {
@@ -10994,14 +10969,14 @@
  {
   "topicSlug": "mcat-physics-mechanics-work-energy-power-mcat",
   "front": "What is power, and what are its two common formulas?",
-  "back": "Power is the rate of doing work: $P = \\frac{W}{t}$, in watts ($1\\ \\text{W} = 1\\ \\text{J/s}$).\n\nFor a constant force acting along the motion, $P = Fv$ — the form used for a car or pump holding a steady speed against resistance.",
+  "back": "Power is the rate of doing work: $P = \\frac{W}{t}$, in watts ($1\\ \\text{W} = 1\\ \\text{J/s}$).\n\nFor a constant force acting along the motion, $P = Fv$: the form used for a car or pump holding a steady speed against resistance.",
   "hint": "Rate of doing work."
  },
  {
   "topicSlug": "mcat-physics-mechanics-work-energy-power-mcat",
   "front": "What is the formula for kinetic energy, and how does it scale with speed?",
-  "back": "$KE = \\frac{1}{2}mv^{2}$, in joules.\n\nIt scales with the **square** of speed — doubling $v$ quadruples the kinetic energy (and the braking distance). By the work–energy theorem, $W_{\\text{net}} = \\Delta KE$.",
-  "hint": "Energy of motion — depends on velocity squared."
+  "back": "$KE = \\frac{1}{2}mv^{2}$, in joules.\n\nIt scales with the **square** of speed: doubling $v$ quadruples the kinetic energy (and the braking distance). By the work–energy theorem, $W_{\\text{net}} = \\Delta KE$.",
+  "hint": "Energy of motion: depends on velocity squared."
  },
  {
   "topicSlug": "mcat-physics-mechanics-work-energy-power-mcat",

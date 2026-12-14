@@ -1,7 +1,7 @@
 [
  {
   "front": "How do you handle \"EXCEPT\" versions of these questions?",
-  "fp": "887086c2c1cd",
+  "fp": "0fee37f4455b",
   "yield": "MEDIUM",
   "why": "EXCEPT variants are a niche question format"
  },
@@ -25,7 +25,7 @@
  },
  {
   "front": "What does a \"weaken\" answer typically do?",
-  "fp": "5a659f56e883",
+  "fp": "f5cc4394d262",
   "yield": "ULTRA_HIGH",
   "why": "Weaken-by-undermining-assumption is asked on nearly every passage"
  },

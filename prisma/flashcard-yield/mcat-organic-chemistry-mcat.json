@@ -54,8 +54,8 @@
   "why": "Trans peptide bond with proline exception is standard protein-structure content"
  },
  {
-  "front": "A racemic mixture:",
-  "fp": "1fa23e623a19",
+  "front": "What is the composition and optical activity of a racemic mixture?",
+  "fp": "2eeafef53658",
   "yield": "ULTRA_HIGH",
   "why": "Racemic mixture = optically inactive is tested on essentially every administration"
  },
@@ -72,16 +72,10 @@
   "why": "Equatorial preference / 1,3-diaxial strain is the every-year chair question"
  },
  {
-  "front": "An ester results from a carboxylic acid plus:",
-  "fp": "f42c7965a3d0",
+  "front": "What does a carboxylic acid react with to form an ester?",
+  "fp": "2a87293241ed",
   "yield": "HIGH",
   "why": "Fischer esterification is a standard carboxylic-acid reaction"
- },
- {
-  "front": "An SN2 reaction is favored by which combination of conditions?",
-  "fp": "02564fefa493",
-  "yield": "LOW",
-  "why": "Duplicate of the SN1/SN2/E1/E2 deck card on SN2 conditions"
  },
  {
   "front": "Approximate $^1$H NMR shifts: an aldehyde proton near {{c1::9-10}} ppm, an aromatic proton near {{c2::7}} ppm.",
@@ -204,8 +198,8 @@
   "why": "PLP to PMP naming is a detail of transamination; the mechanism card carries the concept"
  },
  {
-  "front": "Markovnikov's rule states that in HX addition to an alkene:",
-  "fp": "d731445af4f7",
+  "front": "According to Markovnikov's rule, where does H add in HX addition to an alkene?",
+  "fp": "34b249540ef8",
   "yield": "HIGH",
   "why": "Markovnikov regiochemistry still appears in alkene-addition items"
  },
@@ -409,7 +403,7 @@
  },
  {
   "front": "Why is an amide the least reactive acyl derivative?",
-  "fp": "aadca1b8081a",
+  "fp": "728967365618",
   "yield": "LOW",
   "why": "Near-restatement of the acyl-reactivity and amide-resonance cards"
  }

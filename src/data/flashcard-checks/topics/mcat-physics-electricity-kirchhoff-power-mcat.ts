@@ -104,19 +104,19 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 2,
     explanation: r`P = IV = (10)(120) = 1200 W and R = V/I = 12 Ω; the other forms agree, since I²R = 100 × 12 and V²/R = 14,400/12 are both 1200 W. The answers with 12 W divide voltage by current to get a power, and 1200 Ω multiplies voltage by current to get a resistance.`,
   },
-  [r`Kirchhoff's junction rule is based on conservation of:`]: {
+  [r`Kirchhoff's junction rule is based on conservation of what quantity?`]: {
     question: r`Four wires meet at a junction. Two of them carry 0.8 A and 0.5 A into the junction, and a third carries 0.3 A out of it. What current does the fourth wire carry?`,
     options: [r`1.0 A entering the junction`, r`1.0 A leaving the junction`, r`1.6 A leaving the junction`, r`0.6 A entering the junction`],
     correctAnswer: 1,
     explanation: r`Charge is conserved and cannot pile up at a junction, so current in equals current out: 1.3 A enters, 0.3 A leaves, and the fourth wire must carry 1.0 A out. Having 1.0 A enter would leave 2.3 A in against 0.3 A out, 1.6 A adds all three currents, and 0.6 A mixes up the signs.`,
   },
-  [r`The power dissipated by a 100 Ω resistor carrying 0.5 A of current is:`]: {
+  [r`What is the power dissipated by a 100 Ω resistor carrying 0.5 A of current?`]: {
     question: r`A 50 Ω resistor carries a current of 0.2 A. How much power does it dissipate?`,
     options: [r`10 W`, r`20 W`, r`500 W`, r`2 W`],
     correctAnswer: 3,
     explanation: r`P = I²R = (0.2)²(50) = 0.04 × 50 = 2 W. The value 10 W is IR, which is the voltage and not the power, 20 W doubles the current instead of squaring it, and 500 W squares the resistance instead of the current.`,
   },
-  [r`A fuse protects a circuit by:`]: {
+  [r`How does a fuse protect a circuit?`]: {
     question: r`A car's 12 V accessory socket is protected by a 10 A fuse. A 60 W cooler is plugged in through a splitter, and then a 96 W air pump is switched on from the same socket. What happens?`,
     options: [r`13 A flows, so the fuse melts and opens the circuit`, r`13 A flows, so the fuse limits the current to 10 A`, r`6.5 A flows, so the fuse stays intact and both run`, r`13 A flows, so the fuse shuts off only the air pump`],
     correctAnswer: 0,
@@ -204,7 +204,7 @@ export const checks: Record<string, CardCheck> = {
     question: r`An AC source with a peak voltage of 20 V is connected across a 10 Ω resistor. What average power does the resistor dissipate?`,
     options: [r`40 W`, r`28 W`, r`10 W`, r`20 W`],
     correctAnswer: 3,
-    explanation: r`V_rms = 20/√2, so V_rms² = 200 V² and P = V_rms²/R = 200/10 = 20 W. The value 40 W uses the peak voltage in V²/R, 28 W multiplies by √2 instead of dividing, and 10 W halves the correct result a second time.`,
+    explanation: r`$V_{\text{rms}}$ = 20/√2, so $V_{\text{rms}}$² = 200 V² and P = $V_{\text{rms}}$²/R = 200/10 = 20 W. The value 40 W uses the peak voltage in V²/R, 28 W multiplies by √2 instead of dividing, and 10 W halves the correct result a second time.`,
   },
   [r`A third identical bulb is added in series to two bulbs already in series. What happens to the original two?`]: {
     question: r`Two identical bulbs in series across an ideal battery each dissipate 9 W. A third identical bulb is added in series. Treating resistance as constant, what power does each bulb dissipate now?`,

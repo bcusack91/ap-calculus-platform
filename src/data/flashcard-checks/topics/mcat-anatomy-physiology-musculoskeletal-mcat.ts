@@ -96,7 +96,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 2,
     explanation: r`The sequence is acetylcholine release, receptor binding and sarcolemma depolarization, spread down the T-tubules, then calcium release from the sarcoplasmic reticulum. Blocking the receptors leaves acetylcholine release intact, so depolarization of the end plate is the first step lost. T-tubule spread and calcium release also fail, but only because they come later in the chain.`,
   },
-  [r`The myometrium is composed of:`]: {
+  [r`What type of muscle makes up the myometrium, and when does it contract?`]: {
     question: r`A drug that blocks oxytocin receptors is given to slow premature labor. Which tissue is its main target, and what is the effect?`,
     options: [
       r`Skeletal muscle of the myometrium, which then contracts less forcefully`,
@@ -107,7 +107,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 3,
     explanation: r`The myometrium is the oxytocin-sensitive smooth muscle layer of the uterus, and its contractions drive labor. Calling it skeletal muscle is wrong because it is involuntary and unstriated. The endometrium is the inner lining, not the muscle, and the myometrium is not a glandular layer.`,
   },
-  [r`A motor unit consists of:`]: {
+  [r`What does a motor unit consist of?`]: {
     question: r`A single motor neuron in the spinal cord branches to reach 300 fibers scattered through a calf muscle. That neuron fires one action potential. How many of those fibers are excited?`,
     options: [
       r`Only 1, because one action potential excites one fiber`,
@@ -162,7 +162,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`The long cardiac action potential makes the refractory period last almost as long as the twitch, so a new action potential cannot start until the cell has nearly relaxed and twitches cannot sum. The tetanus options apply skeletal muscle behavior, where the refractory period is far shorter than the twitch. Gap junctions spread excitation; they do not cancel stimuli.`,
   },
-  [r`Erythropoietin is produced by the ___ in response to ___:`]: {
+  [r`Which organ produces erythropoietin, and what stimulus triggers its release?`]: {
     question: r`A sea-level resident spends a month at 4,000 m, and her hematocrit rises from 42% to 50%. Which signal path produced the change?`,
     options: [
       r`Low oxygen sensed in the bone marrow raises erythropoietin release`,
@@ -382,7 +382,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`The power stroke is triggered when Pi leaves the head, converting weak binding to strong binding and swinging the lever arm. If the phosphate position stays filled, heads remain weakly bound and pre-stroke. Stalling after the stroke or in rigor would require Pi to have left already, and no stroke can happen without that release.`,
   },
-  [r`In skeletal muscle the T-tubule DHP receptor is {{c1::mechanically (physically) coupled}} to the SR ryanodine receptor — no Ca2+ entry needed.`]: {
+  [r`In skeletal muscle the T-tubule DHP receptor is {{c1::mechanically (physically) coupled}} to the SR ryanodine receptor; no Ca2+ entry needed.`]: {
     question: r`The DHP receptor of a skeletal muscle fiber is altered so that no calcium can pass through it, but it still changes shape normally when the T-tubule depolarizes. What happens when the fiber is stimulated?`,
     options: [
       r`No twitch occurs, because RyR1 opens only when entering calcium binds to it`,
@@ -657,7 +657,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 2,
     explanation: r`Cardiac troponin I and T are isoforms not expressed in adult skeletal muscle, so an undetectable level argues against heart damage and the enzyme rise is from skeletal muscle. Creatine kinase MB is enriched in the heart but also rises after skeletal injury. Troponin appears within hours of cardiac injury, and creatine kinase is present in heart muscle too.`,
   },
-  [r`In the force-velocity relationship, shortening velocity is maximal at {{c1::zero}} load and falls to zero in a maximal isometric contraction.`]: {
+  [r`In the force-velocity relationship, shortening velocity is maximal at {{c1::zero}} load and is lowest in a maximal isometric contraction.`]: {
     question: r`A muscle's maximal isometric force is 300 N. It is fully activated against loads of 0 N, 100 N and 300 N in turn. How does its shortening velocity compare across the three loads?`,
     options: [
       r`Fastest at 0 N, slower at 100 N, and zero at 300 N`,
@@ -679,7 +679,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 1,
     explanation: r`Rigor sets in because no ATP remains to detach myosin from actin or to pump calcium away, and it resolves only when lysosomal proteases degrade the myofilaments. ATP is not regenerated after death, and SERCA cannot run without ATP. Tropomyosin cannot displace heads that are already locked onto actin.`,
   },
-  [r`Duchenne muscular dystrophy destroys {{c1::dystrophin}}, the protein linking the sarcomere cytoskeleton to the extracellular matrix.`]: {
+  [r`Duchenne's X-linked myopathy destroys {{c1::dystrophin}}, the protein linking the sarcomere cytoskeleton to the extracellular matrix.`]: {
     question: r`A four-year-old boy with Duchenne muscular dystrophy has a serum creatine kinase fifty times the normal level, even on days when he has rested. What explains the enzyme in his blood?`,
     options: [
       r`Myosin heads lock in rigor, so fibers export the enzyme to make more ATP`,

@@ -197,7 +197,7 @@ Which choice completes the text so that it conforms to the conventions of Standa
       },
     ],
   },
-  [r`Second verb after 'and' — do you need a comma or semicolon before it?`]: {
+  [r`Second verb after 'and': do you need a comma or semicolon before it?`]: {
     kind: 'concept',
     more: [
       {

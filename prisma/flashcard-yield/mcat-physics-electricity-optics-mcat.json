@@ -1,7 +1,7 @@
 [
  {
-  "front": "A concave lens is also called:",
-  "fp": "b99862312b8d",
+  "front": "What is another name for a concave lens?",
+  "fp": "bb3172fe450d",
   "yield": "ULTRA_HIGH",
   "why": "Diverging = concave = negative f/power: sign convention used on every lens question"
  },
@@ -18,8 +18,8 @@
   "why": "Focal-length sign convention for converging vs diverging: foundation of 1/f=1/o+1/i"
  },
  {
-  "front": "A diverging (concave) lens always produces an image that is:",
-  "fp": "ed33433e85bb",
+  "front": "What kind of image does a diverging (concave) lens always produce (real or virtual, orientation, and size)?",
+  "fp": "f6c318931301",
   "yield": "ULTRA_HIGH",
   "why": "Diverging lens always virtual/upright/reduced; classic discrete"
  },
@@ -48,8 +48,8 @@
   "why": "Reading sign and magnitude of m: required step in image questions"
  },
  {
-  "front": "An object is placed 30 cm in front of a converging lens with focal length 15 cm. Image distance is:",
-  "fp": "19d8a1b6440c",
+  "front": "An object is placed 30 cm in front of a converging lens with focal length 15 cm. What is the image distance?",
+  "fp": "e2cdef7ea693",
   "yield": "ULTRA_HIGH",
   "why": "Thin-lens equation calculation; appears essentially every administration"
  },
@@ -78,8 +78,8 @@
   "why": "Plane mirror image properties; frequent discrete"
  },
  {
-  "front": "Diffraction is most noticeable when the aperture is:",
-  "fp": "81afd046aba2",
+  "front": "How must the aperture size compare with the wavelength for diffraction to be most noticeable?",
+  "fp": "aeced08c8750",
   "yield": "HIGH",
   "why": "Diffraction significant when aperture ~ wavelength; outline diffraction basic"
  },
@@ -222,8 +222,8 @@
   "why": "Myopia focus in front of retina, corrected by diverging lens; tested every year"
  },
  {
-  "front": "Presbyopia results from:",
-  "fp": "85e45ca24aad",
+  "front": "What causes presbyopia?",
+  "fp": "491acf2cbb10",
   "yield": "MEDIUM",
   "why": "Presbyopia definition; secondary vision defect"
  },
@@ -234,8 +234,8 @@
   "why": "Snell's law equation; on essentially every administration"
  },
  {
-  "front": "Spherical aberration occurs because:",
-  "fp": "0cdea5943109",
+  "front": "Why does spherical aberration occur in a lens?",
+  "fp": "78227128db61",
   "yield": "MEDIUM",
   "why": "Spherical aberration is on the outline but rarely tested"
  },
@@ -252,8 +252,8 @@
   "why": "Thin-lens equation plus magnification and sign conventions; the master optics card"
  },
  {
-  "front": "The critical angle satisfies:",
-  "fp": "54be13d90c23",
+  "front": "What equation does the critical angle satisfy?",
+  "fp": "f2c44ce3cc57",
   "yield": "ULTRA_HIGH",
   "why": "Critical angle sin(theta_c)=n2/n1; calculated every year"
  },
@@ -276,8 +276,8 @@
   "why": "Covered-lens conceptual question; classic but secondary"
  },
  {
-  "front": "Total internal reflection occurs when:",
-  "fp": "f2446b40d8c4",
+  "front": "Under what conditions does total internal reflection occur?",
+  "fp": "38be5371e2ac",
   "yield": "ULTRA_HIGH",
   "why": "TIR conditions (dense to less dense, above critical angle); tested every year"
  },

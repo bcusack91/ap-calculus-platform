@@ -9,7 +9,7 @@ const r = String.raw
 
 export const checks: Record<string, CardCheck> = {
   [r`A charging capacitor follows $Q(t) =$ {{c1::$C\varepsilon(1 - e^{-t/RC})$}}, rising quickly and then leveling off.`]: {
-    question: r`A 4.0 μF capacitor is charged from empty through a resistor by a 50 V battery, following Q(t) = Cε(1 − e^(−t/RC)). Taking e⁻² ≈ 0.14, about how much charge is on the capacitor at t = 2RC?`,
+    question: r`A 4.0 μF capacitor is charged from empty through a resistor by a 50 V battery, following Q(t) = Cε(1 − $e^{-t/RC}$). Taking e⁻² ≈ 0.14, about how much charge is on the capacitor at t = 2RC?`,
     options: [r`28 μC`, r`200 μC`, r`126 μC`, r`172 μC`],
     correctAnswer: 3,
     explanation: r`The final charge is Cε = (4.0 μF)(50 V) = 200 μC, and at t = 2RC the capacitor holds 1 − 0.14 = 0.86 of it, which is 172 μC. The 28 μC answer uses the decaying factor alone, as for a discharge, 200 μC assumes charging is already complete, and 126 μC is the 63% reached after only one time constant.`,
@@ -68,19 +68,19 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 3,
     explanation: r`Open channels are resistors in parallel, so four times as many of them cut the membrane resistance to 25 MΩ, and with the capacitance unchanged τ = RC falls to (25 MΩ)(100 pF) = 2.5 ms. The 400 MΩ and 40 ms answer adds the channels as if they were in series, and the other two change only one of the two linked quantities.`,
   },
-  [r`Capacitors in parallel:`]: {
+  [r`How do capacitors in parallel combine?`]: {
     question: r`A circuit needs 15 μF of capacitance, but only a 10 μF capacitor is installed. What should be added to reach 15 μF?`,
     options: [r`A 5.0 μF capacitor in series with it`, r`A 5.0 μF capacitor in parallel with it`, r`A 30 μF capacitor in parallel with it`, r`A 30 μF capacitor in series with it`],
     correctAnswer: 1,
     explanation: r`Capacitors in parallel add directly, so 10 + 5.0 = 15 μF. Adding anything in series lowers the total below 10 μF: 5.0 μF in series gives about 3.3 μF and 30 μF in series gives 7.5 μF. A 30 μF capacitor in parallel overshoots to 40 μF.`,
   },
-  [r`After a long time in a DC circuit, current through a capacitor is:`]: {
+  [r`After a long time in a DC circuit, what is the current through a capacitor?`]: {
     question: r`Two branches are each connected directly across an ideal 24 V battery. One branch is an 8.0 Ω resistor. The other is a 4.0 Ω resistor in series with a capacitor. Long after the circuit is switched on, what current does the battery supply?`,
     options: [r`9.0 A`, r`2.0 A`, r`3.0 A`, r`6.0 A`],
     correctAnswer: 2,
     explanation: r`At steady state the charged capacitor passes no current, so its whole branch is dead and only the 8.0 Ω branch conducts: 24/8.0 = 3.0 A. The 9.0 A answer treats the capacitor as a wire, which is true only at the first instant, 6.0 A is that capacitor branch alone at the first instant, and 2.0 A puts the two resistors in series.`,
   },
-  [r`At the instant an uncharged capacitor is connected, it behaves like:`]: {
+  [r`At the instant an uncharged capacitor is connected, what does it behave like?`]: {
     question: r`A 12 V battery, a 2.0 Ω resistor, a 4.0 Ω resistor and an uncharged capacitor are connected in one series loop. At the instant the switch closes, what are the voltages across the 2.0 Ω resistor, the 4.0 Ω resistor and the capacitor?`,
     options: [r`4.0 V, 8.0 V and 0 V`, r`0 V, 0 V and 12 V`, r`4.0 V, 4.0 V and 4.0 V`, r`2.0 V, 4.0 V and 6.0 V`],
     correctAnswer: 0,

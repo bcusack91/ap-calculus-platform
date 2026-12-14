@@ -30,7 +30,7 @@ export const variants: Record<string, CardCheckVariants> = {
         explanation: r`$g(-3) = |-3 - 5| - 2(-3) = |-8| + 6 = 8 + 6 = 14$. Splitting $|-3 - 5|$ into $|-3| - 5 = -2$ gives 4, and writing $-2(-3)$ as $-6$ gives 2. Using $+3$ as the input gives $|-2| - 6 = -4$.`,
       },
       {
-        question: r`For $f(x) = x^2 + 3x$, a student types -5^2 + 3(-5) into a calculator to find $f(-5)$ and gets $-40$. What is the true value of $f(-5)$?`,
+        question: r`For $f(x) = x^2 + 3x$, a student types $-5^{2} + 3(-5)$ into a calculator to find $f(-5)$ and gets $-40$. What is the true value of $f(-5)$?`,
         options: [r`$-40$`, r`$40$`, r`$-10$`, r`$10$`],
         correctAnswer: 3,
         explanation: r`Without parentheses the calculator squares only the 5 and then negates it, so it uses $-25$. The true value is $(-5)^2 + 3(-5) = 25 - 15 = 10$. The value $-40$ is the calculator slip itself, 40 also loses the sign of $3(-5)$, and $-10$ keeps the bad square but gets $+15$.`,

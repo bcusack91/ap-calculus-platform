@@ -27,12 +27,12 @@
  {
   "topicSlug": "fluids-bernoulli",
   "front": "Torricelli's theorem?",
-  "back": "$v = \\sqrt{2gh}$ — speed of fluid leaving a hole depth $h$ below an open surface."
+  "back": "$v = \\sqrt{2gh}$: speed of fluid leaving a hole depth $h$ below an open surface."
  },
  {
   "topicSlug": "fluids-bernoulli",
   "front": "Units of each term in Bernoulli's equation?",
-  "back": "Pa (= N/m² = J/m³) — energy per unit volume."
+  "back": "Pa (= N/m² = J/m³): energy per unit volume."
  },
  {
   "topicSlug": "fluids-bernoulli",
@@ -51,7 +51,7 @@
  },
  {
   "topicSlug": "fluids-buoyancy",
-  "front": "A boat made of steel ($\\rho > \\rho_{\\text{water}}$) floats — why?",
+  "front": "A boat made of steel ($\\rho > \\rho_{\\text{water}}$) floats: why?",
   "back": "Its hollow shape displaces enough water that the average density is less than water."
  },
  {
@@ -67,7 +67,7 @@
  {
   "topicSlug": "fluids-buoyancy",
   "front": "Does a floating object's submerged volume depend on $g$?",
-  "back": "No — $g$ cancels in the equilibrium equation."
+  "back": "No: $g$ cancels in the equilibrium equation."
  },
  {
   "topicSlug": "fluids-buoyancy",
@@ -82,7 +82,7 @@
  {
   "topicSlug": "fluids-buoyancy",
   "front": "What happens if $\\rho_{\\text{obj}} = \\rho_{\\text{fluid}}$?",
-  "back": "The object stays at neutral buoyancy — suspended at any depth."
+  "back": "The object stays at neutral buoyancy: suspended at any depth."
  },
  {
   "topicSlug": "fluids-buoyancy",
@@ -126,7 +126,7 @@
  },
  {
   "topicSlug": "fluids-continuity",
-  "front": "Two pipes merge into one — what is conserved at the junction?",
+  "front": "Two pipes merge into one: what is conserved at the junction?",
   "back": "The total volume flow rate: $Q_1 + Q_2 = Q_{\\text{out}}$."
  },
  {
@@ -172,12 +172,12 @@
  {
   "topicSlug": "fluids-density-and-pressure",
   "front": "Does pressure depend on container shape?",
-  "back": "No — only on depth and fluid density."
+  "back": "No, only on depth and fluid density."
  },
  {
   "topicSlug": "fluids-density-and-pressure",
   "front": "Hydraulic lift relation?",
-  "back": "$F_1/A_1 = F_2/A_2$ — small piston force × area ratio = large piston force."
+  "back": "$F_1/A_1 = F_2/A_2$: small piston force × area ratio = large piston force."
  },
  {
   "topicSlug": "fluids-density-and-pressure",

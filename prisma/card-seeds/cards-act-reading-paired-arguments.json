@@ -2,81 +2,81 @@
  {
   "topicSlug": "act-reading-paired-arguments-act",
   "front": "A Reading set is a pair: Passage A, Passage B, and questions on A, on B and on both. In what order do you work it?",
-  "back": "Read A and answer the A questions. Read B and answer the B questions. Then write a position note of a few words for each and answer the questions on both."
+  "back": "**Read A, answer the A questions; read B, answer the B questions; then answer the questions on both**\n\nBefore the questions on both, write a few-word position note for each passage."
  },
  {
   "topicSlug": "act-reading-paired-arguments-act",
   "front": "A question asks 'According to Passage A...'. One choice states a true detail, but it comes from Passage B. Keep it or cross it out?",
-  "back": "Cross it out: that is the wrong-passage trap, the most tempting wrong answer on a one-passage question. Check the letter in the stem and look only in that passage."
+  "back": "**Cross it out: it is the wrong-passage trap**\n\nCheck the letter in the stem and look only in that passage."
  },
  {
   "topicSlug": "act-reading-paired-arguments-act",
   "front": "'Both authors would most likely agree that...' How do you test each choice?",
-  "back": "Test it twice, once against A and once against B. Drop it if either passage contradicts it or is silent about it. A choice that one author clearly believes still needs support from the other."
+  "back": "**Test it against A and against B; drop it if either contradicts it or is silent**\n\nA choice one author clearly believes still needs support from the other."
  },
  {
   "topicSlug": "act-reading-paired-arguments-act",
   "front": "On an agreement question, where in the passages does the shared point usually sit?",
-  "back": "In a concession, where one author grants the other a point: 'certainly', 'it is true that', 'no one disputes'. Find that sentence and match it to what the other author says."
+  "back": "**In a concession: \"certainly\", \"it is true that\", \"no one disputes\"**\n\nMatch that sentence to what the other author says."
  },
  {
   "topicSlug": "act-reading-paired-arguments-act",
   "front": "'Which concern is raised in Passage B but not in Passage A?' How do you sort the choices?",
-  "back": "Sort each detail into A only, B only, or both. Only a B-only detail is right. A detail that appears in both passages, or only in A, is the trap."
+  "back": "**Sort each detail into A only, B only, or both; only a B-only detail is right**\n\nA detail in both passages, or only in A, is the trap."
  },
  {
   "topicSlug": "act-reading-paired-arguments-act",
   "front": "'Which choice best describes the relationship between the passages?' Name the four moves Passage B can make and what each means.",
-  "back": "Challenges (disputes A's main claim), qualifies (accepts part, limits the rest), extends (accepts A and adds to it), offers another explanation (accepts A's facts, names a different cause). Pick the verb for what B does to A's claim."
+  "back": "**Challenges (disputes A), qualifies (accepts part, limits the rest), extends (accepts and adds), offers another explanation (same facts, different cause)**\n\nPick the verb for what B does to A's claim."
  },
  {
   "topicSlug": "act-reading-paired-arguments-act",
   "front": "Passage B grants one of A's points, then turns with 'but'. Does B challenge A or qualify it?",
-  "back": "Qualify. A 'but' in B does not mean B rejects everything; if B first grants A a point, B qualifies. B's first sentence usually tells you whether B grants anything."
+  "back": "**Qualify**\n\nIf B first grants A a point, a later \"but\" limits A rather than rejecting it."
  },
  {
   "topicSlug": "act-reading-paired-arguments-act",
   "front": "Passage B says A's result really happened but credits it to a different cause. Which relationship is that, and what are the traps?",
-  "back": "Offers another explanation: B accepts A's facts and names a different cause. 'Denies' is contradicted by B's acceptance, and 'further proof' is reversed, because B's evidence weakens A's cause."
+  "back": "**Offers another explanation; \"denies\" and \"further proof\" are the traps**\n\nB accepts A's facts, so \"denies\" fails; B weakens A's cause, so \"further proof\" is reversed."
  },
  {
   "topicSlug": "act-reading-paired-arguments-act",
   "front": "'The author of Passage B would most likely respond to Passage A's claim that... by...' What are the three steps?",
-  "back": "Find the exact claim in A that the stem names. Find the sentence in B that bears on it. Choose the answer built from B's own reasoning: a sensible reply that appears nowhere in B is wrong."
+  "back": "**Find A's exact claim, find B's sentence on it, and choose the answer built from B's own reasoning**\n\nA sensible reply that appears nowhere in B is wrong."
  },
  {
   "topicSlug": "act-reading-paired-arguments-act",
   "front": "Passage B concedes part of A's point and disputes the rest. How strong should the right 'how would B respond' answer be?",
-  "back": "At B's strength: if B concedes part, the right answer concedes part too. A choice that rejects all of A's point, or accepts all of it, misstates B."
+  "back": "**At B's strength: concede part, dispute the rest**\n\nRejecting all of A's point, or accepting all of it, misstates B."
  },
  {
   "topicSlug": "act-reading-paired-arguments-act",
   "front": "'The author of Passage A would most likely approve of...' and the choices are four new situations. What do you do first?",
-  "back": "State the author's principle in one line, then pick the case that fits it. The trap is a case that fits the other author's principle instead."
+  "back": "**State the author's principle in one line, then pick the case that fits it**\n\nThe trap fits the other author's principle instead."
  },
  {
   "topicSlug": "act-reading-paired-arguments-act",
   "front": "In an argument, what are the claim, the evidence and the reasoning?",
-  "back": "Claim: what the author wants you to accept. Evidence: the facts, numbers and examples offered for it. Reasoning: the link from the evidence to the claim."
+  "back": "**Claim: what the author wants you to accept. Evidence: the facts offered. Reasoning: the link from evidence to claim**"
  },
  {
   "topicSlug": "act-reading-paired-arguments-act",
   "front": "A question asks which finding would most weaken an argument. Where do you aim?",
-  "back": "At the link between the evidence and the claim. The best weakener lets the evidence stay true while the claim fails, usually because something else caused the result."
+  "back": "**At the link between the evidence and the claim**\n\nThe best weakener leaves the evidence true but the claim failing, usually through another cause."
  },
  {
   "topicSlug": "act-reading-paired-arguments-act",
   "front": "'Forty minutes is far too long to wait.' The statement contains a number. Fact or opinion, and what is the test?",
-  "back": "Opinion. Ask whether the statement could be checked (a measurement, a date, a count), not whether it is true. Judgment words such as should, best, too, unfair and deserves mark an opinion, and a number does not make a fact."
+  "back": "**Opinion: ask whether it could be checked, not whether it is true**\n\n\"Too\" is a judgment word, and a number does not make a fact."
  },
  {
   "topicSlug": "act-reading-paired-arguments-act",
   "front": "A question begins 'According to the table...', and the passage also gives numbers. Where do you get the answer, and what do you read first?",
-  "back": "From the table. Read its title, headings and units first, then go to the row and column the stem names. Do not answer from the passage."
+  "back": "**From the table; read its title, headings and units first**\n\nThen go to the row and column the stem names, not the passage."
  },
  {
   "topicSlug": "act-reading-paired-arguments-act",
   "front": "'Do the data in the table support the author's claim?' What three verdicts are possible, and what is the common trap?",
-  "back": "The figure can support the claim, contradict it, or say nothing about it: match the claim to the numbers that measure it. The trap is reading a figure that supports a result as support for the author's reason for it."
+  "back": "**Support, contradict, or say nothing; the trap is taking support for a result as support for the author's reason**\n\nMatch the claim to the numbers that actually measure it."
  }
 ]

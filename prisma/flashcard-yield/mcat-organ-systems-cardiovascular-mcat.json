@@ -79,13 +79,13 @@
  },
  {
   "front": "Fetal hemoglobin ($\\alpha_2\\gamma_2$) binds 2,3-BPG {{c1::poorly}}, shifting its curve left so it extracts O2 from maternal blood.",
-  "fp": "de82c142f268",
+  "fp": "e523e7524a44",
   "yield": "ULTRA_HIGH",
   "why": "HbF binding 2,3-BPG poorly and its left shift is tested every year"
  },
  {
   "front": "Histamine causes local edema by increasing capillary {{c1::permeability}}, letting leaked protein raise interstitial oncotic pressure.",
-  "fp": "402d59feffe5",
+  "fp": "b204dc47b136",
   "yield": "MEDIUM",
   "why": "Permeability edema via histamine is an applied example a student could skip"
  },
@@ -367,7 +367,7 @@
  },
  {
   "front": "Why does lymphatic obstruction produce especially protein-rich edema?",
-  "fp": "9c3d90442932",
+  "fp": "5d56038be84b",
   "yield": "MEDIUM",
   "why": "Lymphatic obstruction edema is supporting capillary-exchange detail"
  },

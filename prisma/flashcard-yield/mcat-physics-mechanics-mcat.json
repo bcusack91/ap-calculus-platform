@@ -1,13 +1,7 @@
 [
  {
-  "front": "A 1000 kg car accelerates from 0 to 30 m/s in 6 seconds. What is the average net force?",
-  "fp": "5d06b5091943",
-  "yield": "ULTRA_HIGH",
-  "why": "F = ma with a = dv/dt is the core mechanics calculation on every exam"
- },
- {
-  "front": "A 2 kg ball at 5 m/s has momentum of:",
-  "fp": "57155472d492",
+  "front": "What is the momentum of a 2 kg ball moving at 5 m/s?",
+  "fp": "2490546e8af5",
   "yield": "ULTRA_HIGH",
   "why": "p = mv definition; tested every administration"
  },
@@ -36,8 +30,8 @@
   "why": "Two-rope tension with angle is a classic component problem"
  },
  {
-  "front": "A book rests on a table. The reaction force to its weight (per the third law) acts on:",
-  "fp": "1fff0bfdb0ad",
+  "front": "A book rests on a table. Per the third law, what object does the reaction force to the book's weight act on?",
+  "fp": "efef6a918bfe",
   "yield": "HIGH",
   "why": "Applied third-law pair identification; frequently tested trap"
  },
@@ -72,12 +66,6 @@
   "why": "Hip-cane torque application; plausible biomechanics passage, second step"
  },
  {
-  "front": "A projectile is launched at 30° above the horizontal at 20 m/s. What is the horizontal component of its initial velocity?",
-  "fp": "c8662ddfd4ba",
-  "yield": "ULTRA_HIGH",
-  "why": "Projectile velocity component calculation shows up on essentially every exam"
- },
- {
   "front": "A uniform beam rests on two supports. Where does its weight act in the torque equation?",
   "fp": "6afec71642b1",
   "yield": "HIGH",
@@ -108,8 +96,8 @@
   "why": "a_c = v^2/r toward the center; tested every year"
  },
  {
-  "front": "Centripetal acceleration must carry units of m/s$^2$, so of $v^2/r$ and $v/r^2$ only {{c1::$v^2/r$}} is possible.",
-  "fp": "eddecf98039c",
+  "front": "Centripetal acceleration must carry units of m/s$^2$, so if it is built from $v$ and $r$ alone it must be {{c1::$v^2/r$}}.",
+  "fp": "670d93393ae6",
   "yield": "MEDIUM",
   "why": "Dimensional-analysis screening of a_c; units reasoning is tested but restates the v^2/r card"
  },
@@ -121,13 +109,13 @@
  },
  {
   "front": "Define torque and when it is maximized.",
-  "fp": "e2273604e9e2",
+  "fp": "c9e79290333d",
   "yield": "HIGH",
   "why": "Torque definition and maximization; duplicates the cloze torque card so ranks below it"
  },
  {
-  "front": "Equilibrium requires:",
-  "fp": "707878388fe7",
+  "front": "What two conditions does equilibrium require?",
+  "fp": "561296c93516",
   "yield": "HIGH",
   "why": "Net force and net torque zero for equilibrium; duplicates the cloze equilibrium card"
  },
@@ -198,8 +186,8 @@
   "why": "Centrifugal force as fictitious restates the centripetal card's back"
  },
  {
-  "front": "Kinetic energy equals:",
-  "fp": "e3bd8fbaf7e5",
+  "front": "What is the formula for kinetic energy?",
+  "fp": "026f4ceb046a",
   "yield": "ULTRA_HIGH",
   "why": "KE = 1/2 mv^2 is tested every year"
  },
@@ -298,12 +286,6 @@
   "fp": "56db700a3817",
   "yield": "ULTRA_HIGH",
   "why": "Apparent weight = normal force in elevators is a yearly discrete"
- },
- {
-  "front": "Two objects have equal kinetic energy but different masses. The heavier one has:",
-  "fp": "40c01bdb3a88",
-  "yield": "HIGH",
-  "why": "p = sqrt(2mKE) relation between KE and momentum; common comparison question"
  },
  {
   "front": "Two perpendicular vectors of equal magnitude $V$ give a resultant of {{c1::$V\\sqrt{2}$}}.",

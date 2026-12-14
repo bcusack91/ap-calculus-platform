@@ -24,8 +24,8 @@
   "why": "Atomic radius trend and Zeff reasoning is core periodic-table content, tested every year"
  },
  {
-  "front": "As bond order increases, bond length {{c1::decreases}} and bond energy {{c2::increases}}.",
-  "fp": "cc04fddb876d",
+  "front": "As bond order rises, bond length {{c1::decreases}} and bond energy {{c2::increases}}.",
+  "fp": "4031ad6a69fb",
   "yield": "HIGH",
   "why": "Bond order vs length/strength is a standard discrete and passage reasoning step"
  },
@@ -84,8 +84,8 @@
   "why": "RT and 2.303RT estimation anchors help with dG/K estimates but are secondary"
  },
  {
-  "front": "First ionization energy is LOWEST for:",
-  "fp": "3a6d690a4a9a",
+  "front": "Which element has the LOWEST first ionization energy?",
+  "fp": "0354a9d65b9c",
   "yield": "MEDIUM",
   "why": "Cs lowest IE is a direct application of the trend card; second-tier example"
  },
@@ -301,7 +301,7 @@
  },
  {
   "front": "What are the relationships between Ka, pKa, and acid strength?",
-  "fp": "d609a177df2c",
+  "fp": "285da38d6eab",
   "yield": "LOW",
   "why": "Ka/pKa relationship duplicates the acid-base deck, where it is core"
  },

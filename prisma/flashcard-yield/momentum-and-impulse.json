@@ -19,7 +19,7 @@
  },
  {
   "front": "If a ball bounces off a wall vs. sticks to it, which creates more impulse?",
-  "fp": "43631e42b046",
+  "fp": "733792a894f9",
   "yield": "HIGH",
   "why": "CED 4.2 bouncing doubles impulse"
  },

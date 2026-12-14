@@ -20,13 +20,13 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 3,
     explanation: r`$k = 0.693/t_{1/2} = 0.693/23.1 = 0.030$ min⁻¹. 0.043 min⁻¹ is $1/t_{1/2}$ with the 0.693 left out. 16 min⁻¹ multiplies 0.693 by 23.1 instead of dividing, and 33 min⁻¹ inverts the fraction to $t_{1/2}/0.693$.`,
   },
-  [r`Doubling [A] doubles the rate. The order in A is:`]: {
+  [r`Doubling [A] doubles the rate. What is the reaction order in A?`]: {
     question: r`A reaction is first order in A. In a second run every condition is kept the same except that $[A]$ is lowered from 0.80 M to 0.20 M. How does the initial rate compare with the first run?`,
     options: [r`it falls to 1/4 of its value`, r`it falls to 1/16 of its value`, r`it falls to 1/2 of its value`, r`it stays at the same value`],
     correctAnswer: 0,
     explanation: r`For first order the rate is proportional to $[A]$, so cutting the concentration to one quarter cuts the rate to one quarter. 1/16 squares the factor, as for second order. 1/2 takes the square root, as for half order, and no change would be zero order.`,
   },
-  [r`For a zero-order reaction, half-life:`]: {
+  [r`For a zero-order reaction, what does the half-life depend on?`]: {
     question: r`A reactant is consumed at a constant rate that does not depend on its concentration. Run 1 begins with 0.20 M of it and run 2 with 0.60 M, at one temperature. Compared with run 1, the time for half of the reactant to be consumed in run 2 is:`,
     options: [r`exactly the same`, r`one third as long`, r`three times as long`, r`nine times as long`],
     correctAnswer: 2,
@@ -62,7 +62,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`A straight $[A]$ vs $t$ line means zero order, and its slope is $-k$, so $k = 0.020$ M/s. First order would be straight only on a $\ln[A]$ axis, and its $k$ would have units of s⁻¹. A rate constant is never negative; the minus sign belongs to the slope.`,
   },
-  [r`The units of $k$ are {{c1::$s^{-1}$}} for a first-order reaction and {{c2::$M^{-1}s^{-1}$}} for a second-order reaction.`]: {
+  [r`The units of $k$ are {{c1::$\text{s}^{-1}$}} for a first-order reaction and {{c2::$M^{-1}s^{-1}$}} for a second-order reaction.`]: {
     question: r`The decomposition of a single reactant A has a rate constant of 0.25 M⁻¹s⁻¹. If $[A]$ is tripled at the same temperature, what happens to the initial rate?`,
     options: [r`it rises 3-fold`, r`it rises 6-fold`, r`it rises 9-fold`, r`it is unchanged`],
     correctAnswer: 2,

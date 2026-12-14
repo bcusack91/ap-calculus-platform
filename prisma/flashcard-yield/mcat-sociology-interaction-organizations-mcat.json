@@ -18,8 +18,8 @@
   "why": "Homophily/density are supporting network vocabulary a time-pressed student can skip"
  },
  {
-  "front": "{{c1::Impression management}} is the conscious shaping of how others perceive us — a physician's white coat, steady tone, and framed diplomas.",
-  "fp": "742eb852c793",
+  "front": "{{c1::Impression management}} is the conscious shaping of how others perceive us; a physician's white coat, steady tone, and framed diplomas.",
+  "fp": "2f019f35e545",
   "yield": "ULTRA_HIGH",
   "why": "Impression management is core 8C self-presentation, tested every year"
  },
@@ -43,7 +43,7 @@
  },
  {
   "front": "Describe front stage and back stage for a restaurant server.",
-  "fp": "8f72230f6bec",
+  "fp": "7f8e35583556",
   "yield": "LOW",
   "why": "Restates front/back stage card (35) with the same server example"
  },
@@ -72,8 +72,8 @@
   "why": "Encyclopedic AA analysis; no discrete testable fact"
  },
  {
-  "front": "Implicit bias in clinical settings can cause:",
-  "fp": "b0c481bafc43",
+  "front": "What can implicit bias cause in clinical settings?",
+  "fp": "0efac4931e34",
   "yield": "MEDIUM",
   "why": "Implicit bias is on outline; this card is a thin clinical illustration"
  },
@@ -96,8 +96,8 @@
   "why": "Bureaucracy dysfunction list is supporting detail; skippable"
  },
  {
-  "front": "Relative risk of 2.0 means the exposed group has:",
-  "fp": "78bf01f8571b",
+  "front": "What does a relative risk of 2.0 mean for the exposed group?",
+  "fp": "6c843f78b894",
   "yield": "HIGH",
   "why": "Relative risk interpretation is commonly tested, though misfiled here"
  },
@@ -108,8 +108,8 @@
   "why": "Buffering vs main-effect hypotheses are plausible passage framing only"
  },
  {
-  "front": "Symbolic interactionism focuses on:",
-  "fp": "81efa3d8c68b",
+  "front": "What does symbolic interactionism focus on?",
+  "fp": "3dba87f2122a",
   "yield": "ULTRA_HIGH",
   "why": "Symbolic interactionism is a core paradigm tested every year"
  },
@@ -120,8 +120,8 @@
   "why": "Iron law of oligarchy is secondary organization theory"
  },
  {
-  "front": "The contact hypothesis states prejudice reduces when groups have contact that is:",
-  "fp": "9f6dcff6b2d6",
+  "front": "According to the contact hypothesis, what kind of intergroup contact reduces prejudice?",
+  "fp": "70be4b376d42",
   "yield": "HIGH",
   "why": "Contact hypothesis conditions are a common prejudice-reduction item"
  },
@@ -151,7 +151,7 @@
  },
  {
   "front": "What did Weber mean by the 'iron cage'?",
-  "fp": "aa556be42259",
+  "fp": "f607d47a1313",
   "yield": "MEDIUM",
   "why": "Iron cage supports the bureaucracy/rationalization concept"
  },
@@ -163,19 +163,19 @@
  },
  {
   "front": "What is a voluntary (normative) association, and what functions does it serve?",
-  "fp": "59c87417f4a2",
+  "fp": "87393cd0afcf",
   "yield": "LOW",
   "why": "Voluntary association functions and Putnam are encyclopedic"
  },
  {
   "front": "What is face-work in Goffman's interaction theory?",
-  "fp": "fe62a8d0935d",
+  "fp": "107928e77d5c",
   "yield": "LOW",
   "why": "Goffman face-work is vocabulary beyond dramaturgy basics"
  },
  {
   "front": "What is goal displacement in organizations?",
-  "fp": "456bcf10aa0b",
+  "fp": "438410886cfc",
   "yield": "LOW",
   "why": "Goal displacement is a sub-item of the bureaucracy dysfunction card (39)"
  },
@@ -187,19 +187,19 @@
  },
  {
   "front": "What is the 'strength of weak ties' (Granovetter)?",
-  "fp": "5930663ff46c",
+  "fp": "db77c82c9e97",
   "yield": "HIGH",
   "why": "Granovetter weak ties is a common network discrete"
  },
  {
   "front": "What is the fundamental attribution error?",
-  "fp": "dc72048368c2",
+  "fp": "476083c1a919",
   "yield": "ULTRA_HIGH",
   "why": "Fundamental attribution error is tested every year"
  },
  {
   "front": "What is the Thomas theorem?",
-  "fp": "b4399474a471",
+  "fp": "e3bade8b1c39",
   "yield": "MEDIUM",
   "why": "Thomas theorem supports the self-fulfilling prophecy card"
  },

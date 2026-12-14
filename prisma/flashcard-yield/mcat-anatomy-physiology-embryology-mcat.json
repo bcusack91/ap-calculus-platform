@@ -6,14 +6,14 @@
   "why": "N:C ratio is supporting detail; the plain cleavage card carries the tested fact"
  },
  {
-  "front": "Cleavage is characterized by:",
-  "fp": "1ad487439652",
+  "front": "What happens to cell number and cell size during cleavage in the early embryo?",
+  "fp": "0c03d115e997",
   "yield": "ULTRA_HIGH",
   "why": "Cleavage = rapid division without growth is asked on essentially every exam"
  },
  {
-  "front": "Conjoined twins result from:",
-  "fp": "b75cdbdbe7ef",
+  "front": "What developmental event causes conjoined twins?",
+  "fp": "67ea41d329e7",
   "yield": "MEDIUM",
   "why": "Conjoined twins from late splitting is the extreme twinning case; secondary"
  },
@@ -114,8 +114,8 @@
   "why": "Adrenal cortex (mesoderm) vs medulla (neural crest) is a classic dual-origin question"
  },
  {
-  "front": "The inner cell mass of the blastocyst becomes:",
-  "fp": "10f0567623f1",
+  "front": "What does the inner cell mass of the blastocyst develop into?",
+  "fp": "99307d0f6955",
   "yield": "ULTRA_HIGH",
   "why": "ICM -> embryo, trophoblast -> placenta is core blastocyst content tested every year"
  },
@@ -126,8 +126,8 @@
   "why": "Syncytiotrophoblast invasion and hCG secretion are tested implantation facts"
  },
  {
-  "front": "The notochord induces:",
-  "fp": "59b50d44a268",
+  "front": "Which tissue does the notochord induce, and what structure does that tissue form?",
+  "fp": "4383218dd6c2",
   "yield": "ULTRA_HIGH",
   "why": "Notochord inducing the neural plate is the canonical induction example, asked every year"
  },
@@ -138,8 +138,8 @@
   "why": "Pituitary dual origin is second-tier derivative detail"
  },
  {
-  "front": "The primitive streak marks:",
-  "fp": "ed5fff36515e",
+  "front": "What two developmental events does the appearance of the primitive streak mark?",
+  "fp": "d3ad87894b68",
   "yield": "ULTRA_HIGH",
   "why": "Primitive streak marking gastrulation onset is core content asked every year"
  },
@@ -157,7 +157,7 @@
  },
  {
   "front": "What happens during gastrulation?",
-  "fp": "29faf4998669",
+  "fp": "16c298186b95",
   "yield": "ULTRA_HIGH",
   "why": "Gastrulation forming three germ layers is core content asked every year"
  },

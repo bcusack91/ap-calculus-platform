@@ -13,7 +13,7 @@
  },
  {
   "front": "Is there a penalty for wrong answers?",
-  "fp": "2d00b9abddf5",
+  "fp": "8acf9c5e81e5",
   "yield": "HIGH",
   "why": "No wrong-answer penalty drives always-guess on every section"
  },
@@ -37,7 +37,7 @@
  },
  {
   "front": "What is the split between passage-based and discrete questions?",
-  "fp": "0b912b2142ca",
+  "fp": "35fc6afe3d2b",
   "yield": "MEDIUM",
   "why": "Passage/discrete split informs section pacing"
  },

@@ -616,7 +616,7 @@ export const variants: Record<string, CardCheckVariants> = {
         explanation: r`Divide: $6 \div 1.5 = 4$ and $10^{12-9} = 10^3$, so the answer is $4 \times 10^3$. $4 \times 10^{21}$ adds the exponents while dividing the front numbers, and $9 \times 10^{21}$ multiplies the two numbers. $4.5 \times 10^{3}$ subtracts the front numbers.`,
       },
       {
-        question: r`A student types 9.6E8 ÷ 3E2 as 9.6 × 10^8 ÷ 3 × 10^2 with no parentheses. What is the correct value of $\frac{9.6 \times 10^{8}}{3 \times 10^{2}}$?`,
+        question: r`A student types 9.6E8 ÷ 3E2 as $9.6 \times 10^{8}$ ÷ $3 \times 10^{2}$ with no parentheses. What is the correct value of $\frac{9.6 \times 10^{8}}{3 \times 10^{2}}$?`,
         options: [r`$3.2 \times 10^{10}$`, r`$3.2 \times 10^{6}$`, r`$3.2 \times 10^{4}$`, r`$6.6 \times 10^{6}$`],
         correctAnswer: 1,
         explanation: r`$9.6 \div 3 = 3.2$ and $10^{8-2} = 10^6$, so the value is $3.2 \times 10^6$. Without parentheses the calculator divides by 3 and then multiplies by $10^2$, giving $3.2 \times 10^{10}$. $3.2 \times 10^{4}$ divides the exponents, and $6.6 \times 10^{6}$ subtracts the front numbers.`,

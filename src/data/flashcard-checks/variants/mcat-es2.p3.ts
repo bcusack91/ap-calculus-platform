@@ -519,7 +519,7 @@ export const variants: Record<string, CardCheckVariants> = {
         question: r`Metal ball A has radius 0.10 m and carries +1.0 nC; metal ball B has radius 0.05 m and carries +0.50 nC. Which has the stronger field just outside its surface, and by how much? (k = 9.0 × 10⁹ N·m²/C²)`,
         options: [r`B's, twice as strong as A's`, r`A's, twice as strong as B's`, r`B's, four times as strong as A's`, r`Equal, as Q/R is the same for both`],
         correctAnswer: 0,
-        explanation: r`E_A = 9.0 ÷ 0.010 = 900 N/C and E_B = 4.5 ÷ 0.0025 = 1800 N/C, so B's surface field is twice A's: halving the charge halves E, but halving the radius makes it 4 times larger. Equal Q/R makes the potentials equal, not the fields; four times forgets B's smaller charge; and A's field is the weaker one.`,
+        explanation: r`$E_A$ = 9.0 ÷ 0.010 = 900 N/C and $E_B$ = 4.5 ÷ 0.0025 = 1800 N/C, so B's surface field is twice A's: halving the charge halves E, but halving the radius makes it 4 times larger. Equal Q/R makes the potentials equal, not the fields; four times forgets B's smaller charge; and A's field is the weaker one.`,
       },
     ],
   },

@@ -38,13 +38,13 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`The KOH neutralizes exactly half of the acid, leaving 0.15 mol of benzoic acid and 0.15 mol of benzoate. That is the half-equivalence state, where [HA] = [A⁻] and pH = $pK_a$ = 4.2. A pH of 7.0 or 8.4 treats the mixture as fully neutralized, and 2.1 halves the $pK_a$.`,
   },
-  [r`Adding an inert gas at constant volume:`]: {
+  [r`How does adding an inert gas at constant volume affect a gas-phase equilibrium?`]: {
     question: r`$PCl_5(g) \rightleftharpoons PCl_3(g) + Cl_2(g)$ is at equilibrium in a rigid steel vessel. Helium is pumped in until the total pressure doubles, at constant temperature. What is the effect?`,
     options: [r`Partial pressures all double, so Q > K and PCl₅ re-forms`, r`Partial pressures all halve, so Q < K and more PCl₅ breaks up`, r`Total pressure doubles, so it shifts to the side with fewer moles`, r`Partial pressures stay the same, so Q = K and nothing shifts`],
     correctAnswer: 3,
     explanation: r`In a rigid vessel the moles and volume of each reacting gas are unchanged, so each partial pressure is unchanged and $Q$ still equals $K$. Helium adds to the total pressure only. The Le Chatelier pressure rule applies when the volume changes and the partial pressures of the reacting gases change with it.`,
   },
-  [r`Adding a common ion to a saturated solution:`]: {
+  [r`How does adding a common ion to a saturated solution affect solubility?`]: {
     question: r`A saturated $CaF_2$ solution sits over excess solid. Solid NaF is stirred in and equilibrium is re-established at the same temperature. Compared with before, how have $[Ca^{2+}]$ and $K_{sp}$ changed?`,
     options: [r`[Ca²⁺] is lower and Ksp is smaller`, r`[Ca²⁺] is lower and Ksp is unchanged`, r`[Ca²⁺] is unchanged and Ksp is unchanged`, r`[Ca²⁺] is higher and Ksp is larger`],
     correctAnswer: 1,

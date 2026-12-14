@@ -2,81 +2,81 @@
  {
   "topicSlug": "act-angles-triangles-polygons-act",
   "front": "Two lines cross. One angle measures $(4x + 6)^\\circ$ and the angle beside it measures $(2x + 18)^\\circ$. Do you set them equal or add them to 180?",
-  "back": "Add to 180: angles side by side on a line are supplementary, so $6x + 24 = 180$, $x = 26$, and the angles are 110° and 70°. Only angles across from each other (vertical angles) are equal. Complementary angles add to 90°."
+  "back": "**Add to 180: side-by-side angles on a line are supplementary, so $x = 26$ (110° and 70°)**\n\nOnly vertical angles, across from each other, are equal."
  },
  {
   "topicSlug": "act-angles-triangles-polygons-act",
   "front": "A line crosses two parallel lines. How many different angle sizes appear, and how do you use alternate interior angles $(5x - 8)^\\circ$ and $(3x + 20)^\\circ$?",
-  "back": "Only two sizes: every acute angle is equal, every obtuse angle is equal, and an acute plus an obtuse is 180°. Alternate interior angles are equal, so $5x - 8 = 3x + 20$, $x = 14$, and each is 62°."
+  "back": "**Two sizes; alternate interior angles are equal: $5x - 8 = 3x + 20$, $x = 14$, each 62°**\n\nEvery acute angle is equal, every obtuse angle is equal, and acute plus obtuse is 180°."
  },
  {
   "topicSlug": "act-angles-triangles-polygons-act",
   "front": "Lines $m$ and $n$ are parallel and point P lies between them. Segment AP makes 28° with $m$ and segment BP makes 41° with $n$, with P to the right of A and B. How do you find angle APB?",
-  "back": "Draw a third line through P parallel to $m$ and $n$. It splits angle APB into two pieces equal to the 28° and 41° angles (alternate interior angles), so angle APB is $28 + 41 = 69^\\circ$."
+  "back": "**69°: draw a line through P parallel to $m$ and $n$, so angle APB $= 28 + 41$**\n\nThe new line splits angle APB into two alternate interior angles, 28° and 41°."
  },
  {
   "topicSlug": "act-angles-triangles-polygons-act",
   "front": "In triangle ABC, angle A is 48° and angle B is 67°. Side AC is extended past C to D. What is angle BCD, and what is the shortcut?",
-  "back": "115°. An exterior angle equals the sum of the two interior angles that do not touch it: $48 + 67$. It works because the three angles of a triangle add to 180° (angle C is 65°, and $180 - 65 = 115$)."
+  "back": "**115°: an exterior angle equals the sum of the two far interior angles, $48 + 67$**\n\nCheck: angle C is 65°, and $180 - 65 = 115$."
  },
  {
   "topicSlug": "act-angles-triangles-polygons-act",
   "front": "One angle of an isosceles triangle measures 50°. What could the other two angles be, and which angles of an isosceles triangle are equal?",
-  "back": "Two cases: 50° and 80°, or 65° and 65°. The angles opposite the two equal sides are equal, so the 50° angle is either one of that pair or the odd angle. An equilateral triangle has three 60° angles."
+  "back": "**50° and 80°, or 65° and 65°; the angles opposite the two equal sides are equal**\n\nThe 50° angle can be one of the equal pair or the odd angle."
  },
  {
   "topicSlug": "act-angles-triangles-polygons-act",
   "front": "Two sides of a triangle are 5 and 12. What lengths can the third side have?",
-  "back": "$7 < x < 17$: the third side is between the difference and the sum of the other two. The endpoints do not work, since sides 5, 12 and 17 lie flat and make no triangle."
+  "back": "**$7 < x < 17$: between the difference and the sum of the other two sides**\n\nThe endpoints fail: sides 5, 12 and 17 lie flat and make no triangle."
  },
  {
   "topicSlug": "act-angles-triangles-polygons-act",
   "front": "A right triangle has hypotenuse 25 and one leg 7. Do you add or subtract the squares, and what is the other leg?",
-  "back": "Subtract: $625 - 49 = 576$, so the leg is 24. In $a^2 + b^2 = c^2$, add the squares only when both given sides are legs. If one given side is the hypotenuse (across from the right angle, the longest side), subtract."
+  "back": "**Subtract: $625 - 49 = 576$, so the leg is 24**\n\nAdd the squares only when both given sides are legs; here 25 is the hypotenuse."
  },
  {
   "topicSlug": "act-angles-triangles-polygons-act",
   "front": "Which whole-number right triangles should you know, and do 6, 8 and 11 make a right triangle?",
-  "back": "Know 3-4-5, 5-12-13, 8-15-17, 7-24-25 and their multiples, such as 6-8-10 and 10-24-26. To test lengths, check $a^2 + b^2 = c^2$ with the longest as $c$: $36 + 64 = 100$, not 121, so 6, 8, 11 is not a right triangle."
+  "back": "**3-4-5, 5-12-13, 8-15-17, 7-24-25 and their multiples; 6, 8, 11 is not a right triangle**\n\nTest $a^2 + b^2 = c^2$ with the longest as $c$: $36 + 64 = 100$, not 121."
  },
  {
   "topicSlug": "act-angles-triangles-polygons-act",
   "front": "A 13-foot ladder leans on a wall with its base 5 feet out. The base is pulled out to 12 feet. How far does the top slide down?",
-  "back": "7 feet. Solve each triangle separately: before, 5-12-13 puts the top 12 feet up; after, the ladder is still 13 feet, so the top is 5 feet up. The ladder (hypotenuse) stays the same in both triangles."
+  "back": "**7 feet: the top drops from 12 feet up to 5 feet up**\n\nSolve each 5-12-13 triangle separately; the ladder (hypotenuse) stays 13 in both."
  },
  {
   "topicSlug": "act-angles-triangles-polygons-act",
   "front": "A right triangle's shorter leg is 5, and its hypotenuse is 1 more than its longer leg. How do you find the longer leg?",
-  "back": "Call the longer leg $x$: $x^2 + 25 = (x + 1)^2 = x^2 + 2x + 1$, so $2x = 24$ and $x = 12$. The $x^2$ terms cancel. Or test the triples: 5-12-13 fits."
+  "back": "**12: solve $x^2 + 25 = (x + 1)^2$, so $2x = 24$**\n\nThe $x^2$ terms cancel; or spot the 5-12-13 triple."
  },
  {
   "topicSlug": "act-angles-triangles-polygons-act",
   "front": "What are the sides of a 45°-45°-90° triangle? Find the hypotenuse when a leg is 6, and the leg when the hypotenuse is 10.",
-  "back": "$x$, $x$, $x\\sqrt{2}$. Leg 6 gives hypotenuse $6\\sqrt{2}$. Going backward, divide: $\\frac{10}{\\sqrt{2}} = 5\\sqrt{2}$. It is half a square, so a square's diagonal is its side times $\\sqrt{2}$."
+  "back": "**$x$, $x$, $x\\sqrt{2}$: leg 6 gives hypotenuse $6\\sqrt{2}$; hypotenuse 10 gives leg $\\frac{10}{\\sqrt{2}} = 5\\sqrt{2}$**\n\nIt is half a square, so a square's diagonal is its side times $\\sqrt{2}$."
  },
  {
   "topicSlug": "act-angles-triangles-polygons-act",
   "front": "What are the sides of a 30°-60°-90° triangle, and which side do you find first? Find the other sides when the leg across from 60° is 12.",
-  "back": "$x$, $x\\sqrt{3}$, $2x$, across from 30°, 60° and 90°; find the short leg first: $\\frac{12}{\\sqrt{3}} = 4\\sqrt{3}$, and the hypotenuse is double, $8\\sqrt{3}$. The $\\sqrt{3}$ belongs to the long leg, never to the hypotenuse. An equilateral triangle's altitude is such a long leg, with half the side as the short leg (side 8 gives altitude $4\\sqrt{3}$)."
+  "back": "**$x$, $x\\sqrt{3}$, $2x$; find the short leg first: $\\frac{12}{\\sqrt{3}} = 4\\sqrt{3}$, so the hypotenuse is $8\\sqrt{3}$**\n\nThe $\\sqrt{3}$ belongs to the long leg (across from 60°), never to the hypotenuse."
  },
  {
   "topicSlug": "act-angles-triangles-polygons-act",
   "front": "A 5-foot post casts a 3-foot shadow, and at the same time a tree casts a 21-foot shadow. How tall is the tree, and what is the trap?",
-  "back": "35 feet. The triangles are similar, so matching sides share one scale factor: $21 \\div 3 = 7$ and $5 \\times 7 = 35$. Similar figures multiply; never add the same amount to each side. Two equal angle pairs are enough to make triangles similar."
+  "back": "**35 feet: scale factor $21 \\div 3 = 7$, and $5 \\times 7 = 35$**\n\nThe trap is adding the same amount to each side; similar figures multiply."
  },
  {
   "topicSlug": "act-angles-triangles-polygons-act",
   "front": "In triangle ABC, D is on AB and E is on AC with DE parallel to BC. If $AD = 4$, $DB = 8$ and $DE = 5$, what is BC?",
-  "back": "15. Triangle ADE is similar to triangle ABC, so compare AD with the whole side $AB = 12$, not with the piece DB: the scale factor is $12 \\div 4 = 3$, and $BC = 5 \\times 3$. Using DB gives the wrong ratio."
+  "back": "**15: the scale factor is $AB \\div AD = 12 \\div 4 = 3$, so $BC = 5 \\times 3$**\n\nCompare AD with the whole side AB, not with the piece DB."
  },
  {
   "topicSlug": "act-angles-triangles-polygons-act",
   "front": "What do the interior and the exterior angles of a polygon add to? How many sides does a regular polygon with 144° interior angles have?",
-  "back": "Interior: $(n - 2) \\times 180^\\circ$. Exterior: always 360°. Each exterior angle here is $180 - 144 = 36^\\circ$, so the polygon has $360 \\div 36 = 10$ sides."
+  "back": "**Interior: $(n - 2) \\times 180^\\circ$; exterior: always 360°; 10 sides**\n\nEach exterior angle is $180 - 144 = 36^\\circ$, and $360 \\div 36 = 10$."
  },
  {
   "topicSlug": "act-angles-triangles-polygons-act",
   "front": "In parallelogram ABCD, angle A is $(3x + 10)^\\circ$ and angle B is $(2x + 20)^\\circ$. Equal or add to 180, and what is angle A?",
-  "back": "Add to 180: neighboring angles of a parallelogram are supplementary, so $5x + 30 = 180$, $x = 30$, and angle A is 100°. Opposite angles are equal. In a trapezoid, the two angles along each non-parallel side add to 180°."
+  "back": "**Add to 180: $5x + 30 = 180$, $x = 30$, so angle A is 100°**\n\nNeighboring angles of a parallelogram are supplementary; opposite angles are equal."
  }
 ]

@@ -6,8 +6,8 @@
   "why": "CED 7.6 magnitude of K"
  },
  {
-  "front": "How do you write K_c expression for aA + bB ⇌ cC + dD?",
-  "fp": "69d707683f74",
+  "front": "How do you write $K_c$ expression for aA + bB ⇌ cC + dD?",
+  "fp": "6805a0e9272d",
   "yield": "ULTRA_HIGH",
   "why": "CED 7.3 writing Kc; tested every exam"
  },
@@ -19,13 +19,13 @@
  },
  {
   "front": "What happens to K when you multiply a reaction by a factor n?",
-  "fp": "27ee1c8fcb67",
+  "fp": "8c6e59c3ba73",
   "yield": "HIGH",
   "why": "CED 7.5 K for multiplied reaction"
  },
  {
   "front": "What happens to K when you reverse a reaction?",
-  "fp": "016be1a4bb33",
+  "fp": "2c70b9c3f5fb",
   "yield": "HIGH",
   "why": "CED 7.5 K for reversed reaction"
  },

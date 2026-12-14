@@ -1,7 +1,7 @@
 [
  {
   "topicSlug": "ap-exam-review-calcab",
-  "front": "For \"use a Riemann sum to approximate $\\int_0^4 f(x) dx$ using values from a table at $x = 0, 1, 2, 4$\" — the subintervals have widths:",
+  "front": "For \"use a Riemann sum to approximate $\\int_0^4 f(x) dx$ using values from a table at $x = 0, 1, 2, 4$\": the subintervals have widths:",
   "back": "**$1, 1, 2$**\n\nSubinterval widths are differences in given $x$-values: $1-0, 2-1, 4-2 = 1, 1, 2$."
  },
  {
@@ -12,7 +12,7 @@
  {
   "topicSlug": "ap-exam-review-calcab",
   "front": "On the AP Calculus exam, the formula sheet provides:",
-  "back": "**No formulas — students must memorize all**\n\nAP Calculus exam provides NO formula sheet — memorize derivatives, integrals, and key formulas."
+  "back": "**No formulas: students must memorize all**\n\nAP Calculus exam provides NO formula sheet: memorize derivatives, integrals, and key formulas."
  },
  {
   "topicSlug": "ap-exam-review-calcab",

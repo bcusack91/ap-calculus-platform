@@ -2,81 +2,81 @@
  {
   "topicSlug": "act-science-combining-figures-act",
   "front": "Table 1 gives the salinity of the water at four sites. Table 2 gives the percent of brine shrimp eggs that hatch at different salinities. How do you find the hatching rate at Site 3?",
-  "back": "Bridge method: salinity is the bridge, the variable in both tables. Go in: read Site 3's salinity in Table 1. Go out: find that salinity in Table 2, read the hatching rate, and check that the answer is a hatching rate."
+  "back": "**Salinity is the bridge: read Site 3's salinity in Table 1, then find it in Table 2 and read the hatching rate**\n\nCheck that your answer is a hatching rate."
  },
  {
   "topicSlug": "act-science-combining-figures-act",
   "front": "Going from Table 1 (month to water temperature) to Table 2 (water temperature to dissolved oxygen), you read 18°C for June. One answer choice is 18. Why is it there?",
-  "back": "It is the bridge value, a temperature, and the question asks for dissolved oxygen. Stopping at the bridge is a planted trap. Finish the second step and check that your answer is the variable the question asks for."
+  "back": "**It is the bridge value (a temperature), a planted trap; the question asks for dissolved oxygen**\n\nFinish the second step and check your answer is the variable asked for."
  },
  {
   "topicSlug": "act-science-combining-figures-act",
   "front": "Table 1 lists altitudes from lowest to highest, so its pressures fall. Table 2 lists pressures from lowest to highest. Your altitude is in the third row of Table 1. Can you read the third row of Table 2?",
-  "back": "No. The tables run in different orders, so the third row of one is not the third row of the other. Find the bridge value itself in Table 2: match the value, never the position."
+  "back": "**No: the tables run in different orders, so find the bridge value itself in Table 2**\n\nMatch the value, never the row position."
  },
  {
   "topicSlug": "act-science-combining-figures-act",
   "front": "A question gives the result (water boiled at 97°C) and asks for the altitude. Table 1 links altitude to air pressure, and Table 2 links air pressure to boiling point. Where do you start?",
-  "back": "In Table 2, the table that holds the given result: 97°C gives the bridge value, a pressure. Then carry that pressure into Table 1 and read the altitude. The chain runs backward just as well as forward."
+  "back": "**In Table 2: 97°C gives a pressure, then carry that pressure into Table 1 to read the altitude**\n\nThe chain runs backward just as well as forward."
  },
  {
   "topicSlug": "act-science-combining-figures-act",
   "front": "Figure 1's curve rises to a peak and then falls. A question gives a y-value on that curve and asks, through Table 1, for the matching condition. What should you expect?",
-  "back": "Two bridge values. A curve that rises and then falls can reach the same height twice, so read both x-values and carry each one into Table 1. Check the axis labels first, since the bridge may be on either axis."
+  "back": "**Two bridge values: a rise-then-fall curve reaches that height twice, so carry both x-values into Table 1**\n\nCheck the axis labels first, since the bridge may be on either axis."
  },
  {
   "topicSlug": "act-science-combining-figures-act",
   "front": "Table 1 lists Samples W, X, Y, Z with their sand content. Figure 1's bars, left to right, are X, Z, W, Y. A question asks how drainage time changes as sand content increases. What do you do?",
-  "back": "The sample label is the bridge. Pair each bar with its row by name, then sort the pairs by sand content and read the times in that order. The bars' left-to-right order is the graph's order, not the order of sand content."
+  "back": "**Pair each bar with its row by sample label, sort the pairs by sand content, then read the drainage times**\n\nThe bars' left-to-right order is not the order of sand content."
  },
  {
   "topicSlug": "act-science-combining-figures-act",
   "front": "Species 1's growth rises from Week 1 to Week 4. Species 2's growth rises from Week 1 to Week 3 and then falls. Over which weeks did both rise, and what is the trap?",
-  "back": "Week 1 to Week 3. 'Both' must be true in each data set separately over every interval. Week 1 to Week 4 is true of Species 1 alone, since Species 2 falls from Week 3 to Week 4."
+  "back": "**Week 1 to Week 3; the trap is Week 1 to Week 4, true only of Species 1**\n\n\"Both\" must hold in each data set separately over the whole interval."
  },
  {
   "topicSlug": "act-science-combining-figures-act",
   "front": "Enzyme P's activity at 10, 20, 30, 40 and 50°C is 12, 25, 40, 34 and 10 units; Enzyme Q's is 5, 14, 27, 41 and 38. At which temperature do the two activities differ most?",
-  "back": "50°C. Subtract at the same x-value in every column: 7, 11, 13, 7, 28. P's peak at 30°C is the highest value, not the largest gap, and a gap counts in either direction unless the question names one."
+  "back": "**50°C, a gap of 28 units**\n\nP's 30°C peak is the highest value, not the largest gap; gaps are 7, 11, 13, 7, 28."
  },
  {
   "topicSlug": "act-science-combining-figures-act",
   "front": "From Week 2 to Week 4, Plant A grew from 20 cm to 30 cm and Plant B grew from 8 cm to 24 cm. Which plant was taller at Week 4, and which increased more?",
-  "back": "Plant A was taller (30 cm against 24 cm), but Plant B increased more (16 cm against 10 cm). Higher is not faster: compare values for 'greater' and compare changes for 'increased more.'"
+  "back": "**Plant A was taller (30 cm against 24 cm); Plant B increased more (16 cm against 10 cm)**\n\nCompare values for \"taller\" and changes for \"increased more.\""
  },
  {
   "topicSlug": "act-science-combining-figures-act",
   "front": "A question asks for the solutions 'from highest to lowest freezing point,' and the table's first column is salt content. Before sorting, what two things do you fix, and what shortcut cuts the choices?",
-  "back": "Fix the variable the question names (freezing point, not the first column) and the direction (highest first). Then find only the first and last items: the two ends often remove most choices, and one wrong choice is usually the right order reversed."
+  "back": "**Fix the variable named (freezing point, not the first column) and the direction (highest first); then find just the first and last items**\n\nThe two ends remove most choices, and one wrong choice is usually the right order reversed."
  },
  {
   "topicSlug": "act-science-combining-figures-act",
   "front": "Four freezing points are −2.4, −1.8, −1.2 and −0.6°C. Which is the lowest, and what happens if you rank by the size of the digits?",
-  "back": "−2.4°C is the lowest, because the most negative value is the lowest. Ranking by the size of the digits treats −0.6 as the lowest and gives the correct list reversed."
+  "back": "**−2.4°C, the most negative value**\n\nRanking by digit size calls −0.6 the lowest and gives the correct list reversed."
  },
  {
   "topicSlug": "act-science-combining-figures-act",
   "front": "Samples are to be ranked by density (mass divided by volume). Table 1 gives each sample's mass and Table 2 gives its volume, with the samples in a different order. What do you do first?",
-  "back": "Derived values: match each mass to its volume by label, then work out mass ÷ volume for every sample before ordering anything. Ranking by mass alone, or pairing the tables row by row, gives a trap list."
+  "back": "**Match each mass to its volume by label, then compute mass ÷ volume for every sample before ranking**\n\nRanking by mass alone, or pairing the tables row by row, gives a trap list."
  },
  {
   "topicSlug": "act-science-combining-figures-act",
   "front": "The passage says water is called hard when its calcium is 'above 120 mg/L.' One well has exactly 120 mg/L. Is its water hard, and what wording would change the answer?",
-  "back": "No: 'above 120' leaves out 120. If the passage said '120 or more' (or 'at least 120'), the well would count. Read the exact words of the cutoff in the text."
+  "back": "**No: \"above 120\" leaves out 120; \"120 or more\" or \"at least 120\" would make it hard**\n\nRead the exact words of the cutoff in the text."
  },
  {
   "topicSlug": "act-science-combining-figures-act",
   "front": "'Of the wells with hard water, which had the lowest sodium?' Well 2 has the lowest sodium of all five wells, but its calcium is below the hardness cutoff. How do you work, and is Well 2 the answer?",
-  "back": "Apply the definition first: test each well's calcium against the cutoff, then compare sodium only in the wells that pass. Well 2 is out, so it is not the answer. Test the cutoff on the row it names, calcium, not sodium."
+  "back": "**Test each well's calcium against the cutoff, then compare sodium only among wells that pass; Well 2 is out**\n\nApply the cutoff to the row it names, calcium, not sodium."
  },
  {
   "topicSlug": "act-science-combining-figures-act",
   "front": "Each dish started with 40 seeds. At 25°C, 34 seeds of grass 1 and 28 seeds of grass 2 germinated. How many grass seeds at 25°C had not germinated?",
-  "back": "18. The starting amount comes from the text: 40 − 34 = 6 and 40 − 28 = 12, so 6 + 12 = 18. The table counts the seeds that did germinate (62), which is the trap."
+  "back": "**18: 40 − 34 = 6 and 40 − 28 = 12, so 6 + 12 = 18**\n\nThe 40-seed start comes from the text; the table's 62 germinated seeds is the trap."
  },
  {
   "topicSlug": "act-science-combining-figures-act",
   "front": "A question says 'Based on the passage and Table 1' and asks about 'the grasses,' but the table's rows are only Species 1, 2 and 3. What does the wording promise, and what do you do?",
-  "back": "It promises the table alone is not enough. Find each word the table does not show in the text (the passage names which species are grasses), turn it into rows, a column or a number, then read the table. If you answered without the text, check again."
+  "back": "**That the table alone is not enough: find in the text which species are grasses, then read the table**\n\nIf you answered without the text, check again."
  }
 ]

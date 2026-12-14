@@ -79,13 +79,13 @@
  },
  {
   "front": "How do you write the third derivative and the $n$th derivative?",
-  "fp": "b6ddc759f4c1",
+  "fp": "589991a67f72",
   "yield": "LOW",
   "why": "Third/nth derivative notation; trivia"
  },
  {
   "front": "How does the product rule extend to three factors?",
-  "fp": "cc193bfad46f",
+  "fp": "1ee7e1c23f16",
   "yield": "LOW",
   "why": "Three-factor product rule; rare"
  },
@@ -181,7 +181,7 @@
  },
  {
   "front": "What's a memory trick for the Product Rule?",
-  "fp": "dba20c0a59ab",
+  "fp": "d4b6e7481d0d",
   "yield": "MEDIUM",
   "why": "Product rule mnemonic; tip"
  },

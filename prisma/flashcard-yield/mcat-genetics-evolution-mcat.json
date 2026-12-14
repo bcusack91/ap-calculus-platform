@@ -54,8 +54,8 @@
   "why": "Sex-limited vs Y-linked distinction is secondary; a time-pressed student can skip it"
  },
  {
-  "front": "A vestigial structure provides evidence for evolution because it:",
-  "fp": "70afc25c6354",
+  "front": "Why does a vestigial structure provide evidence for evolution?",
+  "fp": "3a9b8b6afcd4",
   "yield": "HIGH",
   "why": "Vestigial structures as evidence for evolution is commonly tested"
  },
@@ -132,14 +132,14 @@
   "why": "Drift strongest in small populations is a foundational fact tested every year"
  },
  {
-  "front": "Hardy–Weinberg equilibrium requires all EXCEPT:",
-  "fp": "79a3b4e5cc17",
+  "front": "Besides no mutation, no gene flow, random mating, and a large population, which force must be absent for Hardy–Weinberg equilibrium?",
+  "fp": "fb02587db745",
   "yield": "ULTRA_HIGH",
   "why": "Hardy-Weinberg assumptions are asked on essentially every exam"
  },
  {
-  "front": "Homologous structures indicate:",
-  "fp": "aa3733304707",
+  "front": "What do homologous structures indicate about the evolutionary history of species?",
+  "fp": "8a798357a1a2",
   "yield": "ULTRA_HIGH",
   "why": "Homologous structures -> divergent evolution is a foundational every-year distinction"
  },
@@ -175,19 +175,13 @@
  },
  {
   "front": "How is mitochondrial DNA inherited?",
-  "fp": "d64ebfe23fb7",
+  "fp": "c04316e03d6b",
   "yield": "ULTRA_HIGH",
   "why": "Maternal inheritance of mtDNA is a foundational every-year fact"
  },
  {
-  "front": "If 16% of a population is homozygous recessive, what is $q$?",
-  "fp": "ac520ab1bb48",
-  "yield": "ULTRA_HIGH",
-  "why": "q from homozygous recessive frequency is the core HW calculation"
- },
- {
-  "front": "In a conserved gene, {{c1::synonymous}} substitutions accumulate faster than nonsynonymous ones.",
-  "fp": "f352982f0f54",
+  "front": "In a conserved gene, {{c1::synonymous}} substitutions accumulate faster than amino-acid-changing ones.",
+  "fp": "6a5c783769e5",
   "yield": "MEDIUM",
   "why": "dN/dS reasoning is plausible passage context but secondary"
  },
@@ -276,16 +270,10 @@
   "why": "RF = recombinants/total and 1% = 1 cM is used in calculations every year"
  },
  {
-  "front": "Sexual dimorphism often results from:",
-  "fp": "0c14422215e2",
+  "front": "What evolutionary process often produces sexual dimorphism?",
+  "fp": "ab34371eb77a",
   "yield": "HIGH",
   "why": "Sexual dimorphism from sexual selection is a common discrete"
- },
- {
-  "front": "The neutral theory of molecular evolution proposes that most variation is:",
-  "fp": "1bc667ce3b28",
-  "yield": "MEDIUM",
-  "why": "Neutral theory is plausible passage context but secondary"
  },
  {
   "front": "Two lineages differ at 60 sites in a gene whose neutral substitution rate is $2 \\times 10^{-9}$ per site per year over 1000 sites.",
@@ -349,7 +337,7 @@
  },
  {
   "front": "Why are X-linked recessive traits more common in males?",
-  "fp": "5092af337561",
+  "fp": "3ddf3152f7b2",
   "yield": "ULTRA_HIGH",
   "why": "Hemizygosity explaining male X-linked prevalence is tested every year"
  },

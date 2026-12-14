@@ -170,7 +170,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`One pH unit below its $pK_a$, about 90% of the histidine is protonated and cannot accept a proton, so catalysis slows. Restoring the pH restores the correct form, which is why the loss is reversible. Lowering the pH adds protons, so it cannot deprotonate the residue. Denaturation or broken peptide bonds would not be undone by returning to pH 7.`,
   },
-  [r`Serine proteases are irreversibly inhibited by {{c1::DIPF}}, which covalently modifies the active-site {{c2::serine}}.`]: {
+  [r`Proteases such as trypsin and chymotrypsin are irreversibly inhibited by {{c1::DIPF}}, which covalently modifies the active-site {{c2::serine}}.`]: {
     question: r`An enzyme of unknown mechanism is completely and permanently inactivated by diisopropyl fluorophosphate (DIPF), and exactly one phosphorus-containing label ends up attached to each enzyme molecule. What does this most strongly suggest about the enzyme?`,
     options: [r`It uses a reactive lysine to form a Schiff base link`, r`It uses a zinc-bound water molecule as its nucleophile`, r`It uses a pair of aspartates as general acid and base`, r`It uses an unusually reactive serine as its nucleophile`],
     correctAnswer: 3,
@@ -272,7 +272,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 3,
     explanation: r`Irreversible inhibition removes working enzyme, so $V_{max}$ falls to the 40% that remains, 20 μmol/min. The surviving molecules are normal, so $K_m$ stays 2 mM, which is why this looks like noncompetitive inhibition. 30 μmol/min is the 60% that was lost, and a raised $K_m$ of 5 mM would be the competitive or mixed pattern.`,
   },
-  [r`Ligase vs lyase — the classic naming trap.`]: {
+  [r`Ligase vs lyase: the classic naming trap.`]: {
     question: r`Aldolase splits fructose 1,6-bisphosphate into two three-carbon sugars, using no water, ATP or redox step. Pyruvate carboxylase joins CO₂ to pyruvate, and the reaction requires hydrolysis of ATP. How are the two enzymes classified?`,
     options: [r`Aldolase is a lyase; pyruvate carboxylase is a transferase`, r`Aldolase is a ligase; pyruvate carboxylase is a lyase`, r`Aldolase is a lyase; pyruvate carboxylase is a ligase`, r`Aldolase is a hydrolase; pyruvate carboxylase is a ligase`],
     correctAnswer: 2,
@@ -296,7 +296,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 2,
     explanation: r`In the sequential (KNF) model, ligand binding changes one subunit, which then nudges its neighbors, so mixed states like this one exist. The concerted (MWC) model allows only all-T or all-R enzymes, so a single switched subunit contradicts it. The other answers attach the wrong description to a model's name.`,
   },
-  [r`Homotropic vs heterotropic allosteric effectors — what distinguishes them?`]: {
+  [r`Homotropic vs heterotropic allosteric effectors: what distinguishes them?`]: {
     question: r`When fructose 6-phosphate binds one subunit of phosphofructokinase-1, the other subunits bind fructose 6-phosphate more readily. Citrate binds a separate regulatory site and lowers the enzyme's activity. How are these two molecules classified?`,
     options: [r`Fructose 6-phosphate and citrate are both homotropic`, r`Fructose 6-phosphate and citrate are both heterotropic`, r`Fructose 6-phosphate is homotropic; citrate is heterotropic`, r`Fructose 6-phosphate is heterotropic; citrate is homotropic`],
     correctAnswer: 2,
@@ -356,7 +356,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 1,
     explanation: r`The pancreatic proteases trypsin and chymotrypsin have optima near pH 8, matching the bicarbonate-buffered small intestine, so at pH 3 their catalytic residues are in the wrong ionization state. Pepsin is the enzyme with the acidic optimum, near pH 2, so it would keep working. No digestive protease in this group peaks near pH 5.`,
   },
-  [r`NADH and NADPH absorb at {{c1::340}} nm while the oxidized forms do not, so a falling $A_{340}$ reports {{c2::oxidation}} of NADH.`]: {
+  [r`NADH and NADPH absorb at {{c1::340}} nm while NAD$^+$ and NADP$^+$ do not, so a falling absorbance at that wavelength reports {{c2::oxidation}} of NADH.`]: {
     question: r`Lactate dehydrogenase is assayed in a 1 cm cuvette with pyruvate and NADH. The absorbance at 340 nm falls by 0.62 in one minute. NADH has ε = 6,200 M⁻¹ cm⁻¹ at 340 nm, and NAD⁺ does not absorb there. What happened in that minute?`,
     options: [r`10 μM of NAD⁺ was reduced to NADH`, r`100 μM of NAD⁺ was reduced to NADH`, r`100 μM of NADH was oxidized to NAD⁺`, r`10 μM of NADH was oxidized to NAD⁺`],
     correctAnswer: 2,

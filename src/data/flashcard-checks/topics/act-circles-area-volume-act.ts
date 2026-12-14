@@ -64,7 +64,7 @@ export const checks: Record<string, CardCheck> = {
   },
   [r`In a chord problem and in a tangent problem, where is the right angle and which side is the hypotenuse?`]: {
     question: r`A chord of a circle is 16 units long, and its midpoint is 6 units from the center of the circle. What is the radius of the circle?`,
-    options: [r`10`, r`$2\sqrt{73}$`, r`14`, r`$2\sqrt{7}$`],
+    options: [r`$10$`, r`$2\sqrt{73}$`, r`$14$`, r`$2\sqrt{7}$`],
     correctAnswer: 0,
     explanation: r`The segment from the center to the chord's midpoint is perpendicular to the chord, so half the chord, 8, and the distance, 6, are legs and the radius is the hypotenuse: $\sqrt{64 + 36} = 10$. Using the whole chord gives $\sqrt{256 + 36} = 2\sqrt{73}$. Adding $8 + 6$ skips the right triangle, and $\sqrt{64 - 36} = 2\sqrt{7}$ treats a leg as the hypotenuse.`,
   },

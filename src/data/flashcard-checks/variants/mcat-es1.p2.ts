@@ -21,7 +21,7 @@ export const variants: Record<string, CardCheckVariants> = {
           r`Newtons; the force between the separated spheres`,
         ],
         correctAnswer: 0,
-        explanation: r`q_each is a charge, so its SI unit is the coulomb, and it is the charge on each sphere once they separate. The pair's total would be twice this, a count of electrons has no unit and is never negative, and the contact rule says nothing about force.`,
+        explanation: r`$q_{\text{each}}$ is a charge, so its SI unit is the coulomb, and it is the charge on each sphere once they separate. The pair's total would be twice this, a count of electrons has no unit and is never negative, and the contact rule says nothing about force.`,
       },
       {
         question: r`Before two identical spheres touch, one of them has 3.0 × 10¹⁰ more electrons than protons. What value should be entered as q₁ in the contact rule? (e = 1.6 × 10⁻¹⁹ C)`,
@@ -119,7 +119,7 @@ export const variants: Record<string, CardCheckVariants> = {
         question: r`In a classroom demo, a small metal ball carrying +12 μC is touched to a matching ball that has no charge, and the two are pulled apart. What does each ball carry?`,
         options: [r`+12 μC on each`, r`+3.0 μC on each`, r`0 μC on each`, r`+6.0 μC on each`],
         correctAnswer: 3,
-        explanation: r`q_each = (q₁ + q₂)/2 = (+12 + 0)/2 = +6.0 μC, so the uncharged ball takes half the charge. Giving each the full +12 μC creates charge, +3.0 μC halves twice, and 0 μC wrongly assumes the uncharged ball cancels the charge.`,
+        explanation: r`$q_{\text{each}}$ = (q₁ + q₂)/2 = (+12 + 0)/2 = +6.0 μC, so the uncharged ball takes half the charge. Giving each the full +12 μC creates charge, +3.0 μC halves twice, and 0 μC wrongly assumes the uncharged ball cancels the charge.`,
       },
       {
         question: r`Which pair of starting charges would leave each of two identical conducting spheres with −2.0 nC once they have touched?`,
@@ -131,13 +131,13 @@ export const variants: Record<string, CardCheckVariants> = {
         question: r`Two matching conducting spheres hold +3.0 × 10⁻⁶ C and −7.0 μC. They are brought into contact and moved apart. What does each hold, in coulombs?`,
         options: [r`−5.0 × 10⁻⁶ C`, r`+2.0 × 10⁻⁶ C`, r`−2.0 × 10⁻⁶ C`, r`−4.0 × 10⁻⁶ C`],
         correctAnswer: 2,
-        explanation: r`Put both in one unit: −7.0 μC = −7.0 × 10⁻⁶ C. Then q_each = (3.0 − 7.0) × 10⁻⁶ C/2 = −2.0 × 10⁻⁶ C. The value −5.0 × 10⁻⁶ C adds the sizes, +2.0 × 10⁻⁶ C has the wrong sign, and −4.0 × 10⁻⁶ C is the total left unsplit.`,
+        explanation: r`Put both in one unit: −7.0 μC = −7.0 × 10⁻⁶ C. Then $q_{\text{each}}$ = (3.0 − 7.0) × 10⁻⁶ C/2 = −2.0 × 10⁻⁶ C. The value −5.0 × 10⁻⁶ C adds the sizes, +2.0 × 10⁻⁶ C has the wrong sign, and −4.0 × 10⁻⁶ C is the total left unsplit.`,
       },
       {
         question: r`Two matching brass balls both carry negative charge, −2.0 μC and −10 μC. They are pressed together and pulled apart. What does each ball carry now?`,
         options: [r`−12 μC on each`, r`−6.0 μC on each`, r`−4.0 μC on each`, r`−10 μC on each`],
         correctAnswer: 1,
-        explanation: r`q_each = (−2.0 + (−10))/2 = −6.0 μC. The value −12 μC is the total left unsplit, −4.0 μC subtracts the sizes as if the charges had opposite signs, and −10 μC assumes the larger charge simply spreads to both balls.`,
+        explanation: r`$q_{\text{each}}$ = (−2.0 + (−10))/2 = −6.0 μC. The value −12 μC is the total left unsplit, −4.0 μC subtracts the sizes as if the charges had opposite signs, and −10 μC assumes the larger charge simply spreads to both balls.`,
       },
       {
         question: r`Two matching metal-coated beads on silk threads carry +1.6 × 10⁻¹⁸ C and −6.4 × 10⁻¹⁹ C. They are brought into contact and moved apart. What charge does each bead carry afterward?`,
@@ -149,7 +149,7 @@ export const variants: Record<string, CardCheckVariants> = {
         question: r`A pair of matching conducting balls on a lab bench hold +0.50 μC and −300 nC. After they are brought into contact and moved apart, what is the charge on each, in microcoulombs?`,
         options: [r`+0.20 μC`, r`+0.40 μC`, r`−0.10 μC`, r`+0.10 μC`],
         correctAnswer: 3,
-        explanation: r`Put both in one unit: −300 nC = −0.30 μC. Then q_each = (0.50 − 0.30)/2 = +0.10 μC. The value +0.20 μC is the total left unsplit, +0.40 μC adds the sizes before halving, and −0.10 μC has the wrong sign.`,
+        explanation: r`Put both in one unit: −300 nC = −0.30 μC. Then $q_{\text{each}}$ = (0.50 − 0.30)/2 = +0.10 μC. The value +0.20 μC is the total left unsplit, +0.40 μC adds the sizes before halving, and −0.10 μC has the wrong sign.`,
       },
     ],
   },

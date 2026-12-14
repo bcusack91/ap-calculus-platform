@@ -78,7 +78,7 @@ export const variants: Record<string, CardCheckVariants> = {
       },
       {
         question: r`A right triangle has an area of 30 square centimeters, and one of its legs is 5 centimeters long. How long is its hypotenuse, in centimeters?`,
-        options: [r`$\sqrt{61}$`, r`17`, r`13`, r`12`],
+        options: [r`$\sqrt{61}$`, r`$17$`, r`$13$`, r`$12$`],
         correctAnswer: 2,
         explanation: r`From $\frac{1}{2}(5)(b) = 30$, the other leg is 12, so the hypotenuse is $\sqrt{25 + 144} = 13$. The value 12 stops at the missing leg, and 17 adds the legs instead of using the Pythagorean theorem. Forgetting the $\frac{1}{2}$ makes the other leg 6 and gives $\sqrt{61}$.`,
       },
@@ -265,7 +265,7 @@ export const variants: Record<string, CardCheckVariants> = {
       },
       {
         question: r`An arc of a circle has a central angle of 45° and a length of $3\pi$. What is the radius of the circle?`,
-        options: [r`24`, r`6`, r`12`, r`$2\sqrt{6}$`],
+        options: [r`$24$`, r`$6$`, r`$12$`, r`$2\sqrt{6}$`],
         correctAnswer: 2,
         explanation: r`The arc is $\frac{45}{360} = \frac{1}{8}$ of the circumference, so the circumference is $24\pi$ and $2\pi r = 24\pi$ gives $r = 12$. 24 is the diameter, the result of leaving the 2 out of $2\pi r$. $2\sqrt{6}$ treats the arc as a sector area, $\frac{1}{8}\pi r^2 = 3\pi$, and 6 halves the radius.`,
       },
@@ -330,7 +330,7 @@ export const variants: Record<string, CardCheckVariants> = {
       },
       {
         question: r`A square has its corners on a circle, and that circle fits inside a larger square with sides of 10, touching all four of its sides. What is the area of the smaller square?`,
-        options: [r`100`, r`50`, r`$25\pi$`, r`25`],
+        options: [r`$100$`, r`$50$`, r`$25\pi$`, r`$25$`],
         correctAnswer: 1,
         explanation: r`The circle's diameter equals the large square's side, 10, and is also the small square's diagonal, so the small side is $\frac{10}{\sqrt{2}} = 5\sqrt{2}$ and the area is 50. 100 is the large square, and $25\pi$ is the circle. 25 uses the radius, 5, as the small square's side.`,
       },
@@ -382,7 +382,7 @@ export const variants: Record<string, CardCheckVariants> = {
     more: [
       {
         question: r`Point P is 17 units from the center of a circle with a radius of 8. Segment PT is tangent to the circle at T. What is the length of PT?`,
-        options: [r`9`, r`15`, r`$\sqrt{353}$`, r`25`],
+        options: [r`$9$`, r`$15$`, r`$\sqrt{353}$`, r`$25$`],
         correctAnswer: 1,
         explanation: r`The radius to T is perpendicular to the tangent, so the radius and PT are legs and the 17-unit segment to the center is the hypotenuse: $PT = \sqrt{289 - 64} = 15$. 9 subtracts the lengths, and 25 adds them. $\sqrt{353}$ adds the squares, treating the segment to the center as a leg.`,
       },

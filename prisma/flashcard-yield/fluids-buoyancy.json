@@ -1,7 +1,7 @@
 [
  {
-  "front": "A boat made of steel ($\\rho > \\rho_{\\text{water}}$) floats — why?",
-  "fp": "780a15d1c643",
+  "front": "A boat made of steel ($\\rho > \\rho_{\\text{water}}$) floats: why?",
+  "fp": "98732eb46b0d",
   "yield": "MEDIUM",
   "why": "Steel boat floats; secondary"
  },
@@ -19,7 +19,7 @@
  },
  {
   "front": "Does a floating object's submerged volume depend on $g$?",
-  "fp": "ce60e43a9303",
+  "fp": "9e8532c5f67f",
   "yield": "MEDIUM",
   "why": "g cancels for floating; secondary"
  },
@@ -37,7 +37,7 @@
  },
  {
   "front": "What happens if $\\rho_{\\text{obj}} = \\rho_{\\text{fluid}}$?",
-  "fp": "e9233ab4a840",
+  "fp": "fe54ab3535d4",
   "yield": "MEDIUM",
   "why": "Neutral buoyancy; secondary"
  },

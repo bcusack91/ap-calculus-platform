@@ -1,7 +1,7 @@
 [
  {
-  "front": "A chaperone protein functions to:",
-  "fp": "647db6700a6f",
+  "front": "What is the function of a chaperone protein?",
+  "fp": "04ed837b0e1c",
   "yield": "MEDIUM",
   "why": "Chaperones assist folding: useful definition, rarely a point by itself"
  },
@@ -30,8 +30,8 @@
   "why": "Alpha-1-antitrypsin pathophysiology is clinical trivia outside 1A"
  },
  {
-  "front": "An essential amino acid is one that:",
-  "fp": "0085a90aea85",
+  "front": "What makes an amino acid essential?",
+  "fp": "70c44460775a",
   "yield": "MEDIUM",
   "why": "Essential amino acid definition: rarely a point by itself"
  },
@@ -60,8 +60,8 @@
   "why": "Net charge of an amino acid at a given pH is asked nearly every year"
  },
  {
-  "front": "At physiological pH (7.4), a typical amino acid exists as a:",
-  "fp": "c5ec5bf5dee9",
+  "front": "At physiological pH (7.4), in what form does a typical amino acid exist?",
+  "fp": "ee1c7cbadd37",
   "yield": "ULTRA_HIGH",
   "why": "Zwitterion at physiological pH is foundational"
  },
@@ -103,7 +103,7 @@
  },
  {
   "front": "How do molecular chaperones such as Hsp60/GroEL assist protein folding?",
-  "fp": "6e3f886c6f31",
+  "fp": "49f792b3e382",
   "yield": "LOW",
   "why": "Restates the chaperone card with named Hsp60/GroEL specifics"
  },
@@ -145,7 +145,7 @@
  },
  {
   "front": "In prion disease, PrP converts from an {{c1::$\\alpha$-helical}} conformation to a {{c2::$\\beta$-sheet}}-rich one that aggregates.",
-  "fp": "4decf9d62f68",
+  "fp": "bfcca55322e0",
   "yield": "MEDIUM",
   "why": "Prion alpha-to-beta misfolding: illustrative, secondary"
  },
@@ -222,8 +222,8 @@
   "why": "Sickle Glu6Val beta-globin appears on essentially every exam"
  },
  {
-  "front": "Side-chain $pK_a$ values: aspartate {{c1::~3.9}}, glutamate {{c2::~4.2}} — both fully deprotonated at physiological pH.",
-  "fp": "b2d9ebf3e3c8",
+  "front": "Side-chain $pK_a$ values: aspartate {{c1::~3.9}}, glutamate {{c2::~4.2}}; both fully deprotonated at physiological pH.",
+  "fp": "eecbc4af38a4",
   "yield": "MEDIUM",
   "why": "Asp/Glu side-chain pKa numbers: support for the acidic-residue card"
  },
@@ -277,7 +277,7 @@
  },
  {
   "front": "Urea vs $\\beta$-mercaptoethanol as denaturants: what does each disrupt?",
-  "fp": "1ee51b4fa712",
+  "fp": "d9dcadcb8b3b",
   "yield": "ULTRA_HIGH",
   "why": "Urea vs beta-ME denaturant targets is a recurring distinction"
  },
@@ -355,25 +355,25 @@
  },
  {
   "front": "Which amino acids are aromatic?",
-  "fp": "9fc1d142c5df",
+  "fp": "1a7f3488a273",
   "yield": "ULTRA_HIGH",
   "why": "Aromatic residues and 280 nm absorbance: foundational"
  },
  {
   "front": "Which amino acids are negatively charged (acidic) at pH 7?",
-  "fp": "8b3194bbfe75",
+  "fp": "21d2826ebb18",
   "yield": "ULTRA_HIGH",
   "why": "Acidic residues Asp/Glu: foundational side-chain class"
  },
  {
   "front": "Which amino acids are positively charged (basic) at pH 7?",
-  "fp": "fcb7178f09aa",
+  "fp": "c68b4fa788ec",
   "yield": "MEDIUM",
   "why": "Basic residues with pKa values restates the cloze basic-residue card"
  },
  {
   "front": "Which amino acids have nonpolar, aliphatic side chains?",
-  "fp": "d91ce84b341f",
+  "fp": "ba493919eebf",
   "yield": "ULTRA_HIGH",
   "why": "Nonpolar aliphatic side chains and hydrophobic packing: foundational"
  },

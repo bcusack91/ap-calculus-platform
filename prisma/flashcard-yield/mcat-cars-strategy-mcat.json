@@ -1,37 +1,37 @@
 [
  {
-  "front": "A CARS answer choice that is \"too strong\" typically:",
-  "fp": "298d0e6a494c",
+  "front": "What does a CARS answer choice that is \"too strong\" typically do?",
+  "fp": "5a844ff8174a",
   "yield": "ULTRA_HIGH",
   "why": "Too-strong/absolute wording is the most frequent wrong-answer type"
  },
  {
   "front": "How do you separate the author's voice from cited views?",
-  "fp": "df8894e841bc",
+  "fp": "4cdfe9ac1722",
   "yield": "HIGH",
   "why": "Contrast keywords separate author from cited views on most passages"
  },
  {
   "front": "How should you handle unfamiliar CARS subject matter?",
-  "fp": "de743fd31cab",
+  "fp": "692a0786d731",
   "yield": "HIGH",
   "why": "Track-the-argument on unfamiliar topics is applied every section"
  },
  {
-  "front": "In a passage about the ethics of genetic engineering, the author writes: \"We must ask not whether we can, but whether we should.\" This rhetorical strategy is:",
-  "fp": "132afc7f2713",
+  "front": "In a passage on the ethics of genetic engineering, the author writes: \"We must ask not whether we can, but whether we should.\" What rhetorical strategy is this?",
+  "fp": "f46d06b731ef",
   "yield": "MEDIUM",
   "why": "Reframing example is one rhetorical strategy among many"
  },
  {
-  "front": "In CARS passages, when \"some scholars\" or \"critics\" are referenced without specific citation, the author is most likely:",
-  "fp": "33465c73ae06",
+  "front": "In CARS passages, when \"some scholars\" or \"critics\" are referenced without specific citation, what is the author most likely doing?",
+  "fp": "5710f12206c1",
   "yield": "HIGH",
   "why": "Vague 'some scholars' setup is a very common structure to recognize"
  },
  {
   "front": "Should you read the questions before the passage?",
-  "fp": "54da3bcc8aac",
+  "fp": "9965f85b0fa1",
   "yield": "MEDIUM",
   "why": "Read-questions-first is generic approach advice"
  },
@@ -60,14 +60,14 @@
   "why": "Claim, tone and other-views tracking is the every-passage reading checklist"
  },
  {
-  "front": "When a question asks what a word \"most nearly means,\" you should rely on:",
-  "fp": "5bb1d2faaadb",
+  "front": "When a question asks what a word \"most nearly means,\" what should you rely on?",
+  "fp": "e198cf1b2eeb",
   "yield": "HIGH",
   "why": "Most-nearly-means questions are common on most administrations"
  },
  {
-  "front": "When two paragraphs present opposing views and the third begins \"Both accounts overlook,\" the author is:",
-  "fp": "4f098ca211d7",
+  "front": "When two paragraphs present opposing views and the third begins \"Both accounts overlook,\" what is the author doing?",
+  "fp": "95a07246d7b8",
   "yield": "HIGH",
   "why": "Two-views-then-author structure is very common; recognizing it is a core move"
  },

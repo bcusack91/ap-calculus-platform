@@ -19,13 +19,13 @@
  },
  {
   "front": "What does the Third Law of Thermodynamics state?",
-  "fp": "63c426b3838f",
+  "fp": "8c3520d9e5fd",
   "yield": "LOW",
   "why": "Third law; not in the CED"
  },
  {
   "front": "What is entropy?",
-  "fp": "dfdc5cb05e64",
+  "fp": "c50ac2fbec8c",
   "yield": "HIGH",
   "why": "CED 9.1 entropy as dispersal"
  },

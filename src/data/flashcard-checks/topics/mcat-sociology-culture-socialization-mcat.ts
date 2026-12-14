@@ -56,43 +56,43 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`Cultural lag is non-material culture, such as norms and laws, adapting more slowly than material culture, such as technology. Culture shock is an individual's disorientation in an unfamiliar culture. Cultural diffusion is the spread of an element between societies, and cultural relativism is judging a culture by its own standards.`,
   },
-  [r`Socialization is the process by which people:`]: {
+  [r`What do people do through the process of socialization?`]: {
     question: r`Which change in a growing child is a result of socialization, not of biological maturation?`,
     options: [r`learning to wait her turn in a queue`, r`growing her first set of adult teeth`, r`gaining the balance needed to walk`, r`developing sharper distance vision`],
     correctAnswer: 0,
     explanation: r`Socialization is the process of learning the norms and values of one's society, and queueing is a social norm that has to be taught. Teeth, balance and vision develop through biological maturation whether or not anyone teaches a rule. Choosing one of those confuses growing up physically with learning how to behave among others.`,
   },
-  [r`Display rules refer to:`]: {
+  [r`What are display rules?`]: {
     question: r`At a funeral in one community, loud open weeping is expected; in another, mourners stay quiet and composed. Heart-rate recordings suggest the mourners in both communities feel grief of similar intensity. The difference in behavior is best explained by:`,
     options: [r`display rules for emotional expression`, r`proxemic rules for personal distance`, r`innate differences in emotional depth`, r`universal rules for facial expression`],
     correctAnswer: 0,
     explanation: r`Display rules are cultural norms about when and how strongly an emotion may be shown, so the same grief looks different in the two communities. Proxemics concerns personal space, not emotional expression. The similar recordings rule out innate differences in feeling, and a universal rule could not explain a difference between cultures.`,
   },
-  [r`Identity is influenced by all EXCEPT:`]: {
+  [r`Which factor, despite popular belief in some cultures, has no evidence of influencing identity or personality?`]: {
     question: r`A magazine quiz claims that people with type O blood are natural leaders and people with type A blood are careful planners. Which response is best supported by evidence?`,
     options: [r`identity is shaped by blood type more than by family, peers or culture`, r`identity is shaped by social factors, and blood type has no such effect`, r`identity is fixed at birth, so neither culture nor blood type matters`, r`identity is shaped by blood type, but only in collectivist cultures`],
     correctAnswer: 1,
     explanation: r`Identity is shaped by social influences such as family, peers and culture, and there is no evidence that blood type affects personality. The claim that blood type matters more than upbringing, or matters in some cultures only, repeats the popular belief without support. Saying identity is fixed at birth ignores socialization altogether.`,
   },
-  [r`Dependency theory argues underdevelopment results from:`]: {
+  [r`According to dependency theory, what causes underdevelopment?`]: {
     question: r`A country has exported raw cocoa at low prices to wealthy nations for a century and imports their costly machinery and finished chocolate. It remains poor. A dependency theorist would explain its poverty by saying that:`,
     options: [r`its traditional values have blocked the move to modern industry`, r`it has not yet passed through the required stages of growth`, r`its people lack the cultural capital needed for global trade`, r`exploitation by wealthy nations keeps it in a subordinate role`],
     correctAnswer: 3,
     explanation: r`Dependency theory argues that underdevelopment results from exploitation by wealthy nations, which lock poorer countries into supplying cheap raw goods. Blaming traditional values or unfinished growth stages is the modernization view that dependency theory criticizes. Cultural capital describes individual advantage within a society, not relations between nations.`,
   },
-  [r`Resocialization is most dramatic in:`]: {
+  [r`In what settings is resocialization most dramatic?`]: {
     question: r`Which person is most likely going through the most intense resocialization?`,
     options: [r`a student in week one at a new secondary school`, r`a clerk in week one at a new insurance office`, r`a retiree in week one of a new gardening club`, r`a recruit in week one of military basic training`],
     correctAnswer: 3,
     explanation: r`Resocialization is most dramatic in total institutions such as the military and prisons, where the prior identity is deliberately stripped and rebuilt. A new school, office or club teaches new norms, but the person goes home each day and keeps the old identity. Those settings involve ordinary secondary socialization, not an institution that controls every part of life.`,
   },
-  [r`Modernization theory proposes societies develop by:`]: {
+  [r`According to modernization theory, how do societies develop?`]: {
     question: r`An aid agency advises an agrarian country to repeat the steps that wealthy industrial nations took: mechanize farms, build factories and adopt "modern" values. Which theory guides this advice, and what is the main criticism of it?`,
     options: [r`modernization theory; it is ethnocentric and ignores colonial history`, r`dependency theory; it is ethnocentric and ignores colonial history`, r`modernization theory; it blames wealthy nations for global poverty`, r`dependency theory; it blames traditional values for global poverty`],
     correctAnswer: 0,
     explanation: r`Modernization theory says societies develop by following a path from traditional to industrial, and critics call it ethnocentric because it treats the wealthy nations' route as the standard and overlooks colonialism. Dependency theory is the critique, not the source of this advice. Blaming wealthy nations is what dependency theory does, and blaming traditional values is what modernization theory does.`,
   },
-  [r`Role exit involves:`]: {
+  [r`What does role exit involve?`]: {
     question: r`After an injury ends her 15-year career, a professional swimmer stops introducing herself as an athlete, grieves the loss, and slowly builds a new daily routine and sense of who she is. This process is called:`,
     options: [r`role exit`, r`role strain`, r`role conflict`, r`role taking`],
     correctAnswer: 0,
@@ -224,7 +224,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 2,
     explanation: r`Resocialization is discarding old behaviors and identities to adopt new ones, usually by breaking down the old identity and rebuilding it with rewards and punishments. Primary socialization is early childhood learning in the family. Cultural transmission is passing culture down generations, and anticipatory socialization is rehearsing a role before holding it, while he is already living the new role.`,
   },
-  [r`A {{c1::total institution}} (Goffman) controls every aspect of residents' lives — prisons, asylums, boot camps — cut off from wider society.`]: {
+  [r`A {{c1::total institution}} (Goffman) controls every aspect of residents' lives (prisons, asylums, boot camps) cut off from wider society.`]: {
     question: r`Which feature would a sociologist need to see before calling a residential facility a total institution in Goffman's sense?`,
     options: [r`one authority schedules all sleep, meals and work on site`, r`residents share a hobby and gather on site each weekend`, r`staff hold more formal schooling than the residents do`, r`residents pay a fee and may leave whenever they choose`],
     correctAnswer: 0,
@@ -266,7 +266,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 3,
     explanation: r`Ethnic enclaves supply social capital, jobs and familiar institutions, which eases arrival. Because daily life can be carried on in the first language, they can slow linguistic and structural assimilation. The other options get one or both effects backward.`,
   },
-  [r`{{c1::Multiculturalism}} (pluralism) endorses distinct cultures coexisting with equal standing — the 'salad bowl' rather than the melting pot.`]: {
+  [r`{{c1::Multiculturalism}} (pluralism) endorses distinct cultures coexisting with equal standing; the 'salad bowl' rather than the melting pot.`]: {
     question: r`A government describes its policy toward its cultural communities as "a salad bowl, not a melting pot." Which program fits that policy?`,
     options: [r`funding schools that teach in each community's language`, r`requiring every school to teach in one national language`, r`rewarding families who give up their heritage customs`, r`blending all traditions into one new national festival`],
     correctAnswer: 0,
@@ -296,7 +296,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 1,
     explanation: r`The rule carries moral weight about fairness and trust, and breaking it brings a serious sanction, so it is a more written into policy. A folkway violation would draw only mild disapproval, not dismissal. A taboo would evoke visceral revulsion, which the colleagues do not feel.`,
   },
-  [r`{{c1::Sex}} refers to biological characteristics and {{c2::gender}} to socially constructed roles; gender identity is internal, orientation is attraction.`]: {
+  [r`{{c1::Sex}} refers to biological characteristics and {{c2::gender}} to socially constructed roles; identity is an internal sense of self, orientation is attraction.`]: {
     question: r`A clinic note on one patient contains two entries. Entry 1: "XY chromosomes, testes present." Entry 2: "Is expected by his family to be the breadwinner and to hide sadness." What does each entry describe?`,
     options: [r`gender in entry 1, sex in entry 2`, r`sex in entry 1, orientation in entry 2`, r`sex in entry 1, gender in entry 2`, r`gender identity in entry 1, sex in entry 2`],
     correctAnswer: 2,

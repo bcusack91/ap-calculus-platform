@@ -101,7 +101,7 @@ Which choice most logically completes the text?`,
       },
     ],
   },
-  [r`A choice is 100% verifiable from the passage — every word supported. Why can it still be wrong on a main-idea question?`]: {
+  [r`A choice is 100% verifiable from the passage: every word supported. Why can it still be wrong on a main-idea question?`]: {
     kind: 'concept',
     more: [
       {
@@ -198,7 +198,7 @@ A reader who reads only the last sentence would most likely pick which option?`,
       },
     ],
   },
-  [r`A fix improves the measured location but the problem moves — off the books, to the next street, offshore. What's the main idea, and what are the traps?`]: {
+  [r`A fix improves the measured location but the problem moves: off the books, to the next street, offshore. What's the main idea, and what are the traps?`]: {
     kind: 'concept',
     more: [
       {

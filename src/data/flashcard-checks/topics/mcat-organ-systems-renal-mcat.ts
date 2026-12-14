@@ -92,13 +92,13 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 1,
     explanation: r`The proximal tubule does bulk reabsorption at a roughly fixed fraction, and the collecting duct fine-tunes water output under ADH. ADH does not act on the proximal tubule, and the stem says proximal reabsorption did not change. Glucose uptake is a proximal tubule job, not something the collecting duct adjusts.`,
   },
-  [r`ADH increases water reabsorption by inserting:`]: {
+  [r`What does ADH insert, and into which cells, to increase water reabsorption?`]: {
     question: r`A mutation stops storage vesicles in collecting duct cells from fusing with the apical membrane when ADH is present. What is the result?`,
     options: [r`Dilute urine, because Na⁺ channels never reach the membrane`, r`Concentrated urine, because aquaporins stay in the membrane`, r`Dilute urine, because aquaporins never reach the membrane`, r`Concentrated urine, because ADH release rises to compensate`],
     correctAnswer: 2,
     explanation: r`ADH raises water reabsorption by having vesicles insert aquaporins into the collecting duct membrane. If the vesicles cannot fuse, the duct stays water-tight and the urine stays dilute. Sodium channels are aldosterone's target, not what ADH inserts, and extra ADH cannot concentrate the urine when the insertion step itself is broken.`,
   },
-  [r`The thick ascending limb reabsorbs Na+, K+, and Cl- via {{c1::NKCC2}} while remaining water-impermeable — the diluting segment.`]: {
+  [r`The thick ascending limb reabsorbs Na+, K+, and Cl- via {{c1::NKCC2}} while remaining water-impermeable; the diluting segment.`]: {
     question: r`A patient has a loss-of-function mutation in NKCC2. Compared with a healthy person, how do the fluid leaving the thick ascending limb and the medullary interstitium differ?`,
     options: [r`Fluid is more dilute, and the interstitium gains less salt`, r`Fluid is less dilute, and the interstitium gains more salt`, r`Fluid is less dilute, and the interstitium gains less salt`, r`Fluid is more dilute, and the interstitium gains more salt`],
     correctAnswer: 2,
@@ -110,7 +110,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 1,
     explanation: r`The lungs respond within minutes by blowing off CO₂, so PCO₂ is already low. Renal compensation, including making new bicarbonate, takes days, so nothing renal shows at 30 minutes. Hypoventilation would raise CO₂ and worsen the acidosis, and a normal PCO₂ would mean the fast respiratory arm had not responded.`,
   },
-  [r`Clearance (UV/P) equals GFR only for a freely filtered substance that is neither reabsorbed nor secreted — the gold standard is {{c1::inulin}}.`]: {
+  [r`Clearance (UV/P) equals GFR only for a freely filtered substance that is neither reabsorbed nor secreted: the gold standard is {{c1::inulin}}.`]: {
     question: r`A researcher tests marker Z to measure GFR. Z is freely filtered and not secreted, but 20% of the filtered Z is reabsorbed. If the true GFR is 100 mL/min, what clearance will Z give?`,
     options: [r`120 mL/min, an overestimate of the true GFR`, r`100 mL/min, an exact match to the true GFR`, r`80 mL/min, an underestimate of the true GFR`, r`20 mL/min, an underestimate of the true GFR`],
     correctAnswer: 2,
@@ -176,7 +176,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 1,
     explanation: r`Under ADH, urea normally diffuses out of the inner medullary collecting duct and supplies about half of the deep medullary osmolarity. Without the transporters, urea stays in the urine, the interstitium is less concentrated, and less water can be pulled out. Urine cannot be more concentrated than a weaker gradient allows, and trapping urea in the duct cannot raise interstitial osmolarity.`,
   },
-  [r`Loop diuretics cause {{c1::isosthenuria}} — urine near plasma osmolarity — by dismantling the medullary gradient.`]: {
+  [r`Loop diuretics cause {{c1::isosthenuria}} (urine near plasma osmolarity) by dismantling the medullary gradient.`]: {
     question: r`A patient on a high dose of a loop diuretic has urine osmolarity measured twice: once after 12 hours without water, and once after drinking 1.5 L of water. What results are expected?`,
     options: [r`Near 50 mOsm after each test`, r`Near 1200 mOsm after each test`, r`Near 1200 mOsm, then near 50 mOsm`, r`Near 300 mOsm after each test`],
     correctAnswer: 3,
@@ -411,7 +411,7 @@ export const checks: Record<string, CardCheck> = {
     explanation: r`Any rise in arterial pressure makes normal kidneys excrete more sodium and water (pressure natriuresis), so blood volume falls until pressure is back at the set point. Resistance changes therefore shift pressure only for a while. Sustained hypertension needs the renal curve itself to be reset. Retaining sodium, or stopping its excretion, would raise pressure, not lower it.`,
   },
   [r`Free water clearance is positive when urine is {{c1::dilute}} relative to plasma and negative when ADH is concentrating the urine.`]: {
-    question: r`Free water clearance is V − (U_osm × V / P_osm). A person has a urine flow of 4 mL/min, a urine osmolarity of 150 mOsm, and a plasma osmolarity of 300 mOsm. What is the free water clearance, and what does it show?`,
+    question: r`Free water clearance is V − ($U_{\text{osm}}$ × V / $P_{\text{osm}}$). A person has a urine flow of 4 mL/min, a urine osmolarity of 150 mOsm, and a plasma osmolarity of 300 mOsm. What is the free water clearance, and what does it show?`,
     options: [r`+2 mL/min; solute-free water is being excreted`, r`−2 mL/min; solute-free water is being excreted`, r`+2 mL/min; solute-free water is being reclaimed`, r`−2 mL/min; solute-free water is being reclaimed`],
     correctAnswer: 0,
     explanation: r`Osmolar clearance is 150 × 4 / 300 = 2 mL/min, so free water clearance is 4 − 2 = +2 mL/min. A positive value means the urine is dilute relative to plasma and the body is getting rid of solute-free water. A negative value appears when ADH concentrates the urine and water is reclaimed. The mixed options pair the sign with the wrong meaning.`,

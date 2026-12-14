@@ -54,8 +54,8 @@
   "why": "Zero-DoU baseline and per-ring/pi-bond count supports the formula card"
  },
  {
-  "front": "A sharp narrow peak near {{c1::2250}} $cm^{-1}$ indicates a {{c1::nitrile, $C\\equiv N$}}.",
-  "fp": "3764a180e278",
+  "front": "A sharp narrow peak near {{c1::2250}} $\\text{cm}^{-1}$ indicates a {{c1::nitrile, $C\\equiv N$}}.",
+  "fp": "88ecbc6685ba",
   "yield": "MEDIUM",
   "why": "Nitrile 2250 band is a second-tier IR peak"
  },
@@ -66,8 +66,8 @@
   "why": "Near-restatement of the n+1 rule card"
  },
  {
-  "front": "Alcohol O-H stretches near {{c1::3200-3600}} $cm^{-1}$; carboxylic acid O-H spans {{c1::2500-3300}} $cm^{-1}$.",
-  "fp": "fa5c69c08449",
+  "front": "Alcohol O-H stretches near {{c1::3200-3600}} $\\text{cm}^{-1}$; carboxylic acid O-H spans {{c1::2500-3300}} $\\text{cm}^{-1}$.",
+  "fp": "30eded0004dd",
   "yield": "ULTRA_HIGH",
   "why": "Alcohol vs carboxylic acid O-H bands are tested every year"
  },
@@ -91,7 +91,7 @@
  },
  {
   "front": "Conjugation {{c1::lowers}} a carbonyl's IR frequency; small-ring strain {{c1::raises}} it.",
-  "fp": "575025a45bc9",
+  "fp": "29fa746f2b8b",
   "yield": "HIGH",
   "why": "Conjugation lowering and ring strain raising C=O frequency is commonly tested"
  },
@@ -151,7 +151,7 @@
  },
  {
   "front": "How does IR separate an ester, a ketone, and an amide?",
-  "fp": "2e4a0aeb3d32",
+  "fp": "544cbd384579",
   "yield": "ULTRA_HIGH",
   "why": "Ester/ketone/amide C=O positions are the core IR carbonyl distinctions"
  },
@@ -192,14 +192,14 @@
   "why": "Scaling integration ratios to the formula is a common calculation step"
  },
  {
-  "front": "IR 1735 $cm^{-1}$; H-NMR 3H triplet, 2H quartet at 4.1 ppm, 3H singlet at 2.0 ppm. What is it?",
-  "fp": "0e48012b2fc3",
+  "front": "IR 1735 $\\text{cm}^{-1}$; H-NMR 3H triplet, 2H quartet at 4.1 ppm, 3H singlet at 2.0 ppm. What is it?",
+  "fp": "1fc9d690b7a4",
   "yield": "MEDIUM",
   "why": "Ethyl acetate identification restates the ester shift card as an example"
  },
  {
-  "front": "IR shows 1710 $cm^{-1}$ with no O-H; H-NMR is a single 6H singlet at 2.1 ppm. Identify it.",
-  "fp": "fbba5221cde7",
+  "front": "IR shows 1710 $\\text{cm}^{-1}$ with no O-H; H-NMR is a single 6H singlet at 2.1 ppm. Identify it.",
+  "fp": "823a1e702efd",
   "yield": "MEDIUM",
   "why": "Acetone identification is a second-tier symmetry example"
  },
@@ -258,8 +258,8 @@
   "why": "Aldehyde proton near 9.7 vs acetone singlet is a standard discriminator"
  },
  {
-  "front": "Two sharp peaks near 3300 $cm^{-1}$ - what functional group?",
-  "fp": "7dda7d29e44f",
+  "front": "Two sharp peaks near 3300 $\\text{cm}^{-1}$ - what functional group?",
+  "fp": "a3255bebfb07",
   "yield": "LOW",
   "why": "Near-restatement of the N-H IR card"
  },
@@ -307,7 +307,7 @@
  },
  {
   "front": "What does the molecular ion peak (M⁺) tell you in mass spectrometry?",
-  "fp": "086c2b7b9651",
+  "fp": "0ec49ad66c1b",
   "yield": "ULTRA_HIGH",
   "why": "Molecular ion giving molecular weight is the foundational mass-spec fact"
  },
@@ -367,13 +367,13 @@
  },
  {
   "front": "Which IR features separate an alkene from an aromatic ring?",
-  "fp": "1eb840e15db9",
+  "fp": "36efa127646d",
   "yield": "MEDIUM",
   "why": "Alkene vs aromatic IR features are second-tier"
  },
  {
   "front": "Which protons typically appear as broad, variable singlets in ¹H NMR?",
-  "fp": "387b0fabaafe",
+  "fp": "4ddc97f6dc1f",
   "yield": "LOW",
   "why": "Near-restatement of the D2O-exchangeable protons card"
  },

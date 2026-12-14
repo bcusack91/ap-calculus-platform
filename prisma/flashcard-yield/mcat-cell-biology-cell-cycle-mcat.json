@@ -42,8 +42,8 @@
   "why": "Allele pattern distinguishing MI vs MII nondisjunction is a classic passage reasoning step"
  },
  {
-  "front": "An oncogene differs from a tumor suppressor in that an oncogene is:",
-  "fp": "27859d001685",
+  "front": "How does an oncogene differ from a tumor suppressor in the type of mutation and its effect on cell division?",
+  "fp": "c5007a047297",
   "yield": "ULTRA_HIGH",
   "why": "Oncogene gain-of-function vs tumor-suppressor loss is tested every year"
  },
@@ -84,8 +84,8 @@
   "why": "Labile/stable/permanent tissue classes are secondary context for the G0 concept"
  },
  {
-  "front": "Colchicine disrupts mitosis by:",
-  "fp": "581d4b682285",
+  "front": "How does colchicine disrupt mitosis?",
+  "fp": "3611f943d5b7",
   "yield": "ULTRA_HIGH",
   "why": "Colchicine vs taxol microtubule action is a perennial discrete question"
  },
@@ -114,8 +114,8 @@
   "why": "DNA replication in S phase is foundational, tested every administration"
  },
  {
-  "front": "During $G_1$, the cell primarily:",
-  "fp": "1d3df09a1dbe",
+  "front": "What does the cell primarily do during $G_1$?",
+  "fp": "00b84a7eac88",
   "yield": "ULTRA_HIGH",
   "why": "G1 growth vs G2 mitotic preparation is core phase content tested every year"
  },
@@ -217,7 +217,7 @@
  },
  {
   "front": "Li-Fraumeni syndrome is caused by an inherited mutation in {{c1::TP53 (p53)}}.",
-  "fp": "1e836dcc993f",
+  "fp": "849bfc09d51b",
   "yield": "LOW",
   "why": "Li-Fraumeni is a clinical syndrome name; two-hit concept covered by the Knudson card"
  },
@@ -228,8 +228,8 @@
   "why": "Phases of the cell cycle are foundational, tested every year"
  },
  {
-  "front": "Maturation promoting factor (MPF) consists of:",
-  "fp": "37044b23dcc6",
+  "front": "Which two components make up maturation promoting factor (MPF)?",
+  "fp": "d382310c41c5",
   "yield": "HIGH",
   "why": "MPF = cyclin B/CDK1 driving mitotic entry is the standard named cyclin/CDK example"
  },
@@ -258,8 +258,8 @@
   "why": "GTP-locked Ras is the classic oncogene example, frequently in signaling passages"
  },
  {
-  "front": "Oncogenic mutations act {{c1::dominantly — one mutant allele suffices}}, while tumor suppressors require loss of both alleles.",
-  "fp": "f4a71dcfb016",
+  "front": "Oncogenic mutations act {{c1::dominantly; one mutant allele suffices}}, while tumor suppressors require loss of both alleles.",
+  "fp": "dd5e2411feaa",
   "yield": "HIGH",
   "why": "Dominant oncogene vs two-hit suppressor is core; overlaps the plainer oncogene card"
  },

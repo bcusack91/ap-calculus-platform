@@ -96,7 +96,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 2,
     explanation: r`The flag marks anything not confidently answered, but an answer goes in anyway and the return visit happens only if time remains. Flagging with no answer risks a blank if he never gets back. Staying until sure breaks his time budget, and never flagging means he cannot find the question again when he does have time.`,
   },
-  [r`Test-retest reliability measures:`]: {
+  [r`What does test-retest reliability measure?`]: {
     question: r`A research team has written a new memory test. Which study would assess its test-retest reliability?`,
     options: [
       r`Comparing scores on it with scores on an established memory test`,
@@ -107,7 +107,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 1,
     explanation: r`Test-retest reliability is the consistency of scores when the same people take the test on separate occasions. Comparing it with an established test addresses validity, which asks whether it measures the intended construct. Two raters gives inter-rater reliability, and odd against even items gives consistency within a single sitting.`,
   },
-  [r`Spearman's "g" refers to:`]: {
+  [r`What does Spearman's "g" refer to?`]: {
     question: r`Which finding would give the most direct support to Spearman's idea of "g"?`,
     options: [
       r`People who score high on vocabulary also tend to score high on puzzles and arithmetic`,
@@ -118,7 +118,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`"g" is a general intelligence underlying all cognitive tasks, and its evidence is that scores on very different tests correlate positively. A musician weak in other areas, or unrelated vocabulary and spatial scores, would point to separate abilities instead. Scores climbing across generations describes the Flynn effect.`,
   },
-  [r`A standardized test must have:`]: {
+  [r`What two features must a standardized test have?`]: {
     question: r`A reading test is given at two clinics. One allows 30 minutes with scripted instructions; the other allows 45 minutes and paraphrases the instructions. No scores from a reference group exist. What must change for the test to count as standardized?`,
     options: [
       r`Harder items at both clinics, and a pass mark chosen by each clinic`,
@@ -129,7 +129,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 3,
     explanation: r`Standardization needs uniform administration and established norms, which is what lets one person's score be compared with another's. Harder or more items do not make the conditions uniform. A pass mark set by each clinic, or timing and scoring that vary by person, makes scores less comparable, not more.`,
   },
-  [r`Projective tests like the Rorschach are criticized primarily for:`]: {
+  [r`What are projective tests like the Rorschach primarily criticized for?`]: {
     question: r`A client tells stories about ambiguous pictures. Two clinicians read the same stories; one concludes the client is hostile, the other that the client is anxious. This disagreement illustrates which main criticism of such tests?`,
     options: [
       r`Fixed-choice items, which give a narrow view of the client`,
@@ -140,7 +140,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 2,
     explanation: r`Projective tests are criticized for low reliability and validity because interpretation is subjective, as two clinicians reaching different conclusions shows. Fixed-choice items and uniform scoring rules describe objective inventories such as the MMPI, which are psychometrically stronger. Drifting norms is a separate issue that the disagreement does not show.`,
   },
-  [r`Specificity is defined as:`]: {
+  [r`How is the specificity of a diagnostic test defined?`]: {
     question: r`A screening test is tried on 300 people. Of the 200 who do not have the disease, 160 test negative and 40 test positive. Of the 100 who have the disease, 90 test positive. What is the test's specificity?`,
     options: [
       r`90%`,
@@ -151,7 +151,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 1,
     explanation: r`Specificity is true negatives divided by everyone without the disease: 160/200 = 80%. The 90% figure is sensitivity, 90/100, which uses the people who have the disease. The 20% figure is the false positive rate, 40/200, and 69% is the share of positive results that are true, 90/130.`,
   },
-  [r`The Flynn effect describes:`]: {
+  [r`What does the Flynn effect describe?`]: {
     question: r`A publisher gives today's adults an IQ test whose norms were set 50 years ago with an average of 100. Today's group averages 110. Which statement best accounts for this result?`,
     options: [
       r`The Flynn effect, linked to better nutrition, schooling and test familiarity`,
@@ -162,7 +162,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`The Flynn effect is the rise in average IQ scores over generations, attributed to nutrition, education and test familiarity. Genetic change is too slow to explain a rise within 50 years. Test-retest reliability concerns the same people retaking a test, and "g" describes why abilities correlate, not why averages rise.`,
   },
-  [r`A chi-square test is appropriate for:`]: {
+  [r`What type of data is a chi-square test appropriate for?`]: {
     question: r`A researcher counts how many left-handed and right-handed students are enrolled in each of three majors and asks whether handedness is spread evenly across the majors. Which analysis fits these data?`,
     options: [
       r`A t-test comparing two group means`,

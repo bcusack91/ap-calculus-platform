@@ -6,14 +6,14 @@
   "why": "CED 3.12 photon energy = gap between given levels (rewritten from Bohr formula, R28)"
  },
  {
-  "front": "Balmer series — $n_f$ and EM region",
-  "fp": "c6fc30302805",
+  "front": "Balmer series: $n_f$ and EM region",
+  "fp": "8217fdc4583a",
   "yield": "LOW",
   "why": "Balmer series name/wavelengths; series names not in the CED"
  },
  {
-  "front": "Continuous vs. line spectrum — source?",
-  "fp": "6e8790c1aa59",
+  "front": "Continuous vs. line spectrum: source?",
+  "fp": "546a2f74ec7e",
   "yield": "LOW",
   "why": "Continuous vs line source; not in the CED"
  },
@@ -54,14 +54,14 @@
   "why": "CED 1.6 PES peak position = binding energy"
  },
  {
-  "front": "Lyman series — $n_f$ and EM region",
-  "fp": "30393542d3b8",
+  "front": "Lyman series: $n_f$ and EM region",
+  "fp": "d497d9cfd06b",
   "yield": "LOW",
   "why": "Lyman series name; series names not in the CED"
  },
  {
-  "front": "Paschen series — $n_f$ and EM region",
-  "fp": "91d3f299abd4",
+  "front": "Paschen series: $n_f$ and EM region",
+  "fp": "a2cf1fb9661f",
   "yield": "LOW",
   "why": "Paschen series name; series names not in the CED"
  },
@@ -127,7 +127,7 @@
  },
  {
   "front": "Within a spectral series, which transition gives the longest-wavelength line?",
-  "fp": "dc3a97fa993a",
+  "fp": "6a76c681dc3b",
   "yield": "LOW",
   "why": "Longest line in a Bohr series; series detail"
  }

@@ -7,7 +7,7 @@
  },
  {
   "front": "If $f$ is differentiable and $f(a) = b$, what is $(f^{-1})'(b)$?",
-  "fp": "fea465efe76e",
+  "fp": "de4836c7059c",
   "yield": "ULTRA_HIGH",
   "why": "CED 3.2 derivative of inverse function"
  },

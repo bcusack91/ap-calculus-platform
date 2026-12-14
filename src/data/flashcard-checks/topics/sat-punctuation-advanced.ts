@@ -160,7 +160,7 @@ Which choice completes the text so that it conforms to the conventions of Standa
     correctAnswer: 1,
     explanation: r`The sentence is inverted: "are" is the verb and the list after it is the subject, so nothing goes between them. A colon or a dash needs a complete clause on its left, and "Carved above the chapel's north door are" stops in the middle of the thought. A comma cuts the verb off from its subject.`,
   },
-  [r`Second verb after 'and' — do you need a comma or semicolon before it?`]: {
+  [r`Second verb after 'and': do you need a comma or semicolon before it?`]: {
     question: r`The glassblower gathered molten glass on the end of the ______ shaped it against a wet wooden block.
 
 Which choice completes the text so that it conforms to the conventions of Standard English?`,

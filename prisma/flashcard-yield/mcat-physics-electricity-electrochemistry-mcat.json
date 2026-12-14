@@ -36,8 +36,8 @@
   "why": "pH electrode slope is instrumentation detail"
  },
  {
-  "front": "A rechargeable battery operates as:",
-  "fp": "0567acfb9694",
+  "front": "How does a rechargeable battery operate when discharging and when charging?",
+  "fp": "bd54c30e879d",
   "yield": "HIGH",
   "why": "Rechargeable battery mode switch is commonly asked"
  },
@@ -66,8 +66,8 @@
   "why": "Cell notation reading is commonly tested"
  },
  {
-  "front": "Cells wired in series add their {{c1::voltages}}, while cells in parallel keep one cell's voltage but supply current for longer.",
-  "fp": "ec40e01b2e7b",
+  "front": "Cells wired in series add their {{c1::voltages}}, while cells in parallel deliver no more than one cell would but supply current for longer.",
+  "fp": "50a7f7df4a0d",
   "yield": "MEDIUM",
   "why": "Cells in series/parallel is secondary battery content"
  },
@@ -102,8 +102,8 @@
   "why": "NADH to O2 potential drop is a biochem crossover application"
  },
  {
-  "front": "Electroplating deposits metal at the:",
-  "fp": "e8f92a458e63",
+  "front": "At which electrode does electroplating deposit metal?",
+  "fp": "8384dbe156cd",
   "yield": "LOW",
   "why": "Restates the electrolytic plating at cathode card"
  },
@@ -121,7 +121,7 @@
  },
  {
   "front": "Give the Nernst equation.",
-  "fp": "a087e81c957e",
+  "fp": "e65b8622b515",
   "yield": "ULTRA_HIGH",
   "why": "Nernst equation is tested every year, at least qualitatively"
  },
@@ -186,8 +186,8 @@
   "why": "Anode sign flip between galvanic and electrolytic is tested every year"
  },
  {
-  "front": "In a galvanic cell, electrons flow through the external circuit from:",
-  "fp": "3761869d26a8",
+  "front": "In a galvanic cell, in which direction do electrons flow through the external circuit?",
+  "fp": "b3c42443a345",
   "yield": "ULTRA_HIGH",
   "why": "Electron flow anode to cathode is a foundational fact"
  },
@@ -222,14 +222,14 @@
   "why": "Aqueous vs molten electrolysis product is a second-step subtlety"
  },
  {
-  "front": "Increasing product concentration in a galvanic cell causes $E$ to:",
-  "fp": "ff29f0dfd418",
+  "front": "How does increasing product concentration in a galvanic cell affect $E$?",
+  "fp": "72493d947bfd",
   "yield": "HIGH",
   "why": "Product increase lowers E; qualitative Nernst application"
  },
  {
-  "front": "Overpotential refers to:",
-  "fp": "1d43c595e5f3",
+  "front": "What does overpotential refer to?",
+  "fp": "db3e2ffa0321",
   "yield": "MEDIUM",
   "why": "Overpotential is named in prep books but is secondary"
  },
@@ -265,13 +265,13 @@
  },
  {
   "front": "What does a high standard reduction potential indicate?",
-  "fp": "e8f44b925747",
+  "fp": "128c37ef40ce",
   "yield": "LOW",
   "why": "Restates the strongest-oxidizing-agent card"
  },
  {
   "front": "What happens to $E_{cell}$ as a battery discharges?",
-  "fp": "f8dc04ea5079",
+  "fp": "4aa233a60fe2",
   "yield": "HIGH",
   "why": "Dead battery at Q = K, E = 0 is a common conceptual question"
  },
@@ -295,13 +295,13 @@
  },
  {
   "front": "Where do oxidation and reduction occur in any cell?",
-  "fp": "ceb1380702d4",
+  "fp": "785c456b282e",
   "yield": "ULTRA_HIGH",
   "why": "An Ox Red Cat holds in both cell types; foundational"
  },
  {
   "front": "Which direction do electrons flow in the electron transport chain?",
-  "fp": "10c238d22b33",
+  "fp": "67356ea203b5",
   "yield": "HIGH",
   "why": "ETC electron direction by reduction potential is a frequent biochem crossover"
  },

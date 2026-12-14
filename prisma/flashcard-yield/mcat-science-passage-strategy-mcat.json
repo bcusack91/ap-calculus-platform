@@ -1,43 +1,43 @@
 [
  {
-  "front": "A mental set is:",
-  "fp": "f95548ed41ad",
+  "front": "What is a mental set in problem solving?",
+  "fp": "c9747b8d3597",
   "yield": "LOW",
   "why": "P/S cognition content misfiled in a strategy deck; covered in the cognition deck"
  },
  {
-  "front": "Decay theory of forgetting proposes memories fade due to:",
-  "fp": "8da9170abf1d",
+  "front": "According to the decay theory of forgetting, why do memories fade?",
+  "fp": "d3358f3759ac",
   "yield": "MEDIUM",
   "why": "P/S memory content misfiled here; decay vs interference is a plausible P/S item"
  },
  {
-  "front": "Globalization's effect on health includes:",
-  "fp": "2b019390a857",
+  "front": "What two effects does globalization have on health?",
+  "fp": "03a89ba2d2a6",
   "yield": "MEDIUM",
   "why": "Sociology content misfiled in a strategy deck; covered in sociology decks [rescued: misfiled, not served elsewhere]"
  },
  {
   "front": "How do you handle a passage full of unfamiliar terminology?",
-  "fp": "8cadebfa503c",
+  "fp": "e585d2394452",
   "yield": "HIGH",
   "why": "Treating unknown terms as labels is a tactic used on nearly every passage"
  },
  {
   "front": "How should you approach questions referencing a specific paragraph?",
-  "fp": "d64f8a0c930c",
+  "fp": "bdbb572e7209",
   "yield": "HIGH",
   "why": "Re-reading the referenced paragraph is a routine step on most passages"
  },
  {
   "front": "How should you read a science passage?",
-  "fp": "8b4e25ce6525",
+  "fp": "c9c86a3c1d5b",
   "yield": "ULTRA_HIGH",
   "why": "Skim-for-structure is the foundational science-passage reading tactic"
  },
  {
-  "front": "The testing effect shows that:",
-  "fp": "d399b2d02a49",
+  "front": "What does the testing effect show about strengthening memory?",
+  "fp": "d03342e9d9ac",
   "yield": "MEDIUM",
   "why": "P/S learning content misfiled in a strategy deck; covered in learning-memory dec [rescued: misfiled, not served elsewher"
  },
@@ -55,7 +55,7 @@
  },
  {
   "front": "What percentage of science questions require the passage?",
-  "fp": "7022f6dea280",
+  "fp": "e1c58552d736",
   "yield": "MEDIUM",
   "why": "Format fact about passage vs discrete share; useful context"
  },

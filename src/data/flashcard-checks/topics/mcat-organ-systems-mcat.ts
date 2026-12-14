@@ -96,7 +96,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`Systemic venous blood returns through the vena cava to the right atrium and right ventricle, which pumps it into the pulmonary artery toward the lung capillaries. The left side of the heart and the pulmonary veins come after the lungs, and the aorta carries blood away from the heart, not back to it.`,
   },
-  [r`The somatic nervous system controls:`]: {
+  [r`What does the somatic nervous system control?`]: {
     question: r`A toxin silences somatic motor neurons but leaves every autonomic neuron working. Which action is lost?`,
     options: [
       r`Slowing the heartbeat during quiet rest`,
@@ -107,7 +107,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 1,
     explanation: r`The somatic system drives voluntary skeletal muscle such as the biceps. The pupil, the heart and the gut wall are smooth or cardiac muscle under autonomic control, so those actions continue.`,
   },
-  [r`Aldosterone primarily promotes:`]: {
+  [r`What are the primary effects of aldosterone on sodium and potassium handling in the kidney?`]: {
     question: r`A drug blocks the aldosterone receptor in the kidney. Compared with before treatment, the patient will have:`,
     options: [
       r`less Na⁺ in the urine and a lower plasma K⁺`,
@@ -118,7 +118,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 3,
     explanation: r`Aldosterone promotes Na⁺ reabsorption and K⁺ excretion, so blocking it leaves more Na⁺ in the urine and keeps K⁺ in the blood. Less urinary Na⁺ or a lower plasma K⁺ describes what aldosterone itself does, the opposite of blocking it.`,
   },
-  [r`The hypothalamus links the nervous and endocrine systems by controlling:`]: {
+  [r`Which structure does the hypothalamus control to link the nervous and endocrine systems?`]: {
     question: r`A lesion destroys the hypothalamic neurons that secrete releasing hormones. Which change follows most directly?`,
     options: [
       r`Reduced PTH output from the parathyroid glands`,
@@ -129,7 +129,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 3,
     explanation: r`The hypothalamus links the nervous and endocrine systems by controlling the pituitary, so losing its releasing hormones cuts anterior pituitary output first. Insulin, PTH and aldosterone are regulated mainly by blood glucose, calcium and the renin-angiotensin system rather than by hypothalamic releasing hormones.`,
   },
-  [r`Estrogen surge before ovulation causes:`]: {
+  [r`What does the estrogen surge before ovulation cause?`]: {
     question: r`A drug prevents the rise in estrogen late in the follicular phase of the ovarian cycle. What is the most direct consequence?`,
     options: [
       r`The LH surge is unchanged and ovulation is normal`,
@@ -140,7 +140,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 1,
     explanation: r`The estrogen surge before ovulation acts by positive feedback to trigger the LH surge, so without it there is no surge and no ovulation. An early, larger or unchanged surge would require estrogen to inhibit LH or to play no part at this stage, which is not the case.`,
   },
-  [r`Atrial natriuretic peptide (ANP) is released in response to:`]: {
+  [r`What stimulus triggers release of atrial natriuretic peptide (ANP), and what does ANP promote?`]: {
     question: r`In a patient with heart failure, fluid overload stretches the walls of the atria. Which response does this stretch produce?`,
     options: [
       r`ANP release rises and sodium excretion decreases`,
@@ -151,7 +151,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 2,
     explanation: r`Atrial stretch from a high blood volume releases ANP, which promotes sodium excretion and so lowers volume. ANP opposes the renin-angiotensin-aldosterone system, so sodium retention or a fall in ANP with more aldosterone is the response to low volume, not high.`,
   },
-  [r`The myelin sheath in the peripheral nervous system is formed by:`]: {
+  [r`Which cells form the myelin sheath in the peripheral nervous system?`]: {
     question: r`An autoimmune disease destroys Schwann cells but spares oligodendrocytes. Where will nerve conduction be slowed?`,
     options: [
       r`In motor axons running to the leg muscles`,
@@ -250,7 +250,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 1,
     explanation: r`Without glucose-6-phosphatase the liver cannot remove the phosphate from glucose-6-phosphate, so free glucose cannot leave the cell: blood glucose falls while glycogen stays in the liver. Muscle never has this enzyme, so muscle glycogen cannot supply the blood, and used-up liver glycogen would require the release step that is missing.`,
   },
-  [r`{{c1::Secretin}} from duodenal S cells responds to acid by driving pancreatic bicarbonate secretion.`]: {
+  [r`{{c1::Secretin}} from duodenal S cells responds to acid by driving pancreatic bicarbonate output.`]: {
     question: r`A fasting volunteer is given an intravenous dose of secretin. The pancreatic juice collected over the next few minutes is best described as:`,
     options: [
       r`large in volume and rich in bicarbonate`,

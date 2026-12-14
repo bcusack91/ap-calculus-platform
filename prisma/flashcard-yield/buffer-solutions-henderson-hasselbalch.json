@@ -7,7 +7,7 @@
  },
  {
   "front": "How do you choose the right buffer for a desired pH?",
-  "fp": "9b59b178aa70",
+  "fp": "f7ae9fac9548",
   "yield": "HIGH",
   "why": "CED 8.10 choose buffer with pKa near target pH"
  },
@@ -19,7 +19,7 @@
  },
  {
   "front": "What are the major buffer systems in human blood?",
-  "fp": "78d8bc742cf8",
+  "fp": "46d3379334d3",
   "yield": "LOW",
   "why": "Blood buffer systems; not in the CED"
  },
@@ -37,13 +37,13 @@
  },
  {
   "front": "What is buffer capacity and what factors affect it?",
-  "fp": "b6dd12c0a225",
+  "fp": "6a84e8d06a9e",
   "yield": "HIGH",
   "why": "CED 8.10 buffer capacity"
  },
  {
   "front": "What is the Henderson-Hasselbalch equation for weak acid buffers?",
-  "fp": "d8db03ec30d9",
+  "fp": "074bfac3d845",
   "yield": "MEDIUM",
   "why": "Restates Henderson-Hasselbalch card"
  }

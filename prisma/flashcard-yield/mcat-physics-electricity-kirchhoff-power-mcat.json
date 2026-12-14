@@ -6,8 +6,8 @@
   "why": "Series bulb brightness by rating is a classic every-year reasoning question"
  },
  {
-  "front": "A fuse protects a circuit by:",
-  "fp": "f632d9941f90",
+  "front": "How does a fuse protect a circuit?",
+  "fp": "d31d2f33def9",
   "yield": "LOW",
   "why": "Fuse function is generic household detail"
  },
@@ -54,8 +54,8 @@
   "why": "Series break kills the circuit; common qualitative question"
  },
  {
-  "front": "Kirchhoff's junction rule is based on conservation of:",
-  "fp": "4400e3d7ac36",
+  "front": "Kirchhoff's junction rule is based on conservation of what quantity?",
+  "fp": "679e702a546c",
   "yield": "ULTRA_HIGH",
   "why": "Junction rule = charge conservation is a stock discrete"
  },
@@ -72,8 +72,8 @@
   "why": "Series bulb vs parallel pair brightness is a classic reasoning question"
  },
  {
-  "front": "The power dissipated by a 100 Ω resistor carrying 0.5 A of current is:",
-  "fp": "3f9b139a37b1",
+  "front": "What is the power dissipated by a 100 Ω resistor carrying 0.5 A of current?",
+  "fp": "e8bd3b90e658",
   "yield": "MEDIUM",
   "why": "Trivial P = I^2R calculation; the formula card carries it"
  },

@@ -107,7 +107,7 @@
  {
   "topicSlug": "projectile-motion",
   "front": "What is the acceleration at the peak of projectile motion?",
-  "back": "$a = -g$ downward (acceleration is always $-g$ throughout flight!)"
+  "back": "$a = g$ ($9.8\\ \\text{m/s}^{2}$), directed downward (written $-g$ if up is positive). It is the same throughout the flight; at the peak only the vertical velocity is zero."
  },
  {
   "topicSlug": "projectile-motion",
@@ -152,7 +152,7 @@
  {
   "topicSlug": "two-dimensional-motion",
   "front": "How do you find the angle of a vector from its components?",
-  "back": "$\\theta = \\tan^{-1}(v_y / v_x)$"
+  "back": "$\\theta = \\tan^{-1}(v_y / v_x)$ gives the angle only when $v_x > 0$ (quadrants I and IV). If $v_x < 0$, add $180^\\circ$. Check the signs of both components to place the vector in the right quadrant."
  },
  {
   "topicSlug": "two-dimensional-motion",

@@ -2,13 +2,13 @@
  {
   "topicSlug": "applications-of-derivatives-calcab",
   "front": "Can a critical point NOT be an extremum?",
-  "back": "Yes! A critical point is only a candidate. If $f'$ does not change sign there, the point is neither a max nor a min — e.g. $f(x) = x^3$ at $x = 0$, where $f'(0) = 0$ but $f$ keeps increasing. Confirm with the First Derivative Test (the Second Derivative Test is inconclusive when $f''(c) = 0$, as here).",
+  "back": "Yes! A critical point is only a candidate. If $f'$ does not change sign there, the point is neither a max nor a min: e.g. $f(x) = x^3$ at $x = 0$, where $f'(0) = 0$ but $f$ keeps increasing. Confirm with the First Derivative Test (the Second Derivative Test is inconclusive when $f''(c) = 0$, as here).",
   "hint": "Critical points are candidates, not guarantees"
  },
  {
   "topicSlug": "applications-of-derivatives-calcab",
   "front": "Can the First Derivative Test be applied at a point where $f'$ is undefined?",
-  "back": "Yes — points where $f'$ is undefined are critical points too, as long as $f$ itself is defined and continuous there. For $f(x) = |x|$, $f'$ jumps from $-1$ to $+1$ at $x = 0$, so $f(0) = 0$ is a local minimum.",
+  "back": "Yes: points where $f'$ is undefined are critical points too, as long as $f$ itself is defined and continuous there. For $f(x) = |x|$, $f'$ jumps from $-1$ to $+1$ at $x = 0$, so $f(0) = 0$ is a local minimum.",
   "hint": "Find critical points → test signs → check changes"
  },
  {
@@ -20,7 +20,7 @@
  {
   "topicSlug": "applications-of-derivatives-calcab",
   "front": "How do you find inflection points?",
-  "back": "1) Find $f''(x)$. 2) List candidates where $f''(x) = 0$ OR $f''(x)$ is undefined. 3) Test the sign of $f''$ on both sides of each candidate. An inflection point occurs only where concavity actually changes AND $f$ is defined there — so $x = 0$ for $f(x) = 1/x$ does not count.",
+  "back": "1) Find $f''(x)$. 2) List candidates where $f''(x) = 0$ OR $f''(x)$ is undefined. 3) Test the sign of $f''$ on both sides of each candidate. An inflection point occurs only where concavity actually changes AND $f$ is defined there, so $x = 0$ for $f(x) = 1/x$ does not count.",
   "hint": "Must check for sign change in the second derivative"
  },
  {
@@ -74,7 +74,7 @@
  {
   "topicSlug": "applications-of-derivatives-calcab",
   "front": "Why is $x = 0$ a critical point of $f(x) = |x|$?",
-  "back": "$f'(0)$ does not exist — the graph has a corner there — and $0$ is in the domain, so it qualifies. It is also the absolute minimum.",
+  "back": "$f'(0)$ does not exist (the graph has a corner there) and $0$ is in the domain, so it qualifies. It is also the absolute minimum.",
   "hint": "Critical point: $f' = 0$ or $f'$ undefined, in the domain"
  },
  {
@@ -165,7 +165,7 @@
  {
   "topicSlug": "optimization-calcab",
   "front": "Why must you check endpoints for absolute extrema?",
-  "back": "An endpoint can hold the highest or lowest value without being a critical point, because $f'$ need not be zero there — the function is only approached from one side. Example: $f(x) = x$ on $[0,2]$ has no critical points at all, yet its min is $0$ at $x = 0$ and its max is $2$ at $x = 2$.",
+  "back": "An endpoint can hold the highest or lowest value without being a critical point, because $f'$ need not be zero there: the function is only approached from one side. Example: $f(x) = x$ on $[0,2]$ has no critical points at all, yet its min is $0$ at $x = 0$ and its max is $2$ at $x = 2$.",
   "hint": "EVT guarantees existence, can be at endpoints"
  },
  {
@@ -177,7 +177,7 @@
  {
   "topicSlug": "second-derivative-test",
   "front": "If $f''(c) = 0$ at a critical point, does that mean $f$ has no extremum at $c$?",
-  "back": "No — the test is simply inconclusive. $f(x) = x^4$ has $f''(0) = 0$ but a local minimum at $x = 0$, while $f(x) = x^3$ has $f''(0) = 0$ and no extremum at all.",
+  "back": "No: the test is simply inconclusive. $f(x) = x^4$ has $f''(0) = 0$ but a local minimum at $x = 0$, while $f(x) = x^3$ has $f''(0) = 0$ and no extremum at all.",
   "hint": "f'' = 0 or undefined"
  },
  {
@@ -201,7 +201,7 @@
  {
   "topicSlug": "second-derivative-test",
   "front": "When does the Second Derivative Test fail?",
-  "back": "When $f''(c) = 0$ **or** $f''(c)$ does not exist — the test then gives no information either way. Fall back on the First Derivative Test and check the sign change of $f'$ across $c$.",
+  "back": "When $f''(c) = 0$ **or** $f''(c)$ does not exist: the test then gives no information either way. Fall back on the First Derivative Test and check the sign change of $f'$ across $c$.",
   "hint": "Zero second derivative = inconclusive"
  },
  {
@@ -229,7 +229,7 @@
  {
   "topicSlug": "theorem-applications-calcab",
   "front": "If $f$ is continuous on $[a,b]$, $f(a) > 0$, and $f(b) > 0$, can we conclude there is no $c \\in (a,b)$ with $f(c) = 0$?",
-  "back": "**No — $f$ might dip below zero and return**\n\nIVT says that between two values, all intermediate values are hit — but $f$ could go below $0$ between $a$ and $b$ and return."
+  "back": "**No: $f$ might dip below zero and return**\n\nIVT says that between two values, all intermediate values are hit, but $f$ could go below $0$ between $a$ and $b$ and return."
  },
  {
   "topicSlug": "theorem-applications-calcab",

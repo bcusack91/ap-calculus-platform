@@ -26,7 +26,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 1,
     explanation: r`Twelve carbons make 6 two-carbon units, but only 5 cleavages are needed because the last round splits a four-carbon chain into two acetyl-CoA. Each round gives one NADH and one FADH₂, so the totals are 5, 5 and 6. Counting 6 rounds adds a round that never happens, counting 5 acetyl-CoA loses the final two-carbon piece, and 12 acetyl-CoA treats each carbon as a unit.`,
   },
-  [r`The primary product released in each cycle of beta-oxidation is:`]: {
+  [r`What is the primary product released in each cycle of beta-oxidation?`]: {
     question: r`A fatty acyl-CoA carries ¹⁴C only at carbon 1 (the carbon bonded to CoA) and carbon 2. After exactly one round of β-oxidation, where is the label?`,
     options: [r`Both labeled carbons are in the shortened acyl-CoA`, r`Carbon 1 has left as CO₂ and carbon 2 is in acyl-CoA`, r`Carbon 1 is in acetyl-CoA and carbon 2 is in acyl-CoA`, r`Both labeled carbons are in the released acetyl-CoA`],
     correctAnswer: 3,
@@ -38,7 +38,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 2,
     explanation: r`Long-chain fatty acids do not cross the blood-brain barrier to any useful extent, so the brain depends on glucose and, in a fast, on ketone bodies. Neurons are rich in mitochondria and run the citric acid cycle at a high rate. The brain is strongly aerobic, so anaerobic glycolysis is not its fasting energy source.`,
   },
-  [r`Beta-oxidation of fatty acids produces:`]: {
+  [r`Which three products does beta-oxidation of fatty acids produce?`]: {
     question: r`Isolated mitochondria are given palmitoyl-carnitine while citrate synthase is blocked, so nothing enters the citric acid cycle. Which products are still formed from the fatty acid?`,
     options: [r`Acetyl-CoA, CO₂ and NADPH, with no FADH₂ formed`, r`Acetyl-CoA, NADH and FADH₂, with no CO₂ released`, r`CO₂, NADH and GTP, with no acetyl-CoA released`, r`Pyruvate, NADH and ATP, with no acetyl-CoA formed`],
     correctAnswer: 1,
@@ -56,7 +56,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 3,
     explanation: r`Fatty acid synthesis is reductive and takes its electrons from NADPH, most of which comes from the pentose phosphate pathway. NADH is the reduced cofactor of catabolism and is not used by the synthase. FAD and NAD⁺ accept electrons in β-oxidation, the opposite pathway, and synthesis has no oxidation steps.`,
   },
-  [r`Insulin promotes lipid storage by:`]: {
+  [r`Through which enzyme effects does insulin promote lipid storage?`]: {
     question: r`A patient has an insulin-secreting tumor, so insulin stays high even after an overnight fast. Compared with a healthy fasting person, what is expected in this patient's adipose tissue and plasma?`,
     options: [r`Lipoprotein lipase down, hormone-sensitive lipase up, high free fatty acids`, r`Lipoprotein lipase up, hormone-sensitive lipase up, high free fatty acids`, r`Lipoprotein lipase down, hormone-sensitive lipase down, low free fatty acids`, r`Lipoprotein lipase up, hormone-sensitive lipase down, low free fatty acids`],
     correctAnswer: 3,
@@ -68,25 +68,25 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`Each round gives one NADH and one FADH₂, worth 2.5 + 1.5 = 4 ATP, so three rounds give 12. An answer of 7.5 counts only the NADH. An answer of 30 is the yield of the three acetyl-CoA in the citric acid cycle, which the question excludes, and 42 adds that 30 to the 12.`,
   },
-  [r`Phospholipids are amphipathic, meaning they have:`]: {
+  [r`What structural feature makes phospholipids amphipathic?`]: {
     question: r`A synthetic molecule has a charged phosphate group at one end and two 16-carbon hydrocarbon chains at the other. When it is shaken in water, what does it most likely form?`,
     options: [r`Sheets two molecules thick, charged groups inside and chains facing water`, r`A clear solution of single molecules, each one fully surrounded by water`, r`Sheets two molecules thick, chains inside and charged groups facing water`, r`A floating oil layer of single molecules, each one fully excluding water`],
     correctAnswer: 2,
     explanation: r`A molecule with a polar head and nonpolar tails is amphipathic, so in water it packs into a bilayer that buries the chains and leaves the charged groups in contact with water. Turning the bilayer inside out would expose the chains to water, which is unfavorable. A true solution ignores the two long chains, and a plain oil layer ignores the charged head.`,
   },
-  [r`Trans fats are harmful partly because they:`]: {
+  [r`What effect do trans fats have on LDL and HDL levels?`]: {
     question: r`Partial hydrogenation of a liquid vegetable oil converts some of its cis double bonds to trans. How does the product differ from the starting oil, both in the tub and in the blood of a person who eats it regularly?`,
     options: [r`Firmer at room temperature; it lowers LDL and raises HDL`, r`Runnier at room temperature; it raises LDL and lowers HDL`, r`Firmer at room temperature; it raises LDL and lowers HDL`, r`Runnier at room temperature; it lowers LDL and raises HDL`],
     correctAnswer: 2,
     explanation: r`A trans double bond leaves the chain nearly straight, so trans fats pack tightly like saturated fats and are firmer. They also raise LDL and lower HDL, the worst combination for heart disease. The runnier choices apply to cis bonds, whose kinks prevent packing, and the choices with LDL falling give the lipid effect backward.`,
   },
-  [r`Cholesterol in the plasma membrane:`]: {
+  [r`How does cholesterol in the plasma membrane affect membrane fluidity?`]: {
     question: r`Two artificial membranes are made from the same phospholipid, one with cholesterol and one without. Their fluidity is measured at 5 °C and at 45 °C. Compared with the cholesterol-free membrane, the one with cholesterol is:`,
     options: [r`less fluid at 5 °C and more fluid at 45 °C`, r`more fluid at 5 °C and less fluid at 45 °C`, r`more fluid at 5 °C and more fluid at 45 °C`, r`less fluid at 5 °C and less fluid at 45 °C`],
     correctAnswer: 1,
     explanation: r`Cholesterol buffers fluidity: in the cold it keeps the chains from packing tightly, and in the heat its rigid rings restrain their motion. The reversed answer would make cholesterol exaggerate temperature changes instead of damping them. The two one-direction answers treat cholesterol as a simple fluidizer or a simple stiffener, which is true at only one end of the range.`,
   },
-  [r`Statins raise {{c1::SREBP-2}} activity in hepatocytes, upregulating {{c2::LDL receptors}} — the main mechanism lowering plasma LDL.`]: {
+  [r`Statins raise {{c1::SREBP-2}} activity in hepatocytes, upregulating {{c2::LDL receptors}}; the main mechanism lowering plasma LDL.`]: {
     question: r`A patient with homozygous familial hypercholesterolemia has no functional LDL receptor gene. A statin that works well in other patients barely lowers this patient's LDL. Why?`,
     options: [r`Statins act mainly by inducing LDL receptors, and none can be made`, r`Statins cannot inhibit HMG-CoA reductase when plasma LDL is high`, r`Statins act mainly by blocking gut cholesterol uptake, which is intact`, r`Statins act mainly by raising HDL, which cannot remove LDL from blood`],
     correctAnswer: 0,
@@ -386,7 +386,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`Tendon xanthomas, corneal arcus and early coronary disease with clear plasma mark familial hypercholesterolemia, in which LDL receptors are lost and LDL accumulates. Loss of lipoprotein lipase or apoC-II leaves chylomicrons in blood, giving milky plasma, eruptive xanthomas and pancreatitis with little atherosclerosis. The mixed choices pair a particle with the wrong defect.`,
   },
-  [r`The Friedewald estimate is LDL = total cholesterol - HDL - {{c1::triglycerides}}/5, and it fails once triglycerides exceed about {{c2::400}} mg/dL.`]: {
+  [r`The Friedewald estimate is LDL = total cholesterol - HDL - {{c1::triglycerides}}/5, and it fails once that lipid exceeds about {{c2::400}} mg/dL.`]: {
     question: r`A fasting lipid panel shows total cholesterol 200 mg/dL, HDL 50 mg/dL and triglycerides 150 mg/dL. What is the estimated LDL cholesterol?`,
     options: [r`150 mg/dL`, r`120 mg/dL`, r`135 mg/dL`, r`170 mg/dL`],
     correctAnswer: 1,

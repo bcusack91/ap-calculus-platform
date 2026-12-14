@@ -114,7 +114,7 @@
  {
   "topicSlug": "inverse-trig-functions-precalc",
   "front": "What is the domain of $\\sin^{-1}x$ and $\\cos^{-1}x$?",
-  "back": "$[-1, 1]$ — since sine and cosine only output values in that interval."
+  "back": "$[-1, 1]$, since sine and cosine only output values in that interval."
  },
  {
   "topicSlug": "inverse-trig-functions-precalc",
@@ -124,7 +124,7 @@
  {
   "topicSlug": "inverse-trig-functions-precalc",
   "front": "What is the range of $\\sin^{-1}x$?",
-  "back": "$[-\\frac{\\pi}{2}, \\frac{\\pi}{2}]$ — restricted so the inverse is a function."
+  "back": "$[-\\frac{\\pi}{2}, \\frac{\\pi}{2}]$: restricted so the inverse is a function."
  },
  {
   "topicSlug": "inverse-trig-functions-precalc",
@@ -176,12 +176,12 @@
  {
   "topicSlug": "polar-coordinates-precalc",
   "front": "What formulas convert rectangular coordinates $(x,y)$ to polar coordinates $(r,\\theta)$?",
-  "back": "$r = \\sqrt{x^2 + y^2}$ and $\\theta = \\tan^{-1}(y/x)$, then adjust for quadrant — add $\\pi$ when $x < 0$, since $\\tan^{-1}$ only returns angles in $(-\\pi/2,\\pi/2)$."
+  "back": "$r = \\sqrt{x^2 + y^2}$ and $\\theta = \\tan^{-1}(y/x)$, then adjust for quadrant: add $\\pi$ when $x < 0$, since $\\tan^{-1}$ only returns angles in $(-\\pi/2,\\pi/2)$."
  },
  {
   "topicSlug": "polar-coordinates-precalc",
   "front": "What is the general equation of a cardioid, and how do you recognize one?",
-  "back": "$r = a \\pm a\\cos\\theta$ or $r = a \\pm a\\sin\\theta$ — the two coefficients are equal. It is the heart-shaped limaçon that just reaches the pole, with maximum radius $2|a|$."
+  "back": "$r = a \\pm a\\cos\\theta$ or $r = a \\pm a\\sin\\theta$: the two coefficients are equal. It is the heart-shaped limaçon that just reaches the pole, with maximum radius $2|a|$."
  },
  {
   "topicSlug": "polar-coordinates-precalc",
@@ -272,7 +272,7 @@
  {
   "topicSlug": "the-unit-circle",
   "front": "What are the coordinates of the point on the unit circle at $\\theta = \\frac{\\pi}{6}$?",
-  "back": "$\\left(\\frac{\\sqrt{3}}{2}, \\frac{1}{2}\\right)$ — on the unit circle the $x$-coordinate is $\\cos\\theta$ and the $y$-coordinate is $\\sin\\theta$.",
+  "back": "$\\left(\\frac{\\sqrt{3}}{2}, \\frac{1}{2}\\right)$: on the unit circle the $x$-coordinate is $\\cos\\theta$ and the $y$-coordinate is $\\sin\\theta$.",
   "hint": "Which angle in Q1 has sine = 1/2?"
  },
  {
@@ -460,7 +460,7 @@
  {
   "topicSlug": "trigonometric-identities-precalc",
   "front": "What are the difference formulas for sin(A − B) and cos(A − B)?",
-  "back": "$\\sin(A - B) = \\sin A\\cos B - \\cos A\\sin B$ and $\\cos(A - B) = \\cos A\\cos B + \\sin A\\sin B$ — note the sign flips relative to the sum formulas.",
+  "back": "$\\sin(A - B) = \\sin A\\cos B - \\cos A\\sin B$ and $\\cos(A - B) = \\cos A\\cos B + \\sin A\\sin B$: note the sign flips relative to the sum formulas.",
   "hint": "Replace $B$ with $-B$ in the sum formulas: $\\sin(-B) = -\\sin B$ flips the middle sign, $\\cos(-B) = \\cos B$ flips the sign of the $\\sin\\sin$ term."
  },
  {

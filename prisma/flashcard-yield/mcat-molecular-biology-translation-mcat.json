@@ -18,20 +18,20 @@
   "why": "K63 vs K48 linkage codes are trivia; restates the proteasome-tag card"
  },
  {
-  "front": "A nonsense mutation results in:",
-  "fp": "cd3d9c2e1232",
+  "front": "What is the result of a nonsense mutation?",
+  "fp": "d5451aefbb8b",
   "yield": "ULTRA_HIGH",
   "why": "Nonsense = premature stop; mutation types are tested every year"
  },
  {
-  "front": "A protein bound for the mitochondrial matrix versus one bound for secretion — where is each synthesized?",
-  "fp": "e431ebc8e92f",
+  "front": "A protein bound for the mitochondrial matrix versus one bound for secretion: where is each synthesized?",
+  "fp": "f385294a82e8",
   "yield": "ULTRA_HIGH",
   "why": "Free vs ER-bound ribosome destinations is a distinction tested every year"
  },
  {
-  "front": "A silent mutation:",
-  "fp": "5854514f37eb",
+  "front": "What does a silent mutation change, and what does it leave unchanged?",
+  "fp": "618f378e9c54",
   "yield": "ULTRA_HIGH",
   "why": "Silent mutation via codon degeneracy is tested every year"
  },
@@ -66,14 +66,14 @@
   "why": "Antibiotic-to-30S mapping is second tier; 70S vs 80S selectivity carries the point"
  },
  {
-  "front": "Autophagy involves:",
-  "fp": "3186ec7eb2e1",
+  "front": "What is autophagy?",
+  "fp": "e65ce271d872",
   "yield": "MEDIUM",
   "why": "Autophagy is a secondary degradation concept next to the proteasome"
  },
  {
   "front": "Because the released PPi is hydrolyzed, charging one tRNA costs the cell {{c1::2}} ATP equivalents.",
-  "fp": "eed8857b1722",
+  "fp": "e1ecaf31aeec",
   "yield": "MEDIUM",
   "why": "Charging cost of 2 ATP equivalents is subsumed by the per-residue energy card"
  },
@@ -96,8 +96,8 @@
   "why": "Four high-energy bonds per residue is a known calculation commonly asked"
  },
  {
-  "front": "Covalent lipid attachment — prenylation, myristoylation, palmitoylation — serves to {{c1::anchor proteins to membranes}}.",
-  "fp": "68f6d27ceb14",
+  "front": "Covalent lipid attachment (prenylation, myristoylation, palmitoylation) serves to {{c1::anchor proteins to membranes}}.",
+  "fp": "cf244ea55cff",
   "yield": "MEDIUM",
   "why": "Lipid anchoring PTMs are supporting detail on membrane localization"
  },
@@ -120,14 +120,14 @@
   "why": "Aminoacyl-tRNA entering the A site via EF-Tu is core elongation"
  },
  {
-  "front": "Epigenetic regulation includes:",
-  "fp": "d367edc3070b",
+  "front": "Which two mechanisms are the main forms of epigenetic regulation?",
+  "fp": "2ee97b8666b1",
   "yield": "HIGH",
   "why": "DNA methylation/histone modification is core 1B regulation; kept though misfiled"
  },
  {
   "front": "Eukaryotic initiation begins when {{c1::eIF4E}} binds the 5' 7-methylguanosine cap, after which the 43S complex scans 5' to 3' for the first AUG.",
-  "fp": "74b23467847c",
+  "fp": "03cb493b10fc",
   "yield": "ULTRA_HIGH",
   "why": "Cap binding by eIF4E and scanning to the first AUG is core eukaryotic initiation"
  },
@@ -139,7 +139,7 @@
  },
  {
   "front": "How do synthetases avoid mischarging chemically similar amino acids such as valine onto tRNA-Ile?",
-  "fp": "a4d0cf27af5e",
+  "fp": "fa09ce6c64ab",
   "yield": "MEDIUM",
   "why": "Synthetase double-sieve editing is supporting fidelity mechanism"
  },
@@ -193,19 +193,19 @@
  },
  {
   "front": "Kinases add phosphate from ATP onto the hydroxyl side chains of {{c1::serine, threonine, and tyrosine}}.",
-  "fp": "5bee182c4097",
+  "fp": "975ae6dc16d0",
   "yield": "ULTRA_HIGH",
   "why": "Phosphorylation of Ser/Thr/Tyr is the dominant PTM, tested every year"
  },
  {
   "front": "Name the three stop codons.",
-  "fp": "e36f9fff7b60",
+  "fp": "f033688471b8",
   "yield": "ULTRA_HIGH",
   "why": "UAA/UAG/UGA stop codons are tested every year"
  },
  {
-  "front": "On the 50S subunit, which antibiotic class blocks the exit tunnel and which drug inhibits peptidyl transferase — and why can they cause human toxicity?",
-  "fp": "46d3da8bdef6",
+  "front": "On the 50S subunit, which antibiotic class blocks the exit tunnel and which drug inhibits peptidyl transferase: and why can they cause human toxicity?",
+  "fp": "5c1a9bf72c7e",
   "yield": "MEDIUM",
   "why": "50S antibiotic targets and mitochondrial toxicity are second-tier pharmacology"
  },
@@ -288,14 +288,14 @@
   "why": "Shine-Dalgarno pairing with 16S rRNA is commonly tested prokaryotic initiation"
  },
  {
-  "front": "The wobble hypothesis explains why:",
-  "fp": "8e425cde4325",
+  "front": "What does the wobble hypothesis explain about the number of tRNA molecules needed to read the genetic code?",
+  "fp": "d5f5eb27df6d",
   "yield": "ULTRA_HIGH",
   "why": "Wobble letting fewer tRNAs read 61 codons is tested every year"
  },
  {
-  "front": "Transcription and translation are coupled in:",
-  "fp": "35871df2d39c",
+  "front": "In which type of organism are transcription and translation coupled?",
+  "fp": "33a695e0d464",
   "yield": "ULTRA_HIGH",
   "why": "Coupled transcription/translation in prokaryotes is tested every year"
  },
@@ -325,13 +325,13 @@
  },
  {
   "front": "What catalyzes peptide bond formation?",
-  "fp": "84cae09a78f4",
+  "fp": "31ffb119b590",
   "yield": "ULTRA_HIGH",
   "why": "Peptidyl transferase as an rRNA ribozyme is a classic discrete every year"
  },
  {
   "front": "What does eIF2 deliver to the ribosome, and how does phosphorylation of eIF2-alpha regulate it during cellular stress?",
-  "fp": "e029f16208a4",
+  "fp": "66a2c666bcf1",
   "yield": "MEDIUM",
   "why": "eIF2 delivering Met-tRNAi and stress phosphorylation is second-tier factor detail"
  },
@@ -361,7 +361,7 @@
  },
  {
   "front": "Which ribosomal site holds the tRNA carrying the growing polypeptide, and which tRNA is the only one to enter that site directly?",
-  "fp": "f74a35475d18",
+  "fp": "e0e95bb412f3",
   "yield": "HIGH",
   "why": "P site holding peptidyl-tRNA and initiator entering directly is commonly tested"
  },
@@ -403,7 +403,7 @@
  },
  {
   "front": "Wobble explains how roughly {{c1::40}} distinct tRNAs suffice to read all 61 sense codons.",
-  "fp": "d49f12ae868e",
+  "fp": "49bfc96265f8",
   "yield": "LOW",
   "why": "Restates the wobble card with a numeric (40 tRNAs) detail"
  }

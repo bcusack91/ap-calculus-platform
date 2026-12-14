@@ -56,31 +56,31 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`Prevalence is all existing cases at a point in time: 200 of 10,000 is 2%. Incidence counts new cases over a period, here the 50 diagnosed during the year. The statements that call the January 1 figure incidence swap the two terms, and the 0.5% figures divide the 50 new cases by the population and then mislabel the result.`,
   },
-  [r`Social capital contributes to health by:`]: {
+  [r`How does social capital contribute to health?`]: {
     question: r`After a hip fracture, two retirees with the same income and insurance go home. One belongs to a congregation and a neighbourhood association whose members bring meals, drive her to therapy, and tell her about a free rehabilitation program. She recovers faster. The resource that explains the difference is:`,
     options: [r`health literacy`, r`economic capital`, r`cultural capital`, r`social capital`],
     correctAnswer: 3,
     explanation: r`Social capital is the support and resources a person can reach through networks, which is what the congregation and association supply. Cultural capital is knowledge, tastes and credentials, economic capital is money (the two have the same income), and health literacy is a person's own ability to obtain and use health information.`,
   },
-  [r`Discrimination differs from prejudice in being:`]: {
+  [r`How does discrimination differ from prejudice?`]: {
     question: r`A clinic manager privately believes patients from one immigrant group are less reliable, but she schedules, treats, and bills every patient by exactly the same rules. A second manager holds no such belief but follows the owner's instruction to give that group the least convenient appointment slots. Which statement is correct?`,
     options: [r`Neither shows discrimination, because neither intends harm`, r`The first shows prejudice only; the second shows discrimination`, r`Both managers show prejudice and both show discrimination`, r`The first shows discrimination only; the second shows prejudice`],
     correctAnswer: 1,
     explanation: r`Prejudice is an attitude and discrimination is behavior. The first manager holds a biased belief but acts equally, so she shows prejudice without discrimination; the second treats a group unequally without holding the belief. Swapping the labels confuses attitude with action, and discrimination does not require an intent to harm.`,
   },
-  [r`The Hispanic paradox refers to:`]: {
+  [r`What is the Hispanic paradox?`]: {
     question: r`A national dataset shows that a Hispanic immigrant population has lower average income and education than non-Hispanic white adults, yet similar or longer life expectancy. Which explanation matches the accounts usually proposed for this finding?`,
     options: [r`Strong social ties and selective migration of healthy people`, r`Greater allostatic load from chronic stress over the years`, r`Higher average income and broader insurance coverage there`, r`Faster uptake of new medical technology by this population`],
     correctAnswer: 0,
     explanation: r`The Hispanic paradox is better than expected health despite lower socioeconomic status, usually attributed to social cohesion and the tendency of healthier people to migrate. Higher income contradicts the stated data, faster uptake of technology is what advantaged groups show, and greater allostatic load would predict worse health, not better.`,
   },
-  [r`Medicalization can worsen inequality by:`]: {
+  [r`How can medicalization worsen inequality?`]: {
     question: r`A city with a shortage of affordable housing sees rising distress among evicted families. Officials respond by funding anxiety screening and prescriptions for the families and nothing else. A critic drawing on the concept of medicalization would object that this response:`,
     options: [r`treats an individual disorder as a structural problem`, r`recasts a structural problem as an individual disorder`, r`removes a real medical disorder from physician oversight`, r`denies the families any access to the sick role at all`],
     correctAnswer: 1,
     explanation: r`Medicalization can deepen inequality by expanding medical authority over social problems, so a housing shortage is handled as each person's pathology while its cause is left alone. Removing a disorder from physician oversight describes demedicalization, treating a disorder as structural is the opposite error, and a diagnosis grants access to the sick role instead of denying it.`,
   },
-  [r`Institutional discrimination operates through:`]: {
+  [r`How does institutional discrimination operate?`]: {
     question: r`A transplant center requires every candidate to have a car and a caregiver who can take six weeks off work. No staff member holds biased views and the rule is applied to everyone, yet low-income patients are listed far less often. This is best described as:`,
     options: [r`individual discrimination`, r`institutional discrimination`, r`explicit personal prejudice`, r`implicit provider prejudice`],
     correctAnswer: 1,
@@ -92,7 +92,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`Advantaged groups have the money, knowledge and connections to take up innovations first, so a new technology can widen a gap even as average health improves. Earlier adoption by lower-income patients would narrow the gap, there is no biological difference in how the device works by income, and rising incidence among high-income adults would not improve their control.`,
   },
-  [r`Cultural capital refers to:`]: {
+  [r`What does cultural capital refer to?`]: {
     question: r`Two patients have the same income, insurance, and number of friends and relatives. One holds a graduate degree, speaks in the same style as her physicians, and is at ease in professional settings; her concerns are taken more seriously. Bourdieu would attribute her advantage to:`,
     options: [r`cultural capital`, r`social capital`, r`economic capital`, r`social mobility`],
     correctAnswer: 0,
@@ -104,7 +104,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 2,
     explanation: r`The shift from infectious to chronic causes of death with development is the epidemiological transition, and facing both kinds of disease at once is the double burden seen in low-income settings. The demographic transition concerns birth and death rates, weathering is stress-related early aging in individuals, and medicalization is redefining problems as medical.`,
   },
-  [r`{{c1::Medicalization}} turns nonmedical problems into illnesses (ADHD, baldness); {{c2::demedicalization}} reverses it — homosexuality left the DSM in 1973.`]: {
+  [r`{{c1::Medicalization}} turns nonmedical problems into illnesses (ADHD, baldness); {{c2::demedicalization}} reverses it; homosexuality left the DSM in 1973.`]: {
     question: r`A professional body removes a behavior from its diagnostic manual, insurers stop paying for its treatment, and physicians no longer regard it as a condition. This process is:`,
     options: [r`deinstitutionalization`, r`biographical disruption`, r`medicalization`, r`demedicalization`],
     correctAnswer: 3,
@@ -164,7 +164,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`The SES gradient means outcomes improve at every step up the ladder, so differences continue well above poverty. Equal health above the line is the threshold view that the gradient contradicts, declining health with rising income reverses the relationship, and the gradient appears even where everyone has the same coverage.`,
   },
-  [r`Limited {{c1::health literacy}} — difficulty obtaining and using health information — impairs navigation and adherence, concentrating in low-SES groups.`]: {
+  [r`Limited {{c1::health literacy}} (difficulty obtaining and using health information) impairs navigation and adherence, concentrating in low-SES groups.`]: {
     question: r`A fluent English speaker with full insurance and a pharmacy next door takes a twice-daily medication four times a day because he misread the label, and he cannot restate his discharge instructions. Which barrier is operating, and which remedy fits it?`,
     options: [r`Provider shortage; add clinic hours`, r`Limited health literacy; use teach-back`, r`Underinsurance; lower his deductible`, r`Language barrier; book an interpreter`],
     correctAnswer: 1,
@@ -176,7 +176,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 1,
     explanation: r`Being uninsured predicts delayed care and fewer screenings, so cancers are diagnosed at later stages. Early-stage detection and detection by routine screening are more common with insurance, and the uninsured wait longer, not shorter, between a symptom and a visit.`,
   },
-  [r`{{c1::Social epidemiology}} studies how social structure — class, race, gender, place — distributes disease and mortality across populations.`]: {
+  [r`{{c1::Social epidemiology}} studies how social structure (class, race, gender, place) distributes disease and mortality across populations.`]: {
     question: r`Which research question is most characteristic of social epidemiology?`,
     options: [r`Why are heart attack rates patterned by neighborhood and class?`, r`Which statin dose best lowers this patient's LDL cholesterol?`, r`How does this patient describe the meaning of a heart attack?`, r`Which mutation in this patient's family raises cholesterol?`],
     correctAnswer: 0,
@@ -230,7 +230,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 2,
     explanation: r`The sick role pairs two rights, exemption from normal obligations and freedom from blame, with two duties, wanting to recover and seeking competent help. He enjoys both rights while refusing both duties. He has not been denied his rights, pneumonia is a confirmed and uncontested diagnosis, and illness experience is a separate idea about subjective meaning.`,
   },
-  [r`Gender paradox: women show higher {{c1::morbidity}} (illness rates) but lower {{c2::mortality}} — living longer while reporting more sickness.`]: {
+  [r`Gender paradox: women show higher {{c1::morbidity}} (illness rates) but lower {{c2::mortality}}; living longer while reporting more sickness.`]: {
     question: r`A survey finds that women report more chronic conditions, more sick days, and more physician visits than men, yet women's life expectancy is 5 years longer. In epidemiological terms, women have:`,
     options: [r`higher incidence but lower prevalence`, r`higher morbidity and higher mortality`, r`higher mortality but lower morbidity`, r`higher morbidity but lower mortality`],
     correctAnswer: 3,
@@ -254,7 +254,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 2,
     explanation: r`Stigma deters care-seeking and disclosure and lowers the quality of care received, which accounts for the delay, the secrecy and the shorter visits. Medicalization would frame addiction as a treatable disorder and tends to ease access, the sick role grants exemption and freedom from blame, and nothing suggests he misunderstands health information.`,
   },
-  [r`{{c1::Illness experience}} is the interactionist study of how people manage symptoms, meaning, and identity — central in chronic disease.`]: {
+  [r`{{c1::Illness experience}} is the interactionist study of how people manage symptoms, meaning, and identity; central in chronic disease.`]: {
     question: r`A sociologist interviews people with type 1 diabetes about how they decide whom to tell, how they interpret a low-sugar episode at work, and how the diagnosis changed their sense of who they are. This research studies:`,
     options: [r`social epidemiology, a conflict topic`, r`the sick role, an interactionist topic`, r`illness experience, a functionalist topic`, r`illness experience, an interactionist topic`],
     correctAnswer: 3,
@@ -272,7 +272,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 3,
     explanation: r`If the gap persists at high education levels, socioeconomic differences alone cannot explain it. The finding is consistent with chronic stress from racism and with segregation and unequal care, which affect mothers at every education level, and it supports structural explanations instead of weakening them.`,
   },
-  [r`{{c1::Allostatic load}} is cumulative physiological wear from chronic stress — a key mechanism linking low SES and discrimination to disease.`]: {
+  [r`{{c1::Allostatic load}} is cumulative physiological wear from chronic stress; a key mechanism linking low SES and discrimination to disease.`]: {
     question: r`A study measures cortisol, blood pressure, waist-to-hip ratio, and inflammatory markers in each adult and combines them into one index. The index is higher in adults reporting many years of financial strain. The index is designed to measure:`,
     options: [r`relative deprivation`, r`allostatic load`, r`health literacy`, r`acute stress response`],
     correctAnswer: 1,
@@ -326,7 +326,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 1,
     explanation: r`Case and Deaton attributed rising midlife mortality among less-educated Americans to deaths of despair: suicide, drug overdose and alcohol-related liver disease, linked to cumulative disadvantage as stable work disappeared. Cardiovascular disease, infectious disease, and homicide or accidents are not the three causes they identified.`,
   },
-  [r`Stages of change: precontemplation, {{c1::contemplation}}, preparation, action, {{c2::maintenance}}, with relapse expected rather than a failure.`]: {
+  [r`Stages of change: after an initial stage with no intent to change come {{c1::contemplation}}, preparation, action, and {{c2::maintenance}}, with relapse expected rather than a failure.`]: {
     question: r`A smoker says, "I know I should quit and I have been thinking about it, but I haven't decided on anything yet." Which stage of change is he in, and what should the clinician do?`,
     options: [r`Preparation; set a quit date and a written plan`, r`Maintenance; review ways of preventing relapse`, r`Precontemplation; raise awareness of the risk`, r`Contemplation; weigh pros and cons with him`],
     correctAnswer: 3,
@@ -362,7 +362,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 3,
     explanation: r`Race is a social category that stands in for exposures such as segregation, pollution and unequal care, so unmeasured social confounding is far more plausible than a race-specific gene. Calling race a genetic category repeats the report's error, the claim that asthma is never heritable overstates the case, and comparing group rates is not itself an ecological fallacy.`,
   },
-  [r`{{c1::Lead-time}} bias lengthens measured survival by diagnosing earlier; {{c2::length}} bias makes screening oversample slow-growing disease.`]: {
+  [r`{{c1::Lead-time}} bias inflates measured survival by diagnosing earlier; {{c2::length}} bias makes screening oversample slow-growing disease.`]: {
     question: r`A screening test detects a cancer 3 years earlier than symptoms would. Treatment does not change the date of death. Without screening, patients live 2 years after diagnosis. With screening, measured survival after diagnosis is:`,
     options: [r`2 years, an artifact of lead-time bias`, r`5 years, an artifact of length bias`, r`3 years, a real gain in length of life`, r`5 years, an artifact of lead-time bias`],
     correctAnswer: 3,

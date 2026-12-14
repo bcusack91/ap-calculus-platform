@@ -248,7 +248,7 @@ export const variants: Record<string, CardCheckVariants> = {
       },
       {
         question: r`Both equations of the system $y = 13 - x$ and $y = 2x - 8$ already have $y$ alone. What is the value of $x$?`,
-        options: [r`6`, r`21`, r`7`, r`$-7$`],
+        options: [r`$6$`, r`$21$`, r`$7$`, r`$-7$`],
         correctAnswer: 2,
         explanation: r`Set the two expressions for $y$ equal: $13 - x = 2x - 8$, so $21 = 3x$ and $x = 7$ (and $y = 6$). 6 is $y$. 21 drops the minus sign on $x$ ($13 + x = 2x - 8$), and $-7$ loses the sign when dividing $-3x = -21$.`,
       },
@@ -271,25 +271,25 @@ export const variants: Record<string, CardCheckVariants> = {
       },
       {
         question: r`Using elimination on $3x + 2y = 22$ and $5x + 2y = 30$, what is the value of $x$?`,
-        options: [r`5`, r`4`, r`6.5`, r`$-4$`],
+        options: [r`$5$`, r`$4$`, r`$6.5$`, r`$-4$`],
         correctAnswer: 1,
         explanation: r`The $y$-terms have the same sign, so subtract: $2x = 8$ and $x = 4$ (then $y = 5$). 6.5 adds the equations and drops the $y$-terms anyway, $8x = 52$. $-4$ subtracts in one order on the left and the other order on the right, and 5 is $y$.`,
       },
       {
         question: r`Scale $4x - 3y = 1$ by 3 and $6x + 5y = 49$ by 2, then eliminate $x$. What is $y$?`,
-        options: [r`$-5$`, r`4`, r`95`, r`5`],
+        options: [r`$-5$`, r`$4$`, r`$95$`, r`$5$`],
         correctAnswer: 3,
         explanation: r`Scaling every term gives $12x - 9y = 3$ and $12x + 10y = 98$. Subtracting the first from the second gives $19y = 95$, so $y = 5$ (and $x = 4$). $-5$ subtracts the right sides in the opposite order, 95 stops at $19y$, and 4 is $x$.`,
       },
       {
         question: r`For the system $2x + 3y = 7$ and $4x - y = 28$, triple the second equation and add. What is $x$?`,
-        options: [r`6.5`, r`2.5`, r`$-2$`, r`91`],
+        options: [r`$6.5$`, r`$2.5$`, r`$-2$`, r`$91$`],
         correctAnswer: 0,
         explanation: r`Tripling every term gives $12x - 3y = 84$, and adding $2x + 3y = 7$ gives $14x = 91$, so $x = 6.5$ (and $y = -2$). 2.5 triples the left side but leaves 28 on the right, so $14x = 35$. $-2$ is $y$, and 91 is $14x$.`,
       },
       {
         question: r`The $y$-terms of $3x - 4y = 10$ and $2x - 4y = 2$ are identical. What is the value of $x$?`,
-        options: [r`8`, r`$-8$`, r`12`, r`3.5`],
+        options: [r`$8$`, r`$-8$`, r`$12$`, r`$3.5$`],
         correctAnswer: 0,
         explanation: r`Same sign, so subtract: $(3x - 2x) + (-4y + 4y) = 10 - 2$, so $x = 8$ (and $y = 3.5$). $-8$ subtracts in opposite orders on the two sides. 12 subtracts the left sides but adds the right sides, and 3.5 is $y$.`,
       },
@@ -300,7 +300,7 @@ export const variants: Record<string, CardCheckVariants> = {
     more: [
       {
         question: r`The point $(4, -1)$ lies on both lines $kx + 2y = 14$ and $x - y = 5$. What is $k$?`,
-        options: [r`4`, r`3`, r`$-6$`, r`3.5`],
+        options: [r`$4$`, r`$3$`, r`$-6$`, r`$3.5$`],
         correctAnswer: 0,
         explanation: r`Substitute $x = 4$ and $y = -1$: $4k - 2 = 14$, so $k = 4$. (The second line checks: $4 + 1 = 5$.) 3 uses $+1$ for $y$, $-6$ swaps the coordinates and solves $-k + 8 = 14$, and 3.5 divides 14 by 4 and ignores the $2y$.`,
       },
@@ -312,7 +312,7 @@ export const variants: Record<string, CardCheckVariants> = {
       },
       {
         question: r`Plugging the solution $(2, b)$ into each of $3x + y = 11$ and $x - 2y = c$ pins down both unknown numbers. Find $c$.`,
-        options: [r`5`, r`12`, r`$-8$`, r`0`],
+        options: [r`$5$`, r`$12$`, r`$-8$`, r`$0$`],
         correctAnswer: 2,
         explanation: r`The solution makes both equations true. The first gives $6 + b = 11$, so $b = 5$, and the second gives $c = 2 - 2(5) = -8$. 5 is $b$, not $c$. 12 adds the $2y$ term instead of subtracting it, and 0 computes $(2 - 2) \times 5$.`,
       },
@@ -324,7 +324,7 @@ export const variants: Record<string, CardCheckVariants> = {
       },
       {
         question: r`The lines $y = 2x + b$ and $y = -x + 7$ meet at the point whose $x$-coordinate is 2. What is $b$?`,
-        options: [r`$-2$`, r`1`, r`3`, r`9`],
+        options: [r`$-2$`, r`$1$`, r`$3$`, r`$9$`],
         correctAnswer: 1,
         explanation: r`At $x = 2$ the second line gives $y = 5$, and the meeting point lies on both lines, so $5 = 2(2) + b$ and $b = 1$. $-2$ uses 2 as the $y$-value. 3 is $7 - 4$, which skips finding $y$, and 9 adds the 4 instead of subtracting it.`,
       },
@@ -382,7 +382,7 @@ export const variants: Record<string, CardCheckVariants> = {
     more: [
       {
         question: r`The equations $6x - 4y = 10$ and $kx - 2y = 5$ describe the same line. What is $k$?`,
-        options: [r`3`, r`6`, r`12`, r`$-3$`],
+        options: [r`$3$`, r`$6$`, r`$12$`, r`$-3$`],
         correctAnswer: 0,
         explanation: r`Doubling the second equation gives $2kx - 4y = 10$, which matches the first when $2k = 6$, so $k = 3$. 6 copies the coefficient without scaling, 12 doubles 6 instead of halving it, and $-3$ changes the sign.`,
       },
@@ -400,7 +400,7 @@ export const variants: Record<string, CardCheckVariants> = {
       },
       {
         question: r`The lines $ax + 3y = 4$ and $2x - y = 5$ never meet. What is $a$?`,
-        options: [r`6`, r`2`, r`$-3$`, r`$-6$`],
+        options: [r`$6$`, r`$2$`, r`$-3$`, r`$-6$`],
         correctAnswer: 3,
         explanation: r`Lines that never meet give no solution. Multiplying $2x - y = 5$ by $-3$ gives $-6x + 3y = -15$, so the left sides match when $a = -6$, and $4 \neq -15$. 6 drops the negative sign, 2 copies the coefficient, and $-3$ is the multiplier, not the coefficient.`,
       },

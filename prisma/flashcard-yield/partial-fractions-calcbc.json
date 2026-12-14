@@ -12,14 +12,14 @@
   "why": "Partial fractions 1/(x^2-9); second example"
  },
  {
-  "front": "$\\displaystyle\\int \\frac{5x + 3}{(x+1)(x+2)}\\,dx$ — after partial-fraction decomposition $\\frac{5x+3}{(x+1)(x+2)} = \\frac{A}{x+1}+\\frac{B}{x+2}$, find $A$:",
-  "fp": "74a249d6cbc9",
+  "front": "$\\displaystyle\\int \\frac{5x + 3}{(x+1)(x+2)}\\,dx$: after partial-fraction decomposition $\\frac{5x+3}{(x+1)(x+2)} = \\frac{A}{x+1}+\\frac{B}{x+2}$, find $A$:",
+  "fp": "911d0e947437",
   "yield": "MEDIUM",
   "why": "Partial-fraction constant A; practice item"
  },
  {
-  "front": "$\\displaystyle\\int \\frac{x}{(x-1)(x+3)}\\,dx$ — using partial fractions, $\\frac{x}{(x-1)(x+3)} = \\frac{A}{x-1}+\\frac{B}{x+3}$. Find $B$:",
-  "fp": "f8fd54b2c7f2",
+  "front": "$\\displaystyle\\int \\frac{x}{(x-1)(x+3)}\\,dx$: using partial fractions, $\\frac{x}{(x-1)(x+3)} = \\frac{A}{x-1}+\\frac{B}{x+3}$. Find $B$:",
+  "fp": "8af89d1c06bb",
   "yield": "MEDIUM",
   "why": "Partial-fraction constant B; practice item"
  },

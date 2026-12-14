@@ -25,7 +25,7 @@ export const variants: Record<string, CardCheckVariants> = {
       },
     ],
   },
-  [r`Standard deviation — what does it measure?`]: {
+  [r`Standard deviation: what does it measure?`]: {
     kind: 'concept',
     more: [
       {
@@ -42,7 +42,7 @@ export const variants: Record<string, CardCheckVariants> = {
       },
     ],
   },
-  [r`Mean, median, and mode — definitions?`]: {
+  [r`Mean, median, and mode: definitions?`]: {
     kind: 'calc',
     more: [
       {

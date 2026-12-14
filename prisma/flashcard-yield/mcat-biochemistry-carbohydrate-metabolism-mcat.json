@@ -19,7 +19,7 @@
  },
  {
   "front": "A cell needs ribose 5-phosphate but no NADPH (rapid division, ample reducing power). How does the PPP accommodate this?",
-  "fp": "21adbe71fb98",
+  "fp": "6831de24b9f8",
   "yield": "MEDIUM",
   "why": "PPP running nonoxidative branch for ribose only: passage-level second step"
  },
@@ -67,7 +67,7 @@
  },
  {
   "front": "Fructose: {{c1::fructokinase}} makes F1P, {{c2::aldolase B}} cleaves it, and the carbons enter glycolysis below {{c3::PFK-1}}.",
-  "fp": "24064bf18e08",
+  "fp": "3503a812dea6",
   "yield": "HIGH",
   "why": "Fructose entering glycolysis below PFK-1: commonly tested bypass of regulation"
  },
@@ -127,7 +127,7 @@
  },
  {
   "front": "How do insulin and glucagon oppositely regulate blood glucose?",
-  "fp": "95bc5039fda1",
+  "fp": "1190ad9e8956",
   "yield": "ULTRA_HIGH",
   "why": "Insulin vs glucagon on blood glucose: the central fed/fasting fact, tested every year"
  },
@@ -139,7 +139,7 @@
  },
  {
   "front": "How does liver glycogen phosphorylase a itself act as a blood-glucose sensor?",
-  "fp": "b4a885b85ef5",
+  "fp": "0c3bb2055f4e",
   "yield": "LOW",
   "why": "Glucose binding site on phosphorylase a is Lehninger-level detail AAMC does not test"
  },
@@ -271,7 +271,7 @@
  },
  {
   "front": "The UDP-glucose pyrophosphorylase reaction is nearly isoenergetic. What actually makes UDP-glucose formation irreversible in vivo?",
-  "fp": "8b52de3231cf",
+  "fp": "0d128d6907be",
   "yield": "MEDIUM",
   "why": "PPi hydrolysis driving UDP-glucose formation: reusable but secondary principle"
  },
@@ -319,7 +319,7 @@
  },
  {
   "front": "What is gluconeogenesis and which tissues perform it?",
-  "fp": "692b777055ea",
+  "fp": "241e69ff9b60",
   "yield": "ULTRA_HIGH",
   "why": "Gluconeogenesis definition, precursors and tissues: tested every year"
  },
@@ -421,7 +421,7 @@
  },
  {
   "front": "Why does Pompe disease damage the heart while leaving blood glucose normal?",
-  "fp": "6e2d82a98bf9",
+  "fp": "45c023931f17",
   "yield": "LOW",
   "why": "Pompe is lysosomal storage disease minutiae"
  },
@@ -432,8 +432,8 @@
   "why": "PK deficiency hemolysis with 2,3-BPG compensation: RBC reasoning, secondary"
  },
  {
-  "front": "Why is glycogen branched at all — what do the alpha-1,6 linkages accomplish?",
-  "fp": "2a5fef826b0a",
+  "front": "Why is glycogen branched at all: what do the alpha-1,6 linkages accomplish?",
+  "fp": "bf317c23d61a",
   "yield": "HIGH",
   "why": "Why glycogen branches (more ends, solubility): common conceptual question"
  }

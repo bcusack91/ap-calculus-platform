@@ -1,7 +1,7 @@
 [
  {
-  "front": "A passage argues that modern architecture has abandoned humanistic values in favor of pure functionality. The author's main thesis is best described as:",
-  "fp": "ced676226a74",
+  "front": "A passage argues that modern architecture has abandoned humanistic values in favor of pure functionality. How is the author's main thesis best described?",
+  "fp": "8dd24d38ac69",
   "yield": "HIGH",
   "why": "Worked main-idea item; main idea is asked on nearly every passage"
  },
@@ -25,37 +25,37 @@
  },
  {
   "front": "How should difficulty affect passage order?",
-  "fp": "27747de8fc42",
+  "fp": "2a182b8ba5d4",
   "yield": "MEDIUM",
   "why": "Passage-ordering is generic pacing advice with some section-level value"
  },
  {
-  "front": "If asked how the author would respond to a critic, you should:",
-  "fp": "1a9c7c718613",
+  "front": "If asked how the author would respond to a critic, what should you do?",
+  "fp": "b8d82b9ebeb2",
   "yield": "HIGH",
   "why": "Author-responds-to-critic is a frequent application question"
  },
  {
-  "front": "The AAMC CARS skill \"Foundations of Comprehension\" tests:",
-  "fp": "996e7e27c7d4",
+  "front": "What does the AAMC CARS skill \"Foundations of Comprehension\" test?",
+  "fp": "b7e629e57657",
   "yield": "MEDIUM",
   "why": "AAMC skill-category name; knowing the label is not a tactic"
  },
  {
-  "front": "The safest strategy on an unfamiliar application question is to:",
-  "fp": "a3c09353b394",
+  "front": "What is the safest strategy on an unfamiliar application question?",
+  "fp": "3feb8d7a5de9",
   "yield": "HIGH",
   "why": "Return-to-the-principle is the standard move on every application question"
  },
  {
-  "front": "Understanding \"how ideas relate\" includes recognizing:",
-  "fp": "ba383ced441d",
+  "front": "Which four kinds of relationships does understanding \"how ideas relate\" include recognizing?",
+  "fp": "c39a4efbf0cf",
   "yield": "HIGH",
   "why": "Relationship types (contrast, cause, support) underlie most comprehension questions"
  },
  {
   "front": "What disciplines do CARS passages come from?",
-  "fp": "2d8d7a3539dd",
+  "fp": "bd52c8769e3f",
   "yield": "LOW",
   "why": "Discipline list is logistics"
  },
@@ -67,7 +67,7 @@
  },
  {
   "front": "What does it mean when a passage ends with a qualification?",
-  "fp": "aae3c5401741",
+  "fp": "3cd4b8f3dd7c",
   "yield": "HIGH",
   "why": "Closing qualification changes the correct main-idea answer; tested constantly"
  },
@@ -78,8 +78,8 @@
   "why": "Early-definition role is a second-step reading note"
  },
  {
-  "front": "When two paragraphs present opposing views and the third begins \"Both accounts overlook,\" the author is:",
-  "fp": "4f098ca211d7",
+  "front": "When two paragraphs present opposing views and the third begins \"Both accounts overlook,\" what is the author doing?",
+  "fp": "95a07246d7b8",
   "yield": "HIGH",
   "why": "Two-views-then-author structure is very common; recognizing it is a core move"
  },

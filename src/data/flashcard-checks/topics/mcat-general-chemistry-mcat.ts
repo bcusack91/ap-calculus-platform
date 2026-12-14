@@ -21,10 +21,10 @@ export const checks: Record<string, CardCheck> = {
     explanation: r`Convert ΔS to −0.5 kJ/mol·K, then ΔG = −200 − (300)(−0.5) = −200 + 150 = −50 kJ/mol, which is negative and so spontaneous. The −350 value adds TΔS with the wrong sign, and the positive values flip the sign of ΔH or of the whole result.`,
   },
   [r`How do the four quantum numbers describe an electron?`]: {
-    question: r`Which set of quantum numbers (n, l, m_l, m_s) could describe an electron in a 4d orbital?`,
+    question: r`Which set of quantum numbers (n, l, $m_l$, $m_s$) could describe an electron in a 4d orbital?`,
     options: [r`(4, 2, −1, +½)`, r`(4, 3, −1, +½)`, r`(4, 2, −3, +½)`, r`(3, 2, −1, +½)`],
     correctAnswer: 0,
-    explanation: r`A 4d electron has n = 4 and l = 2, and m_l must lie between −2 and +2, so (4, 2, −1, +½) works. The set with l = 3 describes a 4f electron, the set with m_l = −3 is impossible when l = 2, and the set with n = 3 describes a 3d electron.`,
+    explanation: r`A 4d electron has n = 4 and l = 2, and $m_l$ must lie between −2 and +2, so (4, 2, −1, +½) works. The set with l = 3 describes a 4f electron, the set with $m_l$ = −3 is impossible when l = 2, and the set with n = 3 describes a 3d electron.`,
   },
   [r`How do atomic radius and electronegativity trend across the periodic table?`]: {
     question: r`Element X sits directly below sulfur in the periodic table and element Y sits directly to the right of sulfur. How do X and Y compare with sulfur?`,
@@ -92,7 +92,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`Each unit drop in pKa is a tenfold rise in Ka, so three units is a factor of 1000 and X is the stronger acid; the stronger acid has the weaker conjugate base. A smaller Ka reads the pKa scale backward, a factor of 2 treats the log scale as linear, and a stronger conjugate base breaks the inverse link between an acid and its conjugate.`,
   },
-  [r`First ionization energy is LOWEST for:`]: {
+  [r`Which element has the LOWEST first ionization energy?`]: {
     question: r`Gaseous atoms of four elements are ionized with light. Which element needs the lowest-energy photon to remove one valence electron?`,
     options: [r`Strontium (Sr)`, r`Rubidium (Rb)`, r`Potassium (K)`, r`Calcium (Ca)`],
     correctAnswer: 1,
@@ -176,7 +176,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 3,
     explanation: r`The liquid-gas line ends at the critical point, so a path at 60 atm passes above it and never crosses a boiling boundary; beyond 400 K the sample is a supercritical fluid. Sharp boiling requires a pressure below 50 atm, sublimation happens only below the triple point pressure, and three phases coexist only at the triple point.`,
   },
-  [r`As bond order increases, bond length {{c1::decreases}} and bond energy {{c2::increases}}.`]: {
+  [r`As bond order rises, bond length {{c1::decreases}} and bond energy {{c2::increases}}.`]: {
     question: r`Compare the nitrogen-nitrogen bonds in N₂ (triple), HN=NH (double), and H₂N–NH₂ (single). Which is shortest, and which takes the most energy to break?`,
     options: [r`N₂H₄ is the shortest, and N₂ is the hardest to break`, r`N₂ is the shortest, and N₂H₄ is the hardest to break`, r`N₂H₄ is the shortest, and N₂H₄ is the hardest to break`, r`N₂ is the shortest, and N₂ is the hardest to break`],
     correctAnswer: 3,

@@ -31,7 +31,7 @@
  },
  {
   "front": "$Q < K_{sp}$ means…",
-  "fp": "581eadddd3ad",
+  "fp": "6b4aad203d8f",
   "yield": "HIGH",
   "why": "CED 7.11 Q < Ksp unsaturated"
  },
@@ -42,8 +42,8 @@
   "why": "Q = Ksp saturated; restates Q cards"
  },
  {
-  "front": "AgCl vs. AgI — which precipitates first when $\\text{Ag}^{+}$ is added to a Cl⁻/I⁻ mix?",
-  "fp": "de5b485feada",
+  "front": "AgCl vs. AgI: which precipitates first when $\\text{Ag}^{+}$ is added to a Cl⁻/I⁻ mix?",
+  "fp": "3496a78cb2ac",
   "yield": "MEDIUM",
   "why": "Which salt precipitates first; secondary"
  },
@@ -54,14 +54,14 @@
   "why": "CED 7.11 compare Ksp only with matching stoichiometry"
  },
  {
-  "front": "Common-ion effect — which way does solubility move?",
-  "fp": "477d55b0116d",
+  "front": "Common-ion effect: which way does solubility move?",
+  "fp": "480d7a202fcd",
   "yield": "HIGH",
   "why": "CED 7.12 common-ion effect lowers solubility"
  },
  {
   "front": "Critical step when mixing two solutions to compute $Q$",
-  "fp": "542723dc34b3",
+  "fp": "9d29266475f8",
   "yield": "MEDIUM",
   "why": "Dilution before computing Q; technique detail"
  },
@@ -79,7 +79,7 @@
  },
  {
   "front": "Effect of low pH on AgCl solubility",
-  "fp": "61c5709c9816",
+  "fp": "b91a96e03990",
   "yield": "MEDIUM",
   "why": "CED 7.13 pH and solubility, qualitative only"
  },
@@ -97,7 +97,7 @@
  },
  {
   "front": "How does raising the temperature change $K_{sp}$ for a salt that dissolves endothermically?",
-  "fp": "009d6d3f259b",
+  "fp": "2cf57983d196",
   "yield": "MEDIUM",
   "why": "Temperature and Ksp; secondary"
  },

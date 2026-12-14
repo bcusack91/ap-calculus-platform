@@ -1,7 +1,7 @@
 [
  {
-  "front": "A motor unit consists of:",
-  "fp": "ad96956eb6af",
+  "front": "What does a motor unit consist of?",
+  "fp": "16cf8c5c3ac6",
   "yield": "HIGH",
   "why": "Motor unit definition is commonly tested; fine control vs power"
  },
@@ -25,7 +25,7 @@
  },
  {
   "front": "Cardiac excitation-contraction coupling uses {{c1::calcium-induced calcium release}}: L-type channel Ca2+ entry triggers RyR2 opening.",
-  "fp": "9b43e804fd1f",
+  "fp": "055fb6527f4d",
   "yield": "HIGH",
   "why": "Calcium-induced calcium release contrasts cardiac and skeletal EC coupling; commonly tested"
  },
@@ -55,7 +55,7 @@
  },
  {
   "front": "Distinguish isometric, concentric, and eccentric contractions.",
-  "fp": "d21c51bbf44d",
+  "fp": "c7eefab70b05",
   "yield": "MEDIUM",
   "why": "Contraction types are plausible passage context, not outline content"
  },
@@ -72,8 +72,8 @@
   "why": "Summation and tetanus are tested but treppe is second tier; skippable"
  },
  {
-  "front": "Duchenne muscular dystrophy destroys {{c1::dystrophin}}, the protein linking the sarcomere cytoskeleton to the extracellular matrix.",
-  "fp": "fd02d4430ca6",
+  "front": "Duchenne's X-linked myopathy destroys {{c1::dystrophin}}, the protein linking the sarcomere cytoskeleton to the extracellular matrix.",
+  "fp": "c55bf58d479b",
   "yield": "MEDIUM",
   "why": "Dystrophin illustrates sarcolemma-cytoskeleton linkage in passages"
  },
@@ -90,8 +90,8 @@
   "why": "SR calcium release binding troponin is the core Ca2+/troponin fact tested every year"
  },
  {
-  "front": "Erythropoietin is produced by the ___ in response to ___:",
-  "fp": "6a8fd4784d05",
+  "front": "Which organ produces erythropoietin, and what stimulus triggers its release?",
+  "fp": "0a4bd25907c8",
   "yield": "HIGH",
   "why": "Kidney EPO in response to hypoxia is commonly tested (belongs in blood/renal deck)"
  },
@@ -121,31 +121,31 @@
  },
  {
   "front": "How does smooth muscle relax, and why do cAMP-raising drugs relax it?",
-  "fp": "d28f2dc0f610",
+  "fp": "ea26bb817d67",
   "yield": "MEDIUM",
   "why": "MLCP and cAMP relaxation is second-tier smooth muscle regulation"
  },
  {
   "front": "In an osteon, osteocytes trapped in lacunae communicate through {{c1::canaliculi}} radiating around the central Haversian canal.",
-  "fp": "b58500c24570",
+  "fp": "d1e4c755f5b7",
   "yield": "HIGH",
   "why": "Osteon, Haversian canal and canaliculi structure of compact bone is commonly tested"
  },
  {
-  "front": "In skeletal muscle the T-tubule DHP receptor is {{c1::mechanically (physically) coupled}} to the SR ryanodine receptor — no Ca2+ entry needed.",
-  "fp": "d57946d326a4",
+  "front": "In skeletal muscle the T-tubule DHP receptor is {{c1::mechanically (physically) coupled}} to the SR ryanodine receptor; no Ca2+ entry needed.",
+  "fp": "50870f51431d",
   "yield": "HIGH",
   "why": "Mechanical DHP-RyR coupling is the commonly tested skeletal vs cardiac EC contrast"
  },
  {
   "front": "In the cross-bridge cycle, myosin detaches from actin only when {{c1::a fresh ATP binds}} the myosin head.",
-  "fp": "67c63e183b94",
+  "fp": "850721344a78",
   "yield": "ULTRA_HIGH",
   "why": "ATP binding (not hydrolysis) releasing myosin is tested every year via rigor mortis"
  },
  {
-  "front": "In the force-velocity relationship, shortening velocity is maximal at {{c1::zero}} load and falls to zero in a maximal isometric contraction.",
-  "fp": "298eb1344c3e",
+  "front": "In the force-velocity relationship, shortening velocity is maximal at {{c1::zero}} load and is lowest in a maximal isometric contraction.",
+  "fp": "11aa1a0b9ba7",
   "yield": "LOW",
   "why": "Force-velocity curve and peak-power load are beyond the outline"
  },
@@ -157,7 +157,7 @@
  },
  {
   "front": "Most limb joints are {{c1::third}}-class levers: effort applied between fulcrum and load, sacrificing force for speed and range of motion.",
-  "fp": "55ad3abd76fe",
+  "fp": "48d07141a590",
   "yield": "MEDIUM",
   "why": "Third-class lever classification is prep-book support, not named on the outline"
  },
@@ -181,13 +181,13 @@
  },
  {
   "front": "Osteoblast-derived {{c1::osteoprotegerin (OPG)}} is a decoy receptor that binds RANKL and blocks osteoclast activation.",
-  "fp": "821cf07ee375",
+  "fp": "6d256e8533d6",
   "yield": "LOW",
   "why": "RANKL/OPG signaling is molecular detail AAMC treats as a black box"
  },
  {
   "front": "Osteoblasts derive from {{c1::mesenchymal}} stem cells; osteoclasts derive from the monocyte/macrophage (hematopoietic) lineage.",
-  "fp": "615b53f56d47",
+  "fp": "91aa89c4aaf9",
   "yield": "MEDIUM",
   "why": "Osteoblast vs osteoclast lineage supports cellular composition of bone"
  },
@@ -199,7 +199,7 @@
  },
  {
   "front": "Postmenopausal osteoporosis follows the loss of {{c1::estrogen}}, which normally restrains osteoclasts (partly by boosting OPG).",
-  "fp": "6aa3b33387a6",
+  "fp": "81bf1cc2ff6e",
   "yield": "MEDIUM",
   "why": "Estrogen restraint of osteoclasts supports menopause bone loss; skippable"
  },
@@ -217,7 +217,7 @@
  },
  {
   "front": "Single-unit (visceral) smooth muscle contracts as a sheet because cells are electrically coupled through {{c1::gap junctions}}.",
-  "fp": "f885a19594eb",
+  "fp": "5b60e8fa5e8f",
   "yield": "HIGH",
   "why": "Gap-junction coupling of single-unit smooth muscle is commonly tested"
  },
@@ -246,8 +246,8 @@
   "why": "L-type Ca2+ plateau of the cardiac action potential is tested every year"
  },
  {
-  "front": "The myometrium is composed of:",
-  "fp": "490923cdc87c",
+  "front": "What type of muscle makes up the myometrium, and when does it contract?",
+  "fp": "93d0cfea9ae1",
   "yield": "MEDIUM",
   "why": "Myometrium smooth muscle is reproductive context (belongs in repro deck)"
  },
@@ -271,7 +271,7 @@
  },
  {
   "front": "Type I fibers are slow {{c1::oxidative}}: myoglobin- and mitochondria-rich, red, fatigue-resistant, dominant in postural muscles.",
-  "fp": "271278c47840",
+  "fp": "62d4945a0430",
   "yield": "HIGH",
   "why": "Type I oxidative/myoglobin/red detail is a commonly tested fiber-type discrete"
  },
@@ -361,7 +361,7 @@
  },
  {
   "front": "Why does continuously high PTH resorb bone while intermittent PTH can build it?",
-  "fp": "540518b6a083",
+  "fp": "3bbc83a1d80a",
   "yield": "LOW",
   "why": "Continuous vs intermittent PTH effects are pharmacology beyond the outline"
  },
@@ -379,13 +379,13 @@
  },
  {
   "front": "Why does tension fall when a sarcomere is either overstretched or over-shortened?",
-  "fp": "f383d5dd03b2",
+  "fp": "e64af8186ebc",
   "yield": "ULTRA_HIGH",
   "why": "Length-tension relationship is a classic question tested every year"
  },
  {
   "front": "Why is ATP required to RELAX muscle?",
-  "fp": "ea85517d86c6",
+  "fp": "73939c3a8a5e",
   "yield": "ULTRA_HIGH",
   "why": "ATP needed for relaxation is core and tested every year"
  },

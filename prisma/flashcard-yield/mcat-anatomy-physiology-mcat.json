@@ -6,8 +6,8 @@
   "why": "Collagen type III vs I and 80% figure are wound-healing trivia beyond the AAMC outline"
  },
  {
-  "front": "A reflex arc can bypass the brain because:",
-  "fp": "83a9d064162d",
+  "front": "Why can a reflex arc bypass the brain?",
+  "fp": "0d9b945e51f6",
   "yield": "HIGH",
   "why": "Spinal reflex arc integration is core nervous-system content; commonly tested"
  },
@@ -25,7 +25,7 @@
  },
  {
   "front": "All blood cells descend from one {{c1::hematopoietic stem cell}} in bone marrow, which splits into myeloid and lymphoid lineages.",
-  "fp": "7da0e7d6912f",
+  "fp": "1ae6ca2a0892",
   "yield": "HIGH",
   "why": "Hematopoietic stem cell and myeloid/lymphoid lineages are core blood composition"
  },
@@ -42,14 +42,14 @@
   "why": "Exact 25% O2 extraction figure is not on the outline"
  },
  {
-  "front": "Atherosclerosis increases cardiac workload by:",
-  "fp": "b7b10534750b",
+  "front": "How does atherosclerosis increase cardiac workload?",
+  "fp": "804ab6017b10",
   "yield": "MEDIUM",
   "why": "Resistance and Poiseuille are tested; atherosclerosis is an applied example"
  },
  {
-  "front": "ATP is required in muscle to:",
-  "fp": "636aad216fa7",
+  "front": "In the muscle cross-bridge cycle, what step requires ATP binding to myosin?",
+  "fp": "7c3ffe8086f5",
   "yield": "ULTRA_HIGH",
   "why": "ATP releasing the myosin head (rigor mortis) is asked on essentially every exam"
  },
@@ -91,7 +91,7 @@
  },
  {
   "front": "Epithelium is avascular: it is nourished by diffusion from underlying connective tissue across the {{c1::basement membrane}}.",
-  "fp": "0083478aecc4",
+  "fp": "02e937d3498e",
   "yield": "HIGH",
   "why": "Avascular epithelium fed by diffusion across the basement membrane is a commonly tested tissue fact"
  },
@@ -103,7 +103,7 @@
  },
  {
   "front": "Exercising muscle steals blood flow because local metabolites ({{c1::adenosine, CO2, H+, K+}}) dilate its arterioles, overriding sympathetic tone.",
-  "fp": "8967d76d74c0",
+  "fp": "ef8b2eb68ba1",
   "yield": "MEDIUM",
   "why": "Local metabolic vasodilation supports blood-flow regulation questions"
  },
@@ -120,14 +120,14 @@
   "why": "Irreversible PDH step blocking fat-to-glucose conversion is a classic asked every year"
  },
  {
-  "front": "Gas exchange occurs across the:",
-  "fp": "acd7d509bd33",
+  "front": "Across which lung structures does gas exchange occur?",
+  "fp": "2841629a583f",
   "yield": "ULTRA_HIGH",
   "why": "Alveolar gas exchange is core respiratory content asked every year"
  },
  {
   "front": "Give an example of positive feedback in physiology.",
-  "fp": "28069538344b",
+  "fp": "4a2fb1688a1c",
   "yield": "ULTRA_HIGH",
   "why": "Positive feedback examples (oxytocin, clotting) are a staple homeostasis question"
  },
@@ -151,7 +151,7 @@
  },
  {
   "front": "How do sebaceous glands secrete, and what does sebum accomplish?",
-  "fp": "60502a587ea8",
+  "fp": "c37710e56dee",
   "yield": "LOW",
   "why": "Holocrine secretion and sebum are gland trivia beyond the outline"
  },
@@ -162,14 +162,14 @@
   "why": "Lymphatic functions (fluid return, fats, immunity) are outline content, commonly tested"
  },
  {
-  "front": "In exercising muscle the O2-hemoglobin curve shifts {{c1::right}} — high CO2, H+, temperature, and 2,3-BPG all favor O2 unloading.",
-  "fp": "0ff529027923",
+  "front": "In exercising muscle the O2-hemoglobin curve shifts {{c1::right}}; high CO2, H+, temperature, and 2,3-BPG all favor O2 unloading.",
+  "fp": "3e04869e4799",
   "yield": "ULTRA_HIGH",
   "why": "Right shift from CO2/H+/temperature/2,3-BPG is a Bohr-effect question asked every year"
  },
  {
   "front": "In prolonged starvation the brain derives much of its energy from {{c1::ketone bodies}}, sparing muscle protein.",
-  "fp": "07e89b86ab48",
+  "fp": "22f7d382fac7",
   "yield": "ULTRA_HIGH",
   "why": "Brain use of ketones in prolonged starvation is a core metabolic-state fact asked every year"
  },
@@ -180,8 +180,8 @@
   "why": "Ferritin/TIBC interpretation is clinical lab minutiae"
  },
  {
-  "front": "Menopause is characterized by:",
-  "fp": "81bad2d70c8e",
+  "front": "What hormonal changes in estrogen, FSH, and LH characterize menopause?",
+  "fp": "274f44cdcb3b",
   "yield": "HIGH",
   "why": "Menopause with loss of negative feedback raising FSH/LH is commonly tested"
  },
@@ -204,8 +204,8 @@
   "why": "Papillary vs reticular dermis is histology trivia; dermis contents covered elsewhere"
  },
  {
-  "front": "Natural killer cells target:",
-  "fp": "1c3ab7ecf4c5",
+  "front": "What feature of a cell makes it a target for natural killer cells?",
+  "fp": "aba857bdd3d7",
   "yield": "ULTRA_HIGH",
   "why": "NK cells targeting low MHC I is a high-frequency immune distinction asked every year"
  },
@@ -235,7 +235,7 @@
  },
  {
   "front": "Rank the leukocytes by abundance, and name the first responder to bacterial infection.",
-  "fp": "148350e2706d",
+  "fp": "fda2ef828a41",
   "yield": "HIGH",
   "why": "Neutrophils as most abundant first responders is commonly tested; full ranking is extra"
  },
@@ -252,16 +252,10 @@
   "why": "Evaporative cooling and dermal vasodilation are the core thermoregulation facts, asked every year"
  },
  {
-  "front": "The fasted hormone signature: insulin {{c1::low}}, glucagon high — unleashing hormone-sensitive lipase in adipose tissue.",
-  "fp": "29dc6706f1c9",
+  "front": "The fasted hormone signature: insulin {{c1::low}}, glucagon high; unleashing hormone-sensitive lipase in adipose tissue.",
+  "fp": "b15c4b294c39",
   "yield": "ULTRA_HIGH",
   "why": "Low insulin/high glucagon activating HSL is core fasted-state signaling asked every year"
- },
- {
-  "front": "The primitive streak marks:",
-  "fp": "ed5fff36515e",
-  "yield": "MEDIUM",
-  "why": "Primitive streak duplicates the embryology deck, where it is served as core"
  },
  {
   "front": "The spleen's {{c1::red pulp}} filters aged RBCs, while its white pulp is lymphoid tissue surveilling the blood.",
@@ -271,7 +265,7 @@
  },
  {
   "front": "The trachea and bronchi are lined by {{c1::pseudostratified ciliated columnar}} epithelium with goblet cells (the mucociliary escalator).",
-  "fp": "896fe293acf9",
+  "fp": "960bc1aee3c0",
   "yield": "HIGH",
   "why": "Mucociliary escalator is commonly tested; the epithelium name is supporting detail"
  },
@@ -319,13 +313,13 @@
  },
  {
   "front": "What defines connective tissue histologically, and which cell secretes its protein fibers?",
-  "fp": "045f48053795",
+  "fp": "39b6e7740f93",
   "yield": "MEDIUM",
   "why": "Connective tissue ECM and fibroblast collagen is useful tissue context"
  },
  {
   "front": "What does the Cori cycle accomplish during exercise, and what is its energetic cost?",
-  "fp": "7965ff3e27ea",
+  "fp": "6c28816dac68",
   "yield": "ULTRA_HIGH",
   "why": "Cori cycle and its 6-vs-2 ATP cost is a classic asked every year"
  },
@@ -337,7 +331,7 @@
  },
  {
   "front": "What happens in lymph node germinal centers during an infection?",
-  "fp": "d51d47461192",
+  "fp": "ca62556a2e92",
   "yield": "MEDIUM",
   "why": "Germinal center affinity maturation is second-tier immune detail"
  },
@@ -367,13 +361,13 @@
  },
  {
   "front": "Why can a red blood cell not use the oxygen it carries?",
-  "fp": "0ba646e71561",
+  "fp": "a07e58107b07",
   "yield": "ULTRA_HIGH",
   "why": "Anucleate RBCs lacking mitochondria is a classic asked every year"
  },
  {
   "front": "Why can the liver make ketone bodies but not consume them?",
-  "fp": "bb1a2f2ded86",
+  "fp": "921d1ce710a5",
   "yield": "HIGH",
   "why": "Liver exporting but not oxidizing ketones is a commonly tested biochem discrete"
  },

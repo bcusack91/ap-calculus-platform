@@ -2,81 +2,81 @@
  {
   "topicSlug": "act-right-triangle-trig-act",
   "front": "SOH-CAH-TOA: what side ratios give $\\sin\\theta$, $\\cos\\theta$ and $\\tan\\theta$ in a right triangle, and how are the three sides named?",
-  "back": "$\\sin\\theta = \\frac{\\text{opposite}}{\\text{hypotenuse}}$, $\\cos\\theta = \\frac{\\text{adjacent}}{\\text{hypotenuse}}$, $\\tan\\theta = \\frac{\\text{opposite}}{\\text{adjacent}}$. The hypotenuse is across from the right angle and is the longest side. The opposite leg does not touch your angle; the adjacent leg does."
+  "back": "**$\\sin\\theta = \\frac{\\text{opposite}}{\\text{hypotenuse}}$, $\\cos\\theta = \\frac{\\text{adjacent}}{\\text{hypotenuse}}$, $\\tan\\theta = \\frac{\\text{opposite}}{\\text{adjacent}}$**\n\nThe hypotenuse is across from the right angle; the opposite leg does not touch your angle, the adjacent leg does."
  },
  {
   "topicSlug": "act-right-triangle-trig-act",
   "front": "In right triangle ABC, the right angle is at C, AC = 5, BC = 12 and AB = 13. Why is $\\cos B$ equal to $\\frac{12}{13}$ and not $\\frac{5}{13}$?",
-  "back": "Stand at B: the leg that touches B is BC = 12, so it is adjacent, and $\\cos B = \\frac{12}{13}$. The value $\\frac{5}{13}$ is $\\cos A$. The same leg is opposite one acute angle and adjacent to the other, so mark the angle before you label any side."
+  "back": "**Stand at B: leg BC = 12 touches B, so it is adjacent; $\\frac{5}{13}$ is $\\cos A$**\n\nThe same leg is opposite one acute angle and adjacent to the other, so mark the angle first."
  },
  {
   "topicSlug": "act-right-triangle-trig-act",
   "front": "In a right triangle, $\\sin\\theta = \\frac{7}{25}$. How do you find $\\tan\\theta$, and what if the hypotenuse is really 50?",
-  "back": "One ratio gives two sides: label the opposite leg 7 and the hypotenuse 25. The Pythagorean theorem gives the adjacent leg, $\\sqrt{625 - 49} = 24$, so $\\tan\\theta = \\frac{7}{24}$. The ratio shows the shape, not the real lengths: with a hypotenuse of 50, every side doubles to 14, 48, 50."
+  "back": "**Adjacent leg $= \\sqrt{625 - 49} = 24$, so $\\tan\\theta = \\frac{7}{24}$; with a hypotenuse of 50, every side doubles to 14, 48, 50**\n\nThe ratio shows the shape, not the real lengths, so $\\tan\\theta$ does not change."
  },
  {
   "topicSlug": "act-right-triangle-trig-act",
   "front": "Finding a side with a trig ratio: when do you multiply and when do you divide? Try a 30-foot wire at 50° to the ground, and a hypotenuse whose leg opposite 28° is 9.",
-  "back": "Label the known and wanted sides O, A or H, pick the ratio that uses them, and solve. Unknown on top: multiply, so the ground distance is $30\\cos 50^\\circ \\approx 19.3$ feet. Unknown on the bottom: divide, so $\\sin 28^\\circ = \\frac{9}{h}$ gives $h = \\frac{9}{\\sin 28^\\circ} \\approx 19.2$."
+  "back": "**Unknown on top: multiply ($30\\cos 50^\\circ \\approx 19.3$ feet). Unknown on the bottom: divide ($h = \\frac{9}{\\sin 28^\\circ} \\approx 19.2$)**\n\nFirst label the known and wanted sides O, A or H and pick the ratio that uses them."
  },
  {
   "topicSlug": "act-right-triangle-trig-act",
   "front": "What two quick checks catch a wrong trig answer on the calculator before you pick a choice?",
-  "back": "Degree mode: type sin 30 and you must see 0.5; a value like $-0.988$ means radian mode. Size: a leg is always shorter than the hypotenuse, and dividing by a sine or cosine makes a number bigger, so divide only when the hypotenuse is the unknown. A hypotenuse of $9\\sin 28^\\circ \\approx 4.2$ next to a leg of 9 is impossible."
+  "back": "**Degree mode (sin 30 must show 0.5) and size (a leg is always shorter than the hypotenuse)**\n\nDividing by a sine or cosine makes a number bigger, so do it only when the hypotenuse is the unknown."
  },
  {
   "topicSlug": "act-right-triangle-trig-act",
   "front": "An isosceles triangle has two sides of length 8 and base angles of 35°. Where is the hidden right triangle, and how long is the base?",
-  "back": "Draw the height to the base: it cuts the base in half and makes two right triangles. In one, the hypotenuse is 8 and half the base is adjacent to 35°, so half the base is $8\\cos 35^\\circ$ and the base is $16\\cos 35^\\circ \\approx 13.1$. In a rectangle, the diagonal is the hypotenuse and the two sides are the legs."
+  "back": "**The height to the base makes two right triangles; the base is $16\\cos 35^\\circ \\approx 13.1$**\n\nHalf the base is adjacent to 35° with hypotenuse 8, so it is $8\\cos 35^\\circ$."
  },
  {
   "topicSlug": "act-right-triangle-trig-act",
   "front": "A 13-foot ramp rises 4 feet. How do you find the angle it makes with the ground, and what does $\\sin^{-1}$ mean?",
-  "back": "Two known sides and a wanted angle call for an inverse function: opposite and hypotenuse give $\\sin\\theta = \\frac{4}{13}$, so $\\theta = \\sin^{-1}\\left(\\frac{4}{13}\\right) \\approx 18^\\circ$. Read $\\sin^{-1}$ as \"the angle whose sine is\", not 1 divided by sine. $\\cos^{-1}\\left(\\frac{4}{13}\\right) \\approx 72^\\circ$ is the angle at the top: the smaller angle faces the shorter side."
+  "back": "**$\\theta = \\sin^{-1}\\left(\\frac{4}{13}\\right) \\approx 18^\\circ$; $\\sin^{-1}$ means \"the angle whose sine is\", not 1 divided by sine**\n\nOpposite and hypotenuse are known and an angle is wanted, so use an inverse function."
  },
  {
   "topicSlug": "act-right-triangle-trig-act",
   "front": "Why does $\\sin x^\\circ = \\cos(90 - x)^\\circ$? If $\\sin(2x)^\\circ = \\cos(x + 30)^\\circ$ and both angles are acute, what is $x$?",
-  "back": "The two acute angles of a right triangle add to 90°, and the leg opposite one is adjacent to the other, so the sine of one equals the cosine of the other ($\\sin 20^\\circ = \\cos 70^\\circ$). A sine equals a cosine when the angles add to 90°: $2x + x + 30 = 90$, so $x = 20$. Setting the angles equal gives the trap answer 30."
+  "back": "**The acute angles add to 90° and swap opposite and adjacent legs; $x = 20$**\n\nSolve $2x + x + 30 = 90$; setting the angles equal gives the trap answer 30."
  },
  {
   "topicSlug": "act-right-triangle-trig-act",
   "front": "From 60 feet away on level ground, the angle of elevation to the top of a tower is 40°, measured from eyes 5 feet above the ground. How tall is the tower?",
-  "back": "An angle of elevation is measured up from a horizontal line at the eye. The height is opposite and the 60 feet is adjacent, so use tangent: $60\\tan 40^\\circ \\approx 50.3$ feet above eye level. The triangle starts at the eyes, so add the 5 feet at the end: about 55.3 feet."
+  "back": "**About 55.3 feet: $60\\tan 40^\\circ \\approx 50.3$ feet above eye level, plus the 5 feet**\n\nThe triangle starts at the eyes, so add the eye height at the end."
  },
  {
   "topicSlug": "act-right-triangle-trig-act",
   "front": "From the top of a 90-foot lighthouse, the angle of depression to a boat is 15°. Where does the 15° go in the triangle, and how far is the boat from the base?",
-  "back": "Depression is measured down from the horizontal at the top, and that line is parallel to the ground, so the same 15° sits at the boat as an angle of elevation. From the boat, 90 is opposite and the distance is adjacent: $d = \\frac{90}{\\tan 15^\\circ} \\approx 336$ feet. Putting the 15° against the lighthouse gives $90\\tan 15^\\circ \\approx 24$, the trap."
+  "back": "**The 15° sits at the boat as an angle of elevation, so $d = \\frac{90}{\\tan 15^\\circ} \\approx 336$ feet**\n\nPutting the 15° against the lighthouse gives $90\\tan 15^\\circ \\approx 24$, the trap."
  },
  {
   "topicSlug": "act-right-triangle-trig-act",
   "front": "From 100 feet away, the angles of elevation are 35° to a roof and 42° to the top of an antenna on that roof. How tall is the antenna, and what must you never subtract?",
-  "back": "Both right triangles share the 100-foot leg. Find each height and subtract the lengths: $100\\tan 42^\\circ - 100\\tan 35^\\circ \\approx 90.0 - 70.0 = 20.0$ feet. Never subtract the angles: $100\\tan 7^\\circ \\approx 12.3$ is wrong. The same goes for two objects on the ground seen from one height."
+  "back": "**About 20.0 feet: $100\\tan 42^\\circ - 100\\tan 35^\\circ \\approx 90.0 - 70.0$; never subtract the angles**\n\nSubtracting angles gives $100\\tan 7^\\circ \\approx 12.3$, which is wrong."
  },
  {
   "topicSlug": "act-right-triangle-trig-act",
   "front": "Law of sines: what does it say, and when can you use it? In triangle ABC, angle A is 40°, angle B is 60°, and $a = 10$. Find $b$.",
-  "back": "$\\frac{a}{\\sin A} = \\frac{b}{\\sin B} = \\frac{c}{\\sin C}$, where each side is across from its angle. Use it when you know a matched pair (an angle and the side across from it) plus one more angle. $\\frac{10}{\\sin 40^\\circ} = \\frac{b}{\\sin 60^\\circ}$, so $b \\approx 13.5$. Check: the larger angle faces the longer side."
+  "back": "**$\\frac{a}{\\sin A} = \\frac{b}{\\sin B} = \\frac{c}{\\sin C}$; use it with an angle, its opposite side, and one more angle; $b \\approx 13.5$**\n\nCheck: the larger angle faces the longer side."
  },
  {
   "topicSlug": "act-right-triangle-trig-act",
   "front": "In triangle ABC, angle A is 50°, angle B is 100°, and $c = 12$. Which angle pairs with the 12, and what is $a$?",
-  "back": "A side pairs with the angle across from it, so $c$ pairs with angle C, which is not given: $C = 180^\\circ - 50^\\circ - 100^\\circ = 30^\\circ$. Then $a = \\frac{12\\sin 50^\\circ}{\\sin 30^\\circ} \\approx 18.4$. Pairing the 12 with 100° is the trap. A side named AB faces the vertex missing from its name, angle C."
+  "back": "**The 12 pairs with angle C $= 30^\\circ$ (found from 180°), so $a = \\frac{12\\sin 50^\\circ}{\\sin 30^\\circ} \\approx 18.4$**\n\nPairing the 12 with the 100° angle is the trap."
  },
  {
   "topicSlug": "act-right-triangle-trig-act",
   "front": "Law of cosines: when do you use it? Two sides of a triangle are 7 and 10 with a 50° angle between them. What is the third side, and which three slips should you avoid?",
-  "back": "$c^2 = a^2 + b^2 - 2ab\\cos C$, with angle C between sides $a$ and $b$. Use it for two sides and the angle between them, or for all three sides. $c^2 = 149 - 140\\cos 50^\\circ \\approx 59.0$, so $c \\approx 7.7$. Slips: stopping at $c^2$, leaving off $-2ab\\cos C$, and computing $(149 - 140)\\cos 50^\\circ$."
+  "back": "**About 7.7: $c^2 = 149 - 140\\cos 50^\\circ \\approx 59.0$; use it for two sides and the angle between them, or all three sides**\n\nSlips: stopping at $c^2$, dropping $-2ab\\cos C$, computing $(149 - 140)\\cos 50^\\circ$."
  },
  {
   "topicSlug": "act-right-triangle-trig-act",
   "front": "A triangle has sides 5, 6 and 7. How do you use the law of cosines to find the angle across from the 7?",
-  "back": "Put the side across from the angle you want alone on the left: $49 = 25 + 36 - 2(5)(6)\\cos C$. Then $60\\cos C = 12$, so $\\cos C = 0.2$ and $C = \\cos^{-1}(0.2) \\approx 78^\\circ$. For an angle over 90° the cosine is negative, and the calculator handles the sign."
+  "back": "**Put the 7 alone: $49 = 25 + 36 - 2(5)(6)\\cos C$, so $\\cos C = 0.2$ and $C \\approx 78^\\circ$**\n\nThe side across from the angle you want always goes alone on the left."
  },
  {
   "topicSlug": "act-right-triangle-trig-act",
   "front": "What is the area of a triangle with sides 6 and 9 and a 40° angle between them, and when does $\\frac{1}{2}ab\\sin C$ need extra care?",
-  "back": "Area $= \\frac{1}{2}ab\\sin C = \\frac{1}{2}(6)(9)\\sin 40^\\circ \\approx 17.4$. The angle must sit between the two sides; if it does not, find the one that does (angles add to 180°). A parallelogram is two such triangles, so its area is $ab\\sin C$. Traps: dropping the $\\frac{1}{2}$ or using cosine."
+  "back": "**About 17.4: $\\frac{1}{2}(6)(9)\\sin 40^\\circ$; the angle must sit between the two sides**\n\nTraps: dropping the $\\frac{1}{2}$ or using cosine."
  }
 ]

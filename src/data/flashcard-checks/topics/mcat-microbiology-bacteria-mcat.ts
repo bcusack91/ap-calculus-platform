@@ -96,7 +96,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 3,
     explanation: r`Uptake of naked DNA from the surroundings is transformation, the only one of the three routes that needs neither a pilus nor a phage. Conjugation is excluded because the pilus cannot be built, and both forms of transduction are excluded because no phage is present in the medium.`,
   },
-  [r`Bacterial flagella rotate powered by:`]: {
+  [r`What powers the rotation of bacterial flagella?`]: {
     question: r`A drug collapses the proton gradient across the plasma membrane while cytoplasmic ATP stays high. Swimming bacteria stop moving almost at once, but human sperm keep beating their flagella. What explains the contrast?`,
     options: [
       r`The bacterial motor is turned by proton flow, while sperm use ATP and dynein`,
@@ -107,7 +107,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`The bacterial flagellum is a rotary motor powered by the proton motive force, so losing the gradient stops rotation even with ATP available, while the eukaryotic flagellum bends through ATP-driven dynein and is unaffected. The reversed option swaps the two mechanisms, and the remaining options assign both cell types the same energy source, which the different outcomes contradict.`,
   },
-  [r`Fungal reproduction can be:`]: {
+  [r`By what modes can fungi reproduce?`]: {
     question: r`A single-celled organism pinches off small daughter cells in rich medium, and after it is mixed with a second strain the culture produces spores that grow into new cells. The organism is best classified as:`,
     options: [
       r`A bacterium, which can divide only by splitting into two equal cells`,
@@ -118,7 +118,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 3,
     explanation: r`Budding plus spores formed after mating with another strain is a fungal life cycle, which includes both asexual and sexual reproduction. Bacteria reproduce only by binary fission, and bacterial endospores are a starvation survival form rather than offspring, so neither bacterial option fits; the budding-only choice ignores the mating step.`,
   },
-  [r`The lag phase of bacterial growth involves:`]: {
+  [r`What happens to bacterial cells during the lag phase of growth?`]: {
     question: r`Two flasks of identical fresh medium are inoculated with the same number of cells: flask A from a culture already growing in that medium, flask B from a culture grown on a different carbon source. Flask B shows a long flat stretch before its count rises, flask A almost none. Why?`,
     options: [
       r`Flask B cells must first build the enzymes the new carbon source requires`,
@@ -129,7 +129,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`Lag phase is metabolic adaptation: the count holds steady while cells synthesize the enzymes needed for the new substrate, and cells already adapted to the medium skip it. There is no evidence of injury or of killing balancing division, and stationary phase follows exponential growth rather than preceding it.`,
   },
-  [r`Gram-positive bacteria stain purple because they have:`]: {
+  [r`What cell wall feature makes Gram-positive bacteria stain purple?`]: {
     question: r`A cell wall preparation from an unidentified bacterium is analyzed: peptidoglycan makes up about half the dry mass, and no lipopolysaccharide is detected. What Gram-stain result should be predicted, and why?`,
     options: [
       r`Pink, because the thin wall releases the crystal violet complex`,
@@ -140,7 +140,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 1,
     explanation: r`A thick peptidoglycan layer with no lipopolysaccharide is a Gram-positive wall, and that thick mesh holds the crystal violet and iodine complex through decolorization, so the cell stays purple. The pink predictions describe Gram-negative walls, which are thin and carry an outer membrane, and lipopolysaccharide is absent here in any case.`,
   },
-  [r`The lac operon is induced when:`]: {
+  [r`Under what lactose and glucose conditions is the lac operon induced?`]: {
     question: r`Four flasks of the same strain are grown with: glucose only, lactose only, both sugars together, and no added sugar. In which flask should beta-galactosidase activity be highest?`,
     options: [
       r`The flask given glucose only, with no lactose present`,
@@ -162,7 +162,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`Retaining carbolfuchsin through acid-alcohol is the acid-fast property, conferred by the waxy mycolic acids of the mycobacterial wall, which also explain the weak Gram result. Thick peptidoglycan would simply give a clear purple Gram stain, lipopolysaccharide walls stain pink, and a chitin wall belongs to fungi, which are not acid-fast rods.`,
   },
-  [r`A selective medium is designed to:`]: {
+  [r`What is a selective medium designed to do?`]: {
     question: r`A medium containing 7.5 percent sodium chloride and no dye or sugar indicator supports growth of staphylococci while most other skin organisms fail to grow on it. All colonies that do appear look the same. This medium is:`,
     options: [
       r`Differential only, because colonies take on distinguishing colors`,
@@ -217,7 +217,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 2,
     explanation: r`Endospores of Clostridium and Bacillus stay viable through hours at 100 C and resume vegetative growth in the low-oxygen wound, which is why pressurized steam above that temperature is the standard for sterility. Tetanus toxin is a heat-labile protein made after germination, vegetative cells are killed by boiling, and no capsule provides that protection.`,
   },
-  [r`Aerotolerant organisms such as {{c1::Lactobacillus}} ferment exclusively yet survive in air — typically SOD-positive but catalase-negative.`]: {
+  [r`Aerotolerant organisms such as {{c1::Lactobacillus}} ferment exclusively yet survive in air, typically SOD-positive but catalase-negative.`]: {
     question: r`An isolate grows evenly from top to bottom of a thioglycollate tube, produces lactic acid from glucose whether or not air is present, and shows no bubbling when hydrogen peroxide is added. It is best classified as:`,
     options: [
       r`An obligate aerobe, which needs oxygen as its electron acceptor`,
@@ -272,7 +272,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 2,
     explanation: r`In an A-B toxin the B subunit binds a receptor and mediates uptake while the A subunit performs the intracellular chemistry, so bypassing entry restores killing by a binding-defective toxin. The reversed assignment contradicts the result, extracellular cleavage is not what the experiment tests, and a surface-only mechanism cannot explain death after microinjection.`,
   },
-  [r`Exotoxins are secreted {{c1::proteins}} — heat-labile, extremely potent, strongly antigenic, and convertible into toxoid vaccines.`]: {
+  [r`Exotoxins are secreted {{c1::proteins}}; heat-labile, extremely potent, strongly antigenic, and convertible into toxoid vaccines.`]: {
     question: r`A disease is caused entirely by a single secreted protein toxin. Treating purified toxin with formalin yields a preparation that raises protective antibody without causing illness. Formalin works here because it:`,
     options: [
       r`Strips the toxin down to a short peptide that antibody still binds`,
@@ -327,7 +327,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 2,
     explanation: r`Mycobacterium tuberculosis is an obligate aerobe, so the high oxygen tension of the apices is the most favorable niche, which is why reactivation disease localizes there. It does not depend on fermentation, grows at body temperature, and an anaerobe would be excluded from the most oxygen-rich region rather than drawn to it.`,
   },
-  [r`Tetanus and botulinum toxins are both SNARE-cleaving proteases — why do they cause opposite forms of paralysis?`]: {
+  [r`Tetanus and botulinum toxins are both SNARE-cleaving proteases: why do they cause opposite forms of paralysis?`]: {
     question: r`Two patients are each poisoned by a different protease that cleaves the same SNARE proteins. One has clenched jaw muscles and an arched rigid back; the other has drooping eyelids and limp limbs. The difference arises because the toxins:`,
     options: [
       r`Cleave SNAREs in muscle fibers rather than in the nerve terminals`,
@@ -437,7 +437,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`The toxin acts upstream, raising cAMP so that protein kinase A opens CFTR, and the chloride efflux that follows pulls water into the lumen, so cells without the channel generate cAMP but lose no fluid. Entry and target engagement are clearly intact, since cAMP rises, and cAMP is made by adenylyl cyclase rather than by a chloride channel.`,
   },
-  [r`Name the classic toxins acquired by lysogenic conversion — encoded on a prophage rather than the bacterial chromosome.`]: {
+  [r`Name the classic toxins acquired by lysogenic conversion: encoded on a prophage rather than the bacterial chromosome.`]: {
     question: r`A toxigenic strain spontaneously loses an integrated phage genome and with it the ability to make its toxin. Which pair of toxins is typically acquired this way rather than being encoded on the bacterial chromosome?`,
     options: [
       r`Tetanus toxin and toxic shock syndrome toxin`,
@@ -459,7 +459,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 1,
     explanation: r`The count is 1,000 times 2 raised to the number of doublings, and 2 to the 7th is 128, so 7 doublings give 128,000 while 6 give only 64,000. Seven doublings at 15 minutes each is 105 minutes. The 75-minute and 120-minute answers correspond to 5 and 8 doublings, and 150 minutes is far past the threshold.`,
   },
-  [r`Binary fission yields clones — name the three horizontal routes by which bacteria still acquire new genes.`]: {
+  [r`Binary fission yields clones: name the three horizontal routes by which bacteria still acquire new genes.`]: {
     question: r`An enzyme that destroys free DNA in the surrounding medium is added to a mixed culture, and transfer of a resistance gene between two strains drops to zero. Which route was responsible for that transfer?`,
     options: [
       r`Conjugation, because the DNA crosses a pilus bridge between cells`,

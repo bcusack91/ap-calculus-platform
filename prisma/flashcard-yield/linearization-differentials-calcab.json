@@ -7,7 +7,7 @@
  },
  {
   "front": "If $f$ is concave up near $x = a$, does the tangent line approximation overestimate or underestimate $f(x)$?",
-  "fp": "476b1d37f172",
+  "fp": "d2b39b76251a",
   "yield": "HIGH",
   "why": "CED 4.6 over/under from concavity"
  },
@@ -25,7 +25,7 @@
  },
  {
   "front": "What is the linearization $L(x)$ of $f$ at $x = a$, and what is it used for?",
-  "fp": "4d36c3fa8297",
+  "fp": "a5165e8b7db1",
   "yield": "ULTRA_HIGH",
   "why": "CED 4.6 tangent-line approximation; FRQ staple"
  },

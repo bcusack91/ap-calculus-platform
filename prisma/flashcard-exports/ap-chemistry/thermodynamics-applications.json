@@ -13,7 +13,7 @@
  {
   "topicSlug": "galvanic-cells-thermo-applications",
   "front": "Qualitatively, how does a galvanic cell's potential change under non-standard concentrations?",
-  "back": "$E_{\\text{cell}}$ is the driving force toward equilibrium, so the farther the reaction is from equilibrium, the larger $|E|$. Raising reactant concentrations (or lowering product concentrations) makes $Q$ smaller and $E > E^\\circ$; the reverse gives $E < E^\\circ$. As the cell runs, $Q$ rises toward $K$ and $E$ falls to zero — a dead battery. Reason from $Q$ versus $K$, not from a Nernst calculation."
+  "back": "$E_{\\text{cell}}$ is the driving force toward equilibrium, so the farther the reaction is from equilibrium, the larger $|E|$. Raising reactant concentrations (or lowering product concentrations) makes $Q$ smaller and $E > E^\\circ$; the reverse gives $E < E^\\circ$. As the cell runs, $Q$ rises toward $K$ and $E$ falls to zero: a dead battery. Reason from $Q$ versus $K$, not from a Nernst calculation."
  },
  {
   "topicSlug": "galvanic-cells-thermo-applications",
@@ -29,7 +29,7 @@
  {
   "topicSlug": "spontaneity-free-energy-applications",
   "front": "Give an example of a thermodynamically favorable process and its ΔG°.",
-  "back": "ATP hydrolysis: $\\Delta G^\\circ \\approx -30.5\\ \\text{kJ/mol}$ — spontaneous under standard conditions, which is why cells couple it to unfavorable reactions.",
+  "back": "ATP hydrolysis: $\\Delta G^\\circ \\approx -30.5\\ \\text{kJ/mol}$; spontaneous under standard conditions, which is why cells couple it to unfavorable reactions.",
   "hint": "Think about the key characteristic"
  },
  {
@@ -41,7 +41,7 @@
  {
   "topicSlug": "spontaneity-free-energy-applications",
   "front": "How does reaction coupling drive a process with $\\Delta G > 0$?",
-  "back": "Couple it to a strongly favorable reaction that shares a common intermediate. Free energies add, so the overall process runs whenever the sum of the $\\Delta G$ values is negative — this is how blast furnaces reduce $\\text{Fe}_2\\text{O}_3$ using CO oxidation.",
+  "back": "Couple it to a strongly favorable reaction that shares a common intermediate. Free energies add, so the overall process runs whenever the sum of the $\\Delta G$ values is negative: this is how blast furnaces reduce $\\text{Fe}_2\\text{O}_3$ using CO oxidation.",
   "hint": "Think about the key characteristic"
  },
  {

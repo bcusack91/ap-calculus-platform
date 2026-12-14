@@ -674,7 +674,7 @@ export const mcatOpticsFigures: DeckFigurePlacement[] = [
       svg: convexSvg,
       alt:
         'Ray diagram for a convex mirror with the worked example’s numbers, d₀ = 20 cm and f = −20 cm. The mirror bulges toward the object; F and C sit behind it. An upright object stands 20 cm in front. Two blue rays from its tip reflect and spread apart: the parallel ray reflects as if coming from F, the ray aimed at F reflects parallel. Their dashed back-extensions meet behind the mirror at an upright dashed red image half the object’s height, 10 cm behind the glass: d_i = −10 cm, m = +½ — virtual, upright, reduced, the only image a convex mirror can make.',
-      caption: 'The convex-mirror sanity check drawn to scale: d₀ = 20 cm, f = −20 cm gives d_i = −10 cm and m = +½ — virtual, upright, reduced, as every convex-mirror image is.',
+      caption: 'The convex-mirror sanity check drawn to scale: d₀ = 20 cm, f = −20 cm gives $d_i$ = −10 cm and m = +½ — virtual, upright, reduced, as every convex-mirror image is.',
     },
     blocks: [
       '- The solution drawn: the parallel ray reflects as if from $F$ behind the glass, the ray aimed at $F$ reflects parallel',
@@ -702,7 +702,7 @@ export const mcatOpticsFigures: DeckFigurePlacement[] = [
       svg: thinLensSvg,
       alt:
         'Three ray diagrams for the same converging lens with F and 2F marked on both sides, each with three blue principal rays from the object’s tip (parallel → through the far F; through the centre undeviated; through the near F → parallel). Object beyond 2F, the camera: the rays meet on the far side between F and 2F at a small inverted red image — real, inverted, reduced. Object between F and 2F, the projector, with the lesson’s numbers d₀ = 15 cm and f = 10 cm: the rays meet beyond 2F at d_i = +30 cm with m = −2, inverted and doubled, which is why slides go in upside down. Object inside F, the magnifier, d₀ = 5 cm: the rays diverge after the lens and their dashed back-extensions meet on the object’s side at d_i = −10 cm with m = +2 — virtual, upright, doubled.',
-      caption: 'The thin-lens regimes drawn from 1/f = 1/d₀ + 1/d_i: camera (beyond 2F), projector (15 cm from a 10 cm lens → real image at 30 cm, m = −2) and magnifier (5 cm → virtual image at −10 cm, m = +2).',
+      caption: 'The thin-lens regimes drawn from 1/f = 1/d₀ + 1/$d_i$: camera (beyond 2F), projector (15 cm from a 10 cm lens → real image at 30 cm, m = −2) and magnifier (5 cm → virtual image at −10 cm, m = +2).',
     },
     blocks: [
       '- The same lens in all three regimes, the middle and right panels drawn with the numbers just solved: projector ($d_o = 15$ cm → real, doubled) and magnifier ($d_o = 5$ cm → virtual, doubled)',

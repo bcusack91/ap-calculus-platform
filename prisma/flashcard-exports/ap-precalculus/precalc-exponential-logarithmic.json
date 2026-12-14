@@ -72,7 +72,7 @@
  {
   "topicSlug": "exponential-functions-precalc",
   "front": "What is the inverse of an exponential function?",
-  "back": "A logarithmic function — $y = b^{x}$ and $y = \\log_b x$ are reflections over $y = x$."
+  "back": "A logarithmic function: $y = b^{x}$ and $y = \\log_b x$ are reflections over $y = x$."
  },
  {
   "topicSlug": "exponential-functions-precalc",
@@ -224,7 +224,7 @@
  {
   "topicSlug": "logarithmic-functions-precalc",
   "front": "What is the change of base formula, and why is it useful?",
-  "back": "$\\log_b(x) = \\frac{\\ln x}{\\ln b} = \\frac{\\log x}{\\log b}$ — it rewrites a log of any base using only the $\\ln$ or $\\log$ keys on a calculator.",
+  "back": "$\\log_b(x) = \\frac{\\ln x}{\\ln b} = \\frac{\\log x}{\\log b}$: it rewrites a log of any base using only the $\\ln$ or $\\log$ keys on a calculator.",
   "hint": "Divide by the log of the base."
  },
  {
@@ -249,8 +249,13 @@
  },
  {
   "topicSlug": "sequences-series-precalc",
-  "front": "How are arithmetic and geometric sequences related to linear and exponential functions?",
-  "back": "An arithmetic sequence is a linear function whose inputs are whole numbers (slope = common difference $d$). A geometric sequence is an exponential function whose inputs are whole numbers (base = common ratio $r$). Either can be built from any two terms."
+  "front": "How is an arithmetic sequence related to a linear function?",
+  "back": "An arithmetic sequence is a linear function whose inputs are whole numbers: the common difference $d$ is the slope. Any two terms determine it."
+ },
+ {
+  "topicSlug": "sequences-series-precalc",
+  "front": "How is a geometric sequence related to an exponential function?",
+  "back": "A geometric sequence is an exponential function whose inputs are whole numbers: the common ratio $r$ is the base. Any two terms determine it."
  },
  {
   "topicSlug": "sequences-series-precalc",

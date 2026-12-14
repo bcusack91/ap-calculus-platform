@@ -96,10 +96,10 @@ export const checks: Record<string, CardCheck> = {
     explanation: r`The straw repels a negative balloon, so the straw is negative. Every electron it gained came from the towel, so the towel is positive by the same amount and the total stays zero. Giving the towel the same sign is the common trap, a larger towel charge would not cancel, and the towel cannot stay neutral.`,
   },
   [r`How do you find the change in an object's mass when it gains electrons?`]: {
-    question: r`A neutral rubber glove picks up 2.0 × 10¹² electrons from a cat's fur. By how much does its mass increase? (electron mass m_e = 9.1 × 10⁻³¹ kg)`,
+    question: r`A neutral rubber glove picks up 2.0 × 10¹² electrons from a cat's fur. By how much does its mass increase? (electron mass $m_e$ = 9.1 × 10⁻³¹ kg)`,
     options: [r`1.8 × 10⁻¹⁹ kg`, r`1.8 × 10⁻¹⁸ kg`, r`4.6 × 10⁻⁴³ kg`, r`2.2 × 10⁴² kg`],
     correctAnswer: 1,
-    explanation: r`Δm = n m_e = (2.0 × 10¹²)(9.1 × 10⁻³¹ kg) = 18.2 × 10⁻¹⁹ kg ≈ 1.8 × 10⁻¹⁸ kg. 1.8 × 10⁻¹⁹ kg drops a power of ten when tidying 18.2 × 10⁻¹⁹, 4.6 × 10⁻⁴³ kg divides m_e by n, and 2.2 × 10⁴² kg divides n by m_e.`,
+    explanation: r`Δm = n $m_e$ = (2.0 × 10¹²)(9.1 × 10⁻³¹ kg) = 18.2 × 10⁻¹⁹ kg ≈ 1.8 × 10⁻¹⁸ kg. 1.8 × 10⁻¹⁹ kg drops a power of ten when tidying 18.2 × 10⁻¹⁹, 4.6 × 10⁻⁴³ kg divides $m_e$ by n, and 2.2 × 10⁴² kg divides n by $m_e$.`,
   },
   [r`An object with an excess of electrons then loses electrons. How do you find its new charge?`]: {
     question: r`A small brass bead carries 2.0 × 10¹⁰ more electrons than protons. A student strips 7.0 × 10¹⁰ electrons off it. What charge does the bead end with? (e = 1.6 × 10⁻¹⁹ C)`,

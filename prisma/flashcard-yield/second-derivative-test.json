@@ -1,7 +1,7 @@
 [
  {
   "front": "If $f''(c) = 0$ at a critical point, does that mean $f$ has no extremum at $c$?",
-  "fp": "c63a3d244049",
+  "fp": "5a02c716fc60",
   "yield": "HIGH",
   "why": "CED 5.7 second derivative test inconclusive"
  },
@@ -25,7 +25,7 @@
  },
  {
   "front": "When does the Second Derivative Test fail?",
-  "fp": "ada7d4a128ed",
+  "fp": "f0d133e7437e",
   "yield": "MEDIUM",
   "why": "When second derivative test fails; restatement"
  },

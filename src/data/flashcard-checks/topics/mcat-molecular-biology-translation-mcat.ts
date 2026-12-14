@@ -56,19 +56,19 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 2,
     explanation: r`The ribosome checks only codon-anticodon pairing, so the altered tRNA is accepted and alanine goes in. Matching amino acid to tRNA is the synthetase's job and is already done, so the ribosome can neither restore cysteine nor reject the tRNA, and a sense codon does not recruit a release factor.`,
   },
-  [r`A nonsense mutation results in:`]: {
+  [r`What is the result of a nonsense mutation?`]: {
     question: r`UAA, UAG and UGA are the stop codons. Which single-base change in the cysteine codon UGC is a nonsense mutation?`,
     options: [r`UGC (Cys) to UGU (Cys)`, r`UGC (Cys) to UCC (Ser)`, r`UGC (Cys) to UGG (Trp)`, r`UGC (Cys) to UGA (stop)`],
     correctAnswer: 3,
     explanation: r`A nonsense mutation turns a sense codon into a stop codon, and UGA is a stop. UGC to UGU keeps cysteine and is silent, while the changes to serine or tryptophan swap one amino acid for another and are missense.`,
   },
-  [r`A silent mutation:`]: {
+  [r`What does a silent mutation change, and what does it leave unchanged?`]: {
     question: r`A patient's gene carries a single-base substitution in its coding region, yet the purified protein has exactly the normal sequence and length. The best explanation is that the new codon:`,
     options: [r`specifies the same amino acid as the old codon`, r`specifies a chemically similar amino acid`, r`is a stop codon at the very end of the gene`, r`shifts the frame, which is later restored`],
     correctAnswer: 0,
     explanation: r`Because the code is degenerate, a substitution can produce a synonymous codon and leave the protein unchanged: a silent mutation. A similar amino acid is still a missense change in sequence, a new stop shortens the protein, and a substitution cannot shift the reading frame.`,
   },
-  [r`Transcription and translation are coupled in:`]: {
+  [r`In which type of organism are transcription and translation coupled?`]: {
     question: r`An electron micrograph shows ribosomes already translating an mRNA whose other end is still being made by RNA polymerase on the DNA. This cell is most likely:`,
     options: [r`a neuron, which has a very active nucleus`, r`a yeast cell, which splices few transcripts`, r`a bacterium, which lacks a nuclear envelope`, r`a hepatocyte, which has abundant rough ER`],
     correctAnswer: 2,
@@ -80,19 +80,19 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 1,
     explanation: r`tRNA is the adaptor that brings each amino acid to the A site, so losing it leaves ribosomes waiting on the message. Without rRNA the ribosomes would not assemble, without mRNA there would be nothing to assemble on, and miRNA only regulates messages.`,
   },
-  [r`The wobble hypothesis explains why:`]: {
+  [r`What does the wobble hypothesis explain about the number of tRNA molecules needed to read the genetic code?`]: {
     question: r`A bacterium has only two tRNA species for alanine, yet it translates all four alanine codons (GCU, GCC, GCA, GCG) accurately. The best explanation is that:`,
     options: [r`one anticodon can pair with codons differing at the third base`, r`one anticodon can pair with codons differing at the first base`, r`each tRNA can be charged with either of two amino acids`, r`release factors read the two codons that lack a tRNA`],
     correctAnswer: 0,
     explanation: r`Wobble allows relaxed pairing at the codon's third position, so one tRNA reads more than one synonymous codon. The first codon base pairs strictly, a tRNA accepting two amino acids would destroy accuracy, and release factors read only stop codons.`,
   },
-  [r`Epigenetic regulation includes:`]: {
+  [r`Which two mechanisms are the main forms of epigenetic regulation?`]: {
     question: r`Identical twins have the same DNA sequence at a tumor-suppressor gene, but the gene is transcriptionally silent in one twin's cells and stays silent through cell divisions. The most likely cause is:`,
     options: [r`a nonsense mutation early in the coding region`, r`deletion of an enhancer upstream of the gene`, r`a frameshift from one inserted nucleotide`, r`methylation of cytosines in the gene's promoter`],
     correctAnswer: 3,
     explanation: r`Epigenetic marks such as promoter DNA methylation silence a gene without changing its sequence and are copied at division. A nonsense mutation, an enhancer deletion and a frameshift are all sequence changes, which the identical sequences rule out.`,
   },
-  [r`Autophagy involves:`]: {
+  [r`What is autophagy?`]: {
     question: r`During prolonged starvation, a liver cell wraps a worn-out mitochondrion in a double membrane. For the contents to be broken down and recycled, this vesicle must fuse with:`,
     options: [r`the Golgi, where its proteins are sorted`, r`a lysosome, where acid hydrolases digest it`, r`a peroxisome, where catalase oxidizes it`, r`the cell surface, where it is released`],
     correctAnswer: 1,
@@ -170,7 +170,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`Warfarin blocks vitamin K recycling, and vitamin K is required to gamma-carboxylate glutamates into the paired carboxylates that chelate Ca²⁺. Proline and lysine hydroxylation is the vitamin C-dependent step in collagen, and glycosylation and phosphorylation do not create the calcium-binding sites of clotting factors.`,
   },
-  [r`Covalent lipid attachment — prenylation, myristoylation, palmitoylation — serves to {{c1::anchor proteins to membranes}}.`]: {
+  [r`Covalent lipid attachment (prenylation, myristoylation, palmitoylation) serves to {{c1::anchor proteins to membranes}}.`]: {
     question: r`A soluble cytosolic enzyme is engineered so that a myristoyl group is attached at its N-terminus. Where is the enzyme now most likely to be found?`,
     options: [r`Inside the lumen of the endoplasmic reticulum`, r`In the extracellular fluid, after secretion`, r`At the cytosolic face of a cellular membrane`, r`Inside the nucleus, bound tightly to chromatin`],
     correctAnswer: 2,
@@ -194,7 +194,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`Pairing is antiparallel, so the anticodon's 5' base meets the codon's 3' (third) base, and that is the only flexible position: the two codons share UU and differ at the end. The options naming the 3' A pick the strictly paired end of the anticodon, and codons UUC and CUC differ at the first position, which never wobbles.`,
   },
-  [r`A protein bound for the mitochondrial matrix versus one bound for secretion — where is each synthesized?`]: {
+  [r`A protein bound for the mitochondrial matrix versus one bound for secretion: where is each synthesized?`]: {
     question: r`Which pair of proteins is synthesized on ribosomes bound to the rough ER?`,
     options: [r`A nuclear histone and a plasma-membrane receptor`, r`A lysosomal hydrolase and a peroxisomal catalase`, r`A lysosomal hydrolase and a plasma-membrane receptor`, r`A mitochondrial matrix enzyme and a nuclear histone`],
     correctAnswer: 2,
@@ -302,7 +302,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 2,
     explanation: r`Misreading of codons is the aminoglycoside effect and blocked entry of aminoacyl-tRNA into the A site is the tetracycline effect, and both drugs act on the 30S subunit, where decoding occurs. The swapped options exchange the two mechanisms, and the 50S subunit is the target of macrolides and chloramphenicol instead.`,
   },
-  [r`On the 50S subunit, which antibiotic class blocks the exit tunnel and which drug inhibits peptidyl transferase — and why can they cause human toxicity?`]: {
+  [r`On the 50S subunit, which antibiotic class blocks the exit tunnel and which drug inhibits peptidyl transferase: and why can they cause human toxicity?`]: {
     question: r`Bacterial ribosomes treated with erythromycin, a macrolide, form the first few peptide bonds and then stall holding a short peptide. Why?`,
     options: [r`The peptidyl transferase center can no longer form bonds`, r`The nascent chain cannot pass through the blocked exit tunnel`, r`The A site of the 30S subunit can no longer accept tRNA`, r`The 30S subunit misreads codons and meets a false stop`],
     correctAnswer: 1,

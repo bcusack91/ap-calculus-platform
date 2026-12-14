@@ -1,7 +1,7 @@
 [
  {
   "front": "A merry-go-round with moment of inertia $I$ spins at angular speed $\\omega$. A child climbs on, doubling the moment of inertia to $2I$. What is the new angular speed?",
-  "fp": "dc64195cec6a",
+  "fp": "e0a8ff472ecd",
   "yield": "HIGH",
   "why": "CED 6.4 angular momentum conservation worked example"
  },
@@ -19,7 +19,7 @@
  },
  {
   "front": "How does a net torque change a rigid body's angular momentum?",
-  "fp": "6b76e7d8bc0b",
+  "fp": "b64d4d387b86",
   "yield": "HIGH",
   "why": "CED 6.3 angular impulse"
  },
@@ -43,7 +43,7 @@
  },
  {
   "front": "What is the moment of inertia of a solid disk about its center?",
-  "fp": "c233a95d34cb",
+  "fp": "6529a5df9b87",
   "yield": "MEDIUM",
   "why": "Disk vs hoop inertia; values given on exam"
  },
@@ -55,7 +55,7 @@
  },
  {
   "front": "When a spinning skater pulls in their arms, what happens to their rotational kinetic energy?",
-  "fp": "f1da88766e37",
+  "fp": "32c9cad4a19f",
   "yield": "MEDIUM",
   "why": "Skater KE rises; secondary"
  },

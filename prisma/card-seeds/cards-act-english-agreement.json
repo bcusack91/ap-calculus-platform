@@ -2,81 +2,81 @@
  {
   "topicSlug": "act-english-agreement-act",
   "front": "The choices are one verb in different forms, such as 'is / are / was / have been'. What is being tested, and what do you do first?",
-  "back": "Subject-verb agreement. Stop judging by sound and find the subject, then match its number. Your ear checks the nearest noun; the ACT checks the subject."
+  "back": "**Subject-verb agreement: find the subject first, then match its number**\n\nYour ear checks the nearest noun; the ACT checks the subject."
  },
  {
   "topicSlug": "act-english-agreement-act",
   "front": "'The box of old maps in the closets ___ heavy.' Which words do you cross out to find the subject?",
-  "back": "The prepositional phrases 'of old maps' and 'in the closets', plus anything between two commas or two dashes. The subject is never inside a prepositional phrase, so the subject is 'box' and the verb is 'is'."
+  "back": "**Cross out \"of old maps\" and \"in the closets\": the subject is \"box,\" so \"is\"**\n\nThe subject is never inside a prepositional phrase; also skip words between paired commas or dashes."
  },
  {
   "topicSlug": "act-english-agreement-act",
   "front": "'The mayor, along with two aides, ___ at the opening.' Does 'along with' make the subject plural?",
-  "back": "No. Add-on phrases such as 'along with', 'as well as' and 'together with' never make a subject plural; only 'and' does. The subject is 'mayor', so the verb is 'was'."
+  "back": "**No: the subject is \"mayor,\" so \"was\"**\n\n\"Along with,\" \"as well as\" and \"together with\" never make a subject plural; only \"and\" does."
  },
  {
   "topicSlug": "act-english-agreement-act",
   "front": "'There ___ several reasons' and 'Beside the dock ___ two warehouses': where is the subject in each?",
-  "back": "After the verb, in both. 'There' and 'here' are never the subject, so it is 'There are several reasons'. When a sentence opens with a place phrase, turn it around: 'Two warehouses stand beside the dock.'"
+  "back": "**After the verb in both: \"reasons\" and \"warehouses\"**\n\n\"There\" is never the subject; flip a place opener: \"Two warehouses stand beside the dock.\""
  },
  {
   "topicSlug": "act-english-agreement-act",
   "front": "'The size of the crowd and the noise it made ___ a surprise.' Singular or plural verb?",
-  "back": "Plural: 'were'. Two subjects joined by 'and' take a plural verb, even when each half is singular and sits inside a long phrase. Cross out the 'of' phrases to see the 'and'."
+  "back": "**Plural: \"were\"**\n\nTwo subjects joined by \"and\" take a plural verb; cross out the \"of\" phrases to see the \"and.\""
  },
  {
   "topicSlug": "act-english-agreement-act",
   "front": "'Either the two assistants or the professor ___ the room each morning.' Which subject does the verb match?",
-  "back": "The nearer one. With 'or', 'either ... or' and 'neither ... nor', the verb matches the subject closest to it: 'the professor', singular, so 'unlocks'. Only 'and' makes a plural compound subject."
+  "back": "**The nearer one: \"the professor,\" so \"unlocks\"**\n\nWith \"or\" and \"neither ... nor,\" the verb matches the closest subject; only \"and\" makes it plural."
  },
  {
   "topicSlug": "act-english-agreement-act",
   "front": "'The jury ___ reached ___ verdict.' Which verb and which pronoun does a collective noun take?",
-  "back": "Singular for both: 'The jury has reached its verdict.' A collective noun (team, family, committee, band, company, jury, staff) names one group, and the ACT treats it as one thing. Swap in 'it' to check."
+  "back": "**Singular for both: \"The jury has reached its verdict\"**\n\nA collective noun names one group; swap in \"it\" to check."
  },
  {
   "topicSlug": "act-english-agreement-act",
   "front": "Which indefinite pronouns are always singular on the ACT, and which are always plural?",
-  "back": "Singular: each, either, neither, one, and every word ending in -one, -body or -thing. Plural: both, few, many, several. Cross out the 'of' phrase and add 'one' to check: 'Each (of the players) has a locker.'"
+  "back": "**Singular: each, either, neither, one, and words ending in -one, -body or -thing. Plural: both, few, many, several**\n\nCross out the \"of\" phrase: \"Each (of the players) has a locker.\""
  },
  {
   "topicSlug": "act-english-agreement-act",
   "front": "'Neither of the bridges ___ open' and 'Neither the bridge nor the roads ___ open': which verb goes in each?",
-  "back": "'is' and then 'are'. 'Neither of' is always singular (neither one is). With 'neither ... nor', the nearer noun decides, and 'roads' is plural."
+  "back": "**\"Is,\" then \"are\"**\n\n\"Neither of\" is always singular; with \"neither ... nor,\" the nearer noun (\"roads\") decides."
  },
  {
   "topicSlug": "act-english-agreement-act",
   "front": "'The museum, which holds nine thousand paintings, will close ___ east wing.' How do you pick the pronoun?",
-  "back": "Put your finger on the exact noun the pronoun stands for: the museum's wing, one thing, so 'its'. The plural noun in between ('paintings') is the trap. When the noun is far back, pronouns outside the brackets are clues."
+  "back": "**\"Its\": the pronoun stands for the museum, one thing**\n\nThe plural \"paintings\" in between is the trap."
  },
  {
   "topicSlug": "act-english-agreement-act",
   "front": "The bracket holds a pronoun and its verb, and the choices are 'it use / they uses / it uses / they use'. How do you choose?",
-  "back": "Both words must match the antecedent. Check the pronoun first, then the verb: plural 'buses' gives 'they use'. The mixed choices fix one word and break the other."
+  "back": "**Match both words to the antecedent: check the pronoun, then the verb (plural \"buses\" gives \"they use\")**\n\nThe mixed choices fix one word and break the other."
  },
  {
   "topicSlug": "act-english-agreement-act",
   "front": "'When Priya called her aunt, she was at work.' What is wrong with 'she', and what is the fix?",
-  "back": "Two nouns could fit, so 'she' is ambiguous. The fix is a noun ('her aunt'); the same fix works when no noun fits, as in 'At the bakery, they sell out'. If only one noun fits, the pronoun is fine."
+  "back": "**\"She\" is ambiguous (Priya or her aunt); replace it with a noun: \"her aunt\"**\n\nIf only one noun could fit, the pronoun is fine."
  },
  {
   "topicSlug": "act-english-agreement-act",
   "front": "'When hikers reach the summit, you can see three states.' Which pronoun belongs, and how do you tell?",
-  "back": "'they', because the sentence is about hikers, third person plural. Read the pronouns outside the brackets and match them; if a passage uses 'you' throughout, keep 'you'. 'One' pairs only with 'one'."
+  "back": "**\"They\": the sentence is about hikers, third person plural**\n\nMatch the pronouns outside the brackets; keep \"you\" only if the passage uses it throughout."
  },
  {
   "topicSlug": "act-english-agreement-act",
   "front": "'The coach asked Dario and I to carry the nets.' What test picks the right pronoun?",
-  "back": "The drop test: cover 'Dario and' and read what is left. 'The coach asked I' fails, so it is 'me'. It works for subjects too: 'Him and Tessa built the set' fails as 'Him built', so 'He and Tessa'."
+  "back": "**The drop test: cover \"Dario and\"; \"asked I\" fails, so \"me\"**\n\nIt works for subjects too: \"Him built\" fails, so \"He and Tessa built.\""
  },
  {
   "topicSlug": "act-english-agreement-act",
   "front": "'between you and I' and 'Send it to Jo or myself': what is wrong with each?",
-  "back": "After a preposition (to, for, with, between) the pronoun takes the object form: 'between you and me'. 'Myself' only points back to a subject 'I' ('I taught myself') and never replaces I or me: 'to Jo or me'. Formal-sounding is not the same as correct."
+  "back": "**\"Between you and me\" and \"to Jo or me\"**\n\nAfter a preposition use the object form; \"myself\" only points back to a subject \"I.\""
  },
  {
   "topicSlug": "act-english-agreement-act",
   "front": "The choices include 'who' and 'whom'. Which words in the sentence decide between them?",
-  "back": "The words right after the pronoun. A verb next means 'who' (who flew, like 'he flew'); a subject and its verb next means 'whom' (whom the airline hired, like 'hired him'), and so does a preposition before it ('of whom'). Skip an inserted clause such as 'the judges believe' first."
+  "back": "**The words right after it: a verb means \"who\"; a subject plus verb means \"whom\"**\n\nTest with he/him; also use \"whom\" after a preposition, and skip clauses like \"the judges believe.\""
  }
 ]

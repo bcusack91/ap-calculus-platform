@@ -37,13 +37,13 @@
  },
  {
   "front": "What is the negation test?",
-  "fp": "4ab67500471e",
+  "fp": "02b9ebd30e33",
   "yield": "ULTRA_HIGH",
   "why": "Negation test is the core check on every assumption question"
  },
  {
   "front": "Why are assumption answers often the least \"interesting\" choice?",
-  "fp": "9942dead49f3",
+  "fp": "6450bf1954b0",
   "yield": "MEDIUM",
   "why": "Heuristic about answer feel; supporting insight, not a tested step"
  }

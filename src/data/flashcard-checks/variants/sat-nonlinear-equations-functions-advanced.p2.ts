@@ -189,7 +189,7 @@ export const variants: Record<string, CardCheckVariants> = {
       },
     ],
   },
-  [r`$|x - c| \leq r$: which number is the answer — 4 candidates in the choices`]: {
+  [r`$|x - c| \leq r$: which number is the answer; 4 candidates in the choices`]: {
     kind: 'calc',
     more: [
       {

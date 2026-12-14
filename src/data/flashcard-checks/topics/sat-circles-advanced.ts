@@ -26,7 +26,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 2,
     explanation: r`The right side is $r^{2} = 49$, so $r = 7$ and the circumference is $2\pi(7) = 14\pi$. The value $98\pi$ uses $49$ as the radius, $49\pi$ is the area, and $7\pi$ is $\pi r$.`,
   },
-  [r`$(x + 3)^{2} + (y - 4)^{2} = 36$ — what is the center?`]: {
+  [r`$(x + 3)^{2} + (y - 4)^{2} = 36$: what is the center?`]: {
     question: r`In which quadrant of the $xy$-plane is the center of the circle $(x - 5)^{2} + (y + 2)^{2} = 9$?`,
     options: [r`Quadrant II`, r`Quadrant I`, r`Quadrant III`, r`Quadrant IV`],
     correctAnswer: 3,
@@ -56,7 +56,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 3,
     explanation: r`The first arc is $\frac{60}{360}(12\pi) = 2\pi$ and the second is $r\theta = 6 \cdot \frac{\pi}{2} = 3\pi$, so the sum is $5\pi$. The values $3\pi$ and $2\pi$ are single arcs, and $\pi$ is their difference.`,
   },
-  [r`Two parallel chords in a circle — when do you add their distances from the center, and when do you subtract?`]: {
+  [r`Two parallel chords in a circle: when do you add their distances from the center, and when do you subtract?`]: {
     question: r`A round table top has radius $5$ dm. Two parallel straight cuts cross it as chords of lengths $6$ dm and $8$ dm, with the middle of the table between them. How many decimeters apart are the cuts?`,
     options: [r`$7$`, r`$1$`, r`$2$`, r`$4$`],
     correctAnswer: 0,

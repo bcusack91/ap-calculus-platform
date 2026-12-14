@@ -110,13 +110,13 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 3,
     explanation: r`In deep water f = v/λ = 6/12 = 0.5 Hz, and frequency is set by the source, so it is still 0.5 Hz in the shallows. The wavelength adjusts: λ = v/f = 3/0.5 = 6 m. Keeping the wavelength at 12 m and halving the frequency holds the wrong quantity fixed, keeping both breaks v = fλ, and doubling the frequency has no cause.`,
   },
-  [r`Sound travels fastest in:`]: {
+  [r`In which type of medium does sound travel fastest?`]: {
     question: r`A worker strikes one end of a long steel pipe that is full of water. A listener at the far end, with one ear against the pipe, hears three separate sounds. In what order do they arrive?`,
     options: [r`through the air, then the water, then the steel`, r`through the steel, then the water, then the air`, r`through the water, then the steel, then the air`, r`through the steel, then the air, then the water`],
     correctAnswer: 1,
     explanation: r`Sound travels fastest in solids, slower in liquids and slowest in gases, because stiffness outweighs density. So the steel-borne sound arrives first, then the water-borne, then the air-borne. Putting air first assumes that the least dense medium is the fastest, and the other orders misplace the liquid.`,
   },
-  [r`A standing wave forms when:`]: {
+  [r`Under what conditions does a standing wave form?`]: {
     question: r`A speaker faces a hard wall and plays one steady tone. A microphone moved slowly between the speaker and the wall finds fixed quiet spots with loud spots midway between them. What produces this pattern?`,
     options: [r`the tone overlapping its own reflection travelling back`, r`the tone overlapping a second tone of slightly higher pitch`, r`the tone being absorbed by the air at regular distances`, r`the tone changing frequency as it approaches the wall`],
     correctAnswer: 0,

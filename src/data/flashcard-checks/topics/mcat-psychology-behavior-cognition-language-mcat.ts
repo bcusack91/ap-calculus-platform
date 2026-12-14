@@ -56,25 +56,25 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 1,
     explanation: r`She cannot see the coin as anything other than its conventional use, which is functional fixedness. Confirmation bias and belief perseverance concern how evidence for a belief is handled, and no belief is being tested here. Means-end analysis is a problem-solving strategy of setting subgoals, not a barrier to seeing a new use for an object.`,
   },
-  [r`Gardner's theory proposes:`]: {
+  [r`What does Gardner's theory of intelligence propose?`]: {
     question: r`A dancer scores in the average range on verbal and logical tests yet has extraordinary control of her body in space. A theorist argues that her skill is an intelligence in its own right, largely independent of her verbal and logical abilities. Whose view is this?`,
     options: [r`Spearman's theory of general intelligence`, r`Sternberg's triarchic theory of intelligence`, r`Gardner's theory of multiple intelligences`, r`Cattell's fluid and crystallized abilities`],
     correctAnswer: 2,
     explanation: r`Gardner proposed several relatively independent intelligences, including bodily-kinesthetic, so a dancer can be highly intelligent in one and average in others. Spearman's g predicts that abilities rise and fall together. Sternberg's three components are analytical, creative and practical, and Cattell's split is about novel reasoning versus stored knowledge, neither of which names bodily skill.`,
   },
-  [r`Belief perseverance is:`]: {
+  [r`What is belief perseverance?`]: {
     question: r`Students read two invented case studies suggesting that risk-takers make better firefighters. They are then told, and accept, that the case studies were made up for the experiment. If belief perseverance occurs, what will a later questionnaire show?`,
     options: [r`They now rate cautious people as better firefighters than a control group does`, r`Their ratings return to match those of a control group that read no cases`, r`They still rate risk-takers as better firefighters than a control group does`, r`They rate risk-takers higher only if they are shown new genuine case studies`],
     correctAnswer: 2,
     explanation: r`Belief perseverance means a belief survives after its supporting evidence is discredited, so the students keep favoring risk-takers even though they accept the cases were fake. Ratings that return to the control level would show the belief was dropped, and a swing toward cautious people would be overcorrection. Needing new genuine evidence is ordinary updating, not perseverance.`,
   },
-  [r`The Flynn effect describes:`]: {
+  [r`What does the Flynn effect describe?`]: {
     question: r`An intelligence test was normed in 1980 so that the average score was 100. Today it is given, with the 1980 norms unchanged, to a representative sample of adults. What average score is expected, and why?`,
     options: [r`Below 100, because raw performance has fallen across generations since 1980`, r`Exactly 100, because the average IQ score is fixed at 100 by its definition`, r`Above 100, because raw performance has risen across generations since 1980`, r`Above 100, because genes for high intelligence have spread widely since 1980`],
     correctAnswer: 2,
     explanation: r`The Flynn effect is the rise in average test performance across generations, so a modern sample scored against old norms averages above 100. The average is only 100 against the current norms, which is why tests are renormed. The gain is attributed to nutrition, schooling and test familiarity, not to genetic change, which is far too slow.`,
   },
-  [r`A mental set is:`]: {
+  [r`What is a mental set in problem solving?`]: {
     question: r`A technician fixed the last ten faulty printers by reinstalling the driver. The eleventh printer simply has a loose cable, but he reinstalls the driver three times before looking at the cable. Which statement best describes his approach?`,
     options: [r`Functional fixedness: he could only see the cable in its one conventional use`, r`A mental set: it worked while the faults repeated and failed when they changed`, r`An algorithm: it tests every possible fault in turn and so must find the cause`, r`Hindsight bias: he now believes the ten earlier faults were obvious all along`],
     correctAnswer: 1,
@@ -86,13 +86,13 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`The words and sounds are right and the meaning is recoverable, but the order violates the rules for building a sentence, which is syntax. Semantics would be at fault if the words carried the wrong meaning. Pragmatics covers use in social context, such as tone or turn-taking, and phonology covers the sounds, which she produced correctly.`,
   },
-  [r`Crystallized intelligence tends to:`]: {
+  [r`How does crystallized intelligence tend to change with age?`]: {
     question: r`A longitudinal study tests the same healthy adults at age 25 and again at age 65. On which measure are their age-65 scores most likely to be as high as or higher than their age-25 scores?`,
     options: [r`A test of defining uncommon vocabulary words`, r`A timed test of unfamiliar matrix patterns`, r`A timed test of digit-symbol coding speed`, r`A test of repeating digit strings backwards`],
     correctAnswer: 0,
     explanation: r`Vocabulary is accumulated knowledge, which is crystallized intelligence, and it stays stable or keeps growing across adulthood. Novel matrix patterns, coding speed and backward digit span all depend on fluid reasoning, processing speed or working memory, which decline with age.`,
   },
-  [r`Broca's area damage produces:`]: {
+  [r`What kind of language deficit does damage to Broca's area produce?`]: {
     question: r`A neurosurgeon must remove a tumor from the left inferior frontal gyrus and warns the patient about the most likely language deficit. Which description should she give?`,
     options: [r`Smooth, meaningless speech with poor understanding`, r`Halting, effortful speech with good understanding`, r`Smooth, sensible speech with failed repetition`, r`Slurred, weak speech with normal sentence form`],
     correctAnswer: 1,
@@ -158,7 +158,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 2,
     explanation: r`Outcome knowledge inflates how predictable an event seems in advance, which is hindsight bias, and it makes fair review of past decisions difficult. The board held no earlier hypothesis that it then searched to confirm, no evidence was discredited, and no starting number was supplied, so the other three terms do not fit.`,
   },
-  [r`A child who once said 'went' now says 'goed' — {{c1::overregularization}}, evidence children extract grammatical {{c2::rules}}, not just imitations.`]: {
+  [r`A child who once said 'went' now says 'goed': {{c1::overregularization}}, evidence children extract grammatical {{c2::rules}}, not just imitations.`]: {
     question: r`A 3-year-old who used to say "feet" and "mice" now says "foots" and "mouses", forms she has almost certainly never heard an adult produce. What does this change show?`,
     options: [r`She is imitating plural forms that she heard adults produce`, r`She has extracted a plural rule and is applying it too widely`, r`She has lost the earlier forms through lack of reinforcement`, r`She has passed the sensitive period for learning word forms`],
     correctAnswer: 1,
@@ -260,19 +260,19 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 1,
     explanation: r`Fixing on one salient dimension, length, while ignoring another, spacing, is centration, and it produces the failure to conserve number in the preoperational stage. Egocentrism concerns other people's viewpoints and animism concerns giving life to objects, and neither is involved. Assimilation is a general learning process, not the specific limit shown here.`,
   },
-  [r`A toddler calls a zebra 'horse' — {{c1::assimilation}} into an existing schema; revising the schema to add zebras is {{c2::accommodation}}.`]: {
+  [r`A toddler calls a zebra 'horse': {{c1::assimilation}} into an existing schema; revising the schema to add zebras is {{c2::accommodation}}.`]: {
     question: r`A child's idea of a bird is "an animal that flies". At the zoo she insists a penguin "is not a bird". After a keeper explains, she changes her idea to "an animal with feathers, and some of them do not fly". What is this final step called, and why?`,
     options: [r`Accommodation, because the schema itself was revised`, r`Assimilation, because the schema itself was revised`, r`Accommodation, because the schema was left unchanged`, r`Assimilation, because the schema was left unchanged`],
     correctAnswer: 0,
     explanation: r`Changing a schema so that it fits new information is accommodation. Assimilation would be fitting the new case into the existing schema without altering it. Her definition of a bird changed, so the options saying the schema was left unchanged are wrong, and calling a revised schema assimilation confuses the two terms.`,
   },
-  [r`Judging category membership by resemblance while ignoring category frequency — {{c1::base rate neglect}}, via the {{c2::representativeness}} heuristic.`]: {
+  [r`Judging category membership by resemblance while ignoring category frequency: {{c1::base rate neglect}}, via the {{c2::representativeness}} heuristic.`]: {
     question: r`In a town, 95 of every 100 workers are farmers and 5 are pilots. A resident is described as calm under pressure, fond of travel and usually wearing aviator sunglasses. Most people say he is probably a pilot. What information are they failing to use, and which heuristic displaces it?`,
     options: [r`The 95-to-5 base rate, displaced by availability`, r`The 95-to-5 base rate, displaced by representativeness`, r`The personal description, displaced by representativeness`, r`The personal description, displaced by availability`],
     correctAnswer: 1,
     explanation: r`With farmers outnumbering pilots 19 to 1, the prior odds should dominate, but people judge by how well the description resembles a pilot. That is base rate neglect produced by the representativeness heuristic. Availability is about ease of recalling examples, and the description is the information they overuse, not the information they ignore.`,
   },
-  [r`Trace the language timeline: cooing, babbling, first words, telegraphic speech — and what happens to babbling around 9-10 months?`]: {
+  [r`Trace the language timeline: cooing, babbling, first words, telegraphic speech; and what happens to babbling around 9-10 months?`]: {
     question: r`A typically developing child says things like "more juice" and "daddy go" but does not yet produce longer sentences. About how old is the child, and what is this stage called?`,
     options: [r`About 12 months; telegraphic speech`, r`About 24 months; canonical babbling`, r`About 6 months; canonical babbling`, r`About 24 months; telegraphic speech`],
     correctAnswer: 3,
@@ -314,7 +314,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 3,
     explanation: r`Heritability describes how much of the variation within one population, in its own environment, is linked to genetic variation. It says nothing about why two groups differ on average, and here the famine could account for the whole gap. The 90 and 10 percent answers and the "mostly genetic" answer all apply a within-group figure to a between-group difference.`,
   },
-  [r`Continuing a failing project because 'we've already invested so much' — name the fallacy and the normative rule it violates.`]: {
+  [r`Continuing a failing project because 'we've already invested so much': name the fallacy and the normative rule it violates.`]: {
     question: r`A man paid 80 dollars for a non-refundable concert ticket. On the night he has the flu, it is snowing, and he would much prefer to stay home, but he goes "so the 80 dollars is not wasted". Name the error and the rule a rational decision should follow.`,
     options: [r`Sunk cost fallacy; the money already paid should count the most`, r`Gambler's fallacy; only future costs and benefits should count`, r`Sunk cost fallacy; only future costs and benefits should count`, r`Gambler's fallacy; the money already paid should count the most`],
     correctAnswer: 2,
@@ -326,7 +326,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 1,
     explanation: r`One standard deviation above the mean is 100 + 15 = 115. If 68 percent lie between 85 and 115, the remaining 32 percent are split equally between the two tails, so about 16 percent score above 115. Answering 32 percent forgets to halve the tails, 130 is two standard deviations above, and 110 uses a standard deviation of 10.`,
   },
-  [r`A scale reads five pounds heavy every single time. It is {{c1::reliable}} but not {{c2::valid}}, showing reliability is necessary but not sufficient.`]: {
+  [r`A scale reads five pounds heavy every single time. It is {{c1::reliable}} but not {{c2::valid}}, showing the first property is necessary but not sufficient for the second.`]: {
     question: r`A new "leadership" questionnaire gives each person almost the same score when it is retaken a month later. However, the scores do not predict any leadership behavior and instead track reading ability. How should the questionnaire be described?`,
     options: [r`It is reliable but it is not valid`, r`It is valid but it is not reliable`, r`It is both reliable and valid`, r`It is neither reliable nor valid`],
     correctAnswer: 0,

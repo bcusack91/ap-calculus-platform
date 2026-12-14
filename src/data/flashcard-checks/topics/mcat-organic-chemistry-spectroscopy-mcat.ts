@@ -338,7 +338,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 2,
     explanation: r`A vibration absorbs IR only if it changes the dipole moment. In trans-3-hexene the two ends of the double bond are identical and opposite, so stretching it changes no dipole and the band is absent. The other three have unsymmetrically substituted C=C bonds (a terminal CH₂ at one end), so their stretches change the dipole and absorb.`,
   },
-  [r`Two sharp peaks near 3300 $cm^{-1}$ - what functional group?`]: {
+  [r`Two sharp peaks near 3300 $\text{cm}^{-1}$ - what functional group?`]: {
     question: r`Butanenitrile is reduced with LiAlH₄ to 1-butanamine. What should the product's IR spectrum show above 3000 cm⁻¹?`,
     options: [
       r`One fairly sharp peak near 3300–3400 cm⁻¹`,
@@ -470,7 +470,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`Carbonyl carbons fall at 160–220 ppm, with acids, esters and amides at 160–185 ppm, so 171 ppm is an ester carbonyl (the data fit ethyl acetate). Ketone and aldehyde carbonyls are farther downfield at 190–220 ppm, aromatic carbons lie at 100–150 ppm, and an sp³ carbon on oxygen is the 60 ppm signal.`,
   },
-  [r`IR shows 1710 $cm^{-1}$ with no O-H; H-NMR is a single 6H singlet at 2.1 ppm. Identify it.`]: {
+  [r`IR shows 1710 $\text{cm}^{-1}$ with no O-H; H-NMR is a single 6H singlet at 2.1 ppm. Identify it.`]: {
     question: r`A compound C₅H₁₀O has an IR band at 1715 cm⁻¹ and no O–H band. Its ¹H NMR spectrum has only two signals: 2.4 ppm (4H, quartet) and 1.05 ppm (6H, triplet). Identify it.`,
     options: [
       r`3-Pentanone`,
@@ -481,7 +481,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`Two signals for ten protons means a symmetric molecule: two equivalent ethyl groups on a ketone carbonyl, which is 3-pentanone. 2-Pentanone is unsymmetric and would show a 3H singlet near 2.1 ppm plus a propyl pattern. Both aldehydes would show a 1H signal near 9.7 ppm, which is absent.`,
   },
-  [r`IR 1735 $cm^{-1}$; H-NMR 3H triplet, 2H quartet at 4.1 ppm, 3H singlet at 2.0 ppm. What is it?`]: {
+  [r`IR 1735 $\text{cm}^{-1}$; H-NMR 3H triplet, 2H quartet at 4.1 ppm, 3H singlet at 2.0 ppm. What is it?`]: {
     question: r`An ester has an IR band at 1735 cm⁻¹ and these ¹H NMR signals: 5.0 ppm (1H, septet), 2.0 ppm (3H, singlet), 1.2 ppm (6H, doublet). Identify it.`,
     options: [
       r`Propyl acetate`,
@@ -503,7 +503,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 1,
     explanation: r`The solvent is present in vast excess, so the one proton of CHCl₃ gives an enormous singlet near 7.26 ppm that dwarfs the sample; deuterium does not appear in the proton spectrum, which is why CDCl₃ is used. The CHCl₃ peak is not near 0 ppm. Exchange removing O–H and N–H signals is what D₂O does, and chlorine does not block proton signals.`,
   },
-  [r`Alcohol O-H stretches near {{c1::3200-3600}} $cm^{-1}$; carboxylic acid O-H spans {{c1::2500-3300}} $cm^{-1}$.`]: {
+  [r`Alcohol O-H stretches near {{c1::3200-3600}} $\text{cm}^{-1}$; carboxylic acid O-H spans {{c1::2500-3300}} $\text{cm}^{-1}$.`]: {
     question: r`A spectrum shows a broad band from 3200 to 3600 cm⁻¹, clean sp³ C–H bands just below 3000 cm⁻¹, and a strong band at 1715 cm⁻¹. A student proposes a carboxylic acid. What is the best assessment?`,
     options: [
       r`Likely: an acid O–H sits at 3200–3600 cm⁻¹ and stays clear of the C–H bands`,
@@ -547,7 +547,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 1,
     explanation: r`Ring strain stiffens the carbonyl and raises its frequency (about 1745 cm⁻¹), an ordinary ketone sits near 1715 cm⁻¹, and conjugation gives the C=O some single-bond character and lowers it (about 1685 cm⁻¹). The reversed order swaps both effects, and the other two orders get one effect right but place the conjugated or the strained ketone on the wrong side of 3-pentanone.`,
   },
-  [r`A sharp narrow peak near {{c1::2250}} $cm^{-1}$ indicates a {{c1::nitrile, $C\equiv N$}}.`]: {
+  [r`A sharp narrow peak near {{c1::2250}} $\text{cm}^{-1}$ indicates a {{c1::nitrile, $C\equiv N$}}.`]: {
     question: r`1-Bromobutane is heated with NaCN, and substitution gives pentanenitrile. Which new IR band confirms the product?`,
     options: [
       r`A sharp band near 1650 cm⁻¹`,

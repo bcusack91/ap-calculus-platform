@@ -96,7 +96,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 2,
     explanation: r`Viruses have no metabolic enzymes and no ribosomes, so nutrients alone cannot support them and new particles appear only inside a host cell. Warming changes nothing without cells, the particles do carry a genome, and inactivation is not needed to explain the result since even fully infectious virions behave this way outside cells.`,
   },
-  [r`Viral capsid symmetry is commonly:`]: {
+  [r`What symmetries do viral capsids commonly have?`]: {
     question: r`Two capsids are described. One is a long rod in which identical protein subunits spiral around the genome; the other is a near-sphere with twenty triangular faces. Which pair of symmetries is this?`,
     options: [
       r`Icosahedral for the rod and helical for the near-sphere`,
@@ -118,7 +118,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 1,
     explanation: r`A negative-sense strand cannot be read by ribosomes and no host enzyme copies RNA from an RNA template, so the particle has to deliver an RNA-dependent RNA polymerase. A positive-sense genome is translated first and the cell then makes that polymerase from viral mRNA, while both DNA genomes can be handled by host nuclear polymerases.`,
   },
-  [r`The central dogma describes flow of information as:`]: {
+  [r`According to the central dogma, in what direction does genetic information flow?`]: {
     question: r`Inside an infected cell, a viral enzyme is found making a DNA strand using an RNA molecule as the template. How does this step relate to the usual flow of genetic information?`,
     options: [
       r`It is the normal route that the central dogma describes`,
@@ -129,7 +129,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 3,
     explanation: r`The central dogma runs DNA to RNA to protein, so building DNA on an RNA template runs backwards and is the retroviral exception carried out by reverse transcriptase. Normal chromosome copying uses a DNA template, and translation reads mRNA directly without any DNA being made first, so none of the other descriptions fits this reaction.`,
   },
-  [r`Viroids differ from viruses in that viroids:`]: {
+  [r`How do viroids differ structurally from viruses?`]: {
     question: r`An infectious agent recovered from a diseased plant turns out to be a small circle of RNA and nothing else. Compared with a virus particle, what does this agent lack?`,
     options: [
       r`A protein capsid surrounding its nucleic acid`,
@@ -140,7 +140,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`A viroid is naked RNA with no coat, so the missing feature compared with a virion is the protein capsid. It plainly does have a copyable nucleic acid, and that nucleic acid is one kind, RNA, just as in a virus. Like viruses, viroids still depend completely on a host cell, so independence from a host is not the distinction.`,
   },
-  [r`Operons are characteristic of:`]: {
+  [r`In which type of organism are operons characteristic?`]: {
     question: r`A single messenger RNA is found to carry three protein-coding genes in a row, all turned on and off together by one upstream control region. In which kind of cell is that arrangement expected?`,
     options: [
       r`A human liver cell, where genes share one control region`,
@@ -151,7 +151,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 1,
     explanation: r`One transcript carrying several genes under a shared control region is an operon, and operons are a prokaryotic arrangement. Eukaryotic cells, whether human, yeast or plant, regulate and transcribe genes individually, so each gene gets its own promoter and its own mRNA even when the products act in the same pathway.`,
   },
-  [r`The lysogenic viral cycle differs from lytic because the virus:`]: {
+  [r`How does a virus in the lysogenic cycle differ from one in the lytic cycle?`]: {
     question: r`A bacterial strain's chromosome is found to contain a complete set of phage genes, yet the culture releases no virus particles and grows at its normal rate. What best describes the state of that phage genome?`,
     options: [
       r`Present as free circles in the cytoplasm and actively read`,
@@ -162,7 +162,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 2,
     explanation: r`Phage genes sitting in the chromosome with no particle production and normal growth describe a prophage whose lytic genes are repressed. Free circles being actively read or capsids already assembled would mean particles and eventual lysis, and degraded fragments would not keep a complete gene set that passes to every descendant.`,
   },
-  [r`Bacterial conjugation transfers DNA via:`]: {
+  [r`By what mechanism does bacterial conjugation transfer DNA?`]: {
     question: r`Gene transfer between two bacterial strains stops completely when the strains are kept apart by a filter that blocks whole cells but lets free DNA and virus particles pass. Which mechanism was responsible?`,
     options: [
       r`Transformation, by uptake of DNA released into the medium`,

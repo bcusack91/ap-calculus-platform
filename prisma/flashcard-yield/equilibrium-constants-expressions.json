@@ -1,7 +1,7 @@
 [
  {
   "front": "For the general reaction $aA + bB \\rightleftharpoons cC + dD$, what is the equilibrium expression $K_c$?",
-  "fp": "c4cf2241d28e",
+  "fp": "b3f2bc8d4fe1",
   "yield": "ULTRA_HIGH",
   "why": "CED 7.3 Kc expression; tested every exam"
  },
@@ -19,7 +19,7 @@
  },
  {
   "front": "What is $K_c$ vs $K_p$?",
-  "fp": "d28f63e72ef4",
+  "fp": "9b633af83f52",
   "yield": "HIGH",
   "why": "CED 7.3 Kc vs Kp distinction; conversion dropped (R29)"
  },
@@ -31,19 +31,19 @@
  },
  {
   "front": "Which species are left out of an equilibrium constant expression?",
-  "fp": "87a414edad75",
+  "fp": "6aee3d9b6fca",
   "yield": "HIGH",
   "why": "CED 7.3 species omitted from K"
  },
  {
   "front": "Write the $K_p$ expression for $2SO_2(g) + O_2(g) \\rightleftharpoons 2SO_3(g)$.",
-  "fp": "930e50be95b0",
+  "fp": "633359c5d814",
   "yield": "HIGH",
   "why": "CED 7.3 writing Kp"
  },
  {
   "front": "Write the equilibrium constant expression $K_c$ for $N_2(g) + 3H_2(g) \\rightleftharpoons 2NH_3(g)$.",
-  "fp": "ed05093c80fa",
+  "fp": "59183d205c6b",
   "yield": "MEDIUM",
   "why": "Restates Kc-writing card"
  }

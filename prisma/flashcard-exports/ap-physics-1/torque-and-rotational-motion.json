@@ -2,7 +2,7 @@
  {
   "topicSlug": "angular-momentum",
   "front": "A merry-go-round with moment of inertia $I$ spins at angular speed $\\omega$. A child climbs on, doubling the moment of inertia to $2I$. What is the new angular speed?",
-  "back": "No external torque acts about the axis, so $L$ is conserved: $I\\omega = 2I\\omega_f$, giving $\\omega_f = \\omega/2$ — half the original angular speed.",
+  "back": "No external torque acts about the axis, so $L$ is conserved: $I\\omega = 2I\\omega_f$, giving $\\omega_f = \\omega/2$; half the original angular speed.",
   "hint": "L initial = L final if no external torques"
  },
  {
@@ -20,7 +20,7 @@
  {
   "topicSlug": "angular-momentum",
   "front": "How does a net torque change a rigid body's angular momentum?",
-  "back": "$\\tau_{net} = \\frac{\\Delta L}{\\Delta t}$, so angular impulse equals the change in angular momentum: $\\tau_{net}\\Delta t = \\Delta L$. Units of $L$ are $\\text{kg} \\cdot \\text{m}^2/\\text{s}$.",
+  "back": "$\\tau_{net} = \\frac{\\Delta L}{\\Delta t}$, so angular impulse equals the change in angular momentum: $\\tau_{net}\\Delta t = \\Delta L$. Units of $\\text{L}$ are $\\text{kg} \\cdot \\text{m}^2/\\text{s}$.",
   "hint": "I times omega"
  },
  {
@@ -44,7 +44,7 @@
  {
   "topicSlug": "angular-momentum",
   "front": "What is the moment of inertia of a solid disk about its center?",
-  "back": "$I = \\frac{1}{2}mr^2$, about the central axis perpendicular to the face. A hoop of the same mass and radius has $I = mr^2$ — twice as hard to angularly accelerate, because its mass sits farther from the axis.",
+  "back": "$I = \\frac{1}{2}mr^2$, about the central axis perpendicular to the face. A hoop of the same mass and radius has $I = mr^2$: twice as hard to angularly accelerate, because its mass sits farther from the axis.",
   "hint": "Half m r squared"
  },
  {
@@ -56,7 +56,7 @@
  {
   "topicSlug": "angular-momentum",
   "front": "When a spinning skater pulls in their arms, what happens to their rotational kinetic energy?",
-  "back": "It increases. With $L$ constant, $KE_{rot} = \\frac{L^2}{2I}$, so a smaller $I$ means larger $KE$ — the extra energy comes from the work the skater does pulling their arms inward.",
+  "back": "It increases. With $L$ constant, $KE_{rot} = \\frac{L^2}{2I}$, so a smaller $I$ means larger $KE$: the extra energy comes from the work the skater does pulling their arms inward.",
   "hint": "Conservation of angular momentum"
  },
  {
@@ -86,7 +86,7 @@
  {
   "topicSlug": "rotational-kinematics",
   "front": "How are angular and linear quantities related?",
-  "back": "$s = r\\theta$ (arc length), $v = r\\omega$ (tangential speed), $a_t = r\\alpha$. Each linear quantity is the radius times its angular counterpart — valid only with angles in radians.",
+  "back": "$s = r\\theta$ (arc length), $v = r\\omega$ (tangential speed), $a_t = r\\alpha$. Each linear quantity is the radius times its angular counterpart: valid only with angles in radians.",
   "hint": "Multiply by r"
  },
  {

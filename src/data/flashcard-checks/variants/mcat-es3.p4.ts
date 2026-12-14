@@ -40,19 +40,19 @@ export const variants: Record<string, CardCheckVariants> = {
         question: r`In an accelerator, a proton passes point P, where its electric potential energy is 7.0 × 10⁻¹⁸ J. Later, at point Q, its potential energy is 2.0 × 10⁻¹⁸ J and its kinetic energy is 9.0 × 10⁻¹⁸ J. Only electric forces act. What was its kinetic energy at P?`,
         options: [r`4.0 × 10⁻¹⁸ J`, r`1.4 × 10⁻¹⁷ J`, r`1.8 × 10⁻¹⁷ J`, r`2.0 × 10⁻¹⁸ J`],
         correctAnswer: 0,
-        explanation: r`KE_P + U_P = KE_Q + U_Q, so KE_P = 9.0 + 2.0 − 7.0 = 4.0 × 10⁻¹⁸ J. 1.4 × 10⁻¹⁷ J swaps the two potential energies, and 1.8 × 10⁻¹⁷ J adds all three numbers. 2.0 × 10⁻¹⁸ J subtracts the potential energy at P but forgets to add the one at Q.`,
+        explanation: r`$\text{KE}_P$ + $U_P$ = $\text{KE}_Q$ + $U_Q$, so $\text{KE}_P$ = 9.0 + 2.0 − 7.0 = 4.0 × 10⁻¹⁸ J. 1.4 × 10⁻¹⁷ J swaps the two potential energies, and 1.8 × 10⁻¹⁷ J adds all three numbers. 2.0 × 10⁻¹⁸ J subtracts the potential energy at P but forgets to add the one at Q.`,
       },
       {
         question: r`In a Millikan-style chamber, a charged oil drop starts with 2.0 μJ of kinetic energy. At a later point it has 8.0 μJ of kinetic energy and 1.0 μJ of electric potential energy, with only electric forces doing work. What was its electric potential energy at the start?`,
         options: [r`5.0 μJ`, r`11 μJ`, r`−7.0 μJ`, r`7.0 μJ`],
         correctAnswer: 3,
-        explanation: r`KE_i + U_i = KE_f + U_f, so U_i = 8.0 + 1.0 − 2.0 = 7.0 μJ: the drop gained 6.0 μJ of kinetic energy while its potential energy fell by 6.0 μJ. 5.0 μJ subtracts the final potential energy instead of adding it, and 11 μJ adds all three numbers. −7.0 μJ has the right size but the wrong sign.`,
+        explanation: r`$\text{KE}_i$ + $U_i$ = $\text{KE}_f$ + $U_f$, so $U_i$ = 8.0 + 1.0 − 2.0 = 7.0 μJ: the drop gained 6.0 μJ of kinetic energy while its potential energy fell by 6.0 μJ. 5.0 μJ subtracts the final potential energy instead of adding it, and 11 μJ adds all three numbers. −7.0 μJ has the right size but the wrong sign.`,
       },
       {
         question: r`An alpha particle in a detector has 2.0 keV of kinetic energy at point A, where its electric potential energy is 5.0 keV. At point B its electric potential energy is 1500 eV. With only electric forces acting, what is its kinetic energy at B?`,
         options: [r`8.5 keV`, r`5.5 keV`, r`3.5 keV`, r`0.5 keV`],
         correctAnswer: 1,
-        explanation: r`Put everything in keV: 1500 eV = 1.5 keV. The total is 2.0 + 5.0 = 7.0 keV, so KE_B = 7.0 − 1.5 = 5.5 keV. 8.5 keV adds the potential energy at B instead of subtracting it, 3.5 keV forgets the starting kinetic energy, and 0.5 keV forgets the starting potential energy.`,
+        explanation: r`Put everything in keV: 1500 eV = 1.5 keV. The total is 2.0 + 5.0 = 7.0 keV, so $\text{KE}_B$ = 7.0 − 1.5 = 5.5 keV. 8.5 keV adds the potential energy at B instead of subtracting it, 3.5 keV forgets the starting kinetic energy, and 0.5 keV forgets the starting potential energy.`,
       },
       {
         question: r`An ion in a vacuum starts with 1.0 μJ of kinetic energy. Between two points its electric potential energy falls by 3.0 μJ, and only electric forces act. By what factor does its kinetic energy grow?`,
@@ -78,7 +78,7 @@ export const variants: Record<string, CardCheckVariants> = {
         explanation: r`ΔV = 30 − (−120) = +150 V, so ΔKE = −qΔV = −(−e)(+150 V) = +150 eV: a negative charge speeds up toward higher potential. −150 eV drops one of the two minus signs. +90 eV and −90 eV subtract 30 from 120 instead of finding the full difference between −120 V and +30 V.`,
       },
       {
-        question: r`An alpha particle (charge +2e) loses 90 eV of kinetic energy as it moves from point X to point Y, with only the electric force acting. What is the potential difference V_Y − V_X?`,
+        question: r`An alpha particle (charge +2e) loses 90 eV of kinetic energy as it moves from point X to point Y, with only the electric force acting. What is the potential difference $V_Y$ − $V_X$?`,
         options: [r`+90 V`, r`−45 V`, r`+180 V`, r`+45 V`],
         correctAnswer: 3,
         explanation: r`ΔKE = −qΔV, so ΔV = −ΔKE/q = −(−90 eV)/(2e) = +45 V: a positive charge slows when it moves to higher potential. −45 V loses the minus sign in ΔKE = −qΔV. +90 V forgets the double charge, and +180 V multiplies by the charge instead of dividing.`,
@@ -218,7 +218,7 @@ export const variants: Record<string, CardCheckVariants> = {
     kind: 'calc',
     more: [
       {
-        question: r`In an electron-beam welder, electrons start from rest and are accelerated through 2.5 kV. About how fast are they moving? (e = 1.6 × 10⁻¹⁹ C, m_e = 9.1 × 10⁻³¹ kg)`,
+        question: r`In an electron-beam welder, electrons start from rest and are accelerated through 2.5 kV. About how fast are they moving? (e = 1.6 × 10⁻¹⁹ C, $m_e$ = 9.1 × 10⁻³¹ kg)`,
         options: [r`8.8 × 10¹⁴ m/s`, r`2.1 × 10⁷ m/s`, r`9.4 × 10⁵ m/s`, r`3.0 × 10⁷ m/s`],
         correctAnswer: 3,
         explanation: r`v = √(2eΔV/m) = √(2 × 1.6 × 10⁻¹⁹ × 2500 / 9.1 × 10⁻³¹) = √(8.8 × 10¹⁴) ≈ 3.0 × 10⁷ m/s. 8.8 × 10¹⁴ m/s forgets the square root, and 2.1 × 10⁷ m/s drops the 2. 9.4 × 10⁵ m/s uses 2.5 V instead of 2500 V.`,
@@ -245,7 +245,7 @@ export const variants: Record<string, CardCheckVariants> = {
         question: r`In a mass spectrometer, ion Y has twice the charge and 8 times the mass of ion X. Both start from rest and cross the same potential difference. How does Y's final speed compare with X's?`,
         options: [r`1/4 as fast`, r`2 times as fast`, r`4 times as fast`, r`1/2 as fast`],
         correctAnswer: 3,
-        explanation: r`v = √(2|q||ΔV|/m), so v_Y/v_X = √(2/8) = √(1/4) = 1/2. "1/4 as fast" forgets the square root. "2 times" and "4 times as fast" put the mass on top, as if a heavier ion were faster.`,
+        explanation: r`v = √(2|q||ΔV|/m), so $v_Y$/$v_X$ = √(2/8) = √(1/4) = 1/2. "1/4 as fast" forgets the square root. "2 times" and "4 times as fast" put the mass on top, as if a heavier ion were faster.`,
       },
       {
         question: r`In a lab accelerator, a charged pollen grain of mass 2.0 μg carrying 1.0 × 10⁻¹¹ C starts from rest and crosses 400 V. What is its final speed? (1 μg = 10⁻⁹ kg)`,
@@ -259,7 +259,7 @@ export const variants: Record<string, CardCheckVariants> = {
     kind: 'concept',
     more: [
       {
-        question: r`A proton and an electron each start from rest and cross the same potential difference. Which pair of ratios, electron to proton, is closest? (m_p/m_e ≈ 1836, √1836 ≈ 43)`,
+        question: r`A proton and an electron each start from rest and cross the same potential difference. Which pair of ratios, electron to proton, is closest? ($m_p$/$m_e$ ≈ 1836, √1836 ≈ 43)`,
         options: [
           r`KE ratio 1; speed ratio 43`,
           r`KE ratio 1; speed ratio 1836`,
@@ -371,7 +371,7 @@ export const variants: Record<string, CardCheckVariants> = {
         question: r`A 1.0 g glider with charge +2.0 μC coasts at 20 m/s along an air track aimed at a +5.0 μC charge fixed at the track's end, starting far from it. What is the smallest separation it reaches? (k = 9.0 × 10⁹ N·m²/C²)`,
         options: [r`0.22 m`, r`0.67 m`, r`0.45 m`, r`2.2 m`],
         correctAnswer: 2,
-        explanation: r`KE = ½(0.0010)(20)² = 0.20 J, and at closest approach all of it is potential energy: r_min = kq₁q₂/KE = (9.0 × 10⁹)(1.0 × 10⁻¹¹)/0.20 = 0.090/0.20 = 0.45 m. 0.22 m drops the ½ in the kinetic energy. 0.67 m treats the energy as kq₁q₂/r², and 2.2 m divides the energy by kq₁q₂.`,
+        explanation: r`KE = ½(0.0010)(20)² = 0.20 J, and at closest approach all of it is potential energy: $r_{\text{min}}$ = kq₁q₂/KE = (9.0 × 10⁹)(1.0 × 10⁻¹¹)/0.20 = 0.090/0.20 = 0.45 m. 0.22 m drops the ½ in the kinetic energy. 0.67 m treats the energy as kq₁q₂/r², and 2.2 m divides the energy by kq₁q₂.`,
       },
       {
         question: r`A small ball carrying +4.0 μC is fired from far away straight at a fixed +2.0 μC charge. How much kinetic energy must it start with to get within 0.20 m of the fixed charge? (k = 9.0 × 10⁹ N·m²/C²)`,
@@ -386,22 +386,22 @@ export const variants: Record<string, CardCheckVariants> = {
         explanation: r`At 0.36 m, U = (9.0 × 10⁹)(4.0 × 10⁻¹²)/0.36 = 0.036/0.36 = 0.10 J, so ½mv² = 0.10 J and v = √(2 × 0.10/0.0080) = √25 = 5.0 m/s. 3.5 m/s drops the 2, and 25 m/s forgets the square root. 8.3 m/s divides by r² in the potential energy.`,
       },
       {
-        question: r`A charged ball fired from far away straight at a fixed like charge comes as close as r_min before turning back. It is then fired again from far away at twice its first speed. How close does it get now?`,
-        options: [r`r_min/2`, r`r_min/4`, r`r_min/√2`, r`2r_min`],
+        question: r`A charged ball fired from far away straight at a fixed like charge comes as close as $r_{\text{min}}$ before turning back. It is then fired again from far away at twice its first speed. How close does it get now?`,
+        options: [r`$r_{\text{min}}$/2`, r`$r_{\text{min}}$/4`, r`$r_{\text{min}}$/√2`, r`2r_min`],
         correctAnswer: 1,
-        explanation: r`Twice the speed is 4 times the kinetic energy, and r_min = kq₁q₂/KE, so the ball gets to r_min/4. r_min/2 treats the closest distance as depending on the speed instead of the kinetic energy. r_min/√2 takes an extra square root, and 2r_min turns the relationship upside down.`,
+        explanation: r`Twice the speed is 4 times the kinetic energy, and $r_{\text{min}}$ = kq₁q₂/KE, so the ball gets to $r_{\text{min}}$/4. $r_{\text{min}}$/2 treats the closest distance as depending on the speed instead of the kinetic energy. $r_{\text{min}}$/√2 takes an extra square root, and 2r_min turns the relationship upside down.`,
       },
       {
         question: r`An alpha particle (charge 3.2 × 10⁻¹⁹ C) with 1.2 × 10⁻¹² J of kinetic energy is fired straight at a fixed tin nucleus of charge 8.0 × 10⁻¹⁸ C (+50e). How close does it get? (k = 9.0 × 10⁹ N·m²/C²)`,
         options: [r`5.2 × 10¹³ m`, r`1.4 × 10⁻⁷ m`, r`1.9 × 10⁻¹⁴ m`, r`3.8 × 10⁻¹⁴ m`],
         correctAnswer: 2,
-        explanation: r`r_min = kq₁q₂/KE = (9.0 × 10⁹)(3.2 × 10⁻¹⁹)(8.0 × 10⁻¹⁸)/(1.2 × 10⁻¹²) = 2.3 × 10⁻²⁶/1.2 × 10⁻¹² ≈ 1.9 × 10⁻¹⁴ m. 5.2 × 10¹³ m turns the fraction upside down, and 1.4 × 10⁻⁷ m takes a square root, as if U = kq₁q₂/r². 3.8 × 10⁻¹⁴ m uses half the kinetic energy.`,
+        explanation: r`$r_{\text{min}}$ = kq₁q₂/KE = (9.0 × 10⁹)(3.2 × 10⁻¹⁹)(8.0 × 10⁻¹⁸)/(1.2 × 10⁻¹²) = 2.3 × 10⁻²⁶/1.2 × 10⁻¹² ≈ 1.9 × 10⁻¹⁴ m. 5.2 × 10¹³ m turns the fraction upside down, and 1.4 × 10⁻⁷ m takes a square root, as if U = kq₁q₂/r². 3.8 × 10⁻¹⁴ m uses half the kinetic energy.`,
       },
       {
         question: r`A ball carrying +2.0 μC with 0.60 J of kinetic energy is fired from far away straight at a fixed positive charge. It comes within 0.15 m before turning back. What is the fixed charge? (k = 9.0 × 10⁹ N·m²/C²)`,
         options: [r`+0.75 μC`, r`−5.0 μC`, r`+2.5 μC`, r`+5.0 μC`],
         correctAnswer: 3,
-        explanation: r`At closest approach KE = kqQ/r_min, so Q = (KE)(r_min)/(kq) = (0.60)(0.15)/[(9.0 × 10⁹)(2.0 × 10⁻⁶)] = 0.090/18,000 = 5.0 × 10⁻⁶, which is +5.0 μC. +0.75 μC uses r² instead of r, and +2.5 μC is half the answer. A negative charge would attract the ball, so it would never turn back.`,
+        explanation: r`At closest approach KE = kqQ/$r_{\text{min}}$, so Q = (KE)($r_{\text{min}}$)/(kq) = (0.60)(0.15)/[(9.0 × 10⁹)(2.0 × 10⁻⁶)] = 0.090/18,000 = 5.0 × 10⁻⁶, which is +5.0 μC. +0.75 μC uses r² instead of r, and +2.5 μC is half the answer. A negative charge would attract the ball, so it would never turn back.`,
       },
     ],
   },
@@ -437,7 +437,7 @@ export const variants: Record<string, CardCheckVariants> = {
     kind: 'calc',
     more: [
       {
-        question: r`An electron is ejected from a metal surface with 25 eV of kinetic energy. About how fast is it moving? (1 eV = 1.6 × 10⁻¹⁹ J, m_e = 9.1 × 10⁻³¹ kg)`,
+        question: r`An electron is ejected from a metal surface with 25 eV of kinetic energy. About how fast is it moving? (1 eV = 1.6 × 10⁻¹⁹ J, $m_e$ = 9.1 × 10⁻³¹ kg)`,
         options: [r`7.4 × 10¹⁵ m/s`, r`8.8 × 10¹² m/s`, r`2.1 × 10⁶ m/s`, r`3.0 × 10⁶ m/s`],
         correctAnswer: 3,
         explanation: r`25 eV = 25 × 1.6 × 10⁻¹⁹ = 4.0 × 10⁻¹⁸ J, so v = √(2 × 4.0 × 10⁻¹⁸ / 9.1 × 10⁻³¹) = √(8.8 × 10¹²) ≈ 3.0 × 10⁶ m/s. 7.4 × 10¹⁵ m/s puts 25 straight into the formula without converting to joules. 8.8 × 10¹² m/s forgets the square root, and 2.1 × 10⁶ m/s drops the 2.`,
@@ -478,40 +478,40 @@ export const variants: Record<string, CardCheckVariants> = {
     kind: 'calc',
     more: [
       {
-        question: r`A proton with 200 eV of kinetic energy moves at 2.0 × 10⁵ m/s. About how fast does an electron with the same 200 eV move? (m_p/m_e ≈ 1836, √1836 ≈ 43)`,
+        question: r`A proton with 200 eV of kinetic energy moves at 2.0 × 10⁵ m/s. About how fast does an electron with the same 200 eV move? ($m_p$/$m_e$ ≈ 1836, √1836 ≈ 43)`,
         options: [r`3.7 × 10⁸ m/s`, r`8.6 × 10⁶ m/s`, r`4.7 × 10³ m/s`, r`2.0 × 10⁵ m/s`],
         correctAnswer: 1,
-        explanation: r`With the same kinetic energy, v_e/v_p = √(m_p/m_e) ≈ 43, so v_e ≈ 43 × 2.0 × 10⁵ = 8.6 × 10⁶ m/s. 3.7 × 10⁸ m/s multiplies by the full mass ratio and would even exceed the speed of light. 4.7 × 10³ m/s divides by 43, as if the lighter particle were slower, and 2.0 × 10⁵ m/s confuses equal energy with equal speed.`,
+        explanation: r`With the same kinetic energy, $v_e$/$v_p$ = √($m_p$/$m_e$) ≈ 43, so $v_e$ ≈ 43 × 2.0 × 10⁵ = 8.6 × 10⁶ m/s. 3.7 × 10⁸ m/s multiplies by the full mass ratio and would even exceed the speed of light. 4.7 × 10³ m/s divides by 43, as if the lighter particle were slower, and 2.0 × 10⁵ m/s confuses equal energy with equal speed.`,
       },
       {
         question: r`Two ions in a plasma have the same kinetic energy, but one moves 4 times as fast as the other. How does the mass of the slower ion compare with the mass of the faster one?`,
         options: [r`2 times as massive`, r`4 times as massive`, r`16 times as massive`, r`1/16 as massive`],
         correctAnswer: 2,
-        explanation: r`v_light/v_heavy = √(m_heavy/m_light), so a speed ratio of 4 means a mass ratio of 4² = 16. "4 times as massive" forgets to square the speed ratio, and "2 times" takes a square root instead of squaring. "1/16" turns the ratio upside down, since the slower ion must be the heavier one.`,
+        explanation: r`$v_{\text{light}}$/$v_{\text{heavy}}$ = √($m_{\text{heavy}}$/$m_{\text{light}}$), so a speed ratio of 4 means a mass ratio of 4² = 16. "4 times as massive" forgets to square the speed ratio, and "2 times" takes a square root instead of squaring. "1/16" turns the ratio upside down, since the slower ion must be the heavier one.`,
       },
       {
         question: r`A helium-4 ion has 4 times the mass of a hydrogen-1 ion. The two ions have the same kinetic energy, and the hydrogen ion moves at 6.0 × 10⁵ m/s. How fast does the helium ion move?`,
         options: [r`1.5 × 10⁵ m/s`, r`1.2 × 10⁶ m/s`, r`2.4 × 10⁶ m/s`, r`3.0 × 10⁵ m/s`],
         correctAnswer: 3,
-        explanation: r`v_H/v_He = √(m_He/m_H) = √4 = 2, so the helium ion moves at half the speed, 3.0 × 10⁵ m/s. 1.5 × 10⁵ m/s divides by the full mass ratio, forgetting the square root. 1.2 × 10⁶ and 2.4 × 10⁶ m/s multiply instead of divide, as if the heavier ion were faster.`,
+        explanation: r`$v_H$/$v_{\text{He}}$ = √($m_{\text{He}}$/$m_H$) = √4 = 2, so the helium ion moves at half the speed, 3.0 × 10⁵ m/s. 1.5 × 10⁵ m/s divides by the full mass ratio, forgetting the square root. 1.2 × 10⁶ and 2.4 × 10⁶ m/s multiply instead of divide, as if the heavier ion were faster.`,
       },
       {
         question: r`Ion X has a mass of 1.0 × 10⁻²⁶ kg and ion Y a mass of 2.5 × 10⁻²⁵ kg. They have the same kinetic energy. How does X's speed compare with Y's?`,
         options: [r`5 times as fast`, r`25 times as fast`, r`1/5 as fast`, r`1.6 times as fast`],
         correctAnswer: 0,
-        explanation: r`The mass ratio is 2.5 × 10⁻²⁵ / 1.0 × 10⁻²⁶ = 25, so v_X/v_Y = √25 = 5. "25 times" forgets the square root, and "1/5" makes the lighter ion the slower one. "1.6 times" drops the power of ten in the mass ratio and takes √2.5.`,
+        explanation: r`The mass ratio is 2.5 × 10⁻²⁵ / 1.0 × 10⁻²⁶ = 25, so $v_X$/$v_Y$ = √25 = 5. "25 times" forgets the square root, and "1/5" makes the lighter ion the slower one. "1.6 times" drops the power of ten in the mass ratio and takes √2.5.`,
       },
       {
         question: r`Two charged pollen grains in a vacuum chamber have the same kinetic energy. Grain A has 1/49 the mass of grain B, and grain B moves at 0.20 m/s. How fast does grain A move?`,
         options: [r`9.8 m/s`, r`1.4 m/s`, r`0.029 m/s`, r`0.0041 m/s`],
         correctAnswer: 1,
-        explanation: r`v_A/v_B = √(m_B/m_A) = √49 = 7, so grain A moves at 7 × 0.20 = 1.4 m/s. 9.8 m/s multiplies by 49, forgetting the square root. 0.029 m/s and 0.0041 m/s divide by 7 and by 49, as if the lighter grain were slower.`,
+        explanation: r`$v_A$/$v_B$ = √($m_B$/$m_A$) = √49 = 7, so grain A moves at 7 × 0.20 = 1.4 m/s. 9.8 m/s multiplies by 49, forgetting the square root. 0.029 m/s and 0.0041 m/s divide by 7 and by 49, as if the lighter grain were slower.`,
       },
       {
         question: r`A proton and a heavy nucleus with 100 times the proton's mass have the same kinetic energy. How does the proton's speed compare with the nucleus's?`,
         options: [r`100 times as fast`, r`10,000 times as fast`, r`1/10 as fast`, r`10 times as fast`],
         correctAnswer: 3,
-        explanation: r`v_light/v_heavy = √(m_heavy/m_light) = √100 = 10, so the proton is 10 times as fast. "100 times" forgets the square root, and "10,000 times" squares the mass ratio instead of rooting it. "1/10" turns the ratio upside down.`,
+        explanation: r`$v_{\text{light}}$/$v_{\text{heavy}}$ = √($m_{\text{heavy}}$/$m_{\text{light}}$) = √100 = 10, so the proton is 10 times as fast. "100 times" forgets the square root, and "10,000 times" squares the mass ratio instead of rooting it. "1/10" turns the ratio upside down.`,
       },
     ],
   },
@@ -576,10 +576,10 @@ export const variants: Record<string, CardCheckVariants> = {
         explanation: r`KE far away = ½(2.0 × 10⁻⁶)(3.0)² = 9.0 × 10⁻⁶ J. At 0.0090 m, U = (9.0 × 10⁹)(5.0 × 10⁻¹⁸)/0.0090 = 5.0 × 10⁻⁶ J, leaving 4.0 × 10⁻⁶ J and v = √(2 × 4.0 × 10⁻⁶ / 2.0 × 10⁻⁶) = 2.0 m/s. 3.0 m/s uses 0.90 m, which makes U tiny. 4.0 m/s forgets the square root, and 3.7 m/s adds U instead of subtracting it.`,
       },
       {
-        question: r`A charge is fired from far away straight at a fixed like charge and comes as close as r_min before turning back. At what distance from the fixed charge is its speed half its starting speed?`,
-        options: [r`(4/3) r_min`, r`2 r_min`, r`4 r_min`, r`(3/4) r_min`],
+        question: r`A charge is fired from far away straight at a fixed like charge and comes as close as $r_{\text{min}}$ before turning back. At what distance from the fixed charge is its speed half its starting speed?`,
+        options: [r`(4/3) $r_{\text{min}}$`, r`2 $r_{\text{min}}$`, r`4 $r_{\text{min}}$`, r`(3/4) $r_{\text{min}}$`],
         correctAnswer: 0,
-        explanation: r`Half the speed means a quarter of the kinetic energy, so U = ¾ of the starting kinetic energy. Since U ∝ 1/r and U at r_min is all of it, r = r_min/(3/4) = (4/3) r_min. 2 r_min is where half the energy, not half the speed, remains. 4 r_min is where U is a quarter, and (3/4) r_min is closer than the charge ever gets.`,
+        explanation: r`Half the speed means a quarter of the kinetic energy, so U = ¾ of the starting kinetic energy. Since U ∝ 1/r and U at $r_{\text{min}}$ is all of it, r = $r_{\text{min}}$/(3/4) = (4/3) $r_{\text{min}}$. 2 $r_{\text{min}}$ is where half the energy, not half the speed, remains. 4 $r_{\text{min}}$ is where U is a quarter, and (3/4) $r_{\text{min}}$ is closer than the charge ever gets.`,
       },
     ],
   },
@@ -612,7 +612,7 @@ export const variants: Record<string, CardCheckVariants> = {
         question: r`As a Cl⁻ ion exits through a channel, it goes from the cytoplasm, at −60 mV, to the extracellular fluid, at 0 V. By how much does its electric potential energy change?`,
         options: [r`+0.060 eV`, r`−60 eV`, r`−0.060 eV`, r`+60 eV`],
         correctAnswer: 2,
-        explanation: r`ΔV = V_final − V_initial = 0 − (−0.060 V) = +0.060 V, so ΔU = qΔV = (−e)(+0.060 V) = −0.060 eV: the negative ion's energy falls as it moves to higher potential. +0.060 eV drops the ion's negative sign. −60 eV and +60 eV use 60 V instead of 0.060 V.`,
+        explanation: r`ΔV = $V_{\text{final}}$ − $V_{\text{initial}}$ = 0 − (−0.060 V) = +0.060 V, so ΔU = qΔV = (−e)(+0.060 V) = −0.060 eV: the negative ion's energy falls as it moves to higher potential. +0.060 eV drops the ion's negative sign. −60 eV and +60 eV use 60 V instead of 0.060 V.`,
       },
       {
         question: r`A Ca²⁺ ion enters a resting cardiac muscle cell, whose interior sits at −90 mV relative to the 0 V exterior. What is ΔU for the ion as it crosses into the cell? (e = 1.6 × 10⁻¹⁹ C)`,
@@ -624,7 +624,7 @@ export const variants: Record<string, CardCheckVariants> = {
         question: r`Moving one K⁺ ion from the inside of a cell to the outside, which is at 0 V, raises its electric potential energy by 1.6 × 10⁻²⁰ J. What is the potential of the inside? (e = 1.6 × 10⁻¹⁹ C)`,
         options: [r`+100 mV`, r`−100 mV`, r`−10 mV`, r`−1000 mV`],
         correctAnswer: 1,
-        explanation: r`ΔU = qΔV, so ΔV = 1.6 × 10⁻²⁰ / 1.6 × 10⁻¹⁹ = +0.10 V = V_out − V_in. With V_out = 0, V_in = −0.10 V = −100 mV: the positive ion climbs to higher potential on the way out. +100 mV takes ΔV as initial minus final. −10 mV and −1000 mV slip a power of ten in the division or in the mV conversion.`,
+        explanation: r`ΔU = qΔV, so ΔV = 1.6 × 10⁻²⁰ / 1.6 × 10⁻¹⁹ = +0.10 V = $V_{\text{out}}$ − $V_{\text{in}}$. With $V_{\text{out}}$ = 0, $V_{\text{in}}$ = −0.10 V = −100 mV: the positive ion climbs to higher potential on the way out. +100 mV takes ΔV as initial minus final. −10 mV and −1000 mV slip a power of ten in the division or in the mV conversion.`,
       },
       {
         question: r`An unknown ion passes through a channel into a neuron whose interior is at −80 mV relative to the 0 V exterior, and its electric potential energy drops by 0.16 eV. What charge does it carry?`,
@@ -680,7 +680,7 @@ export const variants: Record<string, CardCheckVariants> = {
         question: r`A student's working for several charge problems contains four lines. Which line contains one of the common traps?`,
         options: [
           r`KE = 300 eV = 4.8 × 10⁻¹⁷ J, before using v = √(2KE/m)`,
-          r`KE_start = kq₁q₂/r_min, fired at a fixed charge`,
+          r`$\text{KE}_{\text{start}}$ = kq₁q₂/$r_{\text{min}}$, fired at a fixed charge`,
           r`Doubling the gap at fixed voltage halves the final KE`,
           r`v = √(2|q||ΔV|/m) for a charge starting from rest`,
         ],

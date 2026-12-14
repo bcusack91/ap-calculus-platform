@@ -44,13 +44,13 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 2,
     explanation: r`With more bystanders, each one feels less personal responsibility and takes cues from others' inaction, so help is less likely in the crowd. Sharing responsibility among many is exactly what reduces helping. An audience improving performance is social facilitation, and a lone witness is more identifiable, not less.`,
   },
-  [r`In Milgram's studies, obedience DECREASED when:`]: {
+  [r`In Milgram's studies, under what conditions did obedience DECREASE?`]: {
     question: r`A researcher runs four variations of an obedience procedure in which a teacher is told to shock a learner. Which variation is expected to LOWER obedience compared with the standard version?`,
     options: [r`Moving the learner to a distant room where he cannot be heard`, r`Having the experimenter stand close behind the teacher's chair`, r`Having the experimenter wear a lab coat and university badge`, r`Seating the learner in the same room, right beside the teacher`],
     correctAnswer: 3,
     explanation: r`Obedience fell when the victim was close, because the teacher faced the consequences of his actions directly. A distant, unheard learner makes it easier to obey. A nearby experimenter and visible signs of legitimate authority both keep obedience high; it dropped when the experimenter was remote.`,
   },
-  [r`Social loafing is:`]: {
+  [r`What is social loafing?`]: {
     question: r`In a rope-pulling study, each person pulling alone averages 60 kg of force. Eight people then pull together on one rope, and only the total force is recorded. What does social loafing predict for the total?`,
     options: [r`More than 480 kg, because each person pulls harder`, r`Less than 480 kg, because each person pulls less hard`, r`Exactly 480 kg, because each person pulls the same`, r`About 960 kg, because effort doubles in a group`],
     correctAnswer: 1,
@@ -86,13 +86,13 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 2,
     explanation: r`The first tension is between two different statuses, student and parent, so it is role conflict. The second is between competing expectations inside the single role of teaching assistant, so it is role strain. Labeling both the same way misses the test: count how many statuses the competing demands come from.`,
   },
-  [r`{{c1::Role exit}} is disengaging from a central role and rebuilding identity — retiring, leaving a religious order, divorcing.`]: {
+  [r`{{c1::Role exit}} is disengaging from a central role and rebuilding identity; retiring, leaving a religious order, divorcing.`]: {
     question: r`Four situations involve a surgeon. Which one is an example of role exit?`,
     options: [r`She retires from surgery and must rebuild her sense of who she is`, r`She is paged to operate during her daughter's graduation ceremony`, r`She is expected to operate both quickly and with great caution`, r`She begins residency and learns what is expected of a surgeon`],
     correctAnswer: 0,
     explanation: r`Role exit is disengaging from a role that was central to one's identity and building a new identity afterward, as in retirement. Being paged during a family event is role conflict, and competing demands for speed and caution are role strain. Learning the expectations of a new position is socialization into a role, the opposite of leaving one.`,
   },
-  [r`A {{c1::master status}} overrides all others in how one is perceived — 'ex-convict', 'blind', 'celebrity', often 'physician'.`]: {
+  [r`A {{c1::master status}} overrides all others in how one is perceived; 'ex-convict', 'blind', 'celebrity', often 'physician'.`]: {
     question: r`A man released from prison ten years ago is now a licensed electrician, a father and a volunteer coach. Employers, neighbors and league officials still respond to him chiefly as an ex-convict. How is his criminal record functioning?`,
     options: [r`As an ascribed status`, r`As a master status`, r`As a role set`, r`As a reference group`],
     correctAnswer: 1,

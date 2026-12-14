@@ -1,9 +1,15 @@
 [
  {
-  "front": "How are arithmetic and geometric sequences related to linear and exponential functions?",
-  "fp": "b8dfa340e388",
+  "front": "How is an arithmetic sequence related to a linear function?",
+  "fp": "1ac8b843b18d",
   "yield": "HIGH",
   "why": "CED 2.2 sequences <-> linear/exponential functions."
+ },
+ {
+  "front": "How is a geometric sequence related to an exponential function?",
+  "fp": "d9bde2f19d36",
+  "yield": "HIGH",
+  "why": "Second half of a split card; same label as its first half"
  },
  {
   "front": "What is a geometric sequence?",

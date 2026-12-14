@@ -212,7 +212,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 2,
     explanation: r`Fluoride inhibits enolase, which converts 2-phosphoglycerate to phosphoenolpyruvate, so the substrate 2-phosphoglycerate accumulates. Phosphoenolpyruvate is the product and would fall. A block at glyceraldehyde 3-phosphate dehydrogenase is the action of iodoacetate, and fluoride does not act on PFK-1.`,
   },
-  [r`Why is glycogen branched at all — what do the alpha-1,6 linkages accomplish?`]: {
+  [r`Why is glycogen branched at all: what do the alpha-1,6 linkages accomplish?`]: {
     question: r`Equal masses of normal glycogen and of glycogen with almost no branches are each mixed with glycogen phosphorylase and phosphate. How do the initial rates of glucose 1-phosphate release compare?`,
     options: [r`Slower for the unbranched sample, which has few reducing ends`, r`Slower for the unbranched sample, which has few nonreducing ends`, r`Equal for the two samples, which contain the same mass of glucose`, r`Faster for the unbranched sample, which has no α-1,6 links to stall at`],
     correctAnswer: 1,

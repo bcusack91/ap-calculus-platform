@@ -476,7 +476,7 @@ export const variants: Record<string, CardCheckVariants> = {
         question: r`Bringing a +1.0 nC charge slowly from a great distance to point X takes +4.0 μJ, with zero at infinity. Point Y is at three times X's potential. How much work does it take to bring a −2.0 nC charge from a great distance to Y?`,
         options: [r`+24 μJ`, r`−24 μJ`, r`−8.0 μJ`, r`−12 μJ`],
         correctAnswer: 1,
-        explanation: r`W = qV, so the work scales with both the charge and the potential: (−2)(3)(4.0 μJ) = −24 μJ. In numbers, V_X = 4000 V, V_Y = 12,000 V, and W = (−2.0 × 10⁻⁹)(12,000) = −2.4 × 10⁻⁵ J. +24 μJ ignores the negative charge, −8.0 μJ forgets the factor of 3 in potential, and −12 μJ forgets the factor of 2 in charge.`,
+        explanation: r`W = qV, so the work scales with both the charge and the potential: (−2)(3)(4.0 μJ) = −24 μJ. In numbers, $V_X$ = 4000 V, $V_Y$ = 12,000 V, and W = (−2.0 × 10⁻⁹)(12,000) = −2.4 × 10⁻⁵ J. +24 μJ ignores the negative charge, −8.0 μJ forgets the factor of 3 in potential, and −12 μJ forgets the factor of 2 in charge.`,
       },
       {
         question: r`A +5.0 μC bead is brought slowly from a great distance to a point at +3.0 kV near a charged dome, with zero at infinity. How much work does that take?`,

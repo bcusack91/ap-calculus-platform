@@ -72,8 +72,8 @@
   "why": "Interferon paracrine defense is immunology context a passage supplies"
  },
  {
-  "front": "Bacterial conjugation transfers DNA via:",
-  "fp": "d08d2d450de9",
+  "front": "By what mechanism does bacterial conjugation transfer DNA?",
+  "fp": "a7cc70ab6e14",
   "yield": "MEDIUM",
   "why": "Conjugation is core but served in the bacteria deck; here it is a duplicate"
  },
@@ -186,8 +186,8 @@
   "why": "Herpesvirus nuclear-membrane envelope source is family-specific trivia"
  },
  {
-  "front": "Operons are characteristic of:",
-  "fp": "e2f8f4e003de",
+  "front": "In which type of organism are operons characteristic?",
+  "fp": "c10078c21931",
   "yield": "MEDIUM",
   "why": "Operons in prokaryotes is served in the bacteria deck; here it is a duplicate"
  },
@@ -246,14 +246,14 @@
   "why": "Specialized needs lysogeny, generalized needs lysis: commonly tested contrast"
  },
  {
-  "front": "The central dogma describes flow of information as:",
-  "fp": "45beb86b28b2",
+  "front": "According to the central dogma, in what direction does genetic information flow?",
+  "fp": "d0bec654a4f2",
   "yield": "HIGH",
   "why": "Central dogma with the retroviral exception is a common discrete"
  },
  {
-  "front": "The lysogenic viral cycle differs from lytic because the virus:",
-  "fp": "02f12053939d",
+  "front": "How does a virus in the lysogenic cycle differ from one in the lytic cycle?",
+  "fp": "aeca182c5931",
   "yield": "LOW",
   "why": "Restates the lytic vs lysogenic contrast card"
  },
@@ -264,14 +264,14 @@
   "why": "RNase H step restates the reverse transcription order card"
  },
  {
-  "front": "Viral capsid symmetry is commonly:",
-  "fp": "bb4b4e1e8e83",
+  "front": "What symmetries do viral capsids commonly have?",
+  "fp": "6a23fa0b5fcd",
   "yield": "MEDIUM",
   "why": "Helical vs icosahedral capsid symmetry is basic vocabulary rarely scored"
  },
  {
-  "front": "Viroids differ from viruses in that viroids:",
-  "fp": "ff0417906345",
+  "front": "How do viroids differ structurally from viruses?",
+  "fp": "88eadb4908b9",
   "yield": "MEDIUM",
   "why": "Viroid as naked RNA is a second-tier non-cellular agent contrast"
  },

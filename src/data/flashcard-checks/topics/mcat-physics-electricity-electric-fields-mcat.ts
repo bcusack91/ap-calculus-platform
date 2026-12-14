@@ -20,19 +20,19 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 2,
     explanation: r`Charge on a conductor crowds onto the most sharply curved parts, so the charge per unit area is greatest at the pointed tip. The broad end and the wide middle are gently curved and hold less charge per unit area, and an even spread only happens on a sphere.`,
   },
-  [r`Electric field lines never:`]: {
+  [r`What can electric field lines never do?`]: {
     question: r`A student sketches the electric field of a +Q charge placed near a −Q charge. Which feature of the sketch must be an error?`,
     options: [r`Two lines crossing between the charges`, r`Lines ending on the negative charge`, r`Lines crowding close to each charge`, r`Lines starting on the positive charge`],
     correctAnswer: 0,
     explanation: r`Field lines can never cross, because the field at the crossing point would have two different directions at once. The other features are all correct: lines start on positive charge, end on negative charge, and crowd together near the charges where the field is strongest.`,
   },
-  [r`Excess charge on an isolated conductor resides:`]: {
+  [r`Where does excess charge on an isolated conductor reside?`]: {
     question: r`A hollow copper ball with an empty cavity inside is isolated and given 5 nC of excess electrons. Once the charge stops moving, where are the excess electrons?`,
     options: [r`On the inner cavity wall only`, r`On the outer surface only`, r`Evenly through the copper`, r`Split between both surfaces`],
     correctAnswer: 1,
     explanation: r`The excess electrons repel one another and move as far apart as they can, which puts all of them on the outer surface. None stay in the bulk metal, and with no charge inside the cavity there is nothing to hold any of them on the inner wall.`,
   },
-  [r`An electric dipole moment points from:`]: {
+  [r`In which direction does an electric dipole moment point?`]: {
     question: r`In a diagram of HCl, the hydrogen atom (partial positive) is drawn on the left and the chlorine atom (partial negative) on the right. In the physics convention, which way does the molecule's dipole moment point?`,
     options: [r`Left, toward the hydrogen atom`, r`Right, toward the chlorine atom`, r`Up, at right angles to the bond`, r`Nowhere, as it has no direction`],
     correctAnswer: 0,
@@ -110,7 +110,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 2,
     explanation: r`p = qd = (3 × 10⁻⁹)(2 × 10⁻³) = 6 × 10⁻¹² C·m, pointing from the negative charge toward the positive one. The answers with 1.5 × 10⁻⁶ C/m divide the charge by the separation, and the answers pointing toward the negative charge use the chemistry arrow convention.`,
   },
-  [r`If one charge has three times the magnitude of another, it has {{c1::three times}} as many field lines drawn on it.`]: {
+  [r`A $6$ μC charge has {{c1::three times}} as many field lines drawn on it as a $2$ μC charge.`]: {
     question: r`A field-line diagram shows 8 lines leaving a +2 nC charge. In the same diagram, how should the lines at a −6 nC charge be drawn?`,
     options: [r`24 lines, all leaving the charge`, r`24 lines, all ending on the charge`, r`8 lines, all ending on the charge`, r`72 lines, all ending on the charge`],
     correctAnswer: 1,
@@ -190,9 +190,9 @@ export const checks: Record<string, CardCheck> = {
   },
   [r`Charges $+9Q$ and $+Q$ are fixed a distance $d$ apart. Where is the electric field zero?`]: {
     question: r`On the line between two positive charges A and B, the electric field is zero at a point that is 2 cm from A and 6 cm from B. How do the two charges compare?`,
-    options: [r`q_B = 3q_A`, r`q_B = q_A/3`, r`q_B = q_A/9`, r`q_B = 9q_A`],
+    options: [r`$q_B$ = 3q_A`, r`$q_B$ = $q_A$/3`, r`$q_B$ = $q_A$/9`, r`$q_B$ = 9q_A`],
     correctAnswer: 3,
-    explanation: r`At the null point kq_A/r_A² = kq_B/r_B², so q_B/q_A = (6/2)² = 9: the farther charge must be the larger one, by the square of the distance ratio. A factor of 3 forgets to square the distance ratio, and the two fractions put the larger charge nearer the null point.`,
+    explanation: r`At the null point kq_A/$r_A$² = kq_B/$r_B$², so $q_B$/$q_A$ = (6/2)² = 9: the farther charge must be the larger one, by the square of the distance ratio. A factor of 3 forgets to square the distance ratio, and the two fractions put the larger charge nearer the null point.`,
   },
   [r`Swapping a positive test charge for a negative one reverses the force on it, but the electric field at that point is {{c1::unchanged}}.`]: {
     question: r`A +3 nC test charge at point P feels an electric force of 6 μN directed north. It is removed and a −9 nC charge is placed at P. What are the field at P and the force on the new charge?`,

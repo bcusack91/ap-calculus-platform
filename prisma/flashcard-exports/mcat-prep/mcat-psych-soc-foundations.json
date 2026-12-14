@@ -273,7 +273,7 @@
  {
   "topicSlug": "mcat-biological-basis-behavior-mcat",
   "front": "What does \"all-or-none\" and the refractory period mean for action potentials?",
-  "back": "**All-or-none**: once threshold is reached, the AP fires at full amplitude; stronger stimuli increase **frequency**, not size.\n\n**Absolute refractory period**: no new AP possible (Na⁺ channels inactivated) — ensures **unidirectional** propagation.\n**Relative refractory**: a stronger-than-normal stimulus can fire.",
+  "back": "**All-or-none**: once threshold is reached, the AP fires at full amplitude; stronger stimuli increase **frequency**, not size.\n\n**Absolute refractory period**: no new AP possible (Na⁺ channels inactivated); ensures **unidirectional** propagation.\n**Relative refractory**: a stronger-than-normal stimulus can fire.",
   "hint": "All-or-none amplitude; refractory period enforces one-way travel."
  },
  {
@@ -386,11 +386,11 @@
  {
   "topicSlug": "mcat-psychology-behavior-cognition-language-mcat",
   "front": "A 5-year-old says a tall thin glass holds more after water is poured from a short wide one. Which two preoperational limits does this show?",
-  "back": "Failure of conservation and centration — fixating on one salient dimension (height) while ignoring width — plus lack of reversibility (cannot mentally pour the water back). Conservation arrives in the concrete operational stage."
+  "back": "Failure of conservation and centration (fixating on one salient dimension (height) while ignoring width) plus lack of reversibility (cannot mentally pour the water back). Conservation arrives in the concrete operational stage."
  },
  {
   "topicSlug": "mcat-psychology-behavior-cognition-language-mcat",
-  "front": "A child who once said 'went' now says 'goed' — {{c1::overregularization}}, evidence children extract grammatical {{c2::rules}}, not just imitations.",
+  "front": "A child who once said 'went' now says 'goed': {{c1::overregularization}}, evidence children extract grammatical {{c2::rules}}, not just imitations.",
   "back": "Overregularization applies a general rule (-ed past tense) to irregular forms, producing errors the child has never heard. The U-shaped curve (correct, then wrong, then correct) is strong evidence against pure imitation accounts."
  },
  {
@@ -400,7 +400,7 @@
  },
  {
   "topicSlug": "mcat-psychology-behavior-cognition-language-mcat",
-  "front": "A mental set is:",
+  "front": "What is a mental set in problem solving?",
   "back": "**A tendency to approach problems in a previously successful way**\n\nHelpful when the situation repeats, harmful when it changes."
  },
  {
@@ -415,7 +415,7 @@
  },
  {
   "topicSlug": "mcat-psychology-behavior-cognition-language-mcat",
-  "front": "A scale reads five pounds heavy every single time. It is {{c1::reliable}} but not {{c2::valid}}, showing reliability is necessary but not sufficient.",
+  "front": "A scale reads five pounds heavy every single time. It is {{c1::reliable}} but not {{c2::valid}}, showing the first property is necessary but not sufficient for the second.",
   "back": "Reliability is consistency and is indexed by test-retest, interrater, and internal consistency measures. Validity is whether the instrument measures the intended construct, supported by content, construct, and criterion (predictive and concurrent) evidence. A systematic bias leaves reliability untouched."
  },
  {
@@ -425,7 +425,7 @@
  },
  {
   "topicSlug": "mcat-psychology-behavior-cognition-language-mcat",
-  "front": "A toddler calls a zebra 'horse' — {{c1::assimilation}} into an existing schema; revising the schema to add zebras is {{c2::accommodation}}.",
+  "front": "A toddler calls a zebra 'horse': {{c1::assimilation}} into an existing schema; revising the schema to add zebras is {{c2::accommodation}}.",
   "back": "Assimilation fits new input into current schemas; accommodation modifies schemas to fit disconfirming input. Piaget saw development as equilibration cycling between the two."
  },
  {
@@ -436,7 +436,7 @@
  {
   "topicSlug": "mcat-psychology-behavior-cognition-language-mcat",
   "front": "After five reds at roulette, one bettor expects black is 'due'; another bets red for the 'streak'. Name each error.",
-  "back": "Expecting black is the gambler's fallacy — believing independent events self-correct. Betting the streak reflects hot-hand thinking, assuming momentum in random sequences. Both misread independence: each spin's odds are unchanged."
+  "back": "Expecting black is the gambler's fallacy: believing independent events self-correct. Betting the streak reflects hot-hand thinking, assuming momentum in random sequences. Both misread independence: each spin's odds are unchanged."
  },
  {
   "topicSlug": "mcat-psychology-behavior-cognition-language-mcat",
@@ -450,18 +450,18 @@
  },
  {
   "topicSlug": "mcat-psychology-behavior-cognition-language-mcat",
-  "front": "Belief perseverance is:",
+  "front": "What is belief perseverance?",
   "back": "**Maintaining a belief after its evidence is discredited**\n\nInitial explanations persist even when the supporting data are retracted."
  },
  {
   "topicSlug": "mcat-psychology-behavior-cognition-language-mcat",
-  "front": "Broca's area damage produces:",
-  "back": "**Non-fluent speech with intact comprehension**\n\nWernicke's aphasia is the opposite — fluent but incomprehensible."
+  "front": "What kind of language deficit does damage to Broca's area produce?",
+  "back": "**Non-fluent speech with intact comprehension**\n\nWernicke's aphasia is the opposite: fluent but incomprehensible."
  },
  {
   "topicSlug": "mcat-psychology-behavior-cognition-language-mcat",
   "front": "Cattell: {{c1::fluid}} intelligence (novel reasoning) declines with age, while {{c2::crystallized}} intelligence (accumulated knowledge) holds steady or grows.",
-  "back": "Fluid abilities — speed, working memory, novel problem solving — peak in early adulthood and decline; crystallized abilities — vocabulary, facts, expertise — keep rising into the 60s. Distinguishing them explains mixed aging effects on IQ subtests."
+  "back": "Fluid abilities (speed, working memory, novel problem solving) peak in early adulthood and decline; crystallized abilities (vocabulary, facts, expertise) keep rising into the 60s. Distinguishing them explains mixed aging effects on IQ subtests."
  },
  {
   "topicSlug": "mcat-psychology-behavior-cognition-language-mcat",
@@ -470,7 +470,7 @@
  },
  {
   "topicSlug": "mcat-psychology-behavior-cognition-language-mcat",
-  "front": "Continuing a failing project because 'we've already invested so much' — name the fallacy and the normative rule it violates.",
+  "front": "Continuing a failing project because 'we've already invested so much': name the fallacy and the normative rule it violates.",
   "back": "The sunk cost fallacy. Rational choice should weigh only prospective (future) costs and benefits; irrecoverable past investments are irrelevant. Loss aversion and the wish not to appear wasteful sustain the error."
  },
  {
@@ -490,7 +490,7 @@
  },
  {
   "topicSlug": "mcat-psychology-behavior-cognition-language-mcat",
-  "front": "Crystallized intelligence tends to:",
+  "front": "How does crystallized intelligence tend to change with age?",
   "back": "**Remain stable or increase with age**\n\nAccumulated knowledge and vocabulary keep growing; fluid reasoning declines."
  },
  {
@@ -516,11 +516,11 @@
  {
   "topicSlug": "mcat-psychology-behavior-cognition-language-mcat",
   "front": "Even after spinning an obviously random wheel, people's estimates of unrelated quantities track the wheel's number. Name and explain the bias.",
-  "back": "Anchoring and adjustment: judgments start from an initial value — even an arbitrary one — and adjust insufficiently away from it. It persists among experts and when people are warned, affecting negotiations and estimates."
+  "back": "Anchoring and adjustment: judgments start from an initial value (even an arbitrary one) and adjust insufficiently away from it. It persists among experts and when people are warned, affecting negotiations and estimates."
  },
  {
   "topicSlug": "mcat-psychology-behavior-cognition-language-mcat",
-  "front": "Gardner's theory proposes:",
+  "front": "What does Gardner's theory of intelligence propose?",
   "back": "**Multiple relatively independent intelligences**\n\nMusical, spatial, bodily-kinesthetic, interpersonal, and others."
  },
  {
@@ -536,7 +536,7 @@
  {
   "topicSlug": "mcat-psychology-behavior-cognition-language-mcat",
   "front": "In dichotic listening with shadowing, what do subjects retain from the unattended ear?",
-  "back": "Physical characteristics — the speaker's sex, pitch, whether it was speech versus tone — but almost no semantic content; they miss language changes or repeated words. Attention gates meaning while low-level features are processed pre-attentively."
+  "back": "Physical characteristics (the speaker's sex, pitch, whether it was speech versus tone) but almost no semantic content; they miss language changes or repeated words. Attention gates meaning while low-level features are processed pre-attentively."
  },
  {
   "topicSlug": "mcat-psychology-behavior-cognition-language-mcat",
@@ -551,11 +551,11 @@
  {
   "topicSlug": "mcat-psychology-behavior-cognition-language-mcat",
   "front": "IQ heritability is about 0.5-0.8 in adults. Why can't this explain average differences between groups?",
-  "back": "Heritability describes variance within a population under its shared environment; it says nothing about between-group gaps, which can be wholly environmental even when within-group heritability is high — the classic seeds-in-different-soils analogy."
+  "back": "Heritability describes variance within a population under its shared environment; it says nothing about between-group gaps, which can be wholly environmental even when within-group heritability is high: the classic seeds-in-different-soils analogy."
  },
  {
   "topicSlug": "mcat-psychology-behavior-cognition-language-mcat",
-  "front": "Judging category membership by resemblance while ignoring category frequency — {{c1::base rate neglect}}, via the {{c2::representativeness}} heuristic.",
+  "front": "Judging category membership by resemblance while ignoring category frequency: {{c1::base rate neglect}}, via the {{c2::representativeness}} heuristic.",
   "back": "Example: deciding a shy, tidy person is a librarian rather than a salesperson despite salespeople vastly outnumbering librarians. Prior probabilities (base rates) should anchor the judgment but get overridden by stereotype fit."
  },
  {
@@ -630,7 +630,7 @@
  },
  {
   "topicSlug": "mcat-psychology-behavior-cognition-language-mcat",
-  "front": "The Flynn effect describes:",
+  "front": "What does the Flynn effect describe?",
   "back": "**Rising average IQ scores over generations**\n\nAttributed to nutrition, education, and test familiarity rather than genetics."
  },
  {
@@ -646,7 +646,7 @@
  {
   "topicSlug": "mcat-psychology-behavior-cognition-language-mcat",
   "front": "The Stroop task: why is naming the ink color of the word RED printed in blue so slow?",
-  "back": "Reading is automatic processing — fast, parallel, hard to suppress — while color naming is controlled processing requiring attention. The automatic response must be inhibited, producing interference and slower responses."
+  "back": "Reading is automatic processing (fast, parallel, hard to suppress) while color naming is controlled processing requiring attention. The automatic response must be inhibited, producing interference and slower responses."
  },
  {
   "topicSlug": "mcat-psychology-behavior-cognition-language-mcat",
@@ -655,28 +655,28 @@
  },
  {
   "topicSlug": "mcat-psychology-behavior-cognition-language-mcat",
-  "front": "Trace the language timeline: cooing, babbling, first words, telegraphic speech — and what happens to babbling around 9-10 months?",
+  "front": "Trace the language timeline: cooing, babbling, first words, telegraphic speech; and what happens to babbling around 9-10 months?",
   "back": "Cooing ~2 months, babbling ~6 months (initially includes all languages' phonemes), first words ~12 months, telegraphic two-word speech ~2 years. By ~9-10 months babbling narrows to native-language phonemes; deaf infants babble manually."
  },
  {
   "topicSlug": "mcat-psychology-behavior-cognition-language-mcat",
   "front": "What can a concrete operational child (7-11) do that a preoperational child cannot, and what remains beyond them?",
-  "back": "They conserve quantity, grasp reversibility, and seriate/classify — but only over concrete, tangible objects. Abstract, hypothetical, and systematic hypothesis-testing reasoning awaits the formal operational stage."
+  "back": "They conserve quantity, grasp reversibility, and seriate/classify, but only over concrete, tangible objects. Abstract, hypothetical, and systematic hypothesis-testing reasoning awaits the formal operational stage."
  },
  {
   "topicSlug": "mcat-psychology-behavior-cognition-language-mcat",
   "front": "What did Herbert Simon mean by bounded rationality and satisficing?",
-  "back": "Real decision makers face limited information, time, and cognitive capacity, so instead of optimizing they satisfice — accept the first option meeting a 'good enough' threshold. A descriptive correction to ideal rational-agent models."
+  "back": "Real decision makers face limited information, time, and cognitive capacity, so instead of optimizing they satisfice: accept the first option meeting a 'good enough' threshold. A descriptive correction to ideal rational-agent models."
  },
  {
   "topicSlug": "mcat-psychology-behavior-cognition-language-mcat",
   "front": "What does the case of Genie suggest about language acquisition, and what is the key interpretive caveat?",
-  "back": "Isolated until 13, Genie learned vocabulary but never normal syntax — supporting a critical (sensitive) period for grammar ending near puberty. Caveat: her extreme abuse and possible preexisting impairment confound the conclusion."
+  "back": "Isolated until 13, Genie learned vocabulary but never normal syntax: supporting a critical (sensitive) period for grammar ending near puberty. Caveat: her extreme abuse and possible preexisting impairment confound the conclusion."
  },
  {
   "topicSlug": "mcat-psychology-behavior-cognition-language-mcat",
   "front": "What evidence led Spearman to propose general intelligence (g)?",
-  "back": "Factor analysis of ability tests showed a positive manifold — all cognitive tests correlate positively — implying one shared factor g plus test-specific s factors. Thurstone countered with seven primary mental abilities, though they too intercorrelate."
+  "back": "Factor analysis of ability tests showed a positive manifold (all cognitive tests correlate positively) implying one shared factor g plus test-specific s factors. Thurstone countered with seven primary mental abilities, though they too intercorrelate."
  },
  {
   "topicSlug": "mcat-psychology-behavior-cognition-language-mcat",
@@ -750,7 +750,7 @@
  },
  {
   "topicSlug": "mcat-psychology-behavior-development-mcat",
-  "front": "According to Piaget, the stage during which children develop object permanence is:",
+  "front": "According to Piaget, during which stage do children develop object permanence?",
   "back": "**Sensorimotor**\n\nObject permanence (understanding that objects exist even when not visible) develops during the sensorimotor stage (birth to ~2 years) in Piaget's theory."
  },
  {
@@ -770,7 +770,7 @@
  },
  {
   "topicSlug": "mcat-psychology-behavior-development-mcat",
-  "front": "Assimilation vs. accommodation in Piaget means:",
+  "front": "What is the difference between assimilation and accommodation in Piaget's theory?",
   "back": "**Fitting new info into existing schemas vs. changing schemas**\n\nBoth drive cognitive development toward equilibrium."
  },
  {
@@ -780,7 +780,7 @@
  },
  {
   "topicSlug": "mcat-psychology-behavior-development-mcat",
-  "front": "Collective behavior differs from social movements in being:",
+  "front": "How does collective behavior differ from social movements?",
   "back": "**Spontaneous and less organized**\n\nCrowds, panics, and fads are examples."
  },
  {
@@ -790,7 +790,7 @@
  },
  {
   "topicSlug": "mcat-psychology-behavior-development-mcat",
-  "front": "Deindividuation involves:",
+  "front": "What does deindividuation involve?",
   "back": "**Loss of self-awareness in groups leading to atypical behavior**\n\nAnonymity and arousal contribute to mob behavior."
  },
  {
@@ -840,7 +840,7 @@
  },
  {
   "topicSlug": "mcat-psychology-behavior-development-mcat",
-  "front": "Erikson's stage of young adulthood is:",
+  "front": "What is Erikson's psychosocial stage of young adulthood?",
   "back": "**Intimacy vs. isolation**\n\nForming committed relationships."
  },
  {
@@ -860,7 +860,7 @@
  },
  {
   "topicSlug": "mcat-psychology-behavior-development-mcat",
-  "front": "Generativity vs. stagnation occurs during:",
+  "front": "During which period of life does Erikson's generativity vs. stagnation stage occur?",
   "back": "**Middle adulthood**\n\nContributing to the next generation."
  },
  {
@@ -1255,8 +1255,8 @@
  },
  {
   "topicSlug": "mcat-psychology-behavior-learning-memory-mcat",
-  "front": "A {{c1::fixed-interval}} schedule produces a {{c2::scalloped}} cumulative response pattern — pausing after reward, then accelerating as reward time nears.",
-  "back": "Fixed-interval: the first response after a set time is reinforced. Responding is minimal early in the interval and ramps up near the deadline — the classic scallop, like cramming before a scheduled exam."
+  "front": "A {{c1::fixed-interval}} schedule produces a {{c2::scalloped}} cumulative response pattern; pausing after reward, then accelerating as reward time nears.",
+  "back": "Fixed-interval: the first response after a set time is reinforced. Responding is minimal early in the interval and ramps up near the deadline: the classic scallop, like cramming before a scheduled exam."
  },
  {
   "topicSlug": "mcat-psychology-behavior-learning-memory-mcat",
@@ -1301,17 +1301,17 @@
  {
   "topicSlug": "mcat-psychology-behavior-learning-memory-mcat",
   "front": "After bilateral medial temporal resection, patient H.M. improved daily at mirror tracing while denying ever doing the task. What does this dissociation show?",
-  "back": "Hippocampal damage caused profound anterograde amnesia for explicit memories, but procedural learning (striatum/cerebellum-dependent) remained intact — proof that explicit and implicit memory rely on separate systems."
+  "back": "Hippocampal damage caused profound anterograde amnesia for explicit memories, but procedural learning (striatum/cerebellum-dependent) remained intact: proof that explicit and implicit memory rely on separate systems."
  },
  {
   "topicSlug": "mcat-psychology-behavior-learning-memory-mcat",
-  "front": "After extinction and a rest period, the CR reappears weakly to the CS — a phenomenon called {{c1::spontaneous recovery}}.",
+  "front": "After extinction and a rest period, the CR reappears weakly to the CS: a phenomenon called {{c1::spontaneous recovery}}.",
   "back": "Spontaneous recovery: an extinguished CR returns (weaker) after a delay, showing extinction is new inhibitory learning layered over the original association rather than erasure of it."
  },
  {
   "topicSlug": "mcat-psychology-behavior-learning-memory-mcat",
   "front": "Are flashbulb memories more accurate than ordinary memories? What actually distinguishes them?",
-  "back": "No — studies of 9/11 and Challenger recollections show they decay and distort like ordinary memories. What is distinctive is subjective vividness and confidence, which stay high even as accuracy drifts, dissociating confidence from accuracy."
+  "back": "No: studies of 9/11 and Challenger recollections show they decay and distort like ordinary memories. What is distinctive is subjective vividness and confidence, which stay high even as accuracy drifts, dissociating confidence from accuracy."
  },
  {
   "topicSlug": "mcat-psychology-behavior-learning-memory-mcat",
@@ -1356,7 +1356,7 @@
  {
   "topicSlug": "mcat-psychology-behavior-learning-memory-mcat",
   "front": "Ebbinghaus's forgetting curve: loss is steepest {{c1::immediately after learning}}, then levels off; {{c2::spaced}} practice flattens the curve.",
-  "back": "Most forgetting happens within hours to a day, then the curve plateaus. Distributed (spaced) practice and repeated retrieval reset and flatten the curve — the rationale behind spaced repetition systems."
+  "back": "Most forgetting happens within hours to a day, then the curve plateaus. Distributed (spaced) practice and repeated retrieval reset and flatten the curve: the rationale behind spaced repetition systems."
  },
  {
   "topicSlug": "mcat-psychology-behavior-learning-memory-mcat",
@@ -1381,11 +1381,11 @@
  {
   "topicSlug": "mcat-psychology-behavior-learning-memory-mcat",
   "front": "In Bandura's Bobo doll studies, what did the vicarious punishment condition reveal about learning versus performance?",
-  "back": "Children who saw the model punished imitated less spontaneously, but when offered incentives they reproduced the aggression fully — observational learning had occurred in all groups; consequences affected only performance."
+  "back": "Children who saw the model punished imitated less spontaneously, but when offered incentives they reproduced the aggression fully: observational learning had occurred in all groups; consequences affected only performance."
  },
  {
   "topicSlug": "mcat-psychology-behavior-learning-memory-mcat",
-  "front": "In classical conditioning, the neutral stimulus becomes a:",
+  "front": "In classical conditioning, what does the neutral stimulus become, and how?",
   "back": "**Conditioned stimulus after pairing with the unconditioned stimulus**\n\nPavlov's bell becomes a CS eliciting a conditioned response."
  },
  {
@@ -1396,17 +1396,17 @@
  {
   "topicSlug": "mcat-psychology-behavior-learning-memory-mcat",
   "front": "In Godden and Baddeley's diver study, when was word recall best?",
-  "back": "When learning and recall environments matched — words learned underwater were recalled best underwater, and land-learned words on land. A signature demonstration of context-dependent retrieval; recognition tests show much weaker effects."
+  "back": "When learning and recall environments matched: words learned underwater were recalled best underwater, and land-learned words on land. A signature demonstration of context-dependent retrieval; recognition tests show much weaker effects."
  },
  {
   "topicSlug": "mcat-psychology-behavior-learning-memory-mcat",
   "front": "In Kamin's blocking effect, why does a new light added to a trained tone fail to become a CS?",
-  "back": "Because the tone already fully predicts the US, the light adds no new information — no prediction error, no learning. Blocking supports the Rescorla-Wagner model: conditioning depends on surprise, not mere contiguity."
+  "back": "Because the tone already fully predicts the US, the light adds no new information: no prediction error, no learning. Blocking supports the Rescorla-Wagner model: conditioning depends on surprise, not mere contiguity."
  },
  {
   "topicSlug": "mcat-psychology-behavior-learning-memory-mcat",
   "front": "In LTP, strong depolarization expels the {{c1::Mg2+}} block from {{c2::NMDA}} receptors, admitting Ca2+ that drives insertion of additional AMPA receptors.",
-  "back": "NMDA receptors are coincidence detectors: they need glutamate plus depolarization (from AMPA activity) to unblock. Ca2+ influx activates kinases (CaMKII) that add AMPA receptors, strengthening the synapse — the leading cellular model of memory."
+  "back": "NMDA receptors are coincidence detectors: they need glutamate plus depolarization (from AMPA activity) to unblock. Ca2+ influx activates kinases (CaMKII) that add AMPA receptors, strengthening the synapse: the leading cellular model of memory."
  },
  {
   "topicSlug": "mcat-psychology-behavior-learning-memory-mcat",
@@ -1416,16 +1416,16 @@
  {
   "topicSlug": "mcat-psychology-behavior-learning-memory-mcat",
   "front": "Korsakoff syndrome: cause, hallmark memory symptom, and the characteristic behavior of filling gaps.",
-  "back": "Thiamine (B1) deficiency, usually from chronic alcoholism, damaging mammillary bodies and dorsomedial thalamus. Produces severe anterograde plus retrograde amnesia with confabulation — unintentionally fabricated memories accepted as real."
+  "back": "Thiamine (B1) deficiency, usually from chronic alcoholism, damaging mammillary bodies and dorsomedial thalamus. Produces severe anterograde plus retrograde amnesia with confabulation: unintentionally fabricated memories accepted as real."
  },
  {
   "topicSlug": "mcat-psychology-behavior-learning-memory-mcat",
-  "front": "Latent learning demonstrates that:",
+  "front": "What does latent learning demonstrate about learning and reinforcement?",
   "back": "**Learning can occur without reinforcement and appear later**\n\nTolman's rats formed cognitive maps before any reward was introduced."
  },
  {
   "topicSlug": "mcat-psychology-behavior-learning-memory-mcat",
-  "front": "Learned helplessness results from:",
+  "front": "What causes learned helplessness?",
   "back": "**Repeated exposure to uncontrollable aversive events**\n\nSeligman linked it to models of depression."
  },
  {
@@ -1435,7 +1435,7 @@
  },
  {
   "topicSlug": "mcat-psychology-behavior-learning-memory-mcat",
-  "front": "Loftus's 'smashed' vs 'hit' wording altered speed estimates and glass memories — the {{c1::misinformation}} effect, a failure of {{c2::source monitoring}}.",
+  "front": "Loftus's 'smashed' vs 'hit' wording altered speed estimates and glass memories: the {{c1::misinformation}} effect, a failure of {{c2::source monitoring}}.",
   "back": "Post-event information gets woven into reconstructed memories, and people misattribute the suggestion's source to the original event. This underlies eyewitness unreliability and implanted 'lost in the mall' memories."
  },
  {
@@ -1486,17 +1486,17 @@
  {
   "topicSlug": "mcat-psychology-behavior-learning-memory-mcat",
   "front": "Sperling's partial report showed {{c1::iconic}} memory holds nearly the whole display for under a second; {{c2::echoic}} memory lasts about 3-4 seconds.",
-  "back": "Cueing a single row after display offset yielded near-perfect recall, proving a large-capacity visual store that decays in ~0.5 s. Its auditory counterpart, echoic memory, persists a few seconds — why you can 'replay' just-heard speech."
+  "back": "Cueing a single row after display offset yielded near-perfect recall, proving a large-capacity visual store that decays in ~0.5 s. Its auditory counterpart, echoic memory, persists a few seconds: why you can 'replay' just-heard speech."
  },
  {
   "topicSlug": "mcat-psychology-behavior-learning-memory-mcat",
   "front": "State the Premack principle and give an everyday application.",
-  "back": "A higher-probability (preferred) activity can reinforce a lower-probability one: 'first homework, then video games.' Reinforcers are relative — any activity more probable than the target behavior can serve as its reward."
+  "back": "A higher-probability (preferred) activity can reinforce a lower-probability one: 'first homework, then video games.' Reinforcers are relative; any activity more probable than the target behavior can serve as its reward."
  },
  {
   "topicSlug": "mcat-psychology-behavior-learning-memory-mcat",
-  "front": "Stimulus generalization means:",
-  "back": "**Similar stimuli elicit the conditioned response**\n\nDiscrimination is the opposite — responding only to the specific CS."
+  "front": "What is stimulus generalization in classical conditioning?",
+  "back": "**Similar stimuli elicit the conditioned response**\n\nDiscrimination is the opposite: responding only to the specific CS."
  },
  {
   "topicSlug": "mcat-psychology-behavior-learning-memory-mcat",
@@ -1511,16 +1511,16 @@
  {
   "topicSlug": "mcat-psychology-behavior-learning-memory-mcat",
   "front": "The partial reinforcement extinction effect: behavior reinforced {{c1::intermittently}} extinguishes more slowly than continuously reinforced behavior.",
-  "back": "Intermittent schedules make nonreward hard to distinguish from the schedule's normal gaps, so responding persists. Continuous reinforcement speeds acquisition but also speeds extinction — hence train continuously, maintain intermittently."
+  "back": "Intermittent schedules make nonreward hard to distinguish from the schedule's normal gaps, so responding persists. Continuous reinforcement speeds acquisition but also speeds extinction: hence train continuously, maintain intermittently."
  },
  {
   "topicSlug": "mcat-psychology-behavior-learning-memory-mcat",
-  "front": "The testing effect shows that:",
+  "front": "What does the testing effect show about strengthening memory?",
   "back": "**Retrieval practice strengthens memory more than rereading**\n\nActive recall is one of the most robust findings in learning science."
  },
  {
   "topicSlug": "mcat-psychology-behavior-learning-memory-mcat",
-  "front": "Tolman's unrewarded rats suddenly matched rewarded rats once food appeared — {{c1::latent}} learning, revealing an internal cognitive {{c2::map}}.",
+  "front": "Tolman's unrewarded rats suddenly matched rewarded rats once food appeared: {{c1::latent}} learning, revealing an internal cognitive {{c2::map}}.",
   "back": "The rats had learned the maze all along without reinforcement; reward only motivated performance. Latent learning dissociates learning from performance and was early evidence for cognitive processes in animals."
  },
  {
@@ -1531,7 +1531,7 @@
  {
   "topicSlug": "mcat-psychology-behavior-learning-memory-mcat",
   "front": "Tulving's encoding specificity principle: retrieval succeeds when cues at test match the {{c1::encoding context}}.",
-  "back": "Memory is best when retrieval conditions recreate encoding conditions — the basis of context-dependent memory (same environment) and state-dependent memory (same internal/physiological state, including mood congruence)."
+  "back": "Memory is best when retrieval conditions recreate encoding conditions: the basis of context-dependent memory (same environment) and state-dependent memory (same internal/physiological state, including mood congruence)."
  },
  {
   "topicSlug": "mcat-psychology-behavior-learning-memory-mcat",
@@ -1541,12 +1541,12 @@
  {
   "topicSlug": "mcat-psychology-behavior-learning-memory-mcat",
   "front": "What does hippocampal damage cause?",
-  "back": "Anterograde amnesia — inability to form new declarative memories, with older consolidated memories relatively spared."
+  "back": "Anterograde amnesia: inability to form new declarative memories, with older consolidated memories relatively spared."
  },
  {
   "topicSlug": "mcat-psychology-behavior-learning-memory-mcat",
   "front": "What is long-term potentiation?",
-  "back": "Persistent strengthening of synapses with repeated stimulation — the leading cellular model of learning."
+  "back": "Persistent strengthening of synapses with repeated stimulation: the leading cellular model of learning."
  },
  {
   "topicSlug": "mcat-psychology-behavior-learning-memory-mcat",
@@ -1576,12 +1576,12 @@
  {
   "topicSlug": "mcat-psychology-behavior-learning-memory-mcat",
   "front": "Which reinforcement schedule is most resistant to extinction?",
-  "back": "Variable ratio — unpredictable reward after a varying number of responses (gambling)."
+  "back": "Variable ratio: unpredictable reward after a varying number of responses (gambling)."
  },
  {
   "topicSlug": "mcat-psychology-behavior-learning-memory-mcat",
   "front": "Why does elaborative rehearsal outperform maintenance rehearsal for long-term retention?",
-  "back": "Maintenance rehearsal merely repeats information, keeping it in STM. Elaborative rehearsal links new material to existing knowledge and meaning (deep, semantic processing), creating more retrieval routes — per Craik and Lockhart's levels of processing."
+  "back": "Maintenance rehearsal merely repeats information, keeping it in STM. Elaborative rehearsal links new material to existing knowledge and meaning (deep, semantic processing), creating more retrieval routes: per Craik and Lockhart's levels of processing."
  },
  {
   "topicSlug": "mcat-psychology-behavior-mcat",
@@ -1693,7 +1693,7 @@
  {
   "topicSlug": "mcat-psychology-behavior-mcat",
   "front": "Distinguish key psychological disorder categories (DSM).",
-  "back": "**Depressive/bipolar**: mood disturbance.\n**Anxiety**: excessive fear/worry (GAD, phobias, panic).\n**Schizophrenia**: psychosis — positive symptoms (hallucinations, delusions) and negative symptoms (flat affect, avolition).\n**OCD**: obsessions + compulsions.",
+  "back": "**Depressive/bipolar**: mood disturbance.\n**Anxiety**: excessive fear/worry (GAD, phobias, panic).\n**Schizophrenia**: psychosis; positive symptoms (hallucinations, delusions) and negative symptoms (flat affect, avolition).\n**OCD**: obsessions + compulsions.",
   "hint": "Schizophrenia: positive (added: hallucinations) vs negative (removed: flat affect)."
  },
  {
@@ -1720,7 +1720,7 @@
  {
   "topicSlug": "mcat-psychology-behavior-mcat",
   "front": "Distinguish the major theories of intelligence.",
-  "back": "**Spearman**: general intelligence factor (**g**).\n**Gardner**: multiple intelligences (linguistic, spatial, musical, etc.).\n**Sternberg**: triarchic — analytical, creative, practical.\n\nFluid intelligence (problem-solving) declines with age; crystallized (knowledge) is stable/increases.",
+  "back": "**Spearman**: general intelligence factor (**g**).\n**Gardner**: multiple intelligences (linguistic, spatial, musical, etc.).\n**Sternberg**: triarchic; analytical, creative, practical.\n\nFluid intelligence (problem-solving) declines with age; crystallized (knowledge) is stable/increases.",
   "hint": "Spearman = g; Gardner = multiple; Sternberg = triarchic."
  },
  {
@@ -1765,7 +1765,7 @@
  },
  {
   "topicSlug": "mcat-psychology-behavior-mcat",
-  "front": "In operant conditioning, negative reinforcement:",
+  "front": "In operant conditioning, what does negative reinforcement do?",
   "back": "**Increases a behavior by removing an aversive stimulus**\n\nNegative reinforcement increases a behavior by removing something unpleasant. Example: taking aspirin (behavior) removes a headache (aversive stimulus), making you more likely to take aspirin again."
  },
  {
@@ -1797,7 +1797,7 @@
  {
   "topicSlug": "mcat-psychology-behavior-mcat",
   "front": "Match Piaget, Vygotsky, Erikson, and Kohlberg to the developmental theory each is known for.",
-  "back": "**Piaget**: four stages of cognitive development.\n**Vygotsky**: sociocultural learning — zone of proximal development and scaffolding.\n**Erikson**: eight psychosocial conflicts across the whole lifespan.\n**Kohlberg**: three levels of moral reasoning (preconventional, conventional, postconventional).",
+  "back": "**Piaget**: four stages of cognitive development.\n**Vygotsky**: sociocultural learning; zone of proximal development and scaffolding.\n**Erikson**: eight psychosocial conflicts across the whole lifespan.\n**Kohlberg**: three levels of moral reasoning (preconventional, conventional, postconventional).",
   "hint": "Piaget = cognitive; Vygotsky = social; Erikson = psychosocial; Kohlberg = moral."
  },
  {
@@ -1885,7 +1885,7 @@
  {
   "topicSlug": "mcat-psychology-behavior-mcat",
   "front": "What are the primacy and recency effects, the spacing effect, and the two types of interference?",
-  "back": "**Primacy**: first items recalled best (rehearsed into long-term memory). **Recency**: last items recalled best (still in short-term memory) — together the **serial position effect**.\n**Spacing effect**: distributed practice beats cramming.\n**Proactive interference**: old info disrupts new learning; **retroactive**: new info disrupts old memories.",
+  "back": "**Primacy**: first items recalled best (rehearsed into long-term memory). **Recency**: last items recalled best (still in short-term memory); together the **serial position effect**.\n**Spacing effect**: distributed practice beats cramming.\n**Proactive interference**: old info disrupts new learning; **retroactive**: new info disrupts old memories.",
   "hint": "Primacy = first (LTM); recency = last (STM). Proactive = old hurts new."
  },
  {
@@ -2010,7 +2010,7 @@
  {
   "topicSlug": "mcat-psychology-behavior-sensation-perception-mcat",
   "front": "At the optic chiasm, fibers from the {{c1::nasal}} halves of each retina cross, so each hemisphere processes the {{c2::contralateral}} visual field.",
-  "back": "Nasal retinal fibers decussate; temporal fibers stay ipsilateral. Each hemisphere thus receives the opposite visual field from both eyes — the basis for field cuts like homonymous hemianopsia."
+  "back": "Nasal retinal fibers decussate; temporal fibers stay ipsilateral. Each hemisphere thus receives the opposite visual field from both eyes: the basis for field cuts like homonymous hemianopsia."
  },
  {
   "topicSlug": "mcat-psychology-behavior-sensation-perception-mcat",
@@ -2019,7 +2019,7 @@
  },
  {
   "topicSlug": "mcat-psychology-behavior-sensation-perception-mcat",
-  "front": "Conductive hearing loss results from:",
+  "front": "What part of the ear is affected in conductive hearing loss?",
   "back": "**Problems in the outer or middle ear**\n\nSensorineural loss involves hair cells or the nerve and is usually permanent."
  },
  {
@@ -2089,18 +2089,18 @@
  },
  {
   "topicSlug": "mcat-psychology-behavior-sensation-perception-mcat",
-  "front": "In signal detection theory, {{c1::d-prime (d')}} indexes sensitivity, while the {{c2::criterion}} reflects response bias — the strategy for saying yes.",
+  "front": "In signal detection theory, {{c1::d-prime (d')}} indexes sensitivity, while the {{c2::criterion}} reflects response bias; the strategy for saying yes.",
   "back": "d' measures separation of signal from noise distributions (perceptual sensitivity); the criterion measures willingness to report a signal. Payoffs and expectations shift criterion but not d'."
  },
  {
   "topicSlug": "mcat-psychology-behavior-sensation-perception-mcat",
   "front": "Motion parallax: as you move, near objects appear to sweep {{c1::opposite}} to your motion while distant objects seem to move {{c2::with}} you.",
-  "back": "Motion parallax is a monocular depth cue from relative image speed: nearby objects cross the retina fast and opposite to head motion; far objects move slowly and appear to travel with you — familiar from train windows."
+  "back": "Motion parallax is a monocular depth cue from relative image speed: nearby objects cross the retina fast and opposite to head motion; far objects move slowly and appear to travel with you; familiar from train windows."
  },
  {
   "topicSlug": "mcat-psychology-behavior-sensation-perception-mcat",
   "front": "Name the main Gestalt principles.",
-  "back": "Proximity, similarity, closure, continuity, and figure-ground — how parts are organized into wholes."
+  "back": "Proximity, similarity, closure, continuity, and figure-ground: how parts are organized into wholes."
  },
  {
   "topicSlug": "mcat-psychology-behavior-sensation-perception-mcat",
@@ -2110,11 +2110,11 @@
  {
   "topicSlug": "mcat-psychology-behavior-sensation-perception-mcat",
   "front": "Olfaction is the only sense that bypasses the {{c1::thalamus}}, projecting from the olfactory bulb directly to {{c2::limbic}} structures.",
-  "back": "Olfactory receptor axons synapse in the bulb, which projects straight to piriform cortex, amygdala, and entorhinal cortex without an initial thalamic relay — one reason odors evoke emotion and memory so strongly."
+  "back": "Olfactory receptor axons synapse in the bulb, which projects straight to piriform cortex, amygdala, and entorhinal cortex without an initial thalamic relay: one reason odors evoke emotion and memory so strongly."
  },
  {
   "topicSlug": "mcat-psychology-behavior-sensation-perception-mcat",
-  "front": "Opponent-process theory explains:",
+  "front": "What visual phenomena does opponent-process theory explain?",
   "back": "**Afterimages and color opposites**\n\nRed-green, blue-yellow, black-white pairs; staring at red produces a green afterimage."
  },
  {
@@ -2129,7 +2129,7 @@
  },
  {
   "topicSlug": "mcat-psychology-behavior-sensation-perception-mcat",
-  "front": "Place theory best explains perception of:",
+  "front": "Perception of which sounds does place theory best explain?",
   "back": "**High-frequency sounds**\n\nFrequency (volley) theory covers low frequencies; place theory covers high."
  },
  {
@@ -2155,11 +2155,11 @@
  {
   "topicSlug": "mcat-psychology-behavior-sensation-perception-mcat",
   "front": "Signal detection: the signal is present but the subject says no. Name the outcome and the criterion shift that makes it more common.",
-  "back": "A miss. Adopting a conservative (strict) criterion — requiring strong evidence before saying yes — increases misses and correct rejections while reducing hits and false alarms."
+  "back": "A miss. Adopting a conservative (strict) criterion (requiring strong evidence before saying yes) increases misses and correct rejections while reducing hits and false alarms."
  },
  {
   "topicSlug": "mcat-psychology-behavior-sensation-perception-mcat",
-  "front": "Sound localization relies primarily on:",
+  "front": "What cues does sound localization primarily rely on?",
   "back": "**Interaural timing and intensity differences**\n\nSound arrives at the nearer ear slightly sooner and louder."
  },
  {
@@ -2175,7 +2175,7 @@
  {
   "topicSlug": "mcat-psychology-behavior-sensation-perception-mcat",
   "front": "Sweet, umami, and bitter tastes are transduced by {{c1::G protein-coupled receptors}}; salty and sour by {{c2::ion channels}}.",
-  "back": "Sweet/umami/bitter use GPCRs (T1R and T2R families) with second messengers; salty relies on Na+ entry and sour on H+ effects on channels. All five tastes occur across the tongue — the 'tongue map' is a myth."
+  "back": "Sweet/umami/bitter use GPCRs (T1R and T2R families) with second messengers; salty relies on Na+ entry and sour on H+ effects on channels. All five tastes occur across the tongue: the 'tongue map' is a myth."
  },
  {
   "topicSlug": "mcat-psychology-behavior-sensation-perception-mcat",
@@ -2200,7 +2200,7 @@
  {
   "topicSlug": "mcat-psychology-behavior-sensation-perception-mcat",
   "front": "Tonotopy: the {{c1::base}} of the cochlea (narrow, stiff) transduces high frequencies, while the {{c2::apex}} (wide, floppy) transduces low frequencies.",
-  "back": "The basilar membrane's mechanical gradient maps frequency to place — high pitches peak near the oval window (base), low pitches near the apex — and this map is preserved up to auditory cortex."
+  "back": "The basilar membrane's mechanical gradient maps frequency to place (high pitches peak near the oval window (base), low pitches near the apex) and this map is preserved up to auditory cortex."
  },
  {
   "topicSlug": "mcat-psychology-behavior-sensation-perception-mcat",
@@ -2210,7 +2210,7 @@
  {
   "topicSlug": "mcat-psychology-behavior-sensation-perception-mcat",
   "front": "Vestibular sense: contrast what the semicircular canals detect versus the otolith organs.",
-  "back": "The three semicircular canals detect rotational acceleration of the head (endolymph lags, bending cupula hair cells). The otolith organs — utricle and saccule — detect linear acceleration and static head tilt via otoconia (calcium carbonate crystals)."
+  "back": "The three semicircular canals detect rotational acceleration of the head (endolymph lags, bending cupula hair cells). The otolith organs (utricle and saccule) detect linear acceleration and static head tilt via otoconia (calcium carbonate crystals)."
  },
  {
   "topicSlug": "mcat-psychology-behavior-sensation-perception-mcat",
@@ -2230,7 +2230,7 @@
  {
   "topicSlug": "mcat-psychology-behavior-sensation-perception-mcat",
   "front": "What does signal detection theory add to threshold models?",
-  "back": "Response bias and decision-making under uncertainty — yielding hits, misses, false alarms, and correct rejections."
+  "back": "Response bias and decision-making under uncertainty: yielding hits, misses, false alarms, and correct rejections."
  },
  {
   "topicSlug": "mcat-psychology-behavior-sensation-perception-mcat",
@@ -2290,7 +2290,7 @@
  {
   "topicSlug": "mcat-psychology-behavior-sensation-perception-mcat",
   "front": "Why does the fovea have the highest visual acuity?",
-  "back": "It contains only cones with very low convergence — each foveal cone connects to roughly its own bipolar and ganglion cell, preserving fine spatial detail. Rods are absent there, which is why dim stars vanish when viewed directly."
+  "back": "It contains only cones with very low convergence: each foveal cone connects to roughly its own bipolar and ganglion cell, preserving fine spatial detail. Rods are absent there, which is why dim stars vanish when viewed directly."
  },
  {
   "topicSlug": "mcat-psychology-behavior-sensation-perception-mcat",
@@ -2299,7 +2299,7 @@
  },
  {
   "topicSlug": "mcat-psychology-behavior-sensation-perception-mcat",
-  "front": "You group an array of dots into columns because dots in each column share a color. Which gestalt principle — and which one would grouping by nearness be?",
+  "front": "You group an array of dots into columns because dots in each column share a color. Which gestalt principle: and which one would grouping by nearness be?",
   "back": "Grouping by shared color is similarity; grouping by nearness is proximity. Continuity (preferring smooth continuous lines) and common fate (elements moving together group together) round out the core set."
  },
  {
@@ -2555,7 +2555,7 @@
  {
   "topicSlug": "mcat-social-psychology-mcat",
   "front": "What did Asch's conformity study demonstrate?",
-  "back": "**Conformity**: participants gave obviously wrong answers (line-length task) to match a unanimous group.\n\nShows **normative social influence** — conforming to be accepted/fit in, even against clear evidence. Conformity dropped sharply with even one dissenting ally.",
+  "back": "**Conformity**: participants gave obviously wrong answers (line-length task) to match a unanimous group.\n\nShows **normative social influence**: conforming to be accepted/fit in, even against clear evidence. Conformity dropped sharply with even one dissenting ally.",
   "hint": "Asch = line study = conformity to group (normative influence)."
  },
  {
@@ -2583,7 +2583,7 @@
  {
   "topicSlug": "mcat-social-psychology-mcat",
   "front": "What factors increase interpersonal attraction?",
-  "back": "**Proximity** (mere exposure effect — familiarity breeds liking), **similarity** (shared attitudes), **physical attractiveness** (halo effect), and **reciprocity** of liking.\n\nMere exposure: repeated exposure to a stimulus increases liking.",
+  "back": "**Proximity** (mere exposure effect: familiarity breeds liking), **similarity** (shared attitudes), **physical attractiveness** (halo effect), and **reciprocity** of liking.\n\nMere exposure: repeated exposure to a stimulus increases liking.",
   "hint": "Proximity, similarity, attractiveness, reciprocity. Familiarity → liking."
  },
  {
@@ -2594,7 +2594,7 @@
  {
   "topicSlug": "mcat-social-psychology-mcat",
   "front": "What is cognitive dissonance and how is it resolved?",
-  "back": "The **mental discomfort** from holding two conflicting cognitions or acting against one's beliefs (Festinger).\n\nResolved by **changing the attitude or behavior** to restore consistency (e.g., \"I did boring work for \\$1, so it must have been fun\" — justification).",
+  "back": "The **mental discomfort** from holding two conflicting cognitions or acting against one's beliefs (Festinger).\n\nResolved by **changing the attitude or behavior** to restore consistency (e.g., \"I did boring work for \\$1, so it must have been fun\": justification).",
   "hint": "Discomfort from inconsistency → change attitude to match behavior."
  },
  {
@@ -2689,7 +2689,7 @@
  {
   "topicSlug": "mcat-sociology-culture-socialization-mcat",
   "front": "{{c1::Cultural lag}} (Ogburn): material culture changes faster than nonmaterial culture, e.g., laws and ethics trailing genetic testing technology.",
-  "back": "William Ogburn coined cultural lag for the gap when technology outpaces the norms governing it — organ allocation after transplantation, privacy norms after social media. The lag produces social problems until norms catch up."
+  "back": "William Ogburn coined cultural lag for the gap when technology outpaces the norms governing it: organ allocation after transplantation, privacy norms after social media. The lag produces social problems until norms catch up."
  },
  {
   "topicSlug": "mcat-sociology-culture-socialization-mcat",
@@ -2699,7 +2699,7 @@
  {
   "topicSlug": "mcat-sociology-culture-socialization-mcat",
   "front": "{{c1::Folkways}} are everyday norms of custom and politeness; violations (facing backward in an elevator) draw only mild disapproval.",
-  "back": "Sumner's hierarchy of norms: folkways (etiquette), mores (moral weight), taboos (unthinkable). Folkway violations make you odd, not immoral — wearing pajamas to class versus stealing."
+  "back": "Sumner's hierarchy of norms: folkways (etiquette), mores (moral weight), taboos (unthinkable). Folkway violations make you odd, not immoral: wearing pajamas to class versus stealing."
  },
  {
   "topicSlug": "mcat-sociology-culture-socialization-mcat",
@@ -2713,7 +2713,7 @@
  },
  {
   "topicSlug": "mcat-sociology-culture-socialization-mcat",
-  "front": "{{c1::Multiculturalism}} (pluralism) endorses distinct cultures coexisting with equal standing — the 'salad bowl' rather than the melting pot.",
+  "front": "{{c1::Multiculturalism}} (pluralism) endorses distinct cultures coexisting with equal standing; the 'salad bowl' rather than the melting pot.",
   "back": "Under pluralism, groups retain languages, religions, and traditions while sharing civic life, e.g., Switzerland's language communities. It contrasts with assimilationist policies that pressure conformity."
  },
  {
@@ -2738,7 +2738,7 @@
  },
  {
   "topicSlug": "mcat-sociology-culture-socialization-mcat",
-  "front": "{{c1::Sex}} refers to biological characteristics and {{c2::gender}} to socially constructed roles; gender identity is internal, orientation is attraction.",
+  "front": "{{c1::Sex}} refers to biological characteristics and {{c2::gender}} to socially constructed roles; identity is an internal sense of self, orientation is attraction.",
   "back": "All four vary independently, so knowing one predicts the others only statistically. Treating gender as socially constructed does not make it less real in its effects, since it structures opportunity, expectation, and treatment throughout life."
  },
  {
@@ -2748,7 +2748,7 @@
  },
  {
   "topicSlug": "mcat-sociology-culture-socialization-mcat",
-  "front": "A {{c1::total institution}} (Goffman) controls every aspect of residents' lives — prisons, asylums, boot camps — cut off from wider society.",
+  "front": "A {{c1::total institution}} (Goffman) controls every aspect of residents' lives (prisons, asylums, boot camps) cut off from wider society.",
   "back": "Goffman's Asylums (1961): total institutions batch daily life under one authority, strip prior identity through mortification (uniforms, head shaving, new names), and rebuild the self to institutional specifications."
  },
  {
@@ -2774,7 +2774,7 @@
  {
   "topicSlug": "mcat-sociology-culture-socialization-mcat",
   "front": "Define cultural capital.",
-  "back": "Non-financial assets — knowledge, tastes, credentials, manners — that confer social mobility and advantage."
+  "back": "Non-financial assets (knowledge, tastes, credentials, manners) that confer social mobility and advantage."
  },
  {
   "topicSlug": "mcat-sociology-culture-socialization-mcat",
@@ -2783,12 +2783,12 @@
  },
  {
   "topicSlug": "mcat-sociology-culture-socialization-mcat",
-  "front": "Dependency theory argues underdevelopment results from:",
+  "front": "According to dependency theory, what causes underdevelopment?",
   "back": "**Exploitation by wealthy nations**\n\nA direct critique of modernization theory."
  },
  {
   "topicSlug": "mcat-sociology-culture-socialization-mcat",
-  "front": "Display rules refer to:",
+  "front": "What are display rules?",
   "back": "**Cultural norms governing emotional expression**\n\nCultures differ in when and how strongly emotions may be shown."
  },
  {
@@ -2829,7 +2829,7 @@
  {
   "topicSlug": "mcat-sociology-culture-socialization-mcat",
   "front": "How does acculturation differ from assimilation?",
-  "back": "Acculturation is adopting elements of another culture (language, dress) while potentially retaining one's own — it can be two-way. Assimilation is fuller absorption into the dominant culture with loss of distinctiveness."
+  "back": "Acculturation is adopting elements of another culture (language, dress) while potentially retaining one's own: it can be two-way. Assimilation is fuller absorption into the dominant culture with loss of distinctiveness."
  },
  {
   "topicSlug": "mcat-sociology-culture-socialization-mcat",
@@ -2839,11 +2839,11 @@
  {
   "topicSlug": "mcat-sociology-culture-socialization-mcat",
   "front": "How does the workplace act as an agent of socialization?",
-  "back": "It resocializes adults into occupational norms — dress, hierarchy, jargon, professional ethics. Medical training is a classic case: students internalize detachment norms and the profession's culture, not just knowledge."
+  "back": "It resocializes adults into occupational norms: dress, hierarchy, jargon, professional ethics. Medical training is a classic case: students internalize detachment norms and the profession's culture, not just knowledge."
  },
  {
   "topicSlug": "mcat-sociology-culture-socialization-mcat",
-  "front": "Identity is influenced by all EXCEPT:",
+  "front": "Which factor, despite popular belief in some cultures, has no evidence of influencing identity or personality?",
   "back": "**Blood type**\n\nDespite popular belief in some cultures, there is no evidence for blood-type personality."
  },
  {
@@ -2859,7 +2859,7 @@
  {
   "topicSlug": "mcat-sociology-culture-socialization-mcat",
   "front": "In Mead's theory, what are the 'I' and the 'me'?",
-  "back": "The 'me' is the socialized self — internalized expectations of others; the 'I' is the spontaneous, acting self that responds. The self is the ongoing conversation between them, formed through social interaction."
+  "back": "The 'me' is the socialized self: internalized expectations of others; the 'I' is the spontaneous, acting self that responds. The self is the ongoing conversation between them, formed through social interaction."
  },
  {
   "topicSlug": "mcat-sociology-culture-socialization-mcat",
@@ -2873,7 +2873,7 @@
  },
  {
   "topicSlug": "mcat-sociology-culture-socialization-mcat",
-  "front": "Modernization theory proposes societies develop by:",
+  "front": "According to modernization theory, how do societies develop?",
   "back": "**Following a path from traditional to industrial**\n\nCriticized as ethnocentric and for ignoring colonial history."
  },
  {
@@ -2893,17 +2893,17 @@
  },
  {
   "topicSlug": "mcat-sociology-culture-socialization-mcat",
-  "front": "Resocialization is most dramatic in:",
+  "front": "In what settings is resocialization most dramatic?",
   "back": "**Total institutions like prisons and the military**\n\nPrior identity is deliberately stripped and rebuilt."
  },
  {
   "topicSlug": "mcat-sociology-culture-socialization-mcat",
-  "front": "Role exit involves:",
+  "front": "What does role exit involve?",
   "back": "**Disengaging from a role central to identity**\n\nRetirement and divorce are common examples."
  },
  {
   "topicSlug": "mcat-sociology-culture-socialization-mcat",
-  "front": "Socialization is the process by which people:",
+  "front": "What do people do through the process of socialization?",
   "back": "**Learn the norms and values of their society**\n\nPrimary socialization in childhood; secondary continues through life."
  },
  {
@@ -2919,17 +2919,17 @@
  {
   "topicSlug": "mcat-sociology-culture-socialization-mcat",
   "front": "What are agents of socialization?",
-  "back": "Family, schools, peer groups, media, and workplaces — the sources transmitting culture."
+  "back": "Family, schools, peer groups, media, and workplaces: the sources transmitting culture."
  },
  {
   "topicSlug": "mcat-sociology-culture-socialization-mcat",
   "front": "What are Mead's three stages in developing the self?",
-  "back": "Preparatory stage: imitation without meaning. Play stage: taking on one role at a time (playing doctor). Game stage: managing multiple roles at once and grasping the generalized other — society's overall expectations."
+  "back": "Preparatory stage: imitation without meaning. Play stage: taking on one role at a time (playing doctor). Game stage: managing multiple roles at once and grasping the generalized other; society's overall expectations."
  },
  {
   "topicSlug": "mcat-sociology-culture-socialization-mcat",
   "front": "What are the phases of a rite of passage?",
-  "back": "Separation from the old status, transition (liminality) between statuses, and reincorporation with the new status — van Gennep's scheme. Examples: graduation, boot camp, quinceanera, white-coat ceremonies."
+  "back": "Separation from the old status, transition (liminality) between statuses, and reincorporation with the new status: van Gennep's scheme. Examples: graduation, boot camp, quinceanera, white-coat ceremonies."
  },
  {
   "topicSlug": "mcat-sociology-culture-socialization-mcat",
@@ -2944,12 +2944,12 @@
  {
   "topicSlug": "mcat-sociology-culture-socialization-mcat",
   "front": "What is a cultural universal? Give examples.",
-  "back": "A practice found in every known society — family units, funeral rites, language, incest prohibitions, music. Murdock cataloged dozens; the forms vary enormously even when the category is universal."
+  "back": "A practice found in every known society: family units, funeral rites, language, incest prohibitions, music. Murdock cataloged dozens; the forms vary enormously even when the category is universal."
  },
  {
   "topicSlug": "mcat-sociology-culture-socialization-mcat",
   "front": "What is a degradation ceremony?",
-  "back": "A ritual that publicly strips a person's identity and assigns a stigmatized one — the intake process of prisons (mug shot, uniform, number). Garfinkel's term; often the entry point of resocialization."
+  "back": "A ritual that publicly strips a person's identity and assigns a stigmatized one: the intake process of prisons (mug shot, uniform, number). Garfinkel's term; often the entry point of resocialization."
  },
  {
   "topicSlug": "mcat-sociology-culture-socialization-mcat",
@@ -2974,12 +2974,12 @@
  {
   "topicSlug": "mcat-sociology-culture-socialization-mcat",
   "front": "What is xenocentrism?",
-  "back": "Judging one's own culture as inferior to others — the reverse of ethnocentrism — e.g., assuming imported goods, foreign medicine, or another country's institutions are inherently better."
+  "back": "Judging one's own culture as inferior to others (the reverse of ethnocentrism) e.g., assuming imported goods, foreign medicine, or another country's institutions are inherently better."
  },
  {
   "topicSlug": "mcat-sociology-culture-socialization-mcat",
   "front": "What makes something a symbol in the cultural sense?",
-  "back": "Anything that carries a shared meaning recognized by members of a culture — a flag, a wedding ring, a white coat, a gesture. Meanings are arbitrary, learned, and can differ or offend across cultures."
+  "back": "Anything that carries a shared meaning recognized by members of a culture: a flag, a wedding ring, a white coat, a gesture. Meanings are arbitrary, learned, and can differ or offend across cultures."
  },
  {
   "topicSlug": "mcat-sociology-culture-socialization-mcat",
@@ -3018,7 +3018,7 @@
  },
  {
   "topicSlug": "mcat-sociology-interaction-organizations-mcat",
-  "front": "{{c1::Impression management}} is the conscious shaping of how others perceive us — a physician's white coat, steady tone, and framed diplomas.",
+  "front": "{{c1::Impression management}} is the conscious shaping of how others perceive us; a physician's white coat, steady tone, and framed diplomas.",
   "back": "Goffman's term for controlling the definition of the situation: dress, speech, setting, and selective disclosure. Job interviews and first dates are peak impression management; social media extends it online."
  },
  {
@@ -3029,11 +3029,11 @@
  {
   "topicSlug": "mcat-sociology-groups-interaction-mcat",
   "front": "{{c1::Role conflict}} is tension between roles of two different statuses; {{c2::role strain}} is tension among expectations within a single role.",
-  "back": "Conflict: a physician-parent paged during a school recital (two statuses collide). Strain: one status with competing demands — a resident expected to be both fast and thorough on a 30-patient service."
+  "back": "Conflict: a physician-parent paged during a school recital (two statuses collide). Strain: one status with competing demands; a resident expected to be both fast and thorough on a 30-patient service."
  },
  {
   "topicSlug": "mcat-sociology-groups-interaction-mcat",
-  "front": "{{c1::Role exit}} is disengaging from a central role and rebuilding identity — retiring, leaving a religious order, divorcing.",
+  "front": "{{c1::Role exit}} is disengaging from a central role and rebuilding identity; retiring, leaving a religious order, divorcing.",
   "back": "Ebaugh's stages: initial doubts, seeking alternatives, a departure turning point, then creating an 'ex' identity. Old roles linger, and others may still respond to the former status."
  },
  {
@@ -3054,22 +3054,22 @@
  {
   "topicSlug": "mcat-sociology-groups-interaction-mcat",
   "front": "A {{c1::dyad}} (Simmel) is the most intimate, least stable group; adding a member creates a {{c2::triad}}, allowing mediation and coalitions.",
-  "back": "Simmel: the dyad dies if either member leaves, so each holds veto power and intimacy is maximal. The triad survives one exit and introduces new dynamics — two-against-one alliances and a mediator role."
+  "back": "Simmel: the dyad dies if either member leaves, so each holds veto power and intimacy is maximal. The triad survives one exit and introduces new dynamics: two-against-one alliances and a mediator role."
  },
  {
   "topicSlug": "mcat-sociology-groups-interaction-mcat",
-  "front": "A {{c1::master status}} overrides all others in how one is perceived — 'ex-convict', 'blind', 'celebrity', often 'physician'.",
+  "front": "A {{c1::master status}} overrides all others in how one is perceived; 'ex-convict', 'blind', 'celebrity', often 'physician'.",
   "back": "Master statuses can be ascribed or achieved, honored or stigmatized. Hughes's concept: it becomes the lens for every interaction, e.g., a wheelchair user finds disability treated as their defining trait."
  },
  {
   "topicSlug": "mcat-sociology-groups-interaction-mcat",
   "front": "A {{c1::primary}} group (Cooley) has intimate, enduring bonds valued in themselves (family); a {{c2::secondary}} group is impersonal and goal-directed.",
-  "back": "Cooley coined primary group: face-to-face, long-term, ends in themselves, central to identity. Secondary groups (a chemistry class, coworkers) are instrumental and temporary — though they can evolve into primary ones."
+  "back": "Cooley coined primary group: face-to-face, long-term, ends in themselves, central to identity. Secondary groups (a chemistry class, coworkers) are instrumental and temporary, though they can evolve into primary ones."
  },
  {
   "topicSlug": "mcat-sociology-groups-interaction-mcat",
   "front": "A {{c1::reference}} group supplies the standards we use to evaluate ourselves, e.g., a premed measuring against admitted medical students.",
-  "back": "Reference groups need not be groups we belong to — aspirational groups guide anticipatory socialization. Comparing to a better-off reference group produces relative deprivation even amid objective gains."
+  "back": "Reference groups need not be groups we belong to: aspirational groups guide anticipatory socialization. Comparing to a better-off reference group produces relative deprivation even amid objective gains."
  },
  {
   "topicSlug": "mcat-sociology-groups-interaction-mcat",
@@ -3089,7 +3089,7 @@
  {
   "topicSlug": "mcat-sociology-groups-interaction-mcat",
   "front": "An {{c1::ascribed}} status is assigned involuntarily (race, sex, birth cohort); an {{c2::achieved}} status is earned (physician, felon, spouse).",
-  "back": "Achieved statuses are not always desirable — 'felon' is achieved. Ascribed statuses can anchor stratification (caste). Most people occupy many of both at once (a status set)."
+  "back": "Achieved statuses are not always desirable: 'felon' is achieved. Ascribed statuses can anchor stratification (caste). Most people occupy many of both at once (a status set)."
  },
  {
   "topicSlug": "mcat-sociology-groups-interaction-mcat",
@@ -3099,7 +3099,7 @@
  {
   "topicSlug": "mcat-sociology-groups-interaction-mcat",
   "front": "Compare authoritarian, democratic, and laissez-faire leadership styles.",
-  "back": "Authoritarian: leader decides alone — fast, fits crises, breeds resentment. Democratic: group participates — higher satisfaction, slower decisions. Laissez-faire: hands-off — works only with self-directed, expert members."
+  "back": "Authoritarian: leader decides alone; fast, fits crises, breeds resentment. Democratic: group participates; higher satisfaction, slower decisions. Laissez-faire: hands-off; works only with self-directed, expert members."
  },
  {
   "topicSlug": "mcat-sociology-groups-interaction-mcat",
@@ -3109,7 +3109,7 @@
  {
   "topicSlug": "mcat-sociology-groups-interaction-mcat",
   "front": "Contrast Gemeinschaft and Gesellschaft (Tonnies).",
-  "back": "Gemeinschaft ('community'): bonds of kinship, place, and shared tradition — rural villages. Gesellschaft ('society'): impersonal, contractual, self-interested ties — modern cities. Parallels the primary/secondary group contrast."
+  "back": "Gemeinschaft ('community'): bonds of kinship, place, and shared tradition; rural villages. Gesellschaft ('society'): impersonal, contractual, self-interested ties; modern cities. Parallels the primary/secondary group contrast."
  },
  {
   "topicSlug": "mcat-sociology-groups-interaction-mcat",
@@ -3129,7 +3129,7 @@
  {
   "topicSlug": "mcat-sociology-interaction-organizations-mcat",
   "front": "Describe front stage and back stage for a restaurant server.",
-  "back": "Front stage: the dining room performance — smiles, scripted greetings, clean uniform, deference. Back stage: the kitchen — venting about customers, dropped posture, shared shortcuts. Goffman's dramaturgical model."
+  "back": "Front stage: the dining room performance; smiles, scripted greetings, clean uniform, deference. Back stage: the kitchen; venting about customers, dropped posture, shared shortcuts. Goffman's dramaturgical model."
  },
  {
   "topicSlug": "mcat-sociology-groups-interaction-mcat",
@@ -3168,7 +3168,7 @@
  },
  {
   "topicSlug": "mcat-sociology-interaction-organizations-mcat",
-  "front": "Implicit bias in clinical settings can cause:",
+  "front": "What can implicit bias cause in clinical settings?",
   "back": "**Differential treatment despite egalitarian intentions**\n\nDocumented in pain management disparities."
  },
  {
@@ -3183,7 +3183,7 @@
  },
  {
   "topicSlug": "mcat-sociology-groups-interaction-mcat",
-  "front": "In Milgram's studies, obedience DECREASED when:",
+  "front": "In Milgram's studies, under what conditions did obedience DECREASE?",
   "back": "**The experimenter was remote or the victim was close**\n\nProximity to consequences and distance from authority both reduced compliance."
  },
  {
@@ -3203,12 +3203,12 @@
  },
  {
   "topicSlug": "mcat-sociology-interaction-organizations-mcat",
-  "front": "Relative risk of 2.0 means the exposed group has:",
+  "front": "What does a relative risk of 2.0 mean for the exposed group?",
   "back": "**Twice the risk of the unexposed group**\n\nRR = 1.0 indicates no association."
  },
  {
   "topicSlug": "mcat-sociology-groups-interaction-mcat",
-  "front": "Social loafing is:",
+  "front": "What is social loafing?",
   "back": "**Reduced individual effort in group tasks**\n\nReduced when individual contributions are identifiable."
  },
  {
@@ -3218,7 +3218,7 @@
  },
  {
   "topicSlug": "mcat-sociology-interaction-organizations-mcat",
-  "front": "Symbolic interactionism focuses on:",
+  "front": "What does symbolic interactionism focus on?",
   "back": "**How individuals create meaning through social interaction**\n\nSymbolic interactionism (Mead, Blumer) is a micro-level sociological perspective that examines how people create meaning through symbols, language, and interaction in everyday life."
  },
  {
@@ -3228,7 +3228,7 @@
  },
  {
   "topicSlug": "mcat-sociology-interaction-organizations-mcat",
-  "front": "The contact hypothesis states prejudice reduces when groups have contact that is:",
+  "front": "According to the contact hypothesis, what kind of intergroup contact reduces prejudice?",
   "back": "**Cooperative, equal-status, and institutionally supported**\n\nMere contact without these conditions can worsen prejudice."
  },
  {
@@ -3259,7 +3259,7 @@
  {
   "topicSlug": "mcat-sociology-interaction-organizations-mcat",
   "front": "What did Weber mean by the 'iron cage'?",
-  "back": "Rationalization and bureaucracy, once ascendant, imprison individuals in systems of efficiency, calculation, and rules, draining life of meaning and spontaneity — disenchantment. Ritzer's McDonaldization updates the idea."
+  "back": "Rationalization and bureaucracy, once ascendant, imprison individuals in systems of efficiency, calculation, and rules, draining life of meaning and spontaneity: disenchantment. Ritzer's McDonaldization updates the idea."
  },
  {
   "topicSlug": "mcat-sociology-groups-interaction-mcat",
@@ -3274,22 +3274,22 @@
  {
   "topicSlug": "mcat-sociology-interaction-organizations-mcat",
   "front": "What is a voluntary (normative) association, and what functions does it serve?",
-  "back": "An organization joined freely for shared purpose — Rotary, advocacy groups, congregational committees. Functions: pursuing collective goals, sociability, civic-skill building, and social capital (Putnam's concern in Bowling Alone)."
+  "back": "An organization joined freely for shared purpose: Rotary, advocacy groups, congregational committees. Functions: pursuing collective goals, sociability, civic-skill building, and social capital (Putnam's concern in Bowling Alone)."
  },
  {
   "topicSlug": "mcat-sociology-interaction-organizations-mcat",
   "front": "What is face-work in Goffman's interaction theory?",
-  "back": "Efforts to maintain one's own and others' 'face' — the positive social value claimed in interaction. Includes avoidance (dodging embarrassing topics) and corrective rituals (apologies, tactfully ignoring a gaffe)."
+  "back": "Efforts to maintain one's own and others' 'face': the positive social value claimed in interaction. Includes avoidance (dodging embarrassing topics) and corrective rituals (apologies, tactfully ignoring a gaffe)."
  },
  {
   "topicSlug": "mcat-sociology-interaction-organizations-mcat",
   "front": "What is goal displacement in organizations?",
-  "back": "When adherence to rules and organizational self-preservation displace the original mission — a charity spending mainly on fundraising, or clinics optimizing documentation metrics over patient care. A classic bureaucratic pathology."
+  "back": "When adherence to rules and organizational self-preservation displace the original mission: a charity spending mainly on fundraising, or clinics optimizing documentation metrics over patient care. A classic bureaucratic pathology."
  },
  {
   "topicSlug": "mcat-sociology-groups-interaction-mcat",
   "front": "What is group polarization?",
-  "back": "After discussion, groups shift toward more extreme versions of members' initial lean — riskier or more cautious. Driven by persuasive-arguments exposure and social comparison; visible in juries and online echo chambers."
+  "back": "After discussion, groups shift toward more extreme versions of members' initial lean: riskier or more cautious. Driven by persuasive-arguments exposure and social comparison; visible in juries and online echo chambers."
  },
  {
   "topicSlug": "mcat-sociology-groups-interaction-mcat",
@@ -3304,12 +3304,12 @@
  {
   "topicSlug": "mcat-sociology-interaction-organizations-mcat",
   "front": "What is the 'strength of weak ties' (Granovetter)?",
-  "back": "Acquaintances (weak ties) bridge otherwise separate networks, so they carry novel information — job leads especially — that close friends, who share your contacts, cannot. Networks matter beyond intimacy."
+  "back": "Acquaintances (weak ties) bridge otherwise separate networks, so they carry novel information (job leads especially) that close friends, who share your contacts, cannot. Networks matter beyond intimacy."
  },
  {
   "topicSlug": "mcat-sociology-interaction-organizations-mcat",
   "front": "What is the fundamental attribution error?",
-  "back": "Overattributing others' behavior to disposition while underweighting the situation. The mirror image — explaining our own behavior situationally — is the **actor–observer bias**; the **self-serving bias** further credits our own successes to disposition and our failures to circumstance."
+  "back": "Overattributing others' behavior to disposition while underweighting the situation. The mirror image (explaining our own behavior situationally) is the **actor–observer bias**; the **self-serving bias** further credits our own successes to disposition and our failures to circumstance."
  },
  {
   "topicSlug": "mcat-sociology-groups-interaction-mcat",
@@ -3319,7 +3319,7 @@
  {
   "topicSlug": "mcat-sociology-interaction-organizations-mcat",
   "front": "What is the Thomas theorem?",
-  "back": "'If men define situations as real, they are real in their consequences.' Subjective definitions drive behavior regardless of objective truth — a rumor of bank failure causes a real run. Basis of the self-fulfilling prophecy."
+  "back": "'If men define situations as real, they are real in their consequences.' Subjective definitions drive behavior regardless of objective truth: a rumor of bank failure causes a real run. Basis of the self-fulfilling prophecy."
  },
  {
   "topicSlug": "mcat-sociology-interaction-organizations-mcat",
@@ -3343,7 +3343,7 @@
  },
  {
   "topicSlug": "mcat-sociology-health-disparities-mcat",
-  "front": "{{c1::Allostatic load}} is cumulative physiological wear from chronic stress — a key mechanism linking low SES and discrimination to disease.",
+  "front": "{{c1::Allostatic load}} is cumulative physiological wear from chronic stress; a key mechanism linking low SES and discrimination to disease.",
   "back": "Repeated activation of stress systems (cortisol, catecholamines, inflammation) dysregulates cardiovascular, metabolic, and immune function. It offers a biological pathway from social position to hypertension and diabetes."
  },
  {
@@ -3363,7 +3363,7 @@
  },
  {
   "topicSlug": "mcat-sociology-health-disparities-mcat",
-  "front": "{{c1::Illness experience}} is the interactionist study of how people manage symptoms, meaning, and identity — central in chronic disease.",
+  "front": "{{c1::Illness experience}} is the interactionist study of how people manage symptoms, meaning, and identity; central in chronic disease.",
   "back": "Chronic illness can cause biographical disruption: renegotiating work, relationships, and self-concept. Patients actively interpret symptoms, seek legitimacy for contested conditions, and manage stigma and disclosure."
  },
  {
@@ -3373,12 +3373,12 @@
  },
  {
   "topicSlug": "mcat-sociology-health-disparities-mcat",
-  "front": "{{c1::Lead-time}} bias lengthens measured survival by diagnosing earlier; {{c2::length}} bias makes screening oversample slow-growing disease.",
+  "front": "{{c1::Lead-time}} bias inflates measured survival by diagnosing earlier; {{c2::length}} bias makes screening oversample slow-growing disease.",
   "back": "Together they can produce longer survival after diagnosis with no reduction in deaths, and overdiagnosis is length bias in the extreme. This is why mortality rate, not five-year survival, is the valid endpoint for evaluating a screening program."
  },
  {
   "topicSlug": "mcat-sociology-health-disparities-mcat",
-  "front": "{{c1::Medicalization}} turns nonmedical problems into illnesses (ADHD, baldness); {{c2::demedicalization}} reverses it — homosexuality left the DSM in 1973.",
+  "front": "{{c1::Medicalization}} turns nonmedical problems into illnesses (ADHD, baldness); {{c2::demedicalization}} reverses it; homosexuality left the DSM in 1973.",
   "back": "Conrad's framework: pharmaceutical marketing, physician authority, insurers, and advocacy groups drive medicalization. It can legitimate suffering and unlock treatment, but also pathologizes normal variation and expands social control."
  },
  {
@@ -3393,7 +3393,7 @@
  },
  {
   "topicSlug": "mcat-sociology-health-disparities-mcat",
-  "front": "{{c1::Social epidemiology}} studies how social structure — class, race, gender, place — distributes disease and mortality across populations.",
+  "front": "{{c1::Social epidemiology}} studies how social structure (class, race, gender, place) distributes disease and mortality across populations.",
   "back": "It shifts the question from individual risk factors to the causes of the causes: why exposure and vulnerability are patterned. Core tools: gradients, neighborhood effects, and measures like allostatic load."
  },
  {
@@ -3443,7 +3443,7 @@
  },
  {
   "topicSlug": "mcat-sociology-health-disparities-mcat",
-  "front": "Cultural capital refers to:",
+  "front": "What does cultural capital refer to?",
   "back": "**Knowledge, tastes, and credentials conferring advantage**\n\nBourdieu; helps explain how advantage reproduces through education."
  },
  {
@@ -3453,13 +3453,13 @@
  },
  {
   "topicSlug": "mcat-sociology-health-disparities-mcat",
-  "front": "Discrimination differs from prejudice in being:",
+  "front": "How does discrimination differ from prejudice?",
   "back": "**Behavioral rather than attitudinal**\n\nPrejudice can exist without discriminatory action and vice versa."
  },
  {
   "topicSlug": "mcat-sociology-health-disparities-mcat",
   "front": "Distinguish disease, illness, and sickness.",
-  "back": "Disease: the biomedical pathology. Illness: the person's subjective experience of suffering. Sickness: the social role and recognition granted (work excuses, legitimacy). They can dissociate — contested illness has no confirmed disease."
+  "back": "Disease: the biomedical pathology. Illness: the person's subjective experience of suffering. Sickness: the social role and recognition granted (work excuses, legitimacy). They can dissociate: contested illness has no confirmed disease."
  },
  {
   "topicSlug": "mcat-sociology-health-disparities-mcat",
@@ -3473,23 +3473,23 @@
  },
  {
   "topicSlug": "mcat-sociology-health-disparities-mcat",
-  "front": "Gender paradox: women show higher {{c1::morbidity}} (illness rates) but lower {{c2::mortality}} — living longer while reporting more sickness.",
+  "front": "Gender paradox: women show higher {{c1::morbidity}} (illness rates) but lower {{c2::mortality}}; living longer while reporting more sickness.",
   "back": "Explanations: men's higher risk behaviors, occupational hazards, and delayed help-seeking raise male mortality; women's chronic conditions, autoimmune burden, and greater care contact raise recorded morbidity."
  },
  {
   "topicSlug": "mcat-sociology-health-disparities-mcat",
   "front": "How can health disadvantage transmit across generations?",
-  "back": "Maternal stress and deprivation affect fetal development (low birth weight predicting adult disease), childhood adversity shapes lifelong risk, and parental SES sets the child's environment — with epigenetic mechanisms proposed but debated."
+  "back": "Maternal stress and deprivation affect fetal development (low birth weight predicting adult disease), childhood adversity shapes lifelong risk, and parental SES sets the child's environment: with epigenetic mechanisms proposed but debated."
  },
  {
   "topicSlug": "mcat-sociology-health-disparities-mcat",
   "front": "How do physicians act as gatekeepers of the sick role?",
-  "back": "Medical certification legitimates illness — work notes, disability determinations, diagnoses for insurance. Patients without diagnoses (contested illnesses like fibromyalgia historically) struggle for exemption and freedom from blame."
+  "back": "Medical certification legitimates illness: work notes, disability determinations, diagnoses for insurance. Patients without diagnoses (contested illnesses like fibromyalgia historically) struggle for exemption and freedom from blame."
  },
  {
   "topicSlug": "mcat-sociology-health-disparities-mcat",
   "front": "How does implicit bias produce disparities in clinical care?",
-  "back": "Unconscious associations shape triage, pain assessment, and referrals — documented undertreatment of Black patients' pain, partly via false beliefs about biological difference, and fewer cardiac interventions for identical presentations."
+  "back": "Unconscious associations shape triage, pain assessment, and referrals: documented undertreatment of Black patients' pain, partly via false beliefs about biological difference, and fewer cardiac interventions for identical presentations."
  },
  {
   "topicSlug": "mcat-sociology-health-disparities-mcat",
@@ -3509,7 +3509,7 @@
  {
   "topicSlug": "mcat-sociology-health-disparities-mcat",
   "front": "In life-course models, contrast a critical-period effect with an accumulation effect.",
-  "back": "Critical or sensitive period: an exposure at a specific developmental window has lasting effects regardless of later conditions (fetal undernutrition and adult heart disease — Barker). Accumulation: insults add up, so duration of poverty matters."
+  "back": "Critical or sensitive period: an exposure at a specific developmental window has lasting effects regardless of later conditions (fetal undernutrition and adult heart disease; Barker). Accumulation: insults add up, so duration of poverty matters."
  },
  {
   "topicSlug": "mcat-sociology-health-disparities-mcat",
@@ -3518,17 +3518,17 @@
  },
  {
   "topicSlug": "mcat-sociology-health-disparities-mcat",
-  "front": "Institutional discrimination operates through:",
+  "front": "How does institutional discrimination operate?",
   "back": "**Policies and practices producing unequal outcomes**\n\nCan persist without any individual intending harm."
  },
  {
   "topicSlug": "mcat-sociology-health-disparities-mcat",
-  "front": "Limited {{c1::health literacy}} — difficulty obtaining and using health information — impairs navigation and adherence, concentrating in low-SES groups.",
+  "front": "Limited {{c1::health literacy}} (difficulty obtaining and using health information) impairs navigation and adherence, concentrating in low-SES groups.",
   "back": "It predicts medication errors, missed screenings, and worse chronic disease control independent of access. Remedies: plain language, teach-back methods, and simplifying system navigation rather than blaming patients."
  },
  {
   "topicSlug": "mcat-sociology-health-disparities-mcat",
-  "front": "Medicalization can worsen inequality by:",
+  "front": "How can medicalization worsen inequality?",
   "back": "**Expanding medical authority over social problems**\n\nReframes structural issues as individual pathology."
  },
  {
@@ -3548,12 +3548,12 @@
  },
  {
   "topicSlug": "mcat-sociology-health-disparities-mcat",
-  "front": "Social capital contributes to health by:",
+  "front": "How does social capital contribute to health?",
   "back": "**Providing support networks and access to resources**\n\nIsolation is an independent mortality risk factor."
  },
  {
   "topicSlug": "mcat-sociology-health-disparities-mcat",
-  "front": "Stages of change: precontemplation, {{c1::contemplation}}, preparation, action, {{c2::maintenance}}, with relapse expected rather than a failure.",
+  "front": "Stages of change: after an initial stage with no intent to change come {{c1::contemplation}}, preparation, action, and {{c2::maintenance}}, with relapse expected rather than a failure.",
   "back": "The model's practical value is matching intervention to stage: consciousness-raising for precontemplators, decisional balance for contemplators, and concrete action plans only for those preparing. Handing a quit plan to a precontemplator wastes the visit and can provoke reactance."
  },
  {
@@ -3564,7 +3564,7 @@
  {
   "topicSlug": "mcat-sociology-health-disparities-mcat",
   "front": "The {{c1::SES gradient}} in health: outcomes improve at every step up the socioeconomic ladder, not merely above a poverty threshold.",
-  "back": "The Whitehall studies of British civil servants (Marmot) showed even mid-rank employees fared worse than top ranks despite universal healthcare — implicating control, status, and stress beyond material deprivation."
+  "back": "The Whitehall studies of British civil servants (Marmot) showed even mid-rank employees fared worse than top ranks despite universal healthcare: implicating control, status, and stress beyond material deprivation."
  },
  {
   "topicSlug": "mcat-sociology-health-disparities-mcat",
@@ -3573,18 +3573,18 @@
  },
  {
   "topicSlug": "mcat-sociology-health-disparities-mcat",
-  "front": "The Hispanic paradox refers to:",
+  "front": "What is the Hispanic paradox?",
   "back": "**Better than expected health outcomes despite lower SES**\n\nPossibly reflecting social cohesion and selective migration."
  },
  {
   "topicSlug": "mcat-sociology-health-disparities-mcat",
   "front": "What are the main mechanisms linking low SES to poor health?",
-  "back": "Material deprivation (housing, nutrition), chronic stress and low control, health behaviors shaped by environment, hazardous work and neighborhoods, weaker healthcare access, and lower health literacy — operating together."
+  "back": "Material deprivation (housing, nutrition), chronic stress and low control, health behaviors shaped by environment, hazardous work and neighborhoods, weaker healthcare access, and lower health literacy: operating together."
  },
  {
   "topicSlug": "mcat-sociology-health-disparities-mcat",
   "front": "What are the major criticisms of Parsons's sick role?",
-  "back": "It fits acute illness but not chronic disease or disability (no full recovery to pursue); it casts patients as compliant or blameworthy; it ignores unequal access to legitimation — some groups' symptoms are doubted; and it centers physician authority."
+  "back": "It fits acute illness but not chronic disease or disability (no full recovery to pursue); it casts patients as compliant or blameworthy; it ignores unequal access to legitimation: some groups' symptoms are doubted; and it centers physician authority."
  },
  {
   "topicSlug": "mcat-sociology-health-disparities-mcat",
@@ -3594,7 +3594,7 @@
  {
   "topicSlug": "mcat-sociology-health-disparities-mcat",
   "front": "What did the Whitehall studies demonstrate?",
-  "back": "Among British civil servants — all employed, all insured — mortality rose stepwise with lower employment grade. Marmot's work established the SES gradient, implicating job control, status, and stress rather than poverty or access alone."
+  "back": "Among British civil servants (all employed, all insured) mortality rose stepwise with lower employment grade. Marmot's work established the SES gradient, implicating job control, status, and stress rather than poverty or access alone."
  },
  {
   "topicSlug": "mcat-sociology-health-disparities-mcat",
@@ -3644,7 +3644,7 @@
  {
   "topicSlug": "mcat-sociology-health-disparities-mcat",
   "front": "What is the social gradient in health?",
-  "back": "Health improves CONTINUOUSLY with rising socioeconomic status — not merely a poverty threshold effect."
+  "back": "Health improves CONTINUOUSLY with rising socioeconomic status, not merely a poverty threshold effect."
  },
  {
   "topicSlug": "mcat-sociology-health-disparities-mcat",
@@ -3669,12 +3669,12 @@
  {
   "topicSlug": "mcat-sociology-mcat",
   "front": "{{c1::Demographic transition}} theory: industrializing societies shift from high birth and death rates to low ones, with rapid growth in stage 2.",
-  "back": "Stage 1: high births and deaths, stable. Stage 2: death rates fall (sanitation, medicine) while births stay high — population explodes. Stage 3: birth rates fall. Stage 4: both low, stable; some add a stage 5 decline."
+  "back": "Stage 1: high births and deaths, stable. Stage 2: death rates fall (sanitation, medicine) while births stay high; population explodes. Stage 3: birth rates fall. Stage 4: both low, stable; some add a stage 5 decline."
  },
  {
   "topicSlug": "mcat-sociology-mcat",
   "front": "{{c1::Differential association}} theory (Sutherland): deviance is learned through interaction with others whose attitudes favor norm violation.",
-  "back": "Sutherland argued deviant behavior, like all behavior, is learned in intimate groups — techniques plus motives. A teen whose friends shoplift learns both methods and justifications, raising their own likelihood of deviance."
+  "back": "Sutherland argued deviant behavior, like all behavior, is learned in intimate groups: techniques plus motives. A teen whose friends shoplift learns both methods and justifications, raising their own likelihood of deviance."
  },
  {
   "topicSlug": "mcat-sociology-mcat",
@@ -3698,7 +3698,7 @@
  },
  {
   "topicSlug": "mcat-sociology-mcat",
-  "front": "{{c1::Power}} is the ability to impose one's will despite resistance; {{c2::authority}} is power accepted as legitimate; coercion is power without legitimacy.",
+  "front": "{{c1::Power}} is the ability to impose one's will despite resistance; {{c2::authority}} is that ability accepted as legitimate; coercion is its use without legitimacy.",
   "back": "A physician's ability to prescribe rests on rational-legal authority backed by licensure, a legitimated professional monopoly. An armed robbery is coercion. The same act can be authority or coercion depending only on whether those subject to it grant legitimacy."
  },
  {
@@ -3758,7 +3758,7 @@
  },
  {
   "topicSlug": "mcat-sociology-mcat",
-  "front": "Delta waves characterize:",
+  "front": "Which sleep stage is characterized by delta waves?",
   "back": "**Stage 3 slow-wave sleep**\n\nThe deepest, most restorative sleep stage."
  },
  {
@@ -3826,12 +3826,12 @@
  {
   "topicSlug": "mcat-sociology-mcat",
   "front": "How can deviance be functional for society, per Durkheim?",
-  "back": "It affirms shared values (public reaction), clarifies moral boundaries, unites the group against violators, and drives social change — yesterday's deviance (civil disobedience) can become tomorrow's norm."
+  "back": "It affirms shared values (public reaction), clarifies moral boundaries, unites the group against violators, and drives social change: yesterday's deviance (civil disobedience) can become tomorrow's norm."
  },
  {
   "topicSlug": "mcat-sociology-mcat",
   "front": "How do peer groups differ from family as agents of socialization?",
-  "back": "Peers are the first agent partly chosen by the individual, teach interaction among status equals, and dominate adolescence — sometimes transmitting norms that conflict with parental values."
+  "back": "Peers are the first agent partly chosen by the individual, teach interaction among status equals, and dominate adolescence: sometimes transmitting norms that conflict with parental values."
  },
  {
   "topicSlug": "mcat-sociology-mcat",
@@ -3856,7 +3856,7 @@
  {
   "topicSlug": "mcat-sociology-mcat",
   "front": "In labeling theory, what distinguishes primary from secondary deviance (Lemert)?",
-  "back": "Primary deviance: an initial norm violation with little effect on self-concept. Secondary deviance: deviance that follows and is organized around being labeled — the person incorporates 'deviant' into their identity."
+  "back": "Primary deviance: an initial norm violation with little effect on self-concept. Secondary deviance: deviance that follows and is organized around being labeled; the person incorporates 'deviant' into their identity."
  },
  {
   "topicSlug": "mcat-sociology-mcat",
@@ -3866,7 +3866,7 @@
  {
   "topicSlug": "mcat-sociology-mcat",
   "front": "In Merton's strain theory, how does a rebel differ from a retreatist?",
-  "back": "Both reject society's goals and means, but the rebel substitutes new ones — seeking to change the system (e.g., revolutionaries) — while the retreatist simply withdraws without replacement."
+  "back": "Both reject society's goals and means, but the rebel substitutes new ones (seeking to change the system (e.g., revolutionaries)) while the retreatist simply withdraws without replacement."
  },
  {
   "topicSlug": "mcat-sociology-mcat",
@@ -3911,11 +3911,11 @@
  {
   "topicSlug": "mcat-sociology-mcat",
   "front": "The {{c1::family}} is the earliest and most influential agent of socialization, transmitting language, norms, and class-linked values.",
-  "back": "Family provides primary socialization in childhood: emotional patterns, gender expectations, and cultural capital. Later agents — school, peers, media, workplace — build on this foundation."
+  "back": "Family provides primary socialization in childhood: emotional patterns, gender expectations, and cultural capital. Later agents (school, peers, media, workplace) build on this foundation."
  },
  {
   "topicSlug": "mcat-sociology-mcat",
-  "front": "The {{c1::hidden curriculum}} is schooling's unspoken lessons — obedience, punctuality, competition — taught alongside formal academics.",
+  "front": "The {{c1::hidden curriculum}} is schooling's unspoken lessons (obedience, punctuality, competition) taught alongside formal academics.",
   "back": "The hidden curriculum socializes students into societal norms and class positions. Conflict theorists argue it trains working-class students for compliance while elite schools cultivate leadership."
  },
  {
@@ -3956,7 +3956,7 @@
  {
   "topicSlug": "mcat-sociology-mcat",
   "front": "What are total fertility rate, crude mortality rate, and replacement-level fertility?",
-  "back": "**Total fertility rate (TFR)**: average births per woman over her lifetime.\n**Crude mortality rate**: deaths per 1,000 people per year.\n**Replacement level**: a TFR of about 2.1 — sustained fertility below it means a population eventually shrinks absent net immigration.",
+  "back": "**Total fertility rate (TFR)**: average births per woman over her lifetime.\n**Crude mortality rate**: deaths per 1,000 people per year.\n**Replacement level**: a TFR of about 2.1; sustained fertility below it means a population eventually shrinks absent net immigration.",
   "hint": "Replacement fertility ≈ 2.1 children per woman."
  },
  {
@@ -3967,7 +3967,7 @@
  {
   "topicSlug": "mcat-sociology-mcat",
   "front": "What is a social fact, per Durkheim?",
-  "back": "Ways of acting, thinking, and feeling that are external to the individual and exert coercive power — laws, norms, currency, language. Durkheim held that social facts must be explained by other social facts."
+  "back": "Ways of acting, thinking, and feeling that are external to the individual and exert coercive power: laws, norms, currency, language. Durkheim held that social facts must be explained by other social facts."
  },
  {
   "topicSlug": "mcat-sociology-mcat",
@@ -3987,7 +3987,7 @@
  {
   "topicSlug": "mcat-sociology-mcat",
   "front": "What is stigma (Goffman), and how does it connect to labeling theory?",
-  "back": "Stigma is an attribute that deeply discredits, spoiling normal identity — e.g., mental illness or HIV. It is labeling's mechanism of consequence: the mark reshapes interactions, opportunities, and self-concept."
+  "back": "Stigma is an attribute that deeply discredits, spoiling normal identity: e.g., mental illness or HIV. It is labeling's mechanism of consequence: the mark reshapes interactions, opportunities, and self-concept."
  },
  {
   "topicSlug": "mcat-sociology-mcat",
@@ -4022,8 +4022,8 @@
  },
  {
   "topicSlug": "mcat-sociology-structure-stratification-mcat",
-  "front": "{{c1::Cultural capital}} (Bourdieu): nonfinancial assets — tastes, manners, credentials, speech — conferring status advantage, transmitted by family and school.",
-  "back": "Bourdieu distinguished embodied (dispositions, accent), objectified (books, art), and institutionalized (degrees) forms. Cultural capital converts into economic advantage — interviews, admissions — reproducing class."
+  "front": "{{c1::Cultural capital}} (Bourdieu): nonfinancial assets (tastes, manners, credentials, speech) conferring status advantage, transmitted by family and school.",
+  "back": "Bourdieu distinguished embodied (dispositions, accent), objectified (books, art), and institutionalized (degrees) forms. Cultural capital converts into economic advantage (interviews, admissions) reproducing class."
  },
  {
   "topicSlug": "mcat-sociology-structure-stratification-mcat",
@@ -4062,7 +4062,7 @@
  },
  {
   "topicSlug": "mcat-sociology-structure-stratification-mcat",
-  "front": "{{c1::Social capital}} is advantage derived from networks and connections — who you know and the resources those ties can mobilize.",
+  "front": "{{c1::Social capital}} is advantage derived from networks and connections, who you know and the resources those ties can mobilize.",
   "back": "A well-connected family secures internships and recommendations; ethnic enclaves lend startup capital through trust networks. Bourdieu, Coleman, and Putnam each theorized it; it compounds other forms of capital."
  },
  {
@@ -4072,7 +4072,7 @@
  },
  {
   "topicSlug": "mcat-sociology-structure-stratification-mcat",
-  "front": "{{c1::Structural}} mobility comes from economy-wide change — factory automation, tech booms — moving whole groups regardless of individual effort.",
+  "front": "{{c1::Structural}} mobility comes from economy-wide change (factory automation, tech booms) moving whole groups regardless of individual effort.",
   "back": "When manufacturing collapses, workers fall together; when a sector expands, cohorts rise together. Structural mobility warns against reading all mobility as personal merit or failure."
  },
  {
@@ -4082,18 +4082,18 @@
  },
  {
   "topicSlug": "mcat-sociology-structure-stratification-mcat",
-  "front": "A {{c1::caste}} system is closed — status ascribed at birth, endogamy enforced, no mobility; a {{c2::class}} system is open, mixing ascription with achievement.",
-  "back": "Caste examples: historical India's varna and jati, apartheid South Africa. Class systems permit mobility via education and markets, but birth still strongly predicts destination — openness is a matter of degree."
+  "front": "A {{c1::caste}} system is closed; status ascribed at birth, endogamy enforced, no mobility; a {{c2::class}} system is open, mixing ascription with achievement.",
+  "back": "Caste examples: historical India's varna and jati, apartheid South Africa. Class systems permit mobility via education and markets, but birth still strongly predicts destination: openness is a matter of degree."
  },
  {
   "topicSlug": "mcat-sociology-structure-stratification-mcat",
-  "front": "A reference group is one that:",
+  "front": "What role does a reference group play for an individual?",
   "back": "**Provides standards for self-evaluation**\n\nYou can compare yourself to groups you do not belong to."
  },
  {
   "topicSlug": "mcat-sociology-structure-stratification-mcat",
   "front": "A surgeon's son becomes a struggling artist. Classify the mobility.",
-  "back": "Downward intergenerational vertical mobility relative to the parent's position — at least in income and occupational prestige. Classification depends on the measure: his education or cultural capital may remain high."
+  "back": "Downward intergenerational vertical mobility relative to the parent's position: at least in income and occupational prestige. Classification depends on the measure: his education or cultural capital may remain high."
  },
  {
   "topicSlug": "mcat-sociology-structure-stratification-mcat",
@@ -4128,7 +4128,7 @@
  {
   "topicSlug": "mcat-sociology-structure-stratification-mcat",
   "front": "Contrast modernization theory and dependency theory of global inequality.",
-  "back": "Modernization: poor nations lag on an internal path (technology, institutions, values) that rich nations already walked. Dependency: poverty is produced by exploitation — colonialism and unequal exchange keep the periphery dependent."
+  "back": "Modernization: poor nations lag on an internal path (technology, institutions, values) that rich nations already walked. Dependency: poverty is produced by exploitation; colonialism and unequal exchange keep the periphery dependent."
  },
  {
   "topicSlug": "mcat-sociology-structure-stratification-mcat",
@@ -4143,7 +4143,7 @@
  {
   "topicSlug": "mcat-sociology-structure-stratification-mcat",
   "front": "Distinguish class consciousness from false consciousness (Marx).",
-  "back": "Class consciousness: workers recognizing shared exploitation and a collective interest in change. False consciousness: adopting ruling-class ideology against one's own interest — e.g., blaming individual failure for structural unemployment."
+  "back": "Class consciousness: workers recognizing shared exploitation and a collective interest in change. False consciousness: adopting ruling-class ideology against one's own interest; e.g., blaming individual failure for structural unemployment."
  },
  {
   "topicSlug": "mcat-sociology-structure-stratification-mcat",
@@ -4168,7 +4168,7 @@
  {
   "topicSlug": "mcat-sociology-structure-stratification-mcat",
   "front": "How does cultural capital shape medical school admissions?",
-  "back": "Knowing to seek research posts and shadowing, polished interview manner, insider vocabulary, and advisors who demystify the process — dispositions concentrated in professional-class families and read by gatekeepers as merit."
+  "back": "Knowing to seek research posts and shadowing, polished interview manner, insider vocabulary, and advisors who demystify the process: dispositions concentrated in professional-class families and read by gatekeepers as merit."
  },
  {
   "topicSlug": "mcat-sociology-structure-stratification-mcat",
@@ -4188,7 +4188,7 @@
  {
   "topicSlug": "mcat-sociology-structure-stratification-mcat",
   "front": "How would Weber analyze a lottery winner who is snubbed by old-money elites?",
-  "back": "High property, but low prestige (status honor) and little power — status inconsistency. Weber's status groups guard boundaries through lifestyle and exclusion, so new money is denied honor that wealth alone cannot buy."
+  "back": "High property, but low prestige (status honor) and little power: status inconsistency. Weber's status groups guard boundaries through lifestyle and exclusion, so new money is denied honor that wealth alone cannot buy."
  },
  {
   "topicSlug": "mcat-sociology-structure-stratification-mcat",
@@ -4202,8 +4202,8 @@
  },
  {
   "topicSlug": "mcat-sociology-structure-stratification-mcat",
-  "front": "Manifest vs. latent functions are:",
-  "back": "**Intended vs. unintended consequences**\n\nMerton also identified latent dysfunctions — unintended harms."
+  "front": "What is the difference between manifest and latent functions?",
+  "back": "**Intended vs. unintended consequences**\n\nMerton also identified latent dysfunctions: unintended harms."
  },
  {
   "topicSlug": "mcat-sociology-structure-stratification-mcat",
@@ -4217,7 +4217,7 @@
  },
  {
   "topicSlug": "mcat-sociology-structure-stratification-mcat",
-  "front": "The {{c1::feminization of poverty}}: women — especially single mothers and elderly women — are disproportionately represented among the poor.",
+  "front": "The {{c1::feminization of poverty}}: women (especially single mothers and elderly women) are disproportionately represented among the poor.",
   "back": "Drivers: wage gaps, occupational segregation, unpaid care work interrupting careers, and single-parent household economics. The pattern appears across both developed and developing nations."
  },
  {
@@ -4232,12 +4232,12 @@
  },
  {
   "topicSlug": "mcat-sociology-structure-stratification-mcat",
-  "front": "The sick role (Parsons) includes the obligation to:",
+  "front": "In Parsons's sick role, what obligation does the sick person have?",
   "back": "**Seek competent help and try to get well**\n\nIn exchange, the person is exempted from normal responsibilities and blame."
  },
  {
   "topicSlug": "mcat-sociology-structure-stratification-mcat",
-  "front": "Weber applied: a professor is high in {{c1::prestige}} but modest in property; a kingpin is rich but scorned — {{c2::status inconsistency}}.",
+  "front": "Weber applied: a professor is high in {{c1::prestige}} but modest in property; a kingpin is rich but scorned; {{c2::status inconsistency}}.",
   "back": "Weber's multidimensional view (property, power, prestige) explains ranks that Marx's two classes cannot: a person's standing can diverge across dimensions. Status inconsistency often motivates political grievance."
  },
  {
@@ -4248,7 +4248,7 @@
  {
   "topicSlug": "mcat-sociology-structure-stratification-mcat",
   "front": "Weber's three components of stratification are {{c1::class, status, and party (power)}}.",
-  "back": "Economic class, social prestige (status), and political power — distinct, non-reducible hierarchies."
+  "back": "Economic class, social prestige (status), and political power: distinct, non-reducible hierarchies."
  },
  {
   "topicSlug": "mcat-sociology-structure-stratification-mcat",
@@ -4283,7 +4283,7 @@
  {
   "topicSlug": "mcat-sociology-structure-stratification-mcat",
   "front": "What is opportunity hoarding, and how does it undercut meritocracy claims?",
-  "back": "Advantaged groups monopolize valuable resources — legacy admissions, unpaid internships, licensing barriers, exclusionary zoning near good schools. Rewards then track access, not talent, while ideology still credits merit."
+  "back": "Advantaged groups monopolize valuable resources: legacy admissions, unpaid internships, licensing barriers, exclusionary zoning near good schools. Rewards then track access, not talent, while ideology still credits merit."
  },
  {
   "topicSlug": "mcat-sociology-structure-stratification-mcat",
@@ -4293,7 +4293,7 @@
  {
   "topicSlug": "mcat-sociology-structure-stratification-mcat",
   "front": "What is social exclusion?",
-  "back": "Systematic blocking of groups from rights, resources, and participation — housing, credit, jobs, civic life. Broader than income poverty: it captures marginalization that persists even when material needs are met."
+  "back": "Systematic blocking of groups from rights, resources, and participation: housing, credit, jobs, civic life. Broader than income poverty: it captures marginalization that persists even when material needs are met."
  },
  {
   "topicSlug": "mcat-sociology-structure-stratification-mcat",
@@ -4303,7 +4303,7 @@
  {
   "topicSlug": "mcat-sociology-structure-stratification-mcat",
   "front": "What is the meritocracy paradox in education?",
-  "back": "The more a system is believed meritocratic, the more legitimate its unequal outcomes appear — yet inputs (schools, tutoring, cultural capital) are class-stratified, so 'merit' partly measures inherited advantage (Bourdieu, Young)."
+  "back": "The more a system is believed meritocratic, the more legitimate its unequal outcomes appear, yet inputs (schools, tutoring, cultural capital) are class-stratified, so 'merit' partly measures inherited advantage (Bourdieu, Young)."
  },
  {
   "topicSlug": "mcat-sociology-structure-stratification-mcat",
@@ -4333,7 +4333,7 @@
  {
   "topicSlug": "mcat-sociology-structure-stratification-mcat",
   "front": "Why do wealth gaps exceed income gaps, and why does the distinction matter?",
-  "back": "Wealth accumulates and is inherited — homes, portfolios — so past advantage compounds; income restarts each year. Racial wealth gaps (US Black-white roughly tenfold) dwarf income gaps and drive persistent opportunity differences."
+  "back": "Wealth accumulates and is inherited (homes, portfolios) so past advantage compounds; income restarts each year. Racial wealth gaps (US Black-white roughly tenfold) dwarf income gaps and drive persistent opportunity differences."
  },
  {
   "topicSlug": "mcat-sociology-structure-stratification-mcat",
@@ -4343,7 +4343,7 @@
  {
   "topicSlug": "mcat-sociology-structure-stratification-mcat",
   "front": "Why was apartheid South Africa described as a caste-like system?",
-  "back": "Racial categories were ascribed at birth, legally enforced, hereditary, and governed marriage, residence, occupation, and political rights — the closed, endogamous features of caste applied to race."
+  "back": "Racial categories were ascribed at birth, legally enforced, hereditary, and governed marriage, residence, occupation, and political rights: the closed, endogamous features of caste applied to race."
  },
  {
   "topicSlug": "mcat-sociology-structure-stratification-mcat",
@@ -4352,7 +4352,7 @@
  },
  {
   "topicSlug": "mcat-sociology-structure-stratification-mcat",
-  "front": "World systems theory divides nations into:",
+  "front": "Into which three categories does world systems theory divide nations?",
   "back": "**Core, semi-periphery, and periphery**\n\nCore nations extract value from peripheral ones through unequal exchange."
  }
 ]

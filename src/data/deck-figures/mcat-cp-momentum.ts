@@ -557,7 +557,7 @@ export const mcatMomentumFigures: DeckFigurePlacement[] = [
       svg: twoDSvg,
       alt:
         'Left: an intersection seen from above. A blue car of 1000 kg heads east at 20 m/s along the horizontal road; a red car of 1000 kg heads north at 20 m/s along the vertical road. At the crossing a box labelled wreck, 2000 kg locked, leaves along a diagonal arrow at 14 m/s at 45°. Right: a vector triangle — a blue horizontal arrow p_x = 2×10⁴, a red vertical arrow p_y = 2×10⁴ from its tip, and the resultant p along the hypotenuse at 45°. Text: v_x = v_y = 2×10⁴ / 2000 = 10 m/s; v = 10√2 ≈ 14 m/s — not 20.',
-      caption: 'A 2-D perfectly inelastic crash (lesson numbers): p_x and p_y are conserved separately, so the wreck leaves at 45° with 10√2 ≈ 14 m/s, not 20.',
+      caption: 'A 2-D perfectly inelastic crash (lesson numbers): $p_x$ and $p_y$ are conserved separately, so the wreck leaves at 45° with 10√2 ≈ 14 m/s, not 20.',
     },
     blocks: [
       '- Momentum is a vector: conserve $p_x$ and $p_y$ as **two independent equations**',
@@ -572,7 +572,7 @@ export const mcatMomentumFigures: DeckFigurePlacement[] = [
       svg: cmSvg,
       alt:
         'Left: two skaters on an ice line 10 m apart, a blue 60 kg skater at 0 and a red 40 kg skater at 10 m, joined by a rope. The centre of mass is marked with a cross at 4 m, x_cm = (60·0 + 40·10)/100 = 4 m. A blue arrow shows the heavier skater moving 4 m to the right and a red arrow the lighter skater moving 6 m to the left; they meet at the CM — displacements inverse to mass. Right: a projectile parabola. A blue arrow launches the shell up the solid left half; at the apex a red burst sends three fragments scattering in different directions, while a dashed grey curve continues the original parabola and a cross on it marks the centre of mass. Text: internal forces cannot move the CM; fragments scatter, their CM finishes the original parabola.',
-      caption: 'The centre of mass moves under external forces only: rope-pulling skaters meet at x_cm = 4 m (lesson numbers), and an exploding shell\'s CM finishes the parabola — schematic.',
+      caption: 'The centre of mass moves under external forces only: rope-pulling skaters meet at $x_{\\text{cm}}$ = 4 m (lesson numbers), and an exploding shell\'s CM finishes the parabola — schematic.',
     },
     blocks: [
       '- $x_{cm} = \\frac{m_1x_1 + m_2x_2}{m_1 + m_2}$ sits nearer the heavier mass; only **external** forces move it',

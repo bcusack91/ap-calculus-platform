@@ -56,13 +56,13 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 3,
     explanation: r`At a steady speed the acceleration is zero, so drag must exactly balance the weight: 70 × 10 = 700 N. Zero is the net force, not the drag force. 3500 N multiplies mass by speed, which is momentum, and 1400 N would make the net force upward so the skydiver would be slowing.`,
   },
-  [r`Kinetic energy equals:`]: {
+  [r`What is the formula for kinetic energy?`]: {
     question: r`With the brakes locked, a car travelling at 15 m/s skids 20 m before stopping. With the same braking force, how far does it skid from 45 m/s?`,
     options: [r`60 m`, r`90 m`, r`180 m`, r`540 m`],
     correctAnswer: 2,
     explanation: r`The brakes must remove all the kinetic energy, and ½mv² grows with the square of speed. Tripling the speed makes the energy, and so the stopping distance, 9 times as large: 9 × 20 = 180 m. Getting 60 m treats the distance as proportional to speed, 90 m applies only half of the factor of 9, and 540 m cubes the factor of 3.`,
   },
-  [r`A 2 kg ball at 5 m/s has momentum of:`]: {
+  [r`What is the momentum of a 2 kg ball moving at 5 m/s?`]: {
     question: r`A 60 kg sprinter runs at 9 m/s while a 1200 kg car rolls at 0.5 m/s. Which has the larger momentum?`,
     options: [r`The car: 600 kg·m/s versus 540 kg·m/s`, r`The sprinter: 2430 kg·m/s versus 150 kg·m/s`, r`The sprinter: 540 kg·m/s versus 300 kg·m/s`, r`Neither: both have exactly 540 kg·m/s`],
     correctAnswer: 0,
@@ -74,19 +74,19 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 1,
     explanation: r`The horizontal velocity is 30 × cos 60° = 15 m/s and stays constant, so the range is 15 × 5.2 = 78 m. Using the full 30 m/s gives 156 m, using the sine (the vertical component, 26 m/s) gives 135 m, and 39 m halves the correct result.`,
   },
-  [r`Two objects have equal kinetic energy but different masses. The heavier one has:`]: {
+  [r`Two objects have equal kinetic energy but different masses. How does the heavier object's momentum compare with the lighter object's?`]: {
     question: r`A 1 kg cart and a 4 kg cart each have 8 J of kinetic energy. What are their momenta (1 kg cart first)?`,
     options: [r`4 kg·m/s and 4 kg·m/s`, r`8 kg·m/s and 4 kg·m/s`, r`4 kg·m/s and 16 kg·m/s`, r`4 kg·m/s and 8 kg·m/s`],
     correctAnswer: 3,
     explanation: r`p = √(2m·KE): √(2 × 1 × 8) = 4 kg·m/s and √(2 × 4 × 8) = 8 kg·m/s. At equal kinetic energy momentum grows with the square root of mass, so four times the mass gives twice the momentum. Equal momenta confuses the two quantities, 16 scales with mass directly, and the reversed pair gives the lighter cart more.`,
   },
-  [r`A book rests on a table. The reaction force to its weight (per the third law) acts on:`]: {
+  [r`A book rests on a table. Per the third law, what object does the reaction force to the book's weight act on?`]: {
     question: r`A lamp hangs at rest from a ceiling by a cord. The cord pulls upward on the lamp. What is the third-law reaction to that force?`,
     options: [r`The Earth pulling downward on the lamp`, r`The ceiling pulling upward on the cord`, r`The lamp pulling downward on the cord`, r`The lamp pulling upward on the Earth`],
     correctAnswer: 2,
     explanation: r`A reaction force swaps the two objects: the cord pulls up on the lamp, so the lamp pulls down on the cord. The Earth's pull on the lamp balances the cord's pull here, but it acts on the same object and is a different interaction. The lamp's pull on the Earth is the partner of the lamp's weight, and the ceiling's pull on the cord pairs with the cord's pull on the ceiling.`,
   },
-  [r`Equilibrium requires:`]: {
+  [r`What two conditions does equilibrium require?`]: {
     question: r`A light plank balances on a pivot at its center. A 300 N child sits 2.0 m to the left of the pivot. Where must a 400 N child sit on the right for the plank to stay level and at rest, and how hard does the pivot push up?`,
     options: [r`1.5 m from the pivot; the pivot pushes up with 700 N`, r`1.5 m from the pivot; the pivot pushes up with 100 N`, r`2.0 m from the pivot; the pivot pushes up with 700 N`, r`2.7 m from the pivot; the pivot pushes up with 700 N`],
     correctAnswer: 0,
@@ -314,7 +314,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 1,
     explanation: r`When standing on the left leg, the left abductors must balance the torque of body weight about the left hip, and their pull compresses the joint. A cane on the right pushes up far from that pivot, so a small force gives a large helping torque and the abductors can relax. A cane on the left has almost no lever arm about the left hip, and a cane takes only a small part of body weight.`,
   },
-  [r`Centripetal acceleration must carry units of m/s$^2$, so of $v^2/r$ and $v/r^2$ only {{c1::$v^2/r$}} is possible.`]: {
+  [r`Centripetal acceleration must carry units of m/s$^2$, so if it is built from $v$ and $r$ alone it must be {{c1::$v^2/r$}}.`]: {
     question: r`A student cannot remember whether centripetal acceleration written with angular speed ω (in s⁻¹) and radius r (in m) is ω²r or ωr². What does a unit check show?`,
     options: [r`ωr², because s⁻¹ × m² gives m/s²`, r`ω²r, because s⁻¹ × m gives m/s²`, r`ωr², because s⁻² × m gives m/s²`, r`ω²r, because s⁻² × m gives m/s²`],
     correctAnswer: 3,

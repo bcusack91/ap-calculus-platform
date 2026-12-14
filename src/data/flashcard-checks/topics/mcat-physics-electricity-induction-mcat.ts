@@ -36,7 +36,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`The flux change is B times the change in area, 2 × 0.2 = 0.4 Wb, and dividing by 0.5 s gives 0.8 V. The 0.4 V answer is the flux change without dividing by the time, 0.2 V multiplies by the time instead of dividing, and 1.2 V uses the starting flux of 0.6 Wb in place of the change.`,
   },
-  [r`Magnetic flux is given by:`]: {
+  [r`What is the equation for the magnetic flux through a surface?`]: {
     question: r`The flux through a flat coil is 0.06 Wb when a uniform field is perpendicular to the coil's surface. The coil is turned 90° so that the field lies in the plane of the coil. What is the flux now?`,
     options: [
       r`0.06 Wb, because B and the area have not changed`,
@@ -47,7 +47,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 3,
     explanation: r`With the field lying in the coil's plane, the angle between the field and the normal is 90° and cos 90° = 0, so no field lines thread the coil. Keeping 0.06 Wb ignores the cosine factor, 0.03 Wb confuses cos 90° with one half, and 0.12 Wb has the rule backward: flux is largest when the field is perpendicular to the surface.`,
   },
-  [r`MRI relies primarily on:`]: {
+  [r`What physical phenomenon does MRI primarily rely on?`]: {
     question: r`A test sample is filled with a liquid whose nuclei all have zero spin. Placed in a working MRI scanner, the sample would:`,
     options: [
       r`give a normal signal, since electrons supply the signal`,
@@ -58,7 +58,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 1,
     explanation: r`MRI depends on nuclear spins lining up in the strong field and then emitting radio signals after being tipped. Nuclei with zero spin have no magnetic moment to align, so there is nothing to detect. The signal does not come from electrons, MRI does not use X-ray absorption, and a nucleus without spin gives no resonance signal.`,
   },
-  [r`A current-carrying wire in a magnetic field experiences a force. The direction of this force is determined by:`]: {
+  [r`A current-carrying wire in a magnetic field experiences a force. What rule determines the direction of this force?`]: {
     question: r`A straight section of power cable lies flat on the ground and carries current toward the north. A magnet below it produces a field at the cable that points straight down. Using F = IL × B, which way is the cable pushed?`,
     options: [r`East`, r`South`, r`West`, r`Upward`],
     correctAnswer: 2,

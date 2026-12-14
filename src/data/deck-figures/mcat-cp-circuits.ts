@@ -547,7 +547,7 @@ const circuitsFigures: DeckFigurePlacement[] = [
       svg: seriesParallelSvg,
       alt:
         'Top: a battery V with two resistors R₁ and R₂ one after the other on the same wire; a single blue current arrow I: the same current flows through each, the voltage splits (V₁ + V₂ = V) and R_eq = R₁ + R₂ grows, the bigger resistance taking more voltage. Bottom: the same battery with R₁ and R₂ on two side-by-side branches between the same two wires; the current I splits into I₁ and I₂ (I₁ + I₂ = I) while each branch sees the same V; 1/R_eq = 1/R₁ + 1/R₂, so R_eq shrinks below the smallest branch; for two, product over sum.',
-      caption: 'Series: one current, voltages add, R_eq grows; parallel: one voltage, currents add, R_eq drops below the smallest branch.',
+      caption: 'Series: one current, voltages add, $R_{\\text{eq}}$ grows; parallel: one voltage, currents add, $R_{\\text{eq}}$ drops below the smallest branch.',
     },
     blocks: [
       '- **Series** (one path): same $I$, voltages add, $R_{eq} = R_1 + R_2 + \\cdots$ grows',
@@ -592,7 +592,7 @@ const circuitsFigures: DeckFigurePlacement[] = [
       svg: emfSvg,
       alt:
         'Left: a dashed box labelled inside the battery contains an ideal EMF ε in series with a small internal resistance r (Ir lost here); its terminals a (+) and b (−) connect to an external load R with current I along the top wire. V_ab = ε − Ir; I = ε/(R + r), r is just one more series resistor. Right: a graph of terminal voltage against the current drawn (illustrative): a blue line starts at ε on the vertical axis (open circuit, I = 0) and falls with slope −r (discharging, V = ε − Ir) to zero at I_max = ε/r (short circuit); a red dashed line rises above ε for charging, V = ε + Ir. Headlights dim while the starter draws a big current.',
-      caption: 'A real battery is an ideal EMF plus a series internal resistance: V_terminal = ε − Ir sags with the current drawn (illustrative).',
+      caption: 'A real battery is an ideal EMF plus a series internal resistance: $V_{\\text{terminal}}$ = ε − Ir sags with the current drawn (illustrative).',
     },
     blocks: [
       '- Real battery = ideal $\\varepsilon$ + internal $r$ in series: $V_{terminal} = \\varepsilon - Ir$ discharging',

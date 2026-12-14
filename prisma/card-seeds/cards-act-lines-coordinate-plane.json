@@ -2,81 +2,81 @@
  {
   "topicSlug": "act-lines-coordinate-plane-act",
   "front": "The point $(a, b)$ is in Quadrant II. In which quadrant is $(b, a)$, and how do you tell the quadrants apart?",
-  "back": "Quadrant IV. The quadrants are numbered counterclockwise from the upper right: I $(+, +)$, II $(-, +)$, III $(-, -)$, IV $(+, -)$. Here $a < 0$ and $b > 0$, so $(b, a)$ has signs $(+, -)$; if letters confuse you, pick numbers that fit, such as $(-2, 5)$."
+  "back": "**Quadrant IV: $a < 0$ and $b > 0$, so $(b, a)$ is $(+, -)$**\n\nQuadrants run counterclockwise from the upper right: I $(+, +)$, II $(-, +)$, III $(-, -)$, IV $(+, -)$."
  },
  {
   "topicSlug": "act-lines-coordinate-plane-act",
   "front": "What is the distance between $(-3, 4)$ and $(5, -2)$, and what are the traps?",
-  "back": "10. The legs are the changes in $x$ and $y$ and the distance is the hypotenuse: $d = \\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2} = \\sqrt{8^2 + 6^2} = \\sqrt{100}$. Traps: $5 - 3$ instead of $5 - (-3)$, adding the legs (14), and stopping at 100 without the square root."
+  "back": "**10: $\\sqrt{8^2 + 6^2} = \\sqrt{100}$**\n\nTraps: $5 - 3$ instead of $5 - (-3)$, adding the legs (14), and forgetting the square root."
  },
  {
   "topicSlug": "act-lines-coordinate-plane-act",
   "front": "The points $(2, 1)$ and $(k, 13)$ are 13 units apart, and $k > 2$. How do you find $k$ quickly?",
-  "back": "$k = 7$. Work backward: the vertical leg is $13 - 1 = 12$ and the hypotenuse is 13, so the horizontal leg is 5 (a 5-12-13 triangle), and $k > 2$ means move right 5. Watch for 3-4-5, 5-12-13, 8-15-17 and their multiples."
+  "back": "**$k = 7$: vertical leg 12 and hypotenuse 13 make the horizontal leg 5 (a 5-12-13 triangle), so move right 5**\n\nWatch for 3-4-5, 5-12-13, 8-15-17 and their multiples."
  },
  {
   "topicSlug": "act-lines-coordinate-plane-act",
   "front": "What is the midpoint of the segment from $(-4, 7)$ to $(10, -1)$, and what is the trap?",
-  "back": "$(3, 3)$. Average the coordinates: $M = \\left(\\frac{x_1 + x_2}{2}, \\frac{y_1 + y_2}{2}\\right)$. The midpoint formula adds while distance and slope subtract; halving the differences gives the favorite wrong choice $(7, -4)$."
+  "back": "**$(3, 3)$: average the coordinates**\n\nHalving the differences gives the trap $(7, -4)$; the midpoint adds while distance and slope subtract."
  },
  {
   "topicSlug": "act-lines-coordinate-plane-act",
   "front": "$M(2, -3)$ is the midpoint of $\\overline{AB}$, and $A$ is $(-5, 1)$. How do you find $B$?",
-  "back": "Take the step from $A$ to $M$ ($+7$ in $x$, $-4$ in $y$), then take it again from $M$: $B = (9, -7)$. Averaging $A$ and $M$ gives $(-1.5, -1)$, a point between them; the missing endpoint lies beyond the midpoint."
+  "back": "**$B = (9, -7)$: take the step from $A$ to $M$ ($+7$, $-4$) again from $M$**\n\nAveraging $A$ and $M$ gives $(-1.5, -1)$; the missing endpoint lies beyond the midpoint."
  },
  {
   "topicSlug": "act-lines-coordinate-plane-act",
   "front": "What is the slope of the line through $(-2, 7)$ and $(4, -5)$, and which way up does the fraction go?",
-  "back": "$m = \\frac{-5 - 7}{4 - (-2)} = \\frac{-12}{6} = -2$: change in $y$ on top, points in the same order on top and bottom. Run over rise gives $-\\frac{1}{2}$, the most common wrong choice. A horizontal line $y = c$ has slope 0; a vertical line $x = c$ has an undefined slope."
+  "back": "**$m = -2$: change in $y$ on top, $\\frac{-5 - 7}{4 - (-2)} = \\frac{-12}{6}$**\n\nRun over rise gives $-\\frac{1}{2}$, the most common wrong choice."
  },
  {
   "topicSlug": "act-lines-coordinate-plane-act",
   "front": "What is the slope of the line $3x - 4y = 20$, and what is the trap?",
-  "back": "$\\frac{3}{4}$. Solve for $y$ first: $-4y = -3x + 20$, so $y = \\frac{3}{4}x - 5$ (shortcut: the slope of $Ax + By = C$ is $-\\frac{A}{B}$). Reading 3 straight off the equation is wrong: the coefficient of $x$ is the slope only once $y$ stands alone."
+  "back": "**$\\frac{3}{4}$: solve for $y$ first, $y = \\frac{3}{4}x - 5$**\n\nThe trap is reading 3 off the equation; shortcut: the slope of $Ax + By = C$ is $-\\frac{A}{B}$."
  },
  {
   "topicSlug": "act-lines-coordinate-plane-act",
   "front": "The line through $(1, k)$ and $(5, 3)$ has slope $-2$. How do you find $k$?",
-  "back": "Put the points into the slope formula and solve: $\\frac{3 - k}{5 - 1} = -2$, so $3 - k = -8$ and $k = 11$. Check by stepping: from $(1, 11)$, right 4 and down 8 lands on $(5, 3)$. For three points on one line, get the slope from the two complete points first."
+  "back": "**$k = 11$: $\\frac{3 - k}{5 - 1} = -2$, so $3 - k = -8$**\n\nCheck: from $(1, 11)$, right 4 and down 8 lands on $(5, 3)$."
  },
  {
   "topicSlug": "act-lines-coordinate-plane-act",
   "front": "How do you write the equation of the line through $(-1, 6)$ and $(3, -2)$?",
-  "back": "Find the slope, $\\frac{-2 - 6}{3 - (-1)} = -2$, put it and one point into point-slope form, $y - y_1 = m(x - x_1)$, then solve for $y$: $y - 6 = -2(x + 1)$ gives $y = -2x + 4$. Check with the other point, or plug both points into each choice."
+  "back": "**Find the slope, $-2$, then use point-slope: $y - 6 = -2(x + 1)$, so $y = -2x + 4$**\n\nCheck with the other point, $(3, -2)$."
  },
  {
   "topicSlug": "act-lines-coordinate-plane-act",
   "front": "A line is perpendicular to $2x + 3y = 9$. What is its slope, and how do you tell whether two sides of a figure meet at a right angle?",
-  "back": "$\\frac{3}{2}$. Parallel lines have the same slope; perpendicular slopes are negative reciprocals (flip the fraction AND change the sign), so two sides meet at a right angle exactly when their slopes multiply to $-1$. Wrong choices use the same slope, only the sign change ($\\frac{2}{3}$), or only the flip ($-\\frac{3}{2}$)."
+  "back": "**$\\frac{3}{2}$; two sides meet at a right angle when their slopes multiply to $-1$**\n\nFlip AND change the sign; traps are $\\frac{2}{3}$ (sign only) and $-\\frac{3}{2}$ (flip only)."
  },
  {
   "topicSlug": "act-lines-coordinate-plane-act",
   "front": "How do you find the perpendicular bisector of the segment from $(0, 2)$ to $(4, 10)$?",
-  "back": "It crosses the segment at its midpoint, at a right angle. Midpoint $(2, 6)$; the segment's slope is 2, so the bisector's slope is $-\\frac{1}{2}$: $y - 6 = -\\frac{1}{2}(x - 2)$, or $y = -\\frac{1}{2}x + 7$. Traps: running the line through an endpoint, or keeping the segment's own slope."
+  "back": "**Through the midpoint $(2, 6)$ with the negative reciprocal slope: $y = -\\frac{1}{2}x + 7$**\n\nTraps: running it through an endpoint, or keeping the segment's own slope, 2."
  },
  {
   "topicSlug": "act-lines-coordinate-plane-act",
   "front": "What are the intercepts of $5x - 2y = 20$, and what is the area of the triangle the line forms with the axes?",
-  "back": "Set $y = 0$ for the x-intercept, $(4, 0)$, and $x = 0$ for the y-intercept, $(0, -10)$. The legs are 4 and 10, so the area is $\\frac{1}{2}(4)(10) = 20$. In context, as in $6s + 10a = 300$, each intercept is the all-one-kind case: 50 student tickets alone or 30 adult tickets alone."
+  "back": "**$(4, 0)$ and $(0, -10)$; area $\\frac{1}{2}(4)(10) = 20$**\n\nSet $y = 0$ for the $x$-intercept and $x = 0$ for the $y$-intercept."
  },
  {
   "topicSlug": "act-lines-coordinate-plane-act",
   "front": "How do you describe the graph of $3x - y \\ge 6$: solid or dashed, and shaded above or below?",
-  "back": "Solve for $y$, and dividing by $-1$ reverses the symbol: $y \\le 3x - 6$. A $\\le$ or $\\ge$ boundary is solid, a $<$ or $>$ boundary dashed; $\\le$ and $<$ shade below, $\\ge$ and $>$ above, so this is solid and shaded below. Check: $(0, 0)$ gives $0 \\ge 6$, false, so the origin's side is not shaded."
+  "back": "**Solid and shaded below: $y \\le 3x - 6$**\n\nDividing by $-1$ reverses the symbol; check: $(0, 0)$ gives $0 \\ge 6$, false."
  },
  {
   "topicSlug": "act-lines-coordinate-plane-act",
   "front": "Does $(3, 2)$ satisfy both $y > x - 1$ and $y \\le -x + 5$? How do you test a point against a region?",
-  "back": "No. Substitute the point into every inequality: $2 > 2$ is false, because a point on a dashed (strict) boundary is not a solution. A point on a solid boundary is, as $(2, 3)$ shows: $3 > 1$ and $3 \\le 3$ are both true."
+  "back": "**No: $2 > 2$ is false, and a point on a dashed boundary is not a solution**\n\nSubstitute the point into every inequality; it must satisfy all of them."
  },
  {
   "topicSlug": "act-lines-coordinate-plane-act",
   "front": "A plumber's bill is $C = 65h + 40$, where $C$ is the cost in dollars and $h$ is the number of hours. What do 65 and 40 mean?",
-  "back": "65 is the slope, a rate: the cost rises 65 dollars for each additional hour. 40 is the y-intercept, the starting value when $h = 0$: a flat fee. Wrong choices swap the two meanings or call the slope a total instead of a per-unit rate."
+  "back": "**65 is the rate, 65 dollars per additional hour; 40 is the flat fee, the cost when $h = 0$**\n\nWrong choices swap the two meanings or call the rate a total."
  },
  {
   "topicSlug": "act-lines-coordinate-plane-act",
   "front": "A candle is 20 cm tall after burning 2 hours and 11 cm tall after 5 hours, at a constant rate. How tall was it when lit, and when is it gone?",
-  "back": "The slope is $\\frac{11 - 20}{5 - 2} = -3$ cm per hour, so back up 2 hours: $20 + 6 = 26$ cm at the start, and $h = -3t + 26$. The x-intercept is where the height reaches 0: $t = \\frac{26}{3} = 8\\frac{2}{3}$ hours. Use the starting height, not a later data point."
+  "back": "**26 cm when lit; gone at $t = \\frac{26}{3} = 8\\frac{2}{3}$ hours**\n\nThe slope is $-3$ cm per hour, so back up 2 hours from 20: $h = -3t + 26$."
  }
 ]

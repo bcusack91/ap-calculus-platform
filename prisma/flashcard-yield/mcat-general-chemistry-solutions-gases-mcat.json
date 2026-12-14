@@ -30,8 +30,8 @@
   "why": "Moles H+ equal moles OH- at equivalence, distinct from pH 7, is a common item"
  },
  {
-  "front": "Away from STP you must use {{c1::$n = PV/RT$}}; the 22.4 L per mole shortcut is valid only at {{c2::STP}}.",
-  "fp": "2fffc5eb67bd",
+  "front": "Under general conditions you must use {{c1::$n = PV/RT$}}; the 22.4 L per mole shortcut is valid only at {{c2::STP}}.",
+  "fp": "6ff4ab1f4791",
   "yield": "ULTRA_HIGH",
   "why": "n = PV/RT with correct units is a calculation used on essentially every exam"
  },
@@ -114,14 +114,14 @@
   "why": "Diprotic titration with two equivalence points at 1:2 volumes is a common figure item"
  },
  {
-  "front": "In a redox reaction, the oxidizing agent:",
-  "fp": "0609a7310ec1",
+  "front": "In a redox reaction, what happens to the oxidizing agent itself?",
+  "fp": "90cd5eba9e10",
   "yield": "ULTRA_HIGH",
   "why": "Oxidizing agent is itself reduced: tested essentially every exam"
  },
  {
   "front": "In an electrochemical cell, which process occurs at the cathode?",
-  "fp": "b9f968811b62",
+  "fp": "2f424c00a503",
   "yield": "MEDIUM",
   "why": "Cathode = reduction belongs to electrochemistry and is covered in that deck [rescued: misfiled, not served elsewhere]"
  },
@@ -144,8 +144,8 @@
   "why": "Milliequivalents are clinical unit detail beyond the outline"
  },
  {
-  "front": "Molality differs from molarity because it uses:",
-  "fp": "d2c304e99620",
+  "front": "How does molality differ from molarity in what it divides moles of solute by?",
+  "fp": "bd075dd71d57",
   "yield": "LOW",
   "why": "Restates the molarity vs molality cloze card in this deck"
  },
@@ -181,7 +181,7 @@
  },
  {
   "front": "State the dilution equation.",
-  "fp": "f4067208dc70",
+  "fp": "949ddc6f1528",
   "yield": "ULTRA_HIGH",
   "why": "M1V1 = M2V2 dilution is used on essentially every exam"
  },

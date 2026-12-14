@@ -91,13 +91,13 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 2,
     explanation: r`There is no penalty for a wrong answer, so a blank scores the same as a missed guess while a guess has a chance of being right. Leaving questions blank to avoid a penalty assumes a penalty that does not exist. Blank questions are not dropped from scoring; they simply count as wrong.`,
   },
-  [r`When a question asks what a word "most nearly means," you should rely on:`]: {
+  [r`When a question asks what a word "most nearly means," what should you rely on?`]: {
     question: r`A passage says: "The committee's report was pedestrian; it repeated familiar findings and offered nothing a reader would remember." A question asks what "pedestrian" most nearly means here. Which choice does the context support?`,
     options: [r`Travelling on foot`, r`Widely accessible`, r`Careful and thorough`, r`Dull and unimaginative`],
     correctAnswer: 3,
     explanation: r`The surrounding words, "repeated familiar findings" and "nothing a reader would remember," show that the word is used here to mean dull and unimaginative. "Travelling on foot" is the ordinary dictionary sense, which does not fit a report. "Widely accessible" and "careful and thorough" are positive readings that the context contradicts.`,
   },
-  [r`In a passage about the ethics of genetic engineering, the author writes: "We must ask not whether we can, but whether we should." This rhetorical strategy is:`]: {
+  [r`In a passage on the ethics of genetic engineering, the author writes: "We must ask not whether we can, but whether we should." What rhetorical strategy is this?`]: {
     question: r`In a passage on city surveillance cameras, the author writes: "The question is not how many cameras the budget allows, but what kind of city we want to live in." What is the author doing in this sentence?`,
     options: [
       r`Shifting the issue from a practical question to one of values`,
@@ -119,7 +119,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 2,
     explanation: r`Summarizing the main idea in his own words takes a few seconds and makes most of the questions faster, because many answers must fit that idea. Rereading the whole passage spends the question time. Reading every answer choice first, or memorizing names and dates, loads up details without fixing the argument in mind.`,
   },
-  [r`A CARS answer choice that is "too strong" typically:`]: {
+  [r`What does a CARS answer choice that is "too strong" typically do?`]: {
     question: r`A passage says: "Early bilingual education may offer some cognitive benefits, though the findings are mixed." Which answer choice is too strong for this passage?`,
     options: [
       r`Bilingual education might benefit cognition in some cases`,
@@ -141,7 +141,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 3,
     explanation: r`A correct answer can be traced to specific support in the passage, and the passage says the border dispute was left unresolved, so this choice matches the words while reversing the meaning. Accepting it for its familiar words is the word-matching trap. Right answers can reuse passage wording; the test is whether the meaning matches.`,
   },
-  [r`When two paragraphs present opposing views and the third begins "Both accounts overlook," the author is:`]: {
+  [r`When two paragraphs present opposing views and the third begins "Both accounts overlook," what is the author doing?`]: {
     question: r`Paragraph 1 of a passage describes historians who credit a revolution to economic hardship. Paragraph 2 describes historians who credit it to new political ideas. Paragraph 3 opens: "Neither camp considers how ordinary soldiers understood their own choices." Where is the author's own view?`,
     options: [
       r`In paragraph 3, as a new position that faults both camps`,
@@ -152,7 +152,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`A paragraph that begins by saying what both earlier views miss is the author stepping in with a third position that criticizes both. The views in paragraphs 1 and 2 belong to the historians described there, not to the author. The opening of paragraph 3 is a judgment, so the author is doing more than summarizing.`,
   },
-  [r`In CARS passages, when "some scholars" or "critics" are referenced without specific citation, the author is most likely:`]: {
+  [r`In CARS passages, when "some scholars" or "critics" are referenced without specific citation, what is the author most likely doing?`]: {
     question: r`A paragraph opens: "Some critics maintain that the novel is a dying form." No critic is named and no source is given. What should a reader expect the author to do next?`,
     options: [
       r`Adopt that view as the thesis and defend it for the whole passage`,

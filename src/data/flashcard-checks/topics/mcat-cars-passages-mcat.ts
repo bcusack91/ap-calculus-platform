@@ -96,7 +96,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 3,
     explanation: r`A typical passage runs roughly 500 to 600 words and carries 5 to 7 questions, so 550 words with 6 questions fits. A 150-word passage is far too short and a 1,500-word passage far too long. Fifteen questions on a single passage is more than double the real number.`,
   },
-  [r`When two paragraphs present opposing views and the third begins "Both accounts overlook," the author is:`]: {
+  [r`When two paragraphs present opposing views and the third begins "Both accounts overlook," what is the author doing?`]: {
     question: r`Paragraph 1 of a passage reports economists who credit a canal for a region's growth. Paragraph 2 reports geographers who credit its fertile soil. Paragraph 3 opens: "Neither explanation accounts for the schools founded a generation earlier." What is paragraph 3 most likely to do?`,
     options: [
       r`Advance the author's own explanation and fault both earlier ones`,
@@ -107,7 +107,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`"Neither explanation accounts for" criticizes both reported views at once and points to something they miss, which signals that the author's own position is arriving. Siding with the economists or with the geographers ignores that both are faulted. A neutral summary does not fit an opening sentence that names a shared gap.`,
   },
-  [r`Understanding "how ideas relate" includes recognizing:`]: {
+  [r`Which four kinds of relationships does understanding "how ideas relate" include recognizing?`]: {
     question: r`An excerpt reads: "Printed almanacs were cheap. As a result, even small farms owned one, and planting dates across the valley grew more uniform." How does the first sentence relate to what follows it?`,
     options: [
       r`Contrast: the low price is presented as opposing wide ownership`,
@@ -118,7 +118,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 2,
     explanation: r`"As a result" marks the low price as the cause of wide ownership, which in turn made planting dates uniform. Nothing sets the two ideas against each other, so contrast is wrong. The link is stronger than mere order in time, and the excerpt reasons from price to ownership, not from ownership back to price.`,
   },
-  [r`A passage argues that modern architecture has abandoned humanistic values in favor of pure functionality. The author's main thesis is best described as:`]: {
+  [r`A passage argues that modern architecture has abandoned humanistic values in favor of pure functionality. How is the author's main thesis best described?`]: {
     question: r`A passage grants that technique matters but argues that music instruction has let endless technical drill crowd out expressive playing. Which statement best describes the author's main thesis?`,
     options: [
       r`Instruction should drop technical drill in favor of expression`,
@@ -129,7 +129,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 1,
     explanation: r`The author grants that technique matters and complains only that drill has crowded out expression, so the thesis is that the two should coexist. Dropping drill altogether is an extreme the author never states. The cost of lessons is an outside concern the passage does not raise, and keeping the present stress on drill is the very thing the author criticizes.`,
   },
-  [r`The safest strategy on an unfamiliar application question is to:`]: {
+  [r`What is the safest strategy on an unfamiliar application question?`]: {
     question: r`An author states: "A tradition is worth keeping only if those who practice it can still explain its purpose." A question describes a village that holds a yearly lantern procession, although no participant can say why it is held. By the author's principle, what follows?`,
     options: [
       r`It is worth keeping, since old customs are valuable in themselves`,
@@ -140,7 +140,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 3,
     explanation: r`Applying the stated principle literally, a tradition whose practitioners cannot explain its purpose fails the author's test. The two "worth keeping" choices appeal to intuition about old customs and popularity, neither of which is the author's standard. The fire-risk choice reaches the right verdict for a reason the passage never gives.`,
   },
-  [r`If asked how the author would respond to a critic, you should:`]: {
+  [r`If asked how the author would respond to a critic, what should you do?`]: {
     question: r`An author writes: "Public libraries deserve tax funding because they are open to everyone without charge." A critic proposes a small entry fee to pay for longer opening hours. How would the author most likely respond?`,
     options: [
       r`A fee would undercut the free access that justifies the funding`,
@@ -151,7 +151,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`The author's stated reason for funding is free access for everyone, so applying that reasoning to the critic's proposal yields an objection that a fee removes the justification. Ranking longer hours above access gives the critic's priorities to the author. The remark about too many books has no basis in the text, and denying that funding was justified contradicts the author directly.`,
   },
-  [r`The AAMC CARS skill "Foundations of Comprehension" tests:`]: {
+  [r`What does the AAMC CARS skill "Foundations of Comprehension" test?`]: {
     question: r`A student is sorting practice questions by the reasoning skill each one tests. Which question stem belongs with the skill that covers basic meaning and how ideas within the passage relate?`,
     options: [
       r`Which new finding would most weaken the author's argument?`,

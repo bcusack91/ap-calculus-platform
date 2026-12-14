@@ -27,7 +27,7 @@
  {
   "topicSlug": "accumulation-functions-calcab",
   "front": "What does the accumulation function $F(x) = \\int_a^x f(t)\\,dt$ represent, and what is $F'(x)$?",
-  "back": "$F(x)$ is the net amount accumulated by the rate $f$ from $a$ to $x$ — the signed area under $f$ on $[a, x]$, with $F(a) = 0$. By the Fundamental Theorem of Calculus, $F'(x) = f(x)$.",
+  "back": "$F(x)$ is the net amount accumulated by the rate $f$ from $a$ to $x$: the signed area under $f$ on $[a, x]$, with $F(a) = 0$. By the Fundamental Theorem of Calculus, $F'(x) = f(x)$.",
   "hint": "FTC Part 1: $F' = f$"
  },
  {
@@ -112,7 +112,7 @@
  {
   "topicSlug": "definite-integrals-calcab",
   "front": "Approximate $\\int_0^4 x^2\\,dx$ with a right Riemann sum using $n = 4$.",
-  "back": "$30$. With $\\Delta x = 1$ the right endpoints are $1, 2, 3, 4$, so the sum is $1(1 + 4 + 9 + 16) = 30$ — an overestimate, since the exact value is $\\frac{64}{3} \\approx 21.33$.",
+  "back": "$30$. With $\\Delta x = 1$ the right endpoints are $1, 2, 3, 4$, so the sum is $1(1 + 4 + 9 + 16) = 30$: an overestimate, since the exact value is $\\frac{64}{3} \\approx 21.33$.",
   "hint": "Sum of rectangle areas"
  },
  {
@@ -124,7 +124,7 @@
  {
   "topicSlug": "definite-integrals-calcab",
   "front": "Evaluate $\\int_1^2 x^3\\,dx$.",
-  "back": "$\\left[\\frac{x^4}{4}\\right]_1^2 = 4 - \\frac{1}{4} = \\frac{15}{4}$ — antidifferentiate with the power rule, then evaluate at the upper limit minus the lower limit.",
+  "back": "$\\left[\\frac{x^4}{4}\\right]_1^2 = 4 - \\frac{1}{4} = \\frac{15}{4}$: antidifferentiate with the power rule, then evaluate at the upper limit minus the lower limit.",
   "hint": "Add one to exponent, divide by new exponent."
  },
  {
@@ -136,25 +136,25 @@
  {
   "topicSlug": "definite-integrals-calcab",
   "front": "How are $\\int_a^b f(x)\\,dx$ and $\\int_b^a f(x)\\,dx$ related?",
-  "back": "$\\int_b^a f(x)\\,dx = -\\int_a^b f(x)\\,dx$ — swapping the limits flips the sign. Related property: $\\int_a^a f(x)\\,dx = 0$.",
+  "back": "$\\int_b^a f(x)\\,dx = -\\int_a^b f(x)\\,dx$: swapping the limits flips the sign. Related property: $\\int_a^a f(x)\\,dx = 0$.",
   "hint": "Swapping the limits flips the sign"
  },
  {
   "topicSlug": "definite-integrals-calcab",
   "front": "How does concavity tell you whether the Trapezoidal Rule and Midpoint Rule over- or under-estimate?",
-  "back": "Concave up: the trapezoids lie above the curve, so the Trapezoidal Rule overestimates and the Midpoint Rule underestimates. Concave down: the reverse — trapezoid underestimates, midpoint overestimates.",
+  "back": "Concave up: the trapezoids lie above the curve, so the Trapezoidal Rule overestimates and the Midpoint Rule underestimates. Concave down: the reverse; trapezoid underestimates, midpoint overestimates.",
   "hint": "Where you sample in each rectangle"
  },
  {
   "topicSlug": "definite-integrals-calcab",
   "front": "If $g(x) = \\int_a^{u(x)} f(t)\\,dt$, what is $g'(x)$?",
-  "back": "$g'(x) = f(u(x)) \\cdot u'(x)$ — apply the FTC, then the chain rule for the variable upper limit. Example: $\\frac{d}{dx}\\int_0^{x^2} \\sin t\\,dt = 2x\\sin(x^2)$.",
+  "back": "$g'(x) = f(u(x)) \\cdot u'(x)$: apply the FTC, then the chain rule for the variable upper limit. Example: $\\frac{d}{dx}\\int_0^{x^2} \\sin t\\,dt = 2x\\sin(x^2)$.",
   "hint": "FTC, then the chain rule on the upper limit"
  },
  {
   "topicSlug": "definite-integrals-calcab",
   "front": "State the Fundamental Theorem of Calculus (Part 1).",
-  "back": "If $f$ is continuous on $[a,b]$ and $F(x) = \\int_a^x f(t)\\,dt$, then $F$ is differentiable and $F'(x) = f(x)$ — differentiating an accumulation function returns the integrand.",
+  "back": "If $f$ is continuous on $[a,b]$ and $F(x) = \\int_a^x f(t)\\,dt$, then $F$ is differentiable and $F'(x) = f(x)$: differentiating an accumulation function returns the integrand.",
   "hint": "Differentiating an accumulation function returns the integrand"
  },
  {

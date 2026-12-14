@@ -72,8 +72,8 @@
   "why": "Threshold of hearing 1e-12 W/m^2 = 0 dB; reference value used in dB problems"
  },
  {
-  "front": "Ultrasound imaging relies on:",
-  "fp": "7631dd246951",
+  "front": "What physical process does ultrasound imaging rely on?",
+  "fp": "31e63022f563",
   "yield": "MEDIUM",
   "why": "Ultrasound relies on impedance reflection; passage context"
  },

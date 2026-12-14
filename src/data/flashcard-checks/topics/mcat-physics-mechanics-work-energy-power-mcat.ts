@@ -44,7 +44,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`The output distance is the input distance divided by the mechanical advantage: 4 m / 20 = 0.2 m. The jack multiplies force by 20, so it must divide distance by 20. 80 m multiplies instead of dividing, 5 m divides the wrong way round, and 4 m would mean the jack gave no force advantage at all.`,
   },
-  [r`A 2 kg mass falls 5 m. Its speed on impact (g = 10) is:`]: {
+  [r`A 2 kg mass falls 5 m. What is its speed on impact (g = 10)?`]: {
     question: r`A 3 kg flowerpot falls from rest off a balcony 7.2 m above the pavement (g = 10 m/s²). Ignoring air resistance, how fast is it moving just before it lands?`,
     options: [r`8.5 m/s`, r`36 m/s`, r`144 m/s`, r`12 m/s`],
     correctAnswer: 3,
@@ -62,19 +62,19 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 3,
     explanation: r`A joule is a newton times a metre, so force times distance gives 10 J of energy. Force times time is an impulse, in N·s. Force times speed is a power, in watts. Power divided by time is watts per second; energy would need power multiplied by time.`,
   },
-  [r`Human metabolic efficiency in converting food energy to work is roughly:`]: {
+  [r`Roughly what is the human body's metabolic efficiency in converting food energy to work?`]: {
     question: r`A rower's metabolic rate during a race is 1200 W. Based on the typical efficiency of human muscle, the mechanical power she delivers to the oars is closest to:`,
     options: [r`60 W`, r`300 W`, r`600 W`, r`1080 W`],
     correctAnswer: 1,
     explanation: r`Human muscle turns about 20 to 25 percent of metabolic energy into work, so 1200 W gives roughly 240 to 300 W of mechanical power. 600 W would need 50 percent efficiency and 1080 W would need 90 percent, far beyond what muscle achieves. 60 W is only 5 percent, well below the typical figure.`,
   },
-  [r`Spring potential energy is:`]: {
+  [r`What is the expression for spring potential energy?`]: {
     question: r`The spring in a toy dart launcher has k = 800 N/m and is compressed 5 cm before firing. How much elastic potential energy does it store?`,
     options: [r`1 J`, r`2 J`, r`20 J`, r`40 J`],
     correctAnswer: 0,
     explanation: r`PE = ½kx² = ½(800)(0.05²) = ½(800)(0.0025) = 1 J, with the compression converted to metres. 2 J leaves out the factor of one half. 20 J comes from ½kx without squaring the compression, and 40 J is kx, which is the spring force in newtons.`,
   },
-  [r`Two objects with equal KE but different mass: the lighter one has:`]: {
+  [r`Two objects have equal kinetic energy but different masses. How does the lighter object's speed compare with the heavier object's?`]: {
     question: r`A 1 kg cart and a 4 kg cart on a level track each have 8 J of kinetic energy. How do their speeds compare?`,
     options: [r`The 4 kg cart moves 2 times as fast`, r`The 1 kg cart moves 4 times as fast`, r`The 1 kg cart moves 2 times as fast`, r`The two carts move equally fast`],
     correctAnswer: 2,
@@ -132,7 +132,7 @@ export const checks: Record<string, CardCheck> = {
     question: r`A 60 kg jumper pushes off over a distance of 0.4 m and her center of mass then rises 0.6 m above its takeoff height (g = 10 m/s²). What average net upward force acted on her during the push-off?`,
     options: [r`360 N`, r`400 N`, r`600 N`, r`900 N`],
     correctAnswer: 3,
-    explanation: r`The net work in the push-off becomes potential energy: F_net × d = mgh, so F_net = (60 × 10 × 0.6)/0.4 = 900 N. 400 N swaps the two distances. 600 N is just her weight, and 360 is the energy mgh in joules without dividing by the push-off distance.`,
+    explanation: r`The net work in the push-off becomes potential energy: $F_{\text{net}}$ × d = mgh, so $F_{\text{net}}$ = (60 × 10 × 0.6)/0.4 = 900 N. 400 N swaps the two distances. 600 N is just her weight, and 360 is the energy mgh in joules without dividing by the push-off distance.`,
   },
   [r`How is the mechanical work done by the left ventricle per beat estimated?`]: {
     question: r`During one beat, the left ventricle ejects 80 mL of blood against a mean pressure of 1.0 × 10⁴ Pa (1 mL = 10⁻⁶ m³). Ignoring the blood's kinetic energy, about how much work does the ventricle do in that beat?`,

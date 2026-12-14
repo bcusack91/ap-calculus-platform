@@ -8,7 +8,7 @@ import type { CardCheckVariants } from '@/lib/flashcard-check-core'
 const r = String.raw
 
 export const variants: Record<string, CardCheckVariants> = {
-  [r`System with constant $k$ has NO solution — fastest method?`]: {
+  [r`System with constant $k$ has NO solution: fastest method?`]: {
     kind: 'calc',
     more: [
       {
@@ -49,7 +49,7 @@ export const variants: Record<string, CardCheckVariants> = {
       },
     ],
   },
-  [r`System has infinitely many solutions — what's the structure?`]: {
+  [r`System has infinitely many solutions: what's the structure?`]: {
     kind: 'calc',
     more: [
       {
@@ -336,7 +336,7 @@ export const variants: Record<string, CardCheckVariants> = {
       },
     ],
   },
-  [r`'A exceeds B by 15' — which subtraction?`]: {
+  [r`'A exceeds B by 15': which subtraction?`]: {
     kind: 'calc',
     more: [
       {

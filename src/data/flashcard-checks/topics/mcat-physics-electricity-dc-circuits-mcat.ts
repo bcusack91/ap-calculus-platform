@@ -56,7 +56,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 2,
     explanation: r`ΔQ = IΔt = (0.80 A)(120 s) = 96 C, and 96/(1.6 × 10⁻¹⁹) = 6.0 × 10²⁰ electrons. The value 1.0 × 10¹⁹ leaves the time as 2 without converting to seconds, 5.0 × 10¹⁸ is the number in a single second, and 3.0 × 10²⁰ uses 60 s instead of 120 s.`,
   },
-  [r`Conductance is $G =$ {{c1::$1/R$}}, measured in siemens, and for resistors in parallel the {{c2::conductances}} add.`]: {
+  [r`The quantity $G =$ {{c1::$1/R$}} is measured in siemens, and for resistors in parallel the {{c2::conductances}} add.`]: {
     question: r`Two populations of open ion channels form parallel paths across a membrane patch, with conductances of 2 mS and 3 mS. What is the equivalent resistance of the patch?`,
     options: [r`200 Ω`, r`833 Ω`, r`500 Ω`, r`0.2 Ω`],
     correctAnswer: 0,
@@ -122,13 +122,13 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 1,
     explanation: r`Parallel branches share the same voltage, (0.6 A)(10 Ω) = 6 V, so the 30 Ω branch carries 6/30 = 0.2 A. The 18 V answers give the 30 Ω resistor the same current as its neighbor, which is the series rule, and 6 V with 0.6 A applies both rules at once.`,
   },
-  [r`A short circuit is dangerous because:`]: {
+  [r`Why is a short circuit dangerous?`]: {
     question: r`A 120 V outlet feeds a lamp whose resistance is 240 Ω. Worn insulation lets the cord's two wires touch, so the resistance of the path falls to 0.1 Ω. What happens to the current drawn from the outlet?`,
     options: [r`It stays at 0.5 A, because the outlet voltage is fixed`, r`It rises from 0.5 A to 1200 A, overheating the cord`, r`It rises from 0.5 A to 12 A, a small and harmless change`, r`It falls from 0.5 A to zero, since the lamp is bypassed`],
     correctAnswer: 1,
     explanation: r`I = V/R goes from 120/240 = 0.5 A to 120/0.1 = 1200 A, and that enormous current heats the wiring, which is the fire hazard of a short. A fixed voltage does not fix the current, 12 A comes from multiplying 120 by 0.1, and bypassing the lamp removes resistance rather than current.`,
   },
-  [r`Two 6 Ω resistors in series give:`]: {
+  [r`What is the equivalent resistance of two 6 Ω resistors in series?`]: {
     question: r`Two 15 Ω resistors are joined end to end so that they form a single path across a 9 V ideal battery. What current flows from the battery?`,
     options: [r`1.2 A`, r`0.6 A`, r`3.3 A`, r`0.3 A`],
     correctAnswer: 3,

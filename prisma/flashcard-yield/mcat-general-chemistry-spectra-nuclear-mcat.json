@@ -6,8 +6,8 @@
   "why": "Decay mode from neutron-to-proton ratio; commonly tested nuclear reasoning"
  },
  {
-  "front": "A photon ejects an electron only above a threshold frequency. This shows:",
-  "fp": "1c25c6d8f40d",
+  "front": "A photon ejects an electron only above a threshold frequency. What does this show about energy?",
+  "fp": "c6c0dd4342ca",
   "yield": "HIGH",
   "why": "Photoelectric threshold demonstrates quantization; commonly tested"
  },
@@ -30,8 +30,8 @@
   "why": "Photon energy equals level gap on emission/absorption; core atomic-spectra fact"
  },
  {
-  "front": "An emission spectrum line results from an electron:",
-  "fp": "4e3e58a78053",
+  "front": "What must an electron do to produce a line in an emission spectrum?",
+  "fp": "062c4bb998b8",
   "yield": "LOW",
   "why": "Restates the emission-photon card"
  },
@@ -168,8 +168,8 @@
   "why": "Bohr model only exact for one-electron systems; supporting nuance"
  },
  {
-  "front": "The Heisenberg uncertainty principle states you cannot simultaneously know:",
-  "fp": "b293864c404a",
+  "front": "According to the Heisenberg uncertainty principle, which two quantities cannot be known precisely at the same time?",
+  "fp": "0b521eecb81f",
   "yield": "HIGH",
   "why": "Heisenberg uncertainty principle; on-outline discrete"
  },

@@ -49,7 +49,7 @@
  },
  {
   "front": "What are the coordinates of the point on the unit circle at $\\theta = \\frac{\\pi}{6}$?",
-  "fp": "f67d0015da3b",
+  "fp": "281684ea30f6",
   "yield": "ULTRA_HIGH",
   "why": "CED 3.3 exact unit-circle coordinates at pi/6; tested every administration."
  },

@@ -58,7 +58,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`Work counts only the force component along the displacement, and the magnetic force is always perpendicular to the velocity, so it does zero work however long the path. Multiplying force by path length assumes the force lies along the motion. The negative answer treats the force like friction, and dividing force by distance is not work at all.`,
   },
-  [r`The magnetic field inside a long straight wire's center is:`]: {
+  [r`What is the magnetic field at the exact center of a long straight current-carrying wire?`]: {
     question: r`A thick straight wire of radius R carries a steady current spread uniformly over its cross-section. At which of these locations is the magnetic field weakest?`,
     options: [
       r`At the wire's surface, a distance R from the axis`,
@@ -69,13 +69,13 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 2,
     explanation: r`On the axis the contributions from current on all sides cancel by symmetry, so the field there is exactly zero. Moving outward, more current is enclosed and the field grows, reaching its largest value at the surface. Just outside the surface it is only slightly below that maximum.`,
   },
-  [r`The strength of a wire's magnetic field varies with distance as:`]: {
+  [r`How does the strength of a long straight wire's magnetic field vary with distance r from the wire?`]: {
     question: r`A sensor mounted 2 cm from a long straight power cable reads 40 μT. With the cable current unchanged, how far from the cable must the sensor be moved for its reading to drop to 10 μT?`,
     options: [r`4 cm`, r`0.5 cm`, r`16 cm`, r`8 cm`],
     correctAnswer: 3,
     explanation: r`The field of a long wire falls as 1/r, so one quarter of the field needs four times the distance: 8 cm. The 4 cm answer assumes an inverse-square law, as for a point charge. The 0.5 cm answer moves closer, where the field is stronger, and 16 cm applies the factor of four twice.`,
   },
-  [r`A magnetic field cannot change a particle's:`]: {
+  [r`Which property of a moving charged particle can a magnetic field never change?`]: {
     question: r`An ion crosses a region containing only a uniform magnetic field and leaves traveling in a new direction. Comparing the ion before and after the region:`,
     options: [
       r`its velocity and its kinetic energy have both changed`,
@@ -86,7 +86,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 1,
     explanation: r`The magnetic force is perpendicular to the velocity, so it turns the ion without doing work: direction, and therefore velocity and momentum, change, while speed and kinetic energy stay the same. A change in kinetic energy would need a force component along the motion. A new direction means the velocity and momentum vectors cannot be unchanged.`,
   },
-  [r`Magnetic force is maximum when velocity and field are:`]: {
+  [r`What orientation of velocity relative to the magnetic field gives the maximum magnetic force on a moving charge?`]: {
     question: r`A uniform magnetic field points north. An ion gun can fire identical ions at the same speed in any direction. Which firing direction gives the largest magnetic force?`,
     options: [
       r`Due north, along the field lines`,

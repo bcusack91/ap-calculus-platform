@@ -6,8 +6,8 @@
   "why": "DNMT1/DNMT3 enzyme names; heritable methylation concept covered by the CpG island card"
  },
  {
-  "front": "{{c1::Photolyase}} uses visible-light energy to directly reverse pyrimidine dimers — and humans lack it.",
-  "fp": "c7cc5863ff35",
+  "front": "{{c1::Photolyase}} uses visible-light energy to directly reverse pyrimidine dimers, and humans lack it.",
+  "fp": "b979acce2cff",
   "yield": "LOW",
   "why": "Photolyase is absent in humans; trivia beside the NER card"
  },
@@ -34,12 +34,6 @@
   "fp": "b85804dbafb8",
   "yield": "LOW",
   "why": "Compaction-fold number is trivia; chromatin levels covered elsewhere"
- },
- {
-  "front": "Alternative splicing allows one gene to:",
-  "fp": "ac286f33ee45",
-  "yield": "ULTRA_HIGH",
-  "why": "Alternative splicing -> multiple isoforms is asked on essentially every exam"
  },
  {
   "front": "Ataxia-telangiectasia patients are extraordinarily sensitive to ionizing radiation. Which gene is defective, and what is the mechanistic link?",
@@ -73,7 +67,7 @@
  },
  {
   "front": "Contrast NHEJ and homologous recombination for double-strand break repair.",
-  "fp": "eb021ad51bcc",
+  "fp": "799b702769a9",
   "yield": "HIGH",
   "why": "NHEJ (error-prone, any phase) vs HR (accurate, S/G2): commonly tested repair distinction"
  },
@@ -84,8 +78,8 @@
   "why": "Mismatch repair is core but Lynch/microsatellite instability is clinical flavor"
  },
  {
-  "front": "Denaturing DNA increases its UV absorbance at 260 nm — the {{c1::hyperchromic}} effect.",
-  "fp": "571e4b3107c5",
+  "front": "Denaturing DNA increases its UV absorbance at 260 nm: the {{c1::hyperchromic}} effect.",
+  "fp": "036817204884",
   "yield": "MEDIUM",
   "why": "Hyperchromic effect at 260 nm: supports melting questions, rarely the tested point"
  },
@@ -109,7 +103,7 @@
  },
  {
   "front": "Distinguish constitutive from facultative heterochromatin with an example of each.",
-  "fp": "a840424e105b",
+  "fp": "964c8edef9ff",
   "yield": "MEDIUM",
   "why": "Constitutive vs facultative heterochromatin: secondary to the euchromatin/heterochromatin split"
  },
@@ -124,12 +118,6 @@
   "fp": "596dfb7c30a6",
   "yield": "ULTRA_HIGH",
   "why": "CpG methylation silencing, heritable through division: core epigenetics tested every year"
- },
- {
-  "front": "Gap junctions permit:",
-  "fp": "8c95695f9c44",
-  "yield": "LOW",
-  "why": "Gap junctions are cell biology, outside this topic's category"
  },
  {
   "front": "Genomic DNA is normally {{c1::negatively}} supercoiled, storing torsional energy that makes the strands easier to {{c2::separate}}.",
@@ -168,12 +156,6 @@
   "why": "Basic Lys/Arg histone tails grip the phosphate backbone: classic question every year"
  },
  {
-  "front": "Homologous chromosomes differ from sister chromatids in that homologs:",
-  "fp": "618c72a1f173",
-  "yield": "LOW",
-  "why": "Homologs vs sister chromatids is genetics/cell cycle, not this topic"
- },
- {
   "front": "How can a synonymous, so-called silent mutation still cause disease?",
   "fp": "c0fb3bfcce70",
   "yield": "MEDIUM",
@@ -187,7 +169,7 @@
  },
  {
   "front": "How is O6-methylguanine repaired, and why is the mechanism unusual?",
-  "fp": "2560428e7186",
+  "fp": "7c3063e6d5a9",
   "yield": "LOW",
   "why": "MGMT suicide enzyme is trivia-grade repair detail"
  },
@@ -205,7 +187,7 @@
  },
  {
   "front": "In E. coli mismatch repair, the new strand is identified by its transient lack of {{c1::methylation}} at GATC sites.",
-  "fp": "24a0ebeca66e",
+  "fp": "94faba764112",
   "yield": "HIGH",
   "why": "MMR strand discrimination by methylation: classic 'which strand is new' question"
  },
@@ -220,18 +202,6 @@
   "fp": "647180caf370",
   "yield": "ULTRA_HIGH",
   "why": "Matching UV/ionizing/alkylation damage to NER/HR-NHEJ/BER is tested every year"
- },
- {
-  "front": "Order the secretory pathway correctly:",
-  "fp": "fd76ee0c7b46",
-  "yield": "LOW",
-  "why": "Secretory pathway is cell biology, outside this topic"
- },
- {
-  "front": "Prokaryotes lack:",
-  "fp": "5a96582bbbba",
-  "yield": "LOW",
-  "why": "Prokaryotes lacking a nucleus is cell biology, outside this topic"
  },
  {
   "front": "Remodelers such as {{c1::SWI/SNF}} spend ATP to slide or eject nucleosomes, while HATs and HDACs instead modify histones {{c2::covalently}}.",
@@ -258,8 +228,8 @@
   "why": "Daily lesion count is trivia"
  },
  {
-  "front": "Spontaneous deamination of cytosine yields {{c1::uracil}}, which is recognized as foreign and excised, explaining why DNA uses thymine instead of uracil.",
-  "fp": "8232ef167fa9",
+  "front": "Spontaneous deamination of cytosine yields {{c1::uracil}}, which is recognized as foreign and excised, explaining why DNA uses thymine instead of this base.",
+  "fp": "36e4f70061bb",
   "yield": "HIGH",
   "why": "Cytosine deamination to uracil and 5-mC->T hotspots: recurring reasoning step in passages"
  },
@@ -307,7 +277,7 @@
  },
  {
   "front": "What is epigenetic regulation?",
-  "fp": "6ca8a40f08d5",
+  "fp": "3aa73f17c40d",
   "yield": "ULTRA_HIGH",
   "why": "Epigenetic regulation definition (methylation silences, acetylation activates): every exam"
  },
@@ -331,7 +301,7 @@
  },
  {
   "front": "What mutation class underlies Huntington disease and fragile X, and what is anticipation?",
-  "fp": "9b9cbef30b0c",
+  "fp": "0e0a4ab5cb0c",
   "yield": "HIGH",
   "why": "Trinucleotide repeat expansion and anticipation: commonly tested mutation class"
  },
@@ -340,12 +310,6 @@
   "fp": "95723dbea877",
   "yield": "MEDIUM",
   "why": "Major-groove recognition: supporting detail for transcription-factor binding"
- },
- {
-  "front": "Which antibiotic targets the bacterial 30S ribosomal subunit?",
-  "fp": "7d443a3be405",
-  "yield": "LOW",
-  "why": "Tetracycline/30S is translation pharmacology, outside this topic"
  },
  {
   "front": "Which base pair has three hydrogen bonds, and how does that affect melting temperature?",
@@ -378,14 +342,8 @@
   "why": "BER lesion list: supports the repair-pathway matching card"
  },
  {
-  "front": "Which membrane is impermeable to most ions, creating the proton gradient?",
-  "fp": "1130ce7c51d5",
-  "yield": "LOW",
-  "why": "Inner mitochondrial membrane is biochemistry/cell biology, outside this topic"
- },
- {
   "front": "Why do linear chromosome ends shorten each division without telomerase?",
-  "fp": "e6f4ccb3ae02",
+  "fp": "f9f78f1fc67d",
   "yield": "HIGH",
   "why": "End-replication problem from lagging-strand primer removal: commonly tested"
  },

@@ -2,81 +2,81 @@
  {
   "topicSlug": "act-science-trends-predictions-act",
   "front": "A table gives y-values 50, 38, 29, 23 as x goes 1, 2, 3, 4. How do you decide whether the trend is direct or inverse?",
-  "back": "Read x from smallest to largest and mark each step in y with an up or down arrow. All up is direct; all down is inverse. Here every arrow is down, so the relationship is inverse."
+  "back": "**Read x from smallest to largest and mark each y step up or down: all up is direct, all down is inverse; here inverse**"
  },
  {
   "topicSlug": "act-science-trends-predictions-act",
   "front": "A table lists depth as 20, 15, 10, 5 m and light as 40, 90, 210, 480 lux. What trap does the column order set?",
-  "back": "The x-values run from largest to smallest, so reading left to right gives the trend backward. Always describe what y does as x gets bigger: here light decreases as depth increases."
+  "back": "**The x-values run largest to smallest, so reading left to right gives the trend backward: light decreases as depth increases**"
  },
  {
   "topicSlug": "act-science-trends-predictions-act",
   "front": "Every choice says y increases. How do you choose between 'at a constant rate', 'then levels off' and 'faster and faster'?",
-  "back": "Subtract each y-value from the next. Equal differences mean a constant rate, differences shrinking toward 0 mean it levels off, and growing differences mean it changes faster and faster."
+  "back": "**Subtract consecutive y-values: equal differences mean constant rate, differences shrinking toward 0 mean leveling off, growing differences mean faster and faster**"
  },
  {
   "topicSlug": "act-science-trends-predictions-act",
   "front": "Plant height is 12, 20, 31, 34, 18 cm at fertilizer 0, 2, 4, 6, 8 g/L. What is the trend, and where is the peak?",
-  "back": "The steps are +8, +11, +3, then −16, so height increases, then decreases. The peak is at the largest y-value (6 g/L), not at the biggest jump (2 to 4 g/L). A trend choice must fit every step."
+  "back": "**Increases, then decreases; the peak is at 6 g/L, the largest y-value**\n\nThe steps are +8, +11, +3, −16; the peak is not the biggest jump (2 to 4 g/L)."
  },
  {
   "topicSlug": "act-science-trends-predictions-act",
   "front": "As concentration goes 1, 2, 4, 8, 16 g/L, reaction time reads 31, 29, 32, 30, 31 s. What does that say about the relationship?",
-  "back": "No relationship: the time stays about the same while concentration changes a lot, so it does not depend on concentration. A wobble of a unit or two with no direction is not a trend."
+  "back": "**No relationship: the time stays about the same while concentration changes a lot**\n\nA wobble of a unit or two with no direction is not a trend."
  },
  {
   "topicSlug": "act-science-trends-predictions-act",
   "front": "A table varies string length in some trials and bob mass in others. Which trials show the effect of mass on swing time?",
-  "back": "Only the trials where the other variable (length) stays the same. Comparing two trials in which both variables changed cannot show the effect of either one."
+  "back": "**Only the trials where string length stays the same**\n\nWhen both variables change, you cannot see the effect of either one."
  },
  {
   "topicSlug": "act-science-trends-predictions-act",
   "front": "Salt dissolved is 30 g at 40°C and 54 g at 80°C. How do you interpolate the mass at 60°C?",
-  "back": "Find the true neighbors of 60 (40 and 80), see how far along 60 is (halfway), and go the same fraction between the y-values: 42 g. The answer must lie strictly between the neighbors' y-values."
+  "back": "**42 g: 60°C is halfway from 40 to 80, so go halfway from 30 to 54**\n\nThe answer must lie strictly between the neighbors' y-values."
  },
  {
   "topicSlug": "act-science-trends-predictions-act",
   "front": "Salt dissolved is 22 g at 20°C and 30 g at 40°C. At about what temperature would 26 g dissolve, and what is the trap?",
-  "back": "26 g is halfway between 22 g and 30 g, so the temperature is halfway between 20°C and 40°C: 30°C. The trap is answering in the wrong variable: 26 is a mass, and the question asks for a temperature."
+  "back": "**30°C: 26 g is halfway from 22 to 30 g, so go halfway from 20 to 40°C**\n\nThe trap answers in the wrong variable: 26 is a mass, and the question asks for a temperature."
  },
  {
   "topicSlug": "act-science-trends-predictions-act",
   "front": "A candle is 24, 21, 18, 15 cm tall at 0, 10, 20, 30 min. How do you extrapolate its height at 50 min?",
-  "back": "Find the constant difference (down 3 cm every 10 min), count the steps from the last measured value (30 to 50 min is two steps), and apply it that many times: 15 − 3 − 3 = 9 cm."
+  "back": "**9 cm: down 3 cm per 10 min, two more steps from 15 cm (15 − 3 − 3)**"
  },
  {
   "topicSlug": "act-science-trends-predictions-act",
   "front": "Bacteria counts are 5, 10, 20, 40 thousand at hours 0, 1, 2, 3. What is the count at hour 5, and what is the trap?",
-  "back": "The count doubles each hour, so keep multiplying: 80 at hour 4 and 160 thousand at hour 5. Adding the last gain of 20 each hour treats a constant ratio as a constant difference."
+  "back": "**160 thousand: the count doubles each hour (80 at hour 4, then 160)**\n\nAdding the last gain of 20 each hour treats a constant ratio as a constant difference."
  },
  {
   "topicSlug": "act-science-trends-predictions-act",
   "front": "The gains in a table are shrinking (40, 20, 10), or the quantity is a percent, a mass or a cooling temperature. What limits your extrapolation?",
-  "back": "Shrinking gains mean the next gain is smaller again, so the value is only a little above the last one. A prediction also cannot cross a physical limit: below 0 mass, above 100 percent, or below room temperature for a cooling object."
+  "back": "**Shrinking gains mean the next is smaller still; never cross a physical limit (mass below 0, percent above 100, cooling below room temperature)**"
  },
  {
   "topicSlug": "act-science-trends-predictions-act",
   "front": "The x-values in a table are unevenly spaced (0, 5, 15, 30 or 1, 2, 4, 8). What must you do before extending or judging the trend?",
-  "back": "Find the change per unit of x, not per column. Equal drops in y over unequal x-steps are not a constant rate, so they do not make a straight line."
+  "back": "**Find the change per unit of x, not per column**\n\nEqual drops in y over unequal x-steps are not a constant rate, so not a straight line."
  },
  {
   "topicSlug": "act-science-trends-predictions-act",
   "front": "A tank drains 3 L/min and holds 30 L at minute 10. When is it empty, and what is the trap?",
-  "back": "30 ÷ 3 = 10 more minutes, so it is empty at minute 20. The trap is reporting the extra time (10 min) instead of adding it to the last measured time."
+  "back": "**At minute 20: $30 \\div 3 = 10$ more minutes after minute 10**\n\nThe trap reports the extra 10 minutes instead of adding it to the last measured time."
  },
  {
   "topicSlug": "act-science-trends-predictions-act",
   "front": "'If a seventh trial had been run with...' The table has trials on two floors at several ramp heights. Which rows do you use?",
-  "back": "Only the rows whose other conditions match the new trial (the same floor). Place the new value among those rows: between two tested values, the result lies between their results. Predict before reading the choices."
+  "back": "**Only the rows whose other conditions match the new trial (the same floor)**\n\nBetween two tested values, the result lies between their results."
  },
  {
   "topicSlug": "act-science-trends-predictions-act",
   "front": "A new trial changes two conditions at once, beyond anything tested. How do you predict its result?",
-  "back": "Start from the closest tested trial and change one thing at a time, using the trend each change showed in the table. If both changes push the result the same way, the result goes past that trial's value in that direction."
+  "back": "**Start from the closest tested trial and change one thing at a time, using each change's trend from the table**\n\nIf both changes push the same way, the result goes past that trial's value."
  },
  {
   "topicSlug": "act-science-trends-predictions-act",
   "front": "A question gives a table and four graphs. What four checks pick the matching graph?",
-  "back": "Axes (which variable is on which axis), direction (rise or fall as x increases), shape (equal differences give a straight line, shrinking give a flattening curve, growing give a steepening curve, up-then-down gives a peak), and one point such as the starting value."
+  "back": "**Axes, direction (rise or fall), shape (straight, flattening, steepening or peaked) and one point, such as the starting value**\n\nEqual differences give a straight line, shrinking ones a flattening curve, growing ones a steepening curve."
  }
 ]

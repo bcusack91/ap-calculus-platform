@@ -68,13 +68,13 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 3,
     explanation: r`Drug detoxification in hepatocytes is carried out by cytochrome P450 enzymes in the smooth ER membrane. Rough ER ribosomes make proteins, lysosomal hydrolases digest macromolecules, and Golgi glycosyltransferases add sugars to proteins, so none of them converts a lipid-soluble drug into an excretable form.`,
   },
-  [r`Nuclear pores regulate:`]: {
+  [r`What do nuclear pores regulate?`]: {
     question: r`A histone protein is made in the cytosol and must reach chromatin, while a newly made mRNA must reach the ribosomes. Which statement describes how each crosses the nuclear envelope?`,
     options: [r`The histone enters and the mRNA exits, both through nuclear pores`, r`The histone enters through pores; the mRNA exits in budded vesicles`, r`The histone enters by vesicle fusion; the mRNA exits through pores`, r`The histone and the mRNA both diffuse across the envelope bilayers`],
     correctAnswer: 0,
     explanation: r`Nuclear pores are the route for both directions of traffic: proteins move in and RNA moves out through the same pores. The envelope does not exchange these molecules by vesicles, and large charged molecules such as proteins and RNA cannot diffuse through lipid bilayers.`,
   },
-  [r`The nucleolus is the site of:`]: {
+  [r`What processes take place in the nucleolus?`]: {
     question: r`Cells are treated with a compound that makes their nucleoli break apart. Which cellular product is the first to fall in supply?`,
     options: [r`New mRNA transcripts sent out to the cytosol`, r`New ribosomal subunits sent out to the cytosol`, r`New DNA strands made in S phase of the cycle`, r`New tRNAs charged with their amino acids`],
     correctAnswer: 1,
@@ -86,13 +86,13 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 3,
     explanation: r`Free ribosomes make proteins that stay in the cytosol, and ribosomes bound to the rough ER make secreted and membrane proteins. Reversing the pair sends each protein to the wrong place, and a protein finished on a free ribosome never enters the ER or Golgi, just as a protein made into the ER lumen is not released back to the cytosol.`,
   },
-  [r`Receptor-mediated endocytosis is characterized by:`]: {
+  [r`What characterizes receptor-mediated endocytosis, and which membrane structures carry it out?`]: {
     question: r`Cultured cells take up a labeled nutrient carrier present at a very low concentration. Uptake is specific to that carrier and levels off when more carrier is added. Where would an electron micrograph show the carrier as it enters?`,
     options: [r`In long pseudopods, wrapped around a particle`, r`In clathrin-coated pits, bound to its receptors`, r`In open ion channels, moving down a gradient`, r`In smooth membrane ruffles, dissolved in fluid`],
     correctAnswer: 1,
     explanation: r`Specific, saturable uptake of a dilute ligand is receptor-mediated endocytosis, which concentrates receptor-bound cargo in clathrin-coated pits. Fluid-phase uptake in ruffles is nonselective and does not saturate, pseudopods engulf large particles in phagocytosis, and channels carry ions, not protein carriers.`,
   },
-  [r`Autophagy involves:`]: {
+  [r`What process does autophagy involve?`]: {
     question: r`During a long fast, liver cells lose many of their organelles yet keep their pool of free amino acids steady. Which process accounts for both observations?`,
     options: [r`Peroxisomes oxidizing the cell's own ribosomes`, r`Lysosomes expelling whole organelles from the cell`, r`Lysosomes digesting the cell's own organelles`, r`Proteasomes digesting endocytosed blood proteins`],
     correctAnswer: 2,
@@ -368,7 +368,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 2,
     explanation: r`Without a signal sequence SRP never binds, the ribosome never docks at the ER, and the protein is finished in the cytosol. Mannose-6-phosphate tagging and default secretion both happen only after a protein has entered the ER, so neither route is open to it, and it cannot be retained in a compartment it never entered.`,
   },
-  [r`Tay-Sachs and Niemann-Pick both show a cherry-red macula, but only {{c1::Niemann-Pick}} adds hepatosplenomegaly.`]: {
+  [r`Of the two sphingolipidoses with a cherry-red macula, Tay-Sachs spares the liver and spleen, while {{c1::Niemann-Pick}} adds hepatosplenomegaly.`]: {
     question: r`Two infants have progressive neurodegeneration and a cherry-red macula. Infant 1 has a normal abdomen; infant 2 has an enlarged liver and spleen. Which diagnoses fit, and which enzyme does infant 2 lack?`,
     options: [r`Infant 1 Niemann-Pick; infant 2 Tay-Sachs, lacking hexosaminidase A`, r`Infant 1 Tay-Sachs; infant 2 Niemann-Pick, lacking sphingomyelinase`, r`Infant 1 Niemann-Pick; infant 2 Tay-Sachs, lacking sphingomyelinase`, r`Infant 1 Tay-Sachs; infant 2 Niemann-Pick, lacking hexosaminidase A`],
     correctAnswer: 1,

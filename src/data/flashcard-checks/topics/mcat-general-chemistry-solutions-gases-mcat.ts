@@ -44,19 +44,19 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 2,
     explanation: r`Ag⁺ gaining electrons is reduction, and reduction always happens at the cathode, so silver is the cathode. Nickel losing electrons is oxidation, which makes nickel the anode. The remaining choices attach the wrong process to an electrode or pair the cathode with oxidation.`,
   },
-  [r`Molality differs from molarity because it uses:`]: {
+  [r`How does molality differ from molarity in what it divides moles of solute by?`]: {
     question: r`A student dissolves 18 g of glucose (180 g/mol) in 200 g of water. The finished solution has a mass of 218 g and a volume of 210 mL. What is its molality?`,
     options: [r`0.50 m`, r`0.48 m`, r`0.46 m`, r`2.0 m`],
     correctAnswer: 0,
     explanation: r`Molality is moles of solute per kilogram of solvent: 0.10 mol / 0.200 kg = 0.50 m. Dividing by the 0.210 L of solution gives 0.48, which is the molarity. Dividing by the 0.218 kg of whole solution gives 0.46, and 2.0 inverts the ratio.`,
   },
-  [r`In a redox reaction, the oxidizing agent:`]: {
+  [r`In a redox reaction, what happens to the oxidizing agent itself?`]: {
     question: r`In the reaction 2Fe³⁺ + Sn²⁺ → 2Fe²⁺ + Sn⁴⁺, which species is the oxidizing agent, and why?`,
     options: [r`Sn²⁺, because it loses electrons`, r`Fe³⁺, because it loses electrons`, r`Sn²⁺, because it gains electrons`, r`Fe³⁺, because it gains electrons`],
     correctAnswer: 3,
     explanation: r`Fe³⁺ goes to Fe²⁺ by accepting an electron, so it is reduced, and the species that is reduced is the oxidizing agent. Sn²⁺ does lose electrons, but that makes it the reducing agent. The other two choices reverse which ion gains and which loses electrons.`,
   },
-  [r`Away from STP you must use {{c1::$n = PV/RT$}}; the 22.4 L per mole shortcut is valid only at {{c2::STP}}.`]: {
+  [r`Under general conditions you must use {{c1::$n = PV/RT$}}; the 22.4 L per mole shortcut is valid only at {{c2::STP}}.`]: {
     question: r`A student needs the moles of CO₂ in a 5.0 L sample collected at 37°C and 1.0 atm, and simply divides 5.0 L by 22.4 L/mol. How does that result compare with the true number of moles?`,
     options: [r`Too low, since a mole fills more than 22.4 L at 37°C`, r`Too high, since a mole fills less than 22.4 L at 37°C`, r`Too high, since a mole fills more than 22.4 L at 37°C`, r`Exactly right, since the pressure is still 1.0 atm`],
     correctAnswer: 2,

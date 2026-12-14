@@ -42,7 +42,7 @@ export const checks: Record<string, CardCheck> = {
     question: r`A camera uses a single thin lens of focal length 12 cm to photograph a flower 36 cm away. How far behind the lens must the sensor sit, and how does the picture on it compare with the flower?`,
     options: [r`At 18 cm; upright and half the flower's height`, r`At 18 cm; inverted and half the flower's height`, r`At 9 cm; inverted and a quarter of the flower's height`, r`At 24 cm; inverted and two thirds of the flower's height`],
     correctAnswer: 1,
-    explanation: r`1/d_i = 1/12 − 1/36 = 2/36, so d_i = 18 cm, and m = −18/36 = −0.5, which means inverted and half size. Calling the image upright ignores the negative sign of m. The 9 cm answer adds the reciprocals instead of subtracting, and 24 cm comes from subtracting the distances themselves rather than their reciprocals.`,
+    explanation: r`1/$d_i$ = 1/12 − 1/36 = 2/36, so $d_i$ = 18 cm, and m = −18/36 = −0.5, which means inverted and half size. Calling the image upright ignores the negative sign of m. The 9 cm answer adds the reciprocals instead of subtracting, and 24 cm comes from subtracting the distances themselves rather than their reciprocals.`,
   },
   [r`State Snell's law and the condition for total internal reflection.`]: {
     question: r`A flat boundary separates glass (n = 2.0) from air (n = 1.0), and sin 30° = 0.5. Four rays strike the boundary, each at the angle given from the normal. Which ray is totally internally reflected?`,
@@ -56,43 +56,43 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 2,
     explanation: r`With R fixed, P = V²/R, so halving the voltage cuts the power to one quarter: 60 W ÷ 4 = 15 W. An answer of 30 W treats power as proportional to V instead of V². The 120 W and 240 W answers invert the relationship, as if lower voltage raised the power.`,
   },
-  [r`In a plane mirror, the image is:`]: {
+  [r`What are the characteristics of the image formed by a plane mirror (real or virtual, orientation, and size)?`]: {
     question: r`A person 1.6 m tall stands 2.0 m in front of a flat wall mirror, then steps 0.5 m closer to it. Which description of the image is now correct?`,
     options: [r`3.0 m behind the mirror, upright and 1.6 m tall`, r`1.5 m behind the mirror, upright and 0.8 m tall`, r`1.5 m behind the mirror, upright and 1.6 m tall`, r`1.5 m in front of the mirror, inverted and 1.6 m tall`],
     correctAnswer: 2,
     explanation: r`A plane mirror forms a virtual, upright, same-size image as far behind the mirror as the object is in front, so the person at 1.5 m has an image 1.5 m behind the glass. The 3.0 m value is the distance between person and image, not the image distance. A half-size image confuses the image with the mirror length needed to see it, and an inverted image in front of the mirror would be a real image, which a flat mirror cannot form.`,
   },
-  [r`Kirchhoff's loop rule expresses conservation of:`]: {
+  [r`Kirchhoff's loop rule expresses conservation of which quantity?`]: {
     question: r`A single closed loop contains a 9 V battery and three resistors in series. The voltage drops across the first two resistors are 2 V and 4 V. What is the drop across the third, and which principle gives it?`,
     options: [r`3 V, from conservation of energy around the loop`, r`3 V, from conservation of charge at a junction`, r`15 V, from conservation of energy around the loop`, r`9 V, from conservation of charge at a junction`],
     correctAnswer: 0,
     explanation: r`The loop rule says the gains and drops around a closed loop sum to zero, so 9 − 2 − 4 = 3 V, and this is a statement that the energy per charge is conserved. Conservation of charge underlies the junction rule, which deals with currents, not voltages. The 15 V answer adds the drops to the battery voltage, and 9 V assumes each series resistor gets the full battery voltage.`,
   },
-  [r`Resistors in SERIES have:`]: {
+  [r`What is true of the current through, and the total resistance of, resistors connected in SERIES?`]: {
     question: r`Three bulbs with resistances 2 Ω, 4 Ω, and 6 Ω are connected one after another in a single path with a 24 V battery. What is the current through the 6 Ω bulb?`,
     options: [r`4 A, one third of the current in the 2 Ω bulb`, r`6 A, three times the current in the 2 Ω bulb`, r`1 A, one half of the current in the 2 Ω bulb`, r`2 A, equal to the current in the 2 Ω bulb`],
     correctAnswer: 3,
     explanation: r`In series the resistances add to 12 Ω and one current, 24 V ÷ 12 Ω = 2 A, passes through every bulb. The 4 A answer divides the full 24 V by 6 Ω alone, as if each bulb sat directly across the battery. Any answer giving the bulbs different currents treats a single path as if it had branches.`,
   },
-  [r`Kirchhoff's junction rule is based on conservation of:`]: {
+  [r`Kirchhoff's junction rule is based on conservation of which quantity?`]: {
     question: r`Four wires meet at one point in a circuit. Two of them carry 5 A and 3 A into the point, and a third carries 2 A away from it. What must the fourth wire carry, and why?`,
     options: [r`6 A out of the junction, because charge is conserved`, r`6 A into the junction, because charge is conserved`, r`10 A out of the junction, because energy is conserved`, r`4 A out of the junction, because energy is conserved`],
     correctAnswer: 0,
     explanation: r`Charge cannot pile up at a junction, so current in equals current out: 5 + 3 = 2 + I gives 6 A leaving. A fourth wire carrying 6 A in would make 14 A enter and only 2 A leave. The 10 A and 4 A answers come from adding or subtracting the wrong currents, and they cite energy conservation, which is the basis of the loop rule instead.`,
   },
-  [r`Force on a charge moving in a magnetic field is:`]: {
+  [r`What is the equation for the force on a charge moving in a magnetic field?`]: {
     question: r`A proton (q = 1.6 × 10⁻¹⁹ C) moves at 2 × 10⁶ m/s through a 0.5 T magnetic field, with its velocity at 30° to the field (sin 30° = 0.5). What is the magnitude of the magnetic force on it?`,
     options: [r`1.6 × 10⁻¹³ N`, r`8.0 × 10⁻¹⁴ N`, r`3.2 × 10⁻¹³ N`, r`4.0 × 10⁻¹⁴ N`],
     correctAnswer: 1,
     explanation: r`F = qvB sin θ = (1.6 × 10⁻¹⁹)(2 × 10⁶)(0.5)(0.5) = 8.0 × 10⁻¹⁴ N. The value 1.6 × 10⁻¹³ N leaves out sin θ, which is only right for a velocity perpendicular to the field. The value 3.2 × 10⁻¹³ N divides by sin θ, and 4.0 × 10⁻¹⁴ N applies the factor of 0.5 one time too many.`,
   },
-  [r`A real image is one that:`]: {
+  [r`What property defines a real image?`]: {
     question: r`A student wants an image of a candle flame to appear on a sheet of paper held at the image location. Which arrangement can do this?`,
     options: [r`A converging lens with the candle outside its focal length`, r`A converging lens with the candle inside its focal length`, r`A diverging lens with the candle outside its focal length`, r`A flat mirror with the candle anywhere in front of it`],
     correctAnswer: 0,
     explanation: r`Only a real image, where light rays actually meet, can be caught on paper, and a converging lens forms one when the object is beyond the focal point. With the candle inside the focal length the same lens gives a virtual, magnified image. A diverging lens and a flat mirror always give virtual images for a real object, so nothing appears on the paper.`,
   },
-  [r`Two point charges of +2 μC and -4 μC are separated by 0.3 m. Is the force attractive or repulsive, and what is its magnitude? (k = $9 \times 10^{9}$ $N\cdot m^{2}/C^{2}$)`]: {
+  [r`Two point charges of +2 μC and -4 μC are separated by 0.3 m. Is the force attractive or repulsive, and what is its magnitude? (k = $9 \times 10^{9}$ $\text{N·m}^{2}/\text{C}^{2}$)`]: {
     question: r`Two small beads carrying −3 μC and −2 μC are held 0.1 m apart on an insulating track. Taking k = 9 × 10⁹ N·m²/C², what force acts on each bead?`,
     options: [r`5.4 N, pulling the beads together`, r`0.54 N, pushing the beads apart`, r`0.54 N, pulling the beads together`, r`5.4 N, pushing the beads apart`],
     correctAnswer: 3,

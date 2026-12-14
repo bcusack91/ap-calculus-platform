@@ -54,8 +54,8 @@
   "why": "Monocular deprivation critical period is sensory neuroscience trivia here"
  },
  {
-  "front": "According to Piaget, the stage during which children develop object permanence is:",
-  "fp": "33b4ccd02634",
+  "front": "According to Piaget, during which stage do children develop object permanence?",
+  "fp": "8557213e0664",
   "yield": "ULTRA_HIGH",
   "why": "Object permanence in the sensorimotor stage: foundational Piaget"
  },
@@ -78,8 +78,8 @@
   "why": "Arnett emerging adulthood is not on the AAMC outline"
  },
  {
-  "front": "Assimilation vs. accommodation in Piaget means:",
-  "fp": "99769d1d57b0",
+  "front": "What is the difference between assimilation and accommodation in Piaget's theory?",
+  "fp": "050214b1303f",
   "yield": "ULTRA_HIGH",
   "why": "Assimilation vs accommodation: foundational Piaget, every year"
  },
@@ -90,8 +90,8 @@
   "why": "Baumrind parenting styles: commonly tested"
  },
  {
-  "front": "Collective behavior differs from social movements in being:",
-  "fp": "d01f0a51ebcd",
+  "front": "How does collective behavior differ from social movements?",
+  "fp": "d280ae0133f5",
   "yield": "MEDIUM",
   "why": "Collective behavior: sociology misfiled here [rescued: misfiled, not served elsewhere]"
  },
@@ -102,8 +102,8 @@
   "why": "Theories of emotion: tested every year; kept HIGH though it belongs to the emotion topic"
  },
  {
-  "front": "Deindividuation involves:",
-  "fp": "6ca4171f3094",
+  "front": "What does deindividuation involve?",
+  "fp": "db3f1e7c0e92",
   "yield": "MEDIUM",
   "why": "Deindividuation: social psychology misfiled here [rescued: misfiled, not served elsewhere]"
  },
@@ -162,8 +162,8 @@
   "why": "Erikson generativity vs stagnation: stages are frequently tested"
  },
  {
-  "front": "Erikson's stage of young adulthood is:",
-  "fp": "74a92133de45",
+  "front": "What is Erikson's psychosocial stage of young adulthood?",
+  "fp": "0267e07a4271",
   "yield": "HIGH",
   "why": "Erikson intimacy vs isolation: stages are frequently tested"
  },
@@ -186,8 +186,8 @@
   "why": "Gene-environment correlation vs interaction: plausible passage step"
  },
  {
-  "front": "Generativity vs. stagnation occurs during:",
-  "fp": "dab0d8718888",
+  "front": "During which period of life does Erikson's generativity vs. stagnation stage occur?",
+  "fp": "2de889c34998",
   "yield": "LOW",
   "why": "Restatement of the generativity vs stagnation card"
  },

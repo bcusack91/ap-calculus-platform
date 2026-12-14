@@ -2,81 +2,81 @@
  {
   "topicSlug": "act-linear-equations-inequalities-act",
   "front": "What are the four moves that solve any linear equation, such as $4(2x - 3) - 5 = 3x + 18$, and in what order?",
-  "back": "Distribute, combine like terms on each side, collect the variable terms on one side and the numbers on the other, then divide by the coefficient. Here: $8x - 17 = 3x + 18$, so $5x = 35$ and $x = 7$. With four numerical choices you can also backsolve: put each choice in and keep the one that balances."
+  "back": "**Distribute, combine like terms on each side, collect $x$-terms on one side and numbers on the other, then divide by the coefficient**\n\nHere $8x - 17 = 3x + 18$, so $5x = 35$ and $x = 7$."
  },
  {
   "topicSlug": "act-linear-equations-inequalities-act",
   "front": "Distribute the $-2$ in $7 - 2(x - 4)$. What does the expression become?",
-  "back": "$15 - 2x$. The $-2$ multiplies both terms, and $-2 \\cdot (-4) = +8$, so it is $7 - 2x + 8$. The trap is $-2x - 8$, where the negative never reached the 4."
+  "back": "**$15 - 2x$**\n\n$-2 \\cdot (-4) = +8$, so it is $7 - 2x + 8$; the trap is $-2x - 8$."
  },
  {
   "topicSlug": "act-linear-equations-inequalities-act",
   "front": "You solve an equation and get $x = 6$, but the last line asks for the value of $5x$. What is the answer, and what is the trap?",
-  "back": "30. The question often asks for an expression, and the value of $x$ itself is planted among the choices. Reread the last line of the question before you choose."
+  "back": "**30**\n\nThe trap is $x = 6$ itself, planted among the choices; reread the last line before you choose."
  },
  {
   "topicSlug": "act-linear-equations-inequalities-act",
   "front": "How do you clear the fractions in $\\frac{x}{4} + \\frac{x}{6} = 10$, and in $\\frac{x + 3}{5} = \\frac{x - 1}{3}$?",
-  "back": "Multiply every term on both sides by the LCD, the plain number too: $3x + 2x = 120$, so $x = 24$. For one fraction equal to one fraction, cross-multiply and keep each numerator in parentheses: $3(x + 3) = 5(x - 1)$, so $x = 7$."
+  "back": "**Multiply every term by the LCD: $3x + 2x = 120$, so $x = 24$. Fraction equals fraction: cross-multiply, $3(x + 3) = 5(x - 1)$, so $x = 7$**\n\nMultiply the plain number too, and keep each numerator in parentheses."
  },
  {
   "topicSlug": "act-linear-equations-inequalities-act",
   "front": "After distributing, an equation reads $ax + b = cx + d$. When does it have no solution, exactly one, or infinitely many?",
-  "back": "Different coefficients of $x$: exactly one. Same coefficients and same constants: infinitely many (the $x$-terms cancel and leave a true statement such as $12 = 12$). Same coefficients, different constants: no solution (a false statement such as $12 = 5$), so $kx + 7 = 5x - 2$ has no solution when $k = 5$."
+  "back": "**Different $x$-coefficients: exactly one. Same coefficients and constants: infinitely many. Same coefficients, different constants: none**\n\nSo $kx + 7 = 5x - 2$ has no solution when $k = 5$: the $x$-terms cancel, leaving a false statement."
  },
  {
   "topicSlug": "act-linear-equations-inequalities-act",
   "front": "Solve the perimeter formula $P = 2L + 2W$ for $W$. What is the trap?",
-  "back": "Subtract $2L$, then divide the whole side by 2: $W = \\frac{P - 2L}{2}$. Dividing only one term gives $P - L$ or $\\frac{P}{2} - 2L$. Check with easy numbers: $L = 3$ and $W = 2$ give $P = 10$, and $\\frac{10 - 6}{2} = 2$."
+  "back": "**$W = \\frac{P - 2L}{2}$: subtract $2L$, then divide the whole side by 2**\n\nThe trap is dividing only one term, giving $P - L$ or $\\frac{P}{2} - 2L$."
  },
  {
   "topicSlug": "act-linear-equations-inequalities-act",
   "front": "If $ax + 3 = bx + 11$, how do you solve for $x$ when it appears in two terms?",
-  "back": "Collect the $x$-terms on one side ($ax - bx = 8$), factor out $x$ ($x(a - b) = 8$), then divide: $x = \\frac{8}{a - b}$. The same three steps solve $y = \\frac{x + 1}{x - 2}$ for $x$ once you multiply both sides by $x - 2$."
+  "back": "**Collect the $x$-terms, factor out $x$, then divide: $x(a - b) = 8$, so $x = \\frac{8}{a - b}$**"
  },
  {
   "topicSlug": "act-linear-equations-inequalities-act",
   "front": "Solve $5 - 3x \\le 17$. When does the inequality sign reverse?",
-  "back": "Only when you multiply or divide by a negative number: $-3x \\le 12$ gives $x \\ge -4$. Adding or subtracting never reverses it. Check with a test value: $x = 0$ gives $5 \\le 17$, which is true, so the answer must include 0."
+  "back": "**$x \\ge -4$; the sign reverses only when you multiply or divide by a negative**\n\nDividing $-3x \\le 12$ by $-3$ flips it; adding or subtracting never does."
  },
  {
   "topicSlug": "act-linear-equations-inequalities-act",
   "front": "How do you graph $x \\ge -4$ on a number line, and which words signal $\\le$ and $\\ge$?",
-  "back": "A closed circle at $-4$ (the endpoint is included), shaded to the right; $<$ and $>$ take an open circle. 'At most' and 'no more than' mean $\\le$. 'At least' and 'no fewer than' mean $\\ge$."
+  "back": "**Closed circle at $-4$, shaded right. \"At most\" and \"no more than\" mean $\\le$; \"at least\" and \"no fewer than\" mean $\\ge$**\n\nClosed means the endpoint is included; $<$ and $>$ take an open circle."
  },
  {
   "topicSlug": "act-linear-equations-inequalities-act",
   "front": "A garage charges 6 dollars to enter plus 2.50 dollars per hour, and Kai has 30 dollars. Solving gives $h \\le 9.6$. What is the greatest whole number of hours?",
-  "back": "9. For the greatest number on a budget, round down: 10 hours would cost 31 dollars. Subtract the fixed fee before you divide: $6 + 2.5h \\le 30$ gives $2.5h \\le 24$."
+  "back": "**9 hours**\n\nRound down on a budget: 10 hours would cost 31 dollars."
  },
  {
   "topicSlug": "act-linear-equations-inequalities-act",
   "front": "What are the solutions of $2|x - 3| - 4 = 10$, and what must you do before splitting into two cases?",
-  "back": "Isolate the absolute value first: $|x - 3| = 7$. Then split: $x - 3 = 7$ or $x - 3 = -7$, so $x = 10$ or $x = -4$. Splitting before isolating gives wrong answers."
+  "back": "**$x = 10$ or $x = -4$; isolate the absolute value first: $|x - 3| = 7$**\n\nSplitting into cases before isolating gives wrong answers."
  },
  {
   "topicSlug": "act-linear-equations-inequalities-act",
   "front": "After isolating, an absolute value equals a positive number, 0, or a negative number. How many solutions does each case have?",
-  "back": "Positive: two solutions. Zero: exactly one. Negative: none, because an absolute value is a distance and is never negative, so $|x + 4| = -3$ needs no more work."
+  "back": "**Positive: two solutions. Zero: exactly one. Negative: none**\n\nAn absolute value is a distance and never negative, so $|x + 4| = -3$ has no solution."
  },
  {
   "topicSlug": "act-linear-equations-inequalities-act",
   "front": "Why must you check both case answers of $|x + 3| = 2x$ in the original equation?",
-  "back": "With a variable on the other side, a case answer can fail. Case 1 gives $x = 3$, which checks; case 2 gives $x = -1$, but $|2| \\neq -2$, so it is extraneous. The solution set is $\\{3\\}$, and the choice listing both values is the trap."
+  "back": "**With a variable on the other side, a case answer can be extraneous: only $x = 3$ works here**\n\n$x = -1$ gives $|2| \\neq -2$, so the solution set is $\\{3\\}$."
  },
  {
   "topicSlug": "act-linear-equations-inequalities-act",
   "front": "Solve the compound inequality $-5 < 2x + 1 \\le 9$. What happens to the signs if you divide by a negative?",
-  "back": "Do each step to all three parts: $-6 < 2x \\le 8$, so $-3 < x \\le 4$. Dividing by a negative reverses BOTH signs: $-6 < -2x \\le 8$ gives $3 > x \\ge -4$, written $-4 \\le x < 3$."
+  "back": "**$-3 < x \\le 4$; dividing by a negative reverses BOTH signs**\n\nDo each step to all three parts: $-6 < -2x \\le 8$ gives $-4 \\le x < 3$."
  },
  {
   "topicSlug": "act-linear-equations-inequalities-act",
   "front": "Rewrite $|x - 4| \\le 3$ and $|2x + 1| > 5$ without absolute value bars.",
-  "back": "'Less than' means between: $-3 \\le x - 4 \\le 3$, so $1 \\le x \\le 7$, which holds 7 integers (count both ends). 'Greater than' means two rays outside, joined by OR: $2x + 1 > 5$ or $2x + 1 < -5$, so $x > 2$ or $x < -3$. Never write it as one chain."
+  "back": "**$1 \\le x \\le 7$ (between), and $x > 2$ or $x < -3$ (two rays joined by OR)**\n\n\"Less than\" means between; \"greater than\" means outside, never written as one chain."
  },
  {
   "topicSlug": "act-linear-equations-inequalities-act",
   "front": "A scale accepts packages from 12 to 20 ounces, inclusive. How do you write the accepted weights $w$ as an absolute value inequality?",
-  "back": "Center = midpoint $= \\frac{12 + 20}{2} = 16$. Distance = half the width $= \\frac{20 - 12}{2} = 4$. So $|w - 16| \\le 4$; check an endpoint: $|20 - 16| = 4$."
+  "back": "**$|w - 16| \\le 4$: the center is the midpoint, 16, and the distance is half the width, 4**\n\nCheck an endpoint: $|20 - 16| = 4$."
  }
 ]

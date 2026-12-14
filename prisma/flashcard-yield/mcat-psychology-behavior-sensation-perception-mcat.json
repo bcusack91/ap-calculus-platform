@@ -61,7 +61,7 @@
  },
  {
   "front": "At the optic chiasm, fibers from the {{c1::nasal}} halves of each retina cross, so each hemisphere processes the {{c2::contralateral}} visual field.",
-  "fp": "d1c7f0f12d39",
+  "fp": "93ee01f0523d",
   "yield": "ULTRA_HIGH",
   "why": "Optic chiasm nasal crossing/contralateral field is a core visual-pathway fact tested every year"
  },
@@ -72,8 +72,8 @@
   "why": "K+-rich endolymph transduction detail is physiology beyond the AAMC psych outline"
  },
  {
-  "front": "Conductive hearing loss results from:",
-  "fp": "333e344f7b8e",
+  "front": "What part of the ear is affected in conductive hearing loss?",
+  "fp": "42bbef9e233d",
   "yield": "MEDIUM",
   "why": "Conductive vs sensorineural loss is useful context but not named on the outline"
  },
@@ -156,20 +156,20 @@
   "why": "SDT mapped onto sensitivity/specificity is a frequent passage reasoning step"
  },
  {
-  "front": "In signal detection theory, {{c1::d-prime (d')}} indexes sensitivity, while the {{c2::criterion}} reflects response bias — the strategy for saying yes.",
-  "fp": "ad71e893c4c2",
+  "front": "In signal detection theory, {{c1::d-prime (d')}} indexes sensitivity, while the {{c2::criterion}} reflects response bias; the strategy for saying yes.",
+  "fp": "1b13fec81d41",
   "yield": "ULTRA_HIGH",
   "why": "d-prime vs criterion is the core SDT distinction tested every year"
  },
  {
   "front": "Motion parallax: as you move, near objects appear to sweep {{c1::opposite}} to your motion while distant objects seem to move {{c2::with}} you.",
-  "fp": "3045eb0df5b7",
+  "fp": "54f2a2853cd1",
   "yield": "HIGH",
   "why": "Motion parallax is a named monocular depth cue, commonly tested"
  },
  {
   "front": "Name the main Gestalt principles.",
-  "fp": "f567cc0436ab",
+  "fp": "5fba853f2c70",
   "yield": "ULTRA_HIGH",
   "why": "Gestalt principle roster is foundational and tested every year"
  },
@@ -181,13 +181,13 @@
  },
  {
   "front": "Olfaction is the only sense that bypasses the {{c1::thalamus}}, projecting from the olfactory bulb directly to {{c2::limbic}} structures.",
-  "fp": "18e9928b413a",
+  "fp": "eecfd8a08345",
   "yield": "HIGH",
   "why": "Olfaction bypassing thalamus is a well-known and commonly tested discrete"
  },
  {
-  "front": "Opponent-process theory explains:",
-  "fp": "d2e418b082fb",
+  "front": "What visual phenomena does opponent-process theory explain?",
+  "fp": "348702acc726",
   "yield": "LOW",
   "why": "Restates the afterimage/opponent-process card (8), which carries the mechanism"
  },
@@ -204,8 +204,8 @@
   "why": "Gate control theory is named on the outline; commonly tested pain item"
  },
  {
-  "front": "Place theory best explains perception of:",
-  "fp": "5a9d32ec937f",
+  "front": "Perception of which sounds does place theory best explain?",
+  "fp": "43d6516c7263",
   "yield": "ULTRA_HIGH",
   "why": "Place vs frequency theory is the core auditory discrete, tested yearly"
  },
@@ -235,13 +235,13 @@
  },
  {
   "front": "Signal detection: the signal is present but the subject says no. Name the outcome and the criterion shift that makes it more common.",
-  "fp": "be80502c1f3a",
+  "fp": "305767d4a577",
   "yield": "HIGH",
   "why": "Miss plus conservative criterion is a common SDT application item"
  },
  {
-  "front": "Sound localization relies primarily on:",
-  "fp": "20aa8afcb398",
+  "front": "What cues does sound localization primarily rely on?",
+  "fp": "15fb3d8ed394",
   "yield": "MEDIUM",
   "why": "Interaural cues for localization are secondary auditory detail"
  },
@@ -259,7 +259,7 @@
  },
  {
   "front": "Sweet, umami, and bitter tastes are transduced by {{c1::G protein-coupled receptors}}; salty and sour by {{c2::ion channels}}.",
-  "fp": "3f0e44cd6756",
+  "fp": "bba0af2d8656",
   "yield": "MEDIUM",
   "why": "Taste transduction mechanisms are prep-book detail beyond the outline"
  },
@@ -289,7 +289,7 @@
  },
  {
   "front": "Tonotopy: the {{c1::base}} of the cochlea (narrow, stiff) transduces high frequencies, while the {{c2::apex}} (wide, floppy) transduces low frequencies.",
-  "fp": "3873cc37583e",
+  "fp": "e4e2f96f70c6",
   "yield": "HIGH",
   "why": "Tonotopy is the basis of place theory and is commonly tested"
  },
@@ -301,7 +301,7 @@
  },
  {
   "front": "Vestibular sense: contrast what the semicircular canals detect versus the otolith organs.",
-  "fp": "90d154b990a4",
+  "fp": "333f48bfb615",
   "yield": "HIGH",
   "why": "Semicircular canals vs otoliths is the standard vestibular discrete"
  },
@@ -325,7 +325,7 @@
  },
  {
   "front": "What does signal detection theory add to threshold models?",
-  "fp": "8a7ec0f83af6",
+  "fp": "267ab4344b18",
   "yield": "MEDIUM",
   "why": "Restates what other SDT cards cover more precisely"
  },
@@ -397,7 +397,7 @@
  },
  {
   "front": "Why does the fovea have the highest visual acuity?",
-  "fp": "302d6819adcf",
+  "fp": "6df264e1af9b",
   "yield": "HIGH",
   "why": "Fovea acuity via cone density/low convergence is commonly tested"
  },
@@ -408,8 +408,8 @@
   "why": "Two-point threshold is secondary somatosensory detail"
  },
  {
-  "front": "You group an array of dots into columns because dots in each column share a color. Which gestalt principle — and which one would grouping by nearness be?",
-  "fp": "38b77599014e",
+  "front": "You group an array of dots into columns because dots in each column share a color. Which gestalt principle: and which one would grouping by nearness be?",
+  "fp": "dd349427fbc9",
   "yield": "HIGH",
   "why": "Similarity vs proximity is a standard Gestalt application item"
  }

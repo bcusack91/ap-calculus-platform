@@ -18,14 +18,14 @@
   "why": "DiGeorge as thymus-absence example; passage-level application"
  },
  {
-  "front": "A silent mutation:",
-  "fp": "60314b931193",
+  "front": "How does a silent mutation affect the codon and the amino acid it encodes?",
+  "fp": "e36f270e76cc",
   "yield": "ULTRA_HIGH",
   "why": "Silent mutation definition is 1C content tested every year"
  },
  {
-  "front": "A SNP is:",
-  "fp": "b2f537872179",
+  "front": "What is a SNP?",
+  "fp": "66a105a753b2",
   "yield": "HIGH",
   "why": "SNP definition is a common genetics discrete"
  },
@@ -54,14 +54,14 @@
   "why": "SCID with ADA/gamma-chain detail is clinical trivia"
  },
  {
-  "front": "Analogous structures are evidence of:",
-  "fp": "346eb31420fd",
+  "front": "What evolutionary process do analogous structures provide evidence of?",
+  "fp": "c53093f6d76f",
   "yield": "ULTRA_HIGH",
   "why": "Analogous structures and convergent evolution are tested every year"
  },
  {
   "front": "Antivenom and rabies immune globulin provide {{c1::passive artificial}} immunity. What is the tradeoff?",
-  "fp": "2f5ec682369f",
+  "fp": "a955d19e1013",
   "yield": "HIGH",
   "why": "Passive artificial immunity tradeoff is commonly tested"
  },
@@ -79,13 +79,13 @@
  },
  {
   "front": "CD8+ cytotoxic T cells kill targets via {{c1::perforin pores plus granzyme-triggered apoptosis}} (and the Fas-FasL pathway).",
-  "fp": "0c62c30731fe",
+  "fp": "eed06a3602f5",
   "yield": "ULTRA_HIGH",
   "why": "CD8 killing via perforin/granzyme is the core cell-mediated mechanism"
  },
  {
-  "front": "Class switch recombination changes an antibody's {{c1::heavy-chain constant region only}} — antigen specificity is preserved.",
-  "fp": "30863bb73663",
+  "front": "Class switch recombination changes an antibody's {{c1::heavy-chain constant region only}}; antigen specificity is preserved.",
+  "fp": "42fd1e0120fa",
   "yield": "HIGH",
   "why": "Class switching changes constant region only; common discrete"
  },
@@ -138,8 +138,8 @@
   "why": "Serum sickness as type III; restates the type III card"
  },
  {
-  "front": "Genetic drift has the largest effect in:",
-  "fp": "cf7bebdf8570",
+  "front": "In what kind of population does genetic drift have the largest effect?",
+  "fp": "5ed4f2b42b1b",
   "yield": "ULTRA_HIGH",
   "why": "Drift strongest in small populations is 1C content tested every year"
  },
@@ -205,7 +205,7 @@
  },
  {
   "front": "Neutrophils vs macrophages as phagocytes: what is the key functional distinction?",
-  "fp": "db494f07058b",
+  "fp": "bf7d11ea112f",
   "yield": "HIGH",
   "why": "Neutrophil vs macrophage roles is a common discrete"
  },
@@ -216,8 +216,8 @@
   "why": "Restates the maternal IgG/IgA and IgG-crosses-placenta cards"
  },
  {
-  "front": "NK cells kill host cells that {{c1::have downregulated MHC class I}} — the 'missing self' signal.",
-  "fp": "9a3791021e16",
+  "front": "NK cells kill host cells that {{c1::have downregulated MHC class I}}; the 'missing self' signal.",
+  "fp": "3f5ce2fe5daa",
   "yield": "HIGH",
   "why": "NK missing-self recognition is commonly tested"
  },
@@ -234,20 +234,20 @@
   "why": "Peanut anaphylaxis example restates the type I card"
  },
  {
-  "front": "Poison ivy contact dermatitis is type {{c1::IV — delayed, T-cell mediated}} hypersensitivity via haptenized self proteins.",
-  "fp": "bc36a3b3c14d",
+  "front": "Poison ivy contact dermatitis is type {{c1::IV; delayed, T-cell mediated}} hypersensitivity via haptenized self proteins.",
+  "fp": "933801bed48c",
   "yield": "HIGH",
   "why": "Poison ivy as type IV hapten-mediated is a standard hypersensitivity example"
  },
  {
   "front": "Recovering from measles infection confers {{c1::active natural}} immunity.",
-  "fp": "12626afb494c",
+  "fp": "b33e8d3d7756",
   "yield": "LOW",
   "why": "Active natural classification is obvious from the active-vs-passive card"
  },
  {
   "front": "Rh disease threatens the SECOND Rh+ fetus of an Rh- mother because {{c1::first-delivery sensitization yields placenta-crossing anti-Rh IgG}}.",
-  "fp": "48e015ad0d98",
+  "fp": "8cea39e695de",
   "yield": "MEDIUM",
   "why": "Rh disease sensitization logic is a passage-level application"
  },
@@ -265,7 +265,7 @@
  },
  {
   "front": "T-dependent B cell activation requires which two signals from a helper T cell?",
-  "fp": "89fecc07b40e",
+  "fp": "0e7179e5b8cc",
   "yield": "MEDIUM",
   "why": "CD40L plus cytokine two-signal detail is second-tier"
  },
@@ -282,14 +282,14 @@
   "why": "Secretory IgA as mucosal dimer is a common isotype discrete"
  },
  {
-  "front": "The first antibody class secreted in any primary response is {{c1::IgM}} — a pentamer and the strongest complement activator.",
-  "fp": "489aba07f4e4",
+  "front": "The first antibody class secreted in any primary response is {{c1::IgM}}; a pentamer and the strongest complement activator.",
+  "fp": "2e76b0fe667a",
   "yield": "ULTRA_HIGH",
   "why": "IgM as first isotype, pentamer, strongest complement activator is core isotype content"
  },
  {
-  "front": "The neutral theory of molecular evolution proposes that most variation is:",
-  "fp": "1bc667ce3b28",
+  "front": "According to the neutral theory of molecular evolution, what is true of most variation, and what process fixes it?",
+  "fp": "6750c5b8413d",
   "yield": "LOW",
   "why": "Neutral theory is not on the 1C outline and outside the 3B row"
  },
@@ -300,8 +300,8 @@
   "why": "IgG as the only placenta-crossing isotype is tested every year"
  },
  {
-  "front": "Thymic negative selection deletes T cells that {{c1::bind self-antigen on self-MHC too strongly}} — the basis of central tolerance.",
-  "fp": "b1344dda2654",
+  "front": "Thymic negative selection deletes T cells that {{c1::bind self-antigen on self-MHC too strongly}}; the basis of central tolerance.",
+  "fp": "adea5424da0f",
   "yield": "HIGH",
   "why": "Negative selection as central tolerance is commonly tested"
  },
@@ -318,14 +318,14 @@
   "why": "Type I hypersensitivity mechanism is tested every year"
  },
  {
-  "front": "Type II hypersensitivity involves {{c1::IgG or IgM binding fixed cell-surface antigens}} — e.g., transfusion reactions, hemolytic disease of the newborn.",
-  "fp": "84f3f50b415a",
+  "front": "Type II hypersensitivity involves {{c1::IgG or IgM binding fixed cell-surface antigens}}; e.g., transfusion reactions, hemolytic disease of the newborn.",
+  "fp": "3129dd5229b5",
   "yield": "ULTRA_HIGH",
   "why": "Type II hypersensitivity with transfusion/HDN examples is core content"
  },
  {
   "front": "Type III hypersensitivity results from {{c1::deposition of circulating antigen-antibody complexes}} in vessels, joints, and glomeruli.",
-  "fp": "857c78b8b47e",
+  "fp": "a39c7e97c3fe",
   "yield": "HIGH",
   "why": "Type III immune-complex deposition is commonly tested"
  },
@@ -336,20 +336,20 @@
   "why": "ABO donor/recipient logic is tested every year"
  },
  {
-  "front": "Vaccination confers {{c1::active artificial}} immunity — slow to develop but memory-forming.",
-  "fp": "0d55e633a172",
+  "front": "Vaccination confers {{c1::active artificial}} immunity; slow to develop but memory-forming.",
+  "fp": "486d58c0e6d6",
   "yield": "HIGH",
   "why": "Vaccination as active artificial immunity; restates the active/passive card"
  },
  {
   "front": "What causes autoimmune disease?",
-  "fp": "c4857b930253",
+  "fp": "4d43c1ff24a2",
   "yield": "HIGH",
   "why": "Autoimmunity as failed self-tolerance is a common discrete"
  },
  {
   "front": "What do B cells and T cells each do?",
-  "fp": "a871e058ea47",
+  "fp": "a5eee553e981",
   "yield": "ULTRA_HIGH",
   "why": "B vs T cell roles is foundational"
  },
@@ -379,7 +379,7 @@
  },
  {
   "front": "Why can a secondary immune response begin before symptoms even appear?",
-  "fp": "05254dfda9a2",
+  "fp": "eff6f2915758",
   "yield": "MEDIUM",
   "why": "Why memory responds faster; supporting reasoning for the primary/secondary card"
  },
@@ -397,7 +397,7 @@
  },
  {
   "front": "Why is the tuberculin (PPD) skin test read at 48 to 72 hours?",
-  "fp": "63f8a48a7ea5",
+  "fp": "657643cb7991",
   "yield": "LOW",
   "why": "Near-restatement of the tuberculin type IV card"
  }

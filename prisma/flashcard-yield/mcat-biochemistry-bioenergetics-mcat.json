@@ -7,7 +7,7 @@
  },
  {
   "front": "$\\Delta G^{\\circ\\prime} = -RT\\ln K_{eq}$: a negative $\\Delta G^{\\circ\\prime}$ means $K_{eq}$ {{c1::greater than 1}}; at equilibrium $\\Delta G =$ {{c2::0}}.",
-  "fp": "fd424c1d7256",
+  "fp": "4b0feed07df0",
   "yield": "ULTRA_HIGH",
   "why": "dG = -RTlnK and dG = 0 at equilibrium: foundational"
  },
@@ -48,8 +48,8 @@
   "why": "Standard vs actual dG of ATP hydrolysis: dG = dG' + RTlnQ application"
  },
  {
-  "front": "ATP synthase generates ATP by using energy from:",
-  "fp": "124eb22228ff",
+  "front": "What energy source does ATP synthase use to generate ATP?",
+  "fp": "ae2ab1a691ce",
   "yield": "ULTRA_HIGH",
   "why": "ATP synthase driven by the proton gradient: foundational"
  },
@@ -91,7 +91,7 @@
  },
  {
   "front": "Complex II ({{c1::succinate dehydrogenase}}) pumps {{c2::no}} protons and is the only ETC complex that is also a citric acid cycle enzyme.",
-  "fp": "33159c5d28e0",
+  "fp": "6d3b6eec81df",
   "yield": "ULTRA_HIGH",
   "why": "Complex II = succinate dehydrogenase, no pumping: foundational"
  },
@@ -120,8 +120,8 @@
   "why": "CO on hemoglobin in addition to Complex IV: clinical flavor"
  },
  {
-  "front": "Electron leak at Complexes {{c1::I and III}} generates {{c2::superoxide}}, which superoxide dismutase converts to hydrogen peroxide.",
-  "fp": "fa8ff63cc817",
+  "front": "Electron leak at Complexes {{c1::I and III}} generates {{c2::superoxide}}, which a dismutase enzyme converts to hydrogen peroxide.",
+  "fp": "bcec8662886e",
   "yield": "MEDIUM",
   "why": "ROS from electron leak: supporting detail"
  },
@@ -151,7 +151,7 @@
  },
  {
   "front": "How does energetic coupling allow glutamine synthesis (unfavorable) to proceed?",
-  "fp": "b93a9f034ea6",
+  "fp": "bd5d371b980c",
   "yield": "HIGH",
   "why": "Energetic coupling via a shared intermediate: the deck's coupling card"
  },
@@ -175,7 +175,7 @@
  },
  {
   "front": "In the binding-change mechanism, what step actually consumes most of the proton-motive energy?",
-  "fp": "5b794116e782",
+  "fp": "a496af87cbb6",
   "yield": "MEDIUM",
   "why": "Binding-change energetics: secondary mechanism detail"
  },
@@ -265,13 +265,13 @@
  },
  {
   "front": "Standard reduction potentials: NAD$^+$/NADH $=$ {{c1::$-0.32$ V}}; $O_2$/H$_2$O $=$ {{c2::$+0.82$ V}}.",
-  "fp": "b7fe3513568e",
+  "fp": "4143a07609b4",
   "yield": "MEDIUM",
   "why": "Standard reduction potential values: supporting numbers"
  },
  {
-  "front": "The ATP-ADP translocase antiports matrix {{c1::ATP}} outward for cytosolic {{c2::ADP}} inward, driven partly by the membrane potential.",
-  "fp": "e46dd60c930b",
+  "front": "The adenine nucleotide translocase antiports matrix {{c1::ATP}} outward for cytosolic {{c2::ADP}} inward, driven partly by the membrane potential.",
+  "fp": "e0a26c8a5742",
   "yield": "MEDIUM",
   "why": "ATP-ADP translocase: secondary transport detail"
  },
@@ -282,20 +282,20 @@
   "why": "TCA in matrix, ETC inner membrane, glycolysis cytosol: foundational"
  },
  {
-  "front": "The electron transport chain generates a proton gradient across the:",
-  "fp": "a19e464eb7b8",
+  "front": "Across which membrane does the electron transport chain generate a proton gradient?",
+  "fp": "35c64000c4f6",
   "yield": "HIGH",
   "why": "Gradient across the inner membrane: overlaps the pumping-compartment card"
  },
  {
-  "front": "The energy charge of a cell is defined using:",
-  "fp": "af21506ac4fc",
+  "front": "Which quantities are used to define the energy charge of a cell?",
+  "fp": "489088899e35",
   "yield": "MEDIUM",
   "why": "Energy charge definition: secondary"
  },
  {
-  "front": "The malate-aspartate shuttle delivers cytosolic NADH electrons as matrix {{c1::NADH}}; the glycerol 3-phosphate shuttle delivers them as {{c2::FADH$_2$}}.",
-  "fp": "4f64cd1d2ff1",
+  "front": "The malate-aspartate shuttle delivers cytosolic reducing equivalents as matrix {{c1::NADH}}; the glycerol 3-phosphate shuttle delivers them as {{c2::FADH$_2$}}.",
+  "fp": "c8902c6c1ba5",
   "yield": "HIGH",
   "why": "Malate-aspartate vs glycerol-3-P shuttle: commonly tested"
  },
@@ -325,7 +325,7 @@
  },
  {
   "front": "Uncouplers such as {{c1::2,4-dinitrophenol}} are lipid-soluble {{c2::protonophores}} that release the gradient's energy as {{c3::heat}}.",
-  "fp": "db2d5f872f70",
+  "fp": "86eca38f2441",
   "yield": "ULTRA_HIGH",
   "why": "Uncouplers/DNP as protonophores releasing heat: tested every year"
  },
@@ -349,7 +349,7 @@
  },
  {
   "front": "What is thermogenin (UCP1), and where does it function?",
-  "fp": "bca6618f7ce6",
+  "fp": "bf745539b44d",
   "yield": "HIGH",
   "why": "UCP1/brown fat physiological uncoupling: commonly tested"
  },
@@ -367,7 +367,7 @@
  },
  {
   "front": "Which ETC complexes pump protons, and how many total per matrix NADH?",
-  "fp": "1268735d0d64",
+  "fp": "c31101c42ad2",
   "yield": "MEDIUM",
   "why": "Proton counts per complex: supporting numbers"
  },

@@ -62,7 +62,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 2,
     explanation: r`Iodomethane is unhindered and cannot form a stable cation, so it reacts by SN2. 2-Iodo-2-methylpropane is tertiary: backside attack is blocked but the tertiary cation is stable, so it reacts by SN1. The leaving group is the same in both, so it cannot decide the mechanism; the substitution at carbon does.`,
   },
-  [r`A carbocation rearrangement occurs to:`]: {
+  [r`Why does a carbocation rearrangement occur?`]: {
     question: r`Ionization of a substrate gives the secondary cation (CH₃)₃CCH⁺CH₂CH₃, the 2,2-dimethyl-3-pentyl cation. What is most likely to happen before a nucleophile adds?`,
     options: [r`A hydride shifts from C4, giving a tertiary cation`, r`A hydride shifts from C2, giving a tertiary cation`, r`A methyl group shifts from C2, giving a tertiary cation`, r`No shift occurs, since the cation is already tertiary`],
     correctAnswer: 2,
@@ -86,7 +86,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 1,
     explanation: r`The electrons enter the C–LG antibonding (σ*) orbital, whose large lobe points away from the leaving group, which is why the hydrogen must be anti-periplanar. The C–LG σ orbital is already filled and cannot accept electrons. No carbocation exists in E2, and the C–H σ* orbital is not where the new π bond forms.`,
   },
-  [r`Polar aprotic solvents (DMSO, acetone) favor:`]: {
+  [r`Which substitution mechanism do polar aprotic solvents (DMSO, acetone) favor?`]: {
     question: r`Sodium cyanide is dissolved in DMSO for a substitution reaction. How are its ions solvated?`,
     options: [r`Both ions are strongly solvated by hydrogen bonds`, r`CN⁻ is strongly solvated; Na⁺ is left nearly bare`, r`Neither ion is solvated, so no salt can dissolve`, r`Na⁺ is strongly solvated; CN⁻ is left nearly bare`],
     correctAnswer: 3,

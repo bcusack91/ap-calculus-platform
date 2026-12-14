@@ -44,7 +44,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`Perchloric acid, HClO₄, is one of the six strong acids (HCl, HBr, HI, HNO₃, H₂SO₄, HClO₄) and dissociates essentially completely. HClO and H₂SO₃ are look-alikes of strong acids with fewer oxygens and are weak, and HF is weak even though it is a hydrogen halide.`,
   },
-  [r`Autoionization of water produces:`]: {
+  [r`Which ions does the autoionization of water produce?`]: {
     question: r`A sample of pure water at an elevated temperature has $[H_3O^+] = 2 \times 10^{-7}$ M. What are $[OH^-]$ and $K_w$ at this temperature?`,
     options: [r`5 × 10⁻⁸ M and 1 × 10⁻¹⁴`, r`2 × 10⁻⁷ M and 2 × 10⁻⁷`, r`5 × 10⁻⁸ M and 4 × 10⁻¹⁴`, r`2 × 10⁻⁷ M and 4 × 10⁻¹⁴`],
     correctAnswer: 3,
@@ -128,7 +128,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 1,
     explanation: r`For the 0.10 M acid with $K_a = 10^{-2}$ the shortcut gives $x = \sqrt{10^{-3}} \approx 0.032$ M, about 32 percent of 0.10 M, far above 5 percent. The other three each give $x$ equal to 1 percent of the starting concentration (0.01 of 1.0, 10⁻³ of 0.10, 10⁻⁴ of 0.010), so the approximation holds for them.`,
   },
-  [r`Complex ion formation is a Lewis acid-base reaction where the metal is the {{c1::Lewis acid}} and the ligand is the {{c2::Lewis base}}.`]: {
+  [r`Complex ion formation is a coordinate covalent bonding reaction where the metal is the {{c1::Lewis acid}} and the ligand is the {{c2::Lewis base}}.`]: {
     question: r`In solution, $Fe^{3+}$ binds six $CN^-$ ions to form the complex ion $Fe(CN)_6^{3-}$. Which description of this reaction is correct?`,
     options: [r`Fe³⁺ is the Lewis acid; it accepts lone pairs from CN⁻`, r`Fe³⁺ is the Lewis base; it accepts lone pairs from CN⁻`, r`Fe³⁺ is the Lewis acid; it donates lone pairs to CN⁻`, r`Fe³⁺ is the Lewis base; it donates lone pairs to CN⁻`],
     correctAnswer: 0,
@@ -158,7 +158,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`Pyridinium is the conjugate acid of a weak base, so it gives a proton to water and makes the solution acidic. It is already protonated and cannot act as the base. Chloride is the conjugate of a strong acid and does not react with water, and a neutral solution needs a salt of a strong acid with a strong base.`,
   },
-  [r`In a solution of an acid and its conjugate base, the {{c1::conjugate base}} predominates whenever the pH is above the $pK_a$.`]: {
+  [r`In a buffer of a weak acid and its salt, the {{c1::conjugate base}} predominates whenever the pH is above the $pK_a$.`]: {
     question: r`The thiol side chain of cysteine has a $pK_a$ of about 8.3. Which form of the side chain predominates in a solution at pH 10 and in one at pH 6?`,
     options: [r`Thiol (SH) at pH 10; thiolate (S⁻) at pH 6`, r`Thiolate (S⁻) at pH 10 and also at pH 6`, r`Thiol (SH) at pH 10 and also at pH 6`, r`Thiolate (S⁻) at pH 10; thiol (SH) at pH 6`],
     correctAnswer: 3,

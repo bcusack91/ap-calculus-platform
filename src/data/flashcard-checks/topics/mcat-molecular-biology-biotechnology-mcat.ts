@@ -107,7 +107,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 2,
     explanation: r`Tetracyclines act on the 30S subunit, so a 30S change that abolishes binding protects the ribosome from the whole class however much is given. Macrolides bind the 50S subunit, which this strain has not altered, so they remain effective; inhibitors act at one subunit, not at both.`,
   },
-  [r`Order the secretory pathway correctly:`]: {
+  [r`What is the correct order of steps in the secretory pathway, from synthesis to the cell membrane?`]: {
     question: r`A drug blocks vesicles from budding off the trans face of the Golgi. A protein made with a signal sequence after the drug is added will most likely be found:`,
     options: [
       r`In the Golgi, having already moved there from the rough ER`,
@@ -118,7 +118,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`Traffic runs rough ER to Golgi to vesicle to membrane, so blocking the exit from the trans face traps the protein at the Golgi after normal ER entry and transfer. The signal sequence still sends it into the ER rather than leaving it in the cytosol, nuclear import is unrelated, and a blocked exit means it cannot be released.`,
   },
-  [r`Homologous chromosomes differ from sister chromatids in that homologs:`]: {
+  [r`How do homologous chromosomes differ from sister chromatids in their origin and allele content?`]: {
     question: r`A cell heterozygous at a locus (alleles B and b) has just finished copying its DNA. Comparing the two sister chromatids of one chromosome with the two homologs of that pair:`,
     options: [
       r`Both sisters and both homologs carry one copy of B and one of b`,
@@ -129,7 +129,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 1,
     explanation: r`Sister chromatids are the two identical products of copying one chromosome, so both carry whichever allele that chromosome had, while homologs came from different parents and can carry different alleles. Replication copies rather than mixes alleles, so the sisters cannot differ, and sister chromatids are the pair joined at a centromere.`,
   },
-  [r`Alternative splicing allows one gene to:`]: {
+  [r`What does alternative splicing allow a single gene to produce?`]: {
     question: r`Two tissues make proteins of 320 and 280 amino acids that share their first and last stretches, and the gene's DNA sequence is identical in both tissues. The best explanation is that:`,
     options: [
       r`Each tissue expresses a different allele of this gene`,
@@ -140,7 +140,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 3,
     explanation: r`Alternative splicing lets one gene yield several isoforms, which fits shared ends, a size difference in the middle, and identical DNA. Different alleles would not change protein length this way, a frameshift would scramble the downstream sequence rather than trim a block, and identical DNA plus shared ends points to one locus rather than two.`,
   },
-  [r`Prokaryotes lack:`]: {
+  [r`What defining structure that eukaryotes have do prokaryotes lack?`]: {
     question: r`A biologist notes that in bacteria a ribosome can start translating a message while that message is still being made. The structural feature that makes this possible is that bacteria have no:`,
     options: [
       r`Envelope separating the DNA from the ribosomes in the cytoplasm`,
@@ -151,7 +151,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`Bacterial DNA sits in the cytoplasm as a nucleoid with no nuclear envelope, so transcription and translation happen in the same compartment and can overlap in time. Eukaryotes must export the message first. Bacteria do have ribosomes and an RNA polymerase, and ribosomes read RNA rather than DNA.`,
   },
-  [r`Gap junctions permit:`]: {
+  [r`What do gap junctions allow to pass between adjacent cells?`]: {
     question: r`A compound that plugs the channels linking adjacent cardiac muscle cells is applied to a strip of heart tissue. The most direct consequence is that:`,
     options: [
       r`The cells pull apart, since these channels are what holds them together`,
@@ -259,7 +259,7 @@ export const checks: Record<string, CardCheck> = {
       r`About 500,000 copies, since yield grows with the square of the cycles`,
     ],
     correctAnswer: 0,
-    explanation: r`Each template gives 2^n copies, and 2^10 is about 1,000, so 5 templates give roughly 5,000 copies. Ignoring the starting number gives 1,000, treating growth as additive gives about 50, and yield rises exponentially with cycle number rather than as a power of it.`,
+    explanation: r`Each template gives $2^{n}$ copies, and $2^{10}$ is about 1,000, so 5 templates give roughly 5,000 copies. Ignoring the starting number gives 1,000, treating growth as additive gives about 50, and yield rises exponentially with cycle number rather than as a power of it.`,
   },
   [r`During gel electrophoresis, DNA migrates toward the {{c1::anode (positive electrode)}} because its phosphate backbone is uniformly negative.`]: {
     question: r`A student pours a gel but seats the comb at the end nearest the positive electrode, then loads samples and runs the gel as usual. What happens to the DNA?`,
@@ -316,7 +316,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`Ligase uses ATP to activate the 5' phosphate before the adjacent 3'-OH attacks it, so with no ATP the complementary overhangs still pair transiently but the covalent bonds are never formed and the molecule falls apart. Base pairing itself needs no ATP, so pairing is not the failed step, and ligase has no cutting activity.`,
   },
-  [r`To overexpress a human protein in E. coli, what must the vector add beyond ori and marker — and why must the insert be cDNA?`]: {
+  [r`To overexpress a human protein in E. coli, what must the vector add beyond ori and marker: and why must the insert be cDNA?`]: {
     question: r`A human cDNA is cloned into a plasmid carrying only an origin, an ampicillin resistance gene, and a cloning site. Transformed colonies grow and contain the insert, but make none of the protein. The reason is that the construct lacks:`,
     options: [
       r`An origin positioned upstream of the insert rather than downstream`,
@@ -393,7 +393,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 1,
     explanation: r`Adding extra genetic material that lands at a random site makes a transgenic, gain-of-function animal; whether it happens to interrupt some local gene is incidental and not the design. A knockout requires a targeted disruption of an endogenous gene, and a knock-in replaces a specific locus using homologous sequences.`,
   },
-  [r`In blue-white screening, colonies that carry an insert are {{c1::white}}, because the insert disrupts lacZ-alpha and X-gal is not cleaved.`]: {
+  [r`In X-gal colony screening, colonies that carry an insert are {{c1::white}}, because the insert disrupts lacZ-alpha and X-gal is not cleaved.`]: {
     question: r`After a ligation and transformation, a selective plate carries about 300 blue colonies and 4 white ones. The best reading of this plate, and the right colonies to grow, are:`,
     options: [
       r`Most vectors took up the insert, so any of the blue colonies will do`,
@@ -426,7 +426,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 1,
     explanation: r`A blot probed against RNA reports how much of that transcript each tissue contains, so the pattern is a statement about transcript abundance, not about the gene's presence. Gene copy number and deletions would be addressed by probing DNA, and nothing here measures how well the message is translated into protein.`,
   },
-  [r`Restriction enzyme recognition sites are typically {{c1::palindromic}} — reading the same 5' to 3' on both strands.`]: {
+  [r`Restriction enzyme recognition sites are typically {{c1::palindromic}}; reading the same 5' to 3' on both strands.`]: {
     question: r`Enzyme P recognizes a 4-base palindromic site and enzyme Q an 8-base palindromic site. Digesting the same large plasmid separately with each enzyme is expected to give:`,
     options: [
       r`More and smaller fragments with P, whose shorter site occurs far more often`,
@@ -448,7 +448,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 3,
     explanation: r`Precise changes come from homology-directed repair, which copies a supplied donor template carrying the desired base and operates mainly in dividing cells; without a donor, error-prone end joining leaves small insertions or deletions and a knockout. Cutting twice, blocking repair, or nicking one strand does not provide the sequence information the edit needs.`,
   },
-  [r`You need a gene's promoter and an intronic enhancer — which library do you screen, and why is cDNA useless here?`]: {
+  [r`You need a gene's promoter and an intronic enhancer: which library do you screen, and why is cDNA useless here?`]: {
     question: r`A variant sits in the middle of a gene's second intron and is suspected of changing the gene's regulation. To obtain a clone containing that variant's region, the right source is:`,
     options: [
       r`A cDNA library from the tissue in which the gene is most active`,

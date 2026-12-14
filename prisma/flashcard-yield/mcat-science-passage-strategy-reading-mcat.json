@@ -7,13 +7,13 @@
  },
  {
   "front": "How should you read passages with multiple experiments?",
-  "fp": "7963b4353a37",
+  "fp": "f274ead2105e",
   "yield": "HIGH",
   "why": "Tracking what changed between experiments is where multi-experiment questions hinge"
  },
  {
   "front": "How should you treat the introductory paragraph of a science passage?",
-  "fp": "92033782eaba",
+  "fp": "fe4c35e076a7",
   "yield": "MEDIUM",
   "why": "Intro-paragraph framing; helpful orientation, secondary tactic"
  },
@@ -25,7 +25,7 @@
  },
  {
   "front": "What is the role of the final paragraph in science passages?",
-  "fp": "f5df6546ce8a",
+  "fp": "85662032e437",
   "yield": "MEDIUM",
   "why": "Final-paragraph conclusions/limitations; useful for inference questions"
  },

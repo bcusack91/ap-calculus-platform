@@ -1,13 +1,13 @@
 [
  {
   "front": "How do you find the passage author's own view in a comparative piece?",
-  "fp": "f9b20fd7056f",
+  "fp": "cf3a255864b5",
   "yield": "HIGH",
   "why": "Locating the author's own view is asked on nearly every multi-view passage"
  },
  {
   "front": "How do you handle a question asking what both authors would accept?",
-  "fp": "0903890a5a22",
+  "fp": "c29dcdda7cc0",
   "yield": "MEDIUM",
   "why": "Both-would-accept is a niche question type; overlap tactic is a second step"
  },
@@ -37,13 +37,13 @@
  },
  {
   "front": "What question type is most common here?",
-  "fp": "46aec587424f",
+  "fp": "ce2f342ca573",
   "yield": "MEDIUM",
   "why": "Analogy/application is one question type among several; niche framing"
  },
  {
   "front": "What should you track most carefully in a comparative passage?",
-  "fp": "a444f6141735",
+  "fp": "6065c1bbed61",
   "yield": "HIGH",
   "why": "Agree/diverge boundary drives most comparative-passage questions"
  }

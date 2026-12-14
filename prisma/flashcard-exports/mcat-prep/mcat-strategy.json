@@ -42,7 +42,7 @@
  {
   "topicSlug": "mcat-quantitative-skills-mcat",
   "front": "How do you approach proportional reasoning questions?",
-  "back": "Identify whether the relationship is direct, inverse, or a power, then scale — most MCAT physics is ratio reasoning."
+  "back": "Identify whether the relationship is direct, inverse, or a power, then scale: most MCAT physics is ratio reasoning."
  },
  {
   "topicSlug": "mcat-quantitative-skills-mcat",
@@ -52,7 +52,7 @@
  {
   "topicSlug": "mcat-quantitative-skills-mcat",
   "front": "How do you handle calculations without a calculator?",
-  "back": "Round each number to one significant figure, split it into coefficient $\\times$ power of ten, and do the exponent arithmetic exactly — then check the answer spread, since choices are usually separated by factors large enough that a 10–20% estimate picks one out. E.g. $\\frac{3.9\\times10^{-5}}{1.9\\times10^{2}} \\approx \\frac{4}{2}\\times10^{-7} = 2\\times10^{-7}$."
+  "back": "Round each number to one significant figure, split it into coefficient $\\times$ power of ten, and do the exponent arithmetic exactly, then check the answer spread, since choices are usually separated by factors large enough that a 10–20% estimate picks one out. E.g. $\\frac{3.9\\times10^{-5}}{1.9\\times10^{2}} \\approx \\frac{4}{2}\\times10^{-7} = 2\\times10^{-7}$."
  },
  {
   "topicSlug": "mcat-quantitative-skills-mcat",
@@ -62,7 +62,7 @@
  {
   "topicSlug": "mcat-quantitative-skills-mcat",
   "front": "How should you handle unit conversions?",
-  "back": "Use dimensional analysis, cancelling units explicitly — mismatched units are a common trap in answer choices."
+  "back": "Use dimensional analysis, cancelling units explicitly: mismatched units are a common trap in answer choices."
  },
  {
   "topicSlug": "mcat-quantitative-skills-mcat",
@@ -77,7 +77,7 @@
  {
   "topicSlug": "mcat-quantitative-skills-mcat",
   "front": "What common values are worth memorizing for estimation?",
-  "back": "$\\log 2 \\approx 0.3$, $\\log 3 \\approx 0.48$, $\\sqrt{2} \\approx 1.41$, $\\sqrt{3} \\approx 1.73$, $g \\approx 10\\ m/s^{2}$."
+  "back": "$\\log 2 \\approx 0.3$, $\\log 3 \\approx 0.48$, $\\sqrt{2} \\approx 1.41$, $\\sqrt{3} \\approx 1.73$, $g \\approx 10\\ \\text{m/s}^{2}$."
  },
  {
   "topicSlug": "mcat-research-methods-mcat",
@@ -92,12 +92,12 @@
  {
   "topicSlug": "mcat-research-methods-mcat",
   "front": "What is external vs. internal validity?",
-  "back": "Internal validity: the degree to which the observed effect is genuinely caused by the independent variable rather than by confounders — protected by randomization, controls, and blinding. External validity: the degree to which the findings generalize to other people, settings, and times."
+  "back": "Internal validity: the degree to which the observed effect is genuinely caused by the independent variable rather than by confounders; protected by randomization, controls, and blinding. External validity: the degree to which the findings generalize to other people, settings, and times."
  },
  {
   "topicSlug": "mcat-research-methods-mcat",
   "front": "What is recall bias and which design is vulnerable?",
-  "back": "Inaccurate memory of past exposure — a particular threat in case-control studies."
+  "back": "Inaccurate memory of past exposure: a particular threat in case-control studies."
  },
  {
   "topicSlug": "mcat-research-methods-mcat",
@@ -112,7 +112,7 @@
  {
   "topicSlug": "mcat-research-methods-mcat",
   "front": "What is the placebo effect?",
-  "back": "Improvement from the expectation of treatment rather than the treatment itself — controlled by blinding."
+  "back": "Improvement from the expectation of treatment rather than the treatment itself: controlled by blinding."
  },
  {
   "topicSlug": "mcat-research-methods-mcat",
@@ -122,22 +122,22 @@
  {
   "topicSlug": "mcat-science-passage-strategy-discrete-questions-mcat",
   "front": "How do discrete questions differ in Psych/Soc?",
-  "back": "They are overwhelmingly terminology — knowing the precise term usually settles the answer instantly."
+  "back": "They are overwhelmingly terminology: knowing the precise term usually settles the answer instantly."
  },
  {
   "topicSlug": "mcat-science-passage-strategy-discrete-questions-mcat",
   "front": "How should you pace discrete questions?",
-  "back": "Faster than passage questions (~1 minute) — they are pure recall, banking time for passages."
+  "back": "Faster than passage questions (~1 minute): they are pure recall, banking time for passages."
  },
  {
   "topicSlug": "mcat-science-passage-strategy-discrete-questions-mcat",
   "front": "Should you do discrete questions first?",
-  "back": "There is no need to hunt for them — they already arrive in short blocks between passages, and clicking back and forth through the section wastes more time than it saves. Answer them in order as they appear, flag anything unresolved after ~60 seconds, and revisit flagged items at the end."
+  "back": "There is no need to hunt for them: they already arrive in short blocks between passages, and clicking back and forth through the section wastes more time than it saves. Answer them in order as they appear, flag anything unresolved after ~60 seconds, and revisit flagged items at the end."
  },
  {
   "topicSlug": "mcat-science-passage-strategy-discrete-questions-mcat",
   "front": "What are discrete questions?",
-  "back": "Standalone questions between passages testing content recall directly — roughly 15 per science section."
+  "back": "Standalone questions between passages testing content recall directly: roughly 15 per science section."
  },
  {
   "topicSlug": "mcat-science-passage-strategy-discrete-questions-mcat",
@@ -147,7 +147,7 @@
  {
   "topicSlug": "mcat-science-passage-strategy-discrete-questions-mcat",
   "front": "What is the biggest risk on discrete questions?",
-  "back": "Overthinking — they rarely contain hidden complexity, so the straightforward reading is usually right."
+  "back": "Overthinking: they rarely contain hidden complexity, so the straightforward reading is usually right."
  },
  {
   "topicSlug": "mcat-science-passage-strategy-discrete-questions-mcat",
@@ -202,7 +202,7 @@
  {
   "topicSlug": "mcat-science-passage-strategy-figures-mcat",
   "front": "How do you compare two curves on one plot?",
-  "back": "Look at relative position, slope differences, and any crossover point — crossovers are commonly tested."
+  "back": "Look at relative position, slope differences, and any crossover point: crossovers are commonly tested."
  },
  {
   "topicSlug": "mcat-science-passage-strategy-figures-mcat",
@@ -232,7 +232,7 @@
  {
   "topicSlug": "mcat-science-passage-strategy-figures-mcat",
   "front": "What should you read first on any figure?",
-  "back": "The axis labels and units — most figure errors come from misreading what is plotted."
+  "back": "The axis labels and units: most figure errors come from misreading what is plotted."
  },
  {
   "topicSlug": "mcat-science-passage-strategy-figures-mcat",
@@ -241,37 +241,37 @@
  },
  {
   "topicSlug": "mcat-science-passage-strategy-mcat",
-  "front": "A mental set is:",
+  "front": "What is a mental set in problem solving?",
   "back": "**A tendency to approach problems in a previously successful way**\n\nHelpful when the situation repeats, harmful when it changes."
  },
  {
   "topicSlug": "mcat-science-passage-strategy-mcat",
-  "front": "Decay theory of forgetting proposes memories fade due to:",
+  "front": "According to the decay theory of forgetting, why do memories fade?",
   "back": "**Passage of time without use**\n\nInterference theory offers a stronger account for most human forgetting."
  },
  {
   "topicSlug": "mcat-science-passage-strategy-mcat",
-  "front": "Globalization's effect on health includes:",
+  "front": "What two effects does globalization have on health?",
   "back": "**Faster disease spread alongside faster knowledge diffusion**\n\nCOVID-19 illustrated both rapid transmission and rapid vaccine science."
  },
  {
   "topicSlug": "mcat-science-passage-strategy-mcat",
   "front": "How do you handle a passage full of unfamiliar terminology?",
-  "back": "Treat unknown terms as labels — the passage defines what you need, and questions test relationships, not vocabulary."
+  "back": "Treat unknown terms as labels: the passage defines what you need, and questions test relationships, not vocabulary."
  },
  {
   "topicSlug": "mcat-science-passage-strategy-mcat",
   "front": "How should you approach questions referencing a specific paragraph?",
-  "back": "Go back and read it — do not rely on memory, since precision matters and re-reading is fast."
+  "back": "Go back and read it: do not rely on memory, since precision matters and re-reading is fast."
  },
  {
   "topicSlug": "mcat-science-passage-strategy-mcat",
   "front": "How should you read a science passage?",
-  "back": "Skim for structure and purpose first — you can return for detail, and many details are never tested."
+  "back": "Skim for structure and purpose first: you can return for detail, and many details are never tested."
  },
  {
   "topicSlug": "mcat-science-passage-strategy-mcat",
-  "front": "The testing effect shows that:",
+  "front": "What does the testing effect show about strengthening memory?",
   "back": "**Retrieval practice strengthens memory more than rereading**\n\nActive recall is one of the most robust findings in learning science."
  },
  {
@@ -287,7 +287,7 @@
  {
   "topicSlug": "mcat-science-passage-strategy-mcat",
   "front": "What percentage of science questions require the passage?",
-  "back": "About 75% are passage-based: each science section has 59 questions — 44 attached to 10 passages and 15 discrete. Even among the 44, many are answerable from outside content knowledge, so the share that strictly requires the passage is lower still."
+  "back": "About 75% are passage-based: each science section has 59 questions; 44 attached to 10 passages and 15 discrete. Even among the 44, many are answerable from outside content knowledge, so the share that strictly requires the passage is lower still."
  },
  {
   "topicSlug": "mcat-science-passage-strategy-mcat",
@@ -307,12 +307,12 @@
  {
   "topicSlug": "mcat-science-passage-strategy-reading-mcat",
   "front": "How should you read passages with multiple experiments?",
-  "back": "Track what changed between them — questions frequently hinge on that comparison."
+  "back": "Track what changed between them: questions frequently hinge on that comparison."
  },
  {
   "topicSlug": "mcat-science-passage-strategy-reading-mcat",
   "front": "How should you treat the introductory paragraph of a science passage?",
-  "back": "It usually frames the question being investigated — the most useful orienting content in the passage."
+  "back": "It usually frames the question being investigated: the most useful orienting content in the passage."
  },
  {
   "topicSlug": "mcat-science-passage-strategy-reading-mcat",
@@ -322,7 +322,7 @@
  {
   "topicSlug": "mcat-science-passage-strategy-reading-mcat",
   "front": "What is the role of the final paragraph in science passages?",
-  "back": "It often states conclusions, limitations, or future directions — high-yield for inference questions."
+  "back": "It often states conclusions, limitations, or future directions: high-yield for inference questions."
  },
  {
   "topicSlug": "mcat-science-passage-strategy-reading-mcat",
@@ -352,7 +352,7 @@
  {
   "topicSlug": "mcat-test-day-strategy-format-scoring-mcat",
   "front": "Is there a penalty for wrong answers?",
-  "back": "No — never leave a question blank. Always guess."
+  "back": "No, never leave a question blank. Always guess."
  },
  {
   "topicSlug": "mcat-test-day-strategy-format-scoring-mcat",
@@ -372,7 +372,7 @@
  {
   "topicSlug": "mcat-test-day-strategy-format-scoring-mcat",
   "front": "What is the split between passage-based and discrete questions?",
-  "back": "Each science section has 44 passage-based questions (10 passages) plus 15 standalone discretes, totaling 59. CARS is entirely passage-based — 9 passages, 53 questions, no discretes."
+  "back": "Each science section has 44 passage-based questions (10 passages) plus 15 standalone discretes, totaling 59. CARS is entirely passage-based: 9 passages, 53 questions, no discretes."
  },
  {
   "topicSlug": "mcat-test-day-strategy-format-scoring-mcat",
@@ -381,12 +381,12 @@
  },
  {
   "topicSlug": "mcat-test-day-strategy-mcat",
-  "front": "A chi-square test is appropriate for:",
+  "front": "What type of data is a chi-square test appropriate for?",
   "back": "**Categorical frequency data**\n\nCompares observed versus expected counts."
  },
  {
   "topicSlug": "mcat-test-day-strategy-mcat",
-  "front": "A standardized test must have:",
+  "front": "What two features must a standardized test have?",
   "back": "**Uniform administration and established norms**\n\nStandardization allows meaningful comparison across test-takers."
  },
  {
@@ -406,7 +406,7 @@
  },
  {
   "topicSlug": "mcat-test-day-strategy-mcat",
-  "front": "Projective tests like the Rorschach are criticized primarily for:",
+  "front": "What are projective tests like the Rorschach primarily criticized for?",
   "back": "**Low reliability and validity**\n\nInterpretation is subjective; objective inventories like the MMPI are psychometrically stronger."
  },
  {
@@ -416,22 +416,22 @@
  },
  {
   "topicSlug": "mcat-test-day-strategy-mcat",
-  "front": "Spearman's \"g\" refers to:",
+  "front": "What does Spearman's \"g\" refer to?",
   "back": "**General intelligence underlying all cognitive tasks**\n\nSupported by positive correlations across diverse cognitive tests."
  },
  {
   "topicSlug": "mcat-test-day-strategy-mcat",
-  "front": "Specificity is defined as:",
+  "front": "How is the specificity of a diagnostic test defined?",
   "back": "**True negatives / all without disease**\n\nA highly specific test rules disease IN when positive (SpPin)."
  },
  {
   "topicSlug": "mcat-test-day-strategy-mcat",
-  "front": "Test-retest reliability measures:",
+  "front": "What does test-retest reliability measure?",
   "back": "**Consistency of scores across administrations**\n\nValidity, not reliability, addresses whether it measures the intended construct."
  },
  {
   "topicSlug": "mcat-test-day-strategy-mcat",
-  "front": "The Flynn effect describes:",
+  "front": "What does the Flynn effect describe?",
   "back": "**Rising average IQ scores over generations**\n\nAttributed to nutrition, education, and test familiarity rather than genetics."
  },
  {
@@ -442,17 +442,17 @@
  {
   "topicSlug": "mcat-test-day-strategy-mcat",
   "front": "What is the highest-value test-day habit?",
-  "back": "Strict time discipline — never let one question consume time budgeted for several others."
+  "back": "Strict time discipline, never let one question consume time budgeted for several others."
  },
  {
   "topicSlug": "mcat-test-day-strategy-mcat",
   "front": "What mindset helps most between sections?",
-  "back": "Treat each section as independent — ruminating on a hard prior section degrades performance on the next."
+  "back": "Treat each section as independent: ruminating on a hard prior section degrades performance on the next."
  },
  {
   "topicSlug": "mcat-test-day-strategy-mcat",
   "front": "What should you do in the final minutes of a section?",
-  "back": "Ensure every question has an answer selected — unanswered questions are guaranteed zeros."
+  "back": "Ensure every question has an answer selected: unanswered questions are guaranteed zeros."
  },
  {
   "topicSlug": "mcat-test-day-strategy-section-specific-mcat",
@@ -482,7 +482,7 @@
  {
   "topicSlug": "mcat-test-day-strategy-section-specific-mcat",
   "front": "What makes Psych/Soc distinctive?",
-  "back": "It is heavily terminology-driven — precise definitions and named theories/experiments carry most of the weight."
+  "back": "It is heavily terminology-driven: precise definitions and named theories/experiments carry most of the weight."
  },
  {
   "topicSlug": "mcat-test-day-strategy-section-specific-mcat",
@@ -502,12 +502,12 @@
  {
   "topicSlug": "mcat-test-day-strategy-study-planning-mcat",
   "front": "How should study time shift over a prep period?",
-  "back": "Content-heavy early, practice-heavy late — by the final month most time should be full-length tests and review."
+  "back": "Content-heavy early, practice-heavy late: by the final month most time should be full-length tests and review."
  },
  {
   "topicSlug": "mcat-test-day-strategy-study-planning-mcat",
   "front": "How should you use a content review book?",
-  "back": "Actively — as a reference for gaps identified by practice questions, not as passive cover-to-cover reading."
+  "back": "Actively, as a reference for gaps identified by practice questions, not as passive cover-to-cover reading."
  },
  {
   "topicSlug": "mcat-test-day-strategy-study-planning-mcat",
@@ -522,7 +522,7 @@
  {
   "topicSlug": "mcat-test-day-strategy-study-planning-mcat",
   "front": "What is the single most valuable prep activity?",
-  "back": "Thorough REVIEW of practice questions — understanding why each wrong answer was wrong."
+  "back": "Thorough REVIEW of practice questions: understanding why each wrong answer was wrong."
  },
  {
   "topicSlug": "mcat-test-day-strategy-study-planning-mcat",
@@ -542,7 +542,7 @@
  {
   "topicSlug": "mcat-test-day-strategy-test-day-logistics-mcat",
   "front": "How far in advance should you register?",
-  "back": "Several months — popular dates and locations fill early, especially in spring and summer."
+  "back": "Several months: popular dates and locations fill early, especially in spring and summer."
  },
  {
   "topicSlug": "mcat-test-day-strategy-test-day-logistics-mcat",
@@ -552,7 +552,7 @@
  {
   "topicSlug": "mcat-test-day-strategy-test-day-logistics-mcat",
   "front": "What materials are provided at the test center?",
-  "back": "A noteboard booklet and fine-point marker — no personal scratch paper or calculator."
+  "back": "A noteboard booklet and fine-point marker: no personal scratch paper or calculator."
  },
  {
   "topicSlug": "mcat-test-day-strategy-test-day-logistics-mcat",
@@ -562,7 +562,7 @@
  {
   "topicSlug": "mcat-test-day-strategy-test-day-logistics-mcat",
   "front": "What should you eat before and during the exam?",
-  "back": "A familiar, protein-rich meal and steady snacks — test day is not the time to try new foods."
+  "back": "A familiar, protein-rich meal and steady snacks: test day is not the time to try new foods."
  },
  {
   "topicSlug": "mcat-test-day-strategy-test-day-logistics-mcat",

@@ -30,8 +30,8 @@
   "why": "Law of effect matters; who-used-which-box pairing is skippable trivia-adjacent detail"
  },
  {
-  "front": "A {{c1::fixed-interval}} schedule produces a {{c2::scalloped}} cumulative response pattern — pausing after reward, then accelerating as reward time nears.",
-  "fp": "09fd10a2fb58",
+  "front": "A {{c1::fixed-interval}} schedule produces a {{c2::scalloped}} cumulative response pattern; pausing after reward, then accelerating as reward time nears.",
+  "fp": "586a66b71904",
   "yield": "HIGH",
   "why": "FI scalloped pattern is standard schedule content, tested most years"
  },
@@ -85,19 +85,19 @@
  },
  {
   "front": "After bilateral medial temporal resection, patient H.M. improved daily at mirror tracing while denying ever doing the task. What does this dissociation show?",
-  "fp": "242822339643",
+  "fp": "799bf2669aa9",
   "yield": "HIGH",
   "why": "H.M. explicit/implicit dissociation is the standard memory-systems passage case"
  },
  {
-  "front": "After extinction and a rest period, the CR reappears weakly to the CS — a phenomenon called {{c1::spontaneous recovery}}.",
-  "fp": "e61b3c7f7a03",
+  "front": "After extinction and a rest period, the CR reappears weakly to the CS: a phenomenon called {{c1::spontaneous recovery}}.",
+  "fp": "adc136f732a3",
   "yield": "ULTRA_HIGH",
   "why": "Spontaneous recovery is core classical conditioning vocabulary tested yearly"
  },
  {
   "front": "Are flashbulb memories more accurate than ordinary memories? What actually distinguishes them?",
-  "fp": "39b0b7e2b550",
+  "fp": "8135a9330c01",
   "yield": "MEDIUM",
   "why": "Flashbulb confidence-accuracy dissociation is plausible passage context"
  },
@@ -151,7 +151,7 @@
  },
  {
   "front": "Ebbinghaus's forgetting curve: loss is steepest {{c1::immediately after learning}}, then levels off; {{c2::spaced}} practice flattens the curve.",
-  "fp": "3c44dd33cc7e",
+  "fp": "e65eaaf0249c",
   "yield": "HIGH",
   "why": "Ebbinghaus forgetting curve and spaced practice; decay is listed on the outline"
  },
@@ -181,13 +181,13 @@
  },
  {
   "front": "In Bandura's Bobo doll studies, what did the vicarious punishment condition reveal about learning versus performance?",
-  "fp": "b0d2bfc80297",
+  "fp": "f8697fa66f6e",
   "yield": "MEDIUM",
   "why": "Bobo doll learning-vs-performance detail supports the observational learning card"
  },
  {
-  "front": "In classical conditioning, the neutral stimulus becomes a:",
-  "fp": "23155019d89a",
+  "front": "In classical conditioning, what does the neutral stimulus become, and how?",
+  "fp": "8405bc8db742",
   "yield": "LOW",
   "why": "Restates the four-terms classical conditioning card"
  },
@@ -199,19 +199,19 @@
  },
  {
   "front": "In Godden and Baddeley's diver study, when was word recall best?",
-  "fp": "2b5c611d6e1a",
+  "fp": "6225b3ab07f4",
   "yield": "LOW",
   "why": "Named study restating the context-dependent memory card"
  },
  {
   "front": "In Kamin's blocking effect, why does a new light added to a trained tone fail to become a CS?",
-  "fp": "86f26a78ada8",
+  "fp": "c73ca682cded",
   "yield": "LOW",
   "why": "Kamin blocking and Rescorla-Wagner are beyond the AAMC outline"
  },
  {
   "front": "In LTP, strong depolarization expels the {{c1::Mg2+}} block from {{c2::NMDA}} receptors, admitting Ca2+ that drives insertion of additional AMPA receptors.",
-  "fp": "33ed9d886535",
+  "fp": "da7463fe1ff7",
   "yield": "HIGH",
   "why": "NMDA/AMPA LTP mechanism is a common bio-psych passage reasoning step"
  },
@@ -223,19 +223,19 @@
  },
  {
   "front": "Korsakoff syndrome: cause, hallmark memory symptom, and the characteristic behavior of filling gaps.",
-  "fp": "94a71d90d78d",
+  "fp": "3cd2ab9d0e2a",
   "yield": "HIGH",
   "why": "Korsakoff syndrome is explicitly listed under memory dysfunction"
  },
  {
-  "front": "Latent learning demonstrates that:",
-  "fp": "d26c6b0aa360",
+  "front": "What does latent learning demonstrate about learning and reinforcement?",
+  "fp": "52d2a67e554a",
   "yield": "ULTRA_HIGH",
   "why": "Latent learning without reinforcement is a yearly discrete"
  },
  {
-  "front": "Learned helplessness results from:",
-  "fp": "30ae47dd0286",
+  "front": "What causes learned helplessness?",
+  "fp": "50e6a62f9e91",
   "yield": "ULTRA_HIGH",
   "why": "Learned helplessness and its depression link are tested every year"
  },
@@ -246,8 +246,8 @@
   "why": "Generalization vs discrimination is a yearly classical conditioning discrete"
  },
  {
-  "front": "Loftus's 'smashed' vs 'hit' wording altered speed estimates and glass memories — the {{c1::misinformation}} effect, a failure of {{c2::source monitoring}}.",
-  "fp": "a3587a82c66e",
+  "front": "Loftus's 'smashed' vs 'hit' wording altered speed estimates and glass memories: the {{c1::misinformation}} effect, a failure of {{c2::source monitoring}}.",
+  "fp": "81b976c13bf3",
   "yield": "ULTRA_HIGH",
   "why": "Misinformation effect and source monitoring are named outline items tested yearly"
  },
@@ -307,19 +307,19 @@
  },
  {
   "front": "Sperling's partial report showed {{c1::iconic}} memory holds nearly the whole display for under a second; {{c2::echoic}} memory lasts about 3-4 seconds.",
-  "fp": "935ac1c0fb0b",
+  "fp": "3a48750b482c",
   "yield": "HIGH",
   "why": "Iconic/echoic sensory memory durations are commonly tested"
  },
  {
   "front": "State the Premack principle and give an everyday application.",
-  "fp": "c39db5f6c42a",
+  "fp": "89e2a684d161",
   "yield": "MEDIUM",
   "why": "Premack principle is a plausible but secondary discrete"
  },
  {
-  "front": "Stimulus generalization means:",
-  "fp": "78776819005b",
+  "front": "What is stimulus generalization in classical conditioning?",
+  "fp": "6d8a9a6a8768",
   "yield": "LOW",
   "why": "Restates the generalization/discrimination cloze card"
  },
@@ -337,19 +337,19 @@
  },
  {
   "front": "The partial reinforcement extinction effect: behavior reinforced {{c1::intermittently}} extinguishes more slowly than continuously reinforced behavior.",
-  "fp": "6c1f772dd3cb",
+  "fp": "e8e4e3d5c561",
   "yield": "HIGH",
   "why": "Partial reinforcement extinction effect is standard schedule reasoning"
  },
  {
-  "front": "The testing effect shows that:",
-  "fp": "d399b2d02a49",
+  "front": "What does the testing effect show about strengthening memory?",
+  "fp": "d03342e9d9ac",
   "yield": "LOW",
   "why": "Testing effect is learning-science advice not on the AAMC outline"
  },
  {
-  "front": "Tolman's unrewarded rats suddenly matched rewarded rats once food appeared — {{c1::latent}} learning, revealing an internal cognitive {{c2::map}}.",
-  "fp": "affcedda3ef7",
+  "front": "Tolman's unrewarded rats suddenly matched rewarded rats once food appeared: {{c1::latent}} learning, revealing an internal cognitive {{c2::map}}.",
+  "fp": "5e34225345c8",
   "yield": "LOW",
   "why": "Restates the latent learning card with Tolman study detail"
  },
@@ -361,7 +361,7 @@
  },
  {
   "front": "Tulving's encoding specificity principle: retrieval succeeds when cues at test match the {{c1::encoding context}}.",
-  "fp": "9bc3d109900b",
+  "fp": "07102f9af507",
   "yield": "HIGH",
   "why": "Encoding specificity generalizes context/state-dependent retrieval; commonly asked"
  },
@@ -373,13 +373,13 @@
  },
  {
   "front": "What does hippocampal damage cause?",
-  "fp": "7156d284cbad",
+  "fp": "cec86edd8f06",
   "yield": "HIGH",
   "why": "Hippocampus damage to anterograde amnesia is a yearly link, plainer than the cloze"
  },
  {
   "front": "What is long-term potentiation?",
-  "fp": "b4a97e2d9c5c",
+  "fp": "723359a16e42",
   "yield": "ULTRA_HIGH",
   "why": "LTP definition is named neural plasticity content tested yearly"
  },
@@ -415,13 +415,13 @@
  },
  {
   "front": "Which reinforcement schedule is most resistant to extinction?",
-  "fp": "3f65b969f582",
+  "fp": "8e1d26da9657",
   "yield": "LOW",
   "why": "Restates the variable-ratio card"
  },
  {
   "front": "Why does elaborative rehearsal outperform maintenance rehearsal for long-term retention?",
-  "fp": "6507d3c69995",
+  "fp": "b247ba0ec9f8",
   "yield": "ULTRA_HIGH",
   "why": "Elaborative vs maintenance rehearsal and levels of processing are asked yearly"
  }

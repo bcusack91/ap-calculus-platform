@@ -96,7 +96,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 1,
     explanation: r`59 − 15 = 44 questions sit with passages, and 44/59 is about 75%, so skipping passage practice neglects most of the section. The 15 questions (about 25%) are the standalone ones, not the passage ones. Half and all of the section are both miscounts of the 44 and 15 split.`,
   },
-  [r`Globalization's effect on health includes:`]: {
+  [r`What two effects does globalization have on health?`]: {
     question: r`A new respiratory virus appears in one city. Within three weeks, cases are confirmed on four continents. In the same three weeks, laboratories in six countries share its genome sequence and a working diagnostic test. What does this show about globalization and health?`,
     options: [
       r`It speeds the spread of disease but slows the spread of knowledge`,
@@ -107,7 +107,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 2,
     explanation: r`Travel carried the virus to four continents in weeks, and the same connectedness let laboratories share the sequence and a test just as quickly, so both disease and knowledge spread faster. The options that slow either one contradict half of the scenario, and the option that slows both contradicts all of it.`,
   },
-  [r`A mental set is:`]: {
+  [r`What is a mental set in problem solving?`]: {
     question: r`A student solves five dilution problems in a row with $C_1V_1 = C_2V_2$. The sixth problem asks for the concentration after mixing two different solutions of the same solute. The student applies $C_1V_1 = C_2V_2$ again without thinking and gets it wrong. Which concept does this show?`,
     options: [
       r`Mental set: reusing an approach that worked before`,
@@ -118,7 +118,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`The student carried over a method that had just succeeded five times into a problem where it no longer fit, which is a mental set. Functional fixedness is about the uses of an object, not a solution method. Confirmation bias concerns how evidence for a belief is sought, and the availability heuristic concerns judging how likely something is.`,
   },
-  [r`The testing effect shows that:`]: {
+  [r`What does the testing effect show about strengthening memory?`]: {
     question: r`Two students each have 60 minutes with the same chapter. Student 1 reads it three times. Student 2 reads it once, then closes the book and spends the remaining time answering practice questions from memory. Who is expected to score higher on a test one week later, and why?`,
     options: [
       r`Student 1, because repeated exposure strengthens memory most`,
@@ -129,7 +129,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 1,
     explanation: r`Pulling information out of memory strengthens it more than reading it again, so the student who practiced retrieval should retain more after a week. Crediting repeated exposure is the common belief the testing effect overturns. Answering questions does not disrupt encoding, and equal study time does not mean equal retention when the study methods differ.`,
   },
-  [r`Decay theory of forgetting proposes memories fade due to:`]: {
+  [r`According to the decay theory of forgetting, why do memories fade?`]: {
     question: r`Two groups learn the same word list. Group 1 then sleeps for 8 hours. Group 2 stays awake for the same 8 hours and learns several other word lists. Both are then tested on the first list. What does decay theory, taken by itself, predict?`,
     options: [
       r`More forgetting in group 2, since the new lists interfere`,

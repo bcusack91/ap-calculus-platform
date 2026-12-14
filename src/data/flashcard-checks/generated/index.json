@@ -46,6 +46,8 @@
   "act-statistics-data-act",
   "act-systems-word-problems-act",
   "act-unit-circle-trig-graphs-act",
+  "fluids-buoyancy",
+  "fluids-continuity",
   "mcat-anatomy-physiology-embryology-mcat",
   "mcat-anatomy-physiology-mcat",
   "mcat-anatomy-physiology-musculoskeletal-mcat",
@@ -243,8 +245,6 @@
   "electric-charge-coulombs-law",
   "electric-fields-potential",
   "fluids-density-and-pressure",
-  "fluids-buoyancy",
-  "fluids-continuity",
   "fluids-bernoulli"
  ]
 }

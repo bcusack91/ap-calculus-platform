@@ -92,13 +92,13 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 3,
     explanation: r`Her ability to shape elections and laws is political power, which Weber called party. A modest salary means she is not high in class, and not being widely admired means she is not high in status. Caste is not one of Weber's three dimensions, and nothing about her rank was fixed at birth.`,
   },
-  [r`A reference group is one that:`]: {
+  [r`What role does a reference group play for an individual?`]: {
     question: r`A first-year college student has never met a surgeon, yet he judges his own study habits, clothes and career plans against what he believes surgeons do. For this student, surgeons are:`,
     options: [r`a primary group`, r`a reference group`, r`a secondary group`, r`a peer group`],
     correctAnswer: 1,
     explanation: r`He uses surgeons as the standard for evaluating himself, which makes them a reference group even though he does not belong to it. Primary and secondary groups are groups a person actually takes part in, closely or impersonally. A peer group is made up of his equals in age and position, which surgeons are not.`,
   },
-  [r`World systems theory divides nations into:`]: {
+  [r`Into which three categories does world systems theory divide nations?`]: {
     question: r`Country Y has growing steel and car industries. It sells manufactured goods to poorer neighbours, while it still supplies cheap labour and parts to the richest economies and depends on their investment. In world systems theory, Country Y is:`,
     options: [
       r`a semi-periphery nation`,
@@ -115,7 +115,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 2,
     explanation: r`Passing a culture down from one generation to the next within a group is cultural transmission. Diffusion is the spread of cultural traits between different societies, and assimilation is a group taking on another culture's ways. Cultural relativism is a stance for judging cultures on their own terms, not a process.`,
   },
-  [r`Manifest vs. latent functions are:`]: {
+  [r`What is the difference between manifest and latent functions?`]: {
     question: r`A university requires first-year students to live in dormitories so that they can get to class easily. Years later, a study finds that many students met their future spouses there. For the housing rule, getting students to class and matching future spouses are respectively a:`,
     options: [
       r`latent function, then manifest function`,
@@ -126,7 +126,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 2,
     explanation: r`Getting students to class was the intended purpose, so it is a manifest function, and matchmaking was an unintended but beneficial result, so it is a latent function. Calling the matchmaking a dysfunction is wrong because it does no harm, and calling the intended purpose latent reverses the two terms.`,
   },
-  [r`The sick role (Parsons) includes the obligation to:`]: {
+  [r`In Parsons's sick role, what obligation does the sick person have?`]: {
     question: r`A warehouse worker with a broken wrist is excused from lifting, and nobody blames him for the injury. He then skips every physiotherapy appointment and ignores his doctor's instructions. In Parsons's model, which part of the sick role is he failing to meet?`,
     options: [
       r`the obligation to seek help and try to recover`,
@@ -199,7 +199,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 3,
     explanation: r`The hypothesis holds that more unequal societies have worse average health because rank comparison produces chronic stress and exclusion. Predicting equal health assumes that meeting basic needs cancels rank effects, which is the idea the hypothesis rejects. Nobody lacks food or shelter here, and inequality is not expected to improve health.`,
   },
-  [r`A {{c1::caste}} system is closed — status ascribed at birth, endogamy enforced, no mobility; a {{c2::class}} system is open, mixing ascription with achievement.`]: {
+  [r`A {{c1::caste}} system is closed; status ascribed at birth, endogamy enforced, no mobility; a {{c2::class}} system is open, mixing ascription with achievement.`]: {
     question: r`Society M allows marriage across ranks, and many children end up in a different rank from their parents, although parents' rank still predicts where children finish. Society N forbids marriage outside one's birth group and assigns occupation by birth. Respectively, M and N have:`,
     options: [
       r`a class system and a caste system`,
@@ -210,13 +210,13 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`M is open but still shaped by birth, which is a class system, and N is closed, endogamous and ascribed, which is a caste system. Reversing them swaps open and closed. M is not a meritocracy because parents' rank still predicts children's rank, and N's birth-assigned jobs are the opposite of merit.`,
   },
-  [r`{{c1::Structural}} mobility comes from economy-wide change — factory automation, tech booms — moving whole groups regardless of individual effort.`]: {
+  [r`{{c1::Structural}} mobility comes from economy-wide change (factory automation, tech booms) moving whole groups regardless of individual effort.`]: {
     question: r`After a region's coal mines close, the incomes of nearly all mining families fall within five years, whatever each worker's skill or work record. Which kind of mobility is this?`,
     options: [r`horizontal mobility`, r`structural mobility`, r`exchange mobility`, r`upward mobility`],
     correctAnswer: 1,
     explanation: r`A whole group moved because the economy changed, not because of anything individuals did, which is structural mobility. Exchange mobility is individuals trading places while the overall structure stays the same. The families fell in rank, so the move is neither horizontal nor upward.`,
   },
-  [r`Weber applied: a professor is high in {{c1::prestige}} but modest in property; a kingpin is rich but scorned — {{c2::status inconsistency}}.`]: {
+  [r`Weber applied: a professor is high in {{c1::prestige}} but modest in property; a kingpin is rich but scorned; {{c2::status inconsistency}}.`]: {
     question: r`A respected village priest lives on a tiny stipend, while a wealthy moneylender in the same village is widely looked down on. Each ranks high on one of Weber's dimensions and low on another. What is this mismatch called?`,
     options: [r`social exclusion`, r`false consciousness`, r`status inconsistency`, r`relative deprivation`],
     correctAnswer: 2,
@@ -328,7 +328,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`Income is what a household earns in a year, and both earn the same. Wealth is assets minus debts, which accumulate and can be inherited, so the first household is far ahead. The other statements treat wealth as if it were this year's earnings, which hides the inherited advantage.`,
   },
-  [r`{{c1::Social capital}} is advantage derived from networks and connections — who you know and the resources those ties can mobilize.`]: {
+  [r`{{c1::Social capital}} is advantage derived from networks and connections, who you know and the resources those ties can mobilize.`]: {
     question: r`A first-generation university student wants to become a physician. Which step would most directly build her social capital?`,
     options: [
       r`earning a second degree in a related scientific field`,
@@ -423,7 +423,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 1,
     explanation: r`Comparing a person with a parent measures mobility between generations, and comparing two points in one person's career measures mobility within a generation. Reversing the terms confuses the prefixes. Structural versus exchange is about the cause of mobility and horizontal versus vertical is about its direction, and neither study design is defined by those.`,
   },
-  [r`{{c1::Cultural capital}} (Bourdieu): nonfinancial assets — tastes, manners, credentials, speech — conferring status advantage, transmitted by family and school.`]: {
+  [r`{{c1::Cultural capital}} (Bourdieu): nonfinancial assets (tastes, manners, credentials, speech) conferring status advantage, transmitted by family and school.`]: {
     question: r`A job candidate has several advantages over her rivals. Which one of them is cultural capital in Bourdieu's sense?`,
     options: [
       r`her prestigious degree and polished way of speaking`,
@@ -473,7 +473,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 1,
     explanation: r`Marx defined class by relation to the means of production, not by income: he owns a factory and employs labor, and she sells her labor for a wage. Sorting them by income reverses the answer and is the common mistake. Grouping them together ignores that only one of them owns productive property.`,
   },
-  [r`The {{c1::feminization of poverty}}: women — especially single mothers and elderly women — are disproportionately represented among the poor.`]: {
+  [r`The {{c1::feminization of poverty}}: women (especially single mothers and elderly women) are disproportionately represented among the poor.`]: {
     question: r`In one country, single mothers and widows living alone have come to make up two thirds of all poor adults. Which explanation would a sociologist studying the feminization of poverty most likely give?`,
     options: [
       r`a general fall in wages across the whole economy`,

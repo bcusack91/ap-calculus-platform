@@ -62,7 +62,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 1,
     explanation: r`The air moved in one quiet breath is the tidal volume, and the most air that can be exhaled after a maximal inhalation is the vital capacity. Total lung capacity also includes the residual volume, which stays in the lungs and never appears on the tracing. Residual volume is not the size of a quiet breath; it is the air left after a maximal exhale.`,
   },
-  [r`The countercurrent multiplier system in the loop of Henle creates:`]: {
+  [r`What does the countercurrent multiplier system in the loop of Henle create?`]: {
     question: r`A loop diuretic blocks NaCl transport out of the thick ascending limb of the loop of Henle. What is the most direct effect on urine concentration?`,
     options: [r`Medullary interstitial osmolarity rises, so more water leaves the collecting duct`, r`Cortical interstitial osmolarity rises, so less water leaves the proximal tubule`, r`Medullary interstitial osmolarity falls, so less water leaves the collecting duct`, r`Medullary interstitial osmolarity falls, so more water leaves the collecting duct`],
     correctAnswer: 2,
@@ -74,25 +74,25 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`The automatic breathing rhythm is generated in the medulla and adjusted by the pons, so it survives loss of the cortex. The cortex only provides voluntary override, such as breath-holding, so losing it does not stop breathing. Neither the hypothalamus nor the cerebellum is the respiratory rhythm generator.`,
   },
-  [r`Type I pneumocytes in the lungs are specialized for:`]: {
+  [r`What function are Type I pneumocytes in the lungs specialized for?`]: {
     question: r`An inhaled toxin selectively kills the cells that cover about 95% of the alveolar surface while sparing the other alveolar cell types. What is lost most directly?`,
     options: [r`The secretion of surfactant into the alveolar fluid`, r`The cilia that sweep mucus out of the alveolar sacs`, r`The phagocytes that engulf inhaled dust and microbes`, r`The thin barrier across which O₂ and CO₂ diffuse`],
     correctAnswer: 3,
     explanation: r`Type I pneumocytes are the thin, flat cells that make up nearly all of the alveolar surface, and they form the gas-exchange barrier. Surfactant comes from type II pneumocytes, which cover little of the surface. Cilia belong to the conducting airways, and phagocytosis is the job of alveolar macrophages.`,
   },
-  [r`Hyperventilation causes:`]: {
+  [r`What acid-base disturbance does hyperventilation cause, and why?`]: {
     question: r`An anxious student breathes rapidly and deeply for several minutes. Which arterial blood gas result fits?`,
     options: [r`pH 7.52 with a PCO₂ of 52 mmHg`, r`pH 7.30 with a PCO₂ of 28 mmHg`, r`pH 7.52 with a PCO₂ of 28 mmHg`, r`pH 7.30 with a PCO₂ of 52 mmHg`],
     correctAnswer: 2,
     explanation: r`Hyperventilation removes CO₂ faster than it is made, so PCO₂ falls, less carbonic acid is present and pH rises: respiratory alkalosis. A PCO₂ of 52 mmHg means CO₂ is being retained, which is hypoventilation. A low pH together with a low PCO₂ would be a metabolic acidosis, not the result of overbreathing alone.`,
   },
-  [r`The renin–angiotensin–aldosterone system is activated by:`]: {
+  [r`What conditions activate the renin–angiotensin–aldosterone system?`]: {
     question: r`A plaque narrows the left renal artery so that the left kidney's perfusion pressure falls, although systemic blood pressure is still normal. How does the left kidney respond?`,
     options: [r`It releases less renin, lowering angiotensin II and aldosterone`, r`It releases more renin, raising angiotensin II and aldosterone`, r`It releases more renin, lowering angiotensin II and aldosterone`, r`It releases less renin, raising angiotensin II and aldosterone`],
     correctAnswer: 1,
     explanation: r`Low renal perfusion triggers renin release, and renin leads to angiotensin II and then aldosterone, which raise blood pressure by vasoconstriction and sodium and water retention. Less renin is the response to high perfusion pressure. Renin and its downstream hormones move in the same direction, so the mixed options contradict the cascade.`,
   },
-  [r`The somatic nervous system controls:`]: {
+  [r`What does the somatic nervous system control?`]: {
     question: r`The diaphragm contracts automatically during sleep, yet a person can stop it at will. To which division do the motor neurons that directly innervate its muscle fibers belong?`,
     options: [r`Somatic, because the diaphragm is skeletal muscle`, r`Sympathetic, because breathing is involuntary`, r`Parasympathetic, because the vagus serves the lungs`, r`Enteric, because the diaphragm borders the abdomen`],
     correctAnswer: 0,
@@ -158,13 +158,13 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 2,
     explanation: r`Higher temperature, lower pH, higher PCO₂ and higher 2,3-BPG each shift the curve right and lower saturation at a fixed PO₂, which is the combination found in exercising muscle. The sample with all four has the lowest affinity. The other samples each include at least two conditions, such as cold or alkaline pH, that shift the curve left.`,
   },
-  [r`The chloride shift: as RBC carbonic anhydrase generates $HCO_3^-$, the anion exchanger exports it in exchange for {{c1::chloride}} entering the cell.`]: {
+  [r`The Hamburger shift: as RBC carbonic anhydrase generates $HCO_3^-$, the anion exchanger exports it in exchange for {{c1::chloride}} entering the cell.`]: {
     question: r`A drug blocks the band 3 anion exchanger in red cell membranes. What is the immediate effect on red cells passing through systemic capillaries?`,
     options: [r`Bicarbonate builds up in the plasma, speeding further CO₂ uptake`, r`Bicarbonate builds up inside the cells, slowing further CO₂ uptake`, r`Chloride builds up inside the cells, speeding further CO₂ uptake`, r`Chloride leaves the cells faster, slowing further CO₂ uptake`],
     correctAnswer: 1,
     explanation: r`In the tissues, carbonic anhydrase makes bicarbonate inside the red cell and the exchanger exports it in trade for chloride entering. Blocking the exchanger traps bicarbonate in the cell, so the hydration reaction backs up and CO₂ loading slows. With the exchanger blocked, bicarbonate cannot reach the plasma and chloride can neither enter nor leave by this route.`,
   },
-  [r`Central chemoreceptors sense {{c1::CSF H+}} generated from CO2 that crosses the blood-brain barrier — plasma H+ itself cannot cross.`]: {
+  [r`Central chemoreceptors sense {{c1::CSF H+}} generated from CO2 that crosses the blood-brain barrier; plasma H+ itself cannot cross.`]: {
     question: r`In an experiment, acid infused into a vein lowers plasma pH while arterial PCO₂ is held constant, and the central chemoreceptors barely respond. Breathing CO₂-enriched air makes them fire strongly. What explains the difference?`,
     options: [r`CO₂ crosses the blood-brain barrier and forms H⁺ in the CSF`, r`H⁺ crosses the blood-brain barrier and forms CO₂ in the CSF`, r`CO₂ binds the central receptors directly, with no role for H⁺`, r`H⁺ in plasma is fully buffered before it reaches the brain`],
     correctAnswer: 0,
@@ -290,7 +290,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`Low temperature and low 2,3-BPG both shift the O₂-hemoglobin curve to the left, which raises affinity: loading is easy but unloading in the tissues is impaired. Weak binding describes a right shift, the reverse of these conditions. Tight binding cannot also mean more release at the same tissue PO₂.`,
   },
-  [r`Hypoxic pulmonary {{c1::vasoconstriction}} diverts blood away from poorly ventilated alveoli — the opposite of systemic vessels' response to hypoxia.`]: {
+  [r`Hypoxic pulmonary {{c1::vasoconstriction}} diverts blood away from poorly ventilated alveoli; the opposite of systemic vessels' response to hypoxia.`]: {
     question: r`A patient has pneumonia that fills one lobe with fluid. A drug that abolishes hypoxic pulmonary vasoconstriction is given. What happens to arterial PO₂?`,
     options: [r`It rises, because more blood flows through the unventilated lobe`, r`It falls, because less blood flows through the unventilated lobe`, r`It falls, because more blood flows through the unventilated lobe`, r`It rises, because less blood flows through the ventilated lobes`],
     correctAnswer: 2,
@@ -374,7 +374,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`CO₂ is about 20 times more soluble than O₂, so it crosses a thickened barrier with little trouble while O₂ transfer suffers. The hypoxemia stimulates hyperventilation, which blows off extra CO₂. Trapped CO₂ or tired muscles would raise PCO₂, which happens only late, and compensation for metabolic alkalosis would also raise it.`,
   },
-  [r`By the alveolar gas equation, alveolar $PO_2$ falls whenever alveolar {{c1::$PCO_2$}} rises, since $P_AO_2 = P_IO_2 - PCO_2/R$.`]: {
+  [r`By the alveolar gas equation, alveolar $PO_2$ falls whenever alveolar {{c1::$PCO_2$}} rises, by that rise divided by the respiratory quotient R.`]: {
     question: r`After a sedative overdose, a patient breathing room air at sea level has an alveolar PCO₂ of 60 mmHg. Inspired PO₂ is 150 mmHg and R is 0.8. What is the alveolar PO₂?`,
     options: [r`About 90 mmHg, from 150 − 60 only`, r`About 102 mmHg, from 150 − 60 × 0.8`, r`About 100 mmHg, as it ignores PCO₂`, r`About 75 mmHg, from 150 − 60/0.8`],
     correctAnswer: 3,

@@ -36,8 +36,8 @@
   "why": "2^n stereoisomer count with the meso exception appears nearly every year"
  },
  {
-  "front": "A racemic mixture can be separated by:",
-  "fp": "bcd0b1663edc",
+  "front": "How can a racemic mixture be separated?",
+  "fp": "7f09f0a496f8",
   "yield": "MEDIUM",
   "why": "Short restatement of the classical-resolution card"
  },
@@ -48,8 +48,8 @@
   "why": "Optical purity = ee, a second worked ee example; the 50% ee card covers the composition step"
  },
  {
-  "front": "A solution with 50% enantiomeric excess contains:",
-  "fp": "0131b1b8cde6",
+  "front": "What composition does a solution with 50% enantiomeric excess have?",
+  "fp": "1db9f1298da4",
   "yield": "HIGH",
   "why": "ee to enantiomer composition is a standard calculation"
  },
@@ -90,8 +90,8 @@
   "why": "Three sources of a zero polarimeter reading is asked almost every year"
  },
  {
-  "front": "Anomers are a special case of:",
-  "fp": "5d3d141e240e",
+  "front": "Anomers are a special case of what type of stereoisomer?",
+  "fp": "32bea961dbed",
   "yield": "MEDIUM",
   "why": "Restates the epimer/anomer definition card"
  },
@@ -126,8 +126,8 @@
   "why": "Conformers interconvert at RT; conformations are on the outline"
  },
  {
-  "front": "Constitutional isomers differ in {{c1::connectivity}}; stereoisomers share connectivity and differ in {{c2::spatial arrangement}}.",
-  "fp": "1867dd52d95b",
+  "front": "Constitutional isomers differ in {{c1::connectivity}}; stereoisomers have identical atom-to-atom bonding and differ in {{c2::spatial arrangement}}.",
+  "fp": "427471215811",
   "yield": "ULTRA_HIGH",
   "why": "Constitutional vs stereoisomer is the first split on any isomer question"
  },
@@ -186,8 +186,8 @@
   "why": "Geologic racemization dating is trivia; the enolate mechanism card covers the chemistry"
  },
  {
-  "front": "Glucose and mannose differ at C2 only, making them:",
-  "fp": "831f74201f24",
+  "front": "Glucose and mannose differ at C2 only. What is the relationship between them?",
+  "fp": "aedfc52e4f3a",
   "yield": "HIGH",
   "why": "Glucose/mannose C2 epimers is a stock example question"
  },
@@ -205,7 +205,7 @@
  },
  {
   "front": "How many stereoisomers can $n$ stereocenters produce?",
-  "fp": "27bc75cba4a2",
+  "fp": "1731bb020f08",
   "yield": "LOW",
   "why": "Near-restatement of the 2^n cloze card"
  },
@@ -240,8 +240,8 @@
   "why": "Fischer-specific application of the reverse-when-toward-viewer rule"
  },
  {
-  "front": "Optical rotation of a racemic mixture is:",
-  "fp": "7119ebb62e8d",
+  "front": "What is the optical rotation of a racemic mixture?",
+  "fp": "30b8bbc7dd42",
   "yield": "LOW",
   "why": "Restates the racemic mixture definition card"
  },
@@ -282,8 +282,8 @@
   "why": "Specific rotation equation is used in optical activity calculations"
  },
  {
-  "front": "Sugars differing at exactly one carbon are {{c1::epimers}}; if that carbon is the anomeric carbon they are {{c2::anomers}}.",
-  "fp": "7f911e898f0c",
+  "front": "Sugars differing at exactly one carbon are {{c1::epimers}}; if that carbon is the former carbonyl carbon of the ring form, they are {{c2::anomers}}.",
+  "fp": "a53f1987e87c",
   "yield": "HIGH",
   "why": "Epimer vs anomer applied to sugars"
  },
@@ -355,7 +355,7 @@
  },
  {
   "front": "What is the relationship between (R)-2-bromobutane and (S)-2-bromobutane?",
-  "fp": "44b6398ee0c0",
+  "fp": "6dd79d320bf8",
   "yield": "MEDIUM",
   "why": "Trivial application of the enantiomer definition"
  },

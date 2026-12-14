@@ -289,7 +289,7 @@ export const variants: Record<string, CardCheckVariants> = {
       },
       {
         question: r`Both legs of a right triangle are tripled. By what factor does the hypotenuse change?`,
-        options: [r`3`, r`9`, r`$\sqrt{3}$`, r`6`],
+        options: [r`$3$`, r`$9$`, r`$\sqrt{3}$`, r`$6$`],
         correctAnswer: 0,
         explanation: r`With legs $3a$ and $3b$, the hypotenuse is $\sqrt{9a^2 + 9b^2} = 3\sqrt{a^2 + b^2}$, so it triples. 9 is the factor for the squares, $\sqrt{3}$ takes the root of the 3, and 6 adds the two factors of 3.`,
       },
@@ -341,7 +341,7 @@ export const variants: Record<string, CardCheckVariants> = {
     more: [
       {
         question: r`A box is 2 feet long, 3 feet wide and 6 feet tall. How long is a straight rod from one bottom corner to the opposite top corner, in feet?`,
-        options: [r`11`, r`7`, r`$\sqrt{13}$`, r`49`],
+        options: [r`$11$`, r`$7$`, r`$\sqrt{13}$`, r`$49$`],
         correctAnswer: 1,
         explanation: r`Chain two right triangles. The bottom diagonal is $\sqrt{4 + 9} = \sqrt{13}$. That diagonal and the 6-foot height are the legs of the second triangle: $\sqrt{13 + 36} = \sqrt{49} = 7$. $\sqrt{13}$ stops after the first triangle, 49 forgets the last root, and 11 adds the three edges.`,
       },
@@ -371,7 +371,7 @@ export const variants: Record<string, CardCheckVariants> = {
       },
       {
         question: r`An isosceles trapezoid has parallel sides of 10 and 22, and each of the other two sides is 10. What is the height of the trapezoid?`,
-        options: [r`6`, r`12`, r`8`, r`$2\sqrt{34}$`],
+        options: [r`$6$`, r`$12$`, r`$8$`, r`$2\sqrt{34}$`],
         correctAnswer: 2,
         explanation: r`Dropping a height from each end of the shorter side leaves two right triangles at the ends, each with a base of $(22 - 10) \div 2 = 6$ and a hypotenuse of 10. The height is $\sqrt{100 - 36} = 8$. 6 is the base of an end triangle, 12 forgets to split it, and $2\sqrt{34}$ adds the squares.`,
       },

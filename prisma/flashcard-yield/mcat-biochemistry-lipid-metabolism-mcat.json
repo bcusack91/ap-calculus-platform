@@ -7,7 +7,7 @@
  },
  {
   "front": "{{c1::Phospholipase $A_2$}} frees arachidonate; {{c2::COX}} yields prostaglandins/thromboxanes, {{c3::lipoxygenase}} yields leukotrienes.",
-  "fp": "872674652bbb",
+  "fp": "3106475ebfa1",
   "yield": "MEDIUM",
   "why": "Eicosanoid branches (COX vs lipoxygenase): common passage context"
  },
@@ -48,8 +48,8 @@
   "why": "ATP per beta-oxidation cycle: used in yield calculations"
  },
  {
-  "front": "Beta-oxidation of fatty acids produces:",
-  "fp": "c230f1905d9f",
+  "front": "Which three products does beta-oxidation of fatty acids produce?",
+  "fp": "6286cc2ef8d4",
   "yield": "LOW",
   "why": "Restates the fuller 'What is beta-oxidation?' card that lists the same products"
  },
@@ -61,19 +61,19 @@
  },
  {
   "front": "Carnitine shuttle order: {{c1::CPT-1}} (outer membrane), {{c2::translocase}}, then {{c3::CPT-2}} regenerating acyl-CoA in the matrix.",
-  "fp": "a562f70652eb",
+  "fp": "60bb3ba1c939",
   "yield": "ULTRA_HIGH",
   "why": "Carnitine shuttle CPT-1/translocase/CPT-2: asked on essentially every exam"
  },
  {
-  "front": "Cholesterol in the plasma membrane:",
-  "fp": "606cce6f3724",
+  "front": "How does cholesterol in the plasma membrane affect membrane fluidity?",
+  "fp": "9eef592e7e5a",
   "yield": "ULTRA_HIGH",
   "why": "Cholesterol buffers membrane fluidity: perennial discrete"
  },
  {
   "front": "Chylomicrons: {{c1::apoB-48}} structural, {{c2::apoC-II}} activates LPL, {{c3::apoE}} mediates remnant uptake.",
-  "fp": "5e5f56a0d08d",
+  "fp": "513fe078bd17",
   "yield": "HIGH",
   "why": "Chylomicron apoB-48, apoC-II, apoE roles: commonly tested lipoprotein facts"
  },
@@ -109,7 +109,7 @@
  },
  {
   "front": "FA synthesis: {{c1::cytosol}}, {{c2::NADPH}}, ACP carrier; beta-oxidation: {{c3::mitochondria}}, FAD/$NAD^+$, CoA carrier.",
-  "fp": "fc7eba2ad18b",
+  "fp": "153249d6dd9a",
   "yield": "ULTRA_HIGH",
   "why": "FA synthesis vs beta-oxidation compartment/carrier/redox contrast: tested every year"
  },
@@ -151,7 +151,7 @@
  },
  {
   "front": "How does the SREBP-SCAP-Insig system sense cholesterol levels?",
-  "fp": "4e74497cf0f9",
+  "fp": "b03a707120e1",
   "yield": "LOW",
   "why": "SREBP-SCAP-Insig trafficking is molecular detail beyond the outline"
  },
@@ -163,7 +163,7 @@
  },
  {
   "front": "In HDL, {{c1::LCAT}} (apoA-I-activated) esterifies cholesterol; {{c2::CETP}} trades cholesteryl esters to apoB particles.",
-  "fp": "c333b3d1b196",
+  "fp": "93566c31ca7f",
   "yield": "MEDIUM",
   "why": "LCAT/CETP in HDL maturation: secondary lipoprotein detail"
  },
@@ -174,14 +174,14 @@
   "why": "Insulin induction of adipose LPL and apoC-II: supporting detail on LPL/HSL card"
  },
  {
-  "front": "Insulin promotes lipid storage by:",
-  "fp": "ca45c3a1568a",
+  "front": "Through which enzyme effects does insulin promote lipid storage?",
+  "fp": "a04d82f1fc63",
   "yield": "ULTRA_HIGH",
   "why": "Insulin activates LPL and inhibits HSL: core hormonal control tested every year"
  },
  {
   "front": "Ketogenesis occurs only in {{c1::liver mitochondria}}, with {{c2::mitochondrial HMG-CoA synthase}} as the rate-limiting enzyme.",
-  "fp": "c338b2a1ee7a",
+  "fp": "9c63f4a30a74",
   "yield": "MEDIUM",
   "why": "Mitochondrial HMG-CoA synthase as rate-limiting: named machinery behind ketone cards"
  },
@@ -199,13 +199,13 @@
  },
  {
   "front": "Mechanistically, why does fasting (or diabetic) liver divert acetyl-CoA into ketones rather than the TCA cycle?",
-  "fp": "4ee87c6252a6",
+  "fp": "1e44931511f8",
   "yield": "ULTRA_HIGH",
   "why": "OAA depletion diverting acetyl-CoA to ketones: the fasting reasoning step every year"
  },
  {
   "front": "Mitochondrial acetyl-CoA reaches the cytosol for fatty acid synthesis as {{c1::citrate}}, cleaved there by {{c2::ATP-citrate lyase}}.",
-  "fp": "676422c8d4a7",
+  "fp": "398cf1657d70",
   "yield": "HIGH",
   "why": "Citrate shuttle and ATP-citrate lyase moving acetyl-CoA to cytosol: commonly tested"
  },
@@ -234,20 +234,20 @@
   "why": "NADPH per elongation and palmitate as FAS product: feed standard calculations"
  },
  {
-  "front": "Phospholipids are amphipathic, meaning they have:",
-  "fp": "4e659b583736",
+  "front": "What structural feature makes phospholipids amphipathic?",
+  "fp": "7a683701b9c1",
   "yield": "HIGH",
   "why": "Amphipathic phospholipids forming bilayers: basic fact seen on most exams"
  },
  {
   "front": "Sphingolipids share a {{c1::ceramide}} core: + phosphocholine = {{c2::sphingomyelin}}; + sialylated sugars = {{c3::gangliosides}}.",
-  "fp": "aa941d51f1ae",
+  "fp": "c1af2514dff4",
   "yield": "MEDIUM",
   "why": "Sphingolipid classes on a ceramide core: secondary lipid structure detail"
  },
  {
-  "front": "Statins raise {{c1::SREBP-2}} activity in hepatocytes, upregulating {{c2::LDL receptors}} — the main mechanism lowering plasma LDL.",
-  "fp": "5489cbb9eaac",
+  "front": "Statins raise {{c1::SREBP-2}} activity in hepatocytes, upregulating {{c2::LDL receptors}}; the main mechanism lowering plasma LDL.",
+  "fp": "67a84d467214",
   "yield": "MEDIUM",
   "why": "Statin LDL-receptor upregulation via SREBP-2: common passage context"
  },
@@ -259,7 +259,7 @@
  },
  {
   "front": "Summarize insulin's coordinated lipid actions in the fed state versus the counter-regulatory fasting pattern.",
-  "fp": "c0e68d6dbcaf",
+  "fp": "cc8080e179e2",
   "yield": "ULTRA_HIGH",
   "why": "Fed vs fasting coordination of lipid pathways: integration asked every year"
  },
@@ -271,7 +271,7 @@
  },
  {
   "front": "The {{c1::beta-hydroxybutyrate}}/acetoacetate ratio mirrors mitochondrial {{c2::NADH}}; {{c3::acetone}} is exhaled unmetabolized.",
-  "fp": "a06e6f400773",
+  "fp": "2c46c34a9d16",
   "yield": "MEDIUM",
   "why": "BHB/acetoacetate ratio as NADH readout: supporting ketone detail"
  },
@@ -282,26 +282,26 @@
   "why": "Cholesterol cannot be catabolized; its fates: useful secondary knowledge"
  },
  {
-  "front": "The Friedewald estimate is LDL = total cholesterol - HDL - {{c1::triglycerides}}/5, and it fails once triglycerides exceed about {{c2::400}} mg/dL.",
-  "fp": "579b5e0ebfa1",
+  "front": "The Friedewald estimate is LDL = total cholesterol - HDL - {{c1::triglycerides}}/5, and it fails once that lipid exceeds about {{c2::400}} mg/dL.",
+  "fp": "c5727e266c3d",
   "yield": "LOW",
   "why": "Friedewald equation is clinical lab trivia"
  },
  {
-  "front": "The primary product released in each cycle of beta-oxidation is:",
-  "fp": "a70657106377",
+  "front": "What is the primary product released in each cycle of beta-oxidation?",
+  "fp": "7eefcb0a3e59",
   "yield": "LOW",
   "why": "Restates the acetyl-CoA product already on the beta-oxidation cards"
  },
  {
   "front": "Trace the VLDL to LDL conversion: what is removed, what remains, and which apolipoprotein persists throughout?",
-  "fp": "66a8da73b691",
+  "fp": "4f34b7cc6213",
   "yield": "HIGH",
   "why": "VLDL to IDL to LDL with persistent apoB-100: core lipoprotein transport"
  },
  {
-  "front": "Trans fats are harmful partly because they:",
-  "fp": "1204d7a64179",
+  "front": "What effect do trans fats have on LDL and HDL levels?",
+  "fp": "82cc19e3e793",
   "yield": "LOW",
   "why": "Trans fat LDL/HDL effect is nutrition trivia"
  },
@@ -337,7 +337,7 @@
  },
  {
   "front": "What two extra enzymes are needed to beta-oxidize unsaturated fatty acids, and what is the energetic consequence?",
-  "fp": "a3f8e81e42c4",
+  "fp": "ca2902d445ae",
   "yield": "MEDIUM",
   "why": "Unsaturated FA oxidation losing one FADH2: plausible calculation second step"
  },
@@ -397,13 +397,13 @@
  },
  {
   "front": "Why is complete oxidation of palmitate worth roughly 106 ATP, and what activation cost is already subtracted?",
-  "fp": "741870344a6c",
+  "fp": "8e517901369a",
   "yield": "LOW",
   "why": "Restates the palmitate ATP yield card; activation cost is in its answer"
  },
  {
   "front": "Why must adipose tissue obtain glycerol 3-phosphate from glucose (or glyceroneogenesis) to re-esterify fatty acids?",
-  "fp": "b8c87b31054f",
+  "fp": "84a69bcde8a7",
   "yield": "MEDIUM",
   "why": "Adipose lacking glycerol kinase: classic secondary fact"
  }

@@ -7,13 +7,13 @@
  },
  {
   "front": "{{c1::Role conflict}} is tension between roles of two different statuses; {{c2::role strain}} is tension among expectations within a single role.",
-  "fp": "ff9af9adf427",
+  "fp": "d60661a1654d",
   "yield": "ULTRA_HIGH",
   "why": "Role conflict vs role strain is tested on essentially every administration"
  },
  {
-  "front": "{{c1::Role exit}} is disengaging from a central role and rebuilding identity — retiring, leaving a religious order, divorcing.",
-  "fp": "463fc40f4a4d",
+  "front": "{{c1::Role exit}} is disengaging from a central role and rebuilding identity; retiring, leaving a religious order, divorcing.",
+  "fp": "6bf048dbe36e",
   "yield": "HIGH",
   "why": "Role exit is named on the 8C outline; appears as a discrete"
  },
@@ -31,25 +31,25 @@
  },
  {
   "front": "A {{c1::dyad}} (Simmel) is the most intimate, least stable group; adding a member creates a {{c2::triad}}, allowing mediation and coalitions.",
-  "fp": "990259c73c4d",
+  "fp": "3a8abfc517d5",
   "yield": "HIGH",
   "why": "Simmel dyad/triad stability is a common group-size discrete"
  },
  {
-  "front": "A {{c1::master status}} overrides all others in how one is perceived — 'ex-convict', 'blind', 'celebrity', often 'physician'.",
-  "fp": "e4d0e9348472",
+  "front": "A {{c1::master status}} overrides all others in how one is perceived; 'ex-convict', 'blind', 'celebrity', often 'physician'.",
+  "fp": "e782c5269ee8",
   "yield": "ULTRA_HIGH",
   "why": "Master status is foundational 8C status vocabulary tested every year"
  },
  {
   "front": "A {{c1::primary}} group (Cooley) has intimate, enduring bonds valued in themselves (family); a {{c2::secondary}} group is impersonal and goal-directed.",
-  "fp": "e1a8c9bdfc03",
+  "fp": "f25dbef5f4b4",
   "yield": "ULTRA_HIGH",
   "why": "Primary vs secondary group is core 8C, tested every administration"
  },
  {
   "front": "A {{c1::reference}} group supplies the standards we use to evaluate ourselves, e.g., a premed measuring against admitted medical students.",
-  "fp": "468ea7714b39",
+  "fp": "2fd6d43da78e",
   "yield": "ULTRA_HIGH",
   "why": "Reference group is core 8C and underlies relative deprivation questions"
  },
@@ -67,7 +67,7 @@
  },
  {
   "front": "An {{c1::ascribed}} status is assigned involuntarily (race, sex, birth cohort); an {{c2::achieved}} status is earned (physician, felon, spouse).",
-  "fp": "f1b3e5ce8b49",
+  "fp": "b96cbda505aa",
   "yield": "ULTRA_HIGH",
   "why": "Ascribed vs achieved status is foundational 8C, tested every year"
  },
@@ -79,7 +79,7 @@
  },
  {
   "front": "Compare authoritarian, democratic, and laissez-faire leadership styles.",
-  "fp": "eee8cb48d249",
+  "fp": "fb3e0b17ea4c",
   "yield": "MEDIUM",
   "why": "Leadership styles are off-outline prep content; skippable"
  },
@@ -91,7 +91,7 @@
  },
  {
   "front": "Contrast Gemeinschaft and Gesellschaft (Tonnies).",
-  "fp": "91c98cc0f1d4",
+  "fp": "37c148041ddf",
   "yield": "MEDIUM",
   "why": "Tonnies is off-outline; useful parallel to primary/secondary groups"
  },
@@ -138,8 +138,8 @@
   "why": "Applied diffusion of responsibility/social loafing; scenario-style testing"
  },
  {
-  "front": "In Milgram's studies, obedience DECREASED when:",
-  "fp": "150593249176",
+  "front": "In Milgram's studies, under what conditions did obedience DECREASE?",
+  "fp": "b589332a681a",
   "yield": "HIGH",
   "why": "Milgram variations (proximity, authority distance) are frequently tested"
  },
@@ -150,8 +150,8 @@
   "why": "Janis's specific remedy list is detail beyond the groupthink concept"
  },
  {
-  "front": "Social loafing is:",
-  "fp": "aa001000bbbb",
+  "front": "What is social loafing?",
+  "fp": "72484789520a",
   "yield": "LOW",
   "why": "Restates social loafing card (9)"
  },
@@ -169,7 +169,7 @@
  },
  {
   "front": "What is group polarization?",
-  "fp": "3f5186395c8b",
+  "fp": "3e3547f2437d",
   "yield": "ULTRA_HIGH",
   "why": "Group polarization is named on 7B and tested every year"
  },

@@ -216,7 +216,7 @@ export const variants: Record<string, CardCheckVariants> = {
       },
     ],
   },
-  [r`Conductance is $G =$ {{c1::$1/R$}}, measured in siemens, and for resistors in parallel the {{c2::conductances}} add.`]: {
+  [r`The quantity $G =$ {{c1::$1/R$}} is measured in siemens, and for resistors in parallel the {{c2::conductances}} add.`]: {
     kind: 'calc',
     more: [
       {
@@ -619,7 +619,7 @@ export const variants: Record<string, CardCheckVariants> = {
       },
     ],
   },
-  [r`A short circuit is dangerous because:`]: {
+  [r`Why is a short circuit dangerous?`]: {
     kind: 'concept',
     more: [
       {
@@ -636,7 +636,7 @@ export const variants: Record<string, CardCheckVariants> = {
       },
     ],
   },
-  [r`Two 6 Ω resistors in series give:`]: {
+  [r`What is the equivalent resistance of two 6 Ω resistors in series?`]: {
     kind: 'calc',
     more: [
       {

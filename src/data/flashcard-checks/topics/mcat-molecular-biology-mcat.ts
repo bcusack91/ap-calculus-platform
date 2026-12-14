@@ -96,7 +96,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 2,
     explanation: r`A heritable change in expression with no change in sequence is epigenetic, and the silencing marks are DNA methylation together with loss of histone acetylation. Unmethylated DNA and acetylated histones are the marks of an active promoter, so any option containing either one describes a partly or fully open state.`,
   },
-  [r`Gap junctions permit:`]: {
+  [r`What do gap junctions allow to pass between adjacent cells?`]: {
     question: r`A small fluorescent dye (about 400 Da) is injected into one heart muscle cell. Within seconds it appears in the neighboring cells, although none is found in the fluid between cells. An injected 50 kDa protein does not spread. Which structures carried the dye?`,
     options: [
       r`Tight junctions`,
@@ -107,7 +107,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 3,
     explanation: r`Gap junctions are channels that join the cytoplasm of adjacent cells and pass ions and small molecules but not proteins, which is also how heart cells are electrically coupled. Tight junctions seal the space between cells, while desmosomes and hemidesmosomes are mechanical anchors, and none of these gives a cell-to-cell passage.`,
   },
-  [r`Alternative splicing allows one gene to:`]: {
+  [r`What does alternative splicing allow a single gene to produce?`]: {
     question: r`A gene has exons 1 to 5. Exons 1, 2 and 5 are always included in the mRNA. Exons 3 and 4 can each be included or skipped, independently of each other. How many different mature mRNAs can this one gene produce?`,
     options: [
       r`4 different mRNAs`,
@@ -118,7 +118,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`Two optional exons with two choices each give 2 × 2 = 4 combinations: both in, only exon 3, only exon 4, or neither, so one gene yields four isoforms. The answer 2 counts only one optional exon, 5 counts the exons instead of the combinations, and 8 treats a third exon as optional.`,
   },
-  [r`Order the secretory pathway correctly:`]: {
+  [r`What is the correct order of steps in the secretory pathway, from synthesis to the cell membrane?`]: {
     question: r`In a mutant cell, vesicles cannot bud from the trans face of the Golgi. Everything earlier in the pathway works. What happens to a newly made protein that is normally secreted?`,
     options: [
       r`It builds up in the rough ER and is not secreted`,
@@ -129,7 +129,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 2,
     explanation: r`Secreted proteins travel from the rough ER to the Golgi and leave the trans face in vesicles bound for the membrane, so a block at the trans face traps them in the Golgi. They do not stall in the ER because ER-to-Golgi transport still works, they never enter the cytosol, and there is no route from the ER straight to the surface.`,
   },
-  [r`Homologous chromosomes differ from sister chromatids in that homologs:`]: {
+  [r`How do homologous chromosomes differ from sister chromatids in their origin and allele content?`]: {
     question: r`A woman is heterozygous for a gene on chromosome 7, with alleles named M and N. In one of her cells in G2, a chromatid of the paternal chromosome 7 carries allele M. Barring mutation and crossing over, which alleles are on its sister chromatid and on the homologous chromosome 7?`,
     options: [
       r`Sister chromatid: N; homologous chromosome: M`,
@@ -140,7 +140,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 1,
     explanation: r`Sister chromatids are identical copies made by replication, so the sister also carries M. The homolog came from the other parent and, in a heterozygote, carries the other allele, N. The options that put N on the sister or M on the homolog mix up these two relationships.`,
   },
-  [r`Prokaryotes lack:`]: {
+  [r`What defining structure that eukaryotes have do prokaryotes lack?`]: {
     question: r`An electron micrograph shows a cell with a cell wall, ribosomes, and a circular chromosome lying in a region with no membrane around it. Which statement is expected to be true of this cell?`,
     options: [
       r`Ribosomes can start translating an mRNA while it is still being made`,
@@ -283,7 +283,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 3,
     explanation: r`Human telomeres are TTAGGG repeats that end in a single-stranded 3' overhang, so the probe must be the antiparallel complement, 5'-CCCTAA-3'. A TTAGGG probe has the same sequence as the tail and cannot pair with it, and the overhang is at the 3' end, not the 5' end.`,
   },
-  [r`{{c1::Photolyase}} uses visible-light energy to directly reverse pyrimidine dimers — and humans lack it.`]: {
+  [r`{{c1::Photolyase}} uses visible-light energy to directly reverse pyrimidine dimers, and humans lack it.`]: {
     question: r`UV-irradiated E. coli survive much better if they are then kept in visible light instead of in the dark. Human cells given the same treatment survive equally poorly in light and in dark. What explains the difference?`,
     options: [
       r`Human cells have photolyase, which E. coli lacks`,
@@ -459,7 +459,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 3,
     explanation: r`A base is joined to its sugar by a beta-N-glycosidic bond at C1', and a purine such as guanine attaches through N9, so depurination breaks the N9 to C1' bond and leaves an abasic site. Pyrimidines are the bases that attach through N1, C2' is not the attachment carbon, and breaking a phosphodiester bond would cut the backbone.`,
   },
-  [r`Denaturing DNA increases its UV absorbance at 260 nm — the {{c1::hyperchromic}} effect.`]: {
+  [r`Denaturing DNA increases its UV absorbance at 260 nm: the {{c1::hyperchromic}} effect.`]: {
     question: r`A solution of double-stranded DNA is heated from 25°C to 95°C and then cooled slowly back to 25°C. How does its absorbance at 260 nm change?`,
     options: [
       r`It rises on heating, then falls as strands reanneal`,
@@ -668,7 +668,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 1,
     explanation: r`The gene is silenced epigenetically by promoter hypermethylation, so blocking DNA methyltransferases (as azacitidine does) lets the methylation fade over divisions and the gene reactivate. Inhibiting acetyltransferases or activating deacetylases would remove acetyl marks and deepen the silencing, and a topoisomerase inhibitor damages DNA without touching methylation.`,
   },
-  [r`Spontaneous deamination of cytosine yields {{c1::uracil}}, which is recognized as foreign and excised, explaining why DNA uses thymine instead of uracil.`]: {
+  [r`Spontaneous deamination of cytosine yields {{c1::uracil}}, which is recognized as foreign and excised, explaining why DNA uses thymine instead of this base.`]: {
     question: r`A cytosine in a DNA strand spontaneously loses its amino group, and the lesion escapes repair. What now sits at that position, and how will it behave when the strand is next copied?`,
     options: [
       r`A thymine, which will pair with a guanine`,

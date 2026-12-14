@@ -2,7 +2,7 @@
  {
   "topicSlug": "differential-equations-calcab",
   "front": "How do you solve the separable differential equation $\\frac{dy}{dx} = ky$?",
-  "back": "Separate the variables and integrate: $\\int \\frac{1}{y}\\,dy = \\int k\\,dx$ gives $\\ln|y| = kx + C$, so $y = Ae^{kx}$ — growth if $k > 0$, decay if $k < 0$. Use the initial condition to find $A$.",
+  "back": "Separate the variables and integrate: $\\int \\frac{1}{y}\\,dy = \\int k\\,dx$ gives $\\ln|y| = kx + C$, so $y = Ae^{kx}$; growth if $k > 0$, decay if $k < 0$. Use the initial condition to find $A$.",
   "hint": "Separate, integrate, then exponentiate"
  },
  {
@@ -48,7 +48,7 @@
  {
   "topicSlug": "exponential-models-calcab",
   "front": "Which differential equation models exponential growth or decay, and what is its solution?",
-  "back": "$\\frac{dy}{dt} = ky$ — the rate of change is proportional to the amount present — with solution $y = y_0e^{kt}$. For $y_0 > 0$, $k > 0$ gives growth and $k < 0$ gives decay.",
+  "back": "$\\frac{dy}{dt} = ky$ (the rate of change is proportional to the amount present) with solution $y = y_0e^{kt}$. For $y_0 > 0$, $k > 0$ gives growth and $k < 0$ gives decay.",
   "hint": "Rate proportional to the amount"
  }
 ]

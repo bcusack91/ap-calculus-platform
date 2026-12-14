@@ -80,13 +80,13 @@ export const checks: Record<string, CardCheck> = {
     question: r`A charged oil droplet moves between two points near a charged plate, and the electric potential energy rises from 2.0 × 10⁻⁶ J to 5.0 × 10⁻⁶ J. How much work does the electric field do on the droplet?`,
     options: [r`+3.0 × 10⁻⁶ J`, r`−3.0 × 10⁻⁶ J`, r`+5.0 × 10⁻⁶ J`, r`−7.0 × 10⁻⁶ J`],
     correctAnswer: 1,
-    explanation: r`ΔU = 5.0 × 10⁻⁶ − 2.0 × 10⁻⁶ = +3.0 × 10⁻⁶ J, and W_field = −ΔU = −3.0 × 10⁻⁶ J: when U rises, the field does negative work. +3.0 × 10⁻⁶ J is ΔU itself, the work an outside agent would do, not the field's. +5.0 × 10⁻⁶ J is the final U, and −7.0 × 10⁻⁶ J adds the two energies instead of subtracting.`,
+    explanation: r`ΔU = 5.0 × 10⁻⁶ − 2.0 × 10⁻⁶ = +3.0 × 10⁻⁶ J, and $W_{\text{field}}$ = −ΔU = −3.0 × 10⁻⁶ J: when U rises, the field does negative work. +3.0 × 10⁻⁶ J is ΔU itself, the work an outside agent would do, not the field's. +5.0 × 10⁻⁶ J is the final U, and −7.0 × 10⁻⁶ J adds the two energies instead of subtracting.`,
   },
   [r`How much work do you do moving a charge slowly, with no change in its kinetic energy?`]: {
     question: r`A technician slowly pulls a +4.0 μC charge away from a fixed −2.0 μC charge, from 0.20 m apart to 0.60 m apart, so its kinetic energy does not change. How much work does she do? (k = 9.0 × 10⁹ N·m²/C²)`,
     options: [r`+0.24 J`, r`−0.24 J`, r`−0.12 J`, r`+0.48 J`],
     correctAnswer: 0,
-    explanation: r`U_i = (9.0 × 10⁹)(4.0 × 10⁻⁶)(−2.0 × 10⁻⁶)/0.20 = −0.36 J and U_f = −0.072/0.60 = −0.12 J, so ΔU = +0.24 J and W_you = +ΔU = +0.24 J. −0.24 J is the field's work, not hers. −0.12 J is the final U, and +0.48 J adds the sizes of the two energies instead of subtracting.`,
+    explanation: r`$U_i$ = (9.0 × 10⁹)(4.0 × 10⁻⁶)(−2.0 × 10⁻⁶)/0.20 = −0.36 J and $U_f$ = −0.072/0.60 = −0.12 J, so ΔU = +0.24 J and $W_{\text{you}}$ = +ΔU = +0.24 J. −0.24 J is the field's work, not hers. −0.12 J is the final U, and +0.48 J adds the sizes of the two energies instead of subtracting.`,
   },
   [r`How do the potential energy and the force between two charges change when their separation is halved?`]: {
     question: r`Two ions attract each other with a force of 8.0 × 10⁻¹⁰ N, and the pair's electric potential energy is −6.0 × 10⁻¹⁹ J. The separation between them is doubled. What are the new potential energy and force?`,
@@ -116,13 +116,13 @@ export const checks: Record<string, CardCheck> = {
     question: r`In a particle trap, a +6.0 μC bead and a −2.0 μC bead are drawn from 0.40 m apart to 0.10 m apart. By how much does the electric potential energy of the two beads change? (k = 9.0 × 10⁹ N·m²/C²)`,
     options: [r`+0.81 J`, r`−1.08 J`, r`−0.81 J`, r`−1.35 J`],
     correctAnswer: 2,
-    explanation: r`With kq₁q₂ = (9.0 × 10⁹)(6.0 × 10⁻⁶)(−2.0 × 10⁻⁶) = −0.108 J·m, U_i = −0.108/0.40 = −0.27 J and U_f = −0.108/0.10 = −1.08 J, so ΔU = U_f − U_i = −1.08 − (−0.27) = −0.81 J. −1.08 J reports the final U instead of the change, +0.81 J subtracts in the wrong order, and −1.35 J adds the two energies.`,
+    explanation: r`With kq₁q₂ = (9.0 × 10⁹)(6.0 × 10⁻⁶)(−2.0 × 10⁻⁶) = −0.108 J·m, $U_i$ = −0.108/0.40 = −0.27 J and $U_f$ = −0.108/0.10 = −1.08 J, so ΔU = $U_f$ − $U_i$ = −1.08 − (−0.27) = −0.81 J. −1.08 J reports the final U instead of the change, +0.81 J subtracts in the wrong order, and −1.35 J adds the two energies.`,
   },
   [r`Two like charges are released from rest. How much kinetic energy do they have once they are far apart?`]: {
     question: r`Two charged dust grains carrying +3.0 μC and +2.0 μC are held 0.12 m apart in a vacuum chamber and then let go. What is their total kinetic energy once they are very far apart? (k = 9.0 × 10⁹ N·m²/C²)`,
     options: [r`0.45 J`, r`0.23 J`, r`0.90 J`, r`3.8 J`],
     correctAnswer: 0,
-    explanation: r`Far apart U = 0, so all of the starting energy becomes kinetic energy: KE_total = kq₁q₂/r = (9.0 × 10⁹)(6.0 × 10⁻¹²)/0.12 = 0.45 J. 0.23 J is only half of that, 0.90 J counts the pair's energy once for each grain, and 3.8 J divides by r².`,
+    explanation: r`Far apart U = 0, so all of the starting energy becomes kinetic energy: $\text{KE}_{\text{total}}$ = kq₁q₂/r = (9.0 × 10⁹)(6.0 × 10⁻¹²)/0.12 = 0.45 J. 0.23 J is only half of that, 0.90 J counts the pair's energy once for each grain, and 3.8 J divides by r².`,
   },
   [r`What is the method for the total potential energy of several charges?`]: {
     question: r`A simulation of a small ion cluster tracks 5 point charges. How many separate pairwise terms must the program sum to get the cluster's total electric potential energy?`,
@@ -143,7 +143,7 @@ export const checks: Record<string, CardCheck> = {
     explanation: r`A group's total potential energy equals the work needed to assemble it from far apart, so the +6.0 μJ group took the most positive work: its repulsions outweigh its attractions the most. The −8.0 μJ group has the largest size but is strongly bound, so assembling it took negative work. The +2.0 μJ and −1.0 μJ groups took less.`,
   },
   [r`What are the common traps in electric potential energy problems?`]: {
-    question: r`A student pushes two like charges slowly closer together. She finds U_initial = 0.20 J and U_final = 0.60 J, then reports that the electric field did +0.40 J of work. Which common trap did she fall into?`,
+    question: r`A student pushes two like charges slowly closer together. She finds $U_{\text{initial}}$ = 0.20 J and $U_{\text{final}}$ = 0.60 J, then reports that the electric field did +0.40 J of work. Which common trap did she fall into?`,
     options: [
       r`Reporting the final U instead of the change`,
       r`Dropping the sign of a negative charge`,
@@ -151,7 +151,7 @@ export const checks: Record<string, CardCheck> = {
       r`Dividing by r² instead of by r`,
     ],
     correctAnswer: 2,
-    explanation: r`ΔU = 0.60 − 0.20 = +0.40 J, so her own work is +0.40 J but the field's is W_field = −ΔU = −0.40 J: she gave the field her sign. She subtracted the two energies correctly, so she did not report the final U, and like charges with no negative sign leave none to drop. No distance enters this last step, so dividing by r² plays no part.`,
+    explanation: r`ΔU = 0.60 − 0.20 = +0.40 J, so her own work is +0.40 J but the field's is $W_{\text{field}}$ = −ΔU = −0.40 J: she gave the field her sign. She subtracted the two energies correctly, so she did not report the final U, and like charges with no negative sign leave none to drop. No distance enters this last step, so dividing by r² plays no part.`,
   },
   // Video 3
   [r`What symbol stands for electric potential, and what is its SI unit?`]: {
@@ -261,15 +261,15 @@ export const checks: Record<string, CardCheck> = {
     explanation: r`Every released charge moves toward lower potential energy, and for an electron U = qV with q negative, so U falls as V rises: it heads for the +500 V plate. Charges do not seek higher energy. A positive charge would move toward lower V, so not all charges move toward higher V. U is not fixed: it changes by q times the change in V.`,
   },
   [r`What happens to the potential difference between two points when the zero of potential is moved?`]: {
-    question: r`Measured from a lab's ground, point A of a circuit is at +9.0 V and point B is at +3.0 V. A technician then redefines point A as 0 V. What is the potential of B now, and what is V_A − V_B?`,
+    question: r`Measured from a lab's ground, point A of a circuit is at +9.0 V and point B is at +3.0 V. A technician then redefines point A as 0 V. What is the potential of B now, and what is $V_A$ − $V_B$?`,
     options: [
-      r`B is at +3.0 V, and V_A − V_B becomes −3.0 V`,
-      r`B is at +6.0 V, and V_A − V_B becomes −6.0 V`,
-      r`B is at −3.0 V, and V_A − V_B becomes 3.0 V`,
-      r`B is at −6.0 V, and V_A − V_B stays 6.0 V`,
+      r`B is at +3.0 V, and $V_A$ − $V_B$ becomes −3.0 V`,
+      r`B is at +6.0 V, and $V_A$ − $V_B$ becomes −6.0 V`,
+      r`B is at −3.0 V, and $V_A$ − $V_B$ becomes 3.0 V`,
+      r`B is at −6.0 V, and $V_A$ − $V_B$ stays 6.0 V`,
     ],
     correctAnswer: 3,
-    explanation: r`Moving the zero shifts every potential by the same 9.0 V, so B goes from +3.0 V to −6.0 V and V_A − V_B = 0 − (−6.0) = 6.0 V, unchanged. Keeping B at +3.0 V shifts only A. +6.0 V shifts B the wrong way, and −3.0 V gives a difference that changed, which never happens when only the reference moves.`,
+    explanation: r`Moving the zero shifts every potential by the same 9.0 V, so B goes from +3.0 V to −6.0 V and $V_A$ − $V_B$ = 0 − (−6.0) = 6.0 V, unchanged. Keeping B at +3.0 V shifts only A. +6.0 V shifts B the wrong way, and −3.0 V gives a difference that changed, which never happens when only the reference moves.`,
   },
   // Video 4
   [r`Finding the potential at a point P due to several charges, what distance goes into $V = kq/r$ for each charge?`]: {
@@ -624,7 +624,7 @@ export const checks: Record<string, CardCheck> = {
     question: r`A small ball carrying +3.0 μC is fired from far away straight at a fixed +5.0 μC charge with 0.27 J of kinetic energy. How close does it get to the fixed charge? (k = 9.0 × 10⁹ N·m²/C²)`,
     options: [r`0.71 m`, r`2.0 m`, r`0.25 m`, r`0.50 m`],
     correctAnswer: 3,
-    explanation: r`At closest approach all 0.27 J has become potential energy, so r_min = kq₁q₂/KE = (9.0 × 10⁹)(3.0 × 10⁻⁶)(5.0 × 10⁻⁶)/0.27 = 0.135/0.27 = 0.50 m. 0.71 m treats the energy as kq₁q₂/r², and 2.0 m divides the energy by kq₁q₂. 0.25 m uses twice the kinetic energy.`,
+    explanation: r`At closest approach all 0.27 J has become potential energy, so $r_{\text{min}}$ = kq₁q₂/KE = (9.0 × 10⁹)(3.0 × 10⁻⁶)(5.0 × 10⁻⁶)/0.27 = 0.135/0.27 = 0.50 m. 0.71 m treats the energy as kq₁q₂/r², and 2.0 m divides the energy by kq₁q₂. 0.25 m uses twice the kinetic energy.`,
   },
   [r`When should you use energy conservation instead of forces and kinematics for a moving charge?`]: {
     question: r`An electron leaves a plate at −200 V with 50 eV of kinetic energy and reaches a plate at +100 V. The gap between the plates is not given. Which method can give its arrival speed?`,
@@ -648,7 +648,7 @@ export const checks: Record<string, CardCheck> = {
     question: r`Two charged dust grains each have 4.0 μJ of kinetic energy. One grain is 9 times as massive as the other. How does the lighter grain's speed compare with the heavier grain's?`,
     options: [r`9 times as fast`, r`3 times as fast`, r`81 times as fast`, r`1/3 as fast`],
     correctAnswer: 1,
-    explanation: r`With the same kinetic energy, v = √(2KE/m) gives v_light/v_heavy = √(m_heavy/m_light) = √9 = 3. "9 times as fast" forgets the square root, and "81 times as fast" squares the mass ratio instead of rooting it. "1/3 as fast" turns the ratio upside down, as if the lighter grain were slower.`,
+    explanation: r`With the same kinetic energy, v = √(2KE/m) gives $v_{\text{light}}$/$v_{\text{heavy}}$ = √($m_{\text{heavy}}$/$m_{\text{light}}$) = √9 = 3. "9 times as fast" forgets the square root, and "81 times as fast" squares the mass ratio instead of rooting it. "1/3 as fast" turns the ratio upside down, as if the lighter grain were slower.`,
   },
   [r`The gap between two plates is doubled with the same voltage across them. How do the field, a released proton's kinetic energy and its final speed change?`]: {
     question: r`Two parallel plates have 600 V across them. The gap is cut from 3.0 cm to 1.0 cm with the voltage unchanged. A proton is released from rest at the positive plate. Compared with before, which statement is correct?`,
@@ -682,7 +682,7 @@ export const checks: Record<string, CardCheck> = {
     question: r`At the peak of an action potential the inside of a neuron is at +30 mV. A Na⁺ ion enters at that moment, moving from the outside at 0 V to the inside. What is the change in its electric potential energy? (e = 1.6 × 10⁻¹⁹ C)`,
     options: [r`−4.8 × 10⁻²¹ J`, r`+4.8 × 10⁻²¹ J`, r`+4.8 × 10⁻¹⁸ J`, r`−4.8 × 10⁻¹⁸ J`],
     correctAnswer: 1,
-    explanation: r`ΔV = V_final − V_initial = +0.030 − 0 = +0.030 V, so ΔU = qΔV = (+e)(+0.030 V) = +0.030 eV = +4.8 × 10⁻²¹ J: at this moment the positive ion climbs to higher potential. −4.8 × 10⁻²¹ J assumes Na⁺ entry always lowers U, as it does at rest. The two answers near 10⁻¹⁸ J use 30 V instead of 0.030 V.`,
+    explanation: r`ΔV = $V_{\text{final}}$ − $V_{\text{initial}}$ = +0.030 − 0 = +0.030 V, so ΔU = qΔV = (+e)(+0.030 V) = +0.030 eV = +4.8 × 10⁻²¹ J: at this moment the positive ion climbs to higher potential. −4.8 × 10⁻²¹ J assumes Na⁺ entry always lowers U, as it does at rest. The two answers near 10⁻¹⁸ J use 30 V instead of 0.030 V.`,
   },
   [r`Entering a resting neuron, which ions does the membrane field help, and which must get energy from elsewhere?`]: {
     question: r`In a resting neuron the inside is at −70 mV and the outside at 0 V. For which ion entering the cell does the membrane's electric field oppose the entry, so the energy must come from the ion's concentration gradient?`,

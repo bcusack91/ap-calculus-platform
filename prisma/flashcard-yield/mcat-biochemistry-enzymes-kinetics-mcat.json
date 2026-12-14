@@ -49,7 +49,7 @@
  },
  {
   "front": "An uncompetitive inhibitor produces {{c1::parallel}} lines on a Lineweaver-Burk plot.",
-  "fp": "2e73188a0bd8",
+  "fp": "0f8467d9592f",
   "yield": "ULTRA_HIGH",
   "why": "Uncompetitive parallel Lineweaver-Burk lines: recurring graph question"
  },
@@ -67,13 +67,13 @@
  },
  {
   "front": "At $[S] = 10K_m$, what fraction of $V_{max}$ is achieved?",
-  "fp": "1f857b224ff3",
+  "fp": "e775e5f59217",
   "yield": "ULTRA_HIGH",
   "why": "Fraction of Vmax at a multiple of Km: Michaelis-Menten calculation every year"
  },
  {
   "front": "At which substrate concentrations is an uncompetitive inhibitor most effective?",
-  "fp": "0c9256d7e475",
+  "fp": "406f305825d6",
   "yield": "HIGH",
   "why": "Uncompetitive inhibitors act at high [S]: commonly tested reasoning"
  },
@@ -115,25 +115,25 @@
  },
  {
   "front": "Enzyme classes: a kinase is a {{c1::transferase}}; a phosphatase is a {{c2::hydrolase}}.",
-  "fp": "0fdc6ecf6929",
+  "fp": "cc3bbf23b1cb",
   "yield": "ULTRA_HIGH",
   "why": "Kinase = transferase, phosphatase = hydrolase: tested every year"
  },
  {
   "front": "Enzyme X has $k_{cat}/K_m = 10^7$ for substrate A and $10^5$ for substrate B. What does this mean?",
-  "fp": "2058cfbe1046",
+  "fp": "6a00e83c37a2",
   "yield": "HIGH",
   "why": "kcat/Km as the specificity constant: comparison question"
  },
  {
   "front": "Hill coefficient: $n_H > 1$ means {{c1::positive cooperativity}}; $n_H < 1$ means {{c2::negative cooperativity}}; hemoglobin's is about {{c3::2.8}}.",
-  "fp": "2d350dc9b67c",
+  "fp": "e66bacc9c1d8",
   "yield": "HIGH",
   "why": "Hill coefficient >1 = positive cooperativity: commonly tested"
  },
  {
-  "front": "Homotropic vs heterotropic allosteric effectors — what distinguishes them?",
-  "fp": "960fbb59437e",
+  "front": "Homotropic vs heterotropic allosteric effectors: what distinguishes them?",
+  "fp": "7662cb86e73e",
   "yield": "MEDIUM",
   "why": "Homotropic vs heterotropic effectors: definition rarely asked"
  },
@@ -163,13 +163,13 @@
  },
  {
   "front": "How does an enzyme speed up a reaction, and what does it NOT change?",
-  "fp": "484fac54d4e5",
+  "fp": "5b770d157890",
   "yield": "ULTRA_HIGH",
   "why": "Enzymes lower Ea, do not change dG or Keq: foundational"
  },
  {
   "front": "How does an irreversible inhibitor like aspirin (on cyclooxygenase) appear kinetically?",
-  "fp": "b5a990248d91",
+  "fp": "9110db7a82e3",
   "yield": "HIGH",
   "why": "Irreversible inhibitor mimics noncompetitive kinetics: commonly tested"
  },
@@ -204,8 +204,8 @@
   "why": "LDH isozyme tissue distribution is clinical trivia"
  },
  {
-  "front": "Ligase vs lyase — the classic naming trap.",
-  "fp": "abb45bd7fbed",
+  "front": "Ligase vs lyase: the classic naming trap.",
+  "fp": "d7d7c5de9e9a",
   "yield": "HIGH",
   "why": "Ligase vs lyase distinction: enzyme classes are outline core"
  },
@@ -217,7 +217,7 @@
  },
  {
   "front": "Mechanistically, how does phosphorylation change an enzyme's activity?",
-  "fp": "a03f49ac1ff9",
+  "fp": "d50c006222fc",
   "yield": "MEDIUM",
   "why": "Mechanism of phosphorylation-based regulation: supporting detail"
  },
@@ -240,8 +240,8 @@
   "why": "Restates the mixed-inhibitor card"
  },
  {
-  "front": "NADH and NADPH absorb at {{c1::340}} nm while the oxidized forms do not, so a falling $A_{340}$ reports {{c2::oxidation}} of NADH.",
-  "fp": "555f2b307472",
+  "front": "NADH and NADPH absorb at {{c1::340}} nm while NAD$^+$ and NADP$^+$ do not, so a falling absorbance at that wavelength reports {{c2::oxidation}} of NADH.",
+  "fp": "70cea875d1b9",
   "yield": "HIGH",
   "why": "A340 NADH assay appears in many passages"
  },
@@ -294,8 +294,8 @@
   "why": "Reciprocal phosphorylation control: commonly tested regulation"
  },
  {
-  "front": "Serine proteases are irreversibly inhibited by {{c1::DIPF}}, which covalently modifies the active-site {{c2::serine}}.",
-  "fp": "fa6c2c0d7fd5",
+  "front": "Proteases such as trypsin and chymotrypsin are irreversibly inhibited by {{c1::DIPF}}, which covalently modifies the active-site {{c2::serine}}.",
+  "fp": "f958de302868",
   "yield": "LOW",
   "why": "DIPF reagent name is trivia; irreversible serine modification covered elsewhere"
  },
@@ -307,7 +307,7 @@
  },
  {
   "front": "Synthase vs synthetase: what is the difference?",
-  "fp": "aabfb6e3f1cd",
+  "fp": "518c06cb8bfb",
   "yield": "MEDIUM",
   "why": "Synthase vs synthetase naming: secondary distinction"
  },
@@ -355,7 +355,7 @@
  },
  {
   "front": "What is a zymogen, and why are digestive proteases made as zymogens?",
-  "fp": "bd3d41f98cef",
+  "fp": "b915b90c3562",
   "yield": "HIGH",
   "why": "Zymogens: named on the AAMC outline"
  },
@@ -367,7 +367,7 @@
  },
  {
   "front": "What is the difference between zero-order and first-order regions of an enzyme curve?",
-  "fp": "d3b7610698dc",
+  "fp": "f7aa08b6a452",
   "yield": "ULTRA_HIGH",
   "why": "First-order vs zero-order regions of the curve: foundational"
  },
@@ -391,7 +391,7 @@
  },
  {
   "front": "Why are transition-state analogs often far more potent inhibitors than substrate analogs?",
-  "fp": "b6d836087ef0",
+  "fp": "b9019046df25",
   "yield": "HIGH",
   "why": "Transition-state analog potency: commonly tested reasoning"
  },

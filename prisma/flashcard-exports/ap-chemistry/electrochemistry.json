@@ -7,7 +7,7 @@
  {
   "topicSlug": "electrolytic-cells-faraday",
   "front": "How does electroplating work?",
-  "back": "Coat object with metal. Anode: pure metal dissolves (M→M^n++ne⁻). Cathode: object gets plated (M^n++ne⁻→M). Electrolyte: metal ion solution. Thickness controlled by current, time, current density. Chrome plating: Cr³⁺+3e⁻→Cr at cathode."
+  "back": "Coat object with metal. Anode: pure metal dissolves (M→$M^{n}$++ne⁻). Cathode: object gets plated ($M^{n}$++ne⁻→M). Electrolyte: metal ion solution. Thickness controlled by current, time, current density. Chrome plating: Cr³⁺+3e⁻→Cr at cathode."
  },
  {
   "topicSlug": "electrolytic-cells-faraday",

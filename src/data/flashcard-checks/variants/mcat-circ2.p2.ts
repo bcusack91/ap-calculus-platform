@@ -819,7 +819,7 @@ export const variants: Record<string, CardCheckVariants> = {
     more: [
       {
         question: r`A porch light of 60 W burns for 5 hours. The utility charges 10 cents for each kWh. What is the charge for those 5 hours?`,
-        options: [r`3 cents`, r`30 cents`, r`$3.00`, r`$30.00`],
+        options: [r`3 cents`, r`30 cents`, r`\$3.00`, r`\$30.00`],
         correctAnswer: 0,
         explanation: r`60 W is 0.06 kW, so the energy is 0.06 × 5 = 0.3 kWh and the cost is 0.3 × 10 = 3 cents. The 30 dollar answer leaves the power in watts (300 × 10 cents), and the other two slip one or two powers of ten along the way.`,
       },
@@ -843,13 +843,13 @@ export const variants: Record<string, CardCheckVariants> = {
       },
       {
         question: r`A 100 W aquarium heater stays on for 240 hours in a row (10 days). The utility charges 25 cents for each kWh. What is the charge?`,
-        options: [r`$0.25`, r`$6000`, r`$6.00`, r`$24.00`],
+        options: [r`\$0.25`, r`\$6000`, r`\$6.00`, r`\$24.00`],
         correctAnswer: 2,
         explanation: r`0.1 kW × 240 h = 24 kWh, and 24 × 25 cents = 600 cents, which is 6 dollars. The 25 cent answer multiplies by 10 days without changing days to hours, 6000 dollars leaves the power in watts, and 24 dollars quotes the kilowatt-hours without applying the price.`,
       },
       {
         question: r`A 60 W bulb is replaced by a 10 W LED. Over 1000 hours of use at 20 cents per kilowatt-hour, how much money does the swap save?`,
-        options: [r`$12.00`, r`$10.00`, r`$2.00`, r`$14.00`],
+        options: [r`\$12.00`, r`\$10.00`, r`\$2.00`, r`\$14.00`],
         correctAnswer: 1,
         explanation: r`The saving in power is 50 W = 0.05 kW, so the energy saved is 0.05 × 1000 = 50 kWh, worth 50 × 20 cents = 10 dollars. 12 dollars is the full cost of running the old bulb, 2 dollars is the cost of running the LED, and 14 dollars adds the two costs instead of subtracting.`,
       },

@@ -14,19 +14,19 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 2,
     explanation: r`If energy arrived as a continuous wave, bright low-frequency light would eventually free electrons. It never does, because each photon carries only hf and a single photon must beat the work function. More electrons from brighter light fits either picture, and prism bending and magnetic deflection say nothing about how light delivers energy.`,
   },
-  [r`The Heisenberg uncertainty principle states you cannot simultaneously know:`]: {
+  [r`According to the Heisenberg uncertainty principle, which two quantities cannot be known precisely at the same time?`]: {
     question: r`Chemists describe a hydrogen 1s electron with a probability cloud rather than a circular orbit of fixed radius and speed. Which statement explains why the orbit picture fails?`,
     options: [r`A fixed orbit would specify exact position and momentum together`, r`A fixed orbit would specify exact energy and exact charge together`, r`A fixed orbit would require the electron to have no kinetic energy`, r`A fixed orbit is correct, but electrons move too fast to be tracked`],
     correctAnswer: 0,
     explanation: r`An orbit of known radius and speed gives the electron an exact position and an exact momentum at the same time, which the uncertainty principle forbids. Energy and charge are not the restricted pair. The limit is built into nature, so it is not a matter of instruments being too slow.`,
   },
-  [r`A photon ejects an electron only above a threshold frequency. This shows:`]: {
+  [r`A photon ejects an electron only above a threshold frequency. What does this show about energy?`]: {
     question: r`A metal ejects electrons only for light of wavelength shorter than 500 nm. A dim 400 nm lamp and a very bright 600 nm lamp are each aimed at it. Which lamp ejects electrons?`,
     options: [r`Only the 600 nm lamp, since its beam delivers more power`, r`Both lamps, since each one delivers energy to the metal`, r`Neither lamp, since neither wavelength is exactly 500 nm`, r`Only the 400 nm lamp, since each photon has enough energy`],
     correctAnswer: 3,
     explanation: r`Photon energy is hc/λ, so a shorter wavelength means a more energetic photon, and only the 400 nm photons exceed the threshold. Brightness adds more photons but does not raise the energy of any one of them, so the 600 nm lamp ejects nothing. The threshold is a minimum energy, not a single exact wavelength.`,
   },
-  [r`An emission spectrum line results from an electron:`]: {
+  [r`What must an electron do to produce a line in an emission spectrum?`]: {
     question: r`Hydrogen atoms in a discharge tube are excited by collisions and then glow red at 656 nm. The red light is produced at the moment an electron:`,
     options: [r`rises from n = 2 to n = 3 and releases a photon`, r`falls from n = 3 to n = 2 and releases a photon`, r`falls from n = 3 to n = 2 and absorbs a photon`, r`rises from n = 2 to n = 3 and absorbs a photon`],
     correctAnswer: 1,

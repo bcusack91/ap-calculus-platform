@@ -35,7 +35,7 @@
   "topicSlug": "enthalpy-calorimetry",
   "front": "State Hess's Law.",
   "back": "The total enthalpy change for a reaction is the sum of the enthalpy changes for individual steps, regardless of the pathway.",
-  "hint": "Enthalpy is a state function — path independent."
+  "hint": "Enthalpy is a state function: path independent."
  },
  {
   "topicSlug": "enthalpy-calorimetry",
@@ -62,13 +62,13 @@
  {
   "topicSlug": "entropy-second-law",
   "front": "What does the Third Law of Thermodynamics state?",
-  "back": "A perfect crystalline solid at $0$ K has zero entropy. That absolute reference point is why tabulated standard molar entropies $S^\\circ$ are absolute values — positive for any pure substance — not changes like $\\Delta H^\\circ_f$.",
+  "back": "A perfect crystalline solid at $0$ K has zero entropy. That absolute reference point is why tabulated standard molar entropies $S^\\circ$ are absolute values (positive for any pure substance) not changes like $\\Delta H^\\circ_f$.",
   "hint": "Think about the key characteristic"
  },
  {
   "topicSlug": "entropy-second-law",
   "front": "What is entropy?",
-  "back": "Entropy ($S$) is a measure of the dispersal of energy and matter — the number of microstates available to a system. Units: J/(mol·K). Greater dispersal means higher entropy.",
+  "back": "Entropy ($S$) is a measure of the dispersal of energy and matter: the number of microstates available to a system. Units: J/(mol·K). Greater dispersal means higher entropy.",
   "hint": "Think about the key characteristic"
  },
  {

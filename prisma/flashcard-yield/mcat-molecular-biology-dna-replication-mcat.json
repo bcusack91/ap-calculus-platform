@@ -36,14 +36,14 @@
   "why": "Eukaryotic pol alpha/delta/epsilon/gamma assignments: prep-standard named machinery, skippable"
  },
  {
-  "front": "Bacterial conjugation transfers DNA via:",
-  "fp": "d08d2d450de9",
+  "front": "By what mechanism does bacterial conjugation transfer DNA?",
+  "fp": "a7cc70ab6e14",
   "yield": "HIGH",
   "why": "Conjugation vs transduction vs transformation is a common discrete; misfiled but only served here"
  },
  {
   "front": "Base selection alone gives an error rate near $10^{-5}$; the {{c1::3'-to-5' proofreading exonuclease}} improves it to about $10^{-7}$.",
-  "fp": "271f67a2cc13",
+  "fp": "881f63f74b25",
   "yield": "LOW",
   "why": "Restates the proofreading card with exact error-rate exponents"
  },
@@ -54,8 +54,8 @@
   "why": "Pulse-label/ligase-mutant proof of Okazaki fragments: classic MCAT experimental-reasoning item"
  },
  {
-  "front": "Cancer cells characteristically show:",
-  "fp": "e21a78c7706f",
+  "front": "Which growth-control mechanisms do cancer cells characteristically lose?",
+  "fp": "85203818571a",
   "yield": "HIGH",
   "why": "Loss of contact inhibition/checkpoint control and telomerase reactivation are commonly tested cancer facts"
  },
@@ -91,7 +91,7 @@
  },
  {
   "front": "E. coli helicase DnaB translocates {{c1::5'-to-3' along the lagging-strand template}}; the eukaryotic CMG helicase moves 3'-to-5' on the leading template.",
-  "fp": "c3e5c61cf983",
+  "fp": "3e12161f289f",
   "yield": "LOW",
   "why": "DnaB vs CMG helicase polarity: trivia-grade replisome detail"
  },
@@ -115,7 +115,7 @@
  },
  {
   "front": "Eukaryotic priming is done by {{c1::Pol alpha-primase}}: ~10 nt of RNA extended with ~20 nt of DNA before polymerase switching.",
-  "fp": "3c04d0990e18",
+  "fp": "aec2712db06f",
   "yield": "LOW",
   "why": "Primer nt lengths and polymerase switch: numeric/named trivia"
  },
@@ -205,7 +205,7 @@
  },
  {
   "front": "Name a chemotherapy agent that poisons human topoisomerase II, and the shared logic of topo poisons.",
-  "fp": "3fcb58123f2f",
+  "fp": "108565e56290",
   "yield": "LOW",
   "why": "Etoposide/irinotecan drug names: pharmacology trivia"
  },
@@ -222,8 +222,8 @@
   "why": "PCR vs in-vivo replication: good cross-topic reasoning, secondary"
  },
  {
-  "front": "Okazaki fragments are joined by:",
-  "fp": "eb7f4f32be88",
+  "front": "Which enzyme joins Okazaki fragments?",
+  "fp": "1cbe6c110524",
   "yield": "ULTRA_HIGH",
   "why": "Ligase joins Okazaki fragments: perennial discrete"
  },
@@ -240,14 +240,14 @@
   "why": "Prime, extend, remove primer, fill, ligate: the lagging-strand sequence is asked year after year"
  },
  {
-  "front": "Origin licensing: {{c1::ORC}} marks eukaryotic origins, and MCM helicases are loaded in G1 — but firing waits until S phase.",
-  "fp": "428fc1b55a61",
+  "front": "Origin licensing: {{c1::ORC}} marks eukaryotic origins, and MCM helicases are loaded in G1, but firing waits until S phase.",
+  "fp": "971cee6b341e",
   "yield": "LOW",
   "why": "ORC/MCM licensing complexes: named-complex trivia"
  },
  {
-  "front": "The clamp loader — {{c1::RFC in eukaryotes, the gamma complex in E. coli}} — uses ATP to open the clamp and place it at primer-template junctions.",
-  "fp": "5aa889b89316",
+  "front": "The clamp loader: {{c1::RFC in eukaryotes, the gamma complex in E. coli}}: uses ATP to open the clamp and place it at primer-template junctions.",
+  "fp": "5f8b1570c8ea",
   "yield": "LOW",
   "why": "RFC/gamma clamp loader: replisome mechanics beyond outline"
  },
@@ -264,8 +264,8 @@
   "why": "PCNA sliding clamp: named replisome machinery (owner: MEDIUM)"
  },
  {
-  "front": "The lagging-strand template loops back through the replisome — the {{c1::trombone}} model — so both polymerases travel with one fork.",
-  "fp": "c0d6303ce106",
+  "front": "The lagging-strand template loops back through the replisome: the {{c1::trombone}} model, so both polymerases travel with one fork.",
+  "fp": "99162fea8735",
   "yield": "LOW",
   "why": "Trombone model: mechanistic detail beyond outline"
  },
@@ -337,7 +337,7 @@
  },
  {
   "front": "What prevents any eukaryotic origin from firing twice in one cell cycle?",
-  "fp": "e0a8e9c6c69a",
+  "fp": "622374206a50",
   "yield": "MEDIUM",
   "why": "Once-per-cycle origin firing via CDK: second-step cell-cycle reasoning"
  },
@@ -402,8 +402,8 @@
   "why": "Semiconservative definition is foundational and appears every year"
  },
  {
-  "front": "Why is primase needed at all — what can it do that DNA polymerases cannot?",
-  "fp": "9ad6ea90392f",
+  "front": "Why is primase needed at all: what can it do that DNA polymerases cannot?",
+  "fp": "e28e1b6edd4f",
   "yield": "ULTRA_HIGH",
   "why": "Polymerases only extend a 3'-OH; primase starts de novo: tested every year"
  }

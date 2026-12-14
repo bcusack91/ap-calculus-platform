@@ -436,7 +436,7 @@ export const mcatSocialPsychologyFigures: DeckFigurePlacement[] = [
       svg: dissonanceSvg,
       alt:
         'Left: two conflicting cognitions, "the task was boring" and "I said it was fun", merge into a red box labelled Dissonance, which fans out to three ways out: change the attitude ("it was kind of fun"), change the behavior (stop, confess), or add a justification ("$20 — fair enough"). Right: bar chart of Festinger and Carlsmith\'s enjoyment ratings on a −5 to +5 scale: control −0.45, participants paid $1 rated the task +1.35, participants paid $20 rated it −0.05. The $1 group, with no external excuse, is the only one whose attitude moved.',
-      caption: 'Festinger & Carlsmith (1959): the smaller the bribe, the bigger the attitude change — $1 left no excuse, so the attitude had to give.',
+      caption: 'Festinger & Carlsmith (1959): the smaller the bribe, the bigger the attitude change — \\$1 left no excuse, so the attitude had to give.',
     },
     blocks: ['- Insufficient external justification → the **attitude** is what moves to relieve the tension'],
   },

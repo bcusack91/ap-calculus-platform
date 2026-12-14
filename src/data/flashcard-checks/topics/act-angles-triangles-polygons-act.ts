@@ -70,7 +70,7 @@ export const checks: Record<string, CardCheck> = {
   },
   [r`What are the sides of a 45°-45°-90° triangle? Find the hypotenuse when a leg is 6, and the leg when the hypotenuse is 10.`]: {
     question: r`An isosceles right triangle has a hypotenuse of 8. What is the area of the triangle?`,
-    options: [r`32`, r`64`, r`16`, r`$8\sqrt{2}$`],
+    options: [r`$32$`, r`$64$`, r`$16$`, r`$8\sqrt{2}$`],
     correctAnswer: 2,
     explanation: r`Each leg is $\frac{8}{\sqrt{2}} = 4\sqrt{2}$, so the area is $\frac{1}{2} \times 4\sqrt{2} \times 4\sqrt{2} = \frac{1}{2} \times 32 = 16$. 32 forgets the $\frac{1}{2}$. 64 treats 8 as a leg and also forgets the $\frac{1}{2}$, and $8\sqrt{2}$ is the hypotenuse of a triangle with legs of 8.`,
   },

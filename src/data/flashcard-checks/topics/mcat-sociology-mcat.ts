@@ -162,7 +162,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`She changed position without moving up or down, which is horizontal mobility, and the change happened within her own lifetime, which is intragenerational. Vertical mobility would need a rise or fall in pay or standing. Intergenerational mobility compares a person with their parents, and no parents are mentioned.`,
   },
-  [r`Delta waves characterize:`]: {
+  [r`Which sleep stage is characterized by delta waves?`]: {
     question: r`About an hour after falling asleep, a child begins sleepwalking and is very hard to wake. A recording at that moment shows large, slow brain waves typical of the deepest sleep. Which waves and which stage are these?`,
     options: [
       r`Theta waves in stage 1 sleep`,
@@ -480,7 +480,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 3,
     explanation: r`Differential association says deviance is learned in close groups, including both the technique and the justification, which is what her colleagues supplied. Strain theory would need blocked access to an approved goal. Labeling theory would need others to brand her as deviant first, and social control theory would point to weakened bonds, not to teaching.`,
   },
-  [r`The {{c1::hidden curriculum}} is schooling's unspoken lessons — obedience, punctuality, competition — taught alongside formal academics.`]: {
+  [r`The {{c1::hidden curriculum}} is schooling's unspoken lessons (obedience, punctuality, competition) taught alongside formal academics.`]: {
     question: r`A school inspector lists what pupils at one secondary school learned during a term. Which item belongs to the hidden curriculum and not the formal one?`,
     options: [
       r`Solving two-step equations in algebra class`,
@@ -591,7 +591,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 1,
     explanation: r`An alternative movement seeks limited change in individuals, which matches one habit in each commuter. A redemptive movement also targets individuals but seeks total personal change. Reformative and revolutionary movements both target society, seeking partial and total change respectively, and this campaign asks nothing of society.`,
   },
-  [r`{{c1::Power}} is the ability to impose one's will despite resistance; {{c2::authority}} is power accepted as legitimate; coercion is power without legitimacy.`]: {
+  [r`{{c1::Power}} is the ability to impose one's will despite resistance; {{c2::authority}} is that ability accepted as legitimate; coercion is its use without legitimacy.`]: {
     question: r`A health inspector closes a restaurant under the food code, and the owner complies because he accepts her right to do so. Months later a gang forces the same owner to pay "protection" money under threat. The inspector's power and the gang's power are, in that order:`,
     options: [
       r`coercion, then authority`,

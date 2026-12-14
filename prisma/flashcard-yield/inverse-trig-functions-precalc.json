@@ -49,7 +49,7 @@
  },
  {
   "front": "What is the domain of $\\sin^{-1}x$ and $\\cos^{-1}x$?",
-  "fp": "6193d4275bfc",
+  "fp": "28c618ad3476",
   "yield": "MEDIUM",
   "why": "CED 3.9 domain of arcsin/arccos; restates the domain-range cards e9e8d037827d / f587b3002c42."
  },
@@ -61,7 +61,7 @@
  },
  {
   "front": "What is the range of $\\sin^{-1}x$?",
-  "fp": "83628d78b107",
+  "fp": "456b1cea5ee5",
   "yield": "MEDIUM",
   "why": "CED 3.9 range of arcsin; restates e9e8d037827d."
  },

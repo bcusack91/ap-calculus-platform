@@ -6,8 +6,8 @@
   "why": "Colipase is a named cofactor AAMC folds into \"pancreatic lipase + bile\"; not needed for a point"
  },
  {
-  "front": "{{c1::Secretin}} from duodenal S cells responds to acid by driving pancreatic bicarbonate secretion.",
-  "fp": "3530c7c29a41",
+  "front": "{{c1::Secretin}} from duodenal S cells responds to acid by driving pancreatic bicarbonate output.",
+  "fp": "c82ac70b9561",
   "yield": "ULTRA_HIGH",
   "why": "Secretin from S cells driving pancreatic bicarbonate is tested on essentially every exam"
  },
@@ -30,8 +30,8 @@
   "why": "Baroreceptor reflex to hemorrhage is a required reasoning step in cardio/integration passages"
  },
  {
-  "front": "Aldosterone primarily promotes:",
-  "fp": "131c7e11bbc6",
+  "front": "What are the primary effects of aldosterone on sodium and potassium handling in the kidney?",
+  "fp": "c36834995589",
   "yield": "ULTRA_HIGH",
   "why": "Aldosterone Na+ retention/K+ excretion is a top-frequency hormone fact tested every year"
  },
@@ -42,8 +42,8 @@
   "why": "Somatostatin negative feedback on gastrin is supporting detail on acid control"
  },
  {
-  "front": "Atrial natriuretic peptide (ANP) is released in response to:",
-  "fp": "a21ebd754329",
+  "front": "What stimulus triggers release of atrial natriuretic peptide (ANP), and what does ANP promote?",
+  "fp": "47c554734db1",
   "yield": "HIGH",
   "why": "ANP as the RAAS antagonist is commonly tested in volume-regulation questions"
  },
@@ -84,8 +84,8 @@
   "why": "Enteropeptidase/trypsin zymogen cascade is the standard activation mechanism tested yearly"
  },
  {
-  "front": "Estrogen surge before ovulation causes:",
-  "fp": "577cf41145a4",
+  "front": "What does the estrogen surge before ovulation cause?",
+  "fp": "b7e7cac45bde",
   "yield": "ULTRA_HIGH",
   "why": "Estrogen positive feedback driving the LH surge is a top-frequency endocrine fact"
  },
@@ -240,8 +240,8 @@
   "why": "Cephalic phase as feed-forward control is a useful regulation example, rarely a point"
  },
  {
-  "front": "The hypothalamus links the nervous and endocrine systems by controlling:",
-  "fp": "56fc40c27605",
+  "front": "Which structure does the hypothalamus control to link the nervous and endocrine systems?",
+  "fp": "082afd1314b4",
   "yield": "ULTRA_HIGH",
   "why": "Hypothalamus-pituitary link is a top-frequency endocrine/nervous fact tested every year"
  },
@@ -264,8 +264,8 @@
   "why": "Restatement of the \"main nitrogenous waste is urea, made in the liver\" card in this deck"
  },
  {
-  "front": "The myelin sheath in the peripheral nervous system is formed by:",
-  "fp": "23fd226679db",
+  "front": "Which cells form the myelin sheath in the peripheral nervous system?",
+  "fp": "2d14a2175079",
   "yield": "ULTRA_HIGH",
   "why": "Schwann vs oligodendrocyte myelination is a perennial nervous-system discrete"
  },
@@ -274,12 +274,6 @@
   "fp": "7c47c95c6b41",
   "yield": "ULTRA_HIGH",
   "why": "ACh vs NE at autonomic targets is a classic discrete tested every year"
- },
- {
-  "front": "The somatic nervous system controls:",
-  "fp": "2d115554aca4",
-  "yield": "MEDIUM",
-  "why": "Somatic vs autonomic division is basic and usually implied rather than asked"
  },
  {
   "front": "Trace blood flow through the heart.",
@@ -307,7 +301,7 @@
  },
  {
   "front": "What is cardiac output, and what is its formula?",
-  "fp": "35fd0900b0d7",
+  "fp": "e3446d61ec2c",
   "yield": "ULTRA_HIGH",
   "why": "CO = HR x SV is a formula used in calculation on essentially every exam"
  },
@@ -349,7 +343,7 @@
  },
  {
   "front": "Where does most nutrient absorption occur and why?",
-  "fp": "c26f7aaab2bc",
+  "fp": "b9e8bd52035c",
   "yield": "ULTRA_HIGH",
   "why": "Small intestine villi/microvilli surface area is a basic fact tested every year"
  },
@@ -385,7 +379,7 @@
  },
  {
   "front": "Why does CCK slow gastric emptying?",
-  "fp": "13f69f5e9e08",
+  "fp": "8f8fbabbf1bb",
   "yield": "MEDIUM",
   "why": "CCK slowing gastric emptying is supporting detail on the CCK card"
  },

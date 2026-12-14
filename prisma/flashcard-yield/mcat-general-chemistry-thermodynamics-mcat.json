@@ -78,8 +78,8 @@
   "why": "Reversible vs irreversible process definitions are secondary physics-thermo content"
  },
  {
-  "front": "Enthalpy of reaction from bond energies equals:",
-  "fp": "8431a59b4470",
+  "front": "How is the enthalpy of reaction calculated from bond energies?",
+  "fp": "7832d3d86d62",
   "yield": "LOW",
   "why": "Restates the bond-energy dH cards in this deck"
  },
@@ -174,8 +174,8 @@
   "why": "Magnitude of dG vs K is supporting interpretation of the dG = -RT ln K card"
  },
  {
-  "front": "If $\\Delta G^\\circ$ is positive, then $K$ is:",
-  "fp": "eba27563482d",
+  "front": "If $\\Delta G^\\circ$ is positive, what is the value of $K$ relative to 1?",
+  "fp": "0926c44a1e43",
   "yield": "HIGH",
   "why": "Positive dG means K < 1 is a common direct application"
  },
@@ -282,8 +282,8 @@
   "why": "Crossover temperature T = dH/dS is a common sign-analysis calculation"
  },
  {
-  "front": "The first law of thermodynamics states:",
-  "fp": "402b6cd288b9",
+  "front": "What does the first law of thermodynamics state?",
+  "fp": "d2762020ae97",
   "yield": "LOW",
   "why": "Restates the first law with the opposite sign convention; the fuller card is kept"
  },
@@ -331,13 +331,13 @@
  },
  {
   "front": "What is the sign of $\\Delta S$ for a gas condensing?",
-  "fp": "31d8b36a6523",
+  "fp": "038baffd7a21",
   "yield": "LOW",
   "why": "Restates the entropy-change cards in this deck"
  },
  {
   "front": "When is a reaction spontaneous at ALL temperatures?",
-  "fp": "8e39424bf488",
+  "fp": "fd9aca264f1a",
   "yield": "ULTRA_HIGH",
   "why": "dH/dS sign combinations and spontaneity at all temperatures is asked every exam"
  },

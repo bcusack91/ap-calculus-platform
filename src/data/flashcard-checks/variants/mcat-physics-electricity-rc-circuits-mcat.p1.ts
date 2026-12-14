@@ -12,37 +12,37 @@ export const variants: Record<string, CardCheckVariants> = {
     kind: 'calc',
     more: [
       {
-        question: r`A 10 μF capacitor, initially uncharged, is charged through a resistor by an ideal 6.0 V battery, so its charge follows Q(t) = Cε(1 − e^(−t/RC)). Taking e⁻³ ≈ 0.05, about how much charge does it hold at t = 3RC?`,
+        question: r`A 10 μF capacitor, initially uncharged, is charged through a resistor by an ideal 6.0 V battery, so its charge follows Q(t) = Cε(1 − $e^{-t/RC}$). Taking e⁻³ ≈ 0.05, about how much charge does it hold at t = 3RC?`,
         options: [r`3.0 μC`, r`60 μC`, r`38 μC`, r`57 μC`],
         correctAnswer: 3,
         explanation: r`The final charge is Cε = (10 μF)(6.0 V) = 60 μC, and at t = 3RC the capacitor holds (1 − 0.05) of it: 0.95 × 60 = 57 μC. 3.0 μC uses e⁻³ alone, which is the fraction still missing. 60 μC is the final charge, reached only after a longer time, and 38 μC is the 63% value that belongs to t = RC.`,
       },
       {
-        question: r`An uncharged 2.0 μF capacitor is charged through a resistor by an ideal battery, following Q(t) = Cε(1 − e^(−t/RC)). At t = RC it holds 63 μC. Taking e⁻¹ ≈ 0.37, what is the battery's EMF?`,
+        question: r`An uncharged 2.0 μF capacitor is charged through a resistor by an ideal battery, following Q(t) = Cε(1 − $e^{-t/RC}$). At t = RC it holds 63 μC. Taking e⁻¹ ≈ 0.37, what is the battery's EMF?`,
         options: [r`32 V`, r`50 V`, r`20 V`, r`85 V`],
         correctAnswer: 1,
         explanation: r`At t = RC the charge is 0.63Cε, so ε = 63 μC / (0.63 × 2.0 μF) = 50 V. 32 V treats 63 μC as the final charge (63/2.0). 20 V multiplies by 0.63 instead of dividing by it, and 85 V divides by 0.37, the fraction still missing.`,
       },
       {
-        question: r`A sensor's uncharged capacitor is charged through a resistor by an ideal 5.0 V supply, following Q(t) = Cε(1 − e^(−t/RC)). At t = 2RC it holds 86 μC. Taking e⁻² ≈ 0.14, what is its capacitance?`,
+        question: r`A sensor's uncharged capacitor is charged through a resistor by an ideal 5.0 V supply, following Q(t) = Cε(1 − $e^{-t/RC}$). At t = 2RC it holds 86 μC. Taking e⁻² ≈ 0.14, what is its capacitance?`,
         options: [r`20 μF`, r`17 μF`, r`120 μF`, r`15 μF`],
         correctAnswer: 0,
         explanation: r`At t = 2RC the charge is (1 − 0.14)Cε = 0.86Cε, so C = 86 μC / (0.86 × 5.0 V) = 20 μF. 17 μF treats 86 μC as the final charge (86/5.0). 120 μF divides by 0.14 instead of 0.86, and 15 μF multiplies by 0.86 instead of dividing.`,
       },
       {
-        question: r`In a laboratory demonstration of exponential charging, a student closes a switch so that an ideal 10 V battery charges an uncharged 5.0 μF capacitor through a 30 kΩ resistor in one series loop, and Q(t) = Cε(1 − e^(−t/RC)). Taking e⁻¹ ≈ 0.37 and e⁻² ≈ 0.14, about how much charge has collected on the capacitor's plates 0.30 s later?`,
+        question: r`In a laboratory demonstration of exponential charging, a student closes a switch so that an ideal 10 V battery charges an uncharged 5.0 μF capacitor through a 30 kΩ resistor in one series loop, and Q(t) = Cε(1 − $e^{-t/RC}$). Taking e⁻¹ ≈ 0.37 and e⁻² ≈ 0.14, about how much charge has collected on the capacitor's plates 0.30 s later?`,
         options: [r`7.0 μC`, r`50 μC`, r`43 μC`, r`32 μC`],
         correctAnswer: 2,
         explanation: r`RC = (3.0 × 10⁴ Ω)(5.0 × 10⁻⁶ F) = 0.15 s, so 0.30 s is 2RC. The final charge is Cε = 50 μC and the capacitor holds 0.86 × 50 = 43 μC. 7.0 μC is the part still missing (0.14 × 50), 50 μC is the final charge, and 32 μC treats 0.30 s as one time constant.`,
       },
       {
-        question: r`A graph of charge against time for an uncharged capacitor, charged through a resistor by an ideal battery, follows Q(t) = Cε(1 − e^(−t/RC)). Taking e⁻¹ ≈ 0.37 and e⁻² ≈ 0.14, the height of the curve at t = 2RC is about how many times its height at t = RC?`,
+        question: r`A graph of charge against time for an uncharged capacitor, charged through a resistor by an ideal battery, follows Q(t) = Cε(1 − $e^{-t/RC}$). Taking e⁻¹ ≈ 0.37 and e⁻² ≈ 0.14, the height of the curve at t = 2RC is about how many times its height at t = RC?`,
         options: [r`About 2.0 times`, r`About 1.4 times`, r`About 2.6 times`, r`About 0.73 times`],
         correctAnswer: 1,
         explanation: r`At t = RC the charge is 0.63Cε and at t = 2RC it is 0.86Cε, so the ratio is 0.86/0.63 ≈ 1.4. The curve levels off, so doubling the time does not double the charge, which rules out 2.0. The value 2.6 is 0.37/0.14, a ratio of the missing fractions, and 0.73 is the ratio upside down.`,
       },
       {
-        question: r`A 50 μF capacitor, initially uncharged, is charged through a resistor by an ideal 20 V battery, following Q(t) = Cε(1 − e^(−t/RC)). Taking e⁻¹ ≈ 0.37, how much MORE charge must still flow onto it after t = RC before it is full?`,
+        question: r`A 50 μF capacitor, initially uncharged, is charged through a resistor by an ideal 20 V battery, following Q(t) = Cε(1 − $e^{-t/RC}$). Taking e⁻¹ ≈ 0.37, how much MORE charge must still flow onto it after t = RC before it is full?`,
         options: [r`630 μC`, r`1000 μC`, r`370 μC`, r`140 μC`],
         correctAnswer: 2,
         explanation: r`The final charge is Cε = (50 μF)(20 V) = 1000 μC. At t = RC the capacitor holds 0.63 × 1000 = 630 μC, so 1000 − 630 = 370 μC is still to come. 630 μC is what is already there, 1000 μC is the whole final charge, and 140 μC is the amount missing at t = 2RC.`,
@@ -73,7 +73,7 @@ export const variants: Record<string, CardCheckVariants> = {
         question: r`Three capacitors, initially uncharged, are connected in series across an ideal 12 V battery: one of 3.0 μF and two of 6.0 μF. Once charging is complete, what is the voltage across the 3.0 μF capacitor?`,
         options: [r`3.0 V`, r`6.0 V`, r`4.0 V`, r`12 V`],
         correctAnswer: 1,
-        explanation: r`1/C_eq = 1/3.0 + 1/6.0 + 1/6.0 = 2/3 μF⁻¹, so C_eq = 1.5 μF and each capacitor holds Q = (1.5 μF)(12 V) = 18 μC. The 3.0 μF one takes 18/3.0 = 6.0 V, and each 6.0 μF one takes 3.0 V. 3.0 V is the share of a larger capacitor, 4.0 V splits the battery evenly in three, and 12 V treats them as if in parallel.`,
+        explanation: r`1/$C_{\text{eq}}$ = 1/3.0 + 1/6.0 + 1/6.0 = 2/3 μF⁻¹, so $C_{\text{eq}}$ = 1.5 μF and each capacitor holds Q = (1.5 μF)(12 V) = 18 μC. The 3.0 μF one takes 18/3.0 = 6.0 V, and each 6.0 μF one takes 3.0 V. 3.0 V is the share of a larger capacitor, 4.0 V splits the battery evenly in three, and 12 V treats them as if in parallel.`,
       },
       {
         question: r`A 1.0 μF capacitor and a 4.0 μF capacitor, both initially uncharged, are connected in series across an ideal battery. Once charging is complete, a voltmeter reads 3.0 V across the 4.0 μF capacitor. What is the battery's voltage?`,
@@ -91,7 +91,7 @@ export const variants: Record<string, CardCheckVariants> = {
         question: r`A 20 nF capacitor and a 30 nF capacitor, both initially uncharged, are connected in series across an ideal 100 V supply. Once charging is complete, how much charge is on EACH capacitor?`,
         options: [r`5.0 × 10⁻⁶ C`, r`1.2 × 10⁻⁹ C`, r`1.2 × 10⁻⁶ C`, r`2.0 × 10⁻⁶ C`],
         correctAnswer: 2,
-        explanation: r`C_eq = (20)(30)/(20 + 30) = 12 nF, and series capacitors each hold Q = C_eq V = (12 × 10⁻⁹ F)(100 V) = 1.2 × 10⁻⁶ C. 5.0 × 10⁻⁶ C adds the capacitances as if in parallel. 1.2 × 10⁻⁹ C drops the factor of 100 V, and 2.0 × 10⁻⁶ C puts the full 100 V on the 20 nF capacitor.`,
+        explanation: r`$C_{\text{eq}}$ = (20)(30)/(20 + 30) = 12 nF, and series capacitors each hold Q = $C_{\text{eq}}$ V = (12 × 10⁻⁹ F)(100 V) = 1.2 × 10⁻⁶ C. 5.0 × 10⁻⁶ C adds the capacitances as if in parallel. 1.2 × 10⁻⁹ C drops the factor of 100 V, and 2.0 × 10⁻⁶ C puts the full 100 V on the 20 nF capacitor.`,
       },
       {
         question: r`A capacitor of capacitance C and a capacitor of capacitance 5C, both initially uncharged, are connected in series across an ideal battery. Once charging is complete, what fraction of the battery's voltage is across the capacitor C?`,
@@ -103,7 +103,7 @@ export const variants: Record<string, CardCheckVariants> = {
         question: r`A 10 μF capacitor and a 40 μF capacitor, both initially uncharged and each rated for at most 25 V, are connected in series across an ideal 50 V supply. Once charging is complete, which capacitor, if either, is above its rating?`,
         options: [r`Only the 40 μF, which takes 40 V`, r`Neither, since each one takes 25 V`, r`Only the 10 μF, which takes 40 V`, r`Both, since each one takes 50 V`],
         correctAnswer: 2,
-        explanation: r`C_eq = (10)(40)/(10 + 40) = 8.0 μF, so each holds Q = (8.0 μF)(50 V) = 400 μC. The 10 μF capacitor takes 400/10 = 40 V and the 40 μF one takes 400/40 = 10 V, so only the smaller one is over 25 V. Putting 40 V on the 40 μF inverts the split, 25 V each assumes an even split, and 50 V each is the parallel rule.`,
+        explanation: r`$C_{\text{eq}}$ = (10)(40)/(10 + 40) = 8.0 μF, so each holds Q = (8.0 μF)(50 V) = 400 μC. The 10 μF capacitor takes 400/10 = 40 V and the 40 μF one takes 400/40 = 10 V, so only the smaller one is over 25 V. Putting 40 V on the 40 μF inverts the split, 25 V each assumes an even split, and 50 V each is the parallel rule.`,
       },
     ],
   },
@@ -210,10 +210,10 @@ export const variants: Record<string, CardCheckVariants> = {
     kind: 'concept',
     more: [
       {
-        question: r`A therapy rebuilds the myelin on an internode that disease had stripped bare. Compared with the bare internode, how do the membrane capacitance C_m and the membrane resistance R_m of the repaired internode compare?`,
-        options: [r`C_m is higher and R_m is lower`, r`C_m is lower and R_m is lower`, r`C_m is higher and R_m is higher`, r`C_m is lower and R_m is higher`],
+        question: r`A therapy rebuilds the myelin on an internode that disease had stripped bare. Compared with the bare internode, how do the membrane capacitance $C_m$ and the membrane resistance $R_m$ of the repaired internode compare?`,
+        options: [r`$C_m$ is higher and $R_m$ is lower`, r`$C_m$ is lower and $R_m$ is lower`, r`$C_m$ is higher and $R_m$ is higher`, r`$C_m$ is lower and $R_m$ is higher`],
         correctAnswer: 3,
-        explanation: r`Restoring the wraps puts many membrane layers back in series. Series capacitors give a smaller total capacitance and series resistors give a larger total resistance, so C_m falls and R_m rises. Higher C_m with lower R_m describes the demyelinated state, and the two mixed answers change only one of the two in the right direction.`,
+        explanation: r`Restoring the wraps puts many membrane layers back in series. Series capacitors give a smaller total capacitance and series resistors give a larger total resistance, so $C_m$ falls and $R_m$ rises. Higher $C_m$ with lower $R_m$ describes the demyelinated state, and the two mixed answers change only one of the two in the right direction.`,
       },
       {
         question: r`An action potential reaches a stretch of axon whose myelin has been lost and fails to trigger the next node of Ranvier. Which description of the bare stretch best explains the failure?`,
@@ -301,7 +301,7 @@ export const variants: Record<string, CardCheckVariants> = {
         question: r`A myelinated stretch of axon, modelled as 25 identical membrane layers stacked as capacitors in series, has a measured capacitance of 4.0 pF. What is the capacitance of a single layer?`,
         options: [r`100 pF`, r`0.16 pF`, r`29 pF`, r`6.3 pF`],
         correctAnswer: 0,
-        explanation: r`N identical capacitors in series give C_layer/N, so C_layer = N × C_stack = 25 × 4.0 pF = 100 pF. 0.16 pF divides 4.0 by 25, as if stacking in series raised the capacitance. 29 pF adds 25 and 4.0, and 6.3 pF divides 25 by 4.0.`,
+        explanation: r`N identical capacitors in series give $C_{\text{layer}}$/N, so $C_{\text{layer}}$ = N × $C_{\text{stack}}$ = 25 × 4.0 pF = 100 pF. 0.16 pF divides 4.0 by 25, as if stacking in series raised the capacitance. 29 pF adds 25 and 4.0, and 6.3 pF divides 25 by 4.0.`,
       },
     ],
   },
@@ -312,19 +312,19 @@ export const variants: Record<string, CardCheckVariants> = {
         question: r`A neuron's membrane resistance comes entirely from identical open K⁺ leak channels in parallel. A toxin opens extra channels of the same kind. The membrane time constant falls from 30 ms to 6 ms while the membrane capacitance is unchanged. By what factor did the number of open channels change?`,
         options: [r`One fifth as many are open`, r`5 times as many are open`, r`25 times as many are open`, r`24 times as many are open`],
         correctAnswer: 1,
-        explanation: r`τ = R_mC_m with C_m fixed, so R_m fell to 6/30 = 1/5 of its value. Identical channels are resistors in parallel, so R_m is inversely proportional to the number open, which means 5 times as many are open. One fifth inverts this. 25 squares the factor, and 24 subtracts the two times.`,
+        explanation: r`τ = R_mC_m with $C_m$ fixed, so $R_m$ fell to 6/30 = 1/5 of its value. Identical channels are resistors in parallel, so $R_m$ is inversely proportional to the number open, which means 5 times as many are open. One fifth inverts this. 25 squares the factor, and 24 subtracts the two times.`,
       },
       {
         question: r`A patch of membrane has 200 identical open K⁺ leak channels, acting as resistors in parallel, and a membrane resistance of 50 MΩ. A toxin opens 300 more of the same channels. What is the new membrane resistance?`,
         options: [r`125 MΩ`, r`33 MΩ`, r`20 MΩ`, r`17 MΩ`],
         correctAnswer: 2,
-        explanation: r`Identical channels in parallel give a resistance inversely proportional to their number. The count goes from 200 to 500, so R_m = 50 MΩ × 200/500 = 20 MΩ. 125 MΩ scales the wrong way (× 500/200). 33 MΩ uses 300 as the new total instead of 500, and 17 MΩ divides by 3.`,
+        explanation: r`Identical channels in parallel give a resistance inversely proportional to their number. The count goes from 200 to 500, so $R_m$ = 50 MΩ × 200/500 = 20 MΩ. 125 MΩ scales the wrong way (× 500/200). 33 MΩ uses 300 as the new total instead of 500, and 17 MΩ divides by 3.`,
       },
       {
         question: r`A neuron has a membrane capacitance of 100 pF and a membrane time constant of 15 ms. A toxin then opens extra K⁺ leak channels until the time constant is 5.0 ms, with the capacitance unchanged. What is the membrane resistance before and after the toxin?`,
         options: [r`150 MΩ before and 450 MΩ after`, r`1.5 MΩ before and 0.50 MΩ after`, r`15 MΩ before and 5.0 MΩ after`, r`150 MΩ before and 50 MΩ after`],
         correctAnswer: 3,
-        explanation: r`R_m = τ/C_m. Before: (15 × 10⁻³ s)/(1.0 × 10⁻¹⁰ F) = 1.5 × 10⁸ Ω = 150 MΩ. After: (5.0 × 10⁻³)/(1.0 × 10⁻¹⁰) = 5.0 × 10⁷ Ω = 50 MΩ, lower because the open channels add parallel paths. A rise to 450 MΩ has the resistance going the wrong way, and the other two slip powers of ten.`,
+        explanation: r`$R_m$ = τ/$C_m$. Before: (15 × 10⁻³ s)/(1.0 × 10⁻¹⁰ F) = 1.5 × 10⁸ Ω = 150 MΩ. After: (5.0 × 10⁻³)/(1.0 × 10⁻¹⁰) = 5.0 × 10⁷ Ω = 50 MΩ, lower because the open channels add parallel paths. A rise to 450 MΩ has the resistance going the wrong way, and the other two slip powers of ten.`,
       },
       {
         question: r`Each open K⁺ leak channel acts as a resistor of 5.0 × 10¹⁰ Ω. After a toxin acts, 1000 identical channels are open in a patch of membrane, all in parallel. What is the membrane resistance of the patch?`,
@@ -336,17 +336,17 @@ export const variants: Record<string, CardCheckVariants> = {
         question: r`Before a toxin acts, a steady injected current shifts a neuron's membrane voltage by 20 mV, and the membrane time constant is 8 ms. The membrane resistance comes entirely from identical open K⁺ leak channels in parallel, and the toxin doubles their number; the membrane capacitance and the injected current are unchanged. What are the new steady shift and time constant?`,
         options: [r`40 mV and 16 ms`, r`20 mV and 4 ms`, r`10 mV and 4 ms`, r`10 mV and 8 ms`],
         correctAnswer: 2,
-        explanation: r`Twice as many identical channels in parallel halve R_m. The steady shift is ΔV = IR_m, so it halves to 10 mV, and τ = R_mC_m halves to 4 ms. 40 mV and 16 ms double R_m instead. The other two change only one of the two quantities, although both depend on R_m.`,
+        explanation: r`Twice as many identical channels in parallel halve $R_m$. The steady shift is ΔV = $\text{IR}_m$, so it halves to 10 mV, and τ = R_mC_m halves to 4 ms. 40 mV and 16 ms double $R_m$ instead. The other two change only one of the two quantities, although both depend on $R_m$.`,
       },
       {
         question: r`After a brief input, a neuron's membrane voltage change fades to 37% of its starting size in 20 ms. The membrane resistance comes entirely from identical open K⁺ leak channels in parallel. A toxin then opens extra channels until 5 times as many are open, with the membrane capacitance unchanged. How long does the fade to 37% take now?`,
         options: [r`4 ms`, r`100 ms`, r`20 ms`, r`0.8 ms`],
         correctAnswer: 0,
-        explanation: r`Fading to 37% takes one time constant, so τ = R_mC_m = 20 ms. Five times as many parallel channels make R_m one fifth as large, so τ = 20/5 = 4 ms. 100 ms multiplies by 5, as if the channels were in series. 20 ms ignores the change, and 0.8 ms divides by 25.`,
+        explanation: r`Fading to 37% takes one time constant, so τ = R_mC_m = 20 ms. Five times as many parallel channels make $R_m$ one fifth as large, so τ = 20/5 = 4 ms. 100 ms multiplies by 5, as if the channels were in series. 20 ms ignores the change, and 0.8 ms divides by 25.`,
       },
     ],
   },
-  [r`Capacitors in parallel:`]: {
+  [r`How do capacitors in parallel combine?`]: {
     kind: 'calc',
     more: [
       {
@@ -387,7 +387,7 @@ export const variants: Record<string, CardCheckVariants> = {
       },
     ],
   },
-  [r`After a long time in a DC circuit, current through a capacitor is:`]: {
+  [r`After a long time in a DC circuit, what is the current through a capacitor?`]: {
     kind: 'calc',
     more: [
       {
@@ -428,7 +428,7 @@ export const variants: Record<string, CardCheckVariants> = {
       },
     ],
   },
-  [r`At the instant an uncharged capacitor is connected, it behaves like:`]: {
+  [r`At the instant an uncharged capacitor is connected, what does it behave like?`]: {
     kind: 'calc',
     more: [
       {
@@ -517,37 +517,37 @@ export const variants: Record<string, CardCheckVariants> = {
         question: r`A radio tuner has a 12 μF capacitor in series with a second capacitor, and a meter across the pair reads an equivalent capacitance of 4.0 μF. What is the second capacitor's value?`,
         options: [r`8.0 μF`, r`16 μF`, r`3.0 μF`, r`6.0 μF`],
         correctAnswer: 3,
-        explanation: r`1/C₂ = 1/C_eq − 1/C₁ = 1/4.0 − 1/12 = 3/12 − 1/12 = 2/12, so C₂ = 6.0 μF. Check: (12)(6.0)/(12 + 6.0) = 4.0 μF. 8.0 μF subtracts the capacitances directly and 16 μF adds them, which is the parallel rule. 3.0 μF would give (12)(3.0)/15 = 2.4 μF.`,
+        explanation: r`1/C₂ = 1/$C_{\text{eq}}$ − 1/C₁ = 1/4.0 − 1/12 = 3/12 − 1/12 = 2/12, so C₂ = 6.0 μF. Check: (12)(6.0)/(12 + 6.0) = 4.0 μF. 8.0 μF subtracts the capacitances directly and 16 μF adds them, which is the parallel rule. 3.0 μF would give (12)(3.0)/15 = 2.4 μF.`,
       },
       {
         question: r`A voltage-multiplier stage in an X-ray power supply has three capacitors, 2.0 μF, 3.0 μF and 6.0 μF, in series. What is the equivalent capacitance of the stage?`,
         options: [r`1.0 μF`, r`11 μF`, r`2.0 μF`, r`3.7 μF`],
         correctAnswer: 0,
-        explanation: r`1/C_eq = 1/2.0 + 1/3.0 + 1/6.0 = 3/6 + 2/6 + 1/6 = 1 μF⁻¹, so C_eq = 1.0 μF, less than the smallest one. 11 μF adds them, which is the parallel rule. 2.0 μF is just the smallest capacitor, and 3.7 μF is their average.`,
+        explanation: r`1/$C_{\text{eq}}$ = 1/2.0 + 1/3.0 + 1/6.0 = 3/6 + 2/6 + 1/6 = 1 μF⁻¹, so $C_{\text{eq}}$ = 1.0 μF, less than the smallest one. 11 μF adds them, which is the parallel rule. 2.0 μF is just the smallest capacitor, and 3.7 μF is their average.`,
       },
       {
         question: r`A high-voltage probe contains six identical capacitors in series, and the string has an equivalent capacitance of 15 nF. What is the capacitance of each one?`,
         options: [r`2.5 nF`, r`21 nF`, r`90 nF`, r`9.0 nF`],
         correctAnswer: 2,
-        explanation: r`N identical capacitors in series give C/N, so each one is N × C_eq = 6 × 15 nF = 90 nF, larger than the string's value. 2.5 nF divides 15 by 6, as if a series string had more capacitance than its parts. 21 nF adds 6 to 15, and 9.0 nF slips a power of ten.`,
+        explanation: r`N identical capacitors in series give C/N, so each one is N × $C_{\text{eq}}$ = 6 × 15 nF = 90 nF, larger than the string's value. 2.5 nF divides 15 by 6, as if a series string had more capacitance than its parts. 21 nF adds 6 to 15, and 9.0 nF slips a power of ten.`,
       },
       {
         question: r`A loudspeaker crossover has a 0.30 μF capacitor and a 600 nF capacitor in series. Expressed in nanofarads, what is their equivalent capacitance?`,
         options: [r`900 nF`, r`200 nF`, r`450 nF`, r`0.20 nF`],
         correctAnswer: 1,
-        explanation: r`0.30 μF = 300 nF, and for two capacitors in series C_eq = (300)(600)/(300 + 600) = 200 nF. 900 nF adds them, which is the parallel rule. 450 nF is their average, and 0.20 nF slips three powers of ten in the conversion.`,
+        explanation: r`0.30 μF = 300 nF, and for two capacitors in series $C_{\text{eq}}$ = (300)(600)/(300 + 600) = 200 nF. 900 nF adds them, which is the parallel rule. 450 nF is their average, and 0.20 nF slips three powers of ten in the conversion.`,
       },
       {
         question: r`A single capacitor C, connected across an ideal battery, stores 80 μC. It is replaced by four capacitors identical to it connected in series across the same battery. How much charge does the battery now place on the series combination?`,
         options: [r`320 μC`, r`80 μC`, r`5.0 μC`, r`20 μC`],
         correctAnswer: 3,
-        explanation: r`Four identical capacitors in series have C_eq = C/4, and with the same battery voltage Q = C_eq V is one quarter of 80 μC, or 20 μC. 320 μC is the parallel result (4C). 80 μC assumes nothing changes, and 5.0 μC divides by 4 twice.`,
+        explanation: r`Four identical capacitors in series have $C_{\text{eq}}$ = C/4, and with the same battery voltage Q = $C_{\text{eq}}$ V is one quarter of 80 μC, or 20 μC. 320 μC is the parallel result (4C). 80 μC assumes nothing changes, and 5.0 μC divides by 4 twice.`,
       },
       {
         question: r`A 6.0 μF capacitor and a 3.0 μF capacitor, both initially uncharged, are connected in series and charged fully by an ideal battery. A charge of 30 μC passes through the battery while they charge. What is the battery's voltage?`,
         options: [r`3.3 V`, r`15 V`, r`5.0 V`, r`10 V`],
         correctAnswer: 1,
-        explanation: r`C_eq = (6.0)(3.0)/(6.0 + 3.0) = 2.0 μF, and the charge that passes through the battery is the charge on the series pair, so V = Q/C_eq = 30 μC / 2.0 μF = 15 V. 3.3 V adds the capacitances as if in parallel (9.0 μF). 5.0 V and 10 V are the voltages across the 6.0 μF and the 3.0 μF capacitor alone.`,
+        explanation: r`$C_{\text{eq}}$ = (6.0)(3.0)/(6.0 + 3.0) = 2.0 μF, and the charge that passes through the battery is the charge on the series pair, so V = Q/$C_{\text{eq}}$ = 30 μC / 2.0 μF = 15 V. 3.3 V adds the capacitances as if in parallel (9.0 μF). 5.0 V and 10 V are the voltages across the 6.0 μF and the 3.0 μF capacitor alone.`,
       },
     ],
   },

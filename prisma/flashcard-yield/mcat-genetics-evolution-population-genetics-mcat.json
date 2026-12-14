@@ -7,13 +7,13 @@
  },
  {
   "front": "A eugenic program stops all affected (recessive) individuals from reproducing. Why does the allele frequency decline only slowly?",
-  "fp": "e36c07f5b05a",
+  "fp": "1825ba3e3d28",
   "yield": "LOW",
   "why": "Restates the slow-removal-of-recessives cards with a q/(1+q) formula beyond scope"
  },
  {
-  "front": "A fitness landscape represents:",
-  "fp": "bc6bb5abb289",
+  "front": "What relationship does a fitness landscape represent?",
+  "fp": "37aecc1d3409",
   "yield": "LOW",
   "why": "Fitness landscapes are not MCAT content"
  },
@@ -43,13 +43,13 @@
  },
  {
   "front": "A recessive disease has incidence $q^2 = 1/2500$ (like cystic fibrosis). Estimate q and the carrier frequency.",
-  "fp": "6d8b93e3fa00",
+  "fp": "b3a5a4be95ea",
   "yield": "ULTRA_HIGH",
   "why": "Carrier frequency from disease incidence is the archetypal HW calculation"
  },
  {
   "front": "An autosomal recessive disease affects 1 in 10,000. Under Hardy-Weinberg, the carrier frequency is approximately {{c1::1/50}}.",
-  "fp": "49be902b3231",
+  "fp": "428e2162ff6e",
   "yield": "HIGH",
   "why": "Second worked carrier-frequency example; the calculation itself is tested constantly"
  },
@@ -157,7 +157,7 @@
  },
  {
   "front": "For X-linked recessive conditions, why does the affected-male frequency read out the allele frequency q directly?",
-  "fp": "82d4821517fb",
+  "fp": "e5577788bc8d",
   "yield": "HIGH",
   "why": "Why male X-linked incidence equals q is the reasoning step in X-linked HW problems"
  },
@@ -168,8 +168,8 @@
   "why": "Drift as sampling error scaling inversely with size; core drift content"
  },
  {
-  "front": "Genetic drift has the largest effect in:",
-  "fp": "cf7bebdf8570",
+  "front": "In what kind of population does genetic drift have the largest effect?",
+  "fp": "5ed4f2b42b1b",
   "yield": "LOW",
   "why": "Restates the plainer 'what is genetic drift' card"
  },
@@ -192,8 +192,8 @@
   "why": "HW gives genotype frequencies; random mating alone does not change alleles"
  },
  {
-  "front": "Hardy-Weinberg equilibrium requires all of the following EXCEPT:",
-  "fp": "cb500d9cfc71",
+  "front": "Besides no mutation, no gene flow, random mating, and a large population, which force must be absent for Hardy-Weinberg equilibrium?",
+  "fp": "0b1d16199d0e",
   "yield": "MEDIUM",
   "why": "MC restatement of HW assumptions; the list card is the primary"
  },
@@ -223,13 +223,13 @@
  },
  {
   "front": "How does positive assortative mating (like pairing with like) affect a population's genetics?",
-  "fp": "58dbad21ced3",
+  "fp": "37ad48901427",
   "yield": "LOW",
   "why": "Restates the assortative mating card with disassortative detail"
  },
  {
   "front": "If $q^{2} = 0.04$, what fraction are carriers?",
-  "fp": "3137762e22ed",
+  "fp": "9c6cb133eadf",
   "yield": "ULTRA_HIGH",
   "why": "Carrier fraction from q^2 is a core every-year calculation"
  },
@@ -276,26 +276,26 @@
   "why": "Founder-effect clinical examples; illustrative, not required"
  },
  {
-  "front": "The founder effect occurs when:",
-  "fp": "d9024aa52b97",
+  "front": "When does the founder effect occur?",
+  "fp": "6d401136adfa",
   "yield": "ULTRA_HIGH",
   "why": "Founder effect definition is foundational, tested every year"
  },
  {
   "front": "The inbreeding coefficient F is the probability that an individual's two alleles at a locus are {{c1::identical by descent}}.",
-  "fp": "2d66b5d1586b",
+  "fp": "0e21982eb275",
   "yield": "MEDIUM",
   "why": "Inbreeding coefficient definition; supporting detail on inbreeding"
  },
  {
-  "front": "The neutral theory of molecular evolution proposes that most variation is:",
-  "fp": "1bc667ce3b28",
+  "front": "According to the neutral theory of molecular evolution, what is true of most variation, and what process fixes it?",
+  "fp": "6750c5b8413d",
   "yield": "MEDIUM",
   "why": "Neutral theory links drift to the molecular clock; secondary"
  },
  {
   "front": "Two mechanisms of balancing selection preserve polymorphism: heterozygote advantage and {{c1::negative frequency-dependent selection}}.",
-  "fp": "d0552094f117",
+  "fp": "e1bd7a87cd9f",
   "yield": "MEDIUM",
   "why": "Frequency-dependent selection as second balancing mechanism; supporting detail"
  },
@@ -307,13 +307,13 @@
  },
  {
   "front": "What is genetic drift and when does it dominate?",
-  "fp": "e3ecf913b35d",
+  "fp": "dfa5d3e4137a",
   "yield": "ULTRA_HIGH",
   "why": "Genetic drift definition and small-population dominance is tested every year"
  },
  {
   "front": "What is heterozygote advantage?",
-  "fp": "b82ad648ee43",
+  "fp": "d8e90b4bccf3",
   "yield": "ULTRA_HIGH",
   "why": "Heterozygote advantage definition with sickle example is tested every year"
  },
@@ -331,7 +331,7 @@
  },
  {
   "front": "What is the long-term effect of drift alone on a finite population's heterozygosity?",
-  "fp": "d0078a20a307",
+  "fp": "2a4f3637c7aa",
   "yield": "LOW",
   "why": "1/(2Ne) heterozygosity decay formula is beyond scope"
  },
@@ -379,7 +379,7 @@
  },
  {
   "front": "With disease-allele frequency $q = 0.2$ under Hardy-Weinberg, compute all three genotype frequencies.",
-  "fp": "4742f8759cd5",
+  "fp": "dac3c7daa651",
   "yield": "HIGH",
   "why": "Computing all three genotype frequencies from q is a core calculation skill"
  },

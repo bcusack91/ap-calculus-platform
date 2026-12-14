@@ -31,7 +31,7 @@
  },
  {
   "front": "What does the accumulation function $F(x) = \\int_a^x f(t)\\,dt$ represent, and what is $F'(x)$?",
-  "fp": "e9c539147137",
+  "fp": "1165323f5d2b",
   "yield": "ULTRA_HIGH",
   "why": "CED 6.4 accumulation function meaning"
  }

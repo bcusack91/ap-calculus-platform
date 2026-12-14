@@ -151,7 +151,7 @@ Which reading must have been recorded incorrectly?`,
 | Jet engine | $1 \times 10^{2}$ |
 
 The intensity of conversation is how many times the intensity of a whisper?`,
-        options: [r`4`, r`0.0001`, r`10,000`, r`$10^{16}$`],
+        options: [r`$4$`, r`$0.0001$`, r`$10{,}000$`, r`$10^{16}$`],
         correctAnswer: 2,
         explanation: r`The front numbers are both 1, so subtract the exponents: -6 - (-10) = 4, giving $10^{4}$, or 10,000 times. The answer 4 is the exponent difference without the power of ten. The value 0.0001 divides a whisper by conversation, and $10^{16}$ adds 6 and 10 instead of subtracting.`,
       },

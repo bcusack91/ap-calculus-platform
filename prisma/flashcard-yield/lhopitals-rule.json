@@ -1,7 +1,7 @@
 [
  {
   "front": "Can you apply L'Hôpital's Rule more than once in the same problem?",
-  "fp": "4c72e1ecb202",
+  "fp": "331023dae923",
   "yield": "MEDIUM",
   "why": "Repeated L'Hospital; secondary"
  },
@@ -19,7 +19,7 @@
  },
  {
   "front": "What is L'Hôpital's Rule?",
-  "fp": "b4df92539ce1",
+  "fp": "65467dc9dfe3",
   "yield": "HIGH",
   "why": "CED 4.7 L'Hospital's rule"
  },

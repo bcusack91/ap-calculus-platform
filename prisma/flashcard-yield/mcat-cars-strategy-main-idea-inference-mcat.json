@@ -13,7 +13,7 @@
  },
  {
   "front": "What is the most common CARS trap answer?",
-  "fp": "dcbfee1ceae2",
+  "fp": "6238a7cb4943",
   "yield": "HIGH",
   "why": "True-but-unsupported trap; the primary rule is ULTRA in the strategy deck"
  },
@@ -31,13 +31,13 @@
  },
  {
   "front": "What must a valid CARS inference be?",
-  "fp": "cf651f2db275",
+  "fp": "0cdaba1bcda1",
   "yield": "ULTRA_HIGH",
   "why": "Inference-must-follow standard governs every inference question"
  },
  {
   "front": "What should \"the author would most likely agree\" answers rest on?",
-  "fp": "e97b136643bc",
+  "fp": "615abaaf6a41",
   "yield": "HIGH",
   "why": "Author-would-agree questions are common; rest on explicit positions"
  },

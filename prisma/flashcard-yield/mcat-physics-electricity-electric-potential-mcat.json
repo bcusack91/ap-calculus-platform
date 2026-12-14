@@ -24,8 +24,8 @@
   "why": "Dipole bisector scalar-vs-vector point is a second-step subtlety"
  },
  {
-  "front": "Capacitance of a parallel-plate capacitor increases when:",
-  "fp": "496ba0f9cfe5",
+  "front": "Besides changing plate area or separation, what increases the capacitance of a parallel-plate capacitor?",
+  "fp": "474fa4a99d6b",
   "yield": "ULTRA_HIGH",
   "why": "C = k e0 A/d and dielectric effect are core outline content"
  },
@@ -78,8 +78,8 @@
   "why": "Potential reference point is a useful-for-understanding idea"
  },
  {
-  "front": "The electric field between two parallel plates separated by 2 cm with a potential difference of 200 V is:",
-  "fp": "0ab552bba830",
+  "front": "What is the electric field between two parallel plates separated by 2 cm with a potential difference of 200 V?",
+  "fp": "00374f159d9d",
   "yield": "ULTRA_HIGH",
   "why": "E = V/d numeric calculation appears on essentially every exam"
  },
@@ -97,7 +97,7 @@
  },
  {
   "front": "What is the electric potential energy of two point charges, and what does its sign mean?",
-  "fp": "be126adc35f4",
+  "fp": "1f6bf1e29430",
   "yield": "ULTRA_HIGH",
   "why": "U = kq1q2/r and its sign is a core equation, 1/r vs 1/r^2 trap"
  },

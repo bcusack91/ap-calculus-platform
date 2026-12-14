@@ -2,81 +2,81 @@
  {
   "topicSlug": "act-science-research-summaries-act",
   "front": "Experiment 2 is described as 'The procedure of Experiment 1 was repeated, except that every ball was kept at 30°C and the yeast was 1 g, 2 g or 4 g.' What three things does that sentence tell you?",
-  "back": "What is newly varied (the yeast), what is now fixed and at what value (the temperature, at 30°C), and that everything the sentence does not name stayed exactly as in Experiment 1."
+  "back": "**The yeast is newly varied, the temperature is now fixed at 30°C, and everything unnamed stayed as in Experiment 1**"
  },
  {
   "topicSlug": "act-science-research-summaries-act",
   "front": "What one-line map do you write next to each experiment in a Research Summaries passage, and how does it help on 'How did Experiment 2 differ from Experiment 1?'",
-  "back": "What changes and what is fixed, such as 'E2: yeast varies, temp 30°C'. Match each choice to the map of the experiment the stem names: a choice that correctly describes Experiment 1 is the usual trap."
+  "back": "**What changes and what is fixed, like \"E2: yeast varies, temp 30°C\"; match each choice to the named experiment's map**\n\nA choice that correctly describes Experiment 1 is the usual trap."
  },
  {
   "topicSlug": "act-science-research-summaries-act",
   "front": "A choice says 'In Experiment 2, the rise of the dough was varied while the temperature was held at 30°C.' The rise is what the students measured. Why is the choice wrong?",
-  "back": "Researchers set the conditions and only record the result. A choice that says the measured result was varied (or held constant) is out, however well the rest of it fits."
+  "back": "**The rise was measured, not varied: researchers set the conditions and only record the result**\n\nA choice saying the measured result was varied or held constant is out."
  },
  {
   "topicSlug": "act-science-research-summaries-act",
   "front": "A question asks what happened 'as the mass of yeast increased' but names no experiment. How do you find the table to use?",
-  "back": "Find the experiment in which that condition was varied (your one-line map tells you) and read that table from top to bottom. If the stem names an experiment, go straight to it instead."
+  "back": "**Use the experiment where yeast mass was varied (your map says which) and read its table top to bottom**"
  },
  {
   "topicSlug": "act-science-research-summaries-act",
   "front": "Experiment 1 kept the yeast at 2 g in every trial while it varied the temperature. Can Experiment 1 show what adding more yeast does to the rise?",
-  "back": "No. An experiment can only answer a question about a condition it varied. A condition held fixed throughout an experiment has no effect you can see in that experiment's table."
+  "back": "**No: an experiment can only answer a question about a condition it varied**"
  },
  {
   "topicSlug": "act-science-research-summaries-act",
   "front": "A student claims dough always rises farther when it is kept warmer. In the temperature experiment the rise was 2.0, 4.5 and 3.0 cm at 20, 30 and 40°C. Is the claim supported?",
-  "back": "No: the rise fell from 4.5 cm to 3.0 cm, so 'always' fails. Read the whole column. A choice that stops at 30°C quotes only part of the trend."
+  "back": "**No: the rise fell from 4.5 cm to 3.0 cm, so \"always\" fails**\n\nRead the whole column; a choice that stops at 30°C quotes only part of the trend."
  },
  {
   "topicSlug": "act-science-research-summaries-act",
   "front": "On a Yes/No claim question, two choices give the right Yes or No and both quote true numbers from the passage. What decides between them?",
-  "back": "The reason must come from the experiment that varied the claim's condition, and it must read that table in the right direction. True numbers from the wrong experiment, or a table read backward, make the choice wrong."
+  "back": "**The reason must come from the experiment that varied the claim's condition and read that table in the right direction**\n\nTrue numbers from the wrong experiment, or a table read backward, make the choice wrong."
  },
  {
   "topicSlug": "act-science-research-summaries-act",
   "front": "A crushed tablet at 10°C (Experiment 2) dissolved in 60 s. How do you find the temperature at which a whole tablet (Experiment 1) took the same time?",
-  "back": "Find each number in its own table and check the units match: take 60 s from Experiment 2, then find 60 s in the Experiment 1 column and read its row, 30°C. Reading the 10°C row of Experiment 1 (120 s) is the trap."
+  "back": "**30°C: find 60 s in the Experiment 1 column and read its row**\n\nReading the 10°C row of Experiment 1 (120 s) is the trap; check the units match."
  },
  {
   "topicSlug": "act-science-research-summaries-act",
   "front": "A question asks which conditions gave the fastest result 'of all the trials' or 'in either experiment'. What must you scan?",
-  "back": "Every table, not just the first one you read. The best result within one experiment is a common wrong choice when another experiment beat it."
+  "back": "**Every table, not just the first one you read**\n\nThe best result within one experiment is a common trap when another experiment beat it."
  },
  {
   "topicSlug": "act-science-research-summaries-act",
   "front": "Two experiments vary different things, but one set of conditions (2 g of yeast at 30°C) appears in both and gave a 4.5 cm rise each time. What is that trial, and what is it for?",
-  "back": "The shared trial: the same conditions run in both experiments. It shows the experiments agree and is the bridge for combining them. Equal results there are not a coincidence."
+  "back": "**The shared trial, run in both experiments: it shows they agree and is the bridge for combining them**"
  },
  {
   "topicSlug": "act-science-research-summaries-act",
   "front": "A question asks about a trial nobody ran: a 40 cm² panel (area varied in Experiment 1) with the lamp 10 cm away (distance varied in Experiment 2). What is the two-link chain?",
-  "back": "Start from a tested trial that matches one condition (20 cm² at 10 cm: 240 mA). Find the other condition's effect in the other experiment (20 to 40 cm² doubles the current). Apply it: 240 × 2 = 480 mA."
+  "back": "**Start at 20 cm² and 10 cm (240 mA), then apply Experiment 1's effect (20 to 40 cm² doubles it): 480 mA**"
  },
  {
   "topicSlug": "act-science-research-summaries-act",
   "front": "In a two-experiment prediction, the starting trial gave 240 mA and the other experiment's matching reading was 120 mA. A choice says 360 mA. What mistake made it?",
-  "back": "Adding two table readings. Apply an effect (double it, halve it, add a fixed amount) to one reading; never add two readings. Also check that both links were used and that the effect runs the right way."
+  "back": "**Adding two table readings: apply an effect to one reading, never add two readings**\n\nAlso check that both links were used and the effect runs the right way."
  },
  {
   "topicSlug": "act-science-research-summaries-act",
   "front": "A trial at 5 V is added to the experiment that varied voltage, which tested 4.5 V (30 min) and 6 V (24 min) among others. Where does the new run time fall?",
-  "back": "Between the results of the two tested values on either side of 5 V: between 24 min and 30 min. Use the experiment that varied voltage, and pick the neighbors that actually surround the new value."
+  "back": "**Between 24 min and 30 min**\n\nUse the experiment that varied voltage and the tested values that surround 5 V."
  },
  {
   "topicSlug": "act-science-research-summaries-act",
   "front": "Loads of 100, 200, 300 and 400 g gave run times of 50, 42, 34 and 26 min. If a 500 g load had been tested, what would the run time most likely be?",
-  "back": "Beyond the table, so continue the trend past the last result in the same direction: less than 26 min. The time falls 8 min per 100 g, so expect about 18 min."
+  "back": "**Less than 26 min, about 18 min: the time falls 8 min per 100 g**\n\nBeyond the table, continue the trend past the last result in the same direction."
  },
  {
   "topicSlug": "act-science-research-summaries-act",
   "front": "Suppose Experiment 1 (load varied, battery fixed at 3 V) had been repeated with a 6 V battery. Experiment 1 never changed the voltage. How do you predict the new run times?",
-  "back": "Find the experiment that varied voltage (Experiment 2), read the direction of its effect (higher voltage, shorter run time) and shift every Experiment 1 result that way. A repeated trial that matches a tested trial takes that trial's value."
+  "back": "**Use Experiment 2's voltage effect (higher voltage, shorter run time) and shift every Experiment 1 result that way**\n\nA repeated trial that matches a tested trial takes that trial's value."
  },
  {
   "topicSlug": "act-science-research-summaries-act",
   "front": "The students now want to test a new factor, tire type, and compare the results with their earlier ones (the shared trial was 3 V with a 200 g load). What should the new experiment do?",
-  "back": "Change only the tire type, keep the other conditions at values already used (3 V and 200 g), and measure the same result, run time. A design that changes two things at once or measures something new cannot be compared."
+  "back": "**Change only the tire type, keep 3 V and 200 g, and measure the same result, run time**\n\nA design that changes two things or measures something new cannot be compared."
  }
 ]

@@ -1,7 +1,7 @@
 [
  {
   "front": "A finch population's mean beak size increases steadily across drought years. Classify the selection and describe the graph change.",
-  "fp": "97ceb16b449a",
+  "fp": "0c19d0e3ea66",
   "yield": "HIGH",
   "why": "Classifying directional selection from finch data is a common applied question"
  },
@@ -36,14 +36,14 @@
   "why": "Specific organism example of sympatric speciation; concept card covers it"
  },
  {
-  "front": "Artificial selection differs from natural selection in that humans:",
-  "fp": "16c9b7f8f5be",
+  "front": "How does artificial selection differ from natural selection in the role humans play?",
+  "fp": "1b2077f76c8e",
   "yield": "MEDIUM",
   "why": "Artificial selection is secondary context"
  },
  {
   "front": "Biogeographic evidence: why do oceanic islands host endemic species that resemble the nearest mainland forms?",
-  "fp": "9782f8bd8914",
+  "fp": "8d8e447c0bdc",
   "yield": "MEDIUM",
   "why": "Biogeographic evidence is a minor line of evidence"
  },
@@ -85,7 +85,7 @@
  },
  {
   "front": "Direct observational evidence of evolution includes {{c1::antibiotic and pesticide resistance evolving within human lifetimes}}.",
-  "fp": "bdf062e34857",
+  "fp": "33ab064b2dfa",
   "yield": "LOW",
   "why": "Restates the antibiotic-resistance cards and adds named studies (Grants, Lenski)"
  },
@@ -102,26 +102,26 @@
   "why": "Restates the fitness definition card"
  },
  {
-  "front": "Evolutionary fitness is defined strictly as {{c1::relative reproductive success — allele contribution to the next generation}}.",
-  "fp": "65db0c348a7e",
+  "front": "Evolutionary fitness is defined strictly as {{c1::relative reproductive success; allele contribution to the next generation}}.",
+  "fp": "eacee3398995",
   "yield": "LOW",
   "why": "Near-verbatim restatement of the fitness-definition cards"
  },
  {
   "front": "Female fireflies respond only to their own species' flash pattern. This prezygotic barrier is {{c1::behavioral isolation}}.",
-  "fp": "09c1b3ea0c08",
+  "fp": "81e8494a9dd2",
   "yield": "HIGH",
   "why": "Behavioral isolation is a commonly tested prezygotic barrier"
  },
  {
-  "front": "Frequency-dependent selection means fitness depends on:",
-  "fp": "51c6c5c07164",
+  "front": "In frequency-dependent selection, what does a phenotype's fitness depend on?",
+  "fp": "07ac87d8977c",
   "yield": "HIGH",
   "why": "Frequency-dependent selection maintaining polymorphism is commonly tested"
  },
  {
-  "front": "Group selection is controversial because:",
-  "fp": "04a74ecc475d",
+  "front": "Why is group selection controversial among evolutionary biologists?",
+  "fp": "780ceb4d0cab",
   "yield": "MEDIUM",
   "why": "Group selection critique is secondary"
  },
@@ -132,8 +132,8 @@
   "why": "Hamilton's rule rB > C is needed for kin selection questions"
  },
  {
-  "front": "Hardy-Weinberg equilibrium requires all of the following EXCEPT:",
-  "fp": "cb500d9cfc71",
+  "front": "Besides no mutation, no gene flow, random mating, and a large population, which force must be absent for Hardy-Weinberg equilibrium?",
+  "fp": "0b1d16199d0e",
   "yield": "ULTRA_HIGH",
   "why": "Hardy-Weinberg assumptions are asked on essentially every exam"
  },
@@ -186,8 +186,8 @@
   "why": "Example restatement of the intersexual/intrasexual card"
  },
  {
-  "front": "Mechanical isolation means {{c1::reproductive structures are physically incompatible}} — mismatched genitalia or flower architectures.",
-  "fp": "b927496e7783",
+  "front": "Mechanical isolation means {{c1::reproductive structures are physically incompatible}}; mismatched genitalia or flower architectures.",
+  "fp": "c3edb3710825",
   "yield": "HIGH",
   "why": "Mechanical isolation is one of the prezygotic barriers asked in classification"
  },
@@ -205,13 +205,13 @@
  },
  {
   "front": "Rapid diversification of a single lineage into many niche-specialized species is {{c1::adaptive radiation}}.",
-  "fp": "f416f888ca14",
+  "fp": "48dacfcae0c3",
   "yield": "ULTRA_HIGH",
   "why": "Adaptive radiation is a named outline term tested nearly every year"
  },
  {
   "front": "Reinforcement predicts that prezygotic barriers become {{c1::stronger in sympatry than in allopatry}}.",
-  "fp": "9aa21e4537cb",
+  "fp": "f9cf22494e3c",
   "yield": "LOW",
   "why": "Reinforcement is beyond MCAT scope; a passage would supply it"
  },
@@ -240,20 +240,20 @@
   "why": "Sickle cell heterozygote advantage / balancing selection is a perennial discrete"
  },
  {
-  "front": "Speciation without geographic separation is {{c1::sympatric speciation}} — via polyploidy, host or habitat shifts, or strong sexual selection.",
-  "fp": "928742a2bf49",
+  "front": "Speciation without geographic separation is {{c1::sympatric speciation}}; via polyploidy, host or habitat shifts, or strong sexual selection.",
+  "fp": "e2fba735575e",
   "yield": "HIGH",
   "why": "Sympatric speciation mechanisms are commonly tested"
  },
  {
-  "front": "Sympatric speciation occurs:",
-  "fp": "4c2c3c238a69",
+  "front": "How does sympatric speciation occur with respect to geography?",
+  "fp": "46010fd28e62",
   "yield": "LOW",
   "why": "Restates the allopatric vs sympatric contrast card"
  },
  {
-  "front": "The biological species concept defines species by {{c1::reproductive isolation}} — a criterion inapplicable to asexual taxa and fossils.",
-  "fp": "23bf6c24923a",
+  "front": "The biological species concept defines species by {{c1::reproductive isolation}}; a criterion inapplicable to asexual taxa and fossils.",
+  "fp": "75d348641802",
   "yield": "ULTRA_HIGH",
   "why": "Biological species concept by reproductive isolation is foundational"
  },
@@ -271,13 +271,13 @@
  },
  {
   "front": "The selection mode that produces a bimodal (two-peaked) trait distribution is {{c1::disruptive selection}}.",
-  "fp": "90e728b37e4e",
+  "fp": "aa2ee869a698",
   "yield": "HIGH",
   "why": "Reading a bimodal distribution as disruptive selection is a common graph question"
  },
  {
   "front": "The selection mode whose graph keeps the same mean but narrows the curve is {{c1::stabilizing selection}}.",
-  "fp": "63beefcedb50",
+  "fp": "85ff1ac6f07f",
   "yield": "ULTRA_HIGH",
   "why": "Stabilizing selection is tested every administration"
  },
@@ -289,7 +289,7 @@
  },
  {
   "front": "Two frog species share a pond, but one breeds in early spring and the other in midsummer. Name the barrier type.",
-  "fp": "f47b5b671c20",
+  "fp": "54528ab772a5",
   "yield": "HIGH",
   "why": "Temporal isolation is a commonly tested prezygotic barrier"
  },
@@ -319,13 +319,13 @@
  },
  {
   "front": "What does fitness mean in evolutionary terms?",
-  "fp": "08f7bd10fb92",
+  "fp": "66670a9323e8",
   "yield": "ULTRA_HIGH",
   "why": "Fitness as reproductive success is a foundational every-year definition"
  },
  {
   "front": "What initiating event does allopatric speciation require?",
-  "fp": "901464f56215",
+  "fp": "1e73f689dd28",
   "yield": "MEDIUM",
   "why": "Elaborates the allopatric speciation card"
  },
@@ -337,7 +337,7 @@
  },
  {
   "front": "What is sexual selection?",
-  "fp": "523257565ad8",
+  "fp": "b2f489f8d272",
   "yield": "ULTRA_HIGH",
   "why": "Sexual selection definition is a perennial discrete"
  },
@@ -367,7 +367,7 @@
  },
  {
   "front": "Why do ground squirrels give alarm calls that raise their own risk of predation?",
-  "fp": "a99bfa6b4543",
+  "fp": "84a51b6e11d7",
   "yield": "MEDIUM",
   "why": "Alarm-call kin selection example is secondary"
  },
@@ -385,7 +385,7 @@
  },
  {
   "front": "Why does polyploidy produce essentially instantaneous speciation in plants?",
-  "fp": "9266c350a2b5",
+  "fp": "0b5d3fdb1730",
   "yield": "HIGH",
   "why": "Polyploidy as instant sympatric speciation is a common example"
  },

@@ -417,7 +417,7 @@ export const mcatElectricityFigures: DeckFigurePlacement[] = [
       svg: signSvg,
       alt:
         'A lens on a horizontal axis with light arriving from the left. Left of the lens is the object side: d_o > 0 for the object there; a dashed red upright arrow there is a virtual image, d_i < 0, upright (m > 0). Right of the lens, where the light really arrives, a blue inverted arrow is a real image, d_i > 0, inverted (m < 0). Below: f > 0 converging — convex lens, concave mirror (a convex-lens icon); f < 0 diverging — concave lens, convex mirror (a concave-lens icon); m = −d_i/d_o: + upright, − inverted, |m| = size ratio. Notes: diverging elements always give virtual, upright, reduced images; for a mirror the real side is in front, where the reflected light goes, and behind the mirror is virtual; read the sign of d_i and m before describing the image.',
-      caption: 'The sign table as a map: real images form where the light actually goes (beyond a lens, in front of a mirror) and carry d_i > 0; virtual images sit on the object side with d_i < 0.',
+      caption: 'The sign table as a map: real images form where the light actually goes (beyond a lens, in front of a mirror) and carry $d_i$ > 0; virtual images sit on the object side with $d_i$ < 0.',
     },
     blocks: [
       '- $d_o > 0$: object on the incoming side',

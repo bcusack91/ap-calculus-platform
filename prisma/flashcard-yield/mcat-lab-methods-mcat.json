@@ -193,13 +193,13 @@
  },
  {
   "front": "What does gel electrophoresis separate by, and which way does DNA move?",
-  "fp": "14d4616f2424",
+  "fp": "871a070ca878",
   "yield": "LOW",
   "why": "Restates the DNA electrophoresis card"
  },
  {
   "front": "What does SDS-PAGE separate by?",
-  "fp": "1fd6c08bf83a",
+  "fp": "ab83ede60a8a",
   "yield": "LOW",
   "why": "Restates the SDS-PAGE card"
  },
@@ -211,7 +211,7 @@
  },
  {
   "front": "What is the principle of size-exclusion chromatography?",
-  "fp": "d36e0692da4e",
+  "fp": "e151826b2087",
   "yield": "LOW",
   "why": "Restates the size-exclusion card"
  },

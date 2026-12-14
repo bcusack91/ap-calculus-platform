@@ -86,7 +86,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 2,
     explanation: r`Twenty map units means 20% of gametes are recombinant, split equally between Ab and aB, so Ab gametes make up 10%, or about 100 offspring. Two hundred is the total of both recombinant classes, 400 is the size of one parental class, and 250 is what independent assortment would give.`,
   },
-  [r`A vestigial structure provides evidence for evolution because it:`]: {
+  [r`Why does a vestigial structure provide evidence for evolution?`]: {
     question: r`Which of these observations is the best example of a vestigial structure?`,
     options: [
       r`Bats and birds both fly using wings built on forelimb bones`,
@@ -97,7 +97,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 3,
     explanation: r`Wings that can never be used are a reduced leftover from flying ancestors, which is what vestigial means. Bat and bird wings and mole forelimbs are fully functional structures, so they are not vestigial. Dolphin and shark fins are working structures that arose separately, an example of convergence.`,
   },
-  [r`Sexual dimorphism often results from:`]: {
+  [r`What evolutionary process often produces sexual dimorphism?`]: {
     question: r`In which species would the greatest difference in size and ornamentation between males and females be expected?`,
     options: [
       r`One in which pairs mate for life and both parents feed the young`,
@@ -108,7 +108,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 1,
     explanation: r`Sexual dimorphism is driven by sexual selection, which is strongest when mating success is very unequal among males, so traits that win mates are exaggerated in one sex. Lifelong pairing and random mating give every male similar success, so there is little sexual selection. A shared diet and shared predators mean natural selection acts alike on both sexes, which keeps them similar.`,
   },
-  [r`The neutral theory of molecular evolution proposes that most variation is:`]: {
+  [r`According to the neutral theory of molecular evolution, what is true of most variation, and what process fixes it?`]: {
     question: r`Between two species, a nonfunctional pseudogene has diverged far more than the working gene beside it. How does the neutral theory of molecular evolution explain this?`,
     options: [
       r`Pseudogene changes are mostly neutral, so drift fixes them freely`,
@@ -131,7 +131,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 2,
     explanation: r`One hundred of 2500 is $q^2 = 0.04$, so $q = 0.2$ and $p = 0.8$. Carriers are $2pq = 2(0.8)(0.2) = 0.32$ of the population, and 0.32 × 2500 = 800 mice. Four hundred uses $pq$ with the factor of 2 left out, 1600 is the homozygous dominant group ($p^2$), and 100 is the white-bellied group that was given.`,
   },
-  [r`Homologous structures indicate:`]: {
+  [r`What do homologous structures indicate about the evolutionary history of species?`]: {
     question: r`A cactus spine, a pea tendril and a maple leaf blade all develop from the same embryonic leaf tissue, yet they serve protection, climbing and photosynthesis. What do these structures indicate?`,
     options: [
       r`Divergent evolution of one structure from a common ancestor`,
@@ -142,7 +142,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`A shared developmental origin with different functions is homology, which reflects divergence from a common ancestor. Convergent and analogous structures are the reverse: similar function built from different origins. These three structures all work, so none of them is vestigial.`,
   },
-  [r`Hardy–Weinberg equilibrium requires all EXCEPT:`]: {
+  [r`Besides no mutation, no gene flow, random mating, and a large population, which force must be absent for Hardy–Weinberg equilibrium?`]: {
     question: r`Assume no mutation occurs in any of these populations. Which one would be expected to keep the same allele and genotype frequencies from one generation to the next?`,
     options: [
       r`A large isolated one with random mating in which one genotype survives best`,
@@ -673,7 +673,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 3,
     explanation: r`Within mammals, hair is an ancestral trait that every member has, so it cannot single out any two of the three; only a derived trait shared by a subset can do that. Hair evolved once, in the mammal ancestor, not three separate times. It is derived only when mammals are compared with other vertebrates, and it is a working structure, not a vestigial one.`,
   },
-  [r`In a conserved gene, {{c1::synonymous}} substitutions accumulate faster than nonsynonymous ones.`]: {
+  [r`In a conserved gene, {{c1::synonymous}} substitutions accumulate faster than amino-acid-changing ones.`]: {
     question: r`A highly conserved histone gene differs at 30 nucleotide sites between two species. Where are most of these differences expected to fall?`,
     options: [
       r`At sites where a change replaces one amino acid with another`,

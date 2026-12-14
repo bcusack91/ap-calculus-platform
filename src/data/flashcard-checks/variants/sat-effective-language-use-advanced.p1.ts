@@ -171,7 +171,7 @@ The student wants to emphasize the trade-off involved in lowering a bicycle's ti
       },
     ],
   },
-  [r`Goal says 'emphasize the advantage X holds over Y' — and one option has the passage's most vivid number`]: {
+  [r`Goal says 'emphasize the advantage X holds over Y', and one option has the passage's most vivid number`]: {
     kind: 'concept',
     more: [
       {

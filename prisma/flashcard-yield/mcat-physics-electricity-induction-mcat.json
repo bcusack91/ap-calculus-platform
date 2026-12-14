@@ -18,8 +18,8 @@
   "why": "Jumping-ring demo is an application of Lenz, plausible passage context"
  },
  {
-  "front": "A current-carrying wire in a magnetic field experiences a force. The direction of this force is determined by:",
-  "fp": "f933ab126edf",
+  "front": "A current-carrying wire in a magnetic field experiences a force. What rule determines the direction of this force?",
+  "fp": "db27fdb3209f",
   "yield": "ULTRA_HIGH",
   "why": "F = ILB and the right-hand rule for wires are core outline content"
  },
@@ -108,8 +108,8 @@
   "why": "Same-voltage ions and radius vs mass is a common two-step question"
  },
  {
-  "front": "Magnetic flux is given by:",
-  "fp": "db35859615b5",
+  "front": "What is the equation for the magnetic flux through a surface?",
+  "fp": "fc6c84e3a1b1",
   "yield": "HIGH",
   "why": "Flux definition; restates the cloze flux card"
  },
@@ -132,8 +132,8 @@
   "why": "MRI bone and air appearance is clinical trivia"
  },
  {
-  "front": "MRI relies primarily on:",
-  "fp": "10ceaa51fc16",
+  "front": "What physical phenomenon does MRI primarily rely on?",
+  "fp": "ca31cd8d0db2",
   "yield": "MEDIUM",
   "why": "Restates the MRI principle card"
  },
@@ -157,7 +157,7 @@
  },
  {
   "front": "State Faraday's law.",
-  "fp": "1fbec0aac609",
+  "fp": "619c421b62c2",
   "yield": "ULTRA_HIGH",
   "why": "Faraday law is the core induction equation"
  },
@@ -169,7 +169,7 @@
  },
  {
   "front": "State Lenz's law.",
-  "fp": "380f5aca720f",
+  "fp": "5941a4a48951",
   "yield": "HIGH",
   "why": "Restates the Lenz law card"
  },

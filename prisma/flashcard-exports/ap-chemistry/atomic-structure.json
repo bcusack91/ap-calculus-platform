@@ -7,13 +7,13 @@
  },
  {
   "topicSlug": "atomic-spectra",
-  "front": "Balmer series — $n_f$ and EM region",
+  "front": "Balmer series: $n_f$ and EM region",
   "back": "$n_f = 2$; the brightest lines are **visible** (656, 486, 434, 410 nm).",
   "lessonPart": 4
  },
  {
   "topicSlug": "atomic-spectra",
-  "front": "Continuous vs. line spectrum — source?",
+  "front": "Continuous vs. line spectrum: source?",
   "back": "Continuous: hot, dense source (solid, liquid, dense gas). Line: isolated atoms in a low-density gas.",
   "lessonPart": 2
  },
@@ -55,13 +55,13 @@
  },
  {
   "topicSlug": "atomic-spectra",
-  "front": "Lyman series — $n_f$ and EM region",
+  "front": "Lyman series: $n_f$ and EM region",
   "back": "$n_f = 1$; lines fall in the **ultraviolet** (e.g., 121.6 nm Lyα).",
   "lessonPart": 4
  },
  {
   "topicSlug": "atomic-spectra",
-  "front": "Paschen series — $n_f$ and EM region",
+  "front": "Paschen series: $n_f$ and EM region",
   "back": "$n_f = 3$; lines fall in the **infrared** (e.g., 1875 nm).",
   "lessonPart": 4
  },
@@ -128,7 +128,7 @@
  {
   "topicSlug": "atomic-spectra",
   "front": "Within a spectral series, which transition gives the longest-wavelength line?",
-  "back": "The one with the smallest energy gap, $n_i = n_f + 1$ — e.g. $3 \\to 2$ produces the 656 nm Balmer-$\\alpha$ line. The shortest wavelength in a series comes from $n_i = \\infty$ (the series limit).",
+  "back": "The one with the smallest energy gap, $n_i = n_f + 1$: e.g. $3 \\to 2$ produces the 656 nm Balmer-$\\alpha$ line. The shortest wavelength in a series comes from $n_i = \\infty$ (the series limit).",
   "lessonPart": 6
  },
  {
@@ -226,7 +226,7 @@
  {
   "topicSlug": "periodic-trends",
   "front": "What is the trend for atomic radius across a period and down a group?",
-  "back": "Across a period (left to right): DECREASES — protons are added while the electrons enter the same shell, so the core (shielding) electrons stay the same and the greater effective nuclear charge pulls the valence electrons closer (Coulomb's law). Down a group: INCREASES — the valence electrons occupy a higher shell, farther from the nucleus, and the added core electrons shield the extra nuclear charge."
+  "back": "Across a period (left to right): DECREASES; protons are added while the electrons enter the same shell, so the core (shielding) electrons stay the same and the greater effective nuclear charge pulls the valence electrons closer (Coulomb's law). Down a group: INCREASES; the valence electrons occupy a higher shell, farther from the nucleus, and the added core electrons shield the extra nuclear charge."
  },
  {
   "topicSlug": "periodic-trends",
@@ -261,16 +261,16 @@
  {
   "topicSlug": "photoelectron-spectroscopy",
   "front": "What is the equation relating photon energy, ionization energy, and kinetic energy in PES?",
-  "back": "E_photon = IE + KE, or rearranged: IE = E_photon - KE. Lower KE of ejected electron means higher binding energy (ionization energy)."
+  "back": "$E_{\\text{photon}}$ = IE + KE, or rearranged: IE = $E_{\\text{photon}}$ - KE. Lower KE of ejected electron means higher binding energy (ionization energy)."
  },
  {
   "topicSlug": "photoelectron-spectroscopy",
   "front": "Which peak has the highest binding energy in a PES spectrum?",
-  "back": "The 1s peak — core electrons closest to the nucleus. AP-style PES plots run with binding energy increasing to the left, so the 1s peak sits farthest left, and all core peaks lie left of the valence peaks."
+  "back": "The 1s peak: core electrons closest to the nucleus. AP-style PES plots run with binding energy increasing to the left, so the 1s peak sits farthest left, and all core peaks lie left of the valence peaks."
  },
  {
   "topicSlug": "photoelectron-spectroscopy",
   "front": "Why do 2s electrons show a higher binding energy than 2p electrons?",
-  "back": "2s electrons penetrate closer to the nucleus and are less shielded by the core, so they are held more tightly — their PES peak appears at a higher binding energy than the 2p peak."
+  "back": "2s electrons penetrate closer to the nucleus and are less shielded by the core, so they are held more tightly: their PES peak appears at a higher binding energy than the 2p peak."
  }
 ]

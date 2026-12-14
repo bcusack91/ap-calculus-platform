@@ -2,81 +2,81 @@
  {
   "topicSlug": "act-science-pacing-strategy-act",
   "front": "ACT Science gives 40 questions in 40 minutes. How much time does a passage with 7 questions get, and when do you check the clock?",
-  "back": "About 7 minutes: count the questions in a set, and that number is your budget in minutes, reading included. Check the clock when you finish a passage, not after every question."
+  "back": "**About 7 minutes: one minute per question, reading included; check the clock when you finish a passage**"
  },
  {
   "topicSlug": "act-science-pacing-strategy-act",
   "front": "A Science passage is either data representation, research summaries or conflicting viewpoints. On which formats do you go straight to the questions, and on which do you read everything first?",
-  "back": "Data representation and research summaries: glance at what each figure measures, then go to the first question. Conflicting viewpoints: read the whole passage first, because every question depends on exactly what each view claims."
+  "back": "**Straight to the questions on data representation and research summaries; read everything first on conflicting viewpoints**\n\nEvery conflicting-viewpoints question depends on exactly what each view claims."
  },
  {
   "topicSlug": "act-science-pacing-strategy-act",
   "front": "A stem reads 'According to Table 2, what was the oxygen level (mg/L) at 30°C?' What three directions does it give you?",
-  "back": "Which figure (Table 2), which row or line (the condition, 30°C) and which column or axis (the quantity, with its unit). Put a finger on the row and on the column, and read the cell where they cross."
+  "back": "**Which figure (Table 2), which row (the condition, 30°C) and which column (the quantity, oxygen in mg/L)**\n\nPut a finger on the row and the column, and read the cell where they cross."
  },
  {
   "topicSlug": "act-science-pacing-strategy-act",
   "front": "You find one of the four choices printed in the table. Why is that not enough to pick it?",
-  "back": "Every wrong choice is also a number that really is in the table: the right row in the wrong column, or the right column in the wrong row. Check that your number sits in the row AND the column the stem names."
+  "back": "**Every wrong choice is also a real number in the table, so check yours sits in the named row AND column**"
  },
  {
   "topicSlug": "act-science-pacing-strategy-act",
   "front": "A passage has three figures, and the stem does not say which one to use. How do you find the right figure?",
-  "back": "Match the stem's quantity and unit to a column header or axis label ('how long' means a header in seconds or minutes), and its condition to a title or key. Check the unit, not just the digits: the same number often sits in two figures with different units."
+  "back": "**Match the stem's quantity and unit to a column header or axis label, and its condition to a title or key**\n\nCheck the unit, not just the digits: the same number often sits in two figures."
  },
  {
   "topicSlug": "act-science-pacing-strategy-act",
   "front": "A stem reads 'For the mass that stretched the spring 8 cm, how long did 10 bounces take?' The stretch and the bounce times are in different tables. How do you work it?",
-  "back": "Two steps. Find the clue (8 cm) in the table that lists it and read its row label (the mass). Then carry that label to the table with the answer and read the time in that row."
+  "back": "**Find 8 cm in its table and read that row's mass, then carry that mass to the other table and read the time**"
  },
  {
   "topicSlug": "act-science-pacing-strategy-act",
   "front": "A passage is about an enzyme, a mineral or a species you have never heard of. Do you need to understand the name?",
-  "back": "No. Treat the name as a label on a row or a line, like 'Sample 3'. Find what was changed and what was measured, then answer from the numbers."
+  "back": "**No: treat the name as a label on a row or line, like \"Sample 3\", and answer from the numbers**"
  },
  {
   "topicSlug": "act-science-pacing-strategy-act",
   "front": "A choice states a fact you know is true from biology class, but the passage never measures or mentions it. Do you pick it?",
-  "back": "No. A choice the data cannot back up is wrong, however scientific it sounds. Answer from the passage, and if the passage defines a term, use its definition exactly as written."
+  "back": "**No: a choice the data cannot back up is wrong, however scientific it sounds**\n\nIf the passage defines a term, use its definition exactly as written."
  },
  {
   "topicSlug": "act-science-pacing-strategy-act",
   "front": "On a conflicting-viewpoints passage, what do you write down after reading each scientist's view?",
-  "back": "Three to five words: the view's cause and its prediction. Read the opening observation that everyone accepts first, and notice where the views agree and where they split."
+  "back": "**Three to five words: the view's cause and its prediction**\n\nNotice where the views agree and where they split."
  },
  {
   "topicSlug": "act-science-pacing-strategy-act",
   "front": "A question describes a new finding and asks which scientist's explanation it supports. How do you test it?",
-  "back": "Hold the finding against each view's prediction in turn: a match supports that view, a contradiction weakens it. The predictions usually sit in the last sentence of each view."
+  "back": "**Hold it against each view's prediction: a match supports that view, a contradiction weakens it**\n\nThe predictions usually sit in the last sentence of each view."
  },
  {
   "topicSlug": "act-science-pacing-strategy-act",
   "front": "A conflicting-viewpoints choice states an idea from the passage correctly. What trap must you still check for?",
-  "back": "Swapped views: the idea is real, but it belongs to the other scientist. Check the name in the choice against your notes before you take it."
+  "back": "**Swapped views: the idea is real but belongs to the other scientist**\n\nCheck the name in the choice against your notes before you take it."
  },
  {
   "topicSlug": "act-science-pacing-strategy-act",
   "front": "Inside one Science passage, which questions do you answer first, and what do you do when the passage runs over its budget?",
-  "back": "Answer the quick lookups first and come back to the slow question. Over budget: choose your best answer, mark the question and move on, because an easy question in the next passage is worth the same point."
+  "back": "**Quick lookups first, the slow question last; over budget, pick your best answer, mark it and move on**\n\nAn easy question in the next passage is worth the same point."
  },
  {
   "topicSlug": "act-science-pacing-strategy-act",
   "front": "Each choice joins two claims, such as 'the time fell, and it was shorter in stirred water.' How do you check them quickly?",
-  "back": "Test one half, cross out every choice that fails it, then test the other half on what is left. Both halves must hold: the wrong choices are built to be half right. For an ordered list, find the first item, cross out, then find the last."
+  "back": "**Test one half, cross out every choice that fails it, then test the other half on what is left**\n\nBoth halves must hold: the wrong choices are built to be half right."
  },
  {
   "topicSlug": "act-science-pacing-strategy-act",
   "front": "A question asks for the result at a condition between two tested ones, 'most likely closest to'. How do you cut choices before you calculate?",
-  "back": "Range: with a steady trend, the result lies between the two neighboring results. Direction: cross out any choice that goes against the trend. Unit and size: a choice in the wrong unit or ten times too large is out."
+  "back": "**Range (between the neighbors' results), direction (with the trend), and unit and size (no wrong unit or tenfold error)**"
  },
  {
   "topicSlug": "act-science-pacing-strategy-act",
   "front": "The choices are two 'Yes, because...' and two 'No, because...'. What do you check first?",
-  "back": "The reason. A reason that misstates the data sinks its choice, whichever word starts it. Then ask whether the reason left standing supports the claim or not."
+  "back": "**The reason: one that misstates the data sinks its choice, whatever word starts it**\n\nThen ask whether the reason left standing supports the claim."
  },
  {
   "topicSlug": "act-science-pacing-strategy-act",
   "front": "You have been stuck on one Science question for a minute, and later the last minute of the section arrives with questions still blank. What do you do in each case?",
-  "back": "Stuck: cross out what you can, pick from what is left and move on (a guess between two is right half the time). Last minute: fill in an answer for every blank. A wrong answer costs nothing, and a blank can never score."
+  "back": "**Stuck: cross out what you can, pick from the rest and move on. Last minute: fill in every blank**\n\nA wrong answer costs nothing, and a blank can never score."
  }
 ]

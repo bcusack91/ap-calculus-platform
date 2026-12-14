@@ -171,13 +171,13 @@ export const variants: Record<string, CardCheckVariants> = {
         question: r`A marble statue of specific gravity 2.5 has a true weight of 100 N. A diver raises it slowly on a cable. What is the tension in the cable while the statue is still completely under water?`,
         options: [r`250 N`, r`40 N`, r`60 N`, r`97.5 N`],
         correctAnswer: 2,
-        explanation: r`SG = W / F_B, so F_B = 100 / 2.5 = 40 N and the cable carries the rest: 100 − 40 = 60 N. 40 N is the buoyant force, not the tension; 97.5 N subtracts the specific gravity as if it were a force, and 250 N multiplies the weight by it.`,
+        explanation: r`SG = W / $F_B$, so $F_B$ = 100 / 2.5 = 40 N and the cable carries the rest: 100 − 40 = 60 N. 40 N is the buoyant force, not the tension; 97.5 N subtracts the specific gravity as if it were a force, and 250 N multiplies the weight by it.`,
       },
       {
         question: r`A brass fitting of specific gravity 8.0 is hung from a scale. The reading drops by 5.0 N when the fitting is lowered fully into water. What does the fitting weigh in air?`,
         options: [r`45 N`, r`40 N`, r`35 N`, r`1.6 N`],
         correctAnswer: 1,
-        explanation: r`The 5.0 N drop is the buoyant force, and SG = W / F_B, so W = 8.0 × 5.0 = 40 N. 35 N is what the scale reads under water (the apparent weight), 45 N adds the buoyant force on again, and 1.6 N divides 8.0 by 5.0.`,
+        explanation: r`The 5.0 N drop is the buoyant force, and SG = W / $F_B$, so W = 8.0 × 5.0 = 40 N. 35 N is what the scale reads under water (the apparent weight), 45 N adds the buoyant force on again, and 1.6 N divides 8.0 by 5.0.`,
       },
       {
         question: r`A mineral sample reads 240 g on a balance in air. Hung from the same balance and fully submerged in water, it reads 180 g. What is the mineral's density?`,
@@ -206,41 +206,41 @@ export const variants: Record<string, CardCheckVariants> = {
         question: r`A helium party balloon has a volume of 0.50 m³. The surrounding air has a density of 1.2 kg/m³ and the helium inside has a density of 0.18 kg/m³. What is the buoyant force on the balloon? (g = 10 m/s²)`,
         options: [r`6.0 N`, r`60 N`, r`5.1 N`, r`0.90 N`],
         correctAnswer: 0,
-        explanation: r`The buoyant force is the weight of the displaced AIR: F_b = 1.2 × 0.50 × 10 = 6.0 N. 0.90 N uses the helium's density, which gives the weight of the gas inside; 5.1 N is the difference between the two (the net lift), and 60 N slips a power of ten.`,
+        explanation: r`The buoyant force is the weight of the displaced AIR: $F_b$ = 1.2 × 0.50 × 10 = 6.0 N. 0.90 N uses the helium's density, which gives the weight of the gas inside; 5.1 N is the difference between the two (the net lift), and 60 N slips a power of ten.`,
       },
       {
         question: r`A sealed sample canister held fully under water feels a buoyant force of 25 N. What is the canister's volume? (Water: 1000 kg/m³, g = 10 m/s², 1 m³ = 1000 L)`,
         options: [r`250 L`, r`0.25 L`, r`25 L`, r`2.5 L`],
         correctAnswer: 3,
-        explanation: r`V = F_b / (ρg) = 25 / (1000 × 10) = 2.5 × 10⁻³ m³, which is 2.5 L. 25 L forgets to divide by g, and 0.25 L and 250 L slip a power of ten in turning cubic metres into litres.`,
+        explanation: r`V = $F_b$ / (ρg) = 25 / (1000 × 10) = 2.5 × 10⁻³ m³, which is 2.5 L. 25 L forgets to divide by g, and 0.25 L and 250 L slip a power of ten in turning cubic metres into litres.`,
       },
       {
         question: r`A solid block of volume 0.0010 m³ is held fully submerged in an unknown liquid, where the buoyant force on it is 12.6 N. What is the liquid's density? (g = 10 m/s²)`,
         options: [r`126 kg/m³`, r`1260 kg/m³`, r`12 600 kg/m³`, r`794 kg/m³`],
         correctAnswer: 1,
-        explanation: r`ρ = F_b / (Vg) = 12.6 / (0.0010 × 10) = 12.6 / 0.010 = 1260 kg/m³. 126 kg/m³ and 12 600 kg/m³ slip a power of ten in that division, and 794 kg/m³ comes from dividing the wrong way round (10 000 / 12.6).`,
+        explanation: r`ρ = $F_b$ / (Vg) = 12.6 / (0.0010 × 10) = 12.6 / 0.010 = 1260 kg/m³. 126 kg/m³ and 12 600 kg/m³ slip a power of ten in that division, and 794 kg/m³ comes from dividing the wrong way round (10 000 / 12.6).`,
       },
       {
         question: r`A solid glass sphere of volume 500 cm³ and density 2500 kg/m³ is fully submerged in water (1000 kg/m³). What is the buoyant force on it? (g = 10 m/s²)`,
         options: [r`5000 N`, r`12.5 N`, r`5.0 N`, r`7.5 N`],
         correctAnswer: 2,
-        explanation: r`500 cm³ is 5.0 × 10⁻⁴ m³, so F_b = 1000 × 5.0 × 10⁻⁴ × 10 = 5.0 N, using the WATER's density. 12.5 N uses the glass's density, which gives the sphere's weight; 7.5 N is its apparent weight, and 5000 N skips the cm³ to m³ conversion.`,
+        explanation: r`500 cm³ is 5.0 × 10⁻⁴ m³, so $F_b$ = 1000 × 5.0 × 10⁻⁴ × 10 = 5.0 N, using the WATER's density. 12.5 N uses the glass's density, which gives the sphere's weight; 7.5 N is its apparent weight, and 5000 N skips the cm³ to m³ conversion.`,
       },
       {
         question: r`A steel ball is fully submerged in water, then moved and fully submerged in oil of specific gravity 0.80. The buoyant force on it in the oil is what multiple of the buoyant force in the water?`,
         options: [r`1.00`, r`0.20`, r`1.25`, r`0.80`],
         correctAnswer: 3,
-        explanation: r`F_b = ρ_fluid V g, and the submerged volume and g are unchanged, so the force scales with fluid density: 0.80. 1.25 inverts the ratio, 1.00 assumes the force depends on the ball rather than the fluid, and 0.20 is the size of the drop, not the ratio.`,
+        explanation: r`$F_b$ = ρ_fluid V g, and the submerged volume and g are unchanged, so the force scales with fluid density: 0.80. 1.25 inverts the ratio, 1.00 assumes the force depends on the ball rather than the fluid, and 0.20 is the size of the drop, not the ratio.`,
       },
       {
         question: r`A wooden raft of volume 0.50 m³ floats on a freshwater lake (1000 kg/m³) with 40% of its volume below the surface. What is the buoyant force on the raft? (g = 10 m/s²)`,
         options: [r`3000 N`, r`2000 N`, r`200 N`, r`5000 N`],
         correctAnswer: 1,
-        explanation: r`Only the submerged part displaces water: V = 0.40 × 0.50 = 0.20 m³, so F_b = 1000 × 0.20 × 10 = 2000 N. 5000 N uses the raft's whole volume, 3000 N uses the 60% above the surface, and 200 N leaves out g.`,
+        explanation: r`Only the submerged part displaces water: V = 0.40 × 0.50 = 0.20 m³, so $F_b$ = 1000 × 0.20 × 10 = 2000 N. 5000 N uses the raft's whole volume, 3000 N uses the 60% above the surface, and 200 N leaves out g.`,
       },
     ],
   },
-  [r`An object floats when its density is:`]: {
+  [r`How must an object's density compare with the fluid's density for the object to float?`]: {
     kind: 'concept',
     more: [
       {

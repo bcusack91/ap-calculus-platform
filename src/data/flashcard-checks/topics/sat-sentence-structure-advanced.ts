@@ -110,7 +110,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`"By the time the rescue boat reached" fixes a past moment, and the river's rise was complete before it, so the past perfect "had swelled" is correct. "Has swelled" measures up to the present, not up to the moment the boat arrived. "Swells" and "will swell" put a finished past event in the present or the future.`,
   },
-  [r`'Since the quota was introduced in 2012, the stock ___' — which tense?`]: {
+  [r`'Since the quota was introduced in 2012, the stock ___': which tense?`]: {
     question: r`Since the town replaced its streetlights with LED fixtures in 2015, its yearly lighting bill ______ by almost half.
 
 ` + STEM,
@@ -174,7 +174,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`"Every one of" is singular, and "since…1990" is a span that reaches the present, so the verb must be singular and present perfect: "has operated." "Have operated" fails on number. "Operated" and "operates" pass on number but fail on tense, because neither covers a span from 1990 to now.`,
   },
-  [r`'Not only for X but also ___' / 'less for X than ___' — what must follow the second half?`]: {
+  [r`'Not only for X but also ___' / 'less for X than ___': what must follow the second half?`]: {
     question: r`Visitors to the observatory can either buy a ticket at the gate on the night of a viewing or ______ one online up to a week in advance.
 
 ` + STEM,

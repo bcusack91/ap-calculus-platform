@@ -1,7 +1,7 @@
 [
  {
   "front": "{{c1::Pyrophosphate}}-releasing reactions become irreversible because {{c2::inorganic pyrophosphatase}} destroys the PPi.",
-  "fp": "bf483f08255f",
+  "fp": "f9e7804b2c4c",
   "yield": "MEDIUM",
   "why": "PPi hydrolysis driving irreversibility: real thermodynamic principle, second-tier"
  },
@@ -12,8 +12,8 @@
   "why": "Thymidylate synthase/DHFR + drug names: nucleotide-metabolism trivia, outside 1A/1D"
  },
  {
-  "front": "$\\Delta G = \\Delta G^{\\circ\\prime} + RT\\ln Q$: a positive {{c1::$\\Delta G^{\\circ\\prime}$}} step proceeds if {{c2::Q}} is kept low.",
-  "fp": "fb245fc53224",
+  "front": "In the relation between actual and standard free energy, a step with positive {{c1::$\\Delta G^{\\circ\\prime}$}} still proceeds if {{c2::Q}} is kept low, since the log term then makes $\\Delta G$ negative.",
+  "fp": "e1616b20d2d6",
   "yield": "ULTRA_HIGH",
   "why": "dG = dG standard + RT ln Q: the core bioenergetics relationship, tested every year"
  },
@@ -25,7 +25,7 @@
  },
  {
   "front": "A nucleoside is base + sugar joined by a beta-{{c1::N-glycosidic}} bond; adding phosphate at the {{c2::5'}} carbon makes a nucleotide.",
-  "fp": "96dc3d58abe7",
+  "fp": "2968bd82ddce",
   "yield": "HIGH",
   "why": "Nucleoside vs nucleotide and N-glycosidic bond: commonly tested biomolecule basics"
  },
@@ -43,13 +43,13 @@
  },
  {
   "front": "Adenylate kinase makes {{c1::AMP}} an amplified low-energy signal, sensed chiefly by {{c2::AMPK}}.",
-  "fp": "cfd5bb2d3a8c",
+  "fp": "bd862fea7d12",
   "yield": "LOW",
   "why": "Adenylate-kinase AMP amplification: detail already covered by AMPK card"
  },
  {
-  "front": "Allosteric regulation involves binding:",
-  "fp": "e5326c448eee",
+  "front": "Where does a regulator bind in allosteric regulation?",
+  "fp": "93e3bbf4c936",
   "yield": "ULTRA_HIGH",
   "why": "Allosteric site definition: enzyme regulation asked every year"
  },
@@ -66,8 +66,8 @@
   "why": "Charge state of acids/amines at pH 7.4 and membrane crossing: core pKa reasoning"
  },
  {
-  "front": "At physiological pH (7.4), a typical amino acid exists as a:",
-  "fp": "c5ec5bf5dee9",
+  "front": "At physiological pH (7.4), in what form does a typical amino acid exist?",
+  "fp": "ee1c7cbadd37",
   "yield": "ULTRA_HIGH",
   "why": "Zwitterion at physiological pH: amino acid fact tested every year"
  },
@@ -103,7 +103,7 @@
  },
  {
   "front": "Carrier code: {{c1::UDP}}-sugars for glycogen, {{c2::CDP}} intermediates for phospholipids, {{c3::SAM}} (from ATP) for methylation.",
-  "fp": "c4231e92d645",
+  "fp": "03930f059691",
   "yield": "MEDIUM",
   "why": "UDP/CDP/SAM carrier code: secondary synthesis pattern"
  },
@@ -150,8 +150,8 @@
   "why": "Gs/Gi/Gq outputs: signaling fact tested every year"
  },
  {
-  "front": "HDL is considered \"good\" cholesterol because it:",
-  "fp": "577f5f7e3d07",
+  "front": "Why is HDL considered \"good\" cholesterol?",
+  "fp": "2bdff67c0f1f",
   "yield": "HIGH",
   "why": "HDL reverse cholesterol transport: commonly tested discrete"
  },
@@ -169,7 +169,7 @@
  },
  {
   "front": "How do cortisol and epinephrine divide the counter-regulatory labor against hypoglycemia?",
-  "fp": "8e8c9d80da9b",
+  "fp": "b2a5cf54bc1c",
   "yield": "MEDIUM",
   "why": "Cortisol vs epinephrine counter-regulation: hormonal regulation context"
  },
@@ -187,7 +187,7 @@
  },
  {
   "front": "How is S-adenosylmethionine formed, and what regenerates methionine after the methyl group is donated?",
-  "fp": "c15baaf73172",
+  "fp": "6674456130b2",
   "yield": "LOW",
   "why": "SAM synthesis mechanism and methionine regeneration: one-carbon trivia"
  },
@@ -216,14 +216,14 @@
   "why": "Phosphate and histidine as buffers: secondary buffer detail"
  },
  {
-  "front": "Ketone bodies are produced during:",
-  "fp": "e34851b90bf4",
+  "front": "Under what conditions are ketone bodies produced?",
+  "fp": "1819d2a70cce",
   "yield": "HIGH",
   "why": "Ketone bodies in fasting: commonly tested (ultra-tier card lives in lipid deck)"
  },
  {
   "front": "List the five cofactors of the pyruvate dehydrogenase complex and the vitamin behind each.",
-  "fp": "3ab8a33dd073",
+  "fp": "9b59aa0bbeab",
   "yield": "MEDIUM",
   "why": "PDH cofactors/vitamins: frequently asked but belongs to TCA topic"
  },
@@ -253,13 +253,13 @@
  },
  {
   "front": "Paired opposing reactions like PFK-1/FBPase-1 seem wasteful. What regulatory advantage justifies substrate cycling?",
-  "fp": "ba573b61debf",
+  "fp": "3d0e794825c2",
   "yield": "MEDIUM",
   "why": "Substrate cycling as sensitivity amplifier: secondary regulation concept"
  },
  {
   "front": "Pantothenate (B5) is built into which two acyl-carrying structures, and what is the actual reactive group?",
-  "fp": "d930f85b81fb",
+  "fp": "04a78eb19b0a",
   "yield": "MEDIUM",
   "why": "CoA/ACP thiol and thioester activation: supporting detail"
  },
@@ -270,8 +270,8 @@
   "why": "PLP Schiff base in transamination: cofactor detail"
  },
  {
-  "front": "Quaternary structure refers to:",
-  "fp": "736436c38f5b",
+  "front": "What does quaternary structure refer to?",
+  "fp": "9bd39438c51a",
   "yield": "LOW",
   "why": "Restates quaternary structure already in the four-levels card"
  },
@@ -283,7 +283,7 @@
  },
  {
   "front": "Rank the phosphoryl-transfer potentials: PEP, 1,3-BPG, phosphocreatine, ATP, glucose 6-phosphate. Why is ATP's middle position functionally essential?",
-  "fp": "02063bc22cfd",
+  "fp": "38e0e2ad22cb",
   "yield": "MEDIUM",
   "why": "Full phosphoryl-transfer ranking: prep-book detail; ATP mid-position idea is on other cards"
  },
@@ -295,7 +295,7 @@
  },
  {
   "front": "State the relationship between the standard free energy change and the equilibrium constant, and what a tenfold change in $K_{eq}$ is worth at 25 °C.",
-  "fp": "bd762a9c4e0b",
+  "fp": "2c041dd7cc2d",
   "yield": "ULTRA_HIGH",
   "why": "dG standard = -RT ln Keq: core formula used every year"
  },
@@ -306,14 +306,14 @@
   "why": "Glycogen avoids osmotic load: supporting reasoning"
  },
  {
-  "front": "The {{c1::anomeric}} carbon is the former carbonyl carbon, and in D-glucopyranose the {{c2::beta}} anomer places its hydroxyl equatorial.",
-  "fp": "21e7903d7a4a",
+  "front": "The {{c1::anomeric}} carbon is the former carbonyl carbon, and in D-glucopyranose the {{c2::beta}} ring form places that carbon's hydroxyl equatorial.",
+  "fp": "ca5c6a90e22e",
   "yield": "ULTRA_HIGH",
   "why": "Anomeric carbon and beta-equatorial OH: carbohydrate structure asked every year"
  },
  {
   "front": "The hydrophobic effect is driven mainly by {{c1::entropy}}: aggregation of nonpolar groups releases ordered {{c2::water}} molecules from clathrate-like shells.",
-  "fp": "eecffd608af4",
+  "fp": "df095086e577",
   "yield": "ULTRA_HIGH",
   "why": "Hydrophobic effect is entropy-driven: perennial trap question"
  },
@@ -331,13 +331,13 @@
  },
  {
   "front": "Trace the life cycle of cAMP: what makes it, what destroys it, and how do methylxanthines like caffeine perturb the system?",
-  "fp": "f985bc0e98ed",
+  "fp": "62ec65dce996",
   "yield": "MEDIUM",
   "why": "cAMP synthesis/degradation, PDE inhibition: secondary signaling"
  },
  {
-  "front": "Vitamin B12 works in exactly two human enzymes: {{c1::methylmalonyl-CoA mutase}} and {{c2::methionine synthase}} — the latter explains the folate {{c3::trap}}.",
-  "fp": "981a00ae12a7",
+  "front": "Vitamin B12 works in exactly two human enzymes: {{c1::methylmalonyl-CoA mutase}} and {{c2::methionine synthase}}; the latter explains the folate {{c3::trap}}.",
+  "fp": "fc86575be6ef",
   "yield": "LOW",
   "why": "B12 enzyme names and folate trap: vitamin trivia"
  },
@@ -349,7 +349,7 @@
  },
  {
   "front": "What drives protein folding in water?",
-  "fp": "ef8a41ba3683",
+  "fp": "626377098d46",
   "yield": "MEDIUM",
   "why": "Plain protein-folding driver; entropy card carries the tested detail"
  },
@@ -373,7 +373,7 @@
  },
  {
   "front": "What makes energetic coupling through a shared intermediate legitimate, and give the textbook glutamine example.",
-  "fp": "d8c4c231def1",
+  "fp": "150ef01c5135",
   "yield": "HIGH",
   "why": "Energetic coupling via shared intermediate: commonly tested bioenergetics idea"
  },
@@ -385,13 +385,13 @@
  },
  {
   "front": "Which hydroxylation reactions require vitamin C, and what is its chemical role there?",
-  "fp": "38d500d1bc97",
+  "fp": "8245b4cb1f5e",
   "yield": "LOW",
   "why": "Vitamin C hydroxylases: collagen/scurvy trivia outside 1A/1D"
  },
  {
   "front": "Why are digestive proteases and caspases made as zymogens, and what distinguishes this from phosphorylation control?",
-  "fp": "15df45993245",
+  "fp": "7467767de922",
   "yield": "HIGH",
   "why": "Zymogen activation vs phosphorylation: outline-named regulation, commonly tested"
  },

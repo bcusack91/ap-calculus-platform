@@ -22,7 +22,7 @@
  {
   "topicSlug": "activation-energy-arrhenius",
   "front": "How does a Maxwell–Boltzmann distribution curve change when temperature increases?",
-  "back": "The curve flattens and shifts right — its peak drops and moves to higher energy — so a much larger fraction of molecules lies beyond $E_a$, which is why $k$ climbs exponentially with $T$."
+  "back": "The curve flattens and shifts right (its peak drops and moves to higher energy) so a much larger fraction of molecules lies beyond $E_a$, which is why $k$ climbs exponentially with $T$."
  },
  {
   "topicSlug": "activation-energy-arrhenius",
@@ -82,7 +82,7 @@
  {
   "topicSlug": "integrated-rate-laws",
   "front": "Given two times and concentrations for a first-order reaction, how can you compute k without [A]_0?",
-  "back": "Use ln([A]_1/[A]_2) = k(t_2 − t_1). Rearranged from ln[A]_t = ln[A]_0 − kt by subtracting two times to eliminate [A]_0."
+  "back": "Use ln([A]_1/[A]_2) = k($t_2$ − $t_1$). Rearranged from ln[A]_t = ln[A]_0 − kt by subtracting two times to eliminate [A]_0."
  },
  {
   "topicSlug": "integrated-rate-laws",
@@ -167,7 +167,7 @@
  {
   "topicSlug": "reaction-mechanisms",
   "front": "What is a catalyst?",
-  "back": "A substance that speeds a reaction by providing a pathway with lower activation energy. In a mechanism it is a reactant in an early step and is regenerated in a later step, so it is not consumed overall — the mirror image of an intermediate, which is produced first and then used up.",
+  "back": "A substance that speeds a reaction by providing a pathway with lower activation energy. In a mechanism it is a reactant in an early step and is regenerated in a later step, so it is not consumed overall: the mirror image of an intermediate, which is produced first and then used up.",
   "hint": "Appears in one step, regenerated in another."
  },
  {
@@ -216,7 +216,7 @@
  {
   "topicSlug": "reaction-rates-and-rate-laws",
   "front": "What is the Arrhenius equation, and what does each symbol mean?",
-  "back": "$k = Ae^{-E_a/RT}$ — $A$ is the frequency (pre-exponential) factor, $E_a$ the activation energy, $R = 8.314$ J/(mol·K), and $T$ the absolute temperature. Raising $T$ or lowering $E_a$ makes $k$ larger.",
+  "back": "$k = Ae^{-E_a/RT}$: $A$ is the frequency (pre-exponential) factor, $E_a$ the activation energy, $R = 8.314$ J/(mol·K), and $T$ the absolute temperature. Raising $T$ or lowering $E_a$ makes $k$ larger.",
   "hint": "Higher temperature → larger k → faster reaction."
  }
 ]

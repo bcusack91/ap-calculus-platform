@@ -30,8 +30,8 @@
   "why": "1/16 after four half-lives; half-life counting appears every year"
  },
  {
-  "front": "Doubling [A] doubles the rate. The order in A is:",
-  "fp": "672dff211833",
+  "front": "Doubling [A] doubles the rate. What is the reaction order in A?",
+  "fp": "6d871004e0ac",
   "yield": "ULTRA_HIGH",
   "why": "Doubling [A] doubles rate -> first order; method of initial rates every year"
  },
@@ -54,8 +54,8 @@
   "why": "Species rate divided by stoichiometric coefficient; common factor-of-two step"
  },
  {
-  "front": "For a zero-order reaction, half-life:",
-  "fp": "30cbb79686a4",
+  "front": "For a zero-order reaction, what does the half-life depend on?",
+  "fp": "e869b01a1b5e",
   "yield": "HIGH",
   "why": "Zero-order half-life depends on [A]0; common discrete"
  },
@@ -67,7 +67,7 @@
  },
  {
   "front": "Give the first-order half-life formula.",
-  "fp": "cc6df1efa512",
+  "fp": "99a4a8bfd89b",
   "yield": "LOW",
   "why": "Restates the first-order half-life formula card"
  },
@@ -90,8 +90,8 @@
   "why": "k depends on T and catalyst, not concentration; tested every year"
  },
  {
-  "front": "The units of $k$ are {{c1::$s^{-1}$}} for a first-order reaction and {{c2::$M^{-1}s^{-1}$}} for a second-order reaction.",
-  "fp": "78626b0c9f5a",
+  "front": "The units of $k$ are {{c1::$\\text{s}^{-1}$}} for a first-order reaction and {{c2::$M^{-1}s^{-1}$}} for a second-order reaction.",
+  "fp": "3d860d4e4ca7",
   "yield": "ULTRA_HIGH",
   "why": "Units of k reveal reaction order; frequent calculation step"
  },

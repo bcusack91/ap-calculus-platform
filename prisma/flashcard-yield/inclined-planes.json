@@ -31,7 +31,7 @@
  },
  {
   "front": "What is the friction force on an incline?",
-  "fp": "f080673129cf",
+  "fp": "bb7ce295da30",
   "yield": "HIGH",
   "why": "CED 2.7 friction on an incline"
  },
@@ -43,7 +43,7 @@
  },
  {
   "front": "What is the normal force on an incline?",
-  "fp": "806a8b51afe2",
+  "fp": "e4fef1bc80bd",
   "yield": "HIGH",
   "why": "CED 2.4 normal force on an incline"
  },

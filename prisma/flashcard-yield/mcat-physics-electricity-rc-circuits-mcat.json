@@ -30,8 +30,8 @@
   "why": "Membrane time constant is a plausible neuro passage step"
  },
  {
-  "front": "After a long time in a DC circuit, current through a capacitor is:",
-  "fp": "bd76c74930aa",
+  "front": "After a long time in a DC circuit, what is the current through a capacitor?",
+  "fp": "54ca3ac963fe",
   "yield": "LOW",
   "why": "Restates the capacitor wire-then-open card"
  },
@@ -48,8 +48,8 @@
   "why": "Steady-state series RC with Q = CV is a common calculation"
  },
  {
-  "front": "At the instant an uncharged capacitor is connected, it behaves like:",
-  "fp": "bbbba86f63cd",
+  "front": "At the instant an uncharged capacitor is connected, what does it behave like?",
+  "fp": "c9d4e6f4dc70",
   "yield": "LOW",
   "why": "Restates the capacitor wire-then-open card"
  },
@@ -60,8 +60,8 @@
   "why": "Parallel capacitor addition rule is used in calculations every year"
  },
  {
-  "front": "Capacitors in parallel:",
-  "fp": "b20070c5ade8",
+  "front": "How do capacitors in parallel combine?",
+  "fp": "83d356ce0415",
   "yield": "LOW",
   "why": "Restates the parallel capacitor cloze card"
  },

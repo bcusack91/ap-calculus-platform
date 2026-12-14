@@ -165,7 +165,7 @@ export const variants: Record<string, CardCheckVariants> = {
       },
     ],
   },
-  [r`Translate words to a system — where the wrong options differ`]: {
+  [r`Translate words to a system: where the wrong options differ`]: {
     kind: 'concept',
     more: [
       {

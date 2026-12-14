@@ -25,7 +25,7 @@
  },
  {
   "front": "What is a common question type in ethics passages?",
-  "fp": "a496f4190c67",
+  "fp": "9b244aae1ad3",
   "yield": "HIGH",
   "why": "Apply-the-principle is one of AAMC's three CARS skills; very common"
  },
@@ -37,7 +37,7 @@
  },
  {
   "front": "What is virtue ethics?",
-  "fp": "1b3ad7722e85",
+  "fp": "e14e1cee1a08",
   "yield": "LOW",
   "why": "Virtue-ethics definition is content trivia for a reasoning section"
  },

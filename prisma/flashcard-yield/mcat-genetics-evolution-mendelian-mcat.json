@@ -6,20 +6,20 @@
   "why": "Two alleles per diploid individual is a supporting clarification, rarely scored"
  },
  {
-  "front": "A 15:1 dihybrid ratio arises from {{c1::duplicate gene action}} — a dominant allele at EITHER locus produces the phenotype.",
-  "fp": "dafdede4dcb4",
+  "front": "A 15:1 dihybrid ratio arises from {{c1::duplicate gene action}}; a dominant allele at EITHER locus produces the phenotype.",
+  "fp": "d23a91766e8a",
   "yield": "LOW",
   "why": "15:1 duplicate gene action is a rare modified ratio not asked on the MCAT"
  },
  {
-  "front": "A 9:3:4 dihybrid ratio indicates {{c1::recessive epistasis}} — the $aa$ genotype masks the second locus.",
-  "fp": "e6ec4fdf368d",
+  "front": "A 9:3:4 dihybrid ratio indicates {{c1::recessive epistasis}}; the $aa$ genotype masks the second locus.",
+  "fp": "70f4b7d2f2d1",
   "yield": "HIGH",
   "why": "9:3:4 recessive epistasis (Labrador) is the classic modified ratio commonly tested"
  },
  {
-  "front": "A 9:7 dihybrid ratio signals {{c1::duplicate recessive (complementary gene) epistasis}} — homozygous recessive at either locus blocks the phenotype.",
-  "fp": "ebcba9b6686d",
+  "front": "A 9:7 dihybrid ratio signals {{c1::duplicate recessive (complementary gene) epistasis}}; homozygous recessive at either locus blocks the phenotype.",
+  "fp": "5867707eab44",
   "yield": "MEDIUM",
   "why": "9:7 complementary gene action is a secondary modified ratio"
  },
@@ -115,7 +115,7 @@
  },
  {
   "front": "Crossing two yellow mice yields 2 yellow : 1 non-yellow instead of 3:1 because {{c1::the homozygous $A^Y A^Y$ genotype is embryonic lethal}}.",
-  "fp": "a77f566bbc98",
+  "fp": "b53be7df7e2d",
   "yield": "HIGH",
   "why": "Recessive lethal 2:1 ratio is a commonly tested ratio distortion"
  },
@@ -151,7 +151,7 @@
  },
  {
   "front": "Distinguish the sources of genetic variation in meiosis.",
-  "fp": "c4ad2367cb80",
+  "fp": "3c79d734823d",
   "yield": "HIGH",
   "why": "Sources of meiotic variation are commonly tested"
  },
@@ -169,7 +169,7 @@
  },
  {
   "front": "From $AaBb \\times AaBb$, what fraction of offspring shows the dominant A phenotype but the recessive b phenotype?",
-  "fp": "b3cc42f16d3a",
+  "fp": "7be85bac5258",
   "yield": "HIGH",
   "why": "Dihybrid 3/16 by product rule is a common application; the mixed-cross card is the anchor"
  },
@@ -193,7 +193,7 @@
  },
  {
   "front": "How is X-linked recessive inheritance recognized?",
-  "fp": "8f77a2503750",
+  "fp": "98aa06bfcc35",
   "yield": "MEDIUM",
   "why": "Restates the X-linked recessive pedigree cards with examples"
  },
@@ -240,8 +240,8 @@
   "why": "Marfan is a secondary pleiotropy example; the definition card carries the content"
  },
  {
-  "front": "One gene influencing many distinct phenotypes is {{c1::pleiotropy}} — e.g., the sickle allele causing anemia, splenomegaly, and malaria resistance.",
-  "fp": "9a2fd8feb995",
+  "front": "One gene influencing many distinct phenotypes is {{c1::pleiotropy}}; e.g., the sickle allele causing anemia, splenomegaly, and malaria resistance.",
+  "fp": "73457f9a6ab8",
   "yield": "HIGH",
   "why": "Pleiotropy with the sickle example is commonly tested"
  },
@@ -258,8 +258,8 @@
   "why": "IAi x IBi giving all four blood types is a common ABO question"
  },
  {
-  "front": "Pattern baldness is dominant in males but recessive in females — a {{c1::sex-influenced}} trait, unlike sex-limited traits expressed in one sex only.",
-  "fp": "1a692eb8d49d",
+  "front": "Pattern baldness is dominant in males but recessive in females: a {{c1::sex-influenced}} trait, unlike sex-limited traits expressed in one sex only.",
+  "fp": "f8b83e318416",
   "yield": "MEDIUM",
   "why": "Sex-influenced vs sex-limited is secondary detail"
  },
@@ -271,7 +271,7 @@
  },
  {
   "front": "Pedigree clue: an affected mother transmits the trait to ALL her children, but an affected father transmits it to none. Mode?",
-  "fp": "f88da375bb0c",
+  "fp": "f326bbc1e1eb",
   "yield": "LOW",
   "why": "Restates the mitochondrial inheritance cloze card"
  },
@@ -288,8 +288,8 @@
   "why": "Restates the autosomal recessive signature cloze card"
  },
  {
-  "front": "Red $\\times$ white snapdragons give an all-pink $F_1$; the $F_2$ shows {{c1::1 red : 2 pink : 1 white}} — incomplete dominance.",
-  "fp": "5affd073524c",
+  "front": "Red $\\times$ white snapdragons give an all-pink $F_1$; the $F_2$ shows {{c1::1 red : 2 pink : 1 white}}; incomplete dominance.",
+  "fp": "44668d1978a2",
   "yield": "HIGH",
   "why": "Snapdragon 1:2:1 incomplete dominance is a standard example"
  },
@@ -313,7 +313,7 @@
  },
  {
   "front": "The Bombay phenotype types as O despite $I^A$ or $I^B$ alleles because {{c1::homozygous $hh$ blocks H antigen synthesis}}.",
-  "fp": "5af790b1ae4b",
+  "fp": "c96e3db954dc",
   "yield": "MEDIUM",
   "why": "Bombay phenotype is a secondary epistasis example"
  },
@@ -361,13 +361,13 @@
  },
  {
   "front": "What is genetic linkage and how does recombination frequency relate to distance?",
-  "fp": "af7d2bbed97d",
+  "fp": "196a1bc2b068",
   "yield": "ULTRA_HIGH",
   "why": "Linkage and RF as map distance is core, used in calculations every year"
  },
  {
   "front": "What is pleiotropy vs. polygenic inheritance vs. epistasis?",
-  "fp": "8efdf651044a",
+  "fp": "7f63a30d1f7c",
   "yield": "ULTRA_HIGH",
   "why": "Pleiotropy/polygenic/epistasis distinction is a perennial discrete"
  },

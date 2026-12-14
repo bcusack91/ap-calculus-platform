@@ -590,7 +590,7 @@ export const mcatRespiratoryFigures: DeckFigurePlacement[] = [
       svg: bohrSvg,
       alt:
         'Three saturation curves against P_O₂: the normal Hb curve in the text colour, a red right-shifted curve and a blue left-shifted curve. A dashed vertical line at tissue P_O₂ = 40 mmHg crosses them: the normal curve reads 75%, the right-shifted curve 60% (both labelled on the axis) and the left-shifted curve higher still. Note: at tissue P_O₂ = 40, 60% vs 75% saturation; the gap between the two readings is O₂ handed to the tissue. Small arrows show the shift directions. Right panel, red: RIGHT shift = easier unloading — ↑ P_CO₂ and ↑ H⁺ (↓ pH, the Bohr effect), ↑ temperature, ↑ 2,3-BPG (altitude, anemia); signatures of active tissue, P₅₀ rises. Blue: LEFT shift = holds O₂ tighter — ↓ CO₂, ↓ H⁺, ↓ temperature, ↓ 2,3-BPG, fetal Hb (binds 2,3-BPG poorly), CO (which also steals heme sites); P₅₀ falls. Footnote: P₅₀ is the P_O₂ at 50% saturation, and a shift is read as a change in P₅₀.',
-      caption: 'The Bohr effect (illustrative curves): a right shift raises P₅₀ and leaves less O₂ on Hb at the same tissue P_O₂ — 60% instead of 75% at 40 mmHg — so more is unloaded.',
+      caption: 'The Bohr effect (illustrative curves): a right shift raises P₅₀ and leaves less O₂ on Hb at the same tissue $P_{\\text{O}_2}$ (60% instead of 75% at 40 mmHg), so more is unloaded.',
     },
     blocks: [
       '- **Right shift** (↑$P_{50}$): ↑CO2, ↑H⁺, ↑temperature, ↑2,3-BPG — the signatures of active tissue',

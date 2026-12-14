@@ -107,7 +107,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 2,
     explanation: r`The survivors were a chance sample, so the shift is genetic drift, which is random and not directed toward adaptation. Selection would require color to affect survival, gene flow would require migrants, and mutation cannot move a frequency from 0.5 to 0.8 in one event.`,
   },
-  [r`The neutral theory of molecular evolution proposes that most variation is:`]: {
+  [r`According to the neutral theory of molecular evolution, what is true of most variation, and what process fixes it?`]: {
     question: r`Two species are compared across many genes. Most sequence differences lie at positions that do not change any protein, and the number of differences rises steadily with the time since the species split. Which explanation fits best?`,
     options: [
       r`Neutral mutations fixed by drift at a steady rate`,
@@ -118,7 +118,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`The neutral theory says most molecular differences have no effect on fitness and become fixed by drift, which gives the roughly constant rate behind the molecular clock. Positive or balancing selection would not give a steady time-dependent count at sites with no effect, and purifying selection removes harmful changes, not neutral ones.`,
   },
-  [r`Genetic drift has the largest effect in:`]: {
+  [r`In what kind of population does genetic drift have the largest effect?`]: {
     question: r`A neutral allele has a frequency of 0.5 in each of four populations. In which one is it most likely to be lost or fixed by chance within a few generations?`,
     options: [
       r`A mainland population of 20,000 breeding adults`,
@@ -140,13 +140,13 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 1,
     explanation: r`A bottleneck removes alleles, and regrowth only copies the alleles the few survivors carried, so low diversity persists long after numbers recover. Recovery in numbers does not restore lost alleles, survivors do not mutate faster, and drift is strongest, not absent, when a population is small.`,
   },
-  [r`A silent mutation:`]: {
+  [r`How does a silent mutation affect the codon and the amino acid it encodes?`]: {
     question: r`An mRNA codon reads GAA, which codes for glutamate. Given that GAG = glutamate, GUA = valine, AAA = lysine and UAA = stop, which single-base change is a silent mutation?`,
     options: [r`GAA → GUA`, r`GAA → GAG`, r`GAA → AAA`, r`GAA → UAA`],
     correctAnswer: 1,
     explanation: r`A silent mutation changes the codon but not the amino acid, which is possible because several codons code for the same amino acid: GAG still gives glutamate. The changes to GUA and AAA swap in valine or lysine (missense), and the change to UAA creates a stop codon (nonsense).`,
   },
-  [r`A SNP is:`]: {
+  [r`What is a SNP?`]: {
     question: r`At one position in the human genome, about 70% of people carry an A and about 30% carry a G. No bases are added or lost, and the neighboring sequence is identical in everyone. How is this variation classified?`,
     options: [
       r`A frameshift insertion mutation at that site`,
@@ -157,7 +157,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 2,
     explanation: r`A one-base difference that is common in the population is a single-nucleotide polymorphism. A frameshift needs bases added or lost, a copy-number variant changes how many copies of a segment are present, and a translocation moves a large segment between chromosomes.`,
   },
-  [r`Analogous structures are evidence of:`]: {
+  [r`What evolutionary process do analogous structures provide evidence of?`]: {
     question: r`Sharks (fish) and dolphins (mammals) both have a streamlined body and a dorsal fin, yet their last common ancestor had neither feature and the fins develop from different tissues. How are these fins classified, and what process produced them?`,
     options: [
       r`Analogous structures produced by convergent evolution`,
@@ -179,7 +179,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 3,
     explanation: r`Innate cells carry fixed receptors for features shared by many microbes, so they act within minutes to hours with no need for prior exposure. Memory cells and specific antibody require an earlier encounter, which the child has not had, and clonal expansion of rare lymphocytes takes days.`,
   },
-  [r`Thymic negative selection deletes T cells that {{c1::bind self-antigen on self-MHC too strongly}} — the basis of central tolerance.`]: {
+  [r`Thymic negative selection deletes T cells that {{c1::bind self-antigen on self-MHC too strongly}}; the basis of central tolerance.`]: {
     question: r`The protein AIRE lets cells of the thymic medulla display proteins that are normally made only in organs such as the pancreas and adrenal gland. What is the expected result of a loss-of-function AIRE mutation?`,
     options: [
       r`T cells unable to bind self-MHC survive and leave the thymus`,
@@ -223,7 +223,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 3,
     explanation: r`IFN-γ is the Th1 cytokine and it activates macrophages to kill what they contain, which is what an intracellular bacterium requires. IL-4 and IL-5 are Th2 cytokines that help B cells and drive IgE and eosinophil responses suited to parasites, and antibody cannot reach bacteria hidden inside cells.`,
   },
-  [r`Vaccination confers {{c1::active artificial}} immunity — slow to develop but memory-forming.`]: {
+  [r`Vaccination confers {{c1::active artificial}} immunity; slow to develop but memory-forming.`]: {
     question: r`A child receives an injection of killed poliovirus at a clinic. How is the resulting immunity classified, and how does it behave?`,
     options: [
       r`Passive artificial: protection is immediate and leaves memory`,
@@ -256,7 +256,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 1,
     explanation: r`Immune globulin is preformed antibody: it neutralizes virus immediately but is cleared within weeks and leaves no memory. The vaccine covers the later period by starting the patient's own response, which takes time. The other choices reverse the two roles or credit a passive product with memory.`,
   },
-  [r`Poison ivy contact dermatitis is type {{c1::IV — delayed, T-cell mediated}} hypersensitivity via haptenized self proteins.`]: {
+  [r`Poison ivy contact dermatitis is type {{c1::IV; delayed, T-cell mediated}} hypersensitivity via haptenized self proteins.`]: {
     question: r`A woman develops an itchy, blistering rash under a nickel watchband two days after she starts wearing it. Nickel ions are far too small to be antigens on their own. What best explains the rash?`,
     options: [
       r`Nickel crosslinks IgE on mast cells, releasing histamine`,
@@ -322,7 +322,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`Perforin makes the channels and granzymes pass through them to switch on the caspase cascade, so without granzymes the pores form but apoptosis is not triggered by the granules. Pore formation depends on perforin, which is intact, recognition depends on the T-cell receptor, and T cells never secrete antibody.`,
   },
-  [r`The first antibody class secreted in any primary response is {{c1::IgM}} — a pentamer and the strongest complement activator.`]: {
+  [r`The first antibody class secreted in any primary response is {{c1::IgM}}; a pentamer and the strongest complement activator.`]: {
     question: r`An antibody purified from serum has ten antigen-binding sites. Each site binds weakly, yet the whole molecule grips bacteria tightly and activates complement very efficiently. When is this antibody mainly produced?`,
     options: [
       r`Late in a primary response, after class switching`,
@@ -366,7 +366,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`An immediate allergic reaction needs mast cells already loaded with allergen-specific IgE, which is made only after a first, sensitizing exposure. On re-exposure the allergen crosslinks that IgE and the cells degranulate. T-cell arrival describes the delayed type IV reaction, immune complexes describe type III, and complement is always present in blood.`,
   },
-  [r`Type II hypersensitivity involves {{c1::IgG or IgM binding fixed cell-surface antigens}} — e.g., transfusion reactions, hemolytic disease of the newborn.`]: {
+  [r`Type II hypersensitivity involves {{c1::IgG or IgM binding fixed cell-surface antigens}}; e.g., transfusion reactions, hemolytic disease of the newborn.`]: {
     question: r`A patient with muscle weakness has IgG that binds the acetylcholine receptors on her own muscle cells and blocks them. How is this reaction classified, and why?`,
     options: [
       r`Type III: soluble immune complexes lodge in the tissue`,
@@ -432,7 +432,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 1,
     explanation: r`Besides allergy, the main role of IgE is defense against parasitic worms: IgE coats the helminth and eosinophils attack it, so both rise together. Bacterial pneumonia is handled by IgG, complement and neutrophils, and viral and fungal infections depend mainly on T cells, so none of these raises IgE and eosinophils in this way.`,
   },
-  [r`Class switch recombination changes an antibody's {{c1::heavy-chain constant region only}} — antigen specificity is preserved.`]: {
+  [r`Class switch recombination changes an antibody's {{c1::heavy-chain constant region only}}; antigen specificity is preserved.`]: {
     question: r`A boy's helper T cells lack CD40 ligand, the signal that B cells need in order to class switch. His B cells are otherwise normal. Which serum antibody pattern is expected?`,
     options: [
       r`High IgG with very low IgM, IgA, and IgE`,
@@ -531,7 +531,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 3,
     explanation: r`An Rh− mother is sensitized when Rh+ fetal cells enter her blood at a first delivery, and in a later Rh+ pregnancy her memory cells make anti-Rh IgG that crosses the placenta. A first pregnancy is usually spared because she has not yet been sensitized, and an Rh+ mother does not make anti-Rh antibody at all.`,
   },
-  [r`NK cells kill host cells that {{c1::have downregulated MHC class I}} — the 'missing self' signal.`]: {
+  [r`NK cells kill host cells that {{c1::have downregulated MHC class I}}; the 'missing self' signal.`]: {
     question: r`A virus removes MHC class I from the surface of the cells it infects. It also makes those cells display a viral protein shaped like MHC class I that carries no peptide. What is the most likely benefit of this decoy to the virus?`,
     options: [
       r`To present more viral peptides to cytotoxic CD8 T cells`,

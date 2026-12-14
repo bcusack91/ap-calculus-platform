@@ -475,7 +475,7 @@ export const mcatWorkEnergyFigures: DeckFigurePlacement[] = [
       svg: wetSvg,
       alt:
         'Left: the work–energy theorem as bars. A red bar KE₀ (before, ½mv₀²) on the left; an arrow labelled + W_net (all forces, Σ F d cos θ) leads to the after bar, which is the same KE₀ bar with a dashed-outlined block of net work stacked on top to make KE_f (½mv_f²); a bracket marks the added part as ΔKE. Note: positive net work speeds it up; negative net work (friction, brakes) drains KE. Right: a graph of KE against speed v, a parabola rising from the origin; dashed guides mark 1× at speed v and 4× at speed 2v. Note: double the speed → 4× the KE → about 4× the braking distance (d = KE/F at a fixed braking force).',
-      caption: 'W_net = ΔKE: net work is stacked onto the kinetic energy (illustrative bars); because KE ∝ v², doubling speed quadruples KE and braking distance.',
+      caption: '$W_{\\text{net}}$ = ΔKE: net work is stacked onto the kinetic energy (illustrative bars); because KE ∝ v², doubling speed quadruples KE and braking distance.',
     },
     blocks: [
       '$W_{net} = \\Delta KE$: the **net** work of all forces — links force, distance and speed with no time',
@@ -504,7 +504,7 @@ export const mcatWorkEnergyFigures: DeckFigurePlacement[] = [
       svg: storedSvg,
       alt:
         'Left: a graph of gravitational potential energy U_g against height h. A blue straight line through the origin (floor as h = 0) rises with slope mg; two points at h₁ and h₂ are joined by a bracket ΔU = mg Δh. A dashed grey parallel line sits higher — a lower reference height — and its bracket between the same two heights reads "same ΔU": the reference shifts U but not ΔU. Right: a graph of spring potential energy U_s against x, measured from natural length, with compression on the left and stretch on the right of zero. A blue parabola rises symmetrically; dashed guides mark 1× at x and 4× at 2x. Footnote: double the compression → 4× the stored energy.',
-      caption: 'Stored energy, illustrative: U_g = mgh is a straight line whose zero is yours to choose (only ΔU matters); U_s = ½kx² is a parabola, so doubling x quadruples the energy.',
+      caption: 'Stored energy, illustrative: $U_g$ = mgh is a straight line whose zero is yours to choose (only ΔU matters); $U_s$ = ½kx² is a parabola, so doubling x quadruples the energy.',
     },
     blocks: [
       '**Gravitational** $U_g = mgh$ — from any reference height you choose; only **changes** in $U_g$ matter',
@@ -534,7 +534,7 @@ export const mcatWorkEnergyFigures: DeckFigurePlacement[] = [
       svg: consSvg,
       alt:
         'Two panels, each a ball at the top, midway and bottom of a slope of height h with a stacked energy bar under each position (blue U = mgh, red KE = ½mv², grey E_lost). Left, frictionless: top is all U, midway half U and half KE, bottom all KE; every stack reaches the same dashed line E — KE + U = constant; v_bottom = √(2gh), mass and path irrelevant. Right, with friction: a growing grey E_lost (heat, sound) segment caps each stack so the blue-plus-red mechanical part shrinks down the slope, while the whole stack still reaches the dashed line — KE + U + E_lost = constant; mechanical energy falls, total energy still constant.',
-      caption: 'Energy bar charts down a slope (illustrative): without friction KE + U stays constant; with friction the gap is E_lost — total energy is always conserved, mechanical energy only in the frictionless idealization.',
+      caption: 'Energy bar charts down a slope (illustrative): without friction KE + U stays constant; with friction the gap is $E_{\\text{lost}}$ — total energy is always conserved, mechanical energy only in the frictionless idealization.',
     },
     blocks: [
       'Only conservative forces: $KE_0 + U_0 = KE_f + U_f$ — any drop or slide through $h$ gives $v = \\sqrt{2gh}$',

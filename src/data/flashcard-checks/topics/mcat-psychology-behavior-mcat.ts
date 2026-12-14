@@ -137,7 +137,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 3,
     explanation: r`Unmotivated, distracted viewers swayed by a celebrity are responding to a superficial cue, which is the peripheral route, and that route gives only temporary attitude change. The central route needs careful thought about the arguments, which these viewers did not give, and it is the central route that produces lasting change.`,
   },
-  [r`In operant conditioning, negative reinforcement:`]: {
+  [r`In operant conditioning, what does negative reinforcement do?`]: {
     question: r`A car sounds a loud beep until the driver fastens the seatbelt. Over a few weeks the driver starts buckling up as soon as she sits down. Which description of this learning is correct?`,
     options: [
       r`Behavior falls because an unpleasant stimulus is added`,

@@ -25,7 +25,7 @@
  },
  {
   "front": "The logistic differential equation is $\\dfrac{dP}{dt} = kP\\!\\left(1 - \\dfrac{P}{L}\\right)$. The carrying capacity is:",
-  "fp": "55f4610ca8e7",
+  "fp": "b7be5694b41b",
   "yield": "MEDIUM",
   "why": "Carrying capacity is L; restatement"
  },

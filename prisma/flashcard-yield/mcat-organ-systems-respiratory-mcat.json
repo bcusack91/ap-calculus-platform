@@ -54,8 +54,8 @@
   "why": "Laplace's law and surfactant preventing small-alveolus collapse"
  },
  {
-  "front": "By the alveolar gas equation, alveolar $PO_2$ falls whenever alveolar {{c1::$PCO_2$}} rises, since $P_AO_2 = P_IO_2 - PCO_2/R$.",
-  "fp": "ba22117a45b7",
+  "front": "By the alveolar gas equation, alveolar $PO_2$ falls whenever alveolar {{c1::$PCO_2$}} rises, by that rise divided by the respiratory quotient R.",
+  "fp": "35d847f51203",
   "yield": "MEDIUM",
   "why": "Alveolar gas equation is beyond outline; hypoventilation causing hypoxemia is covered elsewhere"
  },
@@ -67,19 +67,19 @@
  },
  {
   "front": "Carotid body afferents travel in cranial nerve {{c1::IX (glossopharyngeal)}}; aortic body afferents travel in the vagus.",
-  "fp": "cccd5d80b171",
+  "fp": "36229d9d2707",
   "yield": "LOW",
   "why": "Cranial nerve carrying chemoreceptor afferents is anatomy trivia for MCAT"
  },
  {
-  "front": "Central chemoreceptors sense {{c1::CSF H+}} generated from CO2 that crosses the blood-brain barrier — plasma H+ itself cannot cross.",
-  "fp": "76a3e58ae5ce",
+  "front": "Central chemoreceptors sense {{c1::CSF H+}} generated from CO2 that crosses the blood-brain barrier; plasma H+ itself cannot cross.",
+  "fp": "5823cf67a7ba",
   "yield": "ULTRA_HIGH",
   "why": "CO2 crossing the BBB while plasma H+ cannot is a perennial chemoreceptor discrete"
  },
  {
   "front": "Chronic hypoxia stimulates renal {{c1::erythropoietin (EPO)}} release, driving polycythemia over weeks.",
-  "fp": "c85be6b7ac91",
+  "fp": "0ce704b153cf",
   "yield": "HIGH",
   "why": "Hypoxia -> renal EPO -> polycythemia is core altitude/blood physiology"
  },
@@ -91,13 +91,13 @@
  },
  {
   "front": "Compliance is volume change per pressure change: contrast emphysema and fibrosis and the consequence of each.",
-  "fp": "db0a4828165e",
+  "fp": "a738eb9eaf0a",
   "yield": "HIGH",
   "why": "Compliance definition and emphysema vs fibrosis contrast is commonly tested mechanics"
  },
  {
   "front": "Define tidal volume, vital capacity, and residual volume.",
-  "fp": "dface804f7ad",
+  "fp": "3b5f6e6777a3",
   "yield": "ULTRA_HIGH",
   "why": "TV, VC, RV definitions are core lung-volume content tested every year"
  },
@@ -156,8 +156,8 @@
   "why": "CO2 carried mainly as bicarbonate via carbonic anhydrase is tested every year"
  },
  {
-  "front": "Hyperventilation causes:",
-  "fp": "f35f5a67a426",
+  "front": "What acid-base disturbance does hyperventilation cause, and why?",
+  "fp": "beb84ca696cf",
   "yield": "ULTRA_HIGH",
   "why": "Hyperventilation -> respiratory alkalosis is tested on essentially every exam"
  },
@@ -168,14 +168,14 @@
   "why": "A-a gradient reasoning: plausible passage second step, not core outline"
  },
  {
-  "front": "Hypoxic pulmonary {{c1::vasoconstriction}} diverts blood away from poorly ventilated alveoli — the opposite of systemic vessels' response to hypoxia.",
-  "fp": "0b8341511c66",
+  "front": "Hypoxic pulmonary {{c1::vasoconstriction}} diverts blood away from poorly ventilated alveoli; the opposite of systemic vessels' response to hypoxia.",
+  "fp": "d9a1f2ab0190",
   "yield": "HIGH",
   "why": "Hypoxic pulmonary vasoconstriction (opposite of systemic) is a classic tested fact"
  },
  {
   "front": "In chronic CO2 retention, CSF buffering blunts the central chemoreceptors, leaving {{c1::hypoxic drive}} via peripheral receptors.",
-  "fp": "f4125286a413",
+  "fp": "d6109040b7ba",
   "yield": "MEDIUM",
   "why": "Hypoxic drive in chronic CO2 retainers: clinical extension of chemoreceptor control"
  },
@@ -211,7 +211,7 @@
  },
  {
   "front": "Over days at altitude the kidneys excrete {{c1::bicarbonate}}, correcting the alkalosis so ventilation can rise further.",
-  "fp": "55b9ae58873f",
+  "fp": "f87edc4cb3ac",
   "yield": "HIGH",
   "why": "Renal bicarbonate excretion compensating altitude alkalosis is core"
  },
@@ -234,20 +234,20 @@
   "why": "Passive quiet expiration vs active forced expiration is tested every year"
  },
  {
-  "front": "The chloride shift: as RBC carbonic anhydrase generates $HCO_3^-$, the anion exchanger exports it in exchange for {{c1::chloride}} entering the cell.",
-  "fp": "30c52f234b3c",
+  "front": "The Hamburger shift: as RBC carbonic anhydrase generates $HCO_3^-$, the anion exchanger exports it in exchange for {{c1::chloride}} entering the cell.",
+  "fp": "e48904bf7b81",
   "yield": "ULTRA_HIGH",
   "why": "Chloride shift is a perennial CO2-transport discrete"
  },
  {
-  "front": "The countercurrent multiplier system in the loop of Henle creates:",
-  "fp": "07b1fd49141c",
+  "front": "What does the countercurrent multiplier system in the loop of Henle create?",
+  "fp": "b1fcca633839",
   "yield": "HIGH",
   "why": "Countercurrent multiplier is core renal content; misfiled here but not served elsewhere"
  },
  {
-  "front": "The renin–angiotensin–aldosterone system is activated by:",
-  "fp": "123dc7f6fa86",
+  "front": "What conditions activate the renin–angiotensin–aldosterone system?",
+  "fp": "f1755d4573d9",
   "yield": "HIGH",
   "why": "RAAS activation is core renal/endocrine content; misfiled here but not served elsewhere"
  },
@@ -258,14 +258,14 @@
   "why": "Medulla/pons set respiratory rhythm: core control of breathing tested every year"
  },
  {
-  "front": "The somatic nervous system controls:",
-  "fp": "2d115554aca4",
+  "front": "What does the somatic nervous system control?",
+  "fp": "2b509d4647b2",
   "yield": "LOW",
   "why": "Somatic nervous system: misfiled, belongs to the nervous system topic"
  },
  {
-  "front": "Type I pneumocytes in the lungs are specialized for:",
-  "fp": "1b2547374a17",
+  "front": "What function are Type I pneumocytes in the lungs specialized for?",
+  "fp": "a550557a8d4b",
   "yield": "HIGH",
   "why": "Type I (exchange) vs Type II (surfactant) pneumocytes is a commonly asked discrete"
  },
@@ -307,7 +307,7 @@
  },
  {
   "front": "What maladaptive circulatory change can chronic altitude exposure produce?",
-  "fp": "c14c3a18fc04",
+  "fp": "4c8b0d08a315",
   "yield": "LOW",
   "why": "Chronic altitude pulmonary hypertension/RVH is clinical detail"
  },
@@ -319,19 +319,19 @@
  },
  {
   "front": "Where does gas exchange occur and why is it efficient?",
-  "fp": "785add039297",
+  "fp": "74a84bd803de",
   "yield": "ULTRA_HIGH",
   "why": "Alveolar structure enabling efficient exchange is foundational, tested every year"
  },
  {
   "front": "Which chemoreceptors alone detect hypoxemia, and below what $PO_2$ do they fire strongly?",
-  "fp": "cc2cbbb4ac3f",
+  "fp": "a1a5536f8cd7",
   "yield": "HIGH",
   "why": "Peripheral chemoreceptors alone sense hypoxemia (<60 mmHg) is core"
  },
  {
   "front": "Which four factors right-shift the O2-hemoglobin curve, and what single physiologic state produces all of them?",
-  "fp": "3a4a8096dd30",
+  "fp": "94039f4aa522",
   "yield": "ULTRA_HIGH",
   "why": "Right-shift factors and exercise is tested on essentially every exam"
  },
@@ -343,7 +343,7 @@
  },
  {
   "front": "Why can even 100 percent O2 fail to restore sea-level oxygenation at extreme altitude?",
-  "fp": "53e498ca7ff4",
+  "fp": "f7651746a8f3",
   "yield": "LOW",
   "why": "Why 100% O2 fails at extreme altitude is trivia-grade extension"
  },
@@ -355,7 +355,7 @@
  },
  {
   "front": "Why do anemia and CO poisoning fail to stimulate the peripheral chemoreceptors?",
-  "fp": "10f3f6b151c8",
+  "fp": "64510240d2b4",
   "yield": "MEDIUM",
   "why": "Chemoreceptors sense PO2 not content: reinforces the anemia content card"
  },

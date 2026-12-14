@@ -13,7 +13,7 @@
  },
  {
   "front": "Is the longest or most detailed answer usually right?",
-  "fp": "a830e5e6f754",
+  "fp": "f6dd125a2af5",
   "yield": "LOW",
   "why": "Answer-length myth is generic test-taking advice"
  },
@@ -37,7 +37,7 @@
  },
  {
   "front": "What should you do when all four choices seem wrong?",
-  "fp": "7713e399992f",
+  "fp": "01333d3f2d0c",
   "yield": "MEDIUM",
   "why": "All-wrong recovery is a niche situation"
  },

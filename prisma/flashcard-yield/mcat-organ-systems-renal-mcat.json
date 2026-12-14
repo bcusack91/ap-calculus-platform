@@ -12,8 +12,8 @@
   "why": "Addison disease is clinical endocrinology; aldosterone-deficiency logic is derivable from other cards"
  },
  {
-  "front": "ADH increases water reabsorption by inserting:",
-  "fp": "a9d548dc6823",
+  "front": "What does ADH insert, and into which cells, to increase water reabsorption?",
+  "fp": "22a8092cd3e8",
   "yield": "ULTRA_HIGH",
   "why": "ADH inserting aquaporins in the collecting duct is tested on essentially every exam"
  },
@@ -37,13 +37,13 @@
  },
  {
   "front": "Beyond reabsorption, what does the proximal tubule actively secrete?",
-  "fp": "d9add0096ea3",
+  "fp": "8111c0eb2270",
   "yield": "MEDIUM",
   "why": "Proximal secretion of organic acids supports the PAH/clearance cards"
  },
  {
-  "front": "Clearance (UV/P) equals GFR only for a freely filtered substance that is neither reabsorbed nor secreted — the gold standard is {{c1::inulin}}.",
-  "fp": "7ca59fc7963d",
+  "front": "Clearance (UV/P) equals GFR only for a freely filtered substance that is neither reabsorbed nor secreted: the gold standard is {{c1::inulin}}.",
+  "fp": "c82316bd31e8",
   "yield": "ULTRA_HIGH",
   "why": "Inulin clearance = GFR is the clearance concept used in calculation every year"
  },
@@ -73,7 +73,7 @@
  },
  {
   "front": "How do the afferent and efferent arterioles control GFR?",
-  "fp": "8ad8397a981c",
+  "fp": "bfe726245147",
   "yield": "ULTRA_HIGH",
   "why": "Afferent vs efferent arteriole effects on GFR is a classic discrete tested every year"
  },
@@ -91,13 +91,13 @@
  },
  {
   "front": "How does atrial natriuretic peptide oppose the RAAS at the kidney?",
-  "fp": "872ff638654c",
+  "fp": "5c975aa89e3a",
   "yield": "HIGH",
   "why": "ANP opposing RAAS is commonly tested in volume-regulation questions"
  },
  {
   "front": "How does filtrate osmolarity change along the nephron?",
-  "fp": "cfd2210c9043",
+  "fp": "754793d059ea",
   "yield": "ULTRA_HIGH",
   "why": "Osmolarity changes along the nephron is a standard tested sequence every year"
  },
@@ -109,7 +109,7 @@
  },
  {
   "front": "How does the kidney compensate for chronic respiratory acidosis?",
-  "fp": "61c46b29a3b2",
+  "fp": "134658a819ef",
   "yield": "HIGH",
   "why": "Renal compensation for respiratory acidosis is a commonly required acid-base step"
  },
@@ -156,8 +156,8 @@
   "why": "Kidney as source of EPO and active vitamin D is outline content; CKD framing is flavor"
  },
  {
-  "front": "Loop diuretics cause {{c1::isosthenuria}} — urine near plasma osmolarity — by dismantling the medullary gradient.",
-  "fp": "ebafaf487d64",
+  "front": "Loop diuretics cause {{c1::isosthenuria}} (urine near plasma osmolarity) by dismantling the medullary gradient.",
+  "fp": "b1fc18e57a58",
   "yield": "LOW",
   "why": "Isosthenuria under loop diuretics is drug vocabulary; the NKCC2 card carries the mechanism"
  },
@@ -217,13 +217,13 @@
  },
  {
   "front": "Renin cleaves angiotensinogen (made by the {{c1::liver}}) to angiotensin I; ACE on pulmonary endothelium then yields angiotensin II.",
-  "fp": "e23dcec8e1cf",
+  "fp": "a673296dcd48",
   "yield": "HIGH",
   "why": "Angiotensinogen from liver and ACE in lungs is a commonly asked RAAS localization"
  },
  {
   "front": "Respiratory compensation for acid-base disturbances acts in {{c1::minutes}}; renal compensation takes days but can generate new bicarbonate.",
-  "fp": "e0751dd0fd2b",
+  "fp": "1dc8ad71c2dd",
   "yield": "ULTRA_HIGH",
   "why": "Respiratory (minutes) vs renal (days) compensation is tested on essentially every exam"
  },
@@ -235,7 +235,7 @@
  },
  {
   "front": "The loop of Henle is the countercurrent {{c1::multiplier}}; the vasa recta are the countercurrent exchanger.",
-  "fp": "29f0844f1c94",
+  "fp": "e1281fa86137",
   "yield": "MEDIUM",
   "why": "Multiplier vs exchanger naming is second-tier; the multiplier mechanism card carries the point"
  },
@@ -246,8 +246,8 @@
   "why": "Ammoniagenesis generating new bicarbonate is supporting acid-base detail"
  },
  {
-  "front": "The thick ascending limb reabsorbs Na+, K+, and Cl- via {{c1::NKCC2}} while remaining water-impermeable — the diluting segment.",
-  "fp": "c7041a624391",
+  "front": "The thick ascending limb reabsorbs Na+, K+, and Cl- via {{c1::NKCC2}} while remaining water-impermeable; the diluting segment.",
+  "fp": "771c9eb06869",
   "yield": "ULTRA_HIGH",
   "why": "Water-impermeable thick ascending limb pumping NaCl is the reasoning step in every loop question"
  },
@@ -259,7 +259,7 @@
  },
  {
   "front": "Thiazides block NaCl reabsorption in the {{c1::distal convoluted tubule}} and lower urinary calcium; loop diuretics raise it.",
-  "fp": "826fe0e4dc9c",
+  "fp": "e983744676dd",
   "yield": "MEDIUM",
   "why": "Thiazide site (DCT) is a common passage device; calcium effect is second-tier"
  },
@@ -289,7 +289,7 @@
  },
  {
   "front": "What does it mean if a substance's clearance is below GFR? Above GFR?",
-  "fp": "3b7a571ce664",
+  "fp": "75e00103785b",
   "yield": "HIGH",
   "why": "Interpreting clearance relative to GFR (net reabsorption/secretion) is tested reasoning"
  },
@@ -319,7 +319,7 @@
  },
  {
   "front": "What three layers form the glomerular filtration barrier, and what property excludes albumin?",
-  "fp": "cf66ef52ab2b",
+  "fp": "2b94aeca6c0c",
   "yield": "MEDIUM",
   "why": "Three-layer barrier detail supports the filtration selectivity card"
  },
@@ -343,13 +343,13 @@
  },
  {
   "front": "Why does angiotensin II preferentially constrict the efferent arteriole, and what does that preserve?",
-  "fp": "140be59ff46e",
+  "fp": "dafde926354f",
   "yield": "HIGH",
   "why": "Angiotensin II efferent constriction preserving GFR is a classic reasoning item"
  },
  {
   "front": "Why does glucosuria appear at plasma glucose around 200 mg/dL even though transport maximum is higher?",
-  "fp": "d21680b068db",
+  "fp": "b936a98ef043",
   "yield": "HIGH",
   "why": "Renal threshold and transport maximum for glucose is a commonly tested passage fact"
  },
@@ -379,19 +379,19 @@
  },
  {
   "front": "Why does prolonged vomiting produce metabolic alkalosis with paradoxically acidic urine?",
-  "fp": "20a7da7c60bd",
+  "fp": "161d664dd66e",
   "yield": "MEDIUM",
   "why": "Paradoxical aciduria is a good integration of aldosterone and acid-base"
  },
  {
   "front": "Why does SIADH cause hyponatremia together with inappropriately concentrated urine?",
-  "fp": "31f3db35d0a3",
+  "fp": "981ace1034c1",
   "yield": "MEDIUM",
   "why": "SIADH illustrates unregulated ADH; clinical flavor on a core mechanism"
  },
  {
   "front": "Why is ammonium excretion, rather than titratable acid, the adaptable arm of renal acid excretion?",
-  "fp": "3cf8b5f759a9",
+  "fp": "5fa6ad794897",
   "yield": "LOW",
   "why": "Titratable acid vs ammonium capacity is second-tier detail on the ammoniagenesis card"
  },
@@ -403,7 +403,7 @@
  },
  {
   "front": "Why must blood flow through the vasa recta be slow?",
-  "fp": "1a972787f9f3",
+  "fp": "258399df3301",
   "yield": "MEDIUM",
   "why": "Slow vasa recta flow supports the countercurrent exchanger card"
  }

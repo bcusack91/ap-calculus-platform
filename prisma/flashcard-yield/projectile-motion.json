@@ -7,7 +7,7 @@
  },
  {
   "front": "What is the acceleration at the peak of projectile motion?",
-  "fp": "0e6e7277cb93",
+  "fp": "04cea8dbd24d",
   "yield": "HIGH",
   "why": "CED 1.5 a = -g at the peak"
  },

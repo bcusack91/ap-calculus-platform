@@ -91,7 +91,7 @@
  },
  {
   "front": "Why must you check endpoints for absolute extrema?",
-  "fp": "7fe9d207c55b",
+  "fp": "662a7204f3f4",
   "yield": "MEDIUM",
   "why": "Why check endpoints; restates candidates test"
  },

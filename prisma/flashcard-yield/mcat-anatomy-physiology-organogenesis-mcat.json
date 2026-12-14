@@ -84,8 +84,8 @@
   "why": "Hypospadias is clinical urology trivia; DHT role is covered in the reproductive deck"
  },
  {
-  "front": "Indomethacin closes a patent ductus arteriosus by blocking {{c1::prostaglandin}} synthesis, while prostaglandin E1 holds it open.",
-  "fp": "a5fbf580def4",
+  "front": "Indomethacin closes a patent ductus arteriosus by blocking {{c1::prostaglandin}} synthesis, while an infusion of the same mediator holds it open.",
+  "fp": "fe4ff86b429d",
   "yield": "LOW",
   "why": "Indomethacin/PGE1 on the ductus is pharmacology beyond MCAT scope"
  },
@@ -96,8 +96,8 @@
   "why": "Syndactyly is an illustration; the plain developmental-apoptosis card carries the concept"
  },
  {
-  "front": "Pluripotent stem cells can form:",
-  "fp": "eaabbb46855d",
+  "front": "Which cell types can pluripotent stem cells form, and which tissue can they not form?",
+  "fp": "fd5a54e0bdfb",
   "yield": "MEDIUM",
   "why": "Restates the potency-levels card; skippable if the main potency card is known"
  },
@@ -145,7 +145,7 @@
  },
  {
   "front": "What are the fetal circulatory shunts?",
-  "fp": "88bfb9eee395",
+  "fp": "07925bca618a",
   "yield": "ULTRA_HIGH",
   "why": "Fetal shunts (ductus venosus, foramen ovale, ductus arteriosus) are asked every administration"
  },
@@ -157,7 +157,7 @@
  },
  {
   "front": "What is induction in development?",
-  "fp": "3427f329d4af",
+  "fp": "032f9a4b518b",
   "yield": "ULTRA_HIGH",
   "why": "Induction definition is explicitly named tested content"
  },
@@ -169,7 +169,7 @@
  },
  {
   "front": "What is the role of apoptosis in development?",
-  "fp": "d8e7fac082a3",
+  "fp": "b354627a8fa2",
   "yield": "ULTRA_HIGH",
   "why": "Programmed cell death in development (digit webbing, neuron pruning) is an outline item asked yearly"
  },

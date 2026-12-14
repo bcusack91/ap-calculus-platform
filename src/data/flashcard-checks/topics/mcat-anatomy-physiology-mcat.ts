@@ -56,43 +56,43 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 1,
     explanation: r`Positive feedback amplifies its own stimulus and runs until a discrete endpoint removes that stimulus, here the birth of the baby ending the stretch on the cervix. The other choices describe a product inhibiting its own release or a set point, which is how negative feedback works, not this loop.`,
   },
-  [r`A reflex arc can bypass the brain because:`]: {
+  [r`Why can a reflex arc bypass the brain?`]: {
     question: r`A man's spinal cord is completely cut at the neck. Tapping his patellar tendon still makes his leg kick, although he feels nothing. Why does the reflex survive?`,
     options: [r`The sensory signal reaches the motor cortex through an intact cranial nerve`, r`The stretched quadriceps contracts by itself with no neural input at all`, r`The sensory neuron synapses on the motor neuron inside a peripheral ganglion`, r`The sensory neuron synapses on the motor neuron inside the lumbar cord`],
     correctAnswer: 3,
     explanation: r`The knee-jerk is a monosynaptic reflex integrated in the spinal cord, below the injury, so it needs no signal from the brain. The synapse is in the cord's gray matter, not in a peripheral ganglion, the cortex is cut off from the leg, and the contraction still depends on the motor neuron firing.`,
   },
-  [r`Gas exchange occurs across the:`]: {
+  [r`Across which lung structures does gas exchange occur?`]: {
     question: r`In emphysema, the walls between alveoli break down so that many small air sacs merge into a few large ones. Lung volume is unchanged. What happens to gas exchange?`,
     options: [r`It is unchanged, because the total volume of air is the same`, r`It rises, because each large sac holds more air on every breath`, r`It falls, because the total surface area for diffusion is smaller`, r`It falls, because the walls are now many cell layers thick`],
     correctAnswer: 2,
     explanation: r`Alveoli exchange gas well because together they offer a huge surface with walls one cell thick. Merging sacs keeps the volume but removes surface, so diffusion drops. The walls that remain are not thickened, and the volume of air held does not set the rate of diffusion.`,
   },
-  [r`ATP is required in muscle to:`]: {
+  [r`In the muscle cross-bridge cycle, what step requires ATP binding to myosin?`]: {
     question: r`A muscle fiber with its membrane removed sits rigid in a bath that contains Ca²⁺ but no ATP. When ATP is added to the bath, what is the first thing that happens?`,
     options: [r`Myosin heads let go of actin`, r`Ca²⁺ ions bind troponin C`, r`Myosin heads bind onto actin`, r`Tropomyosin uncovers actin`],
     correctAnswer: 0,
     explanation: r`Without ATP every myosin head stays locked on actin, which is why the fiber is rigid. ATP binding to myosin is what releases the head. Calcium was already present, so troponin had bound it and tropomyosin had already moved, and the heads were already attached.`,
   },
-  [r`Natural killer cells target:`]: {
+  [r`What feature of a cell makes it a target for natural killer cells?`]: {
     question: r`A virus forces the cell it infects to stop displaying MHC class I on its surface. What does this change do to the cell's fate?`,
     options: [r`It hides from cytotoxic T cells but is attacked by natural killer cells`, r`It hides from helper T cells but is attacked by plasma B cells`, r`It hides from both natural killer cells and cytotoxic T cells`, r`It hides from natural killer cells but is attacked by cytotoxic T cells`],
     correctAnswer: 0,
     explanation: r`Cytotoxic T cells need viral peptide shown on MHC I, so a cell without MHC I escapes them. Natural killer cells kill exactly those cells that show too little MHC I ("missing self"). The reversed option swaps the two cell types, and helper T cells and B cells do not read MHC I.`,
   },
-  [r`Menopause is characterized by:`]: {
+  [r`What hormonal changes in estrogen, FSH, and LH characterize menopause?`]: {
     question: r`Two women have stopped menstruating and both have low estrogen. In woman 1 the ovaries have run out of follicles (menopause). In woman 2 the anterior pituitary has been destroyed. How do their FSH levels compare with normal?`,
     options: [r`Low in woman 1 and high in woman 2`, r`Low in woman 1 and low in woman 2`, r`High in woman 1 and high in woman 2`, r`High in woman 1 and low in woman 2`],
     correctAnswer: 3,
     explanation: r`In menopause the ovaries fail first, so the loss of estrogen and inhibin feedback lets the pituitary pour out FSH and LH. A destroyed pituitary cannot make FSH at all, so it is low. Assuming FSH is low in menopause treats the pituitary, not the ovary, as the part that failed.`,
   },
-  [r`Atherosclerosis increases cardiac workload by:`]: {
+  [r`How does atherosclerosis increase cardiac workload?`]: {
     question: r`A plaque narrows a segment of coronary artery to half of its original radius. With length and blood viscosity unchanged, the resistance of that segment becomes how many times its original value?`,
     options: [r`8 times, since resistance varies as 1/r³`, r`2 times, since resistance varies as 1/r`, r`16 times, since resistance varies as 1/r⁴`, r`4 times, since resistance varies as 1/r²`],
     correctAnswer: 2,
     explanation: r`By Poiseuille's law resistance is proportional to 1/r⁴, so halving the radius multiplies resistance by 2⁴ = 16, and the heart must generate more pressure to keep the same flow. The other answers use the first, second or third power of the radius. The square would be right for cross-sectional area, not for resistance.`,
   },
-  [r`The primitive streak marks:`]: {
+  [r`What two developmental events does the appearance of the primitive streak mark?`]: {
     question: r`In an experimental embryo, epiblast cells are unable to migrate inward through the primitive streak. Which structures fail to form as the direct result?`,
     options: [r`Mesoderm and endoderm, because gastrulation is blocked`, r`Trophoblast and inner cell mass, because blastulation is blocked`, r`Zygote and polar bodies, because fertilization is blocked`, r`Morula and blastocoel, because cleavage is blocked`],
     correctAnswer: 0,
@@ -206,7 +206,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 3,
     explanation: r`Net filtration pressure is hydrostatic minus oncotic: 30 − 25 = 5 mmHg before and 30 − 15 = 15 mmHg after. Albumin supplies the inward pull, so losing it leaves more fluid in the tissues. A fall treats oncotic pressure as an outward force, no change ignores oncotic pressure, and 45 mmHg adds the two pressures.`,
   },
-  [r`In exercising muscle the O2-hemoglobin curve shifts {{c1::right}} — high CO2, H+, temperature, and 2,3-BPG all favor O2 unloading.`]: {
+  [r`In exercising muscle the O2-hemoglobin curve shifts {{c1::right}}; high CO2, H+, temperature, and 2,3-BPG all favor O2 unloading.`]: {
     question: r`P50 is the PO₂ at which hemoglobin is half saturated, about 27 mmHg in resting arterial blood. In blood sampled inside a hard-working muscle, what is P50 most likely to be?`,
     options: [r`About 35 mmHg, a right shift that lowers O₂ affinity`, r`About 35 mmHg, a left shift that raises O₂ affinity`, r`About 20 mmHg, a left shift that raises O₂ affinity`, r`About 20 mmHg, a right shift that lowers O₂ affinity`],
     correctAnswer: 0,
@@ -230,7 +230,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`Once the brain takes much of its energy from ketone bodies, far less glucose has to be made from amino acids, so muscle protein breakdown and nitrogen loss drop. That sparing of protein is the point of the adaptation. Muscle protein has not run out, and ketones are made from acetyl-CoA and contain no nitrogen.`,
   },
-  [r`The fasted hormone signature: insulin {{c1::low}}, glucagon high — unleashing hormone-sensitive lipase in adipose tissue.`]: {
+  [r`The fasted hormone signature: insulin {{c1::low}}, glucagon high; unleashing hormone-sensitive lipase in adipose tissue.`]: {
     question: r`A fasting volunteer is given insulin by vein, with enough glucose to keep blood sugar steady. What happens to the level of free fatty acids in the plasma?`,
     options: [r`It falls, because insulin activates hormone-sensitive lipase`, r`It falls, because insulin inhibits hormone-sensitive lipase`, r`It rises, because insulin inhibits fatty acid synthesis`, r`It rises, because insulin activates hormone-sensitive lipase`],
     correctAnswer: 1,

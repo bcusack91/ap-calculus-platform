@@ -1,13 +1,13 @@
 [
  {
   "front": "Can a critical point NOT be an extremum?",
-  "fp": "87eb73c4587d",
+  "fp": "c9687b3967e7",
   "yield": "HIGH",
   "why": "CED 5.4 critical point need not be extremum"
  },
  {
   "front": "Can the First Derivative Test be applied at a point where $f'$ is undefined?",
-  "fp": "4e42e50d9a51",
+  "fp": "e8d075d741cb",
   "yield": "MEDIUM",
   "why": "First derivative test where f' undefined"
  },
@@ -19,7 +19,7 @@
  },
  {
   "front": "How do you find inflection points?",
-  "fp": "7850aad76bc0",
+  "fp": "888a04b597ed",
   "yield": "ULTRA_HIGH",
   "why": "CED 5.9 inflection points; FRQ justification staple"
  },
@@ -73,7 +73,7 @@
  },
  {
   "front": "Why is $x = 0$ a critical point of $f(x) = |x|$?",
-  "fp": "4ce00b39c3d4",
+  "fp": "6cf913b0f097",
   "yield": "MEDIUM",
   "why": "Corner as critical point; secondary example"
  }

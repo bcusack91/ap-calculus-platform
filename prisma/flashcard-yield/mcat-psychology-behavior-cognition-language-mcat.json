@@ -37,13 +37,13 @@
  },
  {
   "front": "A 5-year-old says a tall thin glass holds more after water is poured from a short wide one. Which two preoperational limits does this show?",
-  "fp": "50fa8769be4c",
+  "fp": "2ef5f44f0dc8",
   "yield": "ULTRA_HIGH",
   "why": "Conservation failure and centration: classic preoperational item every year"
  },
  {
-  "front": "A child who once said 'went' now says 'goed' — {{c1::overregularization}}, evidence children extract grammatical {{c2::rules}}, not just imitations.",
-  "fp": "8bfb547b37f4",
+  "front": "A child who once said 'went' now says 'goed': {{c1::overregularization}}, evidence children extract grammatical {{c2::rules}}, not just imitations.",
+  "fp": "04108f1d6c71",
   "yield": "HIGH",
   "why": "Overregularization as rule-learning evidence: commonly tested language milestone"
  },
@@ -54,8 +54,8 @@
   "why": "Pragmatics: language component secondary to phoneme/morpheme/syntax"
  },
  {
-  "front": "A mental set is:",
-  "fp": "f95548ed41ad",
+  "front": "What is a mental set in problem solving?",
+  "fp": "c9747b8d3597",
   "yield": "HIGH",
   "why": "Mental set: AAMC-listed barrier to problem solving"
  },
@@ -72,8 +72,8 @@
   "why": "WCST perseveration illustrates executive function; task detail secondary"
  },
  {
-  "front": "A scale reads five pounds heavy every single time. It is {{c1::reliable}} but not {{c2::valid}}, showing reliability is necessary but not sufficient.",
-  "fp": "b0de7eeb8cfd",
+  "front": "A scale reads five pounds heavy every single time. It is {{c1::reliable}} but not {{c2::valid}}, showing the first property is necessary but not sufficient for the second.",
+  "fp": "19decc859744",
   "yield": "HIGH",
   "why": "Reliable-but-not-valid scale: tested every year even though it is research methods"
  },
@@ -84,8 +84,8 @@
   "why": "Dysarthria vs apraxia of speech is clinical neurology beyond the MCAT"
  },
  {
-  "front": "A toddler calls a zebra 'horse' — {{c1::assimilation}} into an existing schema; revising the schema to add zebras is {{c2::accommodation}}.",
-  "fp": "864865d617ae",
+  "front": "A toddler calls a zebra 'horse': {{c1::assimilation}} into an existing schema; revising the schema to add zebras is {{c2::accommodation}}.",
+  "fp": "4052fbedbb1b",
   "yield": "ULTRA_HIGH",
   "why": "Assimilation vs accommodation: foundational Piaget, every year"
  },
@@ -97,7 +97,7 @@
  },
  {
   "front": "After five reds at roulette, one bettor expects black is 'due'; another bets red for the 'streak'. Name each error.",
-  "fp": "d02a992b7204",
+  "fp": "4112856faf02",
   "yield": "MEDIUM",
   "why": "Gambler's fallacy: plausible passage bias, not AAMC-listed"
  },
@@ -114,20 +114,20 @@
   "why": "A-not-B error: supporting detail on object permanence"
  },
  {
-  "front": "Belief perseverance is:",
-  "fp": "ab5b05f9370f",
+  "front": "What is belief perseverance?",
+  "fp": "d91a5d132936",
   "yield": "HIGH",
   "why": "Belief perseverance: explicitly named on the AAMC outline"
  },
  {
-  "front": "Broca's area damage produces:",
-  "fp": "42d0484fa3b5",
+  "front": "What kind of language deficit does damage to Broca's area produce?",
+  "fp": "983ba217f555",
   "yield": "LOW",
   "why": "Subset restatement of the Broca/Wernicke contrast card"
  },
  {
   "front": "Cattell: {{c1::fluid}} intelligence (novel reasoning) declines with age, while {{c2::crystallized}} intelligence (accumulated knowledge) holds steady or grows.",
-  "fp": "c9e0b60f67e9",
+  "fp": "cfc137e53c06",
   "yield": "MEDIUM",
   "why": "Cattell attribution; the plain fluid/crystallized card carries the core"
  },
@@ -138,8 +138,8 @@
   "why": "Chomsky poverty of stimulus and LAD: core nativist theory"
  },
  {
-  "front": "Continuing a failing project because 'we've already invested so much' — name the fallacy and the normative rule it violates.",
-  "fp": "11a9b37e05d5",
+  "front": "Continuing a failing project because 'we've already invested so much': name the fallacy and the normative rule it violates.",
+  "fp": "72b3066b5c02",
   "yield": "MEDIUM",
   "why": "Sunk cost fallacy: secondary decision-making bias"
  },
@@ -162,8 +162,8 @@
   "why": "Fluid vs crystallized intelligence: tested every year"
  },
  {
-  "front": "Crystallized intelligence tends to:",
-  "fp": "a8d1dc73a073",
+  "front": "How does crystallized intelligence tend to change with age?",
+  "fp": "8f9d58c629f1",
   "yield": "LOW",
   "why": "One-sided restatement of the fluid/crystallized contrast card"
  },
@@ -193,13 +193,13 @@
  },
  {
   "front": "Even after spinning an obviously random wheel, people's estimates of unrelated quantities track the wheel's number. Name and explain the bias.",
-  "fp": "44b74eb1145f",
+  "fp": "43dc88e022f0",
   "yield": "HIGH",
   "why": "Anchoring and adjustment: commonly tested heuristic"
  },
  {
-  "front": "Gardner's theory proposes:",
-  "fp": "ed4a59420520",
+  "front": "What does Gardner's theory of intelligence propose?",
+  "fp": "3cdf4ac3c965",
   "yield": "MEDIUM",
   "why": "Gardner is covered by the match-to-theorist intelligence card"
  },
@@ -217,7 +217,7 @@
  },
  {
   "front": "In dichotic listening with shadowing, what do subjects retain from the unattended ear?",
-  "fp": "ce0fb28ab65f",
+  "fp": "c8265e58c2c1",
   "yield": "MEDIUM",
   "why": "Dichotic listening finding: secondary selective-attention detail"
  },
@@ -235,13 +235,13 @@
  },
  {
   "front": "IQ heritability is about 0.5-0.8 in adults. Why can't this explain average differences between groups?",
-  "fp": "37b9b4adb72c",
+  "fp": "371cc438e0fc",
   "yield": "MEDIUM",
   "why": "Heritability within vs between groups: plausible reasoning step"
  },
  {
-  "front": "Judging category membership by resemblance while ignoring category frequency — {{c1::base rate neglect}}, via the {{c2::representativeness}} heuristic.",
-  "fp": "538f3e8ab8f1",
+  "front": "Judging category membership by resemblance while ignoring category frequency: {{c1::base rate neglect}}, via the {{c2::representativeness}} heuristic.",
+  "fp": "1c8af1882186",
   "yield": "ULTRA_HIGH",
   "why": "Base rate neglect via representativeness: every-year heuristic item"
  },
@@ -330,8 +330,8 @@
   "why": "Whorf linguistic relativity, weak version: asked nearly every year"
  },
  {
-  "front": "The Flynn effect describes:",
-  "fp": "97386745af94",
+  "front": "What does the Flynn effect describe?",
+  "fp": "7a91c8ab7d55",
   "yield": "MEDIUM",
   "why": "Flynn effect: secondary intelligence fact"
  },
@@ -349,7 +349,7 @@
  },
  {
   "front": "The Stroop task: why is naming the ink color of the word RED printed in blue so slow?",
-  "fp": "2c51d82fbb60",
+  "fp": "c67647932526",
   "yield": "HIGH",
   "why": "Stroop interference: standard automatic-vs-controlled example"
  },
@@ -360,32 +360,32 @@
   "why": "Egocentrism/three mountains: classic preoperational marker"
  },
  {
-  "front": "Trace the language timeline: cooing, babbling, first words, telegraphic speech — and what happens to babbling around 9-10 months?",
-  "fp": "a1bcbcfcc48e",
+  "front": "Trace the language timeline: cooing, babbling, first words, telegraphic speech; and what happens to babbling around 9-10 months?",
+  "fp": "ad965ab41069",
   "yield": "HIGH",
   "why": "Language milestone timeline: commonly tested"
  },
  {
   "front": "What can a concrete operational child (7-11) do that a preoperational child cannot, and what remains beyond them?",
-  "fp": "c9160b31ed6f",
+  "fp": "3636fc540cfe",
   "yield": "MEDIUM",
   "why": "Concrete operational detail; the four-stages card carries the core"
  },
  {
   "front": "What did Herbert Simon mean by bounded rationality and satisficing?",
-  "fp": "7084bb22aa8a",
+  "fp": "f76b8ca9de29",
   "yield": "LOW",
   "why": "Bounded rationality/satisficing is not on the AAMC outline"
  },
  {
   "front": "What does the case of Genie suggest about language acquisition, and what is the key interpretive caveat?",
-  "fp": "cc4358ff1a62",
+  "fp": "f1c7432b80fc",
   "yield": "HIGH",
   "why": "Genie critical-period case: standard language-acquisition evidence"
  },
  {
   "front": "What evidence led Spearman to propose general intelligence (g)?",
-  "fp": "ec6259edb073",
+  "fp": "ce054e0da0d1",
   "yield": "MEDIUM",
   "why": "Spearman g evidence: supporting detail on the theorist card"
  },

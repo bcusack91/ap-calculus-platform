@@ -1,7 +1,7 @@
 [
  {
-  "front": "For \"use a Riemann sum to approximate $\\int_0^4 f(x) dx$ using values from a table at $x = 0, 1, 2, 4$\" — the subintervals have widths:",
-  "fp": "e4918237a581",
+  "front": "For \"use a Riemann sum to approximate $\\int_0^4 f(x) dx$ using values from a table at $x = 0, 1, 2, 4$\": the subintervals have widths:",
+  "fp": "7a7e3c81cd20",
   "yield": "HIGH",
   "why": "CED 6.2 unequal Riemann widths from tables"
  },
@@ -13,7 +13,7 @@
  },
  {
   "front": "On the AP Calculus exam, the formula sheet provides:",
-  "fp": "938666b2ecc4",
+  "fp": "a916d06f26fd",
   "yield": "LOW",
   "why": "No formula sheet; exam logistics"
  },

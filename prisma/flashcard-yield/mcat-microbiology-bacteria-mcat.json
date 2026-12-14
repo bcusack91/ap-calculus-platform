@@ -1,7 +1,7 @@
 [
  {
   "front": "{{c1::R plasmids}} carry antibiotic-resistance genes plus conjugation machinery, spreading resistance across species in a single mating.",
-  "fp": "9874ea3835f0",
+  "fp": "f1268d37ca11",
   "yield": "MEDIUM",
   "why": "R plasmids stacking resistance genes is supporting detail on the plasmid card"
  },
@@ -24,8 +24,8 @@
   "why": "Conjugate-vaccine immunology is a second step beyond the capsule fact"
  },
  {
-  "front": "A selective medium is designed to:",
-  "fp": "c0ec53e0a04d",
+  "front": "What is a selective medium designed to do?",
+  "fp": "911a8e1fdb05",
   "yield": "MEDIUM",
   "why": "Selective vs differential media is lab context a time-pressed student can skip"
  },
@@ -36,20 +36,20 @@
   "why": "Catalase/coagulase identification of S. aureus is clinical micro trivia"
  },
  {
-  "front": "Aerotolerant organisms such as {{c1::Lactobacillus}} ferment exclusively yet survive in air — typically SOD-positive but catalase-negative.",
-  "fp": "a262a707f0c4",
+  "front": "Aerotolerant organisms such as {{c1::Lactobacillus}} ferment exclusively yet survive in air, typically SOD-positive but catalase-negative.",
+  "fp": "bb24e627fd5b",
   "yield": "HIGH",
   "why": "Aerotolerant class completes the oxygen-requirement scheme the exam asks about"
  },
  {
   "front": "After an F+ x F- conjugation, what is the recipient's status, and why does the donor lose nothing?",
-  "fp": "177277636b19",
+  "fp": "cb8f4b73931d",
   "yield": "ULTRA_HIGH",
   "why": "F+ x F- conjugation with recipient becoming F+ is tested almost every year"
  },
  {
   "front": "An Hfr donor transfers {{c1::chromosomal}} genes in a fixed order, yet the recipient almost never becomes F+.",
-  "fp": "e384a3cb2e2c",
+  "fp": "e4ea82cde579",
   "yield": "HIGH",
   "why": "Hfr chromosomal transfer in fixed order is standard conjugation content"
  },
@@ -60,8 +60,8 @@
   "why": "Restates the plainer quorum-sensing card"
  },
  {
-  "front": "Bacterial flagella rotate powered by:",
-  "fp": "f2ee9cbf3dee",
+  "front": "What powers the rotation of bacterial flagella?",
+  "fp": "21f9d5f1bb8c",
   "yield": "HIGH",
   "why": "Proton-driven flagellar rotation is a tested prokaryote vs eukaryote contrast"
  },
@@ -72,8 +72,8 @@
   "why": "70S vs 80S ribosomes is the classic selective-toxicity discrete, tested every year"
  },
  {
-  "front": "Binary fission yields clones — name the three horizontal routes by which bacteria still acquire new genes.",
-  "fp": "8468ddf79548",
+  "front": "Binary fission yields clones: name the three horizontal routes by which bacteria still acquire new genes.",
+  "fp": "e4c671364b39",
   "yield": "LOW",
   "why": "Restates the three-modes-of-genetic-transfer card"
  },
@@ -85,7 +85,7 @@
  },
  {
   "front": "Cholera toxin ADP-ribosylates {{c1::the Gs alpha subunit}}, locking adenylyl cyclase on.",
-  "fp": "51aff66ee52d",
+  "fp": "348f39cd498c",
   "yield": "HIGH",
   "why": "Cholera toxin locking Gs on is the standard G-protein signaling example"
  },
@@ -103,13 +103,13 @@
  },
  {
   "front": "Contrast generalized and specialized transduction by phage life cycle and by the DNA transferred.",
-  "fp": "d0dac1c4613c",
+  "fp": "beaa483ba105",
   "yield": "HIGH",
   "why": "Generalized vs specialized transduction is a commonly tested phage distinction"
  },
  {
   "front": "Diphtheria toxin (and Pseudomonas exotoxin A) ADP-ribosylates {{c1::elongation factor eEF2}}, freezing host protein synthesis.",
-  "fp": "d5b4e12de3fd",
+  "fp": "4429d5dfe70a",
   "yield": "MEDIUM",
   "why": "EF-2 ADP-ribosylation is a toxin example a passage would supply"
  },
@@ -121,13 +121,13 @@
  },
  {
   "front": "During binary fission, the chromosome replicates {{c1::bidirectionally from a single origin (oriC)}}, and the FtsZ ring constricts to build the septum.",
-  "fp": "6d9af2c0787d",
+  "fp": "8441a607cd89",
   "yield": "HIGH",
   "why": "Single origin, bidirectional replication is a core prokaryote replication fact"
  },
  {
   "front": "Endospore formation is essentially confined to the gram-positive rods {{c1::Bacillus and Clostridium}} and is triggered by nutrient starvation.",
-  "fp": "48e62ade2f67",
+  "fp": "a8ffb2182d8b",
   "yield": "ULTRA_HIGH",
   "why": "Endospore-forming genera and starvation trigger are tested every year"
  },
@@ -145,19 +145,19 @@
  },
  {
   "front": "Endotoxin is the {{c1::lipid A}} portion of gram-negative LPS, released mainly when the cell lyses.",
-  "fp": "0d371b677688",
+  "fp": "5988c6dc0aca",
   "yield": "LOW",
   "why": "Lipid A / TLR4 detail restates the endotoxin card"
  },
  {
-  "front": "Exotoxins are secreted {{c1::proteins}} — heat-labile, extremely potent, strongly antigenic, and convertible into toxoid vaccines.",
-  "fp": "2cef826d7c6e",
+  "front": "Exotoxins are secreted {{c1::proteins}}; heat-labile, extremely potent, strongly antigenic, and convertible into toxoid vaccines.",
+  "fp": "dce2fbca532a",
   "yield": "LOW",
   "why": "Restates the exotoxin properties covered by the contrast cards"
  },
  {
   "front": "Explain the two growth phases and the pause of a diauxic curve on glucose plus lactose.",
-  "fp": "f3992da96ec5",
+  "fp": "9d2dbd407af4",
   "yield": "HIGH",
   "why": "Diauxic growth is the classic catabolite-repression graph on passages"
  },
@@ -168,14 +168,14 @@
   "why": "PAMP/TLR recognition is immunology a passage would supply"
  },
  {
-  "front": "Fungal reproduction can be:",
-  "fp": "d5734adac4fa",
+  "front": "By what modes can fungi reproduce?",
+  "fp": "a5fb3816f224",
   "yield": "MEDIUM",
   "why": "Fungal reproduction is 2B content but sits in a different topic"
  },
  {
-  "front": "Gram-positive bacteria stain purple because they have:",
-  "fp": "30b01948c681",
+  "front": "What cell wall feature makes Gram-positive bacteria stain purple?",
+  "fp": "32aac456c9b0",
   "yield": "ULTRA_HIGH",
   "why": "Gram-positive thick peptidoglycan is tested on essentially every exam"
  },
@@ -187,7 +187,7 @@
  },
  {
   "front": "How do bacteria reproduce?",
-  "fp": "71356130b655",
+  "fp": "2f9adb016357",
   "yield": "ULTRA_HIGH",
   "why": "Binary fission as bacterial reproduction is foundational, tested every year"
  },
@@ -222,14 +222,14 @@
   "why": "M. tuberculosis intracellular survival is organism-specific detail"
  },
  {
-  "front": "Name the classic toxins acquired by lysogenic conversion — encoded on a prophage rather than the bacterial chromosome.",
-  "fp": "99b74e9b02ce",
+  "front": "Name the classic toxins acquired by lysogenic conversion: encoded on a prophage rather than the bacterial chromosome.",
+  "fp": "95f95eda2820",
   "yield": "HIGH",
   "why": "Lysogenic conversion is a commonly tested prophage consequence; toxin list secondary"
  },
  {
   "front": "Obligate aerobes require oxygen as final electron acceptor and carry both {{c1::superoxide dismutase and catalase}} to detoxify reactive oxygen species.",
-  "fp": "2be88834cab3",
+  "fp": "cb7d2e371886",
   "yield": "HIGH",
   "why": "Obligate aerobes with SOD and catalase is standard oxygen-class content"
  },
@@ -241,25 +241,25 @@
  },
  {
   "front": "Predict lac expression in a lacI-null mutant versus an operator (Oc) mutant, and how a merodiploid distinguishes them.",
-  "fp": "4d4e4b784b4a",
+  "fp": "3d771d2267d9",
   "yield": "ULTRA_HIGH",
   "why": "lacI vs Oc cis/trans merodiploid reasoning is a perennial lac-operon passage question"
  },
  {
   "front": "State the general rule linking pathway type to operon logic, using lac and trp as the models.",
-  "fp": "01830cbaba98",
+  "fp": "7f9a147cd968",
   "yield": "HIGH",
   "why": "Catabolic-inducible vs anabolic-repressible rule generalizes to novel operons"
  },
  {
   "front": "Superantigens like TSST-1 bypass normal antigen processing by crosslinking {{c1::MHC class II and T-cell receptors}} nonspecifically.",
-  "fp": "1b21ae48c5d9",
+  "fp": "886e56cb7be5",
   "yield": "LOW",
   "why": "Restates the superantigen card"
  },
  {
-  "front": "Tetanus and botulinum toxins are both SNARE-cleaving proteases — why do they cause opposite forms of paralysis?",
-  "fp": "7f1c3442bc35",
+  "front": "Tetanus and botulinum toxins are both SNARE-cleaving proteases: why do they cause opposite forms of paralysis?",
+  "fp": "5028e957d24b",
   "yield": "MEDIUM",
   "why": "Tetanus vs botulinum SNARE paralysis is neuro-toxin detail a passage supplies"
  },
@@ -276,26 +276,26 @@
   "why": "Calcium dipicolinate core is supporting endospore detail"
  },
  {
-  "front": "The lac operon is induced when:",
-  "fp": "c6d1883552ad",
+  "front": "Under what lactose and glucose conditions is the lac operon induced?",
+  "fp": "5e7c2a97a698",
   "yield": "ULTRA_HIGH",
   "why": "Conditions for lac induction are tested every year"
  },
  {
   "front": "The lac operon's structural genes share one polycistronic mRNA: lacZ (beta-galactosidase), lacY ({{c1::lactose permease}}), and lacA (transacetylase).",
-  "fp": "5a025631419a",
+  "fp": "534cfc3aecc1",
   "yield": "HIGH",
   "why": "lacZ beta-galactosidase and lacY permease are named in most lac-operon passages"
  },
  {
-  "front": "The lag phase of bacterial growth involves:",
-  "fp": "a88830b4da8e",
+  "front": "What happens to bacterial cells during the lag phase of growth?",
+  "fp": "453fb5d24e09",
   "yield": "ULTRA_HIGH",
   "why": "Lag phase of the growth curve is a perennial discrete"
  },
  {
   "front": "The trp repressor is inactive until {{c1::tryptophan itself, acting as corepressor}}, binds and activates it.",
-  "fp": "e3124b20408c",
+  "fp": "bbe5ddad5e4b",
   "yield": "HIGH",
   "why": "Trp as corepressor is the mechanism behind the repressible-operon card"
  },
@@ -325,19 +325,19 @@
  },
  {
   "front": "What is an operon?",
-  "fp": "3ca31ac3c033",
+  "fp": "7cf0211e7c70",
   "yield": "ULTRA_HIGH",
   "why": "Operon definition is foundational prokaryotic gene regulation"
  },
  {
   "front": "What is quorum sensing?",
-  "fp": "ec5420790d9c",
+  "fp": "745f1da81e65",
   "yield": "MEDIUM",
   "why": "Quorum-sensing definition is plausible passage context"
  },
  {
   "front": "What is the function of a bacterial capsule?",
-  "fp": "e2a9c0b54301",
+  "fp": "9c91bae41cf8",
   "yield": "HIGH",
   "why": "Capsule as antiphagocytic virulence factor is commonly tested"
  },
@@ -379,7 +379,7 @@
  },
  {
   "front": "Why is attenuation mechanistically impossible in eukaryotes?",
-  "fp": "fa13163a4592",
+  "fp": "97006e07e6ec",
   "yield": "HIGH",
   "why": "Coupled transcription-translation is a tested prokaryote feature"
  },

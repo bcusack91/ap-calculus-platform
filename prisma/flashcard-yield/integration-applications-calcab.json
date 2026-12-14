@@ -31,7 +31,7 @@
  },
  {
   "front": "What is the average value of a continuous function $f$ on $[a,b]$?",
-  "fp": "2844cbeba758",
+  "fp": "7e7b46816666",
   "yield": "HIGH",
   "why": "CED 8.1 average value meaning"
  }

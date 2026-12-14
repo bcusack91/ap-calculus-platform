@@ -31,7 +31,7 @@
  },
  {
   "front": "Given two times and concentrations for a first-order reaction, how can you compute k without [A]_0?",
-  "fp": "eedb1ea44d92",
+  "fp": "5be2fa9c2ef2",
   "yield": "MEDIUM",
   "why": "Two-point first-order k; secondary"
  },

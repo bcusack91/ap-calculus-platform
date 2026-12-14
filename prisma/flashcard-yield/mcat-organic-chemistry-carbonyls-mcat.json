@@ -12,8 +12,8 @@
   "why": "Hard 1,2 vs soft 1,4 nucleophile selection is a common item"
  },
  {
-  "front": "A Grignard reagent (RMgBr) reacts with a ketone followed by acid workup to produce:",
-  "fp": "b8f44b286d05",
+  "front": "What does a Grignard reagent (RMgBr) produce when it reacts with a ketone followed by acid workup?",
+  "fp": "77fe980d3e2e",
   "yield": "ULTRA_HIGH",
   "why": "Grignard plus ketone giving a tertiary alcohol is a perennial discrete"
  },
@@ -54,8 +54,8 @@
   "why": "Alpha-proton pKa values, including 1,3-dicarbonyls, are on the outline"
  },
  {
-  "front": "Amide hydrolysis requires:",
-  "fp": "ba4fd6fe0d0e",
+  "front": "What conditions does amide hydrolysis require?",
+  "fp": "be7355a14632",
   "yield": "HIGH",
   "why": "Amide hydrolysis needing harsh conditions underlies peptide-bond questions"
  },
@@ -234,8 +234,8 @@
   "why": "Framing substrate-level phosphorylation as substitution is supporting reasoning"
  },
  {
-  "front": "The thermodynamic enolate is formed using:",
-  "fp": "59daaacd6a62",
+  "front": "What conditions are used to form the thermodynamic enolate?",
+  "fp": "749cc751a2ba",
   "yield": "HIGH",
   "why": "Thermodynamic enolate conditions are named outline content"
  },
@@ -289,7 +289,7 @@
  },
  {
   "front": "What is saponification?",
-  "fp": "28e5100d3531",
+  "fp": "935077221b30",
   "yield": "ULTRA_HIGH",
   "why": "Saponification and its irreversibility are tested every year"
  },
@@ -331,7 +331,7 @@
  },
  {
   "front": "Which is more reactive toward nucleophilic addition: aldehyde or ketone?",
-  "fp": "663cc3ef7338",
+  "fp": "e9e152e9224b",
   "yield": "LOW",
   "why": "Restates the aldehyde vs ketone reactivity card"
  },
@@ -349,7 +349,7 @@
  },
  {
   "front": "Why do $\\beta$-keto acids decarboxylate easily?",
-  "fp": "0bb72b9651bf",
+  "fp": "4babea60708a",
   "yield": "LOW",
   "why": "Restates the beta-keto acid decarboxylation card"
  },

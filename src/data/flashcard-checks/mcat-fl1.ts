@@ -456,7 +456,7 @@ export const checks: Record<string, CardCheck> = {
       r`It halves, since the gauge pressure falls from 4 to 2 kPa`,
     ],
     correctAnswer: 3,
-    explanation: r`An open-tube manometer shows the gauge pressure, P − P_atm = ρgΔh, because its open arm already carries the atmosphere. The gauge pressure goes from 104 − 100 = 4 kPa to 104 − 102 = 2 kPa, so Δh halves. Saying it stays the same treats the reading as absolute, and a stronger atmosphere shrinks the difference instead of enlarging it.`,
+    explanation: r`An open-tube manometer shows the gauge pressure, P − $P_{\text{atm}}$ = ρgΔh, because its open arm already carries the atmosphere. The gauge pressure goes from 104 − 100 = 4 kPa to 104 − 102 = 2 kPa, so Δh halves. Saying it stays the same treats the reading as absolute, and a stronger atmosphere shrinks the difference instead of enlarging it.`,
   },
   [r`In an open-tube manometer, on which side does the liquid stand lower?`]: {
     question: r`A flask of gas at an absolute pressure of 104 kPa is joined to the left arm of a U-shaped manometer. The right arm is open to a room at 100 kPa. How does the liquid settle?`,

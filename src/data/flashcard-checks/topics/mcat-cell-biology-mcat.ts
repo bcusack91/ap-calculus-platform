@@ -56,7 +56,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 3,
     explanation: r`A 9+2 axoneme has nine outer doublets (9 × 2 = 18) plus the central pair (2), giving 20. Answering 18 leaves out the central pair, 27 counts nine triplets as in a centriole, and 11 counts each doublet as a single microtubule.`,
   },
-  [r`Homologous chromosomes differ from sister chromatids in that homologs:`]: {
+  [r`How do homologous chromosomes differ from sister chromatids in their origin and allele content?`]: {
     question: r`A man is heterozygous (Aa) at a gene. One of his cells has finished S phase and is in G2, and no crossing over has occurred. How are the alleles arranged on the replicated pair of homologs?`,
     options: [r`A on one chromatid and a on its sister, in each homolog`, r`A and a together on every chromatid of each homolog`, r`A on both chromatids of one homolog; a on both of the other`, r`A on both chromatids of both homologs; a lost in S phase`],
     correctAnswer: 2,
@@ -68,13 +68,13 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 3,
     explanation: r`The proton gradient exists only because the inner membrane is impermeable to ions, so a leaky inner membrane lets pumped protons flow straight back and ATP synthase loses its driving force. The gradient cannot steepen through a leak. Electron transport keeps running (often faster) when the gradient is dissipated, and without a gradient ATP synthase cannot run faster.`,
   },
-  [r`Gap junctions permit:`]: {
+  [r`What do gap junctions allow to pass between adjacent cells?`]: {
     question: r`A fluorescent dye of about 400 Da is injected into one epithelial cell. Within a minute it appears in the neighboring cells, although none appears in the fluid around the cells. Which junction carried it?`,
     options: [r`Tight junctions, which seal the space between adjacent cells`, r`Gap junctions, which join the cytoplasm of adjacent cells`, r`Desmosomes, which rivet adjacent cells to each other`, r`Adherens junctions, which belt adjacent cells together`],
     correctAnswer: 1,
     explanation: r`Gap junctions are channels that let ions and small molecules pass directly from one cytoplasm to the next, so a small dye spreads cell to cell without entering the outside fluid. Tight junctions seal the paracellular space and do not connect cytoplasms. Desmosomes and adherens junctions are mechanical attachments with no channel.`,
   },
-  [r`Alternative splicing allows one gene to:`]: {
+  [r`What does alternative splicing allow a single gene to produce?`]: {
     question: r`One human gene gives a 60 kDa protein in liver and a 45 kDa protein in brain. The DNA sequence of the gene and the primary transcript are identical in both tissues. What best explains the two proteins?`,
     options: [r`The two tissues carry different mutations in the gene's exons`, r`The two tissues use ribosomes that read different genetic codes`, r`The two tissues join different sets of exons from the transcript`, r`The two tissues replicate different numbers of the gene's copies`],
     correctAnswer: 2,
@@ -86,13 +86,13 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 1,
     explanation: r`Tetracycline binds the 30S subunit, so the 30S change in strain X protects it from tetracycline. Macrolides bind the 50S subunit, so the 50S change in strain Y protects it from macrolides. The reversed answer swaps the two targets, and the answers naming one drug for both strains ignore that the two drugs bind different subunits.`,
   },
-  [r`Prokaryotes lack:`]: {
+  [r`What defining structure that eukaryotes have do prokaryotes lack?`]: {
     question: r`A student claims that a newly found microbe is a prokaryote. Which observation would show that the claim is wrong?`,
     options: [r`Its DNA is one circular chromosome packed in a nucleoid`, r`Its ribosomes lie free in the cytoplasm near the DNA`, r`Its DNA lies inside a double membrane studded with pores`, r`Its plasma membrane is wrapped by a rigid outer cell wall`],
     correctAnswer: 2,
     explanation: r`Prokaryotes lack a membrane-bound nucleus, so DNA enclosed by a pore-studded double membrane (a nuclear envelope) makes the cell a eukaryote. A circular chromosome in a nucleoid and free ribosomes next to the DNA are exactly what a prokaryote shows. A cell wall is found in most bacteria as well as in plants and fungi, so it does not decide the matter.`,
   },
-  [r`Order the secretory pathway correctly:`]: {
+  [r`What is the correct order of steps in the secretory pathway, from synthesis to the cell membrane?`]: {
     question: r`A secreted enzyme is caught at one moment in the cis face of the Golgi. Where was it just before, and where does it go next on its way out of the cell?`,
     options: [r`Trans Golgi before; rough ER and then a secretory vesicle after`, r`Secretory vesicle before; trans Golgi and then rough ER after`, r`Smooth ER before; a lysosome and then the plasma membrane after`, r`Rough ER before; trans Golgi and then a secretory vesicle after`],
     correctAnswer: 3,

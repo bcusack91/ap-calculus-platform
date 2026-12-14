@@ -667,19 +667,19 @@ export const variants: Record<string, CardCheckVariants> = {
         question: r`Before myelination, a length of axon membrane measures 150 pF. Schwann cells then wrap it into 30 identical layers in series. What does its capacitance measure afterward?`,
         options: [r`4500 pF`, r`150 pF`, r`5.0 pF`, r`0.20 pF`],
         correctAnswer: 2,
-        explanation: r`Identical capacitors in series give C = C_one/n = 150 pF ÷ 30 = 5.0 pF. Multiplying by 30 gives 4500 pF, which is the rule for resistance, 150 pF ignores the wrapping, and 0.20 comes from dividing 30 by 150.`,
+        explanation: r`Identical capacitors in series give C = $C_{\text{one}}$/n = 150 pF ÷ 30 = 5.0 pF. Multiplying by 30 gives 4500 pF, which is the rule for resistance, 150 pF ignores the wrapping, and 0.20 comes from dividing 30 by 150.`,
       },
       {
         question: r`A single sheet of glial membrane has a leak resistance of 0.50 MΩ. A sheath stacks 60 such sheets, one on top of another, around an axon. What is the leak resistance of the whole sheath?`,
         options: [r`30 MΩ`, r`120 MΩ`, r`0.50 MΩ`, r`0.0083 MΩ`],
         correctAnswer: 0,
-        explanation: r`The stacked sheets are resistors in series, which add, so R = n R_one = 60 × 0.50 MΩ = 30 MΩ. Dividing by 60 gives 0.0083 MΩ, which is the rule for the capacitance, dividing 60 by 0.50 gives 120, and 0.50 MΩ ignores the wrapping.`,
+        explanation: r`The stacked sheets are resistors in series, which add, so R = n $R_{\text{one}}$ = 60 × 0.50 MΩ = 30 MΩ. Dividing by 60 gives 0.0083 MΩ, which is the rule for the capacitance, dividing 60 by 0.50 gives 120, and 0.50 MΩ ignores the wrapping.`,
       },
       {
         question: r`A stretch of axon measures 120 pF bare and 3.0 pF once it is myelinated. Treating the wraps as identical layers in series, how many layers are there?`,
         options: [r`360 layers`, r`117 layers`, r`4 layers`, r`40 layers`],
         correctAnswer: 3,
-        explanation: r`C = C_one/n, so n = 120 pF ÷ 3.0 pF = 40 layers. Multiplying the two values gives 360, subtracting them gives 117, and 4 is a slip of one power of ten.`,
+        explanation: r`C = $C_{\text{one}}$/n, so n = 120 pF ÷ 3.0 pF = 40 layers. Multiplying the two values gives 360, subtracting them gives 117, and 4 is a slip of one power of ten.`,
       },
       {
         question: r`A bare stretch of membrane has a resistance R and a capacitance C whose product RC is 2.0 ms. It is then wrapped into 50 identical layers in series. What is the product RC for the wrapped stretch?`,

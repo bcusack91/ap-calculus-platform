@@ -96,7 +96,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 2,
     explanation: r`A biofilm is a surface-attached community in a protective matrix that resists antibiotics and immune clearance, so removing the surface clears it. A target mutation is ruled out because the isolate itself is still susceptible. Endospore formation and wall loss are not how bacteria on a device tolerate treatment.`,
   },
-  [r`Alternative splicing allows one gene to:`]: {
+  [r`What does alternative splicing allow a single gene to produce?`]: {
     question: r`One gene gives a membrane-anchored protein in B cells and a secreted protein in plasma cells. The DNA is identical, but the secreted form's mRNA lacks the exon for the membrane anchor. Which process explains this?`,
     options: [
       r`Duplication of the gene, then mutation`,
@@ -107,7 +107,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 3,
     explanation: r`Alternative splicing joins different exon combinations from one pre-mRNA, so one gene makes several protein isoforms. Gene duplication would give two different DNA sequences, protein cleavage would not change the mRNA, and replication origins have nothing to do with which exons reach the mRNA.`,
   },
-  [r`Gap junctions permit:`]: {
+  [r`What do gap junctions allow to pass between adjacent cells?`]: {
     question: r`A drug closes every gap junction in a sheet of cardiac muscle cells and affects nothing else. What is the most direct result?`,
     options: [
       r`Fluid leaks between the cells and across the sheet`,
@@ -140,7 +140,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`The proton gradient that drives ATP synthase exists only because the inner mitochondrial membrane is impermeable to ions; making it leaky to H⁺ collapses the gradient. The outer mitochondrial membrane already has porins and holds no gradient, and the ER and nuclear membranes play no part in oxidative phosphorylation.`,
   },
-  [r`Homologous chromosomes differ from sister chromatids in that homologs:`]: {
+  [r`How do homologous chromosomes differ from sister chromatids in their origin and allele content?`]: {
     question: r`A person is heterozygous (Aa) at one gene. In a cell that has finished S phase and not yet divided, where are the A and a alleles?`,
     options: [
       r`A on one chromatid and a on the other, within each homolog`,
@@ -151,7 +151,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 2,
     explanation: r`Homologs come from different parents, so one carries A and the other carries a. Sister chromatids are identical copies made in S phase, so both chromatids of a homolog carry the same allele. Putting A and a on sister chromatids treats sisters as if they were homologs, and each homolog always carries one copy of the gene.`,
   },
-  [r`Prokaryotes lack:`]: {
+  [r`What defining structure that eukaryotes have do prokaryotes lack?`]: {
     question: r`In E. coli, ribosomes start translating an mRNA while RNA polymerase is still transcribing it. Which feature of the cell makes this possible?`,
     options: [
       r`Its mRNA carries a 5′ cap that attracts ribosomes early`,
@@ -162,7 +162,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 3,
     explanation: r`Prokaryotes lack a membrane-bound nucleus, so the DNA in the nucleoid shares the cytoplasm with the ribosomes and translation can begin on a growing transcript. A 5′ cap, histone-wound chromatin and a rough ER are all eukaryotic features that E. coli does not have.`,
   },
-  [r`Order the secretory pathway correctly:`]: {
+  [r`What is the correct order of steps in the secretory pathway, from synthesis to the cell membrane?`]: {
     question: r`Antibody-secreting cells are given a brief pulse of labeled amino acids. The label is first seen in the rough ER. Where is it seen next, in order?`,
     options: [
       r`Golgi, then vesicles, then the cell surface`,
@@ -388,7 +388,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 3,
     explanation: r`Beta-lactamases work because they are concentrated in the periplasm, where they intercept drug that has passed the porins before it reaches the penicillin-binding proteins. Those targets face the periplasm, not the cytoplasm, so an enzyme trapped inside the cell never meets the drug and resistance is lost.`,
   },
-  [r`MacConkey agar is both selective and differential — explain each property.`]: {
+  [r`MacConkey agar is both selective and differential: explain each property.`]: {
     question: r`A mixture of Staphylococcus aureus (Gram-positive), Escherichia coli (ferments lactose) and Salmonella (does not ferment lactose) is spread on MacConkey agar. What grows?`,
     options: [
       r`Pink E. coli and colorless Salmonella colonies, but no S. aureus`,

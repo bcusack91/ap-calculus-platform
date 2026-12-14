@@ -2,81 +2,81 @@
  {
   "topicSlug": "act-statistics-data-act",
   "front": "A player scored 14, 6, 21, 9, 6 and 16 points in six games. How do you find the median, and what is the trap?",
-  "back": "Sort first: 6, 6, 9, 14, 16, 21. With an even number of values, average the two middle ones: $\\frac{9 + 14}{2} = 11.5$. The middle two entries of the unsorted list, 21 and 9, give 15, a trap answer."
+  "back": "**11.5: sort to 6, 6, 9, 14, 16, 21 and average the middle two, 9 and 14**\n\nThe unsorted middle entries, 21 and 9, give the trap answer 15."
  },
  {
   "topicSlug": "act-statistics-data-act",
   "front": "The list 6, 6, 9, 14, 16, 21 has mean 12 and median 11.5. The 21 is corrected to 51. What happens to the mean and to the median?",
-  "back": "The total rises by 30, so the mean rises by $\\frac{30}{6} = 5$, to 17. The median stays 11.5, because the middle two values are still 9 and 14. The mean uses every value, so an outlier pulls it; the median depends only on the middle position."
+  "back": "**The mean rises by $\\frac{30}{6} = 5$, to 17; the median stays 11.5**\n\nAn outlier pulls the mean, but the median depends only on the middle values."
  },
  {
   "topicSlug": "act-statistics-data-act",
   "front": "After 4 rounds a bowler's mean score is 150. What must the bowler score in round 5 for the mean of all 5 rounds to be 156?",
-  "back": "180. Turn every mean into a total with $\\text{total} = \\text{mean} \\times \\text{count}$: the total needed is $5 \\times 156 = 780$ and the total so far is $4 \\times 150 = 600$. The same move finds a missing value or a removed value."
+  "back": "**180: the total needed is $5 \\times 156 = 780$, and the total so far is $4 \\times 150 = 600$**\n\nTurn every mean into a total: total = mean × count."
  },
  {
   "topicSlug": "act-statistics-data-act",
   "front": "A store sold 30 shirts at 12 dollars each and 10 shirts at 20 dollars each. What was the mean price per shirt, and why is 16 wrong?",
-  "back": "Rebuild each group's total and divide by the combined count: $\\frac{30(12) + 10(20)}{40} = \\frac{560}{40} = 14$ dollars. 16 averages the two prices as if the groups were the same size; the true mean sits closer to the larger group's mean. Percent weights work the same way: $0.40(90) + 0.60(80) = 84$."
+  "back": "**14 dollars: $\\frac{30(12) + 10(20)}{40} = \\frac{560}{40}$**\n\n16 averages the two prices as if the groups were the same size."
  },
  {
   "topicSlug": "act-statistics-data-act",
   "front": "A line graph shows the temperature at 8 a.m. (54°), 10 a.m. (60°), noon (71°) and 2 p.m. (75°). Between which two readings did the temperature rise the most?",
-  "back": "10 a.m. to noon. Subtract each pair of neighboring readings: the rises are 6, 11 and 4 degrees. The greatest rise is the steepest segment, not the segment that ends at the highest point."
+  "back": "**10 a.m. to noon: a rise of 11 degrees, against 6 and 4**\n\nThe greatest rise is the steepest segment, not the one that ends highest."
  },
  {
   "topicSlug": "act-statistics-data-act",
   "front": "A circle graph shows the favorite sports of 200 students, and the tennis sector is 15%. How many students chose tennis, and what is the sector's central angle?",
-  "back": "Count = percent × total: $0.15 \\times 200 = 30$ students. Central angle = fraction × $360^{\\circ}$: $0.15 \\times 360^{\\circ} = 54^{\\circ}$. Working backward, if 18 students make up a 15% sector, the group is $18 \\div 0.15 = 120$. Keep a sector's percent, count and degrees apart."
+  "back": "**30 students ($0.15 \\times 200$); central angle $54^{\\circ}$ ($0.15 \\times 360^{\\circ}$)**\n\nKeep a sector's percent, count and degrees apart."
  },
  {
   "topicSlug": "act-statistics-data-act",
   "front": "A frequency table shows 0, 1, 2 and 3 absences for 5, 8, 4 and 3 students. How do you find the mean and the median?",
-  "back": "The count is the sum of the frequencies, 20. Mean: $\\frac{0(5) + 1(8) + 2(4) + 3(3)}{20} = \\frac{25}{20} = 1.25$; dividing by the 4 columns is the trap. Median: average the 10th and 11th values; running totals 5 and 13 put both in the 1 column, so the median is 1."
+  "back": "**Mean $\\frac{25}{20} = 1.25$; median 1, since the 10th and 11th values are both in the 1 column**\n\nDivide by the 20 students, not the 4 columns."
  },
  {
   "topicSlug": "act-statistics-data-act",
   "front": "6 customers rate a product 1 and $x$ customers rate it 3. The mean rating is 2.5. How do you find $x$?",
-  "back": "Put $x$ in both the total and the count: $\\frac{6(1) + 3x}{6 + x} = 2.5$. Then $6 + 3x = 15 + 2.5x$, so $x = 18$. Leaving $x$ out of the count is the trap."
+  "back": "**$x = 18$, from $\\frac{6(1) + 3x}{6 + x} = 2.5$**\n\nPut $x$ in both the total and the count; leaving it out of the count is the trap."
  },
  {
   "topicSlug": "act-statistics-data-act",
   "front": "In a stem-and-leaf plot, what values does the row 2 | 0 3 3 7 stand for, and how do you find the median of the whole plot?",
-  "back": "The stem is the tens digit and each leaf is a ones digit, so the row is 20, 23, 23, 27. The leaves are already in order, so count to the middle position: with 9 values the median is the 5th. Find the range from whole values, last minus first, not from the stems or leaves alone."
+  "back": "**20, 23, 23, 27; for the median, count to the middle position (with 9 values, the 5th)**\n\nThe stem is the tens digit and each leaf a ones digit, already in order."
  },
  {
   "topicSlug": "act-statistics-data-act",
   "front": "A histogram of 20 ages has bars of height 3 (ages 10-19), 9 (20-29), 6 (30-39) and 2 (40-49). What can you find from it, and what can't you?",
-  "back": "You can find the interval that holds the median: the 10th and 11th values fall in positions 4 to 12, the 20-29 bar. You cannot find the exact mean, median, mode or range, because a histogram shows only how many values are in each interval."
+  "back": "**You can find the interval holding the median (20-29), but not the exact mean, median, mode or range**\n\nA histogram shows only how many values fall in each interval."
  },
  {
   "topicSlug": "act-statistics-data-act",
   "front": "A box plot of 60 wait times has minimum 20, $Q_1 = 32$, median 40, $Q_3 = 46$ and maximum 70. What is the IQR, and about how many times are between 32 and 40?",
-  "back": "$\\text{IQR} = Q_3 - Q_1 = 46 - 32 = 14$. The five numbers cut the data into four pieces of about 25% each, so about $0.25 \\times 60 = 15$ times are between 32 and 40. From a list, $Q_1$ and $Q_3$ are the medians of the lower and upper halves. A long whisker means spread-out values, not more of them."
+  "back": "**$\\text{IQR} = 46 - 32 = 14$; about $0.25 \\times 60 = 15$ times are between 32 and 40**\n\nThe five numbers cut the data into four parts of about 25% each."
  },
  {
   "topicSlug": "act-statistics-data-act",
   "front": "Each list has mean 10: 9, 10, 10, 11 and 2, 4, 16, 18. Which has the larger standard deviation, and what decides it?",
-  "back": "2, 4, 16, 18, because every value is far from 10. Standard deviation measures the typical distance from the mean, not the range or the size of the numbers. It is 0 when all values are equal, and adding values equal to the mean makes it smaller."
+  "back": "**2, 4, 16, 18, because every value is far from the mean of 10**\n\nStandard deviation measures typical distance from the mean, not the range or the size of the numbers."
  },
  {
   "topicSlug": "act-statistics-data-act",
   "front": "What happens to the mean, the range and the standard deviation when the same number is added to every value? When every value is multiplied by 3?",
-  "back": "Adding a constant shifts the mean by that constant but leaves the range and the standard deviation unchanged. Multiplying every value by 3 multiplies the mean, the range and the standard deviation all by 3."
+  "back": "**Adding a constant shifts only the mean; multiplying by 3 triples the mean, the range and the standard deviation**"
  },
  {
   "topicSlug": "act-statistics-data-act",
   "front": "On a scatterplot, the points fall from left to right and lie close to a straight line. What association does it show?",
-  "back": "A strong negative association: as $x$ increases, $y$ tends to decrease. Points that rise show a positive association, and no pattern shows none. The closer the points hug a straight line, the stronger the association."
+  "back": "**A strong negative association: as $x$ increases, $y$ tends to decrease**\n\nThe closer the points hug a straight line, the stronger the association."
  },
  {
   "topicSlug": "act-statistics-data-act",
   "front": "The line of best fit for plant height $y$, in cm, $x$ weeks after planting is $y = 3.5x + 6$. What does it predict at week 8, and where does a plant measuring 31 cm at week 8 lie?",
-  "back": "Substitute: $3.5(8) + 6 = 34$ cm. The point $(8, 31)$ lies below the line, 3 cm less than predicted; a point above the line has an actual value greater than predicted. The slope, 3.5, is the predicted growth per week, and 6 is the predicted height at week 0."
+  "back": "**34 cm; the point $(8, 31)$ lies 3 cm below the line**\n\nBelow the line means the actual value is less than predicted."
  },
  {
   "topicSlug": "act-statistics-data-act",
   "front": "A line of best fit passes through $(2, 40)$ and $(6, 60)$. What does it predict at $x = 10$, and what is the trap?",
-  "back": "Find the rate, $\\frac{60 - 40}{6 - 2} = 5$ per unit of $x$, then go 4 more units: $60 + 4(5) = 80$. Scaling in proportion, $60 \\times \\frac{10}{6} = 100$, works only for a line through the origin."
+  "back": "**80: the rate is $\\frac{60 - 40}{6 - 2} = 5$, so $60 + 4(5) = 80$**\n\nThe trap scales in proportion, $60 \\times \\frac{10}{6} = 100$, which works only through the origin."
  }
 ]

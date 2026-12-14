@@ -56,31 +56,31 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 1,
     explanation: r`Proteinogenic amino acids are L, which is S for all of them except cysteine, whose sulfur-bearing side chain outranks the carboxyl group and makes it R. Serine's CH₂OH does not outrank COOH, so it stays S. Glycine has two hydrogens on its α-carbon and has no descriptor.`,
   },
-  [r`Optical rotation of a racemic mixture is:`]: {
+  [r`What is the optical rotation of a racemic mixture?`]: {
     question: r`Pure (R)-X has a specific rotation of +48°. A solution is made from 3.0 g of (R)-X and 3.0 g of (S)-X. What rotation does the polarimeter show?`,
     options: [r`+24°`, r`+48°`, r`+96°`, r`0°`],
     correctAnswer: 3,
     explanation: r`Equal amounts of the two enantiomers rotate light by equal and opposite amounts, so the net rotation is zero. +24° treats the (S) half as inactive instead of opposite, +48° ignores the (S) enantiomer, and +96° adds the two contributions.`,
   },
-  [r`A solution with 50% enantiomeric excess contains:`]: {
+  [r`What composition does a solution with 50% enantiomeric excess have?`]: {
     question: r`A 10 g sample of a chiral drug has an enantiomeric excess of 80% in favor of the (S) enantiomer. What mass of the (R) enantiomer does it contain?`,
     options: [r`2.0 g`, r`4.0 g`, r`1.0 g`, r`9.0 g`],
     correctAnswer: 2,
     explanation: r`An ee of 80% means 80% is excess (S) and the other 20% is racemic, so the sample is 90% (S) and 10% (R): 1.0 g of (R). 2.0 g takes the whole non-excess 20% as (R), and 9.0 g is the mass of (S).`,
   },
-  [r`Glucose and mannose differ at C2 only, making them:`]: {
+  [r`Glucose and mannose differ at C2 only. What is the relationship between them?`]: {
     question: r`D-Ribose and D-arabinose are open-chain aldopentoses whose configurations differ only at C2. What is their relationship?`,
     options: [r`Epimers, since one stereocenter differs`, r`Enantiomers, since both are D sugars`, r`Anomers, since C2 is next to the carbonyl`, r`Enantiomers, since a stereocenter differs`],
     correctAnswer: 0,
     explanation: r`Stereoisomers that differ at exactly one stereocenter are epimers. Enantiomers would differ at every stereocenter (and one would be L), and anomers differ at the anomeric carbon of a ring form, which is C1 of an aldose, not C2.`,
   },
-  [r`A racemic mixture can be separated by:`]: {
+  [r`How can a racemic mixture be separated?`]: {
     question: r`Racemic ibuprofen, a carboxylic acid, must be split into its two enantiomers. Which approach works?`,
     options: [r`Crystallize its salts with one enantiomer of a chiral amine`, r`Crystallize its salts with sodium hydroxide, an achiral base`, r`Distill it slowly through a tall fractionating column`, r`Elute it from ordinary silica gel with an achiral solvent`],
     correctAnswer: 0,
     explanation: r`A single enantiomer of a chiral amine turns the two acid enantiomers into diastereomeric salts, which differ in solubility and can be crystallized apart. An achiral base gives enantiomeric salts with identical properties, and distillation or ordinary silica cannot tell enantiomers apart.`,
   },
-  [r`Anomers are a special case of:`]: {
+  [r`Anomers are a special case of what type of stereoisomer?`]: {
     question: r`α-D-Fructofuranose and β-D-fructofuranose are anomers. Fructose is a ketohexose with its carbonyl at C2. At which carbon do the two forms differ?`,
     options: [r`C1, the carbon next to the ketone`, r`C5, the carbon that sets D or L`, r`C6, the carbon outside the ring`, r`C2, the former ketone carbon`],
     correctAnswer: 3,
@@ -158,7 +158,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`A zero reading has three possible causes: an achiral compound, a meso compound, or a racemic mixture, and the last two contain stereocenters. Stereocenters do not guarantee a rotation, and dissolved chiral solids rotate light normally.`,
   },
-  [r`Sugars differing at exactly one carbon are {{c1::epimers}}; if that carbon is the anomeric carbon they are {{c2::anomers}}.`]: {
+  [r`Sugars differing at exactly one carbon are {{c1::epimers}}; if that carbon is the former carbonyl carbon of the ring form, they are {{c2::anomers}}.`]: {
     question: r`Which pair of sugars are anomers of each other?`,
     options: [r`α-D-mannopyranose and α-D-glucopyranose`, r`α-D-mannopyranose and α-L-mannopyranose`, r`α-D-fructofuranose and α-D-glucopyranose`, r`α-D-mannopyranose and β-D-mannopyranose`],
     correctAnswer: 3,
@@ -236,7 +236,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 1,
     explanation: r`Br outranks Cl on one carbon and CH₃ outranks H on the other, and Z means the two higher-priority groups are on the same side. Cl with CH₃ (which is the same isomer as Br with H) is E. Br and Cl share one carbon, so their positions do not define an isomer.`,
   },
-  [r`Constitutional isomers differ in {{c1::connectivity}}; stereoisomers share connectivity and differ in {{c2::spatial arrangement}}.`]: {
+  [r`Constitutional isomers differ in {{c1::connectivity}}; stereoisomers have identical atom-to-atom bonding and differ in {{c2::spatial arrangement}}.`]: {
     question: r`Pair 1 is 1-propanol and 2-propanol. Pair 2 is cis-1,2-dichlorocyclopropane and trans-1,2-dichlorocyclopropane. How are the pairs classified?`,
     options: [r`Pair 1 constitutional isomers; pair 2 stereoisomers`, r`Pair 1 stereoisomers; pair 2 constitutional isomers`, r`Both pairs are constitutional isomers`, r`Both pairs are stereoisomers of each other`],
     correctAnswer: 0,

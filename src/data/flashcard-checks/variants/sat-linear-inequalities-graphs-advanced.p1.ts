@@ -49,7 +49,7 @@ export const variants: Record<string, CardCheckVariants> = {
       },
     ],
   },
-  [r`Budget division gives 22.67 — how many can you buy?`]: {
+  [r`Budget division gives 22.67: how many can you buy?`]: {
     kind: 'calc',
     more: [
       {
@@ -254,7 +254,7 @@ export const variants: Record<string, CardCheckVariants> = {
       },
     ],
   },
-  [r`Requirement division gives 6.08 hours needed — how many must you work?`]: {
+  [r`Requirement division gives 6.08 hours needed: how many must you work?`]: {
     kind: 'calc',
     more: [
       {

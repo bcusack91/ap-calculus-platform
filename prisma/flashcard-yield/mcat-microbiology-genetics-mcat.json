@@ -6,8 +6,8 @@
   "why": "Auxotroph selection is the standard passage tool for bacterial genetics experiments"
  },
  {
-  "front": "A silent mutation:",
-  "fp": "5854514f37eb",
+  "front": "How does a silent mutation affect the codon and the amino acid it encodes?",
+  "fp": "45e6e2d5508e",
   "yield": "HIGH",
   "why": "Silent mutation is core 1C content tested every year; misfiled here, primary deck elsewhere"
  },
@@ -72,8 +72,8 @@
   "why": "Selectable vs screenable marker is recombinant-DNA context, secondary here"
  },
  {
-  "front": "During meiosis, crossing over occurs in:",
-  "fp": "282695984735",
+  "front": "During which phase of meiosis does crossing over occur?",
+  "fp": "757e258c0f4d",
   "yield": "HIGH",
   "why": "Crossing over in prophase I is tested every year; misfiled but only served here [rescued]"
  },
@@ -97,7 +97,7 @@
  },
  {
   "front": "How do bacteria acquire antibiotic resistance genetically?",
-  "fp": "33ed98d8c752",
+  "fp": "5646fa0ccd2e",
   "yield": "ULTRA_HIGH",
   "why": "Mutation plus three HGT routes for resistance is the category's core every-year question"
  },
@@ -180,8 +180,8 @@
   "why": "Ames test reversion of an auxotroph is a commonly referenced assay"
  },
  {
-  "front": "The genetic code is described as degenerate because:",
-  "fp": "0c92984d8887",
+  "front": "Why is the genetic code described as degenerate?",
+  "fp": "d35c3f2f8781",
   "yield": "HIGH",
   "why": "Code degeneracy is core 1C content tested every year; misfiled here, primary deck elsewhere"
  },
@@ -217,7 +217,7 @@
  },
  {
   "front": "What is an Hfr cell?",
-  "fp": "a0c8c2ec61ee",
+  "fp": "98446ff88119",
   "yield": "ULTRA_HIGH",
   "why": "Hfr definition is core; Hfr vs F+ is directly tested every year"
  },

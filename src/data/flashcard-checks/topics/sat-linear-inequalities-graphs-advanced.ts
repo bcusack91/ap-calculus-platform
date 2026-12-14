@@ -14,7 +14,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 1,
     explanation: r`The $20$ cones cost 60 dollars, which leaves 340 dollars, and $340 \div 22 \approx 15.5$, so $15$ jerseys. $16$ rounds up and brings the total to 412 dollars. $18$ divides the whole 400 dollars by $22$, and $17$ subtracts the number of cones, $20$, in place of their cost.`,
   },
-  [r`Budget division gives 22.67 — how many can you buy?`]: {
+  [r`Budget division gives 22.67: how many can you buy?`]: {
     question: r`A garage charges 7 dollars per day, and a driver has 100 dollars for parking. Since $100 \div 7 \approx 14.29$, what is the greatest number of whole days the driver can pay for, and what is left?`,
     options: [r`14 days, with 2 dollars left over`, r`15 days, with 5 dollars left over`, r`14 days, with 9 dollars left over`, r`15 days, with 2 dollars left over`],
     correctAnswer: 0,
@@ -44,7 +44,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 3,
     explanation: r`The posters supply $30(6) = 180$ dollars, so the albums must supply 580 dollars, and $580 \div 14 \approx 41.4$, which rounds up to $42$. That makes $72$ items, within the $80$ available. $41$ rounds down and raises only 754 dollars. $50$ is $80 - 30$, the most albums available, and $55$ divides the whole goal by $14$.`,
   },
-  [r`Requirement division gives 6.08 hours needed — how many must you work?`]: {
+  [r`Requirement division gives 6.08 hours needed: how many must you work?`]: {
     question: r`A worker is paid 17 dollars per hour, works whole hours only, and needs at least 400 dollars. Since $400 \div 17 \approx 23.53$, what is the least number of hours, and how much does it earn?`,
     options: [r`24 hours, which earns 408 dollars`, r`23 hours, which earns 391 dollars`, r`24 hours, which earns 400 dollars`, r`23 hours, which earns 400 dollars`],
     correctAnswer: 0,
@@ -98,7 +98,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`The slope is $\frac{4 - (-2)}{3 - 0} = 2$ and the $y$-intercept is $-2$, so the boundary is $y = 2x - 2$. A solid line includes the boundary and shading below means less, which gives $y \le 2x - 2$. The strict version describes a dashed line, $\ge$ describes shading above, and the slope $\frac{1}{2}$ divides run by rise.`,
   },
-  [r`Translate words to a system — where the wrong options differ`]: {
+  [r`Translate words to a system: where the wrong options differ`]: {
     question: r`A trail mix uses $p$ pounds of peanuts at 4 dollars per pound and $r$ pounds of raisins at 6 dollars per pound. The mix must weigh at least $20$ pounds and cost no more than 100 dollars. Which system represents these conditions?`,
     options: [r`$p + r \ge 20$ and $4p + 6r \le 100$`, r`$p + r \le 20$ and $4p + 6r \ge 100$`, r`$p + r \ge 20$ and $6p + 4r \le 100$`, r`$p + r \ge 20$ and $4p + 6r \ge 100$`],
     correctAnswer: 0,

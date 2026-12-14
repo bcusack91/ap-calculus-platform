@@ -74,7 +74,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 3,
     explanation: r`A gene that moves horizontally carries the history of its own transfer, not of the organisms, so its tree can join unrelated lineages such as A and C. Vertical inheritance from the A and B ancestor would make the gene tree agree with the rRNA tree. A gene with no differences could not group any pair, and these species share one genetic code.`,
   },
-  [r`A silent mutation:`]: {
+  [r`How does a silent mutation affect the codon and the amino acid it encodes?`]: {
     question: r`A point mutation changes an mRNA codon from CUU to CUC. Both codons specify leucine. How is this mutation classified, and what happens to the protein?`,
     options: [
       r`Silent; the amino acid sequence is unchanged`,
@@ -85,13 +85,13 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`The new codon is a synonym for the old one, so the nucleotide changes but the amino acid does not: a silent mutation. Missense would need a codon for a different amino acid and nonsense would need a stop codon. A frameshift needs an insertion or deletion, not a substitution.`,
   },
-  [r`During meiosis, crossing over occurs in:`]: {
+  [r`During which phase of meiosis does crossing over occur?`]: {
     question: r`A cell in meiosis shows homologous chromosomes paired along their length and joined at chiasmata, where non-sister chromatids have exchanged segments. Which stage is this cell in?`,
     options: [r`Anaphase I`, r`Prophase II`, r`Prophase I`, r`Metaphase II`],
     correctAnswer: 2,
     explanation: r`Synapsis of homologs and exchange at chiasmata happen in prophase I. In anaphase I the homologs are already being pulled apart. Prophase II and metaphase II occur after the homologs have separated, so no homologous pairs remain to cross over.`,
   },
-  [r`The genetic code is described as degenerate because:`]: {
+  [r`Why is the genetic code described as degenerate?`]: {
     question: r`The codons GGU, GGC, GGA and GGG all specify glycine, so a change in the third base of GGU leaves the protein unchanged. Which property of the genetic code does this illustrate?`,
     options: [
       r`It is universal: nearly all organisms share one code`,

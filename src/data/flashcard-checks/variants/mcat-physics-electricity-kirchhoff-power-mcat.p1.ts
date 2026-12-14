@@ -599,7 +599,7 @@ export const variants: Record<string, CardCheckVariants> = {
       },
     ],
   },
-  [r`Kirchhoff's junction rule is based on conservation of:`]: {
+  [r`Kirchhoff's junction rule is based on conservation of what quantity?`]: {
     kind: 'concept',
     more: [
       {

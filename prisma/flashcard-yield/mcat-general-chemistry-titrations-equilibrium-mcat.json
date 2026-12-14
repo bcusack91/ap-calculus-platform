@@ -36,14 +36,14 @@
   "why": "Common ion shifts ionization, Ka unchanged; Le Chatelier vs constant is a perennial discrete"
  },
  {
-  "front": "Adding a common ion to a saturated solution:",
-  "fp": "bf6318cbe500",
+  "front": "How does adding a common ion to a saturated solution affect solubility?",
+  "fp": "4a6e3cde6c19",
   "yield": "HIGH",
   "why": "Common ion effect lowers solubility; standard Ksp/Le Chatelier item"
  },
  {
-  "front": "Adding an inert gas at constant volume:",
-  "fp": "fba8686fb800",
+  "front": "How does adding an inert gas at constant volume affect a gas-phase equilibrium?",
+  "fp": "53fe6f83db3c",
   "yield": "HIGH",
   "why": "Inert gas at constant volume does not shift equilibrium; classic Le Chatelier trap"
  },
@@ -115,13 +115,13 @@
  },
  {
   "front": "What is the pH at the equivalence point of a weak acid–strong base titration?",
-  "fp": "910eec2ea9de",
+  "fp": "4f79c2e0311f",
   "yield": "ULTRA_HIGH",
   "why": "Weak acid-strong base equivalence pH > 7; tested every year"
  },
  {
   "front": "What is true at the half-equivalence point?",
-  "fp": "8e05d359a131",
+  "fp": "c37169df82b1",
   "yield": "LOW",
   "why": "Restates the half-equivalence pH = pKa card"
  },

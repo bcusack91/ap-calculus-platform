@@ -37,7 +37,7 @@ export const variants: Record<string, CardCheckVariants> = {
       },
       {
         question: r`For all $x$, $(ax^2 + 5x - 3) - (2x^2 + bx + 4) = 6x^2 - 2x - 7$. What is the value of $a + b$?`,
-        options: [r`11`, r`15`, r`1`, r`$-3$`],
+        options: [r`$11$`, r`$15$`, r`$1$`, r`$-3$`],
         correctAnswer: 1,
         explanation: r`Match like terms after distributing the minus: $a - 2 = 6$ gives $a = 8$, and $5 - b = -2$ gives $b = 7$, so $a + b = 15$. Writing the $x$-terms as $5 + b = -2$ gives $b = -7$ and a sum of 1. Using $a = 6 - 2 = 4$ gives 11, and making both slips gives $-3$.`,
       },
@@ -423,7 +423,7 @@ export const variants: Record<string, CardCheckVariants> = {
     more: [
       {
         question: r`Without finding $c$, use the sum of the roots: if 3 solves $x^2 - 11x + c = 0$, what is the second root?`,
-        options: [r`8`, r`$-8$`, r`14`, r`24`],
+        options: [r`$8$`, r`$-8$`, r`$14$`, r`$24$`],
         correctAnswer: 0,
         explanation: r`The roots add to $-\frac{b}{a} = 11$, so the second root is $11 - 3 = 8$ (and $c = 3 \cdot 8 = 24$). $-8$ uses a sum of $-11$, dropping the negative in $-\frac{b}{a}$. 14 adds 3 to 11 instead of subtracting, and 24 is the value of $c$, not a root.`,
       },
@@ -441,13 +441,13 @@ export const variants: Record<string, CardCheckVariants> = {
       },
       {
         question: r`The roots of $3x^2 - 12x + k = 0$ have a product of 5. Determine the constant $k$.`,
-        options: [r`5`, r`15`, r`4`, r`$-15$`],
+        options: [r`$5$`, r`$15$`, r`$4$`, r`$-15$`],
         correctAnswer: 1,
         explanation: r`The product is $\frac{c}{a} = \frac{k}{3} = 5$, so $k = 15$. Using 5 forgets to multiply by $a$. 4 is the sum of the solutions, $\frac{12}{3}$, and $-15$ adds a negative sign that the product rule does not have.`,
       },
       {
         question: r`Call the two roots of $x^2 - 5x + 2 = 0$ by the names $r$ and $s$. Without solving, compute $r + s + rs$.`,
-        options: [r`7`, r`$-3$`, r`3`, r`10`],
+        options: [r`$7$`, r`$-3$`, r`$3$`, r`$10$`],
         correctAnswer: 0,
         explanation: r`The sum is $r + s = -\frac{-5}{1} = 5$ and the product is $rs = \frac{2}{1} = 2$, so $r + s + rs = 7$. Taking the sum as $-5$ gives $-3$. 3 subtracts the product instead of adding it, and 10 multiplies the sum by the product.`,
       },
@@ -552,7 +552,7 @@ export const variants: Record<string, CardCheckVariants> = {
       },
       {
         question: r`A shop's daily profit, in dollars, when it charges $x$ dollars for a lamp is $P = -2x^2 + 120x - 1000$. What price, in dollars, gives the greatest profit?`,
-        options: [r`60`, r`30`, r`800`, r`$-30$`],
+        options: [r`$60$`, r`$30$`, r`$800$`, r`$-30$`],
         correctAnswer: 1,
         explanation: r`The best price is at the vertex: $x = -\frac{120}{2(-2)} = 30$. 60 divides by $a$ instead of $2a$. 800 is the greatest profit, $-1800 + 3600 - 1000$, which answers a different question, and $-30$ drops a negative sign.`,
       },

@@ -6,8 +6,8 @@
   "why": "Hydraulic force-distance tradeoff via incompressibility; common Pascal follow-up"
  },
  {
-  "front": "A submarine is at a depth of 100 m in seawater (ρ = 1025 $kg/m^{3}$). What is the gauge pressure? (g = 9.8 $m/s^{2}$)",
-  "fp": "0fdc3ba92cf9",
+  "front": "A submarine is at a depth of 100 m in seawater (ρ = 1025 $\\text{kg/m}^{3}$). What is the gauge pressure? (g = 9.8 $\\text{m/s}^{2}$)",
+  "fp": "b5226062456f",
   "yield": "ULTRA_HIGH",
   "why": "Gauge pressure rho*g*h calculation; appears every year"
  },

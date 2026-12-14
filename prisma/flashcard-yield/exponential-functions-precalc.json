@@ -85,7 +85,7 @@
  },
  {
   "front": "What is the inverse of an exponential function?",
-  "fp": "17e3a7191e82",
+  "fp": "9e1190b0dc0b",
   "yield": "HIGH",
   "why": "CED 2.10 exponential and log are inverses / reflections over y = x."
  },

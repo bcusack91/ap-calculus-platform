@@ -19,7 +19,7 @@
  },
  {
   "front": "If $f$ is continuous on $[a,b]$, $f(a) > 0$, and $f(b) > 0$, can we conclude there is no $c \\in (a,b)$ with $f(c) = 0$?",
-  "fp": "0bef918d0efe",
+  "fp": "ae8a26e8209e",
   "yield": "HIGH",
   "why": "CED 1.16 IVT misread"
  },

@@ -54,8 +54,8 @@
   "why": "Aspirin overdose urine alkalinization; clinical example of ion trapping covered on another card"
  },
  {
-  "front": "Autoionization of water produces:",
-  "fp": "938e341d301e",
+  "front": "Which ions does the autoionization of water produce?",
+  "fp": "4f025bc7b8c2",
   "yield": "MEDIUM",
   "why": "Water autoionization products; foundational but too basic to cost a point"
  },
@@ -72,8 +72,8 @@
   "why": "Buffer capacity maximal at pH = pKa and rises with concentration; commonly tested"
  },
  {
-  "front": "Complex ion formation is a Lewis acid-base reaction where the metal is the {{c1::Lewis acid}} and the ligand is the {{c2::Lewis base}}.",
-  "fp": "9b4ff4a182e1",
+  "front": "Complex ion formation is a coordinate covalent bonding reaction where the metal is the {{c1::Lewis acid}} and the ligand is the {{c2::Lewis base}}.",
+  "fp": "0ed5377b82df",
   "yield": "MEDIUM",
   "why": "Complex ion formation as Lewis acid-base; secondary outline content"
  },
@@ -120,8 +120,8 @@
   "why": "Kw rises with temperature, neutral pH 6.8 at 37 C; occasional AAMC trick"
  },
  {
-  "front": "In a solution of an acid and its conjugate base, the {{c1::conjugate base}} predominates whenever the pH is above the $pK_a$.",
-  "fp": "52b5068b8ad4",
+  "front": "In a buffer of a weak acid and its salt, the {{c1::conjugate base}} predominates whenever the pH is above the $pK_a$.",
+  "fp": "9e35339da93d",
   "yield": "ULTRA_HIGH",
   "why": "Conjugate base predominates above pKa; the charge-state rule behind drugs, amino acids, buffers"
  },

@@ -13,13 +13,13 @@
  },
  {
   "front": "ALL autonomic preganglionic fibers, sympathetic and parasympathetic alike, release ACh onto {{c1::nicotinic}} receptors in ganglia.",
-  "fp": "01c19f1f718e",
+  "fp": "f2ecb77c8daa",
   "yield": "ULTRA_HIGH",
   "why": "All preganglionic fibers cholinergic onto nicotinic receptors is core autonomic tested every year"
  },
  {
   "front": "Alpha-2 receptors are {{c1::Gi-coupled presynaptic autoreceptors}} that inhibit further norepinephrine release.",
-  "fp": "5ea56d63a703",
+  "fp": "c37acc9e2b2a",
   "yield": "MEDIUM",
   "why": "Alpha-2 presynaptic Gi feedback is receptor-subtype detail"
  },
@@ -49,13 +49,13 @@
  },
  {
   "front": "Contrast beta-1 and beta-2 receptor locations and effects, including the renin connection.",
-  "fp": "6987a6b22609",
+  "fp": "ec1aef0ac6eb",
   "yield": "HIGH",
   "why": "Beta-1 vs beta-2 locations and effects are commonly tested adrenergic content"
  },
  {
   "front": "Contrast peptide and steroid hormones (mechanism of action).",
-  "fp": "3540758d9e2b",
+  "fp": "9b1ea3ec0ec8",
   "yield": "ULTRA_HIGH",
   "why": "Peptide vs steroid hormone mechanism is the core hormone-class contrast tested every year"
  },
@@ -67,7 +67,7 @@
  },
  {
   "front": "Glucagon signals through a {{c1::Gs-coupled GPCR (cAMP/PKA)}}, activating glycogen phosphorylase while inhibiting glycogen synthase.",
-  "fp": "00cf8494e96f",
+  "fp": "a7ea697888c7",
   "yield": "ULTRA_HIGH",
   "why": "Glucagon Gs/cAMP/PKA reciprocal glycogen control is a signaling example tested every year"
  },
@@ -115,7 +115,7 @@
  },
  {
   "front": "How is blood calcium regulated (PTH vs. calcitonin)?",
-  "fp": "8b6827e3c3ca",
+  "fp": "6f7c208256d1",
   "yield": "ULTRA_HIGH",
   "why": "PTH vs calcitonin calcium regulation is core endocrine content tested every year"
  },
@@ -163,13 +163,13 @@
  },
  {
   "front": "Neurotransmitter release requires Ca2+ influx through {{c1::voltage-gated calcium channels}} in the presynaptic terminal.",
-  "fp": "9554e1ca7687",
+  "fp": "9fc5c452fb73",
   "yield": "ULTRA_HIGH",
   "why": "Ca2+ influx triggering vesicle release is core synaptic transmission tested every year"
  },
  {
   "front": "Parkinson's motor symptoms reflect dopamine loss in the {{c1::nigrostriatal}} pathway; reward and psychosis involve the mesolimbic pathway.",
-  "fp": "285e36a437a9",
+  "fp": "b770d320b56b",
   "yield": "MEDIUM",
   "why": "Nigrostriatal dopamine loss in Parkinson; pathway names are secondary"
  },
@@ -241,7 +241,7 @@
  },
  {
   "front": "The NMDA receptor is both ligand- and voltage-gated: at resting potential its pore is blocked by {{c1::Mg2+}}.",
-  "fp": "9aecb5335794",
+  "fp": "4f89b3519e58",
   "yield": "MEDIUM",
   "why": "NMDA Mg2+ block and LTP is secondary synaptic detail"
  },
@@ -295,7 +295,7 @@
  },
  {
   "front": "What do insulin and glucagon do (source/target/action)?",
-  "fp": "42baeabebc24",
+  "fp": "095fc17ab11d",
   "yield": "ULTRA_HIGH",
   "why": "Insulin vs glucagon source and action is core endocrine content tested every year"
  },
@@ -307,19 +307,19 @@
  },
  {
   "front": "What does the adrenal MEDULLA secrete?",
-  "fp": "39bb5f5024ae",
+  "fp": "479bfc48dc7d",
   "yield": "ULTRA_HIGH",
   "why": "Adrenal medulla catecholamines as modified sympathetic ganglion; tested every year"
  },
  {
   "front": "What does the posterior pituitary release?",
-  "fp": "30dbe0c7da22",
+  "fp": "d0bc04b4680c",
   "yield": "ULTRA_HIGH",
   "why": "Posterior pituitary hormones and hypothalamic origin; tested every year"
  },
  {
   "front": "What hormones does the adrenal CORTEX produce?",
-  "fp": "fa6df3d70fd0",
+  "fp": "107cf87ef6eb",
   "yield": "ULTRA_HIGH",
   "why": "Adrenal cortex layers and hormone classes are tested every year"
  },
@@ -337,7 +337,7 @@
  },
  {
   "front": "What is the role of testosterone and its control?",
-  "fp": "a0600240109c",
+  "fp": "d43a147aeced",
   "yield": "ULTRA_HIGH",
   "why": "Testosterone source, LH control and steroid mechanism; tested every year"
  },
@@ -355,7 +355,7 @@
  },
  {
   "front": "Where does calcitonin come from, and how essential is it in human calcium balance?",
-  "fp": "55aca1f6a0e9",
+  "fp": "2af278fd82bd",
   "yield": "MEDIUM",
   "why": "Calcitonin is physiologically minor; useful nuance on the PTH card"
  },

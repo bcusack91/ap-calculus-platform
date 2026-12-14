@@ -128,7 +128,7 @@
  {
   "topicSlug": "momentum-and-impulse",
   "front": "If a ball bounces off a wall vs. sticks to it, which creates more impulse?",
-  "back": "Bouncing — if it rebounds at the same speed, $\\Delta v = (-v) - v = -2v$, twice the $\\Delta v$ of sticking ($0 - v = -v$), so twice the impulse.",
+  "back": "Bouncing: if it rebounds at the same speed, $\\Delta v = (-v) - v = -2v$, twice the $\\Delta v$ of sticking ($0 - v = -v$), so twice the impulse.",
   "hint": "Reversing direction doubles the change in velocity"
  },
  {

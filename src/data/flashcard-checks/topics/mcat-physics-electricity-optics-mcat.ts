@@ -20,13 +20,13 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`n₁ sin θ₁ = n₂ sin θ₂ gives 1.6 × 0.50 = 1.2 × sin θ₂, so sin θ₂ = 0.67. That is larger than 0.50, so the ray bends away from the normal, as it must when it enters a lower index. The 0.38 value comes from swapping the two indices, and a larger sine cannot go with bending toward the normal.`,
   },
-  [r`An object is placed 30 cm in front of a converging lens with focal length 15 cm. Image distance is:`]: {
+  [r`An object is placed 30 cm in front of a converging lens with focal length 15 cm. What is the image distance?`]: {
     question: r`A lit slide stands 60 cm in front of a converging lens with a focal length of 20 cm. Where does the image form?`,
     options: [r`15 cm from the lens, on the far side`, r`40 cm from the lens, on the far side`, r`30 cm from the lens, on the far side`, r`30 cm from the lens, on the slide's side`],
     correctAnswer: 2,
     explanation: r`1/dᵢ = 1/20 − 1/60 = 2/60, so dᵢ = +30 cm, a real image on the side opposite the slide. Adding the two reciprocals instead of subtracting gives 15 cm, and simply subtracting 20 from 60 gives 40 cm. A positive image distance for a lens never puts the image on the object's side.`,
   },
-  [r`Total internal reflection occurs when:`]: {
+  [r`Under what conditions does total internal reflection occur?`]: {
     question: r`For a glass-air boundary the critical angle is about 42°. In which case does the ray undergo total internal reflection?`,
     options: [r`In glass (n = 1.5), striking air at 30° from the normal`, r`In air (n = 1.0), striking glass at 60° from the normal`, r`In air (n = 1.0), striking glass at 80° from the normal`, r`In glass (n = 1.5), striking air at 60° from the normal`],
     correctAnswer: 3,
@@ -50,37 +50,37 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 1,
     explanation: r`Lens 1 converges light, so its focal length is positive; lens 2 diverges light, so its focal length is negative. Each focal point is 25 cm from its lens, giving +25 cm and −25 cm. Reversing the signs swaps the two lens types, using +25 cm for both ignores the sign convention, and 50 cm confuses a lens focal length with twice that distance.`,
   },
-  [r`A concave lens is also called:`]: {
+  [r`What is another name for a concave lens?`]: {
     question: r`An optician grinds a lens with both faces curved inward (biconcave) and shines a wide parallel beam through it onto a wall 1 m away. Compared with the beam entering the lens, the patch of light on the wall is:`,
     options: [r`wider, and the lens has negative power`, r`wider, and the lens has positive power`, r`narrower, and the lens has negative power`, r`narrower, and the lens has positive power`],
     correctAnswer: 0,
     explanation: r`A concave lens is a diverging lens: it spreads parallel rays, so the patch on the wall is wider than the beam. Its focal length is negative, so its power P = 1/f is negative too. A narrower patch would need a converging (convex) lens, and positive power always goes with converging, not spreading.`,
   },
-  [r`Diffraction is most noticeable when the aperture is:`]: {
+  [r`How must the aperture size compare with the wavelength for diffraction to be most noticeable?`]: {
     question: r`A 0.4 m wide gap in a wall is struck by audible sound with a wavelength of 0.5 m and by ultrasound with a wavelength of 0.5 mm. Which wave spreads out most on the far side?`,
     options: [r`The 0.5 m sound, since its wavelength is close to the gap width`, r`The 0.5 mm ultrasound, since its wavelength is far below the gap width`, r`Both equally, since one gap sets the same spreading for each`, r`Neither, since only light waves can diffract through a gap`],
     correctAnswer: 0,
     explanation: r`Diffraction is strongest when the opening is comparable to the wavelength, and 0.5 m is close to the 0.4 m gap. The 0.5 mm ultrasound is about a thousand times smaller than the gap, so it passes through as a nearly straight beam. The spreading depends on the ratio of wavelength to gap, not on the gap alone, and every kind of wave diffracts.`,
   },
-  [r`The critical angle satisfies:`]: {
+  [r`What equation does the critical angle satisfy?`]: {
     question: r`Light travels inside a plastic of n = 1.6 that is surrounded by a liquid of n = 1.2. Which line gives the critical angle at the plastic-liquid boundary?`,
     options: [r`sin θc = 1.6/1.2 = 1.33`, r`sin θc = 1.0/1.6 = 0.63`, r`sin θc = 1.0/1.2 = 0.83`, r`sin θc = 1.2/1.6 = 0.75`],
     correctAnswer: 3,
     explanation: r`The critical angle satisfies sin θc = n₂/n₁, the lower index over the higher one, so 1.2/1.6 = 0.75. Turning the ratio upside down gives a sine above 1, which is impossible. The lines with 1.0 on top assume the outside medium is air, but here the light would escape into the liquid.`,
   },
-  [r`Spherical aberration occurs because:`]: {
+  [r`Why does spherical aberration occur in a lens?`]: {
     question: r`A simple converging lens gives a blurred focal spot. Which pair of observations shows that the cause is spherical aberration?`,
     options: [r`Blur remains in one-color light and shrinks when the lens edge is masked`, r`Blur vanishes in one-color light and stays when the lens edge is masked`, r`Blur remains in one-color light and grows when the lens edge is masked`, r`Blur vanishes in one-color light and shrinks when the lens edge is masked`],
     correctAnswer: 0,
     explanation: r`Spherical aberration happens because rays through the edge of the lens focus at a different point than rays through the center. It does not depend on color, so it remains in single-color light, and blocking the edge rays removes the mismatch. Blur that vanishes in one-color light is chromatic, and masking the edge cannot make spherical aberration worse.`,
   },
-  [r`Presbyopia results from:`]: {
+  [r`What causes presbyopia?`]: {
     question: r`A 60-year-old's near point has moved from 25 cm to 80 cm over ten years, while distance vision is unchanged and the ciliary muscles still contract normally. Which change best explains this?`,
     options: [r`The eyeball has grown longer front to back`, r`The cornea has become more steeply curved`, r`The retina has shifted forward toward the lens`, r`The lens has stiffened and no longer rounds up`],
     correctAnswer: 3,
     explanation: r`This is presbyopia: with age the lens loses flexibility, so it cannot round up for near work even when the ciliary muscle contracts. A longer eyeball or a steeper cornea would make the eye too strong, blurring distant objects instead of near ones. A retina shifted toward the lens would also change distance vision, which is unchanged here.`,
   },
-  [r`A diverging (concave) lens always produces an image that is:`]: {
+  [r`What kind of image does a diverging (concave) lens always produce (real or virtual, orientation, and size)?`]: {
     question: r`A student slides a lit object from far away to very close to a diverging lens, trying to cast its image on a screen placed behind the lens. What does she find?`,
     options: [r`No position works: the image is always virtual and reduced`, r`Only far positions work: the image is real and reduced there`, r`Only near positions work: the image is real and enlarged there`, r`Every position works: the image is always real and inverted`],
     correctAnswer: 0,

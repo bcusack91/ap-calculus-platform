@@ -42,8 +42,8 @@
   "why": "Bulky base gives Hofmann product; asked nearly every administration"
  },
  {
-  "front": "A carbocation rearrangement occurs to:",
-  "fp": "32e7c91a8bd5",
+  "front": "Why does a carbocation rearrangement occur?",
+  "fp": "8862b1eb468d",
   "yield": "ULTRA_HIGH",
   "why": "Carbocation rearrangement only in SN1/E1 is a foundational distinction"
  },
@@ -246,8 +246,8 @@
   "why": "Trans-diaxial E2 on cyclohexane is a common ring-elimination question"
  },
  {
-  "front": "Polar aprotic solvents (DMSO, acetone) favor:",
-  "fp": "27ec725340c1",
+  "front": "Which substitution mechanism do polar aprotic solvents (DMSO, acetone) favor?",
+  "fp": "b0a2816fca48",
   "yield": "LOW",
   "why": "Near-restatement of the solvent-effect card"
  },
@@ -319,7 +319,7 @@
  },
  {
   "front": "What distinguishes a good leaving group, and rank common ones.",
-  "fp": "1d462df22e8d",
+  "fp": "7bccaefe6fe6",
   "yield": "ULTRA_HIGH",
   "why": "Leaving-group definition and ranking is tested every administration"
  },
@@ -331,7 +331,7 @@
  },
  {
   "front": "What makes a good leaving group?",
-  "fp": "3490bb38fa7e",
+  "fp": "e2b6d2f86c0e",
   "yield": "LOW",
   "why": "Near-restatement of the leaving-group ranking card"
  },

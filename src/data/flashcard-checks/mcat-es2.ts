@@ -738,7 +738,7 @@ export const checks: Record<string, CardCheck> = {
     explanation: r`Like a ball thrown horizontally, the electron follows a parabola: the field changes only its velocity along the field, so its horizontal velocity stays 2.0 × 10⁷ m/s and it takes 0.10 ÷ (2.0 × 10⁷) = 5.0 × 10⁻⁹ s to cross. The field does raise its speed, but only through the vertical part. A circular path belongs to a magnetic field, and 2.0 × 10⁸ s divides the speed by the length.`,
   },
   [r`Why can gravity be ignored for an electron or a proton in an electric field?`]: {
-    question: r`A proton sits in a uniform electric field of 1000 N/C near Earth's surface. Roughly how does the electric force on it compare with its weight? (e = 1.6 × 10⁻¹⁹ C, m_p = 1.67 × 10⁻²⁷ kg, g = 9.8 N/kg)`,
+    question: r`A proton sits in a uniform electric field of 1000 N/C near Earth's surface. Roughly how does the electric force on it compare with its weight? (e = 1.6 × 10⁻¹⁹ C, $m_p$ = 1.67 × 10⁻²⁷ kg, g = 9.8 N/kg)`,
     options: [
       r`The weight is about 10¹⁰ times the electric force`,
       r`The two forces are within a factor of 10 of each other`,
@@ -762,7 +762,7 @@ export const checks: Record<string, CardCheck> = {
 
   // Video 8
   [r`A charge is released between two plates held at a known voltage. In what order do you work out its motion?`]: {
-    question: r`An electron starts from rest beside the negative plate of a pair of parallel plates 1.0 cm apart with 91 V across them. Working out the field, then the force, then the acceleration, what acceleration does it have? (e = 1.6 × 10⁻¹⁹ C, m_e = 9.1 × 10⁻³¹ kg)`,
+    question: r`An electron starts from rest beside the negative plate of a pair of parallel plates 1.0 cm apart with 91 V across them. Working out the field, then the force, then the acceleration, what acceleration does it have? (e = 1.6 × 10⁻¹⁹ C, $m_e$ = 9.1 × 10⁻³¹ kg)`,
     options: [
       r`1.6 × 10¹³ m/s²`,
       r`8.7 × 10¹¹ m/s²`,
@@ -773,7 +773,7 @@ export const checks: Record<string, CardCheck> = {
     explanation: r`Field first, with d in meters: E = 91/0.010 = 9.1 × 10³ V/m. Then F = eE = 1.456 × 10⁻¹⁵ N and a = F/m = (1.456 × 10⁻¹⁵)/(9.1 × 10⁻³¹) = 1.6 × 10¹⁵ m/s². 1.6 × 10¹³ leaves the gap in centimeters, 8.7 × 10¹¹ divides by the proton's mass, and 1.5 × 10⁻¹⁵ stops at the force without dividing by the mass.`,
   },
   [r`What are the masses of the electron and the proton, and what is the common trap?`]: {
-    question: r`A proton sits in a uniform field of 1.67 × 10³ N/C. What is its acceleration? (e = 1.6 × 10⁻¹⁹ C, m_p = 1.67 × 10⁻²⁷ kg, m_e = 9.1 × 10⁻³¹ kg)`,
+    question: r`A proton sits in a uniform field of 1.67 × 10³ N/C. What is its acceleration? (e = 1.6 × 10⁻¹⁹ C, $m_p$ = 1.67 × 10⁻²⁷ kg, $m_e$ = 9.1 × 10⁻³¹ kg)`,
     options: [
       r`2.9 × 10¹⁴ m/s²`,
       r`1.6 × 10¹¹ m/s²`,
@@ -781,7 +781,7 @@ export const checks: Record<string, CardCheck> = {
       r`8.7 × 10⁷ m/s²`,
     ],
     correctAnswer: 1,
-    explanation: r`a = eE/m_p = (1.6 × 10⁻¹⁹)(1.67 × 10³)/(1.67 × 10⁻²⁷) = 1.6 × 10¹¹ m/s². Using the electron's mass by mistake gives 2.9 × 10¹⁴, about 1836 times too large. 2.7 × 10⁻¹⁶ is the force in newtons, not an acceleration, and 8.7 × 10⁷ divides the right answer by the mass ratio a second time.`,
+    explanation: r`a = eE/$m_p$ = (1.6 × 10⁻¹⁹)(1.67 × 10³)/(1.67 × 10⁻²⁷) = 1.6 × 10¹¹ m/s². Using the electron's mass by mistake gives 2.9 × 10¹⁴, about 1836 times too large. 2.7 × 10⁻¹⁶ is the force in newtons, not an acceleration, and 8.7 × 10⁷ divides the right answer by the mass ratio a second time.`,
   },
   [r`How long does a charge released from rest take to move a distance $d$ in a uniform field?`]: {
     question: r`An electron is released from rest and accelerates at 2.0 × 10¹⁵ m/s² toward a plate 4.0 mm away. How long does it take to reach the plate?`,

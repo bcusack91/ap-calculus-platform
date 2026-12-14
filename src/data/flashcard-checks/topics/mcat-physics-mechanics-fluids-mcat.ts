@@ -50,7 +50,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 1,
     explanation: r`Gauge pressure is ρgh, so doubling the density means half the depth gives the same pressure: 3 m. Choosing 12 m flips the inverse relationship, and 6 m ignores density altogether. The 1.5 m answer halves the depth twice.`,
   },
-  [r`A submarine is at a depth of 100 m in seawater (ρ = 1025 $kg/m^{3}$). What is the gauge pressure? (g = 9.8 $m/s^{2}$)`]: {
+  [r`A submarine is at a depth of 100 m in seawater (ρ = 1025 $\text{kg/m}^{3}$). What is the gauge pressure? (g = 9.8 $\text{m/s}^{2}$)`]: {
     question: r`A probe is lowered 20 m below the surface of a brine pool of density 1200 kg/m³. What is the gauge pressure on the probe? (g = 10 m/s²)`,
     options: [r`$3.4 \times 10^{5}$ Pa`, r`$2.4 \times 10^{4}$ Pa`, r`$2.0 \times 10^{5}$ Pa`, r`$2.4 \times 10^{5}$ Pa`],
     correctAnswer: 3,

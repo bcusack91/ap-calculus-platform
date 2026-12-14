@@ -19,7 +19,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`The total goes up by $76 - 26 = 50$ minutes, so the mean goes up by $\frac{50}{5} = 10$ minutes, to 32. The sorted list is now 18, 20, 22, 24, 76, so the middle value is still 22. A rise of 50 in the mean forgets to divide the change by the 5 values, and any choice that moves the median treats it as if it were pulled by the extreme value the way the mean is.`,
   },
-  [r`Standard deviation — what does it measure?`]: {
+  [r`Standard deviation: what does it measure?`]: {
     question: r`Two machines fill bags of rice. The fill weights from Machine A have a mean of 500 grams and a standard deviation of 2 grams. The fill weights from Machine B have a mean of 500 grams and a standard deviation of 9 grams. Which conclusion do these values support?`,
     options: [
       r`Machine B's fill weights are heavier on average than Machine A's.`,
@@ -30,7 +30,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 2,
     explanation: r`Standard deviation measures how far the values typically lie from the mean, so the smaller value, 2 grams, means Machine A's weights sit closer to 500 grams. Saying Machine B clusters more tightly reads a large standard deviation backward. The two choices about which machine is heavier on average confuse spread with center: both means are 500 grams.`,
   },
-  [r`Mean, median, and mode — definitions?`]: {
+  [r`Mean, median, and mode: definitions?`]: {
     question: r`A player's points in seven games, in the order played, were 8, 3, 12, 3, 6, 14, and 3. Which choice gives the mean, the median, and the mode of the seven values?`,
     options: [
       r`Mean 6, median 7, mode 3`,

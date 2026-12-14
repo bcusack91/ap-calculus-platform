@@ -14,19 +14,19 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 2,
     explanation: r`Coulomb's force is inverse-square, so tripling the separation divides the force by 9, giving 2 N, and opposite charges still attract. 6 N comes from dividing by 3 instead of 9, 162 N comes from multiplying by 9, and distance never changes attraction into repulsion.`,
   },
-  [r`Two point charges of +2 μC and -4 μC are separated by 0.3 m. Is the force attractive or repulsive, and what is its magnitude? (k = $9 \times 10^{9}$ $N\cdot m^{2}/C^{2}$)`]: {
+  [r`Two point charges of +2 μC and -4 μC are separated by 0.3 m. Is the force attractive or repulsive, and what is its magnitude? (k = $9 \times 10^{9}$ $\text{N·m}^{2}/\text{C}^{2}$)`]: {
     question: r`A +5 nC charge and a −2 nC charge are fixed 0.03 m apart. Taking k = 9 × 10⁹ N·m²/C², what is the direction and size of the force between them?`,
     options: [r`Repulsive, 1 × 10⁻⁴ N`, r`Attractive, 1 × 10⁻⁴ N`, r`Attractive, 3 × 10⁻⁶ N`, r`Repulsive, 3 × 10⁻⁶ N`],
     correctAnswer: 1,
     explanation: r`F = k|q₁q₂|/r² = (9 × 10⁹)(10 × 10⁻¹⁸)/(9 × 10⁻⁴) = 1 × 10⁻⁴ N, and opposite charges attract. The 3 × 10⁻⁶ N values divide by r instead of r², and the repulsive answers treat the pair as like charges.`,
   },
-  [r`Like charges ___ and opposite charges ___:`]: {
+  [r`What do like charges and opposite charges do to each other?`]: {
     question: r`Three small charged spheres X, Y and Z each carry a net charge. X repels Y, and Y attracts Z. If X is negative, what are the signs of Y and Z?`,
     options: [r`Y is negative and Z is positive`, r`Y is positive and Z is negative`, r`Y is negative and Z is negative`, r`Y is positive and Z is positive`],
     correctAnswer: 0,
     explanation: r`X repels Y, so Y has the same sign as X: negative. Y attracts Z, so Z has the opposite sign to Y: positive. The other answers come from reversing one or both rules, treating repulsion as a sign of opposite charges or attraction as a sign of like charges.`,
   },
-  [r`Charge is always:`]: {
+  [r`Which two properties does electric charge always have?`]: {
     question: r`Two identical metal spheres carry +6 nC and −2 nC. They are touched together briefly and then separated, with no charge lost to the surroundings. What charge is on each sphere afterward?`,
     options: [r`+2 nC on each sphere`, r`+4 nC on each sphere`, r`+8 nC on each sphere`, r`0 nC on each sphere`],
     correctAnswer: 0,

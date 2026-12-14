@@ -13,7 +13,7 @@
  },
  {
   "front": "If $s(t)$ represents position, what is average velocity from $t = a$ to $t = b$?",
-  "fp": "786ba47b392a",
+  "fp": "3e3dc5c173a2",
   "yield": "MEDIUM",
   "why": "AROC in a position context (CED 1.2/1.14); common context but not core."
  },
@@ -25,7 +25,7 @@
  },
  {
   "front": "What does the difference quotient represent?",
-  "fp": "ecfc3881eea8",
+  "fp": "8194dcc83bff",
   "yield": "MEDIUM",
   "why": "AROC over [x, x+h]; appears in symbolic-manipulation items."
  },

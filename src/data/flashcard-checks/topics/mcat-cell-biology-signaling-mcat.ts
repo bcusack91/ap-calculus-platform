@@ -62,25 +62,25 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`ATP synthase is driven by the proton gradient, which exists only because the inner membrane is impermeable to ions. A leak collapses the gradient, so ATP synthesis falls while the chain keeps passing electrons to oxygen. The outer membrane has porins and is freely permeable, so it cannot hold a proton gradient.`,
   },
-  [r`Homologous chromosomes differ from sister chromatids in that homologs:`]: {
+  [r`How do homologous chromosomes differ from sister chromatids in their origin and allele content?`]: {
     question: r`A person is heterozygous (Aa) at one gene. In one of their cells in G2, with no crossing over, which pair of DNA molecules carries different alleles at this gene, and why?`,
     options: [r`The two sister chromatids, which came from different parents`, r`The two sister chromatids, which were copied during S phase`, r`The two homologous chromosomes, which came from different parents`, r`The two homologous chromosomes, which were copied during S phase`],
     correctAnswer: 2,
     explanation: r`Homologs are inherited one from each parent, so in a heterozygote one carries A and the other carries a. Sister chromatids are the identical products of replicating one chromosome in S phase, so both carry the same allele. The mixed options give the origin of one pair to the other.`,
   },
-  [r`Alternative splicing allows one gene to:`]: {
+  [r`What does alternative splicing allow a single gene to produce?`]: {
     question: r`One gene, read from one promoter, gives a membrane-bound protein in young B cells and a shorter secreted protein in mature ones. The DNA is identical in both, but the two mature mRNAs contain different exons. What produces the two proteins?`,
     options: [r`Cleavage of one finished polypeptide by a protease`, r`Transcription of two separate copies of the gene`, r`Mutation of the gene in the mature B cells only`, r`Alternative splicing of the same primary transcript`],
     correctAnswer: 3,
     explanation: r`Different exon combinations in mRNAs made from one unchanged gene are the signature of alternative splicing, which lets one gene encode several protein isoforms. Protease cleavage would act after translation and would not change the exons in the mRNA. The DNA is stated to be identical, which rules out a mutation or a second gene copy.`,
   },
-  [r`Order the secretory pathway correctly:`]: {
+  [r`What is the correct order of steps in the secretory pathway, from synthesis to the cell membrane?`]: {
     question: r`A pancreatic cell is making a digestive enzyme for secretion. A drug is added that blocks all transport out of the endoplasmic reticulum. Where does newly made enzyme pile up?`,
     options: [r`In the Golgi, the compartment that feeds the rough ER`, r`In the rough ER, the compartment that feeds the Golgi`, r`In secretory vesicles, the carriers that feed the Golgi`, r`At the plasma membrane, the site that feeds the vesicles`],
     correctAnswer: 1,
     explanation: r`Secreted proteins travel from the rough ER to the Golgi, then into vesicles, then to the plasma membrane. Blocking exit from the ER traps the enzyme at the first station, the rough ER. The other options place the Golgi, vesicles or membrane earlier in the route than they really are.`,
   },
-  [r`Prokaryotes lack:`]: {
+  [r`What defining structure that eukaryotes have do prokaryotes lack?`]: {
     question: r`In E. coli, ribosomes begin translating an mRNA while RNA polymerase is still transcribing it. In a human cell, a nuclear gene's mRNA is never translated during its transcription. What feature of the bacterium allows the coupling?`,
     options: [r`It has no ribosomes free in its cytoplasm`, r`It has no plasma membrane around the cell`, r`It has no nuclear membrane around its DNA`, r`It has no RNA polymerase of its own`],
     correctAnswer: 2,
@@ -92,7 +92,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`The small bacterial subunit is 30S, and tetracycline is the drug that binds it, so a change there removes tetracycline's site. Macrolides such as erythromycin bind the large 50S subunit, which is unaltered here. The mixed options attach each drug to the other drug's subunit.`,
   },
-  [r`Gap junctions permit:`]: {
+  [r`What do gap junctions allow to pass between adjacent cells?`]: {
     question: r`A small fluorescent dye (about 400 Da) injected into one heart muscle cell spreads within seconds into its neighbours without entering the fluid outside the cells. A 50 kDa fluorescent protein injected the same way stays put. Which structure explains both results?`,
     options: [r`Tight junctions, which seal neighbouring cells to each other`, r`Desmosomes, which pass small proteins from cell to cell`, r`Gap junctions, which pass molecules of any size between cells`, r`Gap junctions, which pass only ions and small molecules`],
     correctAnswer: 3,
@@ -140,7 +140,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 3,
     explanation: r`Cytosolic buffer proteins and pumps capture free Ca²⁺ within a very short distance of an open channel, so the concentration is high only in a small zone around the pore. That is why cells place sensors such as synaptotagmin right beside the channels. Ca²⁺ is a small ion, like charges repel, and an ion cannot be converted into cAMP.`,
   },
-  [r`Ligand-gated ion channels respond within {{c1::milliseconds}} — the nicotinic ACh receptor opens its cation pore after binding {{c2::two}} ACh molecules.`]: {
+  [r`Ligand-gated ion channels respond within {{c1::milliseconds}}; the nicotinic ACh receptor opens its cation pore after binding {{c2::two}} ACh molecules.`]: {
     question: r`A toxin permanently blocks one of the acetylcholine binding sites on each nicotinic receptor at a muscle end plate. Acetylcholine is then released and binds every site that is still free. What do the receptors do?`,
     options: [r`They open fully, because one bound acetylcholine is enough`, r`They stay closed, because two bound acetylcholines are needed`, r`They open slowly, because a G protein now relays the signal`, r`They stay closed, because four bound acetylcholines are needed`],
     correctAnswer: 1,
@@ -152,7 +152,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 2,
     explanation: r`The cortisol-bound receptor is itself a transcription factor that attaches to a hormone response element in DNA, so adding that element makes the gene cortisol-inducible. A cAMP response element serves surface receptors that signal through PKA and CREB, which steroids do not use. A signal sequence is a protein-sorting tag, and phosphotyrosine motifs belong to receptor tyrosine kinase signaling.`,
   },
-  [r`Liver epinephrine: beta receptor -> Gs -> cAMP -> PKA -> phosphorylase kinase -> glycogen {{c1::phosphorylase}}; PKA also inhibits glycogen {{c2::synthase}}.`]: {
+  [r`Liver epinephrine: beta receptor -> Gs -> cAMP -> PKA -> an intermediate kinase -> glycogen {{c1::phosphorylase}}; PKA also inhibits glycogen {{c2::synthase}}.`]: {
     question: r`Liver cells with an inactive mutant phosphorylase kinase are treated with epinephrine. cAMP rises and PKA is activated normally. What is the state of the two glycogen enzymes?`,
     options: [r`Phosphorylase is activated, but synthase is not inhibited`, r`Phosphorylase is activated, and synthase is inhibited`, r`Synthase is inhibited, but phosphorylase is not activated`, r`Synthase is activated, and phosphorylase is inhibited`],
     correctAnswer: 2,
@@ -362,7 +362,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`FOS is an immediate early gene: it is switched on by factors such as Elk-1 that already exist and only need phosphorylating, so its mRNA rises without new protein. AP-1 is made of newly translated Fos and Jun proteins, so the second wave of genes cannot start when translation is blocked. ERK does act without new protein, but AP-1 cannot form without it.`,
   },
-  [r`NF-kB is held in the cytosol by {{c1::IkB}}; once IKK phosphorylates IkB it is ubiquitinated and destroyed, freeing NF-kB to enter the nucleus.`]: {
+  [r`NF-kB is held in the cytosol by {{c1::IkB}}; once IKK phosphorylates this inhibitor it is ubiquitinated and destroyed, freeing NF-kB to enter the nucleus.`]: {
     question: r`Cells express a mutant IkB lacking the residues that IKK phosphorylates. It binds NF-kB normally. The cells are exposed to TNF, and IKK is activated. Where is NF-kB found, and why?`,
     options: [r`In the nucleus, because the IkB is not destroyed`, r`In the nucleus, because IKK acts on NF-kB directly`, r`In the cytosol, because NF-kB is not yet synthesized`, r`In the cytosol, because the IkB is not destroyed`],
     correctAnswer: 3,

@@ -56,25 +56,25 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`Only momentum is conserved in an inelastic collision: 12 = 4 + 2v gives 4 m/s, and kinetic energy drops from 36 J to 20 J. The 5.7 m/s answer wrongly conserves kinetic energy, swapping velocities applies only to an elastic collision, and a shared velocity applies only when the carts stick.`,
   },
-  [r`Angular velocity relates to linear velocity by:`]: {
+  [r`What equation relates angular velocity to linear velocity?`]: {
     question: r`A bicycle wheel turns at 20 rad/s. How fast is a point on the rim moving if it sits 0.3 m from the axle?`,
     options: [r`67 m/s`, r`20 m/s`, r`6 m/s`, r`1.8 m/s`],
     correctAnswer: 2,
     explanation: r`Linear speed is v = rω = 0.3 × 20 = 6 m/s. Dividing ω by r gives 67, quoting 20 confuses the angular velocity in rad/s with a linear speed in m/s, and 1.8 comes from squaring the radius before multiplying.`,
   },
-  [r`Moment of inertia depends on:`]: {
+  [r`What does an object's moment of inertia depend on?`]: {
     question: r`Two 1 kg masses sit on a light rod, each 0.5 m from a central axis. Both are slid outward to 1 m from the axis. The moment of inertia about that axis:`,
     options: [r`becomes twice as large`, r`becomes four times as large`, r`becomes half as large`, r`stays exactly the same`],
     correctAnswer: 1,
     explanation: r`Each mass contributes mr², so doubling r multiplies the moment of inertia by four (from 0.5 to 2 kg·m²). Doubling treats the dependence as linear in r, halving flips the relationship, and no change assumes only the total mass matters rather than where it sits.`,
   },
-  [r`Momentum units are:`]: {
+  [r`What are the SI units of momentum?`]: {
     question: r`A student multiplies or divides pairs of measurements. Which calculation gives a result in units of momentum?`,
     options: [r`5 N × 2 m`, r`5 N × 2 s`, r`5 kg × 2 m/s²`, r`5 N ÷ 2 s`],
     correctAnswer: 1,
     explanation: r`A newton-second is (kg·m/s²)(s) = kg·m/s, the unit of momentum and impulse. Newtons times metres gives joules, kilograms times m/s² gives newtons, and newtons divided by seconds is a rate of change of force, not a momentum.`,
   },
-  [r`Two objects have equal kinetic energy but different masses. The heavier one has:`]: {
+  [r`Two objects have equal kinetic energy but different masses. How does the heavier object's momentum compare with the lighter object's?`]: {
     question: r`A 1 kg cart and a 4 kg cart have equal kinetic energies. The same constant braking force is applied to each. Compared with the 1 kg cart, the 4 kg cart takes:`,
     options: [r`four times as long to stop`, r`half as long to stop`, r`twice as long to stop`, r`exactly as long to stop`],
     correctAnswer: 2,
@@ -86,13 +86,13 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 3,
     explanation: r`The hoop has all its mass at the full radius, so its moment of inertia is larger; the disc, with mass spread inward, has the smaller one and gains more angular velocity from the same torque. The other choices either give the hoop the smaller moment of inertia or claim a larger moment of inertia makes spinning up easier.`,
   },
-  [r`In a head-on elastic collision between equal masses, they:`]: {
+  [r`What happens to the velocities of two equal masses in a head-on elastic collision?`]: {
     question: r`Ball A moves at +5 m/s and identical ball B moves at −3 m/s along the same line. They collide head-on elastically. What are the velocities afterward?`,
     options: [r`A at −5 m/s and B at +3 m/s`, r`A at +1 m/s and B at +1 m/s`, r`A at −3 m/s and B at +5 m/s`, r`A at 0 m/s and B at +2 m/s`],
     correctAnswer: 2,
     explanation: r`Equal masses in a head-on elastic collision exchange velocities, so A leaves at −3 m/s and B at +5 m/s. Each ball simply reversing its own velocity would flip the total momentum from +2m to −2m, both at +1 m/s describes sticking together, and A stopping with B at +2 m/s conserves momentum but loses kinetic energy.`,
   },
-  [r`Two objects collide and stick together. This is an example of:`]: {
+  [r`What type of collision occurs when two objects collide and stick together?`]: {
     question: r`A 100 kg tackler running at 6 m/s wraps up a stationary 50 kg player, and the two slide away together at 4 m/s on slick turf. How should this collision be described?`,
     options: [r`Perfectly inelastic: momentum conserved, kinetic energy lost`, r`Perfectly inelastic: kinetic energy conserved, momentum lost`, r`Partially inelastic: momentum conserved, kinetic energy lost`, r`Perfectly elastic: momentum conserved, kinetic energy kept`],
     correctAnswer: 0,
@@ -354,7 +354,7 @@ export const checks: Record<string, CardCheck> = {
     question: r`A railcar moving at speed $v$ couples to three identical railcars at rest. What is the final speed of the train, and what fraction of the original kinetic energy is lost?`,
     options: [r`v/4, with one quarter of the kinetic energy lost`, r`v/3, with two thirds of the kinetic energy lost`, r`v/2, with one half of the kinetic energy lost`, r`v/4, with three quarters of the kinetic energy lost`],
     correctAnswer: 3,
-    explanation: r`Momentum gives mv = (4m)v_f, so v_f = v/4, and kinetic energy falls from mv²/2 to (4m)(v/4)²/2 = mv²/8, one quarter of the original, so three quarters is lost. One quarter is the fraction that remains, v/3 counts only three cars in total, and v/2 with half lost is the result for a single struck car.`,
+    explanation: r`Momentum gives mv = (4m)$v_f$, so $v_f$ = v/4, and kinetic energy falls from mv²/2 to (4m)(v/4)²/2 = mv²/8, one quarter of the original, so three quarters is lost. One quarter is the fraction that remains, v/3 counts only three cars in total, and v/2 with half lost is the result for a single struck car.`,
   },
   [r`Why does a helmet reduce injury if it cannot change the head's total momentum change?`]: {
     question: r`In a drop test, a head-form hitting a surface at 6 m/s stops in 0.002 s without a helmet and in 0.012 s with one. With the helmet, what is its average deceleration, and how does its momentum change compare?`,

@@ -305,7 +305,7 @@ export const variants: Record<string, CardCheckVariants> = {
         question: r`A proton moves from a plate at +8 V to a plate at +2 V. What is the change in its potential energy, ΔU?`,
         options: [r`+6 eV`, r`−10 eV`, r`−6 eV`, r`+10 eV`],
         correctAnswer: 2,
-        explanation: r`ΔV = V_final − V_initial = 2 − 8 = −6 V, and q = +e, so ΔU = qΔV = −6 eV: the proton loses potential energy. Taking initial minus final gives +6 eV, and the answers with 10 add the two potentials instead of subtracting them.`,
+        explanation: r`ΔV = $V_{\text{final}}$ − $V_{\text{initial}}$ = 2 − 8 = −6 V, and q = +e, so ΔU = qΔV = −6 eV: the proton loses potential energy. Taking initial minus final gives +6 eV, and the answers with 10 add the two potentials instead of subtracting them.`,
       },
       {
         question: r`An electron travels from a cathode at 0 V to an anode at +100 V. What is the change in its potential energy, ΔU, in joules? (e = 1.6 × 10⁻¹⁹ C)`,
@@ -317,7 +317,7 @@ export const variants: Record<string, CardCheckVariants> = {
         question: r`A Na⁺ ion starts where the potential is +30 mV, and its potential energy changes by ΔU = −0.090 eV. What is the potential where it ends?`,
         options: [r`+120 mV`, r`−90 mV`, r`+60 mV`, r`−60 mV`],
         correctAnswer: 3,
-        explanation: r`For q = +e, ΔV = ΔU/q = −0.090 V = −90 mV. Since ΔV = V_final − V_initial, V_final = 30 − 90 = −60 mV. Adding 90 gives +120 mV, −90 mV reports the change as the final potential, and +60 mV drops the sign at the end.`,
+        explanation: r`For q = +e, ΔV = ΔU/q = −0.090 V = −90 mV. Since ΔV = $V_{\text{final}}$ − $V_{\text{initial}}$, $V_{\text{final}}$ = 30 − 90 = −60 mV. Adding 90 gives +120 mV, −90 mV reports the change as the final potential, and +60 mV drops the sign at the end.`,
       },
       {
         question: r`An ion moves from a point at −10 mV to a point at +50 mV, and its potential energy falls by 0.060 eV. What is the ion's charge?`,

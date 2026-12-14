@@ -8,7 +8,7 @@ import type { CardCheckVariants } from '@/lib/flashcard-check-core'
 const r = String.raw
 
 export const variants: Record<string, CardCheckVariants> = {
-  [r`The power dissipated by a 100 Ω resistor carrying 0.5 A of current is:`]: {
+  [r`What is the power dissipated by a 100 Ω resistor carrying 0.5 A of current?`]: {
     kind: 'calc',
     more: [
       {
@@ -49,7 +49,7 @@ export const variants: Record<string, CardCheckVariants> = {
       },
     ],
   },
-  [r`A fuse protects a circuit by:`]: {
+  [r`How does a fuse protect a circuit?`]: {
     kind: 'concept',
     more: [
       {
@@ -582,13 +582,13 @@ export const variants: Record<string, CardCheckVariants> = {
         question: r`A sinusoidal AC source with a peak voltage of 40 V is connected across a resistor, which dissipates an average power of 100 W. What is the resistance?`,
         options: [r`8 Ω`, r`16 Ω`, r`4 Ω`, r`0.4 Ω`],
         correctAnswer: 0,
-        explanation: r`Average power uses the rms voltage, and V_rms² = V_peak²/2 = 1600/2 = 800 V². Then R = V_rms²/P = 800/100 = 8 Ω. Using the peak voltage squared gives 16 Ω, dividing by 2 twice gives 4 Ω, and 0.4 is 40/100, which divides the voltage itself by the power.`,
+        explanation: r`Average power uses the rms voltage, and $V_{\text{rms}}$² = $V_{\text{peak}}$²/2 = 1600/2 = 800 V². Then R = $V_{\text{rms}}$²/P = 800/100 = 8 Ω. Using the peak voltage squared gives 16 Ω, dividing by 2 twice gives 4 Ω, and 0.4 is 40/100, which divides the voltage itself by the power.`,
       },
       {
         question: r`A resistor dissipates the same average power on a sinusoidal AC source as it does when connected to a 20 V ideal battery. Using √2 ≈ 1.4, what is the peak voltage of the AC source?`,
         options: [r`14 V`, r`20 V`, r`28 V`, r`40 V`],
         correctAnswer: 2,
-        explanation: r`The rms voltage is the steady voltage that gives the same average power in a resistor, so V_rms = 20 V. The peak is √2 times larger: 20 V × 1.4 = 28 V. Dividing by 1.4 gives about 14 V, 20 V is the rms value itself, and 40 V uses a factor of 2 instead of √2.`,
+        explanation: r`The rms voltage is the steady voltage that gives the same average power in a resistor, so $V_{\text{rms}}$ = 20 V. The peak is √2 times larger: 20 V × 1.4 = 28 V. Dividing by 1.4 gives about 14 V, 20 V is the rms value itself, and 40 V uses a factor of 2 instead of √2.`,
       },
     ],
   },
@@ -616,7 +616,7 @@ export const variants: Record<string, CardCheckVariants> = {
         question: r`Two identical ohmic heaters in series draw a total of 36 W from an ideal supply. A third identical heater is added in series with them. What total power do the three heaters draw?`,
         options: [r`24 W`, r`54 W`, r`16 W`, r`36 W`],
         correctAnswer: 0,
-        explanation: r`Total power is V²/R_total, and the total resistance rises from 2R to 3R, so the power falls to 2/3 of 36 W, which is 24 W. The value 54 W assumes each heater keeps its 18 W. The value 16 W is 4/9 of 36 W, the factor for a single heater applied to the total, and 36 W assumes the total cannot change.`,
+        explanation: r`Total power is V²/$R_{\text{total}}$, and the total resistance rises from 2R to 3R, so the power falls to 2/3 of 36 W, which is 24 W. The value 54 W assumes each heater keeps its 18 W. The value 16 W is 4/9 of 36 W, the factor for a single heater applied to the total, and 36 W assumes the total cannot change.`,
       },
       {
         question: r`A decorative light strand has two identical 3 Ω ohmic lamps in series across an 18 V ideal supply, and each lamp gives off 27 W. A third identical 3 Ω lamp is then added to the strand in series. What power does each lamp dissipate now?`,

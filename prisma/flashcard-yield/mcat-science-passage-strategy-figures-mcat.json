@@ -1,7 +1,7 @@
 [
  {
   "front": "How do you compare two curves on one plot?",
-  "fp": "a4578811dbde",
+  "fp": "dca00a39300c",
   "yield": "HIGH",
   "why": "Comparing curves and crossover points is a frequent figure question"
  },
@@ -37,7 +37,7 @@
  },
  {
   "front": "What should you read first on any figure?",
-  "fp": "e545f66e8b1d",
+  "fp": "c0258c872e1b",
   "yield": "ULTRA_HIGH",
   "why": "Reading axis labels and units first applies to every figure on every section"
  },

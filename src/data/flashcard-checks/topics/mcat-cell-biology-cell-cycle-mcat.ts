@@ -62,19 +62,19 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 2,
     explanation: r`Sister chromatids that have separated and are moving to opposite poles define anaphase. In prophase the chromosomes are only condensing, and in metaphase they sit together at the central plate with sisters still joined. Telophase begins once they have arrived and nuclear envelopes re-form.`,
   },
-  [r`Maturation promoting factor (MPF) consists of:`]: {
+  [r`Which two components make up maturation promoting factor (MPF)?`]: {
     question: r`A researcher purifies the factor that drives cells into mitosis and finds two subunits. She then measures the amount of each through the cycle. What should she find?`,
     options: [r`Cyclin B, which stays constant, and CDK1, which rises and falls`, r`Cyclin B, which rises and falls, and CDK1, which stays constant`, r`Cyclin D, which rises and falls, and CDK4, which stays constant`, r`Cyclin E, which stays constant, and CDK2, which rises and falls`],
     correctAnswer: 1,
     explanation: r`MPF is cyclin B bound to CDK1, and as with every cyclin-CDK pair it is the cyclin whose level oscillates. Reversing which subunit oscillates gets the regulation backward. Cyclin D-CDK4 and cyclin E-CDK2 act in G₁ and at G₁/S, not at entry into mitosis.`,
   },
-  [r`An oncogene differs from a tumor suppressor in that an oncogene is:`]: {
+  [r`How does an oncogene differ from a tumor suppressor in the type of mutation and its effect on cell division?`]: {
     question: r`In a tumor, a gene with a normal sequence is present in 30 copies, and the excess protein pushes cells through G₁. How is this gene classified, and what should a drug against it do?`,
     options: [r`An oncogene; the drug should inhibit its protein product`, r`An oncogene; the drug should restore its protein product`, r`A tumor suppressor; the drug should inhibit its protein product`, r`A tumor suppressor; the drug should restore its protein product`],
     correctAnswer: 0,
     explanation: r`A gene that promotes division and causes cancer through too much activity (gain of function) is an oncogene, so treatment aims to block its product. Restoring a missing product is the logic for a tumor suppressor, which causes cancer through loss of function. Here nothing is lost: the protein is in excess.`,
   },
-  [r`Colchicine disrupts mitosis by:`]: {
+  [r`How does colchicine disrupt mitosis?`]: {
     question: r`Before making a karyotype, a lab adds colchicine to dividing blood cells for a short time. Why does this help?`,
     options: [r`It blocks spindle assembly, so cells collect in metaphase with condensed chromosomes`, r`It locks spindles in place, so cells collect in metaphase with condensed chromosomes`, r`It blocks DNA synthesis, so cells collect in S phase with fully extended chromosomes`, r`It blocks the actin ring, so cells collect in telophase with two separate nuclei`],
     correctAnswer: 0,
@@ -92,7 +92,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`By G₂ every chromosome has been replicated in S phase and consists of two sister chromatids joined at one centromere, so 10 chromosomes carry 20 chromatids. Ten chromatids describes G₁, before replication. Counting 20 chromosomes treats each chromatid as a chromosome, and 5 chromosomes is the haploid number.`,
   },
-  [r`During $G_1$, the cell primarily:`]: {
+  [r`What does the cell primarily do during $G_1$?`]: {
     question: r`A newly formed daughter cell has half its mother's mass and too few ribosomes and mitochondria. In which phase does it mainly make up this shortfall, and what is that phase's chief activity?`,
     options: [r`G₂: final checks and the preparation for mitosis`, r`S: the copying of every chromosome's DNA strands`, r`M: condensing and then separating the chromosomes`, r`G₁: general growth and the synthesis of organelles`],
     correctAnswer: 3,
@@ -122,7 +122,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`The child received two chromosomes from the mother (3 and 5), so the error was maternal. They carry DIFFERENT alleles, so they are the two homologs, which should have separated in meiosis I. A meiosis II error would give two identical copies, such as 3 and 3. The father contributed only one allele, so his meiosis was normal.`,
   },
-  [r`Oncogenic mutations act {{c1::dominantly — one mutant allele suffices}}, while tumor suppressors require loss of both alleles.`]: {
+  [r`Oncogenic mutations act {{c1::dominantly; one mutant allele suffices}}, while tumor suppressors require loss of both alleles.`]: {
     question: r`A tumor cell is fused with a normal cell of the same type. The hybrid cell, which contains both genomes, still divides without control. What does this show about the tumor's driver mutation?`,
     options: [r`It is dominant, as expected for an activated oncogene`, r`It is recessive, as expected for an activated oncogene`, r`It is dominant, as expected for a lost tumor suppressor`, r`It is recessive, as expected for a lost tumor suppressor`],
     correctAnswer: 0,

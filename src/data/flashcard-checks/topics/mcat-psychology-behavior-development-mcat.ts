@@ -96,7 +96,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 3,
     explanation: r`Performance follows an inverted U, and the best arousal level is lower for complex tasks than for simple, well-learned ones. So the simple sprint start tolerates fairly high arousal and the complex puzzle needs a lower level. Maximum or minimum arousal for both ignores the inverted U, and the remaining option has the task difference backwards.`,
   },
-  [r`Collective behavior differs from social movements in being:`]: {
+  [r`How does collective behavior differ from social movements?`]: {
     question: r`Which of these events would a sociologist class as collective behavior and not as a social movement?`,
     options: [
       r`Shoppers stampede for the exits after someone shouts 'fire'`,
@@ -107,7 +107,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`Collective behavior is spontaneous and loosely organized, like a panic, a crowd or a fad. The union campaign, the monthly marches under an elected board and the decades of lobbying are all planned, sustained and organized around a goal, which makes them social movements.`,
   },
-  [r`According to Piaget, the stage during which children develop object permanence is:`]: {
+  [r`According to Piaget, during which stage do children develop object permanence?`]: {
     question: r`A 4-month-old stops reaching for a rattle the moment a cloth is dropped over it and looks away as if it were gone. Her 20-month-old brother lifts the cloth at once to get it. In Piaget's theory, the brother's understanding is an achievement of which stage?`,
     options: [
       r`Formal operational`,
@@ -118,7 +118,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 2,
     explanation: r`Knowing that a hidden object still exists is object permanence, which develops during the sensorimotor stage, from birth to about 2 years. Preoperational thought begins after it is in place, and the concrete and formal operational stages bring conservation and abstract reasoning, not object permanence.`,
   },
-  [r`Assimilation vs. accommodation in Piaget means:`]: {
+  [r`What is the difference between assimilation and accommodation in Piaget's theory?`]: {
     question: r`A toddler who knows the family dog calls a cow 'doggie' the first time he sees one. After his mother corrects him, he starts using a separate word, 'cow', for large animals with horns. In Piaget's terms, what are these two steps?`,
     options: [
       r`Accommodation, then assimilation`,
@@ -129,7 +129,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 3,
     explanation: r`Calling the cow 'doggie' fits a new animal into the schema he already has, which is assimilation. Building a new category for cows changes his schemas, which is accommodation. The reversed order swaps the two definitions, and the options that name one process twice miss that only the second step alters a schema.`,
   },
-  [r`Generativity vs. stagnation occurs during:`]: {
+  [r`During which period of life does Erikson's generativity vs. stagnation stage occur?`]: {
     question: r`A woman feels that nothing she does will outlast her. She has little interest in guiding younger colleagues or her community and describes herself as stuck and self-absorbed. In which period of life does Erikson place this conflict?`,
     options: [
       r`Adolescence`,
@@ -140,7 +140,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 2,
     explanation: r`Feeling unproductive and uninterested in guiding the next generation is stagnation, the unfavorable side of generativity vs. stagnation, which Erikson places in middle adulthood. Adolescence is identity vs. role confusion, young adulthood is intimacy vs. isolation, and late adulthood is integrity vs. despair, which concerns looking back on a whole life.`,
   },
-  [r`Deindividuation involves:`]: {
+  [r`What does deindividuation involve?`]: {
     question: r`On Halloween a researcher tells visiting children to take one sweet each, then leaves the room. Some children wear masks and are never asked who they are; others are asked their names and addresses. Some come alone and some in groups. Which children does deindividuation predict will take the most extra sweets?`,
     options: [
       r`Masked children who arrive alone`,
@@ -162,7 +162,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 1,
     explanation: r`Nodding to someone who cannot see her is egocentrism, and thinking a broken biscuit is more is a failure of conservation; both mark the preoperational stage, roughly ages 2 to 7. Conservation is passed in the concrete operational stage, the sensorimotor stage ends at about 2, and formal operations bring abstract reasoning.`,
   },
-  [r`Erikson's stage of young adulthood is:`]: {
+  [r`What is Erikson's psychosocial stage of young adulthood?`]: {
     question: r`A 27-year-old has a settled career and a clear sense of who he is, but he ends every relationship as soon as it becomes serious and says he feels increasingly alone. Which Eriksonian conflict is he struggling with?`,
     options: [
       r`Identity vs. role confusion`,

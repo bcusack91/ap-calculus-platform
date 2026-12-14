@@ -248,7 +248,7 @@ export const variants: Record<string, CardCheckVariants> = {
         question: r`Two electric forces act on a bead. As the angle between them is varied, the net force ranges from 3.0 N to 13 N. What are the sizes of the two forces?`,
         options: [r`10 N and 3.0 N`, r`6.5 N and 6.5 N`, r`13 N and 3.0 N`, r`8.0 N and 5.0 N`],
         correctAnswer: 3,
-        explanation: r`The largest net is the sum and the smallest is the difference, so $F_1 + F_2$ = 13 N and $F_1 − F_2$ = 3.0 N, which give 8.0 N and 5.0 N. 10 N and 3.0 N would range from 7.0 N to 13 N, 13 N and 3.0 N from 10 N to 16 N, and two equal 6.5 N forces from 0 N to 13 N.`,
+        explanation: r`The largest net is the sum and the smallest is the difference, so $F_1 + F_2$ = 13 N and $F_1 - F_2$ = 3.0 N, which give 8.0 N and 5.0 N. 10 N and 3.0 N would range from 7.0 N to 13 N, 13 N and 3.0 N from 10 N to 16 N, and two equal 6.5 N forces from 0 N to 13 N.`,
       },
       {
         question: r`Two neighbors each push a charged sphere with a 3.0 N electric force, and the two forces are at right angles. What is the size of the net force on the sphere?`,

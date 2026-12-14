@@ -30,14 +30,14 @@
   "why": "IP3/Ca2+ and DAG converging on PKC is standard second-messenger content"
  },
  {
-  "front": "Alternative splicing allows one gene to:",
-  "fp": "ac286f33ee45",
+  "front": "What does alternative splicing allow a single gene to produce?",
+  "fp": "0ded93203ef8",
   "yield": "LOW",
   "why": "Misfiled: alternative splicing is gene expression (1B), not signaling"
  },
  {
   "front": "Amplification: one bound receptor activates many G proteins, each cyclase makes many {{c1::cAMP}}, and each kinase phosphorylates many substrates.",
-  "fp": "6f4346a66876",
+  "fp": "8c4d73a0cef4",
   "yield": "HIGH",
   "why": "Cascade amplification; restates the ultra-high amplification card with detail"
  },
@@ -49,13 +49,13 @@
  },
  {
   "front": "cAMP activates PKA by binding its {{c1::regulatory}} subunits, releasing the two {{c2::catalytic}} subunits.",
-  "fp": "4e193682673c",
+  "fp": "f5aed124333d",
   "yield": "HIGH",
   "why": "cAMP freeing PKA catalytic subunits is commonly tested"
  },
  {
   "front": "cAMP is degraded to AMP by {{c1::phosphodiesterases}}; methylxanthines like caffeine inhibit them, prolonging the signal.",
-  "fp": "e423b0cd13c3",
+  "fp": "bc6c625309df",
   "yield": "ULTRA_HIGH",
   "why": "PDE degradation of cAMP and caffeine inhibition is a perennial termination question"
  },
@@ -73,7 +73,7 @@
  },
  {
   "front": "Contrast the effectors of G-alpha-s, G-alpha-i, and G-alpha-q.",
-  "fp": "2d8b85b17f69",
+  "fp": "e66f84e9facb",
   "yield": "ULTRA_HIGH",
   "why": "Gs/Gi/Gq effector contrast is foundational GPCR content"
  },
@@ -103,25 +103,25 @@
  },
  {
   "front": "G-alpha-q activates {{c1::phospholipase C-beta}}, which cleaves PIP2 into {{c2::IP3}} and DAG.",
-  "fp": "f1063d834c2a",
+  "fp": "462667d0cb20",
   "yield": "ULTRA_HIGH",
   "why": "Gq-PLC-PIP2 to IP3/DAG is a core second-messenger pathway tested every year"
  },
  {
-  "front": "Gap junctions permit:",
-  "fp": "8c95695f9c44",
+  "front": "What do gap junctions allow to pass between adjacent cells?",
+  "fp": "a0979a919498",
   "yield": "HIGH",
   "why": "Gap junction direct cell coupling is a common discrete"
  },
  {
-  "front": "Homologous chromosomes differ from sister chromatids in that homologs:",
-  "fp": "618c72a1f173",
+  "front": "How do homologous chromosomes differ from sister chromatids in their origin and allele content?",
+  "fp": "13c146e5eff3",
   "yield": "LOW",
   "why": "Misfiled: homologs vs sister chromatids belongs to cell division/heredity (2C)"
  },
  {
   "front": "How do cholera and pertussis toxins each freeze G-protein signaling?",
-  "fp": "c444d3763798",
+  "fp": "e87537473938",
   "yield": "HIGH",
   "why": "Cholera/pertussis ADP-ribosylation is the classic G-protein lock example"
  },
@@ -139,7 +139,7 @@
  },
  {
   "front": "How does a cAMP signal reach the genome?",
-  "fp": "850699ffd7eb",
+  "fp": "47057ce9810d",
   "yield": "MEDIUM",
   "why": "PKA-CREB-CBP transcriptional route is second-tier detail"
  },
@@ -157,7 +157,7 @@
  },
  {
   "front": "How does the thyroid hormone receptor differ from the classic cytosolic steroid receptor model?",
-  "fp": "bcd04fe247b1",
+  "fp": "1f609d8c9a2a",
   "yield": "LOW",
   "why": "Thyroid receptor corepressor/coactivator swap is beyond the outline"
  },
@@ -180,14 +180,14 @@
   "why": "PTP1B naming is trivia; termination is covered by plainer cards"
  },
  {
-  "front": "Ligand-gated ion channels respond within {{c1::milliseconds}} — the nicotinic ACh receptor opens its cation pore after binding {{c2::two}} ACh molecules.",
-  "fp": "40b8290f3669",
+  "front": "Ligand-gated ion channels respond within {{c1::milliseconds}}; the nicotinic ACh receptor opens its cation pore after binding {{c2::two}} ACh molecules.",
+  "fp": "69a48f8483be",
   "yield": "HIGH",
   "why": "Ligand-gated channels as fastest receptor class; nAChR two-ACh detail"
  },
  {
-  "front": "Liver epinephrine: beta receptor -> Gs -> cAMP -> PKA -> phosphorylase kinase -> glycogen {{c1::phosphorylase}}; PKA also inhibits glycogen {{c2::synthase}}.",
-  "fp": "ac9e45855234",
+  "front": "Liver epinephrine: beta receptor -> Gs -> cAMP -> PKA -> an intermediate kinase -> glycogen {{c1::phosphorylase}}; PKA also inhibits glycogen {{c2::synthase}}.",
+  "fp": "30c61b508474",
   "yield": "ULTRA_HIGH",
   "why": "Epinephrine-cAMP-PKA-glycogen cascade is the canonical example tested every year"
  },
@@ -199,7 +199,7 @@
  },
  {
   "front": "Name the three-tier kinase cascade downstream of Ras and its cellular endpoint.",
-  "fp": "9c2927190ec4",
+  "fp": "76e12d514b1c",
   "yield": "HIGH",
   "why": "Ras-Raf-MEK-ERK cascade appears often in growth-factor passages"
  },
@@ -210,8 +210,8 @@
   "why": "NF1/neurofibromin is a clinical gene-name detail beyond the outline"
  },
  {
-  "front": "NF-kB is held in the cytosol by {{c1::IkB}}; once IKK phosphorylates IkB it is ubiquitinated and destroyed, freeing NF-kB to enter the nucleus.",
-  "fp": "a9808fb29fa7",
+  "front": "NF-kB is held in the cytosol by {{c1::IkB}}; once IKK phosphorylates this inhibitor it is ubiquitinated and destroyed, freeing NF-kB to enter the nucleus.",
+  "fp": "76b1cc30dfd6",
   "yield": "LOW",
   "why": "NF-kB/IkB is not on the outline; passages define it when used"
  },
@@ -228,8 +228,8 @@
   "why": "Competitive vs noncompetitive antagonist dose-response shifts are tested every year"
  },
  {
-  "front": "Order the secretory pathway correctly:",
-  "fp": "fd76ee0c7b46",
+  "front": "What is the correct order of steps in the secretory pathway, from synthesis to the cell membrane?",
+  "fp": "55651c166233",
   "yield": "HIGH",
   "why": "Secretory pathway order is common; covered in depth in the organelles deck"
  },
@@ -241,13 +241,13 @@
  },
  {
   "front": "PI3K phosphorylates PIP2 to {{c1::PIP3}}, recruiting Akt to the membrane; the tumor suppressor {{c2::PTEN}} reverses this step.",
-  "fp": "55e916a2f1ab",
+  "fp": "6fde0fa72f5f",
   "yield": "MEDIUM",
   "why": "PI3K/PIP3/PTEN branch is secondary to the Ras/MAPK route"
  },
  {
-  "front": "Prokaryotes lack:",
-  "fp": "5a96582bbbba",
+  "front": "What defining structure that eukaryotes have do prokaryotes lack?",
+  "fp": "25c1d94ec0c1",
   "yield": "ULTRA_HIGH",
   "why": "Prokaryotes lacking a nucleus is a foundational discrete"
  },
@@ -265,7 +265,7 @@
  },
  {
   "front": "RTK activation: ligand induces receptor {{c1::dimerization}}, enabling trans-{{c2::autophosphorylation}} of cytoplasmic tyrosines.",
-  "fp": "a1259283416d",
+  "fp": "b2a7b224b793",
   "yield": "ULTRA_HIGH",
   "why": "RTK dimerization and trans-autophosphorylation is a core receptor-class mechanism"
  },
@@ -277,19 +277,19 @@
  },
  {
   "front": "Steroid hormone receptors are ligand-activated {{c1::transcription factors}} that bind DNA at {{c2::hormone response elements}}.",
-  "fp": "cc42c2ceab2f",
+  "fp": "f6fd7686eed5",
   "yield": "ULTRA_HIGH",
   "why": "Steroid receptors as ligand-activated transcription factors is tested every year"
  },
  {
   "front": "The Grb2-bound protein {{c1::SOS}} is the GEF that loads {{c2::GTP}} onto membrane-anchored Ras.",
-  "fp": "7932311a0d59",
+  "fp": "e4bbbf9a674d",
   "yield": "LOW",
   "why": "Grb2/SOS adaptor names are beyond the outline; SH2 card covers the concept"
  },
  {
   "front": "Trace nitric oxide signaling from endothelium to smooth muscle relaxation.",
-  "fp": "bcd56fd1749b",
+  "fp": "d1db082589f0",
   "yield": "HIGH",
   "why": "NO-sGC-cGMP relaxation is a common pathway question"
  },
@@ -301,7 +301,7 @@
  },
  {
   "front": "What do SH2 domains recognize, and how does the adaptor Grb2 use them?",
-  "fp": "8b4a1d7e6a8d",
+  "fp": "14f19a76de82",
   "yield": "MEDIUM",
   "why": "SH2/Grb2/SOS adaptor detail is beyond the outline"
  },
@@ -313,13 +313,13 @@
  },
  {
   "front": "What is signal amplification?",
-  "fp": "60a6079e9169",
+  "fp": "13f43196773c",
   "yield": "ULTRA_HIGH",
   "why": "Signal amplification is a foundational concept tested every year"
  },
  {
   "front": "What limits how long G-alpha stays active, and what do RGS proteins add?",
-  "fp": "1e474e93a52f",
+  "fp": "4309178d15c3",
   "yield": "MEDIUM",
   "why": "Intrinsic GTPase timing and RGS proteins are second-tier detail"
  },
@@ -349,7 +349,7 @@
  },
  {
   "front": "Why are phosphatases as essential to signaling as kinases? Name the major Ser/Thr and Tyr examples.",
-  "fp": "a907d7f1eb72",
+  "fp": "34a7983616a6",
   "yield": "MEDIUM",
   "why": "PP1/PP2A/PTP names are detail; reversibility logic is on the termination cards"
  },
@@ -361,7 +361,7 @@
  },
  {
   "front": "Why do steroid hormone effects take hours while epinephrine acts within seconds?",
-  "fp": "74143c345721",
+  "fp": "294ee52875a0",
   "yield": "HIGH",
   "why": "Steroid hours vs epinephrine seconds time course is a standard question"
  },
@@ -373,13 +373,13 @@
  },
  {
   "front": "Why does the Ras G12V mutation cause constitutive signaling even though GEFs are unaffected?",
-  "fp": "8820eebe40bf",
+  "fp": "7b5263df9320",
   "yield": "HIGH",
   "why": "GTPase-dead Ras as constitutively active is a common oncogene question"
  },
  {
   "front": "Why is Ca2+ signaling spatially confined, and how do cells exploit these microdomains?",
-  "fp": "1a5f2dcfc014",
+  "fp": "fb461bcc26c8",
   "yield": "LOW",
   "why": "Ca2+ microdomains and synaptotagmin are encyclopedia detail"
  },

@@ -12,8 +12,8 @@
   "why": "Dipole torque formula is prep-book detail; alignment behavior is what gets tested"
  },
  {
-  "front": "An electric dipole moment points from:",
-  "fp": "f993ef60f9f2",
+  "front": "In which direction does an electric dipole moment point?",
+  "fp": "cfabf9f1e93f",
   "yield": "HIGH",
   "why": "Dipole moment direction convention is a classic physics-vs-chemistry trap"
  },
@@ -60,14 +60,14 @@
   "why": "ECG lead projection is passage context, not outline"
  },
  {
-  "front": "Electric field lines never:",
-  "fp": "6213ac90dfe2",
+  "front": "What can electric field lines never do?",
+  "fp": "93d38b699a43",
   "yield": "HIGH",
   "why": "Field lines never cross is a standard field-line rule"
  },
  {
-  "front": "Excess charge on an isolated conductor resides:",
-  "fp": "0b94b1401696",
+  "front": "Where does excess charge on an isolated conductor reside?",
+  "fp": "b0001286e1de",
   "yield": "HIGH",
   "why": "Excess charge on conductor surface is a common conductor discrete"
  },
@@ -108,8 +108,8 @@
   "why": "E = F/q and E = kQ/r^2 are the core field equations"
  },
  {
-  "front": "If one charge has three times the magnitude of another, it has {{c1::three times}} as many field lines drawn on it.",
-  "fp": "50534ee5ef5b",
+  "front": "A $6$ μC charge has {{c1::three times}} as many field lines drawn on it as a $2$ μC charge.",
+  "fp": "a02c4ddb0e53",
   "yield": "MEDIUM",
   "why": "Field-line count proportional to charge is a diagram convention"
  },

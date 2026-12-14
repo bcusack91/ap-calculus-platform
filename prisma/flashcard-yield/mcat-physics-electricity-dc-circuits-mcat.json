@@ -12,8 +12,8 @@
   "why": "Short across a series resistor is a frequent circuit-change question"
  },
  {
-  "front": "A short circuit is dangerous because:",
-  "fp": "be9f70f73c99",
+  "front": "Why is a short circuit dangerous?",
+  "fp": "2a538e46aae4",
   "yield": "LOW",
   "why": "Generic safety statement"
  },
@@ -25,7 +25,7 @@
  },
  {
   "front": "In a series circuit with a 12 V battery and three 4 Ω resistors, what is the current?",
-  "fp": "fcd83bc80fc9",
+  "fp": "c8ea7027446d",
   "yield": "MEDIUM",
   "why": "Trivial series calculation; the formula card carries it"
  },
@@ -49,7 +49,7 @@
  },
  {
   "front": "State Ohm's law and identify what each variable means.",
-  "fp": "16dc5eed2360",
+  "fp": "217cc60316b5",
   "yield": "ULTRA_HIGH",
   "why": "Ohm's law is the foundational equation of the section"
  },
@@ -61,13 +61,13 @@
  },
  {
   "front": "Three resistors of 6 Ω each are connected in parallel. What is the total resistance?",
-  "fp": "570b337b4886",
+  "fp": "31e473820aa9",
   "yield": "MEDIUM",
   "why": "Restates the R/N parallel shortcut with numbers"
  },
  {
-  "front": "Two 6 Ω resistors in series give:",
-  "fp": "ded127fb9df5",
+  "front": "What is the equivalent resistance of two 6 Ω resistors in series?",
+  "fp": "24774cd744d4",
   "yield": "LOW",
   "why": "Restates the series addition formula"
  },
@@ -138,8 +138,8 @@
   "why": "Biology-framed geometry scaling with a fluid-flow trap; secondary to the basic formula."
  },
  {
-  "front": "Conductance is $G =$ {{c1::$1/R$}}, measured in siemens, and for resistors in parallel the {{c2::conductances}} add.",
-  "fp": "73f0794a39cc",
+  "front": "The quantity $G =$ {{c1::$1/R$}} is measured in siemens, and for resistors in parallel the {{c2::conductances}} add.",
+  "fp": "00be94854160",
   "yield": "MEDIUM",
   "why": "Conductance appears mostly in passages, such as membrane conductance."
  },

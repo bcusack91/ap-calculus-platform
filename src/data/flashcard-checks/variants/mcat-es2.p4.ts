@@ -186,16 +186,16 @@ export const variants: Record<string, CardCheckVariants> = {
     kind: 'calc',
     more: [
       {
-        question: r`A proton passes between deflecting plates where the uniform field is 5.0 × 10³ N/C. What is its acceleration? (e = 1.6 × 10⁻¹⁹ C, m_p = 1.67 × 10⁻²⁷ kg, m_e = 9.1 × 10⁻³¹ kg)`,
+        question: r`A proton passes between deflecting plates where the uniform field is 5.0 × 10³ N/C. What is its acceleration? (e = 1.6 × 10⁻¹⁹ C, $m_p$ = 1.67 × 10⁻²⁷ kg, $m_e$ = 9.1 × 10⁻³¹ kg)`,
         options: [r`8.8 × 10¹⁴ m/s²`, r`3.0 × 10³⁰ m/s²`, r`4.8 × 10¹¹ m/s²`, r`2.1 × 10⁻¹² m/s²`],
         correctAnswer: 2,
-        explanation: r`a = eE/m_p = (1.6 × 10⁻¹⁹)(5.0 × 10³)/(1.67 × 10⁻²⁷) = (8.0 × 10⁻¹⁶)/(1.67 × 10⁻²⁷) = 4.8 × 10¹¹ m/s². Using the electron's mass gives 8.8 × 10¹⁴, leaving out the charge gives 3.0 × 10³⁰, and dividing the mass by the force gives 2.1 × 10⁻¹².`,
+        explanation: r`a = eE/$m_p$ = (1.6 × 10⁻¹⁹)(5.0 × 10³)/(1.67 × 10⁻²⁷) = (8.0 × 10⁻¹⁶)/(1.67 × 10⁻²⁷) = 4.8 × 10¹¹ m/s². Using the electron's mass gives 8.8 × 10¹⁴, leaving out the charge gives 3.0 × 10³⁰, and dividing the mass by the force gives 2.1 × 10⁻¹².`,
       },
       {
-        question: r`What uniform field would give a proton an acceleration of 1.0 × 10¹⁰ m/s²? (e = 1.6 × 10⁻¹⁹ C, m_p = 1.67 × 10⁻²⁷ kg, m_e = 9.1 × 10⁻³¹ kg)`,
+        question: r`What uniform field would give a proton an acceleration of 1.0 × 10¹⁰ m/s²? (e = 1.6 × 10⁻¹⁹ C, $m_p$ = 1.67 × 10⁻²⁷ kg, $m_e$ = 9.1 × 10⁻³¹ kg)`,
         options: [r`1.0 × 10² N/C`, r`5.7 × 10⁻² N/C`, r`9.6 × 10¹⁷ N/C`, r`1.7 × 10⁻¹⁷ N/C`],
         correctAnswer: 0,
-        explanation: r`E = m_p a/e = (1.67 × 10⁻²⁷)(1.0 × 10¹⁰)/(1.6 × 10⁻¹⁹) = (1.67 × 10⁻¹⁷)/(1.6 × 10⁻¹⁹) ≈ 1.0 × 10² N/C. Using the electron's mass gives 5.7 × 10⁻², multiplying by the charge and dividing by the mass gives 9.6 × 10¹⁷, and stopping at m_p a without dividing by e gives 1.7 × 10⁻¹⁷.`,
+        explanation: r`E = $m_p$ a/e = (1.67 × 10⁻²⁷)(1.0 × 10¹⁰)/(1.6 × 10⁻¹⁹) = (1.67 × 10⁻¹⁷)/(1.6 × 10⁻¹⁹) ≈ 1.0 × 10² N/C. Using the electron's mass gives 5.7 × 10⁻², multiplying by the charge and dividing by the mass gives 9.6 × 10¹⁷, and stopping at $m_p$ a without dividing by e gives 1.7 × 10⁻¹⁷.`,
       },
       {
         question: r`An unknown ion of charge +e accelerates at 4.0 × 10⁹ m/s² in a uniform field of 2.0 × 10³ N/C. What is the ion's mass? (e = 1.6 × 10⁻¹⁹ C)`,
@@ -216,10 +216,10 @@ export const variants: Record<string, CardCheckVariants> = {
         explanation: r`The forces are equal and opposite, so the proton's acceleration is 1836 times smaller and opposite: (3.6 × 10¹⁵)/1836 ≈ 2.0 × 10¹² m/s². Multiplying by 1836 gives 6.6 × 10¹⁸, keeping the same value forgets the mass difference, and the same way forgets that the charges have opposite signs.`,
       },
       {
-        question: r`An electron sits between the plates of a vacuum tube, where the field is 4.0 kV/m. What is its acceleration? (e = 1.6 × 10⁻¹⁹ C, m_e = 9.1 × 10⁻³¹ kg, m_p = 1.67 × 10⁻²⁷ kg)`,
+        question: r`An electron sits between the plates of a vacuum tube, where the field is 4.0 kV/m. What is its acceleration? (e = 1.6 × 10⁻¹⁹ C, $m_e$ = 9.1 × 10⁻³¹ kg, $m_p$ = 1.67 × 10⁻²⁷ kg)`,
         options: [r`7.0 × 10¹¹ m/s²`, r`7.0 × 10¹⁴ m/s²`, r`3.8 × 10¹¹ m/s²`, r`1.4 × 10⁻¹⁵ m/s²`],
         correctAnswer: 1,
-        explanation: r`a = eE/m_e = (1.6 × 10⁻¹⁹)(4.0 × 10³)/(9.1 × 10⁻³¹) = (6.4 × 10⁻¹⁶)/(9.1 × 10⁻³¹) ≈ 7.0 × 10¹⁴ m/s². Using 4.0 instead of 4.0 × 10³ V/m gives 7.0 × 10¹¹, using the proton's mass gives 3.8 × 10¹¹, and dividing the mass by the force gives 1.4 × 10⁻¹⁵.`,
+        explanation: r`a = eE/$m_e$ = (1.6 × 10⁻¹⁹)(4.0 × 10³)/(9.1 × 10⁻³¹) = (6.4 × 10⁻¹⁶)/(9.1 × 10⁻³¹) ≈ 7.0 × 10¹⁴ m/s². Using 4.0 instead of 4.0 × 10³ V/m gives 7.0 × 10¹¹, using the proton's mass gives 3.8 × 10¹¹, and dividing the mass by the force gives 1.4 × 10⁻¹⁵.`,
       },
     ],
   },
@@ -285,19 +285,19 @@ export const variants: Record<string, CardCheckVariants> = {
     kind: 'calc',
     more: [
       {
-        question: r`To see whether gravity matters in a beam experiment, a student first finds the weight of one electron. What is it? (m_e = 9.1 × 10⁻³¹ kg, m_p = 1.67 × 10⁻²⁷ kg, g = 9.8 N/kg)`,
+        question: r`To see whether gravity matters in a beam experiment, a student first finds the weight of one electron. What is it? ($m_e$ = 9.1 × 10⁻³¹ kg, $m_p$ = 1.67 × 10⁻²⁷ kg, g = 9.8 N/kg)`,
         options: [r`9.3 × 10⁻³² N`, r`8.9 × 10⁻³⁰ N`, r`1.6 × 10⁻²⁶ N`, r`1.6 × 10⁻¹⁹ N`],
         correctAnswer: 1,
         explanation: r`Weight is mg = (9.1 × 10⁻³¹ kg)(9.8 N/kg) ≈ 8.9 × 10⁻³⁰ N, tiny next to any ordinary electric force. Dividing by g gives 9.3 × 10⁻³², using the proton's mass gives 1.6 × 10⁻²⁶, and 1.6 × 10⁻¹⁹ is the electron's charge in coulombs, not a force.`,
       },
       {
-        question: r`How strong would a field have to be for the electric force on a proton to equal its weight? (e = 1.6 × 10⁻¹⁹ C, m_p = 1.67 × 10⁻²⁷ kg, m_e = 9.1 × 10⁻³¹ kg, g = 9.8 N/kg)`,
+        question: r`How strong would a field have to be for the electric force on a proton to equal its weight? (e = 1.6 × 10⁻¹⁹ C, $m_p$ = 1.67 × 10⁻²⁷ kg, $m_e$ = 9.1 × 10⁻³¹ kg, g = 9.8 N/kg)`,
         options: [r`9.8 × 10⁶ N/C`, r`1.0 × 10⁻⁸ N/C`, r`5.6 × 10⁻¹¹ N/C`, r`1.0 × 10⁻⁷ N/C`],
         correctAnswer: 3,
-        explanation: r`Set eE = m_p g: E = (1.67 × 10⁻²⁷)(9.8)/(1.6 × 10⁻¹⁹) = (1.6 × 10⁻²⁶)/(1.6 × 10⁻¹⁹) ≈ 1.0 × 10⁻⁷ N/C, far weaker than any lab field, which is why weight is ignored. Inverting the ratio gives 9.8 × 10⁶, leaving out g gives 1.0 × 10⁻⁸, and the electron's mass gives 5.6 × 10⁻¹¹.`,
+        explanation: r`Set eE = $m_p$ g: E = (1.67 × 10⁻²⁷)(9.8)/(1.6 × 10⁻¹⁹) = (1.6 × 10⁻²⁶)/(1.6 × 10⁻¹⁹) ≈ 1.0 × 10⁻⁷ N/C, far weaker than any lab field, which is why weight is ignored. Inverting the ratio gives 9.8 × 10⁶, leaving out g gives 1.0 × 10⁻⁸, and the electron's mass gives 5.6 × 10⁻¹¹.`,
       },
       {
-        question: r`An electron sits in a field of 1.0 × 10⁴ N/C. Roughly how many times its weight is the electric force on it? (e = 1.6 × 10⁻¹⁹ C, m_e = 9.1 × 10⁻³¹ kg, m_p = 1.67 × 10⁻²⁷ kg, g = 9.8 N/kg)`,
+        question: r`An electron sits in a field of 1.0 × 10⁴ N/C. Roughly how many times its weight is the electric force on it? (e = 1.6 × 10⁻¹⁹ C, $m_e$ = 9.1 × 10⁻³¹ kg, $m_p$ = 1.67 × 10⁻²⁷ kg, g = 9.8 N/kg)`,
         options: [r`About 2 × 10¹⁴ times`, r`About 1 × 10¹¹ times`, r`About 2 × 10¹⁵ times`, r`About 6 × 10⁻¹⁵ times`],
         correctAnswer: 0,
         explanation: r`eE = 1.6 × 10⁻¹⁵ N and the weight is about 8.9 × 10⁻³⁰ N, so the ratio is about 1.8 × 10¹⁴, roughly 2 × 10¹⁴. The proton's mass gives about 1 × 10¹¹, leaving out g gives about 2 × 10¹⁵, and dividing the weight by the electric force gives about 6 × 10⁻¹⁵.`,
@@ -367,10 +367,10 @@ export const variants: Record<string, CardCheckVariants> = {
     kind: 'calc',
     more: [
       {
-        question: r`An electron starts from rest between two plates 2.0 mm apart with 9.1 V across them. Working field, then force, then acceleration, what is its acceleration? (e = 1.6 × 10⁻¹⁹ C, m_e = 9.1 × 10⁻³¹ kg, m_p = 1.67 × 10⁻²⁷ kg)`,
+        question: r`An electron starts from rest between two plates 2.0 mm apart with 9.1 V across them. Working field, then force, then acceleration, what is its acceleration? (e = 1.6 × 10⁻¹⁹ C, $m_e$ = 9.1 × 10⁻³¹ kg, $m_p$ = 1.67 × 10⁻²⁷ kg)`,
         options: [r`8.0 × 10¹¹ m/s²`, r`4.4 × 10¹¹ m/s²`, r`8.0 × 10¹⁴ m/s²`, r`3.2 × 10⁹ m/s²`],
         correctAnswer: 2,
-        explanation: r`E = 9.1 V/0.0020 m = 4.55 × 10³ N/C, F = eE = 7.28 × 10⁻¹⁶ N and a = F/m_e = 8.0 × 10¹⁴ m/s². Leaving the gap as 2 instead of 0.002 m gives 8.0 × 10¹¹, the proton's mass gives 4.4 × 10¹¹, and multiplying the voltage by the gap gives 3.2 × 10⁹.`,
+        explanation: r`E = 9.1 V/0.0020 m = 4.55 × 10³ N/C, F = eE = 7.28 × 10⁻¹⁶ N and a = F/$m_e$ = 8.0 × 10¹⁴ m/s². Leaving the gap as 2 instead of 0.002 m gives 8.0 × 10¹¹, the proton's mass gives 4.4 × 10¹¹, and multiplying the voltage by the gap gives 3.2 × 10⁹.`,
       },
       {
         question: r`Two plates 5.0 mm apart have 200 V across them. An electron is placed between them. What electric force acts on it? (e = 1.6 × 10⁻¹⁹ C)`,
@@ -379,28 +379,28 @@ export const variants: Record<string, CardCheckVariants> = {
         explanation: r`E = 200 V/0.0050 m = 4.0 × 10⁴ N/C, so |F| = eE = 6.4 × 10⁻¹⁵ N, and the negative electron is pushed toward the + plate. Toward the − plate is the push on a positive charge, 6.4 × 10⁻¹⁸ leaves the gap as 5 instead of 0.005 m, and 1.6 × 10⁻¹⁹ multiplies the voltage by the gap to get the field.`,
       },
       {
-        question: r`A proton starts from rest at the positive plate of a pair 5.0 cm apart with 835 V across them. How long does it take to reach the negative plate? (e = 1.6 × 10⁻¹⁹ C, m_p = 1.67 × 10⁻²⁷ kg, m_e = 9.1 × 10⁻³¹ kg)`,
+        question: r`A proton starts from rest at the positive plate of a pair 5.0 cm apart with 835 V across them. How long does it take to reach the negative plate? (e = 1.6 × 10⁻¹⁹ C, $m_p$ = 1.67 × 10⁻²⁷ kg, $m_e$ = 9.1 × 10⁻³¹ kg)`,
         options: [r`1.8 × 10⁻⁷ s`, r`2.5 × 10⁻⁷ s`, r`2.5 × 10⁻⁶ s`, r`5.8 × 10⁻⁹ s`],
         correctAnswer: 1,
-        explanation: r`E = 835 V/0.050 m = 1.67 × 10⁴ N/C, so a = eE/m_p = 1.6 × 10¹² m/s², and t = √(2d/a) = √(0.10/1.6 × 10¹²) = √(6.25 × 10⁻¹⁴) = 2.5 × 10⁻⁷ s. Dropping the 2 gives 1.8 × 10⁻⁷, leaving the gap as 5 cm in the field step gives 2.5 × 10⁻⁶, and the electron's mass gives 5.8 × 10⁻⁹.`,
+        explanation: r`E = 835 V/0.050 m = 1.67 × 10⁴ N/C, so a = eE/$m_p$ = 1.6 × 10¹² m/s², and t = √(2d/a) = √(0.10/1.6 × 10¹²) = √(6.25 × 10⁻¹⁴) = 2.5 × 10⁻⁷ s. Dropping the 2 gives 1.8 × 10⁻⁷, leaving the gap as 5 cm in the field step gives 2.5 × 10⁻⁶, and the electron's mass gives 5.8 × 10⁻⁹.`,
       },
       {
-        question: r`A proton starts from rest between two plates 2.0 cm apart with 334 V across them. How fast is it moving 50 ns after release? (e = 1.6 × 10⁻¹⁹ C, m_p = 1.67 × 10⁻²⁷ kg, m_e = 9.1 × 10⁻³¹ kg)`,
+        question: r`A proton starts from rest between two plates 2.0 cm apart with 334 V across them. How fast is it moving 50 ns after release? (e = 1.6 × 10⁻¹⁹ C, $m_p$ = 1.67 × 10⁻²⁷ kg, $m_e$ = 9.1 × 10⁻³¹ kg)`,
         options: [r`8.0 × 10² m/s`, r`1.5 × 10⁸ m/s`, r`4.0 × 10⁴ m/s`, r`8.0 × 10⁴ m/s`],
         correctAnswer: 3,
-        explanation: r`E = 334 V/0.020 m = 1.67 × 10⁴ N/C, a = eE/m_p = 1.6 × 10¹² m/s², and v = at = (1.6 × 10¹²)(5.0 × 10⁻⁸ s) = 8.0 × 10⁴ m/s. Leaving the gap as 2 instead of 0.02 m gives 8.0 × 10², the electron's mass gives 1.5 × 10⁸, and a stray factor of ½ gives 4.0 × 10⁴.`,
+        explanation: r`E = 334 V/0.020 m = 1.67 × 10⁴ N/C, a = eE/$m_p$ = 1.6 × 10¹² m/s², and v = at = (1.6 × 10¹²)(5.0 × 10⁻⁸ s) = 8.0 × 10⁴ m/s. Leaving the gap as 2 instead of 0.02 m gives 8.0 × 10², the electron's mass gives 1.5 × 10⁸, and a stray factor of ½ gives 4.0 × 10⁴.`,
       },
       {
-        question: r`A designer needs an electron between two plates 5.0 mm apart to accelerate at 3.2 × 10¹⁵ m/s². What voltage must be across the plates? (e = 1.6 × 10⁻¹⁹ C, m_e = 9.1 × 10⁻³¹ kg)`,
+        question: r`A designer needs an electron between two plates 5.0 mm apart to accelerate at 3.2 × 10¹⁵ m/s². What voltage must be across the plates? (e = 1.6 × 10⁻¹⁹ C, $m_e$ = 9.1 × 10⁻³¹ kg)`,
         options: [r`1.8 × 10⁴ V`, r`9.1 × 10¹ V`, r`3.6 × 10⁶ V`, r`9.1 × 10⁴ V`],
         correctAnswer: 1,
-        explanation: r`Working back, the field must be E = m_e a/e = (2.9 × 10⁻¹⁵)/(1.6 × 10⁻¹⁹) = 1.82 × 10⁴ N/C, so ΔV = Ed = (1.82 × 10⁴)(0.0050 m) = 91 V. Stopping at the field gives 1.8 × 10⁴, dividing by the gap gives 3.6 × 10⁶, and multiplying by 5 instead of 0.005 m gives 9.1 × 10⁴.`,
+        explanation: r`Working back, the field must be E = $m_e$ a/e = (2.9 × 10⁻¹⁵)/(1.6 × 10⁻¹⁹) = 1.82 × 10⁴ N/C, so ΔV = Ed = (1.82 × 10⁴)(0.0050 m) = 91 V. Stopping at the field gives 1.8 × 10⁴, dividing by the gap gives 3.6 × 10⁶, and multiplying by 5 instead of 0.005 m gives 9.1 × 10⁴.`,
       },
       {
-        question: r`A proton between two plates with 50 V across them must accelerate at 9.6 × 10¹¹ m/s². How far apart must the plates be? (e = 1.6 × 10⁻¹⁹ C, m_p = 1.67 × 10⁻²⁷ kg, m_e = 9.1 × 10⁻³¹ kg)`,
+        question: r`A proton between two plates with 50 V across them must accelerate at 9.6 × 10¹¹ m/s². How far apart must the plates be? (e = 1.6 × 10⁻¹⁹ C, $m_p$ = 1.67 × 10⁻²⁷ kg, $m_e$ = 9.1 × 10⁻³¹ kg)`,
         options: [r`5.0 × 10⁻³ m`, r`2.0 × 10² m`, r`9.2 × 10⁰ m`, r`5.0 × 10⁵ m`],
         correctAnswer: 0,
-        explanation: r`The field must be E = m_p a/e = (1.6 × 10⁻¹⁵)/(1.6 × 10⁻¹⁹) = 1.0 × 10⁴ N/C, so d = ΔV/E = 50 V ÷ 1.0 × 10⁴ N/C = 5.0 × 10⁻³ m. Dividing the field by the voltage gives 2.0 × 10², the electron's mass gives 9.2 m, and multiplying voltage by field gives 5.0 × 10⁵.`,
+        explanation: r`The field must be E = $m_p$ a/e = (1.6 × 10⁻¹⁵)/(1.6 × 10⁻¹⁹) = 1.0 × 10⁴ N/C, so d = ΔV/E = 50 V ÷ 1.0 × 10⁴ N/C = 5.0 × 10⁻³ m. Dividing the field by the voltage gives 2.0 × 10², the electron's mass gives 9.2 m, and multiplying voltage by field gives 5.0 × 10⁵.`,
       },
     ],
   },
@@ -408,10 +408,10 @@ export const variants: Record<string, CardCheckVariants> = {
     kind: 'calc',
     more: [
       {
-        question: r`An electron sits in a uniform field of 4.55 × 10² N/C. What is its acceleration? (e = 1.6 × 10⁻¹⁹ C, m_e = 9.1 × 10⁻³¹ kg, m_p = 1.67 × 10⁻²⁷ kg)`,
+        question: r`An electron sits in a uniform field of 4.55 × 10² N/C. What is its acceleration? (e = 1.6 × 10⁻¹⁹ C, $m_e$ = 9.1 × 10⁻³¹ kg, $m_p$ = 1.67 × 10⁻²⁷ kg)`,
         options: [r`4.4 × 10¹⁰ m/s²`, r`8.0 × 10¹³ m/s²`, r`1.3 × 10⁻¹⁴ m/s²`, r`8.0 × 10⁹ m/s²`],
         correctAnswer: 1,
-        explanation: r`F = eE = 7.28 × 10⁻¹⁷ N and a = F/m_e = (7.28 × 10⁻¹⁷)/(9.1 × 10⁻³¹) = 8.0 × 10¹³ m/s². The proton's mass gives 4.4 × 10¹⁰, dividing the mass by the force gives 1.3 × 10⁻¹⁴, and writing the electron's mass as 9.1 × 10⁻²⁷ kg gives 8.0 × 10⁹.`,
+        explanation: r`F = eE = 7.28 × 10⁻¹⁷ N and a = F/$m_e$ = (7.28 × 10⁻¹⁷)/(9.1 × 10⁻³¹) = 8.0 × 10¹³ m/s². The proton's mass gives 4.4 × 10¹⁰, dividing the mass by the force gives 1.3 × 10⁻¹⁴, and writing the electron's mass as 9.1 × 10⁻²⁷ kg gives 8.0 × 10⁹.`,
       },
       {
         question: r`A student works out a proton's acceleration in a field as 2.0 × 10¹⁶ m/s², but used the electron's mass by mistake. What is the correct value? (The proton's mass is about 1836 times the electron's.)`,
@@ -426,16 +426,16 @@ export const variants: Record<string, CardCheckVariants> = {
         explanation: r`a = eE/m, so with the same charge size the field needed scales with the mass: the electron needs 1836 times less, (1.0 × 10⁵)/1836 ≈ 54 N/C. Multiplying by 1836 gives 1.8 × 10⁸, the same field ignores the mass difference, and dividing by 43 takes a square root that the formula does not contain.`,
       },
       {
-        question: r`What field gives an electron an acceleration of 1.6 × 10¹⁴ m/s²? (e = 1.6 × 10⁻¹⁹ C, m_e = 9.1 × 10⁻³¹ kg, m_p = 1.67 × 10⁻²⁷ kg)`,
+        question: r`What field gives an electron an acceleration of 1.6 × 10¹⁴ m/s²? (e = 1.6 × 10⁻¹⁹ C, $m_e$ = 9.1 × 10⁻³¹ kg, $m_p$ = 1.67 × 10⁻²⁷ kg)`,
         options: [r`9.1 × 10² N/C`, r`1.7 × 10⁶ N/C`, r`1.1 × 10⁻³ N/C`, r`1.5 × 10⁻¹⁶ N/C`],
         correctAnswer: 0,
-        explanation: r`E = m_e a/e = (9.1 × 10⁻³¹)(1.6 × 10¹⁴)/(1.6 × 10⁻¹⁹) = 9.1 × 10² N/C. The proton's mass gives 1.7 × 10⁶, dividing the charge by m_e a gives 1.1 × 10⁻³, and stopping at m_e a without dividing by e gives 1.5 × 10⁻¹⁶.`,
+        explanation: r`E = $m_e$ a/e = (9.1 × 10⁻³¹)(1.6 × 10¹⁴)/(1.6 × 10⁻¹⁹) = 9.1 × 10² N/C. The proton's mass gives 1.7 × 10⁶, dividing the charge by $m_e$ a gives 1.1 × 10⁻³, and stopping at $m_e$ a without dividing by e gives 1.5 × 10⁻¹⁶.`,
       },
       {
-        question: r`A proton is held in a uniform field of 3.34 × 10² N/C and then released. What is its acceleration? (e = 1.6 × 10⁻¹⁹ C, m_p = 1.67 × 10⁻²⁷ kg, m_e = 9.1 × 10⁻³¹ kg)`,
+        question: r`A proton is held in a uniform field of 3.34 × 10² N/C and then released. What is its acceleration? (e = 1.6 × 10⁻¹⁹ C, $m_p$ = 1.67 × 10⁻²⁷ kg, $m_e$ = 9.1 × 10⁻³¹ kg)`,
         options: [r`5.9 × 10¹³ m/s²`, r`3.1 × 10⁻¹¹ m/s²`, r`3.2 × 10¹⁰ m/s²`, r`1.7 × 10⁷ m/s²`],
         correctAnswer: 2,
-        explanation: r`a = eE/m_p = (1.6 × 10⁻¹⁹)(3.34 × 10²)/(1.67 × 10⁻²⁷) = (5.3 × 10⁻¹⁷)/(1.67 × 10⁻²⁷) = 3.2 × 10¹⁰ m/s². The electron's mass gives 5.9 × 10¹³, dividing the mass by the force gives 3.1 × 10⁻¹¹, and dividing the right answer by 1836 again gives 1.7 × 10⁷.`,
+        explanation: r`a = eE/$m_p$ = (1.6 × 10⁻¹⁹)(3.34 × 10²)/(1.67 × 10⁻²⁷) = (5.3 × 10⁻¹⁷)/(1.67 × 10⁻²⁷) = 3.2 × 10¹⁰ m/s². The electron's mass gives 5.9 × 10¹³, dividing the mass by the force gives 3.1 × 10⁻¹¹, and dividing the right answer by 1836 again gives 1.7 × 10⁷.`,
       },
       {
         question: r`An electron and a proton are released from rest in the same uniform field, and each travels the same distance. The electron takes 1.0 ns. How long does the proton take? (The proton's mass is about 1836 times the electron's, and √1836 ≈ 43.)`,

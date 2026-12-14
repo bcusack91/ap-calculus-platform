@@ -97,7 +97,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`Allele frequencies add to 1, so $p = 0.7$, and the heterozygote term is $2pq = 0.42$. The line ending in 0.21 drops the 2 that counts both orders of inheriting A and a. The line with $p = 0.91$ subtracts $q^2$ instead of $q$, and the line ending in 0.49 computes $p^2$, the homozygous dominant frequency.`,
   },
-  [r`Hardy-Weinberg equilibrium requires all of the following EXCEPT:`]: {
+  [r`Besides no mutation, no gene flow, random mating, and a large population, which force must be absent for Hardy-Weinberg equilibrium?`]: {
     question: r`Four populations each break one Hardy-Weinberg condition. In which one is the condition broken by natural selection?`,
     options: [
       r`Wind carries pollen from a distant field onto a tenth of the plants`,
@@ -108,7 +108,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 2,
     explanation: r`Selection means genotypes differ in survival or reproduction, as when predators remove light moths more often than dark ones. Pollen arriving from another field is migration, the avalanche survivors are a random sample and so illustrate drift, and tall plants mating with tall plants is nonrandom mating with no fitness difference.`,
   },
-  [r`A fitness landscape represents:`]: {
+  [r`What relationship does a fitness landscape represent?`]: {
     question: r`A fitness landscape has a low peak and a much higher peak separated by a valley of low-fitness genotypes. A very large population sits on the low peak, and selection is the only force acting. What is expected?`,
     options: [
       r`It crosses to the high peak, because selection finds the best genotype`,
@@ -119,7 +119,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 1,
     explanation: r`A fitness landscape maps genotype to reproductive success, and selection only moves a population uphill, so it is held on its local peak even when a higher peak exists. Selection has no foresight, so it cannot cross a valley to reach the best genotype, and it never favors the low-fitness valley. Drift could move a population off a peak, but drift is weak in very large populations.`,
   },
-  [r`Genetic drift has the largest effect in:`]: {
+  [r`In what kind of population does genetic drift have the largest effect?`]: {
     question: r`Four fenced reserves each start with a neutral allele at frequency 0.5 and receive no immigrants. After 30 generations, which reserve is most likely to have lost the allele or fixed it?`,
     options: [
       r`The reserve with 30,000 breeding adults`,
@@ -130,7 +130,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 3,
     explanation: r`Loss or fixation of a neutral allele is the end point of genetic drift, and drift is strongest where the fewest individuals reproduce, here the reserve with 30 breeding adults. In the reserves with 300, 3,000 or 30,000 breeders the sampling error per generation is progressively smaller, so the frequency stays closer to 0.5 over 30 generations.`,
   },
-  [r`The founder effect occurs when:`]: {
+  [r`When does the founder effect occur?`]: {
     question: r`A recessive disease allele has frequency 0.01 in a mainland population. Ten people settle a remote island, and by chance two of them are heterozygous carriers while the other eight carry no copy. What is the allele's frequency in the island population at its founding?`,
     options: [r`0.01`, r`0.20`, r`0.10`, r`0.05`],
     correctAnswer: 2,
@@ -142,7 +142,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`Dwarf seedlings are homozygous recessive, so $q^2 = 0.64$ and $q = \sqrt{0.64} = 0.80$. The value 0.64 is the genotype frequency itself, 0.32 halves it instead of taking the square root, and 0.20 is $p$, the frequency of the other allele.`,
   },
-  [r`The neutral theory of molecular evolution proposes that most variation is:`]: {
+  [r`According to the neutral theory of molecular evolution, what is true of most variation, and what process fixes it?`]: {
     question: r`Suppose each lineage fixes one neutral substitution in a certain gene every 10 million years. Two living species differ at 6 neutral sites in that gene. About how long ago did their lineages split?`,
     options: [r`6 million years ago`, r`60 million years ago`, r`120 million years ago`, r`30 million years ago`],
     correctAnswer: 3,

@@ -68,7 +68,7 @@
  {
   "topicSlug": "integration-applications-calcab",
   "front": "What is the average value of a continuous function $f$ on $[a,b]$?",
-  "back": "$f_{avg} = \\frac{1}{b-a}\\int_a^b f(x)\\,dx$ — the height of the rectangle over $[a,b]$ whose area equals the area under $f$.",
+  "back": "$f_{avg} = \\frac{1}{b-a}\\int_a^b f(x)\\,dx$: the height of the rectangle over $[a,b]$ whose area equals the area under $f$.",
   "hint": "The integral divided by the length of the interval"
  },
  {

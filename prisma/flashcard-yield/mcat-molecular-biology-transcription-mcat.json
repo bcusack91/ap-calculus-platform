@@ -1,7 +1,7 @@
 [
  {
   "front": "{{c1::Enhancers}} stimulate transcription regardless of their orientation or distance from the promoter.",
-  "fp": "7071df1b5aa2",
+  "fp": "0799fddc217f",
   "yield": "ULTRA_HIGH",
   "why": "Enhancer distance/orientation independence via looping is tested every year"
  },
@@ -30,8 +30,8 @@
   "why": "Poly-A tail length governing mRNA stability/decay is commonly tested"
  },
  {
-  "front": "A transcription factor binds:",
-  "fp": "2e63903f11d7",
+  "front": "What does a transcription factor bind, and for what purpose?",
+  "fp": "668a5c82656f",
   "yield": "ULTRA_HIGH",
   "why": "Transcription factor = sequence-specific DNA binder is foundational, tested every year"
  },
@@ -48,14 +48,14 @@
   "why": "Alpha-amanitin sensitivity ranking is trivia"
  },
  {
-  "front": "Alternative splicing allows one gene to:",
-  "fp": "ac286f33ee45",
+  "front": "What does alternative splicing allow one gene to do?",
+  "fp": "a1628f55ba06",
   "yield": "ULTRA_HIGH",
   "why": "Alternative splicing yielding multiple isoforms from one gene is tested every year"
  },
  {
   "front": "Alternative splicing lets roughly 20,000 human genes encode a far larger proteome; the most common pattern is {{c1::exon skipping}}.",
-  "fp": "4ef1a1ba9da6",
+  "fp": "c00df9daa4bc",
   "yield": "MEDIUM",
   "why": "Named splicing patterns (exon skipping etc.) are detail on the core isoform card"
  },
@@ -109,7 +109,7 @@
  },
  {
   "front": "How do bacteria redirect transcription globally during stress such as heat shock?",
-  "fp": "6997c6a03dff",
+  "fp": "46ec97f0f086",
   "yield": "LOW",
   "why": "Alternative sigma factor names are trivia"
  },
@@ -192,8 +192,8 @@
   "why": "Rho-dependent vs intrinsic termination is secondary prokaryotic detail"
  },
  {
-  "front": "Introns are:",
-  "fp": "c6aa8a5655c5",
+  "front": "What are introns?",
+  "fp": "f3a5f5138cba",
   "yield": "ULTRA_HIGH",
   "why": "Intron definition is foundational and tested every year"
  },
@@ -234,14 +234,14 @@
   "why": "rRNA as the most abundant cellular RNA is a classic discrete"
  },
  {
-  "front": "RNA interference silences genes by:",
-  "fp": "3b326e634b7b",
+  "front": "By what mechanism does RNA interference silence genes?",
+  "fp": "a0e80725a015",
   "yield": "ULTRA_HIGH",
   "why": "RNAi via siRNA/miRNA and RISC is core non-coding RNA content, tested every year"
  },
  {
-  "front": "RNA Pol {{c1::III}} synthesizes tRNAs, 5S rRNA, and other small RNAs — and some of its promoters lie inside the gene.",
-  "fp": "82a6ce867572",
+  "front": "RNA Pol {{c1::III}} synthesizes tRNAs, 5S rRNA, and other small RNAs, and some of its promoters lie inside the gene.",
+  "fp": "8948900a93b5",
   "yield": "HIGH",
   "why": "Pol III products (tRNA, 5S rRNA) are commonly tested polymerase assignments"
  },
@@ -259,7 +259,7 @@
  },
  {
   "front": "TFIIH supplies two enzyme activities at initiation: {{c1::helicase (promoter melting) and CTD kinase}}.",
-  "fp": "c515fc94a2d3",
+  "fp": "606770d5fb84",
   "yield": "LOW",
   "why": "TFIIH activities are black-box general TF detail"
  },
@@ -276,8 +276,8 @@
   "why": "TATA box ~25 bp upstream bound by TBP/TFIID is tested every year"
  },
  {
-  "front": "The lac operon is an example of:",
-  "fp": "2399f148ff79",
+  "front": "What type of gene regulation does the lac operon illustrate?",
+  "fp": "aec128fdaacc",
   "yield": "ULTRA_HIGH",
   "why": "lac operon positive and negative control is tested every year"
  },
@@ -288,8 +288,8 @@
   "why": "2'-OH lariat chemistry supports the fuller splice-signal card"
  },
  {
-  "front": "The restriction point in $G_1$ commits a cell to:",
-  "fp": "d537d59ca329",
+  "front": "Once a cell passes the restriction point in $G_1$, what is it committed to do?",
+  "fp": "cbb3de157295",
   "yield": "HIGH",
   "why": "G1 restriction point with Rb/E2F is commonly tested cell-cycle content (misfiled, kept)"
  },
@@ -307,7 +307,7 @@
  },
  {
   "front": "What are silencer elements, and how do they act?",
-  "fp": "b563b58524d4",
+  "fp": "f97be05c2a03",
   "yield": "HIGH",
   "why": "Silencers as the repressive counterpart of enhancers is outline content"
  },
@@ -331,7 +331,7 @@
  },
  {
   "front": "What does the bacterial sigma factor do, and what happens to it after initiation?",
-  "fp": "2dbd855d19c5",
+  "fp": "99691b055f10",
   "yield": "HIGH",
   "why": "Sigma factor promoter recognition and release is standard prokaryotic content"
  },
@@ -349,7 +349,7 @@
  },
  {
   "front": "What is structurally unusual about how TBP binds the TATA box?",
-  "fp": "f78f168861b5",
+  "fp": "59a6273ce1db",
   "yield": "LOW",
   "why": "TBP minor-groove binding is trivia"
  },
@@ -397,7 +397,7 @@
  },
  {
   "front": "Why do prokaryotes lack mRNA processing?",
-  "fp": "af50f366b69b",
+  "fp": "c29503935849",
   "yield": "ULTRA_HIGH",
   "why": "Coupled transcription/translation and no processing in prokaryotes is a classic"
  },
@@ -409,7 +409,7 @@
  },
  {
   "front": "Why does phosphorylation of the Pol II CTD matter for mRNA processing?",
-  "fp": "0a0b36c348b3",
+  "fp": "869aa595d0d1",
   "yield": "LOW",
   "why": "CTD phosphorylation coupling is trivia"
  }

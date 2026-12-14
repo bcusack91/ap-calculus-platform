@@ -13,7 +13,7 @@
   "topicSlug": "cell-cycle-mitosis",
   "front": "What are the phases of mitosis (in order)?",
   "back": "**PMAT**:\n1. **Prophase**: Chromosomes condense, spindle forms\n2. **Metaphase**: Chromosomes align at metaphase plate\n3. **Anaphase**: Sister chromatids separate, move to poles\n4. **Telophase**: Nuclear envelopes reform, chromosomes decondense\n\nFollowed by **cytokinesis** (cell division).",
-  "hint": "PMAT — \"Please Make Another Taco\""
+  "hint": "PMAT: \"Please Make Another Taco\""
  },
  {
   "topicSlug": "cell-cycle-mitosis",

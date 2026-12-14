@@ -1,7 +1,7 @@
 [
  {
   "front": "If $f(2) = 10$ but $f(x) = 3$ for every $x \\neq 2$, what is $\\lim_{x \\to 2} f(x)$?",
-  "fp": "0c7977b2226b",
+  "fp": "c0602c42f8b5",
   "yield": "HIGH",
   "why": "CED 1.2 limit independent of f(a)"
  },
@@ -13,7 +13,7 @@
  },
  {
   "front": "Why can't you evaluate $\\lim_{x \\to 1} \\frac{x^2 - 1}{x - 1}$ by substituting $x = 1$, and what is the limit?",
-  "fp": "cc33ab76cec5",
+  "fp": "ecf42063a273",
   "yield": "MEDIUM",
   "why": "0/0 example; restatement"
  }

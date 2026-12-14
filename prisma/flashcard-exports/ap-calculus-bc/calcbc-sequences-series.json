@@ -13,7 +13,7 @@
  {
   "topicSlug": "alternating-series-calcbc",
   "front": "If $\\lim_{n \\to \\infty} a_n \\neq 0$, what can you conclude about $\\sum (-1)^n a_n$?",
-  "back": "It diverges by the $n$th-term test: since $a_n \\not\\to 0$, the terms $(-1)^n a_n$ do not approach 0, so the series cannot converge. The AST does not apply here — it requires $\\lim a_n = 0$ (plus $a_n > 0$ and eventually decreasing). Always run the $n$th-term test first.",
+  "back": "It diverges by the $n$th-term test: since $a_n \\not\\to 0$, the terms $(-1)^n a_n$ do not approach 0, so the series cannot converge. The AST does not apply here: it requires $\\lim a_n = 0$ (plus $a_n > 0$ and eventually decreasing). Always run the $n$th-term test first.",
   "hint": "Check all 3 conditions, drop (-1)^n for absolute test"
  },
  {
@@ -107,7 +107,7 @@
   "topicSlug": "infinite-sequences-calcbc",
   "front": "Common sequence limits to memorize?",
   "back": "$\\frac{1}{n^p} \\to 0$ for $p > 0$; $r^n \\to 0$ for $|r| < 1$ (and $r^n$ diverges for $|r| > 1$, oscillating without a limit when $r < -1$); $\\frac{\\ln n}{n} \\to 0$; $\\left(1 + \\frac{1}{n}\\right)^n \\to e$; $\\frac{n^k}{e^n} \\to 0$ because exponentials beat polynomials.",
-  "hint": "1/n^p → 0, exponentials dominate"
+  "hint": "1/$n^{p}$ → 0, exponentials dominate"
  },
  {
   "topicSlug": "infinite-sequences-calcbc",
@@ -224,7 +224,7 @@
   "topicSlug": "power-series-calcbc",
   "front": "What are key power series to memorize?",
   "back": "Geometric: $\\frac{1}{1-x} = \\sum x^n$ ($|x|<1$). Exponential: $e^x = \\sum \\frac{x^n}{n!}$ (all $x$). Natural log: $\\ln(1+x) = \\sum \\frac{(-1)^{n-1}x^n}{n}$ ($-1 < x \\le 1$). Can substitute to get new series: replace $x$ with $-x$, $x^2$, etc.",
-  "hint": "1/(1-x), e^x, ln(1+x) - use substitution"
+  "hint": "1/(1-x), $e^{x}$, ln(1+x) - use substitution"
  },
  {
   "topicSlug": "power-series-calcbc",
@@ -319,6 +319,6 @@
   "topicSlug": "taylor-maclaurin-series-calcbc",
   "front": "What are the Big 5 Maclaurin series with intervals?",
   "back": "$e^x = \\sum\\frac{x^n}{n!}$ (all $x$). $\\sin x = \\sum\\frac{(-1)^n x^{2n+1}}{(2n+1)!}$ (all $x$). $\\cos x = \\sum\\frac{(-1)^n x^{2n}}{(2n)!}$ (all $x$). $\\frac{1}{1-x} = \\sum x^n$ ($|x|<1$). $\\ln(1+x) = \\sum\\frac{(-1)^{n-1}x^n}{n}$ ($-1<x\\leq 1$). First three converge everywhere!",
-  "hint": "e^x, sin, cos (all x); geometric, ln (|x|<1)"
+  "hint": "$e^{x}$, sin, cos (all x); geometric, ln (|x|<1)"
  }
 ]

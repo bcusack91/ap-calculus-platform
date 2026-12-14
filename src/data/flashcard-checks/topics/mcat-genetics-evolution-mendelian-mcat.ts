@@ -225,7 +225,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 3,
     explanation: r`Each risk is the partner's carrier chance times the 1/4 chance that two carriers have an affected child: 1/100 × 1/4 = 1/400 and 1/8 × 1/4 = 1/32. Quoting 1/100 and 1/8 leaves out the 1/4, the 1/200 and 1/16 pair uses 1/2 in its place, and equal risks ignore the alleles cousins share by descent.`,
   },
-  [r`Pattern baldness is dominant in males but recessive in females — a {{c1::sex-influenced}} trait, unlike sex-limited traits expressed in one sex only.`]: {
+  [r`Pattern baldness is dominant in males but recessive in females: a {{c1::sex-influenced}} trait, unlike sex-limited traits expressed in one sex only.`]: {
     question: r`The pattern baldness allele $B$ is autosomal; it acts as dominant in men and as recessive in women. A $Bb$ man and a $Bb$ woman have children. What fraction of sons and of daughters is expected to become bald?`,
     options: [
       r`3/4 of sons and 1/4 of daughters`,
@@ -320,7 +320,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 2,
     explanation: r`Take each gene separately: $Rr \times Rr$ gives round 3/4 of the time and $Yy \times yy$ gives yellow 1/2 of the time, so 3/4 × 1/2 = 3/8. The answer 9/16 treats both parents as double heterozygotes, 3/16 uses 1/4 for the yellow gene, and 1/8 is the wrinkled green class (1/4 × 1/2).`,
   },
-  [r`A 9:7 dihybrid ratio signals {{c1::duplicate recessive (complementary gene) epistasis}} — homozygous recessive at either locus blocks the phenotype.`]: {
+  [r`A 9:7 dihybrid ratio signals {{c1::duplicate recessive (complementary gene) epistasis}}; homozygous recessive at either locus blocks the phenotype.`]: {
     question: r`Two true-breeding white-kernel corn strains are crossed and every $F_1$ kernel is coloured. The $F_2$ has 270 coloured and 210 white kernels. Which model fits these results?`,
     options: [
       r`Two genes; a dominant allele of either one gives colour`,
@@ -387,7 +387,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`One mutant gene producing several unrelated-looking effects is pleiotropy. Polygenic inheritance is the reverse arrangement, epistasis needs two genes interacting, and variable expressivity would compare how severe the signs are in different patients, which the question does not describe.`,
   },
-  [r`A 15:1 dihybrid ratio arises from {{c1::duplicate gene action}} — a dominant allele at EITHER locus produces the phenotype.`]: {
+  [r`A 15:1 dihybrid ratio arises from {{c1::duplicate gene action}}; a dominant allele at EITHER locus produces the phenotype.`]: {
     question: r`In a wheat variety, a dominant allele at either of two unlinked genes is enough to make red kernels. Two $AaBb$ plants are crossed and give 320 offspring. How many should have white kernels?`,
     options: [r`80`, r`20`, r`140`, r`60`],
     correctAnswer: 1,
@@ -399,7 +399,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 3,
     explanation: r`Tall has probability 3/4 and white has probability 1/4, and the genes are independent, so 3/4 × 1/4 = 3/16. The answer 1/16 is dwarf and white, 1/4 looks at flower colour alone, and 9/16 is tall with purple flowers.`,
   },
-  [r`A 9:3:4 dihybrid ratio indicates {{c1::recessive epistasis}} — the $aa$ genotype masks the second locus.`]: {
+  [r`A 9:3:4 dihybrid ratio indicates {{c1::recessive epistasis}}; the $aa$ genotype masks the second locus.`]: {
     question: r`In Labrador retrievers, $B$ (black) is dominant to $b$ (brown), and $ee$ dogs are yellow whatever their B genotype. A yellow dog is mated several times to a brown dog of genotype $bbEE$, and all 20 puppies are black. What is the yellow dog's genotype?`,
     options: [r`Two brown alleles, with ee`, r`One black, one brown, with ee`, r`Two black alleles, with ee`, r`Two black alleles, without ee`],
     correctAnswer: 2,
@@ -422,13 +422,13 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`The two common classes carry the parental combinations ($Ab$ and $aB$), and the two rare classes are recombinants: 6% + 6% = 12% recombination, or 12 map units. Using 88 counts the parental classes as recombinants, 6 counts only one recombinant class, and unlinked genes would give four classes of 25% each.`,
   },
-  [r`Red $\times$ white snapdragons give an all-pink $F_1$; the $F_2$ shows {{c1::1 red : 2 pink : 1 white}} — incomplete dominance.`]: {
+  [r`Red $\times$ white snapdragons give an all-pink $F_1$; the $F_2$ shows {{c1::1 red : 2 pink : 1 white}}; incomplete dominance.`]: {
     question: r`In radishes, long × round gives an all-oval $F_1$. The $F_1$ plants are intercrossed and give 400 $F_2$ plants. How many are expected to be oval?`,
     options: [r`100`, r`300`, r`400`, r`200`],
     correctAnswer: 3,
     explanation: r`Oval is the intermediate heterozygote, so the $F_2$ phenotypes follow the 1:2:1 genotype ratio and 1/2 × 400 = 200 are oval. The answer 100 is the size of each homozygous class, 300 applies a 3:1 ratio as if oval were dominant, and 400 assumes the $F_1$ breeds true.`,
   },
-  [r`One gene influencing many distinct phenotypes is {{c1::pleiotropy}} — e.g., the sickle allele causing anemia, splenomegaly, and malaria resistance.`]: {
+  [r`One gene influencing many distinct phenotypes is {{c1::pleiotropy}}; e.g., the sickle allele causing anemia, splenomegaly, and malaria resistance.`]: {
     question: r`Four inheritance findings are described below. Which one is an example of pleiotropy?`,
     options: [
       r`Skin colour set by additive alleles at several unlinked genes`,

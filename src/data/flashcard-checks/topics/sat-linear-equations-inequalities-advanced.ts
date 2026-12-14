@@ -8,13 +8,13 @@ import type { CardCheck } from '@/lib/flashcard-check-core'
 const r = String.raw
 
 export const checks: Record<string, CardCheck> = {
-  [r`Equation with constant a has NO solution — what two conditions?`]: {
+  [r`Equation with constant a has NO solution: what two conditions?`]: {
     question: r`No real number $x$ satisfies $5(2x - 3) + 4x = ax + 9$, where $a$ is a constant. What must $a$ equal?`,
     options: [r`$-14$`, r`$9$`, r`$14$`, r`$10$`],
     correctAnswer: 2,
     explanation: r`The left side simplifies to $14x - 15$, so the $x$-coefficients match when $a = 14$, and the constants $-15$ and $9$ differ, which leaves no solution. $10$ leaves out the $4x$, $-14$ is a sign slip, and $9$ is the constant on the right, which is only checked against.`,
   },
-  [r`Equation 'true for all values of x' — what does it demand?`]: {
+  [r`Equation 'true for all values of x': what does it demand?`]: {
     question: r`Every real number $x$ satisfies $3(ax - 4) = 15x + b$, where $a$ and $b$ are constants. What is $a + b$?`,
     options: [r`$-7$`, r`$-12$`, r`$5$`, r`$17$`],
     correctAnswer: 0,
@@ -32,7 +32,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 1,
     explanation: r`$0.45m < 50 + 0.20m$ gives $0.25m < 50$, so $m < 200$, and the greatest whole number is $199$. At $200$ miles both companies charge $90$ dollars, so Q does not cost less. $250$ divides the fee by $0.20$, and $111$ divides it by $0.45$.`,
   },
-  [r`Budget problem division gives 21.94 — which way to round?`]: {
+  [r`Budget problem division gives 21.94: which way to round?`]: {
     question: r`A team has $200$ dollars for shirts. The printer charges a $15$ dollar set-up fee and $12$ dollars per shirt. What is the greatest number of shirts the team can order?`,
     options: [r`$14$`, r`$15$`, r`$16$`, r`$17$`],
     correctAnswer: 1,

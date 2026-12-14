@@ -138,7 +138,7 @@
  {
   "topicSlug": "rates-of-change-precalc",
   "front": "If $s(t)$ represents position, what is average velocity from $t = a$ to $t = b$?",
-  "back": "$\\frac{s(b) - s(a)}{b - a}$ — average rate of change of position"
+  "back": "$\\frac{s(b) - s(a)}{b - a}$: average rate of change of position"
  },
  {
   "topicSlug": "rates-of-change-precalc",
@@ -148,7 +148,7 @@
  {
   "topicSlug": "rates-of-change-precalc",
   "front": "What does the difference quotient represent?",
-  "back": "$\\frac{f(x + h) - f(x)}{h}$ — the average rate of change over an interval of width $h$."
+  "back": "$\\frac{f(x + h) - f(x)}{h}$: the average rate of change over an interval of width $h$."
  },
  {
   "topicSlug": "rates-of-change-precalc",

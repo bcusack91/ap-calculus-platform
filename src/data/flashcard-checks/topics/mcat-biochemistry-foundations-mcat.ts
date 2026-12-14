@@ -56,7 +56,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 3,
     explanation: r`pH 7 is above the carboxyl pKa, so that group has lost its proton, and below the amino pKa, so that group keeps its proton: the zwitterion, with one positive and one negative charge and a net charge of zero. The uncharged H₂N/COOH form has both groups in the wrong state. The +1 form exists only below pH 2.3 and the −1 form only above pH 9.6.`,
   },
-  [r`Ketone bodies are produced during:`]: {
+  [r`Under what conditions are ketone bodies produced?`]: {
     question: r`Blood beta-hydroxybutyrate, a ketone body, is measured in four healthy adults. Which adult is expected to have the highest level?`,
     options: [r`one 1 hour after a large pasta meal`, r`one 30 seconds into an all-out sprint`, r`one on day 4 of a water-only fast`, r`one 4 hours after a mixed breakfast`],
     correctAnswer: 2,
@@ -68,7 +68,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 3,
     explanation: r`A covalent cross-link that a reducing agent breaks is a disulfide bond, formed by oxidation of the thiol groups of two cysteines. Methionine contains sulfur but as a thioether with no free thiol, so it cannot form a disulfide. Serine has a hydroxyl and lysine an amine, and neither makes a link that a reducing agent would break.`,
   },
-  [r`HDL is considered "good" cholesterol because it:`]: {
+  [r`Why is HDL considered "good" cholesterol?`]: {
     question: r`A patient has a genetic defect that leaves the blood with almost no functional HDL particles. Which process is most directly impaired?`,
     options: [r`delivery of dietary triacylglycerol from the intestine to tissues`, r`delivery of liver-made cholesterol out to the peripheral tissues`, r`return of excess cholesterol from peripheral tissues to the liver`, r`export of liver-made triacylglycerol to adipose and muscle`],
     correctAnswer: 2,
@@ -80,25 +80,25 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 2,
     explanation: r`Below the optimum the enzyme is intact and the rate simply follows temperature, so cooler means fewer collisions with enough energy. Above the optimum thermal denaturation unfolds the active site. Reversing the two reasons puts unfolding at the cool end, and heat at 60 °C disrupts noncovalent structure, not the peptide bonds.`,
   },
-  [r`Quaternary structure refers to:`]: {
+  [r`What does quaternary structure refer to?`]: {
     question: r`Which of these proteins cannot have quaternary structure?`,
     options: [r`hemoglobin, two alpha chains and two beta chains together`, r`an antibody, two heavy chains joined to two light chains`, r`myoglobin, a single polypeptide chain carrying one heme`, r`collagen, three polypeptide chains wound around each other`],
     correctAnswer: 2,
     explanation: r`Quaternary structure is the assembly of two or more polypeptide subunits, so a protein made of one chain, such as myoglobin, stops at tertiary structure. Hemoglobin with four chains, an antibody with four chains and collagen with three chains all have subunits arranged together, which is quaternary structure by definition.`,
   },
-  [r`At physiological pH (7.4), a typical amino acid exists as a:`]: {
+  [r`At physiological pH (7.4), in what form does a typical amino acid exist?`]: {
     question: r`At pH 7.4, free aspartate has its alpha-amino and alpha-carboxyl groups in the usual zwitterion states, and its side chain is a carboxyl group with a pKa near 4. What is the net charge on the molecule?`,
     options: [r`−1: the backbone charges cancel and the side chain is COO⁻`, r`0: the backbone charges cancel and the side chain is COOH`, r`−2: both carboxyls are COO⁻ and the amino group is NH₂`, r`+1: the amino group is NH₃⁺ and both carboxyls are COOH`],
     correctAnswer: 0,
     explanation: r`The zwitterion backbone contributes +1 from NH₃⁺ and −1 from COO⁻, which cancel, so the net charge is set by the side chain. At pH 7.4, well above a pKa of 4, the side-chain carboxyl is deprotonated and adds −1. A charge of 0 forgets the side chain, −2 wrongly removes the proton from the amino group, and +1 wrongly keeps protons on both carboxyls.`,
   },
-  [r`Allosteric regulation involves binding:`]: {
+  [r`Where does a regulator bind in allosteric regulation?`]: {
     question: r`CTP, the end product of pyrimidine synthesis, inhibits aspartate transcarbamoylase, the first enzyme of the pathway. CTP does not resemble either substrate of the enzyme. What is the most likely mechanism?`,
     options: [r`CTP binds in the active site and competes directly with the two substrates`, r`CTP binds in the active site and forms a covalent bond with a key residue`, r`CTP binds the free substrates in solution and lowers their concentration`, r`CTP binds a separate regulatory site and changes the enzyme's conformation`],
     correctAnswer: 3,
     explanation: r`Feedback inhibition by an end product that looks nothing like the substrate is the classic allosteric case: the regulator binds a site other than the active site and a conformational change lowers activity. Competing in the active site requires a molecule that resembles the substrate. Covalent attack on the active site and binding to free substrate are not how end-product feedback works.`,
   },
-  [r`Vitamin B12 works in exactly two human enzymes: {{c1::methylmalonyl-CoA mutase}} and {{c2::methionine synthase}} — the latter explains the folate {{c3::trap}}.`]: {
+  [r`Vitamin B12 works in exactly two human enzymes: {{c1::methylmalonyl-CoA mutase}} and {{c2::methionine synthase}}; the latter explains the folate {{c3::trap}}.`]: {
     question: r`A patient with megaloblastic anemia and numbness in both feet is found to be deficient in vitamin B12. Which pair of blood findings is expected?`,
     options: [r`normal methylmalonic acid and high homocysteine`, r`high methylmalonic acid and normal homocysteine`, r`normal methylmalonic acid and low homocysteine`, r`high methylmalonic acid and high homocysteine`],
     correctAnswer: 3,
@@ -158,7 +158,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 3,
     explanation: r`For an acidic amino acid the neutral species sits between the two most acidic pKa values, so pI = (2.1 + 3.9)/2 = 3.00. The value 6.85 averages the side chain with the amino group, 5.95 uses the carboxyl and amino values as if aspartate were glycine, and 5.27 averages all three pKa values.`,
   },
-  [r`$\Delta G = \Delta G^{\circ\prime} + RT\ln Q$: a positive {{c1::$\Delta G^{\circ\prime}$}} step proceeds if {{c2::Q}} is kept low.`]: {
+  [r`In the relation between actual and standard free energy, a step with positive {{c1::$\Delta G^{\circ\prime}$}} still proceeds if {{c2::Q}} is kept low, since the log term then makes $\Delta G$ negative.`]: {
     question: r`A reaction A → B has $\Delta G^{\circ\prime}$ = +5.7 kJ/mol at 25 °C, where RT ln 10 = 5.7 kJ/mol. In a cell the ratio [B]/[A] is held at 0.01. What is $\Delta G$, and which way does the reaction run?`,
     options: [r`+17.1 kJ/mol, so it runs in reverse`, r`+5.7 kJ/mol, so it runs in reverse`, r`−11.4 kJ/mol, so it runs forward`, r`−5.7 kJ/mol, so it runs forward`],
     correctAnswer: 3,
@@ -392,7 +392,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 2,
     explanation: r`Amylase and the brush-border enzymes are stereospecific for alpha linkages, and humans make no enzyme for beta-1,4 links between glucose units, so the polymer behaves like cellulose and passes through as fiber. Saying humans cleave beta but not alpha links reverses the specificity. Humans do digest the alpha-1,4 links of starch, so the two blanket statements are also wrong.`,
   },
-  [r`The {{c1::anomeric}} carbon is the former carbonyl carbon, and in D-glucopyranose the {{c2::beta}} anomer places its hydroxyl equatorial.`]: {
+  [r`The {{c1::anomeric}} carbon is the former carbonyl carbon, and in D-glucopyranose the {{c2::beta}} ring form places that carbon's hydroxyl equatorial.`]: {
     question: r`Pure alpha-D-glucopyranose is dissolved in water. After several hours the solution is about 64% beta anomer and 36% alpha anomer. Why is the beta anomer favored?`,
     options: [r`its C1 hydroxyl is equatorial, which is less crowded`, r`its C1 hydroxyl is axial, which is less crowded`, r`its C4 hydroxyl is equatorial, which is less crowded`, r`its C1 hydroxyl is axial, which is more reactive`],
     correctAnswer: 0,

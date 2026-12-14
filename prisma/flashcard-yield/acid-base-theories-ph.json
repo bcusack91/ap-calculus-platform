@@ -1,9 +1,15 @@
 [
  {
-  "front": "(a) Calculate the pH of a solution with [H⁺] = 2.5 × 10⁻⁴ M. (b) Calculate the pOH. (c) Is this solution acidic, basic, or neutral?",
-  "fp": "b4f390caeef2",
+  "front": "What is the pH of a solution with [H⁺] = 2.5 × 10⁻⁴ M?",
+  "fp": "2f4b5a413a89",
   "yield": "HIGH",
   "why": "CED 8.1 pH/pOH from [H+]; routine calculation"
+ },
+ {
+  "front": "A solution has pH 3.60 at 25 °C. What is its pOH?",
+  "fp": "7b8d634ab793",
+  "yield": "HIGH",
+  "why": "Second half of a split card; same label as its first half"
  },
  {
   "front": "A Brønsted-Lowry acid is a:",

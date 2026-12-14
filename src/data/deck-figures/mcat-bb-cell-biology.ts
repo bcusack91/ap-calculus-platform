@@ -538,9 +538,9 @@ export const mcatCellBiologyFigures: DeckFigurePlacement[] = [
     figure: {
       svg: nernstSvg,
       alt: 'Left: a cell with high potassium inside and high sodium outside, a potassium leak channel in the membrane, a blue arrow showing concentration pushing potassium out and a black arrow showing the negative inside pulling it back; minus signs line the inner face and plus signs the outer face; at E_K about −90 mV the two forces cancel. Right: the Nernst equation E = (61/z) log([out]/[in]) mV and a voltage ladder from +60 to −90 mV marking E_Na at +60 (red), the resting potential at −70 (bold) and E_K at −90 (blue), with a note that rest sits near E_K because the resting membrane is far more permeable to potassium.',
-      caption: 'The resting potential as a tug-of-war on K⁺: diffusion out versus the negative inside pulling back, balanced at E_K ≈ −90 mV; rest (≈ −70 mV) sits near E_K because K⁺ leak dominates permeability.',
+      caption: 'The resting potential as a tug-of-war on K⁺: diffusion out versus the negative inside pulling back, balanced at $E_K$ ≈ −90 mV; rest (≈ −70 mV) sits near $E_K$ because K⁺ leak dominates permeability.',
     },
-    blocks: ['- Nernst: E = (61/z) log([out]/[in]) mV at 37 °C — E_K ≈ −90 mV, E_Na ≈ +60 mV', '- Rest (≈ −70 mV) lies near E_K because K⁺ leak channels make K⁺ the most permeant ion at rest'],
+    blocks: ['- Nernst: E = (61/z) log([out]/[in]) mV at 37 °C — $E_K$ ≈ −90 mV, $E_{\\text{Na}}$ ≈ +60 mV', '- Rest (≈ −70 mV) lies near $E_K$ because K⁺ leak channels make K⁺ the most permeant ion at rest'],
   },
   {
     at: 'Ploidy vs. DNA Content',

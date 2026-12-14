@@ -533,7 +533,7 @@ export const variants: Record<string, CardCheckVariants> = {
         question: r`At rest, a neuron's inside is at −75 mV and its outside at 0 mV. A K⁺ ion (charge +1.6 × 10⁻¹⁹ C) passes out of the cell through a channel. How much work does the membrane's field do on the ion?`,
         options: [r`−1.2 × 10⁻²⁰ J`, r`+1.2 × 10⁻²⁰ J`, r`−1.2 × 10⁻¹⁷ J`, r`+1.2 × 10⁻¹⁷ J`],
         correctAnswer: 0,
-        explanation: r`ΔV = V_final − V_initial = 0 − (−0.075 V) = +0.075 V, so W = −qΔV = −(1.6 × 10⁻¹⁹)(0.075) J = −1.2 × 10⁻²⁰ J: a positive ion moving to higher V goes against the inward field. +1.2 × 10⁻²⁰ J is ΔU, not the field's work. The answers with 10⁻¹⁷ leave the potential in millivolts.`,
+        explanation: r`ΔV = $V_{\text{final}}$ − $V_{\text{initial}}$ = 0 − (−0.075 V) = +0.075 V, so W = −qΔV = −(1.6 × 10⁻¹⁹)(0.075) J = −1.2 × 10⁻²⁰ J: a positive ion moving to higher V goes against the inward field. +1.2 × 10⁻²⁰ J is ΔU, not the field's work. The answers with 10⁻¹⁷ leave the potential in millivolts.`,
       },
       {
         question: r`A proton crossing from A to B receives work +W from the field. An ion of charge −2e makes that same crossing. What is the field's work on the ion?`,

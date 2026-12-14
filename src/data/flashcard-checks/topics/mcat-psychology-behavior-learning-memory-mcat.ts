@@ -107,7 +107,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`Ending the nagging removes an aversive stimulus when the helmet goes on, which increases helmet wearing: negative reinforcement. The sticker adds something pleasant, so it is positive reinforcement. Scolding is positive punishment and locking the bike away is negative punishment, and both work by decreasing helmet-free riding.`,
   },
-  [r`Learned helplessness results from:`]: {
+  [r`What causes learned helplessness?`]: {
     question: r`Two groups of students hear the same series of loud noise bursts. Group 1 can end each burst by pressing a button; for Group 2 nothing they do has any effect. Both groups then get solvable puzzles. What is predicted?`,
     options: [
       r`Group 1 quits sooner, because its noise was controllable`,
@@ -129,7 +129,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 1,
     explanation: r`Spontaneous recovery is the return of an extinguished response after a rest period with no further training, as after the weekend off. Restoring the response with a new pairing is reacquisition, responding to a similar chime is stimulus generalization, and a return caused by changing rooms is renewal.`,
   },
-  [r`The testing effect shows that:`]: {
+  [r`What does the testing effect show about strengthening memory?`]: {
     question: r`Two students each have 30 minutes left to prepare for a vocabulary exam next week. Student A reads her list of definitions three more times. Student B covers the definitions and tries to say each one from memory, then checks. Who is expected to score higher, and why?`,
     options: [
       r`Student A, because repeated exposure builds stronger familiarity`,
@@ -140,7 +140,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 3,
     explanation: r`The testing effect: retrieval practice strengthens memory more than rereading for the same time, so Student B should do better. Rereading builds a feeling of familiarity but weaker long-term retention. Errors corrected by checking do not replace the answers, and equal study time does not mean equal retention.`,
   },
-  [r`In classical conditioning, the neutral stimulus becomes a:`]: {
+  [r`In classical conditioning, what does the neutral stimulus become, and how?`]: {
     question: r`A cat at first ignores the hum of an electric can opener. After weeks in which the hum always comes just before canned food, the cat runs to the kitchen and salivates at the hum alone. What was the hum before training, and what is it now?`,
     options: [
       r`A neutral stimulus, then a conditioned stimulus`,
@@ -151,7 +151,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`The hum first produced no response, so it was neutral; pairing it with food (the unconditioned stimulus) made it a conditioned stimulus. It never becomes an unconditioned stimulus, because its power depends on learning. It was not unconditioned at the start either, since the cat ignored it.`,
   },
-  [r`Stimulus generalization means:`]: {
+  [r`What is stimulus generalization in classical conditioning?`]: {
     question: r`A soldier's fear was conditioned to the sound of gunfire. Back home, he also startles and feels panic at car backfires and at fireworks, which were never paired with danger. This is best described as:`,
     options: [
       r`Stimulus discrimination`,
@@ -162,7 +162,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 2,
     explanation: r`Sounds that resemble the conditioned stimulus evoke the conditioned response, which is stimulus generalization. Discrimination would be the opposite, fear of gunfire only. Spontaneous recovery needs an earlier extinction, and second-order conditioning needs a new stimulus to be paired with the gunfire sound, neither of which happened.`,
   },
-  [r`Latent learning demonstrates that:`]: {
+  [r`What does latent learning demonstrate about learning and reinforcement?`]: {
     question: r`A new employee has never been asked or rewarded for learning the building's layout, and has only walked to his own desk. When a fire drill closes the main stairs, he goes straight to a back stairwell he had passed on those walks. This is best described as:`,
     options: [
       r`Operant shaping`,
@@ -239,7 +239,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 1,
     explanation: r`This is blocking: the buzzer already fully predicts the shock, so the odor adds no new information, there is no prediction error, and little is learned about the odor. Counting pairings predicts strong fear, which is the contiguity mistake that blocking disproves. Odors can be conditioned perfectly well when they are informative.`,
   },
-  [r`Tolman's unrewarded rats suddenly matched rewarded rats once food appeared — {{c1::latent}} learning, revealing an internal cognitive {{c2::map}}.`]: {
+  [r`Tolman's unrewarded rats suddenly matched rewarded rats once food appeared: {{c1::latent}} learning, revealing an internal cognitive {{c2::map}}.`]: {
     question: r`Group A rats wander a maze for 10 days with no food in the goal box and make many errors. Group B finds food there from day 1 and improves steadily. On day 11 food is placed in the goal box for Group A. What is expected of Group A on day 12?`,
     options: [
       r`Errors drop abruptly to about Group B's level`,
@@ -382,7 +382,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`Taste aversion forms in a single trial, across delays of hours, and selectively between tastes and nausea, so the licorice becomes aversive at once. A sound is not readily linked with nausea, which is the selectivity that biological preparedness explains. Requiring many pairings or a short gap applies the usual rules that taste aversion breaks.`,
   },
-  [r`A {{c1::fixed-interval}} schedule produces a {{c2::scalloped}} cumulative response pattern — pausing after reward, then accelerating as reward time nears.`]: {
+  [r`A {{c1::fixed-interval}} schedule produces a {{c2::scalloped}} cumulative response pattern; pausing after reward, then accelerating as reward time nears.`]: {
     question: r`A pigeon's record shows almost no pecking just after each food delivery, then faster and faster pecking until the next delivery. Deliveries come at evenly spaced times. Which schedule is the pigeon on?`,
     options: [
       r`Variable-ratio`,
@@ -415,7 +415,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`The sunglasses end an aversive stimulus that is already present, which is escape; the sunscreen prevents the aversive event from happening at all, which is avoidance. The reversed option swaps these. Neither is punishment, because both behaviors are strengthened by removing or preventing something unpleasant.`,
   },
-  [r`After extinction and a rest period, the CR reappears weakly to the CS — a phenomenon called {{c1::spontaneous recovery}}.`]: {
+  [r`After extinction and a rest period, the CR reappears weakly to the CS: a phenomenon called {{c1::spontaneous recovery}}.`]: {
     question: r`On Monday a dog's salivation to a buzzer is extinguished until it no longer responds at all. No sessions are held for two days. On Thursday the buzzer is sounded alone. What happens on the first trial, and what is it called?`,
     options: [
       r`Full salivation; spontaneous recovery`,
@@ -580,7 +580,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 3,
     explanation: r`Early Alzheimer's disease involves loss of acetylcholine-producing basal forebrain neurons along with hippocampal and entorhinal atrophy, so slowing acetylcholine breakdown partly makes up for the loss. Dopamine neuron loss in the substantia nigra is the pattern of Parkinson's disease, and loss of GABA neurons in the caudate is Huntington's disease. Serotonin neurons are not the early target.`,
   },
-  [r`Loftus's 'smashed' vs 'hit' wording altered speed estimates and glass memories — the {{c1::misinformation}} effect, a failure of {{c2::source monitoring}}.`]: {
+  [r`Loftus's 'smashed' vs 'hit' wording altered speed estimates and glass memories: the {{c1::misinformation}} effect, a failure of {{c2::source monitoring}}.`]: {
     question: r`Witnesses watched a van roll into a gate at low speed with no visible damage. An investigator wants to avoid distorting their memories. Which question is most likely to raise speed estimates and create false memories of damage?`,
     options: [
       r`"How fast was the van going when it smashed into the gate?"`,

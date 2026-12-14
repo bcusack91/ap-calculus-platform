@@ -2,7 +2,7 @@
  {
   "topicSlug": "bc-exam-strategies-calcbc",
   "front": "On a BC series free-response question, what must you show to earn credit for a convergence claim?",
-  "back": "Name the test, verify its conditions using the actual terms of the series, then state the conclusion — e.g. 'By the ratio test $\\lim_{n \\to \\infty} |a_{n+1}/a_n| = 1/2 < 1$, so the series converges absolutely.' A bare answer with no named test scores zero.",
+  "back": "Name the test, verify its conditions using the actual terms of the series, then state the conclusion: e.g. 'By the ratio test $\\lim_{n \\to \\infty} |a_{n+1}/a_n| = 1/2 < 1$, so the series converges absolutely.' A bare answer with no named test scores zero.",
   "hint": "Name the test, check its conditions, state the conclusion."
  },
  {
@@ -13,7 +13,7 @@
  {
   "topicSlug": "review-connections-calcbc",
   "front": "$\\sum_{n=1}^\\infty \\dfrac{(-1)^n}{n}$ converges by:",
-  "back": "**Alternating series test (terms decreasing to 0)**\n\nAlternating, $1/n$ decreases to $0$ — AST applies. (Conditionally convergent.)"
+  "back": "**Alternating series test (terms decreasing to 0)**\n\nAlternating, $1/n$ decreases to $0$: AST applies. (Conditionally convergent.)"
  },
  {
   "topicSlug": "review-connections-calcbc",
@@ -33,7 +33,7 @@
  {
   "topicSlug": "review-connections-calcbc",
   "front": "Which topics appear on the AP Calculus BC exam but not on the AB exam?",
-  "back": "Integration by parts and partial fractions, improper integrals, Euler's method and logistic growth, arc length (for y = f(x) and for parametric curves), parametric/vector-valued and polar calculus, and all of sequences and series — convergence tests, alternating series, power series, Taylor/Maclaurin series, and the Lagrange error bound.",
+  "back": "Integration by parts and partial fractions, improper integrals, Euler's method and logistic growth, arc length (for y = f(x) and for parametric curves), parametric/vector-valued and polar calculus, and all of sequences and series: convergence tests, alternating series, power series, Taylor/Maclaurin series, and the Lagrange error bound.",
   "hint": "Units 9 and 10 are BC-only; Units 6 to 8 add a few BC-only topics."
  }
 ]

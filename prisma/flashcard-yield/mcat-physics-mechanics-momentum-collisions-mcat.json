@@ -78,8 +78,8 @@
   "why": "Explosion: opposite momenta and KE gained from stored energy"
  },
  {
-  "front": "Angular velocity relates to linear velocity by:",
-  "fp": "6e748ce92053",
+  "front": "What equation relates angular velocity to linear velocity?",
+  "fp": "12c6583c096a",
   "yield": "LOW",
   "why": "Angular kinematics v = r omega is off the AAMC outline"
  },
@@ -151,7 +151,7 @@
  },
  {
   "front": "How does the center of mass of an isolated system move?",
-  "fp": "b9f6e9c56732",
+  "fp": "6eb3512b3ac6",
   "yield": "HIGH",
   "why": "Isolated-system center of mass moves at constant velocity; on outline"
  },
@@ -186,8 +186,8 @@
   "why": "Fosbury flop center-of-mass trivia"
  },
  {
-  "front": "In a head-on elastic collision between equal masses, they:",
-  "fp": "d5441a6ec5de",
+  "front": "What happens to the velocities of two equal masses in a head-on elastic collision?",
+  "fp": "5e59dac6afca",
   "yield": "ULTRA_HIGH",
   "why": "Equal-mass elastic collision exchanges velocities; yearly discrete"
  },
@@ -211,7 +211,7 @@
  },
  {
   "front": "In an explosion or recoil that starts from rest, how do the two fragments' momenta compare?",
-  "fp": "e609a0b53460",
+  "fp": "6e4d2dfbe253",
   "yield": "ULTRA_HIGH",
   "why": "Explosion from rest: equal and opposite momenta; tested every year"
  },
@@ -228,8 +228,8 @@
   "why": "F = dp/dt general form of the second law; on outline"
  },
  {
-  "front": "Moment of inertia depends on:",
-  "fp": "1b50a7db5ca3",
+  "front": "What does an object's moment of inertia depend on?",
+  "fp": "972f73cb31ac",
   "yield": "LOW",
   "why": "Moment of inertia is off the AAMC outline"
  },
@@ -240,8 +240,8 @@
   "why": "Momentum unit equivalences with J s distractor; restates the units card"
  },
  {
-  "front": "Momentum units are:",
-  "fp": "fe4af221a7cf",
+  "front": "What are the SI units of momentum?",
+  "fp": "7be2e674101c",
   "yield": "HIGH",
   "why": "Momentum units kg m/s = N s; quick discrete"
  },
@@ -288,14 +288,14 @@
   "why": "90-degree separation in 2D equal-mass collisions is off-outline trivia"
  },
  {
-  "front": "Two objects collide and stick together. This is an example of:",
-  "fp": "1f3d44646447",
+  "front": "What type of collision occurs when two objects collide and stick together?",
+  "fp": "32e006382c3a",
   "yield": "LOW",
   "why": "Near-restatement of the perfectly inelastic definition card"
  },
  {
-  "front": "Two objects have equal kinetic energy but different masses. The heavier one has:",
-  "fp": "40c01bdb3a88",
+  "front": "Two objects have equal kinetic energy but different masses. How does the heavier object's momentum compare with the lighter object's?",
+  "fp": "257ba71646b8",
   "yield": "HIGH",
   "why": "Equal KE, heavier has more momentum; common comparison discrete"
  },

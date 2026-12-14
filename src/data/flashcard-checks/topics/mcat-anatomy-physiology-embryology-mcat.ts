@@ -36,7 +36,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`The solid ball is a morula, the hollow sphere is a blastula (blastocyst), three germ layers mark a gastrula, and fusing neural folds mark a neurula, so the order is P, R, Q, S. Orders that put Q before R place gastrulation before the blastula, the order starting with R puts the blastula before the morula, and the order ending in Q puts neurulation before gastrulation.`,
   },
-  [r`The primitive streak marks:`]: {
+  [r`What two developmental events does the appearance of the primitive streak mark?`]: {
     question: r`In a two-week embryo, a narrow groove appears on the epiblast surface along the midline at the caudal end, and epiblast cells begin moving down through it. What does the appearance of this groove tell an observer?`,
     options: [
       r`Neurulation has begun and the neural folds are about to fuse`,
@@ -58,7 +58,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`The nervous system comes from ectoderm, the same layer that forms the epidermis, hair and nails, so the marker appears in the epidermis. The brain is not mesodermal or endodermal, and the dermis is a mesodermal tissue even though it lies just under the ectodermal epidermis.`,
   },
-  [r`The inner cell mass of the blastocyst becomes:`]: {
+  [r`What does the inner cell mass of the blastocyst develop into?`]: {
     question: r`Fluorescent cells are injected into a mouse blastocyst and join only its inner cell mass. Assuming normal development, where should fluorescence be found at birth?`,
     options: [
       r`In the placental trophoblast, but not in the tissues of the pup's body`,
@@ -69,7 +69,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 3,
     explanation: r`The inner cell mass becomes the embryo proper, so its descendants populate the pup's body. The placental contribution of the conceptus comes from the trophoblast, the outer layer of the blastocyst, so answers that place the label there confuse the two lineages. Embryonic cells do not become maternal uterine lining.`,
   },
-  [r`Conjoined twins result from:`]: {
+  [r`What developmental event causes conjoined twins?`]: {
     question: r`Twins are born joined at the chest and share a single liver. Which account of their origin is correct?`,
     options: [
       r`Two embryos from separate eggs implanted close together and fused`,
@@ -80,7 +80,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 1,
     explanation: r`Conjoined twins come from a single embryo whose division starts very late (after about day 13) and is left incomplete, so the twins share tissue. They are not two separate embryos that fused, an early split gives two fully separate twins, and fertilization by two sperm gives a nonviable triploid zygote.`,
   },
-  [r`The notochord induces:`]: {
+  [r`Which tissue does the notochord induce, and what structure does that tissue form?`]: {
     question: r`A second notochord is grafted just beneath the ectoderm on the flank of an early host embryo, where the ectoderm would normally become skin. What is the most likely fate of the ectoderm lying directly over the graft?`,
     options: [
       r`It thins out and forms extra epidermis`,
@@ -91,7 +91,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 2,
     explanation: r`The notochord signals the ectoderm above it to become neural plate, so competent ectoderm over a grafted notochord forms an extra neural plate. Forming epidermis is what that ectoderm does without the signal. The notochord does not turn ectoderm into mesoderm or into more notochord.`,
   },
-  [r`Cleavage is characterized by:`]: {
+  [r`What happens to cell number and cell size during cleavage in the early embryo?`]: {
     question: r`A zygote has volume V. It goes through three rounds of cleavage inside its zona pellucida. About how many cells are present, and what is the approximate volume of each?`,
     options: [
       r`8 cells, each about V/8`,

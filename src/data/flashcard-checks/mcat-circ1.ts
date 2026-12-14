@@ -422,7 +422,7 @@ export const checks: Record<string, CardCheck> = {
     question: r`Three loads of 8 Ω, 8 Ω and 4 Ω share the same two terminals. A student adds 1/8 + 1/8 + 1/4, gets 0.50, and is about to write that down as the final result. What should be written instead?`,
     options: [r`20 Ω`, r`4.0 Ω`, r`2.0 Ω`, r`0.50 Ω`],
     correctAnswer: 2,
-    explanation: r`The sum of the reciprocals is 1/R_eq, so it still has to be inverted: 1 ÷ 0.50 = 2.0 Ω. Reporting 0.50 Ω stops one step early, 20 Ω adds the resistances as if in series, and 4.0 Ω is just the smallest branch, which a parallel group must come out below.`,
+    explanation: r`The sum of the reciprocals is 1/$R_{\text{eq}}$, so it still has to be inverted: 1 ÷ 0.50 = 2.0 Ω. Reporting 0.50 Ω stops one step early, 20 Ω adds the resistances as if in series, and 4.0 Ω is just the smallest branch, which a parallel group must come out below.`,
   },
   [r`What quick check catches a wrong $R_{eq}$?`]: {
     question: r`Four results are written in a student's notes. Which one must contain a mistake?`,

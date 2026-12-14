@@ -1,7 +1,7 @@
 [
  {
   "front": "A table shows $f(x) \\to 2$ as $x \\to 3^-$ and $f(x) \\to 5$ as $x \\to 3^+$. What is $\\lim_{x \\to 3} f(x)$?",
-  "fp": "82899a6de6bf",
+  "fp": "167187b05ac0",
   "yield": "HIGH",
   "why": "CED 1.4 one-sided values disagree, DNE"
  },

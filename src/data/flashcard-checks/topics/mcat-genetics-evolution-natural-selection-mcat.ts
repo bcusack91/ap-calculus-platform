@@ -62,31 +62,31 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 1,
     explanation: r`Carriers hold 198 of the 200 copies, or 99%, and carriers are phenotypically normal, so selection only reaches the 2 copies in the homozygote. The other figures miscount the copies; the key point is that selection acts on the homozygous phenotype and almost all copies are hidden in heterozygotes.`,
   },
-  [r`Hardy-Weinberg equilibrium requires all of the following EXCEPT:`]: {
+  [r`Besides no mutation, no gene flow, random mating, and a large population, which force must be absent for Hardy-Weinberg equilibrium?`]: {
     question: r`A very large, isolated population mates at random and has a negligible mutation rate. Over 20 generations the frequency of allele A climbs steadily from 0.3 to 0.5. Which Hardy-Weinberg assumption is most likely being violated?`,
     options: [r`The assumption that mates pair without regard to genotype`, r`The assumption that no migrants enter from other populations`, r`The assumption that the population is too large for drift`, r`The assumption that no genotype has a survival advantage`],
     correctAnswer: 3,
     explanation: r`With isolation, random mating, large size and no mutation all stated, the only remaining cause of a steady directional change in allele frequency is natural selection. Random mating, absence of migration and large size are described as holding, so those assumptions are not the ones broken.`,
   },
-  [r`Frequency-dependent selection means fitness depends on:`]: {
+  [r`In frequency-dependent selection, what does a phenotype's fitness depend on?`]: {
     question: r`A scale-eating fish has left-mouthed and right-mouthed forms. Prey fish learn to guard the side attacked by whichever form is more common. In a year when left-mouthed fish make up only 30% of the population, what is expected?`,
     options: [r`Left-mouthed fish have lower fitness and fall in frequency`, r`Both forms have equal fitness and their frequencies stay fixed`, r`Left-mouthed fish have higher fitness and rise in frequency`, r`Right-mouthed fish have higher fitness and reach fixation`],
     correctAnswer: 2,
     explanation: r`Fitness here depends on how common a form is: prey guard against the common right-mouthed form, so the rare left-mouthed form feeds better and increases. The advantage fades as it becomes common, which is why neither form declines to loss or reaches fixation and the fitnesses are not equal at 30%.`,
   },
-  [r`Group selection is controversial because:`]: {
+  [r`Why is group selection controversial among evolutionary biologists?`]: {
     question: r`A colony of microbes secretes a costly enzyme that frees nutrients for every cell nearby, so colonies of producers grow well. A mutant that makes no enzyme arises inside one such colony. What is the expected outcome within that colony?`,
     options: [r`The mutant spreads, since it shares the benefit at no cost`, r`The mutant is lost, since selection favors the group's good`, r`The mutant is lost, since producers outgrow it in the colony`, r`The mutant spreads, since the enzyme poisons producer cells`],
     correctAnswer: 0,
     explanation: r`Inside the colony the mutant gets the nutrients without paying to make the enzyme, so individual selection favors it quickly, which is why group-benefit explanations are doubted. Selection does not act for the good of the group, producers do not outgrow a free rider beside them, and the enzyme is costly rather than poisonous.`,
   },
-  [r`Artificial selection differs from natural selection in that humans:`]: {
+  [r`How does artificial selection differ from natural selection in the role humans play?`]: {
     question: r`Researchers allowed only the tamest 10% of captive foxes to breed in each generation, and after 40 generations the foxes behaved much like dogs. Which feature makes this artificial rather than natural selection?`,
     options: [r`People decided which trait determined who bred`, r`The foxes were housed in cages rather than wild`, r`The change took decades rather than millennia`, r`The trait involved behavior rather than anatomy`],
     correctAnswer: 0,
     explanation: r`Artificial selection is defined by the selecting agent: humans chose tameness as the trait that earned reproduction. Captivity, speed and the kind of trait do not define it, since natural selection can also act in captivity, act quickly, and act on behavior.`,
   },
-  [r`Sympatric speciation occurs:`]: {
+  [r`How does sympatric speciation occur with respect to geography?`]: {
     question: r`Two forms of a stick insect live on two shrub species that grow intermixed on one hillside, and the forms rarely interbreed. A researcher proposes that they diverged by sympatric speciation. Which finding would most undermine that proposal?`,
     options: [r`The forms diverged while confined to separate valleys`, r`The forms prefer to rest and feed on different shrubs`, r`The forms mate mainly on the shrub they grew up on`, r`The forms differ in color to match their own shrubs`],
     correctAnswer: 0,
@@ -110,7 +110,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 2,
     explanation: r`Distantly related mammals arriving at the same gliding form under similar pressures is convergence, giving analogous membranes. One ancestor producing many different descendant forms is divergence. Swapping the labels reverses which pattern starts from separate ancestors and which starts from a shared one.`,
   },
-  [r`The biological species concept defines species by {{c1::reproductive isolation}} — a criterion inapplicable to asexual taxa and fossils.`]: {
+  [r`The biological species concept defines species by {{c1::reproductive isolation}}; a criterion inapplicable to asexual taxa and fossils.`]: {
     question: r`Bird populations A and B look almost identical but never interbreed where their ranges overlap. Populations C and D look very different but interbreed freely and produce fertile offspring. Under the biological species concept, how are they classified?`,
     options: [r`A and B are a single species; C and D are separate species`, r`A and B are a single species; C and D are a single species`, r`A and B are separate species; C and D are separate species`, r`A and B are separate species; C and D are a single species`],
     correctAnswer: 3,
@@ -194,7 +194,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 2,
     explanation: r`Mating and sperm transfer succeed, but the gametes never fuse, so this is gametic isolation and no zygote forms. Mechanical isolation would block sperm transfer, behavioral isolation would block courtship, and hybrid inviability requires a zygote that then fails.`,
   },
-  [r`Mechanical isolation means {{c1::reproductive structures are physically incompatible}} — mismatched genitalia or flower architectures.`]: {
+  [r`Mechanical isolation means {{c1::reproductive structures are physically incompatible}}; mismatched genitalia or flower architectures.`]: {
     question: r`One snail population has shells that coil to the left and another has shells that coil to the right. Snails from the two populations court each other, but because their bodies are mirror images their genital openings cannot be brought together. Which barrier is this?`,
     options: [r`Behavioral isolation, since courtship signals go unrecognized`, r`Gametic isolation, since the sperm cannot bind to the egg`, r`Mechanical isolation, since the body structures do not fit`, r`Temporal isolation, since the forms breed at different times`],
     correctAnswer: 2,
@@ -242,7 +242,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`Inclusive fitness adds the direct component (own offspring) to the indirect component (relatives' extra offspring weighted by relatedness), so Y scores 2 + 2 = 4 against X's 3. Counting only own offspring ignores the indirect part, adding 4 unweighted ignores relatedness, and using only 0.5 × 4 leaves out Y's own offspring.`,
   },
-  [r`Evolutionary fitness is defined strictly as {{c1::relative reproductive success — allele contribution to the next generation}}.`]: {
+  [r`Evolutionary fitness is defined strictly as {{c1::relative reproductive success; allele contribution to the next generation}}.`]: {
     question: r`In year 1, a genotype of beetle averages 4 surviving offspring while the other genotypes average 2. In year 5 it still averages 4, but the other genotypes now average 8. What has happened to this genotype's evolutionary fitness?`,
     options: [r`It held, because its own offspring number did not change`, r`It fell, because fitness is measured against other genotypes`, r`It rose, because the population as a whole now grows faster`, r`It held, because its survival to adulthood did not change`],
     correctAnswer: 1,
@@ -296,7 +296,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 1,
     explanation: r`Allopatric speciation starts with geographic separation that blocks gene flow, and long-distance dispersal to an island does that. Polyploidy, a host shift and a change in mate preference all occur within the same forest, so they are routes to sympatric speciation instead.`,
   },
-  [r`Speciation without geographic separation is {{c1::sympatric speciation}} — via polyploidy, host or habitat shifts, or strong sexual selection.`]: {
+  [r`Speciation without geographic separation is {{c1::sympatric speciation}}; via polyploidy, host or habitat shifts, or strong sexual selection.`]: {
     question: r`Consider three cases: a tetraploid plant arising in a meadow of diploids, an insect race shifting to a new host tree in the same forest, and females in one lake diverging in which male color they prefer. What do these routes to speciation have in common?`,
     options: [r`Gene flow is cut by a physical barrier between two areas`, r`Gene flow continues while drift alone splits the species`, r`Gene flow is cut only after the populations move apart`, r`Gene flow is cut by a biological barrier within one area`],
     correctAnswer: 3,

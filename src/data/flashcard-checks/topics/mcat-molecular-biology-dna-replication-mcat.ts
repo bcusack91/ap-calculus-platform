@@ -118,7 +118,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 2,
     explanation: r`DNA content rises from the G1 amount to twice that amount only while the genome is being copied, which is S phase, so an in-between value means replication is under way. A G1 cell would have exactly the starting amount. G2 and M cells have finished replication and hold exactly twice the G1 amount until the cell divides.`,
   },
-  [r`Cancer cells characteristically show:`]: {
+  [r`Which growth-control mechanisms do cancer cells characteristically lose?`]: {
     question: r`Two cell lines are grown in dishes. Which observation would mark a line as cancerous instead of normal?`,
     options: [
       r`It stops dividing once neighbours touch it on every side`,
@@ -129,7 +129,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 3,
     explanation: r`Cancer cells lose contact inhibition, so they keep dividing and heap up after the dish surface is full. Stopping when touched on all sides is normal contact inhibition. Pausing after DNA damage is an intact checkpoint, which cancer cells typically lose. Stopping at short telomeres is the normal limit that cancer cells escape by turning telomerase back on.`,
   },
-  [r`Okazaki fragments are joined by:`]: {
+  [r`Which enzyme joins Okazaki fragments?`]: {
     question: r`In a cloning experiment the sticky ends of an insert have base-paired with a cut plasmid, but each junction still has a break in the sugar-phosphate backbone. Which enzyme, the same one that joins Okazaki fragments, must be added?`,
     options: [
       r`DNA ligase`,
@@ -140,7 +140,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`A break in the backbone between two correctly paired neighbouring nucleotides is a nick, and DNA ligase seals nicks, which is how it joins Okazaki fragments. Primase makes RNA primers and helicase separates strands, so neither forms the missing bond. Pol I replaces primers with DNA but leaves a nick behind for ligase.`,
   },
-  [r`Bacterial conjugation transfers DNA via:`]: {
+  [r`By what mechanism does bacterial conjugation transfer DNA?`]: {
     question: r`Gene transfer between two bacterial strains still happens when they are mixed in the presence of DNase. It stops when the strains are separated by a filter whose pores let viruses and free DNA through but hold back cells. Which process is responsible?`,
     options: [
       r`Transformation`,
@@ -173,7 +173,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 1,
     explanation: r`Making DNA from an RNA template is reverse transcription, and the enzyme, reverse transcriptase, is an RNA-dependent DNA polymerase. This is how a retrovirus such as HIV prepares its genome for integration. A DNA-dependent RNA polymerase is ordinary transcription. An RNA-dependent RNA polymerase copies RNA into RNA, and a DNA-dependent DNA polymerase is ordinary replication.`,
   },
-  [r`Origin licensing: {{c1::ORC}} marks eukaryotic origins, and MCM helicases are loaded in G1 — but firing waits until S phase.`]: {
+  [r`Origin licensing: {{c1::ORC}} marks eukaryotic origins, and MCM helicases are loaded in G1, but firing waits until S phase.`]: {
     question: r`Yeast cells are depleted of the origin recognition complex (ORC) before they enter G1. What is the first step of replication to fail?`,
     options: [
       r`MCM helicases fire too early, in the middle of G1`,
@@ -250,7 +250,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 1,
     explanation: r`The RNA must come out first, DNA then fills the space it leaves, and only when two DNA ends sit side by side can ligase make the last bond. Sealing before removal would lock RNA into the chromosome. Filling before removal is impossible because the primer still occupies the space, and sealing before filling would have to bridge a gap, which ligase cannot do.`,
   },
-  [r`Why is primase needed at all — what can it do that DNA polymerases cannot?`]: {
+  [r`Why is primase needed at all: what can it do that DNA polymerases cannot?`]: {
     question: r`A test tube holds a single-stranded circular DNA template, DNA polymerase, Mg²⁺ and all four dNTPs, yet no DNA is made. Which single addition lets synthesis begin?`,
     options: [
       r`A short oligonucleotide base-paired to the template`,
@@ -283,7 +283,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 1,
     explanation: r`PCNA is the sliding clamp, a ring around the DNA that tethers the polymerase so that it adds thousands of nucleotides per binding event. Without it the enzyme still works but dissociates after a short stretch. Catalysis itself does not depend on the clamp. Fidelity comes from base selection and proofreading, and no clamp lets a DNA polymerase start without a primer.`,
   },
-  [r`The clamp loader — {{c1::RFC in eukaryotes, the gamma complex in E. coli}} — uses ATP to open the clamp and place it at primer-template junctions.`]: {
+  [r`The clamp loader: {{c1::RFC in eukaryotes, the gamma complex in E. coli}}: uses ATP to open the clamp and place it at primer-template junctions.`]: {
     question: r`A long circular human DNA template carries an annealed primer. Pol delta and PCNA are added, but PCNA never ends up around the DNA and synthesis is not processive. Which addition fixes this?`,
     options: [
       r`RFC with ATP`,
@@ -327,7 +327,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 2,
     explanation: r`Ligase first attaches AMP to itself, then moves the AMP onto the 5'-phosphate at the nick, and the 3'-OH attacks that activated phosphate to make the bond. With no 5'-phosphate there is nothing to activate, so the nick stays open. AMP is not put on the 3'-OH, base pairing alone gives no phosphate to join, and the attacking group is the 3'-OH, not a 3'-phosphate.`,
   },
-  [r`The lagging-strand template loops back through the replisome — the {{c1::trombone}} model — so both polymerases travel with one fork.`]: {
+  [r`The lagging-strand template loops back through the replisome: the {{c1::trombone}} model, so both polymerases travel with one fork.`]: {
     question: r`In the trombone model of the replisome, a loop of DNA at the fork grows steadily and is then let go, again and again. What does each letting-go of the loop correspond to?`,
     options: [
       r`The finishing of one RNA primer on the leading strand`,

@@ -13,13 +13,13 @@
  },
  {
   "front": "What is external vs. internal validity?",
-  "fp": "e3d13c321ba8",
+  "fp": "6171f16ac92b",
   "yield": "HIGH",
   "why": "Internal vs external validity (generalizability) is commonly tested in P/S"
  },
  {
   "front": "What is recall bias and which design is vulnerable?",
-  "fp": "8a0b9da475f2",
+  "fp": "bbf4b0889308",
   "yield": "HIGH",
   "why": "Recall bias in case-control designs is a standard bias question"
  },
@@ -37,7 +37,7 @@
  },
  {
   "front": "What is the placebo effect?",
-  "fp": "46962b7fffa4",
+  "fp": "253d19d29463",
   "yield": "HIGH",
   "why": "Placebo effect and its control by blinding recur in passage design questions"
  },

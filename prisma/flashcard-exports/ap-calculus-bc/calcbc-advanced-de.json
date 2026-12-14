@@ -53,7 +53,7 @@
  {
   "topicSlug": "logistic-models-calcbc",
   "front": "The logistic differential equation is $\\dfrac{dP}{dt} = kP\\!\\left(1 - \\dfrac{P}{L}\\right)$. The carrying capacity is:",
-  "back": "**$L$**\n\nIn the logistic model dP/dt = kP(1 − P/L), L is the carrying capacity — the maximum sustainable population."
+  "back": "**$L$**\n\nIn the logistic model dP/dt = kP(1 − P/L), L is the carrying capacity: the maximum sustainable population."
  },
  {
   "topicSlug": "logistic-models-calcbc",

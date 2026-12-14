@@ -63,7 +63,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 3,
     explanation: r`A cell that makes a single cell type is unipotent, and a cell limited to one family of related types, such as the blood lineages, is multipotent. Pluripotent cells can form any cell of the body and totipotent cells can also form placenta, so neither label fits a cell restricted to blood.`,
   },
-  [r`Pluripotent stem cells can form:`]: {
+  [r`Which cell types can pluripotent stem cells form, and which tissue can they not form?`]: {
     question: r`A laboratory grows a pluripotent embryonic stem cell line taken from the inner cell mass of a blastocyst. Which cell type should the line NOT be expected to produce?`,
     options: [
       r`Trophoblast cells of the placenta`,
@@ -239,7 +239,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 3,
     explanation: r`Blood flows from high to low pressure, so it moves from the left ventricle (90 mmHg) to the right (30 mmHg), reflecting the low resistance of the pulmonary circuit. Oxygenated blood is simply sent around the lungs again, so there is no cyanosis. A right-to-left shunt appears only if pulmonary resistance later rises above systemic resistance.`,
   },
-  [r`Indomethacin closes a patent ductus arteriosus by blocking {{c1::prostaglandin}} synthesis, while prostaglandin E1 holds it open.`]: {
+  [r`Indomethacin closes a patent ductus arteriosus by blocking {{c1::prostaglandin}} synthesis, while an infusion of the same mediator holds it open.`]: {
     question: r`A woman takes high doses of an NSAID that inhibits cyclooxygenase during the last weeks of pregnancy. Which risk to the fetus follows most directly from the drug's mechanism?`,
     options: [
       r`Early closure of the ductus arteriosus before birth`,

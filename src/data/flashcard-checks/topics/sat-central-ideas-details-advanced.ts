@@ -47,7 +47,7 @@ Which choice best states the main idea of the text?`,
     correctAnswer: 3,
     explanation: r`The text describes two results, a dry center and newly flooded farms, and recommends nothing. The remove-the-levee option adds advice: there is no "should" in the text, so there is none in the answer. The failed option contradicts the four floods the levee withstood, and the never-flooded option is a detail.`,
   },
-  [r`A choice is 100% verifiable from the passage — every word supported. Why can it still be wrong on a main-idea question?`]: {
+  [r`A choice is 100% verifiable from the passage: every word supported. Why can it still be wrong on a main-idea question?`]: {
     question: r`Honeybees placed in almond orchards raise the crop, as growers have long known. A field study found that the gain was twice as large where wild bees were also present, because wild bees make honeybees move between rows more often. The hired hives, the authors conclude, work best with help.
 
 Which choice best states the main idea of the text?`,
@@ -88,7 +88,7 @@ Which statement, made before reading the options, best puts both halves of the t
     correctAnswer: 3,
     explanation: r`"A different matter" marks the turn, with a confirmed saving before it and a cost after it, and the reader should hold both before looking at options. The saves-water statement stops at the turn, and the salt statement keeps only what follows it. The failed statement contradicts the 40 percent cut.`,
   },
-  [r`A fix improves the measured location but the problem moves — off the books, to the next street, offshore. What's the main idea, and what are the traps?`]: {
+  [r`A fix improves the measured location but the problem moves: off the books, to the next street, offshore. What's the main idea, and what are the traps?`]: {
     question: r`After a town banned parking on its main street, cars parked there fell to zero and the council declared congestion solved. A count on the four side streets found them holding nearly as many extra cars as the main street had lost; in the district as a whole, parked cars were down 5 percent.
 
 Which choice best states the main idea of the text?`,

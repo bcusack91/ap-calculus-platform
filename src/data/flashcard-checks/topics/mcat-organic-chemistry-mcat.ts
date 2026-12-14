@@ -56,7 +56,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 1,
     explanation: r`The carboxylate's negative charge is delocalized over two equivalent oxygens, so each C–O bond is the same and has about 1.5 bond order, intermediate in length. One short and one long bond describes a single resonance drawing, not the real ion. Two full double bonds or two full single bonds would not match the delocalized structure.`,
   },
-  [r`Markovnikov's rule states that in HX addition to an alkene:`]: {
+  [r`According to Markovnikov's rule, where does H add in HX addition to an alkene?`]: {
     question: r`1-Methylcyclohexene is treated with HCl. What is the major product?`,
     options: [r`1-chloro-1-methylcyclohexane`, r`1-chloro-2-methylcyclohexane`, r`(chloromethyl)cyclohexane`, r`1,2-dichloro-1-methylcyclohexane`],
     correctAnswer: 0,
@@ -68,13 +68,13 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 2,
     explanation: r`Silica is polar and holds polar compounds back, so the least polar compound, the hydrocarbon naphthalene, elutes first. 1-Naphthol, 1-naphthylamine and 1-naphthoic acid all hydrogen bond to the silica surface and are retained longer, with the carboxylic acid usually held the longest.`,
   },
-  [r`A racemic mixture:`]: {
+  [r`What is the composition and optical activity of a racemic mixture?`]: {
     question: r`Pure (R)-limonene has a specific rotation of +120°. A chemist mixes 2.0 g of (R)-limonene with 2.0 g of (S)-limonene. What is observed for the mixture?`,
     options: [r`0° rotation, and the two components have unequal boiling points`, r`+60° rotation, and the two components have equal boiling points`, r`+120° rotation, and the two components have equal boiling points`, r`0° rotation, and the two components have equal boiling points`],
     correctAnswer: 3,
     explanation: r`Equal amounts of two enantiomers form a racemic mixture: the +120° and −120° contributions cancel to 0°, and enantiomers share all achiral physical properties such as boiling point. Unequal boiling points would describe diastereomers. +60° treats the (S) form as merely diluting the sample, and +120° ignores it altogether.`,
   },
-  [r`An ester results from a carboxylic acid plus:`]: {
+  [r`What does a carboxylic acid react with to form an ester?`]: {
     question: r`A flavor chemist wants to make 3-methylbutyl acetate (banana oil) by Fischer esterification. Which pair of reactants, with an acid catalyst, is needed?`,
     options: [r`3-methylbutanoic acid and methanol`, r`acetic acid and 3-methylbutan-1-ol`, r`acetic acid and 3-methylbutanal`, r`acetic acid and 3-methylbutan-1-amine`],
     correctAnswer: 1,

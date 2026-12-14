@@ -45,7 +45,7 @@ export const checks: Record<string, CardCheck> = {
     explanation: r`The distance triples, so the intensity falls by $3^{2} = 9$: $180/9 = 20$ units. The value 60 divides by 3, treating the relationship as a simple inverse. The values 540 and 1,620 multiply by 3 and by 9, as if intensity grew with distance.`,
   },
   [r`What common values are worth memorizing for estimation?`]: {
-    question: r`A ball is dropped from rest from a height of 10 m. Using $v = \sqrt{2gh}$ with $g \approx 10\ m/s^{2}$, its speed just before landing is closest to:`,
+    question: r`A ball is dropped from rest from a height of 10 m. Using $v = \sqrt{2gh}$ with $g \approx 10\ \text{m/s}^{2}$, its speed just before landing is closest to:`,
     options: [r`10 m/s`, r`20 m/s`, r`14 m/s`, r`17 m/s`],
     correctAnswer: 2,
     explanation: r`$v = \sqrt{2\times10\times10} = \sqrt{200} = 10\sqrt{2} \approx 10\times1.41 = 14$ m/s. The value 10 m/s leaves out the factor of 2 under the root, 20 m/s doubles 10 instead of multiplying by $\sqrt{2}$, and 17 m/s uses $\sqrt{3} \approx 1.73$ in place of $\sqrt{2}$.`,

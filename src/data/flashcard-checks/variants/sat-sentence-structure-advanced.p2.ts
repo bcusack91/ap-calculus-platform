@@ -10,7 +10,7 @@ const r = String.raw
 const STEM = 'Which choice completes the text so that it conforms to the conventions of Standard English?'
 
 export const variants: Record<string, CardCheckVariants> = {
-  [r`'Since the quota was introduced in 2012, the stock ___' — which tense?`]: {
+  [r`'Since the quota was introduced in 2012, the stock ___': which tense?`]: {
     kind: 'concept',
     more: [
       {
@@ -187,7 +187,7 @@ export const variants: Record<string, CardCheckVariants> = {
       },
     ],
   },
-  [r`'Not only for X but also ___' / 'less for X than ___' — what must follow the second half?`]: {
+  [r`'Not only for X but also ___' / 'less for X than ___': what must follow the second half?`]: {
     kind: 'concept',
     more: [
       {

@@ -24,12 +24,6 @@
   "why": "Microscope resolution and size numerics not on the AAMC outline"
  },
  {
-  "front": "Alternative splicing allows one gene to:",
-  "fp": "ac286f33ee45",
-  "yield": "MEDIUM",
-  "why": "Alternative splicing is core but belongs to gene expression and is served there"
- },
- {
   "front": "An assay labels cells that expose phosphatidylserine yet still exclude a membrane-impermeant dye. What is being measured, and why is it not necrosis?",
   "fp": "864e80d337cc",
   "yield": "HIGH",
@@ -73,13 +67,13 @@
  },
  {
   "front": "Collagen has {{c1::glycine}} at every third residue; proline and lysine hydroxylation requires {{c2::vitamin C}}, explaining scurvy.",
-  "fp": "e629e7a5ba4e",
+  "fp": "93db9e271f44",
   "yield": "HIGH",
   "why": "Collagen Gly repeat and vitamin C hydroxylation (scurvy) is a frequently tested example"
  },
  {
   "front": "Compare adherens junctions and desmosomes: adhesion molecule and cytoskeletal partner for each.",
-  "fp": "a385cdb07bfb",
+  "fp": "1d17c6195e22",
   "yield": "HIGH",
   "why": "Adherens junction to actin vs desmosome to keratin is commonly tested junction content"
  },
@@ -120,12 +114,6 @@
   "why": "Keratin 5/14 disease genetics is trivia-grade"
  },
  {
-  "front": "Gap junctions permit:",
-  "fp": "8c95695f9c44",
-  "yield": "ULTRA_HIGH",
-  "why": "Gap junction function and cardiac coupling is tested every year"
- },
- {
   "front": "Give three hallmarks that distinguish apoptosis from necrosis.",
   "fp": "6b88d44978cd",
   "yield": "ULTRA_HIGH",
@@ -138,12 +126,6 @@
   "why": "Gram-positive vs gram-negative wall structure appears on essentially every exam"
  },
  {
-  "front": "Homologous chromosomes differ from sister chromatids in that homologs:",
-  "fp": "618c72a1f173",
-  "yield": "ULTRA_HIGH",
-  "why": "Homolog vs sister chromatid is a foundational distinction tested every year"
- },
- {
   "front": "How do gap junctions form, and what passes through them?",
   "fp": "af6fdad76566",
   "yield": "MEDIUM",
@@ -151,7 +133,7 @@
  },
  {
   "front": "How does asymmetric division let a tissue both keep its stem cells and produce differentiated cells?",
-  "fp": "0f613ff39185",
+  "fp": "dd9508523e9c",
   "yield": "MEDIUM",
   "why": "Asymmetric stem cell division is a secondary concept"
  },
@@ -181,7 +163,7 @@
  },
  {
   "front": "In prokaryotes, where do the electron transport chain and ATP synthase operate, given the absence of mitochondria?",
-  "fp": "862eba9a6c78",
+  "fp": "d54ea8910317",
   "yield": "ULTRA_HIGH",
   "why": "Prokaryotic ETC and ATP synthase on the plasma membrane is a yearly distinction"
  },
@@ -199,7 +181,7 @@
  },
  {
   "front": "Intermediate filament typing: {{c1::keratins}} in epithelia, {{c2::vimentin}} in mesenchymal cells, desmin in muscle, GFAP in astrocytes, lamins in the nucleus.",
-  "fp": "4a207a5f70d7",
+  "fp": "e3527f3fb536",
   "yield": "LOW",
   "why": "Intermediate filament typing by tissue is trivia-grade naming"
  },
@@ -240,12 +222,6 @@
   "why": "Contact inhibition and anchorage dependence are classic transformation criteria in passages"
  },
  {
-  "front": "Order the secretory pathway correctly:",
-  "fp": "fd76ee0c7b46",
-  "yield": "ULTRA_HIGH",
-  "why": "Secretory pathway order is tested every year"
- },
- {
   "front": "Outline the extrinsic (death receptor) apoptosis pathway.",
   "fp": "3f0cfe476063",
   "yield": "HIGH",
@@ -270,12 +246,6 @@
   "why": "Coupled transcription-translation in prokaryotes is tested every administration"
  },
  {
-  "front": "Prokaryotes lack:",
-  "fp": "5a96582bbbba",
-  "yield": "ULTRA_HIGH",
-  "why": "Prokaryotes lacking a nucleus is foundational"
- },
- {
   "front": "Prokaryotic ribosomes are {{c1::70S}} (30S + 50S subunits); eukaryotic cytosolic ribosomes are {{c2::80S}} (40S + 60S).",
   "fp": "fd2b91463745",
   "yield": "ULTRA_HIGH",
@@ -289,7 +259,7 @@
  },
  {
   "front": "Tight junctions, built from {{c1::claudins and occludins}}, seal the paracellular path and fence apical proteins from the {{c2::basolateral}} domain.",
-  "fp": "84ac636d31fc",
+  "fp": "09043c0b9ba2",
   "yield": "ULTRA_HIGH",
   "why": "Tight junctions sealing the paracellular path is core junction content; protein names extra"
  },
@@ -313,7 +283,7 @@
  },
  {
   "front": "What does the Golgi apparatus do?",
-  "fp": "7bd3bb2de329",
+  "fp": "b3e5edae143c",
   "yield": "ULTRA_HIGH",
   "why": "Golgi function is tested every administration"
  },
@@ -331,7 +301,7 @@
  },
  {
   "front": "What is the 9+2 arrangement?",
-  "fp": "222abed8bf34",
+  "fp": "385db2d129d3",
   "yield": "HIGH",
   "why": "9+2 axoneme is a standard discrete fact"
  },
@@ -355,15 +325,9 @@
  },
  {
   "front": "Where is pseudostratified ciliated columnar epithelium found, and what makes it pseudo-stratified?",
-  "fp": "83830c73098e",
+  "fp": "5f154954b237",
   "yield": "MEDIUM",
   "why": "Pseudostratified epithelium is secondary histology detail"
- },
- {
-  "front": "Which antibiotic targets the bacterial 30S ribosomal subunit?",
-  "fp": "7d443a3be405",
-  "yield": "MEDIUM",
-  "why": "Tetracycline 30S target belongs to antimicrobials; secondary here"
  },
  {
   "front": "Which cytoskeletal filament has no polarity and no motor proteins, and what does it do instead?",
@@ -372,14 +336,8 @@
   "why": "Intermediate filaments being apolar with no motors is a commonly tested distinction"
  },
  {
-  "front": "Which membrane is impermeable to most ions, creating the proton gradient?",
-  "fp": "1130ce7c51d5",
-  "yield": "ULTRA_HIGH",
-  "why": "Inner mitochondrial membrane impermeability drives the proton gradient; tested every year"
- },
- {
   "front": "Which organelles have a double membrane?",
-  "fp": "b9598f3ce05d",
+  "fp": "765cb1e2cd0e",
   "yield": "HIGH",
   "why": "Double-membrane organelles is a standard discrete fact"
  },
@@ -409,7 +367,7 @@
  },
  {
   "front": "Why does loss of E-cadherin promote metastasis?",
-  "fp": "2f042a5a431b",
+  "fp": "27790d1e1977",
   "yield": "MEDIUM",
   "why": "E-cadherin loss and EMT is an applied second step of the junction concept"
  }

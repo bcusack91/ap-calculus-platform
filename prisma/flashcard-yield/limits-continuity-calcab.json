@@ -1,7 +1,7 @@
 [
  {
-  "front": "\"Limit equals $+\\infty$\" — does the limit exist?",
-  "fp": "f1b7da8d6524",
+  "front": "\"Limit equals $+\\infty$\": does the limit exist?",
+  "fp": "a7dc8d2b6fe8",
   "yield": "MEDIUM",
   "why": "Infinite limit does not exist; restatement"
  },
@@ -66,8 +66,8 @@
   "why": "One-sided limit notation; notation only"
  },
  {
-  "front": "Rational function as $x \\to \\infty$ — degree(num) = degree(den)",
-  "fp": "800a11cdb5f4",
+  "front": "Rational function as $x \\to \\infty$: degree(num) = degree(den)",
+  "fp": "c0c7225ac7e7",
   "yield": "MEDIUM",
   "why": "Restates equal-degree rule"
  },

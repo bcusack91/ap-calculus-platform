@@ -2,7 +2,7 @@
  {
   "topicSlug": "lhopitals-rule",
   "front": "Can you apply L'Hôpital's Rule more than once in the same problem?",
-  "back": "Yes — recheck the form after each application. If $\\frac{f'}{g'}$ is still $\\frac{0}{0}$ or $\\frac{\\infty}{\\infty}$, differentiate again: $\\lim_{x\\to\\infty}\\frac{x^2}{e^x} = \\lim_{x\\to\\infty}\\frac{2x}{e^x} = \\lim_{x\\to\\infty}\\frac{2}{e^x} = 0$.",
+  "back": "Yes: recheck the form after each application. If $\\frac{f'}{g'}$ is still $\\frac{0}{0}$ or $\\frac{\\infty}{\\infty}$, differentiate again: $\\lim_{x\\to\\infty}\\frac{x^2}{e^x} = \\lim_{x\\to\\infty}\\frac{2x}{e^x} = \\lim_{x\\to\\infty}\\frac{2}{e^x} = 0$.",
   "hint": "0/0 or ∞/∞ → differentiate top and bottom"
  },
  {
@@ -20,7 +20,7 @@
  {
   "topicSlug": "lhopitals-rule",
   "front": "What is L'Hôpital's Rule?",
-  "back": "If $\\lim \\frac{f(x)}{g(x)}$ has indeterminate form $\\frac{0}{0}$ or $\\frac{\\infty}{\\infty}$, then $\\lim \\frac{f(x)}{g(x)} = \\lim \\frac{f'(x)}{g'(x)}$, provided that second limit exists. Differentiate numerator and denominator separately — do not use the quotient rule.",
+  "back": "If $\\lim \\frac{f(x)}{g(x)}$ has indeterminate form $\\frac{0}{0}$ or $\\frac{\\infty}{\\infty}$, then $\\lim \\frac{f(x)}{g(x)} = \\lim \\frac{f'(x)}{g'(x)}$, provided that second limit exists. Differentiate numerator and denominator separately: do not use the quotient rule.",
   "hint": "Take derivatives of top and bottom separately."
  },
  {
@@ -38,7 +38,7 @@
  {
   "topicSlug": "linearization-differentials-calcab",
   "front": "If $f$ is concave up near $x = a$, does the tangent line approximation overestimate or underestimate $f(x)$?",
-  "back": "Underestimate — a concave-up graph ($f'' > 0$) lies above its tangent line. If $f'' < 0$ (concave down), the tangent line lies above the curve, so $L(x)$ overestimates.",
+  "back": "Underestimate: a concave-up graph ($f'' > 0$) lies above its tangent line. If $f'' < 0$ (concave down), the tangent line lies above the curve, so $L(x)$ overestimates.",
   "hint": "f(a) + f'(a)(x - a)"
  },
  {
@@ -55,7 +55,7 @@
  {
   "topicSlug": "linearization-differentials-calcab",
   "front": "What is the linearization $L(x)$ of $f$ at $x = a$, and what is it used for?",
-  "back": "$L(x) = f(a) + f'(a)(x - a)$ — the tangent line at $a$. For $x$ near $a$, $f(x) \\approx L(x)$; equivalently, $dy = f'(a)\\,dx$ estimates the change $\\Delta y = f(x) - f(a)$.",
+  "back": "$L(x) = f(a) + f'(a)(x - a)$: the tangent line at $a$. For $x$ near $a$, $f(x) \\approx L(x)$; equivalently, $dy = f'(a)\\,dx$ estimates the change $\\Delta y = f(x) - f(a)$.",
   "hint": "The tangent line at $x = a$"
  },
  {

@@ -127,7 +127,7 @@
  },
  {
   "front": "Distinguish key psychological disorder categories (DSM).",
-  "fp": "474bf9a8071d",
+  "fp": "d0abfc949bb8",
   "yield": "MEDIUM",
   "why": "Broad DSM category survey; orientation rather than a tested point"
  },
@@ -157,7 +157,7 @@
  },
  {
   "front": "Distinguish the major theories of intelligence.",
-  "fp": "ff099a1d9640",
+  "fp": "cd5659ec78d0",
   "yield": "HIGH",
   "why": "Spearman g, Gardner, fluid vs crystallized are commonly asked; not served elsewhere"
  },
@@ -210,8 +210,8 @@
   "why": "Ego-dystonic obsessions with negative-reinforcement maintenance are askable OCD points"
  },
  {
-  "front": "In operant conditioning, negative reinforcement:",
-  "fp": "3b3bf0389da3",
+  "front": "In operant conditioning, what does negative reinforcement do?",
+  "fp": "224c8d9ebf68",
   "yield": "MEDIUM",
   "why": "Restates the four operant consequences card"
  },
@@ -247,7 +247,7 @@
  },
  {
   "front": "Match Piaget, Vygotsky, Erikson, and Kohlberg to the developmental theory each is known for.",
-  "fp": "641b1bdb8c63",
+  "fp": "aa2a72fe4b0d",
   "yield": "HIGH",
   "why": "Developmental theorist pairing is commonly asked; not served elsewhere for this deck"
  },
@@ -349,7 +349,7 @@
  },
  {
   "front": "What are the primacy and recency effects, the spacing effect, and the two types of interference?",
-  "fp": "f1a82b13058c",
+  "fp": "e2e7a7dd2b1d",
   "yield": "HIGH",
   "why": "Serial position, spacing, and interference are commonly tested; not served elsewhere"
  },

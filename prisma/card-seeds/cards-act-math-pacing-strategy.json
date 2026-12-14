@@ -2,81 +2,81 @@
  {
   "topicSlug": "act-math-pacing-strategy-act",
   "front": "First pass on ACT Math: you have read a question twice, or spent about 90 seconds, and still have no plan. What do you do?",
-  "back": "Bubble your best guess, circle the question number and move on. On the second pass, return to the circled questions, easiest first. A wrong answer costs nothing, so never leave a blank."
+  "back": "**Bubble your best guess, circle the question number and move on**\n\nA wrong answer costs nothing, so never leave a blank; return on the second pass."
  },
  {
   "topicSlug": "act-math-pacing-strategy-act",
   "front": "ACT Math gives 45 questions in 50 minutes. About how long is that per question, and which question should you have reached by minutes 19, 31 and 43?",
-  "back": "About 67 seconds per question ($3{,}000 \\div 45$). Checkpoints: question 20 by minute 19, question 30 by minute 31, question 40 by minute 43. The last third is the hardest, so bank time early."
+  "back": "**About 67 seconds each; question 20 by minute 19, 30 by minute 31, 40 by minute 43**\n\nThe last third is the hardest, so bank time early."
  },
  {
   "topicSlug": "act-math-pacing-strategy-act",
   "front": "A rectangle problem asks for the area, and the width and length you find on the way are both answer choices. How do you avoid the partial answer?",
-  "back": "Underline exactly what is asked before you solve, and reread it before you bubble. Wrong choices are often correct numbers that answer a different question. Watch the wording too: 'how many more' asks for a difference, 'how many remain' asks for what is left."
+  "back": "**Underline exactly what is asked, and reread it before you bubble**\n\nWrong choices are often correct numbers, like the width or length, that answer a different question."
  },
  {
   "topicSlug": "act-math-pacing-strategy-act",
   "front": "The question gives $3x + 1 = 13$ and asks for the value of $3x - 5$. Do you solve for $x$?",
-  "back": "No. Work toward the expression asked: subtract 6 from both sides, so $3x - 5 = 7$. Likewise $4a + 10b = 30$ gives $2a + 5b = 15$, and $x^2 - y^2 = (x + y)(x - y)$. The trap is stopping at $x$ when the question wants something else."
+  "back": "**No: subtract 6 from both sides to get $3x - 5 = 7$**\n\nWork toward the expression asked; stopping at $x = 4$ is the trap."
  },
  {
   "topicSlug": "act-math-pacing-strategy-act",
   "front": "1 yard = 3 feet. How many square feet are in 1 square yard, and how many cubic feet are in 1 cubic yard?",
-  "back": "9 square feet and 27 cubic feet. Lengths convert by the factor, areas by the factor squared, volumes by the factor cubed. Compare the units given with the units asked for and convert before you compute."
+  "back": "**9 square feet and 27 cubic feet**\n\nAreas convert by the factor squared, volumes by the factor cubed."
  },
  {
   "topicSlug": "act-math-pacing-strategy-act",
   "front": "A question asks which choice is NOT a solution (or uses EXCEPT or LEAST). How do you work it, and what is the trap?",
-  "back": "Circle the word, then test every choice: three pass the test and the answer is the one that fails. The trap is stopping at the first choice that works, which answers the question as if the NOT were missing."
+  "back": "**Circle the word, test every choice, and pick the one that fails**\n\nThe trap is stopping at the first choice that works, as if the NOT were missing."
  },
  {
   "topicSlug": "act-math-pacing-strategy-act",
   "front": "The choices are plain numbers and the question asks for one value, such as how many adult tickets were sold. What is the backsolving method?",
-  "back": "Label what the choices stand for, then start with a middle value and run it through EVERY condition in the problem. If it fails, decide whether you need a bigger or a smaller value; one test often removes two choices."
+  "back": "**Label what the choices mean, start with a middle value, and run it through EVERY condition**\n\nIf it fails, decide whether you need bigger or smaller; one test often removes two choices."
  },
  {
   "topicSlug": "act-math-pacing-strategy-act",
   "front": "The choices are solution sets for an equation with a square root, such as $\\sqrt{x + 12} = x$. Why test each value in the original equation?",
-  "back": "Squaring both sides can create extraneous solutions, and only the original equation removes them: here $x = -3$ gives $\\sqrt{9} = 3$, not $-3$, so the set is $\\{4\\}$. Testing choices also solves equations algebra cannot, such as $2^x = 3x + 4$."
+  "back": "**Squaring can create extraneous solutions, and only the original equation removes them: the set is $\\{4\\}$**\n\n$x = -3$ gives $\\sqrt{9} = 3$, not $-3$."
  },
  {
   "topicSlug": "act-math-pacing-strategy-act",
   "front": "The choices contain variables, or the question says 'in terms of'. How do you plug in numbers, and which numbers do you avoid?",
-  "back": "Pick easy numbers that obey the conditions, avoiding 0, 1, numbers already in the problem and equal values for different variables. Work the problem to get a target, then put the same numbers into all four choices. If two choices hit the target, pick new numbers and retest those two."
+  "back": "**Pick easy numbers, work the problem for a target, then test all four choices with the same numbers**\n\nAvoid 0, 1, numbers already in the problem, and equal values for different variables."
  },
  {
   "topicSlug": "act-math-pacing-strategy-act",
   "front": "A price is raised 20% and then cut 20%. What is the overall change, and what number do you start with?",
-  "back": "Start at 100: up to 120, then down 24 (20% of 120) to 96, a 4% decrease. Each percent change is taken of the value just before it, so changes do not simply add or cancel. A rise from 40 to 50 is $\\frac{10}{40} = 25\\%$, measured from the original."
+  "back": "**A 4% decrease: start at 100, up to 120, then down 24 to 96**\n\nEach percent is taken of the value just before it, so the changes do not cancel."
  },
  {
   "topicSlug": "act-math-pacing-strategy-act",
   "front": "If $0 < x < 1$, which is greatest: $x$, $x^2$, $x^3$ or $\\sqrt{x}$? How do you decide fast?",
-  "back": "Plug in $x = \\frac{1}{4}$: the values are 0.25, 0.0625, about 0.016 and 0.5, so $\\sqrt{x}$ is greatest. For a 'must be true' question, try a negative, a fraction and a large number to break each choice."
+  "back": "**$\\sqrt{x}$: plug in $x = \\frac{1}{4}$**\n\nThe values are 0.25, 0.0625, about 0.016 and 0.5."
  },
  {
   "topicSlug": "act-math-pacing-strategy-act",
   "front": "The choices are 2, 20, 200 and 2,000. What do you do before you compute?",
-  "back": "Estimate: round the numbers, work in your head, and cross out choices of the wrong size; far-apart choices finish the question. Logic eliminates too: an average lies between the smallest and largest values, a leg is shorter than the hypotenuse, and two machines together beat either alone."
+  "back": "**Estimate: round, work in your head, and cross out choices of the wrong size**\n\nWith choices this far apart, a rough estimate finishes the question."
  },
  {
   "topicSlug": "act-math-pacing-strategy-act",
   "front": "You type $8 + 12 \\div 7 - 2$ for $\\frac{8 + 12}{7 - 2}$, type $-3^2$ for $(-3)^2$, and get about $-39.5$ for $40 \\sin 30^{\\circ}$. What fixes each?",
-  "back": "Put parentheses around any numerator, denominator or radicand with more than one term: $(8 + 12) \\div (7 - 2) = 4$. Put the negative in parentheses, since $-3^2 = -9$. Switch to degree mode, since $40 \\sin 30^{\\circ} = 20$."
+  "back": "**Parentheses around multi-term tops and bottoms, parentheses around the negative, and degree mode**\n\n$(8 + 12) \\div (7 - 2) = 4$, $-3^2 = -9$, and $40 \\sin 30^{\\circ} = 20$."
  },
  {
   "topicSlug": "act-math-pacing-strategy-act",
   "front": "Your answer is $\\sqrt{48}$ but the choices are in simplest radical form, or a question asks for a maximum height. How can the calculator settle it?",
-  "back": "Turn exact values into decimals and match: $\\sqrt{48} \\approx 6.93$ and $4\\sqrt{3} \\approx 6.93$. Graph to find a maximum, a zero or an intersection when algebra is slow. Write down intermediate results, and never accept a result that disagrees with your estimate."
+  "back": "**Turn exact values into decimals and match; graph to find a maximum**\n\n$\\sqrt{48} \\approx 6.93$ and $4\\sqrt{3} \\approx 6.93$."
  },
  {
   "topicSlug": "act-math-pacing-strategy-act",
   "front": "A word or geometry problem gives no figure, or a ladder's base slides out. What do you draw, and what do you never do with a given figure?",
-  "back": "Sketch it, write every given number on it, mark the unknown, and look for a right triangle, a shared side or parts that make a whole. When something moves, draw both positions; for shapes inside shapes, draw the shared segment (a square's diagonal is the diameter of its circle). Figures are not drawn to scale, so never measure them."
+  "back": "**Sketch it, label every given number and the unknown, and draw both positions when something moves**\n\nFigures are not drawn to scale, so never measure them."
  },
  {
   "topicSlug": "act-math-pacing-strategy-act",
   "front": "Of 40 students, 22 play a sport, 15 are in band and 6 do both. How many do neither, and what is the trap?",
-  "back": "Draw two overlapping circles in a box with 6 in the overlap: $22 + 15 - 6 = 31$ are in at least one, so $40 - 31 = 9$ do neither. Adding 22 and 15 counts the 6 in the overlap twice."
+  "back": "**9 do neither: $40 - (22 + 15 - 6) = 9$**\n\nAdding 22 and 15 counts the 6 in both groups twice."
  }
 ]

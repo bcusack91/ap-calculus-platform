@@ -372,7 +372,7 @@ export const mcatOrganSystemsFigures: DeckFigurePlacement[] = [
       svg: poiseuilleSvg,
       alt:
         'Left: two schematic vessels of equal length. The wide one (radius r) carries a thick blue flow arrow labelled R = 1×, flow Q; the narrow one (radius r/2) carries a thin arrow labelled R = 16×, flow Q/16, at the same ΔP, length and viscosity. Below: Q = ΔP / R, an Ohm’s-law analog; in red, arterioles are the resistance vessels — a small radius change sets blood pressure; (2)⁴ = 16. Right: a bar chart of total cross-sectional area across Aorta, Arterioles, Capillaries, Venules, Veins, with a blue velocity line overlaid. Area is smallest at the aorta, largest at the capillaries and falls again toward the veins; velocity does the opposite, lowest at the capillaries, marked slowest here → time to exchange. Footer: illustrative shapes; the same flow Q passes every level, so v and A_total move oppositely.',
-      caption: 'Poiseuille on the left (halve the radius, resistance ×16) and the continuity rule on the right (v = Q / A_total, so blood crawls through the capillaries) — both shapes illustrative.',
+      caption: 'Poiseuille on the left (halve the radius, resistance ×16) and the continuity rule on the right (v = Q / $A_{\\text{total}}$, so blood crawls through the capillaries) — both shapes illustrative.',
     },
     blocks: [
       '- R ∝ ηL / r⁴: halving the radius multiplies resistance by 16 — arterioles set BP',
@@ -389,7 +389,7 @@ export const mcatOrganSystemsFigures: DeckFigurePlacement[] = [
       caption: 'Fick’s law as three membranes: emphysema shrinks the area, fibrosis and edema lengthen the path, and altitude flattens the gradient — each one lowers the flux of O₂.',
     },
     blocks: [
-      '- V_gas ∝ A · D · (P₁ − P₂) / T: area and gradient help, thickness hurts',
+      '- $V_{\\text{gas}}$ ∝ A · D · (P₁ − P₂) / T: area and gradient help, thickness hurts',
       '- Emphysema → A ↓; fibrosis / pulmonary edema → T ↑; altitude → smaller (P₁ − P₂)',
     ],
   },
@@ -447,8 +447,8 @@ export const mcatOrganSystemsFigures: DeckFigurePlacement[] = [
       caption: 'Glomerular Starling forces: capillary pressure is the only outward push, the capsule and the plasma proteins pull back, and the two arterioles are the knobs that set that capillary pressure.',
     },
     blocks: [
-      '- P_net = (P_GC − P_BS) − (π_GC − π_BS) ≈ (55 − 15) − 30 = +10 mmHg → filtration',
-      '- Dilate afferent or constrict efferent → P_GC ↑, GFR ↑; constrict afferent → GFR ↓',
+      '- $P_{\\text{net}}$ = ($P_{\\text{GC}}$ − $P_{\\text{BS}}$) − (π_GC − π_BS) ≈ (55 − 15) − 30 = +10 mmHg → filtration',
+      '- Dilate afferent or constrict efferent → $P_{\\text{GC}}$ ↑, GFR ↑; constrict afferent → GFR ↓',
     ],
   },
   {
@@ -472,13 +472,13 @@ export const mcatOrganSystemsFigures: DeckFigurePlacement[] = [
       svg: apSvg,
       alt:
         'Membrane potential against time. A left axis runs from +60 to −90 mV with dashed reference lines: E_Na ≈ +60 at the top, threshold (−55), rest (−70) and E_K ≈ −90 at the bottom. The trace sits at rest, rises slowly (stimulus to threshold), then shoots up to a peak ≈ +30 (red label depolarization: voltage-gated Na⁺ open, Na⁺ rushes IN), falls steeply (blue label repolarization: Na⁺ inactivate, K⁺ open, K⁺ flows OUT), undershoots below rest (hyperpolarization: K⁺ channels slow to close, V_m dips toward E_K) and drifts back to −70. A red band under the upstroke and early downstroke is the absolute refractory period (Na⁺ inactivated — no spike at all); a blue band after it is the relative refractory period (K⁺ still leaving, only a strong stimulus fires). Footer: all-or-none — same height every time, intensity is coded as firing frequency; rest sits near E_K because K⁺ leaks.',
-      caption: 'The spike is a tug-of-war between two equilibrium potentials: Na⁺ channels drag V_m toward +60, K⁺ channels drag it back toward −90, and the Na⁺ inactivation in between is why it travels one way — illustrative trace.',
+      caption: 'The spike is a tug-of-war between two equilibrium potentials: Na⁺ channels drag $V_m$ toward +60, K⁺ channels drag it back toward −90, and the Na⁺ inactivation in between is why it travels one way — illustrative trace.',
     },
     blocks: [
-      '- Rest ≈ −70 mV near E_K (K⁺ leak); threshold ≈ −55 opens voltage-gated Na⁺ → peak ≈ +30',
+      '- Rest ≈ −70 mV near $E_K$ (K⁺ leak); threshold ≈ −55 opens voltage-gated Na⁺ → peak ≈ +30',
       '- Na⁺ inactivation + K⁺ opening repolarize; slow K⁺ closing overshoots → hyperpolarization',
       '- Absolute refractory (Na⁺ inactivated) → one-way travel; relative needs a stronger stimulus',
-      '- All-or-none: strength is coded by frequency; E_ion = (61/z) log([out]/[in]) mV',
+      '- All-or-none: strength is coded by frequency; $E_{\\text{ion}}$ = (61/z) log([out]/[in]) mV',
     ],
   },
   {

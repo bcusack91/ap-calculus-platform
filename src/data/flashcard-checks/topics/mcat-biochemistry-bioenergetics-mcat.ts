@@ -26,7 +26,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 2,
     explanation: r`ΔG°′ is a fixed property of the reaction at standard concentrations, while the actual ΔG depends on the real concentrations of reactants and products, which can differ enough between tissues to reverse its sign. The second answer swaps the roles of the two quantities, enzymes speed both directions and never set the direction, and the standard state is a fixed reference that does not change from tissue to tissue.`,
   },
-  [r`The electron transport chain generates a proton gradient across the:`]: {
+  [r`Across which membrane does the electron transport chain generate a proton gradient?`]: {
     question: r`A compound makes only the OUTER mitochondrial membrane freely permeable to protons and leaves the inner membrane intact. What happens to ATP synthesis driven by the electron transport chain?`,
     options: [r`It barely changes, because the proton gradient lies across the inner membrane`, r`It stops, because the pumped protons can no longer be held near ATP synthase`, r`It doubles, because cytosolic protons can now reach ATP synthase more easily`, r`It stops, because the proton gradient lies across the outer membrane instead`],
     correctAnswer: 0,
@@ -44,7 +44,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 1,
     explanation: r`Niacin is the precursor of NAD⁺, so NAD⁺-linked dehydrogenases such as malate dehydrogenase are hit directly. FAD comes from riboflavin (B2), biotin is its own vitamin, and thiamine pyrophosphate comes from thiamine (B1), so the other three enzymes depend on different vitamins.`,
   },
-  [r`ATP synthase generates ATP by using energy from:`]: {
+  [r`What energy source does ATP synthase use to generate ATP?`]: {
     question: r`Sealed vesicles made from inner mitochondrial membrane contain ATP synthase but no electron donors and no oxygen. An artificial pH difference is imposed across the membrane and ADP and phosphate are supplied. What is observed?`,
     options: [r`ATP is made, because a proton gradient alone can drive ATP synthase`, r`No ATP is made, because electrons must flow to oxygen at the same time`, r`ATP is made, because ADP and phosphate join spontaneously at low pH`, r`No ATP is made, because NADH must bind ATP synthase to power the enzyme`],
     correctAnswer: 0,
@@ -74,7 +74,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 3,
     explanation: r`The committed entry step is citrate synthase, which joins acetyl-CoA to oxaloacetate, so blocking it makes those two substrates accumulate while citrate falls. Isocitrate dehydrogenase is the main rate-limiting regulatory point, not the condensation step, and citrate and isocitrate would build up only if a step after citrate formation were blocked.`,
   },
-  [r`The energy charge of a cell is defined using:`]: {
+  [r`Which quantities are used to define the energy charge of a cell?`]: {
     question: r`Cell A contains 5 mM ATP, 0.5 mM ADP and 0.05 mM AMP. Cell B contains 2.5 mM ATP, 2 mM ADP and 1 mM AMP. Which cell has the higher energy charge, and how is glycolysis regulated in that cell compared with the other?`,
     options: [r`Cell A has the higher charge, and its glycolysis is stimulated`, r`Cell A has the higher charge, and its glycolysis is restrained`, r`Cell B has the higher charge, and its glycolysis is restrained`, r`Cell B has the higher charge, and its glycolysis is stimulated`],
     correctAnswer: 1,
@@ -170,7 +170,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 3,
     explanation: r`The only difference is the 2 cytosolic NADH from glycolysis: worth 2.5 ATP each by the malate-aspartate shuttle and 1.5 each by the glycerol 3-phosphate shuttle, a gap of 2 ATP per glucose and 10 for 5 glucose. Five counts one NADH per glucose, while 15 and 25 give the whole value of the shuttled carriers instead of the difference.`,
   },
-  [r`The ATP-ADP translocase antiports matrix {{c1::ATP}} outward for cytosolic {{c2::ADP}} inward, driven partly by the membrane potential.`]: {
+  [r`The adenine nucleotide translocase antiports matrix {{c1::ATP}} outward for cytosolic {{c2::ADP}} inward, driven partly by the membrane potential.`]: {
     question: r`During respiration the matrix side of the inner membrane is electrically negative relative to the outside. Which exchange by the ATP-ADP translocase does this membrane potential help drive?`,
     options: [r`ADP³⁻ out and ATP⁴⁻ in, a net positive charge moving in`, r`ATP⁴⁻ out and ADP³⁻ in, a net positive charge moving out`, r`ADP³⁻ out and ATP⁴⁻ in, a net negative charge moving in`, r`ATP⁴⁻ out and ADP³⁻ in, a net negative charge moving out`],
     correctAnswer: 3,
@@ -288,13 +288,13 @@ export const checks: Record<string, CardCheck> = {
     question: r`An isomerase is added to its substrate and the mixture is left until the concentrations stop changing under biochemical standard conditions. Product is then 20 times more concentrated than substrate. What is true of this final mixture?`,
     options: [r`ΔG°′ is zero, and the actual ΔG is also zero`, r`ΔG°′ is positive, and the actual ΔG is zero`, r`ΔG°′ is negative, and the actual ΔG is zero`, r`ΔG°′ is zero, and the actual ΔG is negative`],
     correctAnswer: 2,
-    explanation: r`The mixture is at equilibrium with K_eq = 20, which is greater than 1, so ΔG°′ = −RT ln K_eq is negative, while the actual ΔG at equilibrium is always zero. A zero ΔG°′ would require K_eq = 1, and a positive ΔG°′ would require substrate to be favored at equilibrium.`,
+    explanation: r`The mixture is at equilibrium with $K_{\text{eq}}$ = 20, which is greater than 1, so ΔG°′ = −RT ln $K_{\text{eq}}$ is negative, while the actual ΔG at equilibrium is always zero. A zero ΔG°′ would require $K_{\text{eq}}$ = 1, and a positive ΔG°′ would require substrate to be favored at equilibrium.`,
   },
   [r`Some glycolytic steps (e.g., aldolase) have positive $\Delta G^{\circ\prime}$ yet run forward in cells. How?`]: {
     question: r`Triose phosphate isomerase converts dihydroxyacetone phosphate to glyceraldehyde 3-phosphate with ΔG°′ of about +7.5 kJ/mol, yet the reaction runs forward in glycolysis. Why?`,
-    options: [r`Its reaction is directly coupled to the hydrolysis of one ATP`, r`Its product is consumed quickly downstream, which keeps Q small`, r`Its enzyme lowers ΔG°′ until the standard value turns negative`, r`Its product is made faster at 37 °C, which makes K_eq exceed 1`],
+    options: [r`Its reaction is directly coupled to the hydrolysis of one ATP`, r`Its product is consumed quickly downstream, which keeps Q small`, r`Its enzyme lowers ΔG°′ until the standard value turns negative`, r`Its product is made faster at 37 °C, which makes $K_{\text{eq}}$ exceed 1`],
     correctAnswer: 1,
-    explanation: r`Actual ΔG = ΔG°′ + RT ln Q, and the next enzymes remove glyceraldehyde 3-phosphate so quickly that Q stays low enough to make ΔG negative. Enzymes never change ΔG°′ or K_eq, this isomerization uses no ATP, and body temperature does not turn its equilibrium constant above 1.`,
+    explanation: r`Actual ΔG = ΔG°′ + RT ln Q, and the next enzymes remove glyceraldehyde 3-phosphate so quickly that Q stays low enough to make ΔG negative. Enzymes never change ΔG°′ or $K_{\text{eq}}$, this isomerization uses no ATP, and body temperature does not turn its equilibrium constant above 1.`,
   },
   [r`Give three structural reasons ATP hydrolysis is strongly exergonic.`]: {
     question: r`A student imagines a version of ATP in which the negative charges on the phosphate chain are fully neutralized. Based on the reasons ATP hydrolysis is exergonic, how would hydrolysis of this molecule compare?`,
@@ -326,7 +326,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 3,
     explanation: r`With ATP synthase blocked, protons can no longer flow back into the matrix, so the gradient builds until the complexes cannot pump against it and electron transport stalls. A collapsing gradient with faster NADH oxidation describes an uncoupler, and the other two answers pair a change in the gradient with the wrong response of the chain.`,
   },
-  [r`The malate-aspartate shuttle delivers cytosolic NADH electrons as matrix {{c1::NADH}}; the glycerol 3-phosphate shuttle delivers them as {{c2::FADH$_2$}}.`]: {
+  [r`The malate-aspartate shuttle delivers cytosolic reducing equivalents as matrix {{c1::NADH}}; the glycerol 3-phosphate shuttle delivers them as {{c2::FADH$_2$}}.`]: {
     question: r`Per cytosolic NADH, how many protons are pumped when its electrons enter by the malate-aspartate shuttle, and how many when they enter by the glycerol 3-phosphate shuttle? (Complexes I, III and IV pump 4, 4 and 2 protons per electron pair.)`,
     options: [r`6 by malate-aspartate; 10 by glycerol 3-phosphate`, r`10 by malate-aspartate; 10 by glycerol 3-phosphate`, r`6 by malate-aspartate; 6 by glycerol 3-phosphate`, r`10 by malate-aspartate; 6 by glycerol 3-phosphate`],
     correctAnswer: 3,
@@ -356,7 +356,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 3,
     explanation: r`High acetyl-CoA, NADH and ATP stimulate PDH kinase, which phosphorylates PDH and inactivates it, sparing pyruvate when fat is supplying the acetyl-CoA. Phosphorylation switches PDH off, not on, and it is pyruvate and ADP, not the products acetyl-CoA and NADH, that inhibit the kinase.`,
   },
-  [r`Electron leak at Complexes {{c1::I and III}} generates {{c2::superoxide}}, which superoxide dismutase converts to hydrogen peroxide.`]: {
+  [r`Electron leak at Complexes {{c1::I and III}} generates {{c2::superoxide}}, which a dismutase enzyme converts to hydrogen peroxide.`]: {
     question: r`A mouse is engineered to lack mitochondrial superoxide dismutase. Which reactive species accumulates in its mitochondria, and where does it mainly originate?`,
     options: [r`Superoxide, from electrons leaking at Complexes I and III`, r`Hydrogen peroxide, from electrons leaking at Complexes II and IV`, r`Hydrogen peroxide, from electrons leaking at Complexes I and III`, r`Superoxide, from electrons leaking at Complexes II and IV`],
     correctAnswer: 0,

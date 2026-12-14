@@ -55,7 +55,7 @@
  },
  {
   "front": "What does it mean for a function to be differentiable at $x = a$?",
-  "fp": "b0f3a61223d1",
+  "fp": "8a389baf2f3c",
   "yield": "HIGH",
   "why": "CED 2.4 meaning of differentiable"
  },
@@ -85,7 +85,7 @@
  },
  {
   "front": "What is the difference between a secant line and a tangent line?",
-  "fp": "8c8304a013f2",
+  "fp": "36f243de746c",
   "yield": "HIGH",
   "why": "CED 2.1 secant vs tangent"
  },

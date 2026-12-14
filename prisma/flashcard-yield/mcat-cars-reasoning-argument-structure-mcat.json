@@ -13,7 +13,7 @@
  },
  {
   "front": "What does a question asking the \"function\" of a paragraph want?",
-  "fp": "62fa3a9220e1",
+  "fp": "2ca49f025483",
   "yield": "HIGH",
   "why": "Paragraph-function questions are common; role, not summary"
  },
@@ -25,7 +25,7 @@
  },
  {
   "front": "What is the concession-rebuttal structure?",
-  "fp": "608b325b23bc",
+  "fp": "a8d793d82f52",
   "yield": "MEDIUM",
   "why": "Concession-rebuttal recognition is useful structure but a second-step note"
  },
@@ -37,7 +37,7 @@
  },
  {
   "front": "What is the role of an example in an argument?",
-  "fp": "54968e4045a2",
+  "fp": "8aa81d8d2a27",
   "yield": "MEDIUM",
   "why": "Example-is-not-the-thesis supports the too-narrow trap; secondary"
  }

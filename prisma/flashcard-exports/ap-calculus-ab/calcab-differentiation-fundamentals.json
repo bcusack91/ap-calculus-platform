@@ -77,13 +77,13 @@
  {
   "topicSlug": "basic-differentiation-rules-calcab",
   "front": "How do you write the third derivative and the $n$th derivative?",
-  "back": "Third: $f'''(x)$ or $\\frac{d^3y}{dx^3}$. From the fourth on, primes are replaced by a parenthesized superscript: $f^{(4)}(x)$, $f^{(n)}(x)$, or $\\frac{d^ny}{dx^n}$. The parentheses matter — $f^{(4)}(x)$ is the fourth derivative, while $f^4(x)$ means $[f(x)]^4$.",
+  "back": "Third: $f'''(x)$ or $\\frac{d^3y}{dx^3}$. From the fourth on, primes are replaced by a parenthesized superscript: $f^{(4)}(x)$, $f^{(n)}(x)$, or $\\frac{d^ny}{dx^n}$. The parentheses matter: $f^{(4)}(x)$ is the fourth derivative, while $f^4(x)$ means $[f(x)]^4$.",
   "hint": "Multiple notations: f'', d²y/dx²"
  },
  {
   "topicSlug": "basic-differentiation-rules-calcab",
   "front": "How does the product rule extend to three factors?",
-  "back": "$(fgh)' = f'gh + fg'h + fgh'$ — differentiate one factor at a time and leave the other two alone.",
+  "back": "$(fgh)' = f'gh + fg'h + fgh'$: differentiate one factor at a time and leave the other two alone.",
   "hint": "Product of two functions"
  },
  {
@@ -175,7 +175,7 @@
  {
   "topicSlug": "basic-differentiation-rules-calcab",
   "front": "What's a memory trick for the Product Rule?",
-  "back": "\"First dee-second plus second dee-first\": $(fg)' = f g' + g f'$. Don't borrow \"lo dee hi minus hi dee lo\" — that one is the quotient rule."
+  "back": "\"First dee-second plus second dee-first\": $(fg)' = f g' + g f'$. Don't borrow \"lo dee hi minus hi dee lo\": that one is the quotient rule."
  },
  {
   "topicSlug": "basic-differentiation-rules-calcab",
@@ -248,7 +248,7 @@
  {
   "topicSlug": "definition-of-derivative-calcab",
   "front": "What does it mean for a function to be differentiable at $x = a$?",
-  "back": "The limit $\\lim_{h \\to 0} \\frac{f(a+h) - f(a)}{h}$ exists and is finite, so the graph has one well-defined non-vertical tangent line at $x = a$ — no corner, cusp, vertical tangent, or discontinuity. Differentiable at $a$ implies continuous at $a$, but not the reverse.",
+  "back": "The limit $\\lim_{h \\to 0} \\frac{f(a+h) - f(a)}{h}$ exists and is finite, so the graph has one well-defined non-vertical tangent line at $x = a$: no corner, cusp, vertical tangent, or discontinuity. Differentiable at $a$ implies continuous at $a$, but not the reverse.",
   "hint": "Rate of change or slope"
  },
  {
@@ -276,7 +276,7 @@
  {
   "topicSlug": "definition-of-derivative-calcab",
   "front": "What is the difference between a secant line and a tangent line?",
-  "back": "A secant line passes through two points on the curve; the tangent line at a point is the limiting position of those secants as the second point slides in, so it matches the curve's slope there. A tangent can still cross or meet the curve elsewhere — it need not touch at exactly one point."
+  "back": "A secant line passes through two points on the curve; the tangent line at a point is the limiting position of those secants as the second point slides in, so it matches the curve's slope there. A tangent can still cross or meet the curve elsewhere: it need not touch at exactly one point."
  },
  {
   "topicSlug": "definition-of-derivative-calcab",

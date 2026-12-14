@@ -2,81 +2,81 @@
  {
   "topicSlug": "act-rational-radical-expressions-act",
   "front": "How do you simplify $\\frac{x^2 + 2x - 8}{x^2 - 16}$, and why is $\\frac{x + 6}{x + 2}$ not equal to 3?",
-  "back": "Factor the top and the bottom completely, then cancel the factors they share: $\\frac{(x + 4)(x - 2)}{(x + 4)(x - 4)} = \\frac{x - 2}{x - 4}$. Only factors (things multiplied) cancel, never terms (things added), so nothing cancels in $\\frac{x + 6}{x + 2}$. Check by putting the same easy $x$ into the original and your answer."
+  "back": "**Factor and cancel shared factors: $\\frac{x - 2}{x - 4}$. Only factors cancel, never terms**\n\nIn $\\frac{x + 6}{x + 2}$ the 6 and 2 are added terms, so nothing cancels."
  },
  {
   "topicSlug": "act-rational-radical-expressions-act",
   "front": "What do opposite factors such as $5 - x$ and $x - 5$ cancel to? Simplify $\\frac{9 - x^2}{x - 3}$.",
-  "back": "Opposites cancel to $-1$, because $5 - x = -(x - 5)$. So $\\frac{(3 - x)(3 + x)}{x - 3} = -(x + 3) = -x - 3$. Treating $3 - x$ as if it were $x - 3$ loses the negative sign."
+  "back": "**$-1$; so $\\frac{9 - x^2}{x - 3} = -x - 3$**\n\n$5 - x = -(x - 5)$; treating $3 - x$ as $x - 3$ loses the negative."
  },
  {
   "topicSlug": "act-rational-radical-expressions-act",
   "front": "For what values of $x$ is $\\frac{x + 1}{x^2 - 3x - 10}$ undefined, and which two traps should you avoid?",
-  "back": "Set the original denominator equal to 0: $(x - 5)(x + 2) = 0$, so $x = 5$ or $x = -2$. The zero of the top, $x = -1$, is allowed: the fraction just equals 0 there. Find these values before cancelling, since a cancelled factor still made the original denominator 0."
+  "back": "**$x = 5$ or $x = -2$**\n\nTraps: excluding the top's zero, $x = -1$, and cancelling a factor before you find these values."
  },
  {
   "topicSlug": "act-rational-radical-expressions-act",
   "front": "How do you multiply or divide rational expressions? Simplify $\\frac{x^2 - 1}{x + 5} \\div \\frac{x - 1}{2x + 10}$.",
-  "back": "To divide, keep the first fraction, flip the second, then multiply. Factor everything and cancel any factor on a top with the same factor on any bottom: $\\frac{(x - 1)(x + 1)}{x + 5} \\cdot \\frac{2(x + 5)}{x - 1} = 2(x + 1)$. A fraction over a fraction is the same division written tall, so only the bottom fraction flips."
+  "back": "**Flip the second fraction and multiply, then cancel factors: $2(x + 1)$**\n\n$\\frac{(x - 1)(x + 1)}{x + 5} \\cdot \\frac{2(x + 5)}{x - 1} = 2(x + 1)$."
  },
  {
   "topicSlug": "act-rational-radical-expressions-act",
   "front": "You are stuck on a rational question. The choices are either expressions in $x$ or plain numbers that might solve an equation. What is the fallback move for each?",
-  "back": "Expression choices: pick a number. Try an easy value such as $x = 2$ (not 0 or 1, and not one that makes a denominator 0) in the original and in each choice, and keep the choice that matches. Number choices: backsolve by putting each choice into the original equation and keeping the one that makes both sides equal."
+  "back": "**Expression choices: plug in an easy number such as $x = 2$. Number choices: backsolve each in the original**\n\nAvoid 0, 1 and any value that makes a denominator 0."
  },
  {
   "topicSlug": "act-rational-radical-expressions-act",
   "front": "How do you add $\\frac{2}{x + 3} + \\frac{5}{x}$, and what common denominator do you use for $\\frac{3}{2x} + \\frac{1}{6x}$?",
-  "back": "Multiply each fraction's top and bottom by what its denominator is missing, then add the tops: $\\frac{2x + 5(x + 3)}{x(x + 3)} = \\frac{7x + 15}{x(x + 3)}$. The common denominator is not always the product: for $\\frac{3}{2x} + \\frac{1}{6x}$ use $6x$. Never add the tops and the bottoms separately."
+  "back": "**$\\frac{7x + 15}{x(x + 3)}$; for $\\frac{3}{2x} + \\frac{1}{6x}$ use $6x$**\n\nMultiply each top and bottom by what its denominator is missing; never add tops and bottoms separately."
  },
  {
   "topicSlug": "act-rational-radical-expressions-act",
   "front": "Simplify $\\frac{4}{x - 1} - \\frac{3}{x + 2}$. Where does the most common sign error happen?",
-  "back": "The numerator is $4(x + 2) - 3(x - 1) = 4x + 8 - 3x + 3 = x + 11$, over $(x - 1)(x + 2)$. Put the second numerator in parentheses, because the minus sign reaches both of its terms. Writing $-3$ instead of $+3$ is the most common wrong answer."
+  "back": "**$\\frac{x + 11}{(x - 1)(x + 2)}$; the common error is writing $-3$ instead of $+3$**\n\nPut the second numerator in parentheses: the minus reaches both terms of $3(x - 1)$."
  },
  {
   "topicSlug": "act-rational-radical-expressions-act",
   "front": "How do you simplify a big fraction with small fractions inside it, such as $\\dfrac{1 + \\frac{3}{x}}{1 - \\frac{9}{x^2}}$?",
-  "back": "Multiply the top and bottom of the big fraction by the common denominator of all the small fractions, here $x^2$: $\\frac{x^2 + 3x}{x^2 - 9} = \\frac{x(x + 3)}{(x - 3)(x + 3)} = \\frac{x}{x - 3}$. Every term gets multiplied, including each plain 1."
+  "back": "**Multiply top and bottom by $x^2$: $\\frac{x^2 + 3x}{x^2 - 9} = \\frac{x}{x - 3}$**\n\nMultiply every term, including each plain 1."
  },
  {
   "topicSlug": "act-rational-radical-expressions-act",
   "front": "How do you solve an equation with $x$ in a denominator, such as $\\frac{3}{x + 2} = \\frac{5}{x + 6}$ or $\\frac{1}{x} + \\frac{1}{3} = \\frac{5}{6}$?",
-  "back": "Clear the denominators. One fraction equal to one fraction: cross-multiply, $3(x + 6) = 5(x + 2)$, so $x = 4$. With more terms, multiply every term by the common denominator ($6x$ gives $6 + 2x = 5x$, so $x = 2$), then check that the answer does not make a denominator 0."
+  "back": "**Clear denominators: cross-multiply to get $x = 4$, or multiply by $6x$ to get $x = 2$**\n\nThen check that no answer makes a denominator 0."
  },
  {
   "topicSlug": "act-rational-radical-expressions-act",
   "front": "If $\\frac{1}{T} = \\frac{1}{a} + \\frac{1}{b}$, what is $T$ in terms of $a$ and $b$?",
-  "back": "Add the right side first: $\\frac{1}{T} = \\frac{a + b}{ab}$. Then flip both sides: $T = \\frac{ab}{a + b}$. Flipping each piece separately to get $T = a + b$ is the trap."
+  "back": "**$T = \\frac{ab}{a + b}$**\n\nAdd first, $\\frac{1}{T} = \\frac{a + b}{ab}$, then flip; flipping each piece to get $a + b$ is the trap."
  },
  {
   "topicSlug": "act-rational-radical-expressions-act",
   "front": "Solving $\\frac{x^2}{x - 4} = \\frac{16}{x - 4}$ gives $x = 4$ or $x = -4$. Which do you keep, and why?",
-  "back": "Keep only $x = -4$. Multiplying by an expression containing $x$ can create an extraneous answer, and it is always a value that makes an original denominator 0, as $x = 4$ does here. If every answer is thrown out, the equation has no solution."
+  "back": "**Keep only $x = -4$**\n\n$x = 4$ makes the original denominator 0, so it is extraneous."
  },
  {
   "topicSlug": "act-rational-radical-expressions-act",
   "front": "What are the four steps for solving a radical equation such as $\\sqrt{2x + 1} - 3 = 2$?",
-  "back": "Isolate the radical, square both sides, solve, then check in the original. Add 3: $\\sqrt{2x + 1} = 5$, so $2x + 1 = 25$ and $x = 12$. The traps are squaring before the radical is alone and forgetting to square the other side."
+  "back": "**Isolate the radical, square both sides, solve, check: $\\sqrt{2x + 1} = 5$, so $x = 12$**\n\nTraps: squaring before the radical is alone, and forgetting to square the other side."
  },
  {
   "topicSlug": "act-rational-radical-expressions-act",
   "front": "Squaring $\\sqrt{x + 7} = x + 1$ gives $x = 2$ or $x = -3$. Why must you check, and does $\\sqrt{x} = -4$ have a solution?",
-  "back": "Squaring can create extraneous answers. $x = 2$ works ($\\sqrt{9} = 3 = 2 + 1$), but $x = -3$ gives $\\sqrt{4} = 2$ on the left and $-2$ on the right, so only $x = 2$ is a solution. A square root is never negative, so $\\sqrt{x} = -4$ has no solution."
+  "back": "**Only $x = 2$ works; $\\sqrt{x} = -4$ has no solution**\n\nSquaring creates extraneous answers: $x = -3$ gives $\\sqrt{4} = 2$, not $-2$."
  },
  {
   "topicSlug": "act-rational-radical-expressions-act",
   "front": "How do you rationalize the denominators of $\\frac{6}{\\sqrt{3}}$ and $\\frac{4}{3 - \\sqrt{5}}$?",
-  "back": "One term: multiply top and bottom by the root, $\\frac{6\\sqrt{3}}{3} = 2\\sqrt{3}$. Two terms: multiply top and bottom by the conjugate (same terms, opposite sign) so the bottom becomes a difference of squares: $\\frac{4(3 + \\sqrt{5})}{9 - 5} = 3 + \\sqrt{5}$. Multiplying by the denominator itself still leaves a root."
+  "back": "**$\\frac{6\\sqrt{3}}{3} = 2\\sqrt{3}$; use the conjugate: $\\frac{4(3 + \\sqrt{5})}{9 - 5} = 3 + \\sqrt{5}$**\n\nOne term: multiply by the root. Two terms: the conjugate makes a difference of squares."
  },
  {
   "topicSlug": "act-rational-radical-expressions-act",
   "front": "Where are the vertical asymptotes of $f(x) = \\frac{3x^2 - 12}{x^2 - x - 6}$, and what happens at $x = -2$?",
-  "back": "Factor: $\\frac{3(x - 2)(x + 2)}{(x - 3)(x + 2)}$. A vertical asymptote is where the denominator is 0 and the factor does not cancel, so the only one is $x = 3$, and the cancelled factor makes $x = -2$ a hole. The zeros of the top are $x$-intercepts, not asymptotes."
+  "back": "**Only $x = 3$; $x = -2$ is a hole because its factor cancels**\n\nFactor: $\\frac{3(x - 2)(x + 2)}{(x - 3)(x + 2)}$; zeros of the top are $x$-intercepts."
  },
  {
   "topicSlug": "act-rational-radical-expressions-act",
   "front": "How do you find the horizontal asymptote of a rational function, and what are the asymptotes of $y = \\frac{5}{x + 4} - 1$?",
-  "back": "Compare the highest powers: bottom higher gives $y = 0$, equal gives $y =$ the ratio of the leading coefficients, top higher gives none. So $\\frac{2x + 1}{x - 3}$ levels off at $y = 2$. The shifted form $y = \\frac{a}{x - h} + k$ has asymptotes $x = h$ and $y = k$, here $x = -4$ and $y = -1$."
+  "back": "**Compare highest powers: bottom higher, $y = 0$; equal, the leading-coefficient ratio; top higher, none. Here $x = -4$ and $y = -1$**\n\n$y = \\frac{a}{x - h} + k$ has asymptotes $x = h$ and $y = k$."
  }
 ]

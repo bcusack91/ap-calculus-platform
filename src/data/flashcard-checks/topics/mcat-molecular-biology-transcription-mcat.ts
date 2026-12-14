@@ -62,37 +62,37 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 1,
     explanation: r`Eukaryotic transcripts must have their introns spliced out before translation, and bacteria have no spliceosome, so the introns are translated as if they were coding sequence. The transcript was made, so transcription is not the problem. Bacteria do not remove exons or put tails on 5' ends.`,
   },
-  [r`The restriction point in $G_1$ commits a cell to:`]: {
+  [r`Once a cell passes the restriction point in $G_1$, what is it committed to do?`]: {
     question: r`Cultured fibroblasts are growing in medium with growth factors. The growth factors are then washed away. What happens to the cells that had already passed the restriction point in G₁ at that moment?`,
     options: [r`They finish this division, then arrest in the next G₁`, r`They arrest at once, wherever they are in the cycle`, r`They return to G₁ without replicating their DNA`, r`They skip S phase and go directly into mitosis`],
     correctAnswer: 0,
     explanation: r`Passing the restriction point commits a cell to complete the cycle without further outside signals, so these cells replicate their DNA and divide, and only their daughters stop in G₁. Stopping immediately or going back to G₁ would mean the cell still depended on growth factors. Mitosis cannot occur without S phase.`,
   },
-  [r`A transcription factor binds:`]: {
+  [r`What does a transcription factor bind, and for what purpose?`]: {
     question: r`Two bases are changed inside a 10 bp element that lies 3 kb upstream of a gene. A regulatory protein with a normal amino acid sequence no longer associates with this region, and the gene's transcription falls. What does this show about the protein?`,
     options: [r`It recognizes a specific mRNA codon set`, r`It binds any DNA with equal affinity`, r`It binds RNA polymerase but never DNA`, r`It recognizes a specific DNA base sequence`],
     correctAnswer: 3,
     explanation: r`A transcription factor binds a particular DNA sequence, so changing two bases of its site is enough to stop it binding and to change the gene's transcription. A protein that bound any DNA equally would not care about two bases. The experiment involves DNA, not codons in mRNA, and shows direct dependence on the DNA site.`,
   },
-  [r`RNA interference silences genes by:`]: {
+  [r`By what mechanism does RNA interference silence genes?`]: {
     question: r`Short double-stranded RNA matching the mRNA of gene X is introduced into cultured cells. The DNA of gene X is unchanged and its transcription rate is unchanged, yet protein X almost disappears. What happened?`,
     options: [r`X protein was cleaved after binding the small RNA`, r`X gene was deleted after pairing with the small RNA`, r`X mRNA was cleaved after pairing with the small RNA`, r`X promoter was blocked after binding the small RNA`],
     correctAnswer: 2,
     explanation: r`In RNA interference a small RNA loaded into RISC pairs with the complementary mRNA, which is then destroyed, so the protein is no longer made. The small RNA does not bind or cut proteins. The stem states the gene is intact and transcription is unchanged, which excludes deletion and promoter block.`,
   },
-  [r`Introns are:`]: {
+  [r`What are introns?`]: {
     question: r`The primary transcript of a human gene is 9,000 nucleotides long. Its mature mRNA, not counting the poly-A tail, is 2,400 nucleotides long. What accounts for the missing 6,600 nucleotides?`,
     options: [r`Coding exons removed by splicing`, r`Untranslated regions cut by ribosomes`, r`Promoter sequence removed by capping`, r`Noncoding introns removed by splicing`],
     correctAnswer: 3,
     explanation: r`Introns are transcribed but then removed by the spliceosome, and in most human genes they make up most of the primary transcript. Exons are the parts that are kept. Untranslated regions stay in the mature mRNA, and the promoter is not transcribed at all.`,
   },
-  [r`The lac operon is an example of:`]: {
+  [r`What type of gene regulation does the lac operon illustrate?`]: {
     question: r`E. coli mutant 1 lacks the lac repressor and expresses the lac operon even without lactose. Mutant 2 lacks CAP and expresses the operon only weakly even with lactose present and glucose absent. What do the two mutants show together?`,
     options: [r`The repressor acts positively and CAP acts negatively`, r`The repressor and CAP are both negative regulators`, r`The repressor acts negatively and CAP acts positively`, r`The repressor and CAP are both positive regulators`],
     correctAnswer: 2,
     explanation: r`Losing a negative regulator turns a gene on, as with the repressor, while losing a positive regulator turns it down, as with CAP. The lac operon therefore has both kinds of control. The other choices assign the wrong sign to one or both proteins.`,
   },
-  [r`Alternative splicing allows one gene to:`]: {
+  [r`What does alternative splicing allow one gene to do?`]: {
     question: r`A gene has a first exon and a last exon that are always included, plus three internal exons that can each be included or skipped independently. What is the largest number of different mature mRNAs this gene can produce?`,
     options: [r`3`, r`6`, r`9`, r`8`],
     correctAnswer: 3,
@@ -272,7 +272,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 1,
     explanation: r`Pol I makes the 45S precursor in the nucleolus, and that precursor is cut into the 18S, 5.8S and 28S rRNAs, so all three stop. The 5S rRNA is the exception: it is transcribed by Pol III outside the nucleolus. The other choices assign 45S-derived rRNAs to the wrong polymerase.`,
   },
-  [r`RNA Pol {{c1::III}} synthesizes tRNAs, 5S rRNA, and other small RNAs — and some of its promoters lie inside the gene.`]: {
+  [r`RNA Pol {{c1::III}} synthesizes tRNAs, 5S rRNA, and other small RNAs, and some of its promoters lie inside the gene.`]: {
     question: r`Deleting all of the DNA upstream of a tRNA gene's start site does not stop its transcription, but deleting a short segment inside the transcribed region does. What explains this?`,
     options: [r`Pol II uses promoter elements inside the gene`, r`Pol III uses promoter elements inside the gene`, r`Pol I uses enhancers placed far downstream`, r`Pol III starts without any promoter at all`],
     correctAnswer: 1,

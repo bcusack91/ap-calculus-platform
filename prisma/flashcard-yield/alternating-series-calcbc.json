@@ -13,7 +13,7 @@
  },
  {
   "front": "If $\\lim_{n \\to \\infty} a_n \\neq 0$, what can you conclude about $\\sum (-1)^n a_n$?",
-  "fp": "4da80749f6a5",
+  "fp": "f74c27f2c23f",
   "yield": "MEDIUM",
   "why": "nth-term test on alternating series; restatement"
  },

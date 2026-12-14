@@ -56,25 +56,25 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 3,
     explanation: r`The MIC is the lowest concentration that prevents visible growth, so a drug works only where achievable levels exceed it: 4 is above 0.5 but below 16. A higher MIC means less sensitivity, not more. Every isolate has some MIC, and levels must be above it, not below.`,
   },
-  [r`During log phase, population growth is:`]: {
+  [r`What pattern of population growth occurs during the log phase of bacterial growth?`]: {
     question: r`A culture in log phase doubles every 20 minutes and contains 1000 cells. If it stays in log phase, how many cells are present 1 hour later?`,
     options: [r`3000 cells`, r`4000 cells`, r`6000 cells`, r`8000 cells`],
     correctAnswer: 3,
     explanation: r`Log-phase growth is exponential: one hour is three doublings, so 1000 → 2000 → 4000 → 8000. Adding 1000 per doubling (4000) or multiplying by the number of doublings (3000, or 6000 from 2 × 3) treats the growth as linear.`,
   },
-  [r`Horizontal gene transfer contributes to antibiotic resistance because it:`]: {
+  [r`Why does horizontal gene transfer contribute to antibiotic resistance?`]: {
     question: r`Within weeks, a resistance gene with an identical DNA sequence is found in E. coli and in an unrelated Gram-positive species living in the same patient's gut. What is the best explanation?`,
     options: [r`A mobile element carried the gene across species lines`, r`Each species inherited it from a shared ancestral cell`, r`Both species mutated the same bases independently`, r`The drug induced the same gene to form in each species`],
     correctAnswer: 0,
     explanation: r`An identical gene appearing quickly in unrelated species points to horizontal transfer on a plasmid or other mobile element. Vertical inheritance from a common ancestor would show sequence divergence, identical independent mutations across a whole gene are implausible, and drugs select for genes rather than create them.`,
   },
-  [r`A virulence factor is:`]: {
+  [r`What is a virulence factor?`]: {
     question: r`A pneumococcal mutant that cannot make its capsule grows as fast as the parent strain in broth, but in a host it is quickly engulfed by phagocytes and causes no illness. How is the capsule best classified?`,
     options: [r`A housekeeping trait, since it is needed for basic cell growth`, r`A resistance factor, since it blocks the entry of antibiotics`, r`A virulence factor, since it aids disease but not basic growth`, r`A commensal trait, since it mainly benefits the infected host`],
     correctAnswer: 2,
     explanation: r`A virulence factor is a trait that improves a pathogen's ability to cause disease, here by letting the cell evade phagocytes, without being needed for growth itself. Normal growth in broth rules out a housekeeping role, no antibiotic is involved, and the capsule helps the pathogen, not the host.`,
   },
-  [r`The normal microbiota benefits the host by:`]: {
+  [r`How does the normal microbiota benefit the host?`]: {
     question: r`Germ-free mice, raised with no intestinal bacteria, become infected by an oral dose of an intestinal pathogen far smaller than the dose needed to infect ordinary mice. What best explains the difference?`,
     options: [r`Resident bacteria normally secrete the antibodies that bind the pathogen`, r`Resident bacteria normally compete with the pathogen for nutrients and space`, r`Resident bacteria normally supply the pathogen with nutrients and space`, r`Resident bacteria normally engulf the pathogen as phagocytes in the gut`],
     correctAnswer: 1,

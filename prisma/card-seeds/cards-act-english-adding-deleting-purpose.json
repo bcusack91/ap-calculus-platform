@@ -2,81 +2,81 @@
  {
   "topicSlug": "act-english-adding-deleting-purpose-act",
   "front": "An add question has two choices that begin 'Yes' and two that begin 'No.' What do you decide first, and how?",
-  "back": "Decide Yes or No before weighing the reasons. Say the paragraph's focus in a few words; the sentence belongs only if it supports that focus. True and interesting but about something else means No."
+  "back": "**Decide Yes or No first: does the sentence support the paragraph's focus?**\n\nTrue and interesting but about something else means No."
  },
  {
   "topicSlug": "act-english-adding-deleting-purpose-act",
   "front": "You have decided Yes or No on an add question. How do you choose between the two reasons that remain?",
-  "back": "Test each reason against the page. One of them is false about the sentence: it describes something the sentence never does. A reason can sound sensible and still describe a sentence that is not there."
+  "back": "**Pick the reason that is true of the sentence; the other describes something the sentence never does**\n\nA reason can sound sensible and still describe a sentence that is not there."
  },
  {
   "topicSlug": "act-english-adding-deleting-purpose-act",
   "front": "'Should the sentence be kept or deleted?' What two faults mean it goes, and what two jobs mean it stays?",
-  "back": "Delete it when it leaves the focus (off-topic) or says again what was already said (redundant). Keep it when it gives an example or evidence for the main point, or explains something the next sentence depends on."
+  "back": "**Delete if off-topic or redundant. Keep if it gives an example or evidence, or explains something the next sentence needs**"
  },
  {
   "topicSlug": "act-english-adding-deleting-purpose-act",
   "front": "What is the deletion test for a bracketed sentence?",
-  "back": "Read the paragraph without it. If nothing is missing, delete it. If the next sentence now mentions something never introduced, or a claim has lost its support, keep it."
+  "back": "**Read the paragraph without it: if nothing is missing, delete it**\n\nKeep it if the next sentence loses its setup or a claim loses its support."
  },
  {
   "topicSlug": "act-english-adding-deleting-purpose-act",
   "front": "A stem asks 'Should the sentence be deleted?' and the choices begin 'Yes' and 'No.' What does 'Yes' mean here?",
-  "back": "Yes means the sentence goes and No means it stays. That is the reverse of an add question, where Yes puts the sentence in. Reread the stem's verb before choosing."
+  "back": "**Yes means delete; No means keep**\n\nThat is the reverse of an add question, so reread the stem's verb."
  },
  {
   "topicSlug": "act-english-adding-deleting-purpose-act",
   "front": "A question asks what the paragraph 'would primarily lose' without a sentence, or what a phrase 'serves to' do. What is the method?",
-  "back": "Cover the choices and say in plain words what the bracketed part tells the reader, such as 'it gives the number.' Then match a choice on both halves: the kind of thing (example, evidence, reason, contrast, definition) and what it is about."
+  "back": "**Cover the choices, say what the part tells the reader, then match a choice on both its job and its subject**\n\nJobs: example, evidence, reason, contrast, definition."
  },
  {
   "topicSlug": "act-english-adding-deleting-purpose-act",
   "front": "'The red dye is cheap and bright[, but it fades after a few washes].' What job do the bracketed words do?",
-  "back": "They add a limit to the praise before them. Phrases that begin with 'but,' 'though' or 'although' usually limit a claim, so a choice calling them support or an example gives them the wrong job."
+  "back": "**They add a limit to the praise before them**\n\n\"But,\" \"though\" and \"although\" usually limit a claim, so calling them support or an example is wrong."
  },
  {
   "topicSlug": "act-english-adding-deleting-purpose-act",
   "front": "A bracketed phrase follows an unfamiliar word and begins with 'meaning that.' What does it primarily serve to do?",
-  "back": "It defines the term for readers who may not know it. 'Meaning that' signals a definition, not an argument, an example or a comparison."
+  "back": "**It defines the unfamiliar term for readers**\n\n\"Meaning that\" signals a definition, not an argument, an example or a comparison."
  },
  {
   "topicSlug": "act-english-adding-deleting-purpose-act",
   "front": "On a 'would primarily lose' question, a choice is true of the paragraph. Why might it still be wrong?",
-  "back": "It may come from another sentence, which stays when the bracketed one is cut. Or it names the right topic but the wrong job, such as 'a reason' when the sentence gives a number."
+  "back": "**It may come from another sentence, which stays, or name the right topic but the wrong job**\n\nExample: calling it \"a reason\" when the sentence gives a number."
  },
  {
   "topicSlug": "act-english-adding-deleting-purpose-act",
   "front": "'Given that all the choices are true, which one provides the most relevant information at this point?' What do you judge, and where do you look?",
-  "back": "Truth and grammar are settled, so judge only which fact is on the paragraph's focus. Read one sentence before and one after the brackets, name the focus, and pick the only choice on it."
+  "back": "**Judge only which fact fits the paragraph's focus; read one sentence before and one after the brackets**\n\nTruth and grammar are already settled."
  },
  {
   "topicSlug": "act-english-adding-deleting-purpose-act",
   "front": "On a most-relevant-information question, all four choices mention the paragraph's subject. How do you break the tie?",
-  "back": "Mentioning the subject proves nothing: the others are true facts about another side of it, such as its history or location. Look in the sentence after the brackets for a word like 'this' or 'those' that only one choice sets up. NO CHANGE is right when the original is already on focus."
+  "back": "**Find a word in the next sentence, like \"this\" or \"those,\" that only one choice sets up**\n\nThe others are true facts about another side of the subject; NO CHANGE wins if the original fits."
  },
  {
   "topicSlug": "act-english-adding-deleting-purpose-act",
   "front": "A stem asks 'Which choice gives the most specific detail about how the bread is made?' What do you do first?",
-  "back": "Mark the goal words: the quality wanted (specific) and what it is about (how the bread is made). Then test every choice, NO CHANGE included, against both. How good a choice sounds and how short it is do not matter."
+  "back": "**Mark the goal words: the quality (specific) and the subject (how the bread is made)**\n\nThen test every choice, NO CHANGE included, against both; length and sound do not matter."
  },
  {
   "topicSlug": "act-english-adding-deleting-purpose-act",
   "front": "On a stated-goal question, what does the most tempting wrong choice usually look like?",
-  "back": "It is specific or vivid about the wrong thing, such as 'praised for twenty years' when the goal is how the bread is made. It meets the quality but not the subject, so it fails the goal."
+  "back": "**Specific or vivid about the wrong subject, like \"praised for twenty years\" when the goal is how the bread is made**\n\nIt meets the quality but not the subject, so it fails the goal."
  },
  {
   "topicSlug": "act-english-adding-deleting-purpose-act",
   "front": "A stem asks for the choice that best emphasizes 'both the speed and the danger of the river.' How do you pick?",
-  "back": "The answer must do both halves. Wrong choices usually do one, such as speed with no danger. Check each choice for each half separately."
+  "back": "**Pick the choice that shows both the speed and the danger**\n\nWrong choices usually do one half, such as speed with no danger; check each half separately."
  },
  {
   "topicSlug": "act-english-adding-deleting-purpose-act",
   "front": "'Suppose the writer's primary purpose had been to [goal]. Would this essay accomplish that purpose?' How do you decide Yes or No?",
-  "back": "Sum up the essay in one line and set it beside the goal. Yes only if subject and scope match. No if the goal is broader, about a different side of the subject, or a different kind of writing (argue when the essay only describes)."
+  "back": "**Sum up the essay in one line; Yes only if its subject and scope match the goal**\n\nNo if the goal is broader, about another side of the subject, or another kind of writing."
  },
  {
   "topicSlug": "act-english-adding-deleting-purpose-act",
   "front": "On a 'Would this essay accomplish that purpose?' question, a 'Yes' reason is true of the essay. Is that enough?",
-  "back": "No. The reason must connect the essay to the stated goal. Both Yes reasons are often true details of the essay that have nothing to do with the goal."
+  "back": "**No: the reason must connect the essay to the stated goal**\n\nBoth Yes reasons are often true details that have nothing to do with the goal."
  }
 ]

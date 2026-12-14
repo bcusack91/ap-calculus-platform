@@ -50,19 +50,19 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`The ratio of rate constants is $e^{\Delta E_a/RT} = e^{25/2.5} = e^{10}$, about 22,000. The answers $e^{22}$ and $e^{32}$ put a whole barrier (55 or 80 kJ/mol) over $RT$ when only the 25 kJ/mol difference matters. A factor of 10 forgets that the barrier sits in an exponent.`,
   },
-  [r`A reaction intermediate:`]: {
+  [r`What defines a reaction intermediate?`]: {
     question: r`A substitution proceeds by Step 1, (CH₃)₃CBr → (CH₃)₃C⁺ + Br⁻; Step 2, (CH₃)₃C⁺ + H₂O → (CH₃)₃COH₂⁺; Step 3, (CH₃)₃COH₂⁺ → (CH₃)₃COH + H⁺. Which species are reaction intermediates?`,
     options: [r`(CH₃)₃C⁺ and Br⁻`, r`(CH₃)₃COH₂⁺ and H⁺`, r`(CH₃)₃C⁺ and (CH₃)₃COH₂⁺`, r`(CH₃)₃CBr and (CH₃)₃COH`],
     correctAnswer: 2,
     explanation: r`An intermediate is made in one step and used up in a later one, so it cancels from the overall equation: that describes the carbocation and the protonated alcohol. Br⁻ and H⁺ are made and never consumed, so they are products. The alkyl bromide is a reactant and the alcohol is a product, and both remain in the overall equation.`,
   },
-  [r`Enzymes are biological catalysts that:`]: {
+  [r`How do enzymes, as biological catalysts, speed up reactions?`]: {
     question: r`An enzyme speeds the forward reaction S → P by a factor of $10^6$. By what factor does it speed the reverse reaction P → S, and how much enzyme is left when the reaction is over?`,
     options: [r`By $10^6$, with none of the enzyme left`, r`By $1$, with all of the enzyme left`, r`By $10^{-6}$, with all of the enzyme left`, r`By $10^6$, with all of the enzyme left`],
     correctAnswer: 3,
     explanation: r`An enzyme lowers the single barrier that both directions cross, so forward and reverse speed up by the same factor, and as a catalyst it is not used up. Saying none is left treats the enzyme as a reactant. A factor of 1 or of $10^{-6}$ for the reverse reaction would change the equilibrium constant, which a catalyst cannot do.`,
   },
-  [r`A heterogeneous catalyst is one that:`]: {
+  [r`What defines a heterogeneous catalyst?`]: {
     question: r`Which of these processes is an example of heterogeneous catalysis?`,
     options: [r`Dissolved H⁺ speeding the hydrolysis of dissolved sucrose`, r`Solid nickel speeding the reaction of H₂ gas with ethene gas`, r`Gaseous NO speeding the oxidation of gaseous SO₂ by O₂`, r`A dissolved enzyme speeding the breakdown of dissolved urea`],
     correctAnswer: 1,

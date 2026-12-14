@@ -52,7 +52,7 @@
  {
   "topicSlug": "improper-integrals-calcbc",
   "front": "What makes an integral improper, and how do you evaluate one?",
-  "back": "Type I: a bound of integration is infinite. Type II: the integrand is unbounded somewhere on the interval. Replace the trouble spot with a limit — e.g. $\\int_1^{\\infty} f(x)\\,dx = \\lim_{b \\to \\infty} \\int_1^{b} f(x)\\,dx$ — and the integral converges only if that limit is finite.",
+  "back": "Type I: a bound of integration is infinite. Type II: the integrand is unbounded somewhere on the interval. Replace the trouble spot with a limit: e.g. $\\int_1^{\\infty} f(x)\\,dx = \\lim_{b \\to \\infty} \\int_1^{b} f(x)\\,dx$, and the integral converges only if that limit is finite.",
   "hint": "Look for an infinite limit of integration or a point where the integrand blows up."
  },
  {
@@ -98,12 +98,12 @@
  },
  {
   "topicSlug": "partial-fractions-calcbc",
-  "front": "$\\displaystyle\\int \\frac{5x + 3}{(x+1)(x+2)}\\,dx$ — after partial-fraction decomposition $\\frac{5x+3}{(x+1)(x+2)} = \\frac{A}{x+1}+\\frac{B}{x+2}$, find $A$:",
+  "front": "$\\displaystyle\\int \\frac{5x + 3}{(x+1)(x+2)}\\,dx$: after partial-fraction decomposition $\\frac{5x+3}{(x+1)(x+2)} = \\frac{A}{x+1}+\\frac{B}{x+2}$, find $A$:",
   "back": "**$-2$**\n\nSet x = −1: 5(−1)+3 = −2 = A(1). So A = −2."
  },
  {
   "topicSlug": "partial-fractions-calcbc",
-  "front": "$\\displaystyle\\int \\frac{x}{(x-1)(x+3)}\\,dx$ — using partial fractions, $\\frac{x}{(x-1)(x+3)} = \\frac{A}{x-1}+\\frac{B}{x+3}$. Find $B$:",
+  "front": "$\\displaystyle\\int \\frac{x}{(x-1)(x+3)}\\,dx$: using partial fractions, $\\frac{x}{(x-1)(x+3)} = \\frac{A}{x-1}+\\frac{B}{x+3}$. Find $B$:",
   "back": "**$\\frac{3}{4}$**\n\nx = A(x+3)+B(x−1). Set x = −3: −3 = B(−4), so B = 3/4."
  },
  {

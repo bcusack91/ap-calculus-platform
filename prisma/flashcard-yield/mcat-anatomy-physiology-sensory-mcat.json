@@ -133,7 +133,7 @@
  },
  {
   "front": "How is pitch encoded in the cochlea?",
-  "fp": "a30643d61de6",
+  "fp": "b7e306eaf07e",
   "yield": "ULTRA_HIGH",
   "why": "Place coding of pitch along the basilar membrane is tested every year"
  },
@@ -240,20 +240,20 @@
   "why": "Decibel log scale is a physics formula used in calculations"
  },
  {
-  "front": "The enteric nervous system is notable for:",
-  "fp": "dd8c2a3d6fff",
+  "front": "What makes the enteric nervous system notable in its relationship to the CNS?",
+  "fp": "f16a5a979740",
   "yield": "MEDIUM",
   "why": "Enteric NS autonomy is a basic autonomic fact; misfiled into sensory deck"
  },
  {
-  "front": "The sympathetic nervous system produces:",
-  "fp": "76877a88e360",
+  "front": "What type of responses does the sympathetic nervous system produce?",
+  "fp": "9192bb8ca91d",
   "yield": "HIGH",
   "why": "Sympathetic fight-or-flight is commonly tested but belongs to the nervous-system deck"
  },
  {
-  "front": "The vagus nerve is primarily:",
-  "fp": "3effab8fcfed",
+  "front": "Which division of the autonomic nervous system does the vagus nerve primarily belong to?",
+  "fp": "1db92b334954",
   "yield": "HIGH",
   "why": "Vagus = parasympathetic is a commonly tested autonomic fact; misfiled into sensory deck"
  },

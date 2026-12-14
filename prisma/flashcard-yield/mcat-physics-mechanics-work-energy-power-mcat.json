@@ -12,8 +12,8 @@
   "why": "Work by brakes = change in KE; the standard work-energy calculation"
  },
  {
-  "front": "A 2 kg mass falls 5 m. Its speed on impact (g = 10) is:",
-  "fp": "c67809248e37",
+  "front": "A 2 kg mass falls 5 m. What is its speed on impact (g = 10)?",
+  "fp": "8ecb5696d67f",
   "yield": "ULTRA_HIGH",
   "why": "v = sqrt(2gh) from energy conservation is calculated on every exam"
  },
@@ -187,7 +187,7 @@
  },
  {
   "front": "How is work calculated, and when does a force do zero work?",
-  "fp": "1da41c3c64e9",
+  "fp": "702e198b74d3",
   "yield": "HIGH",
   "why": "Work formula and zero-work condition; duplicates the cloze W = Fd cos card"
  },
@@ -204,8 +204,8 @@
   "why": "Gravity does zero work over a circular orbit; restates the perpendicular-force card"
  },
  {
-  "front": "Human metabolic efficiency in converting food energy to work is roughly:",
-  "fp": "61622b6e428e",
+  "front": "Roughly what is the human body's metabolic efficiency in converting food energy to work?",
+  "fp": "8bada54af660",
   "yield": "MEDIUM",
   "why": "Human 20-25 percent efficiency; restates the efficiency card's example"
  },
@@ -270,8 +270,8 @@
   "why": "P = mgh/t is the standard MCAT power calculation"
  },
  {
-  "front": "Spring potential energy is:",
-  "fp": "b335176c011f",
+  "front": "What is the expression for spring potential energy?",
+  "fp": "207710937e55",
   "yield": "LOW",
   "why": "Near-restatement of the elastic PE cloze card"
  },
@@ -294,8 +294,8 @@
   "why": "Same drop height gives same final speed regardless of path; classic discrete"
  },
  {
-  "front": "Two objects with equal KE but different mass: the lighter one has:",
-  "fp": "8ca9fe10644a",
+  "front": "Two objects have equal kinetic energy but different masses. How does the lighter object's speed compare with the heavier object's?",
+  "fp": "bf090d3edfff",
   "yield": "HIGH",
   "why": "Equal KE, lighter object faster; common comparison"
  },
@@ -319,13 +319,13 @@
  },
  {
   "front": "What is power, and what are its two common formulas?",
-  "fp": "9b0f9452a59f",
+  "fp": "ca9e41b252e9",
   "yield": "ULTRA_HIGH",
   "why": "Power P = W/t and P = Fv; core formulas used every year"
  },
  {
   "front": "What is the formula for kinetic energy, and how does it scale with speed?",
-  "fp": "e2483d690ec2",
+  "fp": "bbae432b47ad",
   "yield": "ULTRA_HIGH",
   "why": "KE scales with v^2; the quadrupling result is a yearly discrete"
  },

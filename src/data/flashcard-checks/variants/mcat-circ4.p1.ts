@@ -393,7 +393,7 @@ export const variants: Record<string, CardCheckVariants> = {
         question: r`A 6.0 μF and a 12 μF capacitor in series are charged by a battery, and each ends up holding 36 μC. What is the battery's voltage?`,
         options: [r`2.0 V`, r`144 V`, r`9.0 V`, r`6.0 V`],
         correctAnswer: 2,
-        explanation: r`The chain's equivalent capacitance is 6.0 × 12 ÷ 18 = 4.0 μF, so V = Q ÷ C_eq = 36 μC ÷ 4.0 μF = 9.0 V. 2.0 V divides by the sum, 18 μF, the parallel value. 144 V multiplies 36 by 4.0, and 6.0 V is the voltage across the 6.0 μF capacitor alone.`,
+        explanation: r`The chain's equivalent capacitance is 6.0 × 12 ÷ 18 = 4.0 μF, so V = Q ÷ $C_{\text{eq}}$ = 36 μC ÷ 4.0 μF = 9.0 V. 2.0 V divides by the sum, 18 μF, the parallel value. 144 V multiplies 36 by 4.0, and 6.0 V is the voltage across the 6.0 μF capacitor alone.`,
       },
       {
         question: r`Three identical 15 μF capacitors are wired in series across a 9.0 V battery in a toy. How much charge is on the middle capacitor?`,

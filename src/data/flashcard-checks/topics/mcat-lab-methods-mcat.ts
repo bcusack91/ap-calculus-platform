@@ -84,7 +84,7 @@ export const checks: Record<string, CardCheck> = {
     question: r`Benzyl alcohol is oxidized to benzaldehyde, and the reaction is followed on silica TLC plates run in one solvent mixture. Where does the product spot appear?`,
     options: [r`Below the starting material, because the aldehyde is less polar`, r`Above the starting material, because the aldehyde is more polar`, r`Above the starting material, because the aldehyde is less polar`, r`Below the starting material, because the aldehyde is more polar`],
     correctAnswer: 2,
-    explanation: r`The alcohol donates hydrogen bonds to the polar silica and is held tightly, so it has the lower R_f. The aldehyde has lost the O-H, is less polar, and travels farther. Placing a less polar compound lower on the plate reverses the normal-phase rule, and calling the aldehyde more polar than the alcohol gets the polarity wrong.`,
+    explanation: r`The alcohol donates hydrogen bonds to the polar silica and is held tightly, so it has the lower $R_f$. The aldehyde has lost the O-H, is less polar, and travels farther. Placing a less polar compound lower on the plate reverses the normal-phase rule, and calling the aldehyde more polar than the alcohol gets the polarity wrong.`,
   },
   [r`Size-exclusion (gel-filtration) chromatography elutes {{c1::large}} molecules first, because they cannot enter the pores of the beads.`]: {
     question: r`A 15 kDa protein and a 150 kDa protein are analyzed two ways: on a gel-filtration column and by SDS-PAGE. Which statement is correct for the 150 kDa protein?`,
@@ -99,10 +99,10 @@ export const checks: Record<string, CardCheck> = {
     explanation: r`An amine is a base, so dilute acid protonates it to an ammonium salt that dissolves in water while neutral toluene stays in the ether. NaOH and NaHCO₃ are bases and leave the amine neutral and in the ether. Toluene has no basic site, so acid does not protonate it or move it.`,
   },
   [r`$R_f$ equals the distance traveled by the {{c1::spot}} divided by the distance traveled by the {{c2::solvent front}}, always between 0 and 1.`]: {
-    question: r`A TLC baseline is drawn 1.0 cm above the bottom edge of the plate. After development the solvent front is 6.0 cm above the bottom edge and the spot is 4.0 cm above the bottom edge. What is the R_f?`,
+    question: r`A TLC baseline is drawn 1.0 cm above the bottom edge of the plate. After development the solvent front is 6.0 cm above the bottom edge and the spot is 4.0 cm above the bottom edge. What is the $R_f$?`,
     options: [r`0.67`, r`0.60`, r`0.50`, r`1.67`],
     correctAnswer: 1,
-    explanation: r`Both distances are measured from the baseline, not from the edge of the plate: the spot moved 4.0 − 1.0 = 3.0 cm and the solvent front moved 6.0 − 1.0 = 5.0 cm, so R_f = 3.0/5.0 = 0.60. Using the edge for both gives 4.0/6.0 = 0.67, and correcting only the spot gives 3.0/6.0 = 0.50. A value of 1.67 is the ratio upside down, and R_f can never exceed 1.`,
+    explanation: r`Both distances are measured from the baseline, not from the edge of the plate: the spot moved 4.0 − 1.0 = 3.0 cm and the solvent front moved 6.0 − 1.0 = 5.0 cm, so $R_f$ = 3.0/5.0 = 0.60. Using the edge for both gives 4.0/6.0 = 0.67, and correcting only the spot gives 3.0/6.0 = 0.50. A value of 1.67 is the ratio upside down, and $R_f$ can never exceed 1.`,
   },
   [r`In reverse-phase HPLC, which compounds elute first and why?`]: {
     question: r`A drug is metabolized by adding one hydroxyl group, which makes the metabolite more polar than the drug. Both are run on a C18 reverse-phase HPLC column with a water-acetonitrile mobile phase. The metabolite:`,
@@ -201,10 +201,10 @@ export const checks: Record<string, CardCheck> = {
     explanation: r`Hydroxide is strong enough to deprotonate both the carboxylic acid and the phenol, so both leave together in the first wash and nothing is left for the bicarbonate to remove. The weak base has to come first so that it takes the acid alone. Biphenyl has no acidic proton and stays in the ether whatever the base.`,
   },
   [r`Raising mobile-phase polarity on a normal-phase TLC plate {{c1::raises}} $R_f$, because the solvent competes for {{c2::the polar silica surface}}.`]: {
-    question: r`A compound has R_f 0.30 on a silica plate run in 10% ethyl acetate in hexane. The same compound is run on a fresh plate in 30% ethyl acetate in hexane. What happens to its R_f?`,
-    options: [r`It rises, because ethyl acetate competes for the polar silica sites`, r`It falls, because ethyl acetate competes for the polar silica sites`, r`It falls, because a polar solvent holds the compound near the baseline`, r`It stays 0.30, because R_f is a fixed property of the compound`],
+    question: r`A compound has $R_f$ 0.30 on a silica plate run in 10% ethyl acetate in hexane. The same compound is run on a fresh plate in 30% ethyl acetate in hexane. What happens to its $R_f$?`,
+    options: [r`It rises, because ethyl acetate competes for the polar silica sites`, r`It falls, because ethyl acetate competes for the polar silica sites`, r`It falls, because a polar solvent holds the compound near the baseline`, r`It stays 0.30, because $R_f$ is a fixed property of the compound`],
     correctAnswer: 0,
-    explanation: r`Ethyl acetate is the polar part of the eluent, and more of it displaces the compound from the silica surface and carries it farther, so R_f rises. A fall in R_f gets the direction backward: the solvent moves, so a compound that prefers the solvent moves with it. R_f is constant only for one stationary phase and one solvent system.`,
+    explanation: r`Ethyl acetate is the polar part of the eluent, and more of it displaces the compound from the silica surface and carries it farther, so $R_f$ rises. A fall in $R_f$ gets the direction backward: the solvent moves, so a compound that prefers the solvent moves with it. $R_f$ is constant only for one stationary phase and one solvent system.`,
   },
   [r`An ether solution holds benzoic acid, aniline, phenol, and naphthalene. What is the first wash, and what does it remove?`]: {
     question: r`An ether solution holds 4-chlorobenzoic acid, p-toluidine (an aromatic amine), 2-naphthol and anthracene. It is shaken once with dilute HCl. Which species is found in the aqueous layer?`,
@@ -243,10 +243,10 @@ export const checks: Record<string, CardCheck> = {
     explanation: r`The streak comes from the acid sitting partly ionized on the silica, so its molecules let go at different points. A trace of a stronger, volatile acid in the eluent keeps all of it in the neutral protonated form, which moves as one spot. A base would ionize it completely and pin it to the baseline, and water or a little hexane does nothing to its charge state.`,
   },
   [r`Why is a co-spot lane run on a TLC plate?`]: {
-    question: r`A TLC plate has three lanes: unknown U, authentic compound A, and a lane where U and A are spotted on top of each other. Lanes U and A each show one spot at R_f 0.45. The combined lane shows a figure-eight of two overlapping spots. What follows?`,
-    options: [r`U and A are the same compound, since both ran at R_f 0.45`, r`U and A are the same compound spotted at two concentrations`, r`U and A are different compounds with nearly equal R_f values`, r`U and A reacted on the plate and formed a new compound`],
+    question: r`A TLC plate has three lanes: unknown U, authentic compound A, and a lane where U and A are spotted on top of each other. Lanes U and A each show one spot at $R_f$ 0.45. The combined lane shows a figure-eight of two overlapping spots. What follows?`,
+    options: [r`U and A are the same compound, since both ran at $R_f$ 0.45`, r`U and A are the same compound spotted at two concentrations`, r`U and A are different compounds with nearly equal $R_f$ values`, r`U and A reacted on the plate and formed a new compound`],
     correctAnswer: 2,
-    explanation: r`If U and A were identical, the combined lane would give one round spot. A figure-eight means two compounds that run almost, but not exactly, alike, which separate lanes could not reveal. Matching R_f values in separate lanes can be coincidence, and a concentration difference changes a spot's size, not its position.`,
+    explanation: r`If U and A were identical, the combined lane would give one round spot. A figure-eight means two compounds that run almost, but not exactly, alike, which separate lanes could not reveal. Matching $R_f$ values in separate lanes can be coincidence, and a concentration difference changes a spot's size, not its position.`,
   },
   [r`A protein with pI 5.0 is loaded in pH 7.0 buffer. Which ion exchanger binds it, and how do you elute it?`]: {
     question: r`An enzyme with pI 8.2 is loaded in buffer at pH 6.0. Which ion exchanger binds it, and how is it eluted?`,

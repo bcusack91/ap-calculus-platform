@@ -20,25 +20,25 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`Making gender salient before the test raises concern about confirming a negative stereotype, and that concern uses up working memory needed for the problems. A stable ability gap cannot explain why the same kind of students score differently depending only on when the box is ticked. Self-serving bias and social loafing do not predict a drop tied to the identity cue.`,
   },
-  [r`The contact hypothesis states prejudice reduces when groups have contact that is:`]: {
+  [r`According to the contact hypothesis, what kind of intergroup contact reduces prejudice?`]: {
     question: r`A school tries to reduce hostility between two student groups by seating them in the same cafeteria for a full year. One group is always served first, there are no shared activities, and teachers ignore the plan. Hostility rises. The contact hypothesis explains this because the contact:`,
     options: [r`lasted too short a time for familiarity to build any liking`, r`removed the anonymity that normally keeps such conflict low`, r`always raises prejudice between groups with a hostile past`, r`lacked equal status, cooperation and institutional support`],
     correctAnswer: 3,
     explanation: r`Contact lowers prejudice only when the groups meet as equals, work together and are backed by the institution; here one group was favored, nothing was shared and staff gave no support. A full year is not too short. The hypothesis does not say contact always backfires, and anonymity is not part of it.`,
   },
-  [r`Symbolic interactionism focuses on:`]: {
+  [r`What does symbolic interactionism focus on?`]: {
     question: r`A sociologist sits in on clinic visits to learn how patients come to read a physician's white coat as a sign of competence, and how that reading shifts as patients talk with staff. This research question belongs to:`,
     options: [r`structural functionalism`, r`symbolic interactionism`, r`conflict theory`, r`world-systems theory`],
     correctAnswer: 1,
     explanation: r`The study asks how people build and revise the meaning of a symbol through face-to-face interaction, which is the micro-level focus of symbolic interactionism. Functionalism asks what an institution contributes to social stability, and conflict theory asks who gains from inequality. World-systems theory works at the scale of nations.`,
   },
-  [r`Relative risk of 2.0 means the exposed group has:`]: {
+  [r`What does a relative risk of 2.0 mean for the exposed group?`]: {
     question: r`Over five years, 40 of 200 night-shift workers and 40 of 400 day-shift workers develop hypertension. What is the relative risk for night-shift workers, and what does it mean?`,
     options: [r`1.0, so night workers have the same risk as day workers`, r`2.0, so night workers have twice the risk of day workers`, r`0.5, so night workers have half the risk of day workers`, r`0.1, so night workers have a tenth the risk of day workers`],
     correctAnswer: 1,
     explanation: r`Risk is 40/200 = 0.20 in night workers and 40/400 = 0.10 in day workers, so the relative risk is 0.20/0.10 = 2.0, or twice the risk. The value 1.0 comes from comparing the raw counts of 40 and 40 instead of the risks. The value 0.5 inverts the ratio, and 0.1 is the difference between the two risks, not their ratio.`,
   },
-  [r`Implicit bias in clinical settings can cause:`]: {
+  [r`What can implicit bias cause in clinical settings?`]: {
     question: r`A physician sincerely endorses equal care and shows no prejudice on an anonymous attitude survey. A chart audit, which surprises and distresses her, shows that she spends far less time explaining options to patients from one group. The best explanation is:`,
     options: [r`explicit prejudice that she conceals on the survey`, r`institutional discrimination written into clinic policy`, r`stereotype threat lowering her own clinical performance`, r`implicit bias shaping her behavior without her awareness`],
     correctAnswer: 3,
@@ -68,7 +68,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`Front stage is where a role is performed for an audience, here the passengers in the aisle; back stage is where the performance is dropped out of the audience's view, here the galley. Reversing the two mislabels where the audience is. Being on duty does not make a hidden area front stage, and strangers are still an audience.`,
   },
-  [r`{{c1::Impression management}} is the conscious shaping of how others perceive us — a physician's white coat, steady tone, and framed diplomas.`]: {
+  [r`{{c1::Impression management}} is the conscious shaping of how others perceive us; a physician's white coat, steady tone, and framed diplomas.`]: {
     question: r`Before an interview, an applicant deletes party photos from his public profile, borrows a well-cut suit and rehearses confident answers in a mirror. Goffman would describe this behavior as:`,
     options: [r`social facilitation`, r`self-serving bias`, r`impression management`, r`role strain`],
     correctAnswer: 2,

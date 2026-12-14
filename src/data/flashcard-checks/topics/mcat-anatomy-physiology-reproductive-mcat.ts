@@ -96,7 +96,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 2,
     explanation: r`Leydig cells sit in the interstitium and secrete testosterone, so they are the cells destroyed and testosterone falls first. Sertoli cells lie inside the tubules, where they nourish germ cells and make inhibin, so they are spared. The options naming Sertoli loss or inhibin from Leydig cells mix up the two cell types.`,
   },
-  [r`Estrogen surge before ovulation causes:`]: {
+  [r`What type of feedback does the estrogen surge before ovulation exert, and what does it trigger?`]: {
     question: r`Hormones are tracked through one ovulatory 28-day cycle. Which observation is an example of positive feedback rather than negative feedback?`,
     options: [
       r`Rising estradiol on day 6 is followed by a slow fall in FSH`,
@@ -107,7 +107,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 3,
     explanation: r`Just before ovulation, peak estradiol stimulates the pituitary instead of restraining it, producing the LH surge: a product increasing its own stimulus. The day 6 estradiol, day 8 inhibin and day 20 progesterone observations all show a hormone lowering a gonadotropin, which is ordinary negative feedback.`,
   },
-  [r`Androgen insensitivity syndrome produces:`]: {
+  [r`What karyotype and external phenotype does androgen insensitivity syndrome produce?`]: {
     question: r`A 46,XY person with complete androgen insensitivity has a female external appearance, yet imaging shows no uterus or uterine tubes. What explains the missing uterus?`,
     options: [
       r`The high testosterone level itself removes the Müllerian ducts`,
@@ -118,7 +118,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 1,
     explanation: r`Only the androgen receptor is defective. The testes form under SRY and their Sertoli cells secrete anti-Müllerian hormone, which acts through its own receptor to remove the Müllerian ducts. Testosterone does not regress those ducts, absent AMH would preserve a uterus, and an XY person with SRY has testes, not ovaries.`,
   },
-  [r`Testosterone is responsible for all EXCEPT:`]: {
+  [r`The uterus develops with no need for testosterone. Which embryonic duct system forms it?`]: {
     question: r`A 46,XX fetus with normal ovaries is exposed to high testosterone throughout gestation because of a maternal hormone-secreting tumor. Which finding at birth would be present even if the testosterone had never been there?`,
     options: [
       r`A uterus derived from the Müllerian ducts`,
@@ -129,7 +129,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`The uterus forms from the Müllerian ducts whenever anti-Müllerian hormone is absent, and testosterone plays no part in it. The enlarged clitoris, fused labia and persisting Wolffian ducts are all androgen effects that this fetus shows only because of the tumor.`,
   },
-  [r`Sertoli cells are stimulated by:`]: {
+  [r`Which pituitary hormone stimulates Sertoli cells?`]: {
     question: r`A man carries an inactivating mutation in the FSH receptor. His LH receptor and androgen receptor are normal. Which pattern is most likely?`,
     options: [
       r`Low testosterone with a normal sperm count`,
@@ -151,7 +151,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 2,
     explanation: r`The first day of bleeding is day 1, so day 14 falls on the 16th. The 10th would be only day 8, still in the follicular phase. The 24th is day 22, in the mid-luteal phase, and the 31st is day 29, when the next period would already have started.`,
   },
-  [r`Capacitation refers to:`]: {
+  [r`What does capacitation refer to in reproductive physiology?`]: {
     question: r`Motile sperm taken from a man's epididymis are mixed at once with eggs in plain saline and none fertilize. After several hours in a fluid that mimics the uterus and uterine tubes, the same sperm fertilize readily. Which process did the incubation supply?`,
     options: [
       r`Capacitation, which readies sperm membranes for fertilization`,
@@ -162,7 +162,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 0,
     explanation: r`Capacitation is the set of membrane changes sperm undergo in the female tract that makes them able to fertilize. Spermiogenesis and meiosis II were finished in the testis before the sperm reached the epididymis. The cortical reaction happens in the egg after a sperm has already fused with it.`,
   },
-  [r`A secondary oocyte completes meiosis II only:`]: {
+  [r`When does a secondary oocyte complete meiosis II?`]: {
     question: r`An ovulated oocyte is never reached by a sperm and degenerates about a day later. At the moment it degenerates, what is the state of its chromosomes?`,
     options: [
       r`Arrested in prophase I, with homologous pairs still joined`,
@@ -228,7 +228,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 1,
     explanation: r`Testosterone itself maintains the Wolffian ducts, so the vas deferens forms, but the external genitalia need DHT and stay undervirilized when 5-alpha-reductase is blocked. An absent vas deferens would require missing testosterone action. A uterus would require missing anti-Müllerian hormone, which is normal here.`,
   },
-  [r`Which ovarian hormone builds each endometrial phase — proliferative versus secretory?`]: {
+  [r`Which ovarian hormone builds each endometrial phase: proliferative versus secretory?`]: {
     question: r`An endometrial biopsy shows tightly coiled glands whose cells are packed with glycogen. The woman is not pregnant. What does this appearance indicate?`,
     options: [
       r`Ovulation has not yet occurred, and estrogen is dominant`,
@@ -426,7 +426,7 @@ export const checks: Record<string, CardCheck> = {
     correctAnswer: 1,
     explanation: r`hCG is made by the syncytiotrophoblast, which forms as the blastocyst implants about 6 to 10 days after fertilization, so the hormone reaches maternal blood around day 20 to 24. A cleaving zygote or free morula has no syncytiotrophoblast and no contact with maternal blood. hCG appears early to prevent luteal regression, not after it.`,
   },
-  [r`After the luteal-placental shift (weeks 8-10), the {{c1::placenta}} becomes the main source of pregnancy progesterone and estrogen.`]: {
+  [r`Once the corpus luteum hands off at weeks 8-10, the {{c1::placenta}} becomes the main source of pregnancy progesterone and estrogen.`]: {
     question: r`A woman with no ovaries becomes pregnant with a donated embryo and is given progesterone by injection. From what point can the injections be stopped without loss of the pregnancy?`,
     options: [
       r`After about week 10, when the placenta makes enough itself`,

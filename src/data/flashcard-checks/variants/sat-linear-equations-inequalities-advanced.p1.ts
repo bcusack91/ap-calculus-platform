@@ -8,7 +8,7 @@ import type { CardCheckVariants } from '@/lib/flashcard-check-core'
 const r = String.raw
 
 export const variants: Record<string, CardCheckVariants> = {
-  [r`Equation with constant a has NO solution — what two conditions?`]: {
+  [r`Equation with constant a has NO solution: what two conditions?`]: {
     kind: 'calc',
     more: [
       {
@@ -49,7 +49,7 @@ export const variants: Record<string, CardCheckVariants> = {
       },
     ],
   },
-  [r`Equation 'true for all values of x' — what does it demand?`]: {
+  [r`Equation 'true for all values of x': what does it demand?`]: {
     kind: 'calc',
     more: [
       {
@@ -172,7 +172,7 @@ export const variants: Record<string, CardCheckVariants> = {
       },
     ],
   },
-  [r`Budget problem division gives 21.94 — which way to round?`]: {
+  [r`Budget problem division gives 21.94: which way to round?`]: {
     kind: 'calc',
     more: [
       {

@@ -67,7 +67,7 @@
  },
  {
   "front": "What are the difference formulas for sin(A − B) and cos(A − B)?",
-  "fp": "98739c8ad385",
+  "fp": "11ec3067a571",
   "yield": "HIGH",
   "why": "CED 3.12 difference formulas (sum identities with -B); regularly assessed."
  },

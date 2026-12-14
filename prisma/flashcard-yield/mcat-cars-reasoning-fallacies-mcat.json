@@ -1,13 +1,13 @@
 [
  {
   "front": "Define post hoc ergo propter hoc.",
-  "fp": "7263fc119c69",
+  "fp": "af4e8f833867",
   "yield": "HIGH",
   "why": "Post hoc is the correlation/causation flaw, the most common tested reasoning error"
  },
  {
   "front": "How do you recognize a straw man in a passage?",
-  "fp": "03cbd2e6dd65",
+  "fp": "251302488e6d",
   "yield": "MEDIUM",
   "why": "Straw-man recognition is occasionally the point of a critique question"
  },

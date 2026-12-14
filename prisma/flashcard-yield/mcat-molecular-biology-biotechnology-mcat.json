@@ -13,7 +13,7 @@
  },
  {
   "front": "A cDNA library contains only the {{c1::exons of genes actively expressed}} in the source tissue.",
-  "fp": "a433a4310fa2",
+  "fp": "7bcbe2c7dd09",
   "yield": "ULTRA_HIGH",
   "why": "cDNA = spliced exons of expressed genes; cDNA vs genomic library is a perennial discrete"
  },
@@ -25,13 +25,13 @@
  },
  {
   "front": "After a Cas9 double-strand break, which repair pathway creates knockouts and which enables precise knock-ins?",
-  "fp": "41b6ccbbd758",
+  "fp": "0eed0c533826",
   "yield": "HIGH",
   "why": "NHEJ knockout vs HDR knock-in is the reasoning step CRISPR passages now turn on"
  },
  {
-  "front": "Alternative splicing allows one gene to:",
-  "fp": "ac286f33ee45",
+  "front": "What does alternative splicing allow a single gene to produce?",
+  "fp": "0ded93203ef8",
   "yield": "MEDIUM",
   "why": "Core concept but misfiled here and covered in the transcription deck"
  },
@@ -43,19 +43,19 @@
  },
  {
   "front": "Cas9 cuts DNA only where the guide RNA matches a sequence immediately adjacent to a {{c1::PAM (protospacer adjacent motif, e.g., NGG)}}.",
-  "fp": "ad5380d9647d",
+  "fp": "2589c20081e4",
   "yield": "LOW",
   "why": "PAM motif is beyond concept-level CRISPR on the outline"
  },
  {
   "front": "Contrast a transgenic mouse with a knockout mouse at the DNA level.",
-  "fp": "dc18f4ec465e",
+  "fp": "3f487d90a9e8",
   "yield": "MEDIUM",
   "why": "Random insertion vs targeted HR: supporting detail on the knockout/transgenic card"
  },
  {
   "front": "Distinguish selection from screening in a cloning workflow.",
-  "fp": "814d74b1a213",
+  "fp": "ef8f26dbab49",
   "yield": "HIGH",
   "why": "Selection vs screening is a standard cloning-passage question"
  },
@@ -72,14 +72,14 @@
   "why": "DNA runs to the anode, separated by size: foundational electrophoresis fact tested every year"
  },
  {
-  "front": "Gap junctions permit:",
-  "fp": "8c95695f9c44",
+  "front": "What do gap junctions allow to pass between adjacent cells?",
+  "fp": "a0979a919498",
   "yield": "LOW",
   "why": "MISFILED: gap junctions are cell biology (2A/3B), not biotechnology"
  },
  {
-  "front": "Homologous chromosomes differ from sister chromatids in that homologs:",
-  "fp": "618c72a1f173",
+  "front": "How do homologous chromosomes differ from sister chromatids in their origin and allele content?",
+  "fp": "13c146e5eff3",
   "yield": "LOW",
   "why": "MISFILED: homologs vs sister chromatids is meiosis/genetics (1C)"
  },
@@ -144,8 +144,8 @@
   "why": "Indirect ELISA detects patient antibody: secondary format detail"
  },
  {
-  "front": "In blue-white screening, colonies that carry an insert are {{c1::white}}, because the insert disrupts lacZ-alpha and X-gal is not cleaved.",
-  "fp": "9096b5b6efae",
+  "front": "In X-gal colony screening, colonies that carry an insert are {{c1::white}}, because the insert disrupts lacZ-alpha and X-gal is not cleaved.",
+  "fp": "8f4b37ec7c43",
   "yield": "HIGH",
   "why": "Blue-white screening is the standard cloning screen and a common discrete"
  },
@@ -157,7 +157,7 @@
  },
  {
   "front": "In isoelectric focusing, where does a protein stop migrating, and how is this exploited in 2D electrophoresis?",
-  "fp": "41eb506b31c3",
+  "fp": "6b0f9eeef116",
   "yield": "HIGH",
   "why": "IEF stops at pI; 2D gel logic is tested under protein separation (1A) and reused here"
  },
@@ -180,14 +180,14 @@
   "why": "Distance ~ -log(size) standard curve: second-step gel calculation"
  },
  {
-  "front": "Order the secretory pathway correctly:",
-  "fp": "fd76ee0c7b46",
+  "front": "What is the correct order of steps in the secretory pathway, from synthesis to the cell membrane?",
+  "fp": "55651c166233",
   "yield": "LOW",
   "why": "MISFILED: secretory pathway is organelles (2A), not biotechnology"
  },
  {
-  "front": "Prokaryotes lack:",
-  "fp": "5a96582bbbba",
+  "front": "What defining structure that eukaryotes have do prokaryotes lack?",
+  "fp": "25c1d94ec0c1",
   "yield": "LOW",
   "why": "MISFILED: prokaryote structure belongs to microbiology (2B)"
  },
@@ -198,14 +198,14 @@
   "why": "Hybridization stringency: useful reasoning, rarely the tested point"
  },
  {
-  "front": "Restriction enzyme recognition sites are typically {{c1::palindromic}} — reading the same 5' to 3' on both strands.",
-  "fp": "378057418dcd",
+  "front": "Restriction enzyme recognition sites are typically {{c1::palindromic}}; reading the same 5' to 3' on both strands.",
+  "fp": "0196260d703b",
   "yield": "ULTRA_HIGH",
   "why": "Palindromic recognition sites with sticky vs blunt ends: tested essentially every year"
  },
  {
   "front": "RT-PCR first uses {{c1::reverse transcriptase}} to copy RNA into cDNA before amplification.",
-  "fp": "eb6ca632e746",
+  "fp": "4abadc272ea8",
   "yield": "HIGH",
   "why": "RT-PCR needs reverse transcriptase for RNA templates: commonly tested"
  },
@@ -222,8 +222,8 @@
   "why": "SDS-PAGE separates by mass; native PAGE by size/charge/shape: foundational and perennial"
  },
  {
-  "front": "To overexpress a human protein in E. coli, what must the vector add beyond ori and marker — and why must the insert be cDNA?",
-  "fp": "8dd46f96bc80",
+  "front": "To overexpress a human protein in E. coli, what must the vector add beyond ori and marker: and why must the insert be cDNA?",
+  "fp": "9e859de8038c",
   "yield": "MEDIUM",
   "why": "Promoter/Shine-Dalgarno vector detail; the cDNA reasoning lives on the RT card"
  },
@@ -259,7 +259,7 @@
  },
  {
   "front": "What is reverse transcriptase used for in the lab?",
-  "fp": "53102e8ad2f7",
+  "fp": "94cf3baf2d28",
   "yield": "ULTRA_HIGH",
   "why": "RT makes intron-free cDNA so bacteria can express eukaryotic genes: perennial reasoning step"
  },
@@ -300,8 +300,8 @@
   "why": "Taq thermostability and lack of proofreading: standard PCR discrete"
  },
  {
-  "front": "You need a gene's promoter and an intronic enhancer — which library do you screen, and why is cDNA useless here?",
-  "fp": "ea28d72c0ebd",
+  "front": "You need a gene's promoter and an intronic enhancer: which library do you screen, and why is cDNA useless here?",
+  "fp": "b8098594786a",
   "yield": "HIGH",
   "why": "Genomic vs cDNA library for promoters/introns: commonly tested application"
  }
