@@ -6,11 +6,13 @@
  *   - 1 document-based question (DBQ), 60 minutes including a 15-minute reading
  *     period, 7 points, 7 documents;
  *   - 1 required long essay question (LEQ), 40 minutes, 6 points, one broad prompt.
- * The bank holds two complete SAQ sets, three DBQs and two LEQs. Within a set the
+ * The bank holds four complete SAQ sets, four DBQs and three LEQs. Within a set the
  * three SAQs come from three different periods, so the timed simulation always uses
- * one whole set. Every rubric line is worth one point, as on the official scoring
- * guidelines. Sources are real, public-domain texts quoted from the published
- * editions; any excerpt that is not verbatim is labelled "adapted".
+ * one whole set. Every unit (1 to 9) has at least two questions. Every rubric line is
+ * worth one point, as on the official scoring guidelines. Sources are real texts,
+ * public-domain or official (United Nations and government documents), quoted from
+ * the published editions; any excerpt that is not verbatim is labelled "adapted" or
+ * "summary".
  */
 
 import { shuffleArray } from '@/lib/shuffle-options'
@@ -437,6 +439,373 @@ In 1960 alone, 17 states joined the United Nations; 16 of them were newly indepe
     timeRecommendation: '~13 minutes',
     calculatorAllowed: false,
   },
+
+  // ---------------- Set 3: 1200–1450, 1900–2001, 1450–1750 ----------------
+  {
+    id: 'wh-saq-3-1',
+    type: 'saq',
+    unit: 1,
+    saqSet: 3,
+    saqSlot: 1,
+    title: 'SAQ 1 (Secondary Source): William H. Prescott on Inca Government',
+    prompt: `**SAQ 1: Secondary source.** Use the passage below to answer all parts of the question.
+
+> "The government of Peru was a despotism, mild in its character, but in its form a pure and unmitigated despotism. The sovereign was placed at an immeasurable distance above his subjects. . . . As the representative of the Sun, he stood at the head of the priesthood, and presided at the most important of the religious festivals. He raised armies, and usually commanded them in person. He imposed taxes, made laws, and provided for their execution by the appointment of judges, whom he removed at pleasure. He was the source from which every thing flowed, all dignity, all power, all emolument [payment or reward]. . . .
+>
+> No man could be rich, no man could be poor, in Peru; but all might enjoy, and did enjoy, a competence [enough to live on]."
+
+*William H. Prescott, historian from the United States, History of the Conquest of Peru, 1847, describing the Inca Empire before the Spanish conquest*`,
+    parts: [
+      {
+        label: '(a)',
+        prompt: "Briefly describe Prescott's argument about the government of the Inca Empire.",
+        maxPoints: 1,
+        rubric: [
+          {
+            points: 1,
+            description: 'Describes the argument: the Inca ruler held absolute power (a "despotism") as religious leader, military commander, lawmaker, and source of all rewards, yet his rule was mild and the state made sure every subject had enough to live on, so there was neither great wealth nor poverty.',
+            keywords: ['absolute', 'despot', 'all power', 'total control', 'centraliz', 'mild', 'no one was poor', 'no poverty', 'neither rich nor poor', 'enough to live', 'provided for', 'religious', 'sun'],
+          },
+        ],
+        sampleAnswer: 'Prescott argues that the Inca government was an absolute despotism in which the ruler, as representative of the Sun, controlled religion, the army, taxes, and the law. At the same time he calls it mild, because the state made sure that no subject was rich or poor and that everyone had enough to live on.',
+      },
+      {
+        label: '(b)',
+        prompt: "Briefly explain how ONE specific piece of historical evidence about the Inca Empire (c. 1400–1533) that is not mentioned in the passage could be used to support Prescott's argument.",
+        maxPoints: 1,
+        rubric: [
+          {
+            points: 1,
+            description: 'Explains supporting evidence. Acceptable: the mit\'a labor tax, by which every community owed work on state fields, roads, and buildings or service in the army; state storehouses (qollqa) that supplied food and cloth to armies, workers, and communities in hard years; the royal road system and relay runners (chasquis) that carried the ruler\'s orders; quipu records of population and tribute kept by state officials; the Coricancha, the temple of the Sun in Cuzco, where the ruler led the state religion; the care of the mummies of dead rulers, who kept their palaces, lands, and servants; land divided among the state, the religion, and local kin groups (ayllus); forced resettlement of colonists (mitmaq).',
+            keywords: ["mit'a", 'mita', 'labor tax', 'labour tax', 'storehouse', 'qollqa', 'road', 'chasqui', 'quipu', 'khipu', 'coricancha', 'qorikancha', 'temple of the sun', 'mumm', 'ayllu', 'resettle', 'mitma', 'census'],
+          },
+        ],
+        sampleAnswer: 'The mit\'a system supports Prescott. Instead of paying taxes in goods or money, every Inca community owed the state labor on its fields, roads, and buildings, and officials tracked this service on knotted quipu cords. The food and cloth produced went into state storehouses that fed the army and workers and helped communities in bad years. This shows both the ruler\'s tight control and the way the state provided for its subjects.',
+      },
+      {
+        label: '(c)',
+        prompt: "Briefly explain how ONE specific piece of historical evidence about the Inca Empire (c. 1400–1533) that is not mentioned in the passage could be used to challenge or modify Prescott's argument.",
+        maxPoints: 1,
+        rubric: [
+          {
+            points: 1,
+            description: 'Explains challenging or modifying evidence. Acceptable: Inca rule was not always mild, since the empire grew by military conquest and moved whole communities by force (mitmaq); conquered peoples such as the Cañari and Chachapoya rebelled and later sided with the Spanish; the civil war between Huáscar and Atahualpa (c. 1529–1532) shows the ruler\'s power was contested; local lords (kurakas) kept much day-to-day authority, so rule was indirect rather than total; society was unequal, with privileged Inca nobles, lifelong servants (yanakuna), and "chosen women" (aqllakuna); Prescott relied on Spanish and mestizo chroniclers such as Garcilaso de la Vega, who idealized Inca rule.',
+            keywords: ['conquest', 'conquered', 'rebel', 'revolt', 'civil war', 'huascar', 'huáscar', 'atahualpa', 'kuraka', 'curaca', 'local lord', 'local elite', 'indirect', 'noble', 'unequal', 'inequality', 'yanakuna', 'yanacona', 'aqlla', 'chosen women', 'garcilaso', 'chronicler', 'canari', 'cañari', 'chachapoya', 'sacrifice', 'forced'],
+          },
+        ],
+        sampleAnswer: 'The civil war between the half brothers Huáscar and Atahualpa, fought from about 1529 to 1532 over who would succeed their father Huayna Capac, challenges Prescott. If the Inca ruler had truly been the unquestioned source of all power, a rival could not have raised armies against him. The war shows that nobles and regional armies held real power of their own, and it left the empire divided when Pizarro arrived.',
+      },
+    ],
+    totalPoints: 3,
+    timeRecommendation: '~13 minutes',
+    calculatorAllowed: false,
+  },
+  {
+    id: 'wh-saq-3-2',
+    type: 'saq',
+    unit: 9,
+    saqSet: 3,
+    saqSlot: 2,
+    title: 'SAQ 2 (Primary Source): The Universal Declaration of Human Rights (1948)',
+    prompt: `**SAQ 2: Primary text source.** Use the excerpt below to answer all parts of the question.
+
+> "Article 1. All human beings are born free and equal in dignity and rights. They are endowed with reason and conscience and should act towards one another in a spirit of brotherhood.
+>
+> Article 2. Everyone is entitled to all the rights and freedoms set forth in this Declaration, without distinction of any kind, such as race, colour, sex, language, religion, political or other opinion, national or social origin, property, birth or other status. . . ."
+
+*Universal Declaration of Human Rights, adopted by the General Assembly of the United Nations in Paris, December 10, 1948. The vote was 48 in favor and none against, with 8 abstentions.*`,
+    parts: [
+      {
+        label: '(a)',
+        prompt: 'Briefly describe ONE claim the excerpt makes about human rights.',
+        maxPoints: 1,
+        rubric: [
+          {
+            points: 1,
+            description: 'Describes a claim: rights are universal, belonging to every human being from birth; all people are equal in dignity and rights; rights may not be denied because of race, sex, religion, language, political opinion, national origin, wealth, or birth.',
+            keywords: ['universal', 'all human', 'all people', 'everyone', 'every person', 'equal', 'born free', 'dignity', 'without distinction', 'regardless', 'discriminat', 'race', 'sex', 'religion'],
+          },
+        ],
+        sampleAnswer: 'The excerpt claims that human rights are universal. Every person is born free and equal in dignity and rights, and no one may be denied those rights because of race, sex, religion, language, political opinion, national origin, or wealth.',
+      },
+      {
+        label: '(b)',
+        prompt: 'Briefly explain ONE specific historical development in the period 1900–1948 that led the United Nations to adopt the Declaration.',
+        maxPoints: 1,
+        rubric: [
+          {
+            points: 1,
+            description: 'Explains a development. Acceptable: the Holocaust and other mass atrocities of the Second World War, exposed at the Nuremberg trials (1945–1946); the war aims of the Allies, such as Franklin Roosevelt\'s Four Freedoms and the Atlantic Charter (1941); the founding of the United Nations in 1945, whose Charter promised respect for human rights, after the League of Nations had failed; earlier mass violence such as the Armenian genocide.',
+            keywords: ['holocaust', 'genocide', 'nazi', 'second world war', 'world war ii', 'wwii', 'nuremberg', 'atrocit', 'four freedoms', 'atlantic charter', 'founding of the united nations', 'league of nations', 'armenian', 'un charter'],
+          },
+        ],
+        sampleAnswer: 'The Holocaust led directly to the Declaration. During the Second World War, Nazi Germany murdered about six million Jews along with Roma, disabled people, and others, and the Nuremberg trials of 1945–1946 made the evidence public. The states that founded the United Nations in 1945 wanted a common standard of rights that no government could claim the authority to ignore, so a commission chaired by Eleanor Roosevelt drafted the Declaration.',
+      },
+      {
+        label: '(c)',
+        prompt: 'Briefly explain ONE specific example, from the period 1948–2001, of a movement or organization that used ideas like those in the excerpt to challenge discrimination or the abuse of power.',
+        maxPoints: 1,
+        rubric: [
+          {
+            points: 1,
+            description: 'Explains an example. Acceptable: the movement against apartheid in South Africa (the African National Congress, Nelson Mandela, international sanctions; apartheid ended 1990–1994); the civil rights movement in the United States; anticolonial movements that appealed to equal rights and self-determination; the global women\'s movement (the UN convention against discrimination against women, 1979; the Beijing women\'s conference, 1995); dissidents in the Soviet bloc after the Helsinki Accords (1975), such as Charter 77; Amnesty International (founded 1961); the Mothers of the Plaza de Mayo in Argentina; the Tiananmen Square protests (1989).',
+            keywords: ['apartheid', 'mandela', 'african national congress', 'anc', 'civil rights', 'martin luther king', 'women', 'feminis', 'beijing', 'cedaw', 'helsinki', 'charter 77', 'dissident', 'amnesty international', 'plaza de mayo', 'tiananmen', 'decoloniz', 'self-determination', 'sanctions'],
+          },
+        ],
+        sampleAnswer: 'The movement against apartheid in South Africa used these ideas. After 1948 the South African government separated people by race in law and denied the Black majority the vote, the opposite of the Declaration\'s promise of rights "without distinction" of race. The African National Congress and leaders such as Nelson Mandela demanded equal rights, the United Nations condemned apartheid, and many countries imposed sanctions, which helped bring about the end of apartheid and the first election open to all races in 1994.',
+      },
+    ],
+    totalPoints: 3,
+    timeRecommendation: '~13 minutes',
+    calculatorAllowed: false,
+  },
+  {
+    id: 'wh-saq-3-3',
+    type: 'saq',
+    unit: 3,
+    saqSet: 3,
+    saqSlot: 3,
+    title: 'SAQ 3 (Non-Text Source): The Growth of the Ottoman Empire, 1481–1683',
+    prompt: `**SAQ 3: Non-text source.** Use the data below to answer all parts of the question.
+
+**Estimated land area of the Ottoman Empire (millions of square kilometers)**
+
+- 1481: 1.22
+- 1521: 3.4
+- 1683: 5.2
+
+Sultan Mehmed II died in 1481. In 1683 the empire was at its greatest extent.
+
+*Source: estimates by the political scientist Rein Taagepera, "Expansion and Contraction Patterns of Large Polities: Context for Russia," International Studies Quarterly, 1997.*`,
+    parts: [
+      {
+        label: '(a)',
+        prompt: 'Briefly describe ONE pattern shown in the data.',
+        maxPoints: 1,
+        rubric: [
+          {
+            points: 1,
+            description: 'Describes a pattern: the empire grew to more than four times its 1481 size by 1683; the fastest growth came between 1481 and 1521, when its area nearly tripled in forty years; growth continued after 1521 but much more slowly.',
+            keywords: ['grew', 'growth', 'increase', 'expand', 'tripl', 'quadrupl', 'four times', 'fastest', 'rapid', 'slow', 'larger'],
+          },
+        ],
+        sampleAnswer: 'The Ottoman Empire expanded greatly, from about 1.2 million square kilometers in 1481 to 5.2 million in 1683. The fastest growth came between 1481 and 1521, when the empire nearly tripled in size in forty years. After 1521 it kept growing, but much more slowly.',
+      },
+      {
+        label: '(b)',
+        prompt: 'Briefly explain ONE specific historical development in the period 1450–1700 that contributed to the pattern shown in the data.',
+        maxPoints: 1,
+        rubric: [
+          {
+            points: 1,
+            description: 'Explains a cause. Acceptable: gunpowder weapons, including siege cannon and the muskets of the Janissary infantry; Selim I\'s defeat of the Safavids at Chaldiran (1514) and his conquest of Mamluk Syria and Egypt (1516–1517); Suleiman I\'s capture of Belgrade (1521), victory at Mohács in Hungary (1526), and conquest of Baghdad (1534); the devshirme system that supplied loyal soldiers and officials; the timar system that paid cavalry with rights to tax revenue; a strong navy in the Mediterranean; the weakness or division of rival states.',
+            keywords: ['gunpowder', 'cannon', 'musket', 'firearm', 'artillery', 'janissar', 'selim', 'chaldiran', 'mamluk', 'egypt', 'syria', 'suleiman', 'suleyman', 'süleyman', 'belgrade', 'mohacs', 'mohács', 'hungary', 'baghdad', 'devshirme', 'timar', 'navy'],
+          },
+        ],
+        sampleAnswer: 'Gunpowder weapons made the rapid growth possible. Ottoman armies combined field cannon with Janissary infantry armed with muskets. Using them, Sultan Selim I defeated the Safavids at Chaldiran in 1514 and then conquered the Mamluk Sultanate, taking Syria in 1516 and Egypt in 1517. These conquests explain why the empire nearly tripled in size between 1481 and 1521.',
+      },
+      {
+        label: '(c)',
+        prompt: 'Briefly explain ONE method that Ottoman rulers used in the period 1450–1750 to govern or keep control of the diverse lands and peoples of their empire.',
+        maxPoints: 1,
+        rubric: [
+          {
+            points: 1,
+            description: 'Explains a method. Acceptable: the devshirme, which took Christian boys from the Balkans, converted them to Islam, and trained them as Janissaries and officials loyal only to the sultan; the millet system, which let Orthodox Christian, Armenian, and Jewish communities run their own religious and legal affairs in return for loyalty and the jizya tax; the timar system and later tax farming to collect revenue; Suleiman\'s law codes (kanun) alongside Islamic law; the sultan\'s claim to religious leadership as protector of Mecca and Medina and as caliph; monumental mosques such as the Süleymaniye that displayed the dynasty\'s power.',
+            keywords: ['devshirme', 'janissar', 'millet', 'jizya', 'toleran', 'timar', 'tax farm', 'kanun', 'law code', 'lawgiver', 'caliph', 'mecca', 'medina', 'sharia', 'bureaucra', 'mosque', 'suleymaniye', 'süleymaniye', 'vizier', 'governor'],
+          },
+        ],
+        sampleAnswer: 'The Ottomans used the devshirme to keep control. Officials took boys from Christian families in the Balkans, converted them to Islam, and trained them either as Janissary soldiers or as administrators. Because these men had no family ties to powerful Turkish nobles and owed their careers to the sultan, they gave him a loyal army and bureaucracy with which to rule a large and diverse empire.',
+      },
+    ],
+    totalPoints: 3,
+    timeRecommendation: '~13 minutes',
+    calculatorAllowed: false,
+  },
+
+  // ---------------- Set 4: 1750–1900, 1200–1450, 1900–2001 ----------------
+  {
+    id: 'wh-saq-4-1',
+    type: 'saq',
+    unit: 6,
+    saqSet: 4,
+    saqSlot: 1,
+    title: 'SAQ 1 (Secondary Source): J. A. Hobson on the Causes of Imperialism',
+    prompt: `**SAQ 1: Secondary source.** Use the passage below to answer all parts of the question.
+
+> "Thus we reach the conclusion that Imperialism is the endeavour of the great controllers of industry to broaden the channel for the flow of their surplus wealth by seeking foreign markets and foreign investments to take off the goods and capital they cannot sell or use at home.
+>
+> The fallacy of the supposed inevitability of imperial expansion as a necessary outlet for progressive industry is now manifest. It is not industrial progress that demands the opening up of new markets and areas of investment, but mal-distribution of consuming power which prevents the absorption of commodities and capital within the country."
+
+*J. A. Hobson, British economist, Imperialism: A Study, 1902, analyzing the expansion of European empires since about 1870*`,
+    parts: [
+      {
+        label: '(a)',
+        prompt: "Briefly describe Hobson's argument about the causes of imperialism.",
+        maxPoints: 1,
+        rubric: [
+          {
+            points: 1,
+            description: 'Describes the argument: imperialism was driven by wealthy industrialists and investors who looked overseas for markets and investments for goods and capital they could not use at home; it was not a necessary result of industrial progress, because the real problem was the unequal distribution of income at home, which left most people unable to buy what industry produced.',
+            keywords: ['investor', 'industrialist', 'capitalist', 'surplus', 'markets', 'investment', 'capital', 'economic', 'profit', 'not inevitable', 'not necessary', 'unequal', 'distribution', 'wealthy', 'business'],
+          },
+        ],
+        sampleAnswer: 'Hobson argues that imperialism was caused by the economic interests of wealthy industrialists and investors, who pushed their governments to win foreign markets and places to invest the surplus goods and capital they could not sell or use at home. He adds that this was not inevitable: if income at home were shared more equally, people could buy those goods and empire would not be needed.',
+      },
+      {
+        label: '(b)',
+        prompt: "Briefly explain how ONE specific historical development from the period 1750–1900 that is not mentioned in the passage could be used to support Hobson's argument.",
+        maxPoints: 1,
+        rubric: [
+          {
+            points: 1,
+            description: 'Explains supporting evidence. Acceptable: Britain\'s purchase of Suez Canal shares (1875) and occupation of Egypt (1882), which protected European bondholders and investors; the Opium Wars (1839–1842, 1856–1860), fought to open Chinese markets; Cecil Rhodes, De Beers, and the chartered British South Africa Company (1889) seeking diamonds and gold; King Leopold II\'s Congo Free State and its rubber concessions; India as a protected market for British cotton cloth and a field for railway investment; chartered companies such as the Royal Niger Company; United States business interests in Hawaiian sugar.',
+            keywords: ['suez', 'egypt', 'bondholder', 'opium', 'treaty port', 'rhodes', 'de beers', 'british south africa company', 'diamond', 'gold', 'leopold', 'congo', 'rubber', 'india', 'cotton', 'railway', 'railroad', 'niger company', 'chartered compan', 'hawaii', 'sugar', 'raw material'],
+          },
+        ],
+        sampleAnswer: 'Britain\'s occupation of Egypt in 1882 supports Hobson. European banks and investors had lent heavily to the Egyptian government and had put money into the Suez Canal, in which Britain bought a large share in 1875. When the Urabi revolt threatened those investments, Britain sent an army and took control of Egypt. This fits Hobson\'s claim that investors seeking safe returns abroad drew their governments into empire.',
+      },
+      {
+        label: '(c)',
+        prompt: "Briefly explain how ONE specific historical development from the period 1750–1900 that is not mentioned in the passage could be used to challenge or modify Hobson's argument.",
+        maxPoints: 1,
+        rubric: [
+          {
+            points: 1,
+            description: 'Explains challenging or modifying evidence. Acceptable: national rivalry and prestige, as in the Berlin Conference (1884–1885), the Fashoda crisis (1898), or German and Italian colonies of little economic value; strategic motives, such as protecting the sea route to India; Social Darwinism and the "civilizing mission" (Kipling\'s "The White Man\'s Burden," 1899; Jules Ferry); Christian missionaries such as David Livingstone; the fact that most British overseas investment went to the United States, settler colonies, and Latin America rather than to newly conquered tropical colonies; Meiji Japan\'s expansion, driven largely by security and the wish to be treated as a great power; new technology (steamships, quinine, the Maxim gun) that made conquest cheap.',
+            keywords: ['national', 'rivalry', 'prestige', 'berlin conference', 'fashoda', 'strategic', 'route to india', 'social darwin', 'civilizing mission', 'white man', 'kipling', 'ferry', 'missionar', 'livingstone', 'racis', 'japan', 'meiji', 'quinine', 'maxim', 'steamship', 'most investment', 'united states', 'argentina', 'bismarck'],
+          },
+        ],
+        sampleAnswer: 'National rivalry challenges Hobson\'s purely economic explanation. In the "Scramble for Africa" after the Berlin Conference of 1884–1885, European governments claimed territories that offered little profit, because they feared a rival would take them first. In 1898 Britain and France came close to war over Fashoda, a remote fort on the upper Nile with almost no commercial value. This suggests that prestige and strategy, not only investors\' interests, drove expansion.',
+      },
+    ],
+    totalPoints: 3,
+    timeRecommendation: '~13 minutes',
+    calculatorAllowed: false,
+  },
+  {
+    id: 'wh-saq-4-2',
+    type: 'saq',
+    unit: 2,
+    saqSet: 4,
+    saqSlot: 2,
+    title: 'SAQ 2 (Primary Source): Pegolotti on the Road to Cathay (c. 1340)',
+    prompt: `**SAQ 2: Primary text source.** Use the excerpt below to answer all parts of the question.
+
+> "The road you travel from Tana [Azov, a port at the mouth of the Don River, northeast of the Black Sea] to Cathay [northern China] is perfectly safe, whether by day or by night, according to what the merchants say who have used it. . . .
+>
+> Whatever silver the merchants may carry with them as far as Cathay the lord of Cathay will take from them and put into his treasury. And to merchants who thus bring silver they give that paper money of theirs in exchange. . . . [A]nd with this money you can readily buy silk and all other merchandize that you have a desire to buy. And all the people of the country are bound to receive it."
+
+*Francesco Balducci Pegolotti, agent of the Bardi banking company of Florence, from a handbook of advice for merchants written c. 1340; translated by Henry Yule, 1866 (revised 1916). Pegolotti did not travel the route himself.*`,
+    parts: [
+      {
+        label: '(a)',
+        prompt: 'Briefly describe ONE way Pegolotti characterizes conditions for merchants trading between Europe and China.',
+        maxPoints: 1,
+        rubric: [
+          {
+            points: 1,
+            description: 'Describes a characterization: the overland route to China is safe at all hours; merchants must exchange their silver for government paper money in China; that paper money is accepted by everyone and buys silk and other goods easily, so trade is orderly and reliable.',
+            keywords: ['safe', 'secure', 'security', 'without danger', 'paper money', 'paper currency', 'exchange', 'silver', 'accepted', 'silk', 'reliable', 'orderly', 'easy'],
+          },
+        ],
+        sampleAnswer: 'Pegolotti describes the long overland route from the Black Sea region to China as perfectly safe by day and by night. He also explains that in China merchants hand over their silver and receive paper money, which everyone must accept and which buys silk and other goods without difficulty.',
+      },
+      {
+        label: '(b)',
+        prompt: 'Briefly explain ONE specific historical development in the period 1200–1450 that produced the conditions Pegolotti describes.',
+        maxPoints: 1,
+        rubric: [
+          {
+            points: 1,
+            description: 'Explains a development. Acceptable: the Mongol conquests under Chinggis (Genghis) Khan and his successors, which brought most of the Silk Roads under the rule of related khanates (the "Pax Mongolica"); Mongol protection of merchants, relay stations (the yam system), and travel passes (paiza); Mongol rule of China as the Yuan dynasty under Kublai Khan, which issued paper money as the only legal currency, building on the paper money of the Song dynasty; Italian trading colonies on the Black Sea such as Caffa and Tana.',
+            keywords: ['mongol', 'genghis', 'chinggis', 'chingis', 'khan', 'khanate', 'pax mongolica', 'golden horde', 'yuan', 'kublai', 'khubilai', 'yam', 'relay', 'paiza', 'passport', 'song', 'jiaozi', 'silk road', 'caffa', 'genoa', 'venice'],
+          },
+        ],
+        sampleAnswer: 'The Mongol conquests of the 1200s produced these conditions. Chinggis Khan and his successors brought the lands from the Black Sea to China under the rule of related khanates, which protected merchants, punished bandits, and kept up relay stations along the roads. In China the Mongol Yuan dynasty, founded by Kublai Khan, made government paper money the legal currency, which is why Pegolotti tells merchants they must exchange their silver for it.',
+      },
+      {
+        label: '(c)',
+        prompt: 'Briefly explain ONE specific effect of increased contact across Eurasia in the period 1200–1450, other than the growth of trade in luxury goods.',
+        maxPoints: 1,
+        rubric: [
+          {
+            points: 1,
+            description: 'Explains an effect. Acceptable: the spread of the bubonic plague (the Black Death) along trade routes from Central Asia to the Black Sea port of Caffa and then to the Middle East, North Africa, and Europe in 1347–1351, killing perhaps a third or more of Europe\'s population; the westward spread of Chinese technologies such as gunpowder, printing, paper money, and the compass; the transfer of knowledge, such as Persian and Islamic astronomy and medicine to China and Greek and Arabic learning to Europe; the travels and accounts of Marco Polo and Ibn Battuta; the spread of religions (Islam among the western khanates); the growth of trading cities such as Samarkand, Venice, and Genoa.',
+            keywords: ['plague', 'black death', 'bubonic', 'disease', 'caffa', 'gunpowder', 'printing', 'compass', 'paper', 'technolog', 'astronom', 'medicine', 'knowledge', 'marco polo', 'ibn battuta', 'spread of islam', 'convert', 'samarkand', 'venice', 'genoa', 'cities'],
+          },
+        ],
+        sampleAnswer: 'The same routes that carried merchants also carried disease. In the 1340s the bubonic plague spread along the caravan routes of the Mongol khanates to the Black Sea port of Caffa, and Italian ships carried it to the Mediterranean in 1347. Over the next four years the Black Death killed perhaps a third or more of the people of Europe, along with very large numbers in the Middle East and North Africa.',
+      },
+    ],
+    totalPoints: 3,
+    timeRecommendation: '~13 minutes',
+    calculatorAllowed: false,
+  },
+  {
+    id: 'wh-saq-4-3',
+    type: 'saq',
+    unit: 9,
+    saqSet: 4,
+    saqSlot: 3,
+    title: 'SAQ 3 (Non-Text Source): World Population Milestones, 1804–1999',
+    prompt: `**SAQ 3: Non-text source.** Use the data below to answer all parts of the question.
+
+**Estimated year in which world population reached each billion**
+
+- 1 billion: 1804
+- 2 billion: 1927
+- 3 billion: 1960
+- 4 billion: 1974
+- 5 billion: 1987
+- 6 billion: 1999
+
+*Source: United Nations Population Division, The World at Six Billion, 1999. The dates are estimates.*`,
+    parts: [
+      {
+        label: '(a)',
+        prompt: 'Briefly describe ONE pattern shown in the data.',
+        maxPoints: 1,
+        rubric: [
+          {
+            points: 1,
+            description: 'Describes a pattern: world population grew faster and faster; it took 123 years to add the second billion, 33 years to add the third, and only 12 to 14 years to add each billion after 1960; population doubled from 3 billion to 6 billion in under forty years.',
+            keywords: ['faster', 'accelerat', 'rapid', 'shorter', 'less time', 'fewer years', 'doubl', 'increase', 'grew', '123', '33 years', '12 years', 'exponential'],
+          },
+        ],
+        sampleAnswer: 'World population growth sped up sharply in the twentieth century. It took 123 years to go from 1 billion to 2 billion, but only 33 years to reach 3 billion, and after 1960 each additional billion took only 12 to 14 years.',
+      },
+      {
+        label: '(b)',
+        prompt: 'Briefly explain ONE specific historical development after 1900 that contributed to the pattern shown in the data.',
+        maxPoints: 1,
+        rubric: [
+          {
+            points: 1,
+            description: 'Explains a cause. Acceptable: the Green Revolution of the 1950s and 1960s (high-yield wheat and rice, chemical fertilizer, irrigation; Norman Borlaug; Mexico, India, the Philippines), which raised food production; medical advances that lowered death rates, such as antibiotics (penicillin, in wide use from the 1940s) and vaccines (polio; the eradication of smallpox by 1980); public health measures such as clean water, sanitation, and mosquito control; synthetic nitrogen fertilizer made by the Haber-Bosch process.',
+            keywords: ['green revolution', 'borlaug', 'high-yield', 'high yield', 'fertilizer', 'haber', 'irrigation', 'antibiotic', 'penicillin', 'vaccin', 'smallpox', 'polio', 'sanitation', 'clean water', 'public health', 'death rate', 'infant mortality', 'medicine', 'medical'],
+          },
+        ],
+        sampleAnswer: 'The Green Revolution contributed to the pattern. From the 1950s and 1960s, scientists such as Norman Borlaug bred high-yield varieties of wheat and rice that, with chemical fertilizer and irrigation, greatly increased harvests in countries such as Mexico and India. Because food production rose faster than population, far more people could be fed, and famine deaths fell even as population grew.',
+      },
+      {
+        label: '(c)',
+        prompt: 'Briefly explain ONE specific effect of, or response to, the pattern shown in the data in the period 1950–2001.',
+        maxPoints: 1,
+        rubric: [
+          {
+            points: 1,
+            description: 'Explains an effect or response. Acceptable: government population policies, such as China\'s one-child policy (from 1979–1980) or India\'s family planning and sterilization campaigns of the 1970s; wider use of birth control (the contraceptive pill, 1960) and UN population conferences (Cairo, 1994); the Green Revolution, in which governments and scientists spread high-yield wheat and rice to raise food production for growing populations (Norman Borlaug; Mexico, India, the Philippines); rapid urbanization and the growth of very large cities such as Mexico City, Lagos, and Mumbai; environmental effects such as deforestation, water shortages, and rising greenhouse gas emissions, and the environmental movement that responded (Earth Day, 1970; Greenpeace, 1971; the Green Belt Movement, 1977); increased migration from poorer to richer regions.',
+            keywords: ['one-child', 'one child', 'family planning', 'sterilization', 'birth control', 'contracepti', 'pill', 'cairo', 'green revolution', 'borlaug', 'high-yield', 'high yield', 'food production', 'urbaniz', 'megacit', 'cities', 'slum', 'deforestation', 'environment', 'pollution', 'greenhouse', 'climate', 'earth day', 'greenpeace', 'green belt', 'migration', 'water'],
+          },
+        ],
+        sampleAnswer: 'Some governments responded by trying to slow population growth. China, which had nearly a billion people by 1980, introduced its one-child policy in 1979–1980. The policy limited most urban couples to a single child and enforced the limit with fines and other penalties. China\'s birth rate fell sharply, although the policy also led to forced abortions and to an imbalance between the numbers of boys and girls.',
+      },
+    ],
+    totalPoints: 3,
+    timeRecommendation: '~13 minutes',
+    calculatorAllowed: false,
+  },
 ]
 
 /* ------------------------------------------------------------------ */
@@ -550,6 +919,47 @@ Evaluate the extent to which nationalism changed political authority in the peri
 **Collapse of empires:** After World War I, Wilson's principle of national self-determination helped break Austria-Hungary and the Ottoman Empire into nation-states, and Mustafa Kemal Atatürk built a Turkish republic from the Ottoman core. Anticolonial nationalism then ended European empires: Gandhi's mass campaigns led to Indian independence in 1947, and Kwame Nkrumah led Ghana to independence in 1957. Finally, nationalism helped break apart the Soviet Union and Yugoslavia in the early 1990s.
 
 **Complexity:** Yet nationalism did not always bring popular government. Bismarck's Germany was ruled by a Prussian king, and many newly independent states became one-party regimes. In contrast to anticolonial movements, fascist leaders like Mussolini used nationalism to justify dictatorship and conquest. Nationalism therefore transformed who claimed authority, from dynasties to nations, while the exercise of power often showed continuity with older authoritarian patterns.`,
+      },
+    ],
+    totalPoints: 6,
+    timeRecommendation: '40 minutes',
+    calculatorAllowed: false,
+  },
+  {
+    id: 'wh-leq-3',
+    type: 'leq',
+    unit: 1,
+    title: 'LEQ: Methods of Rule, 1200–1450',
+    prompt: LEQ_DIRECTIONS + `
+
+**Prompt:** In the period from 1200 to 1450, states in many regions, including Song China, the Delhi Sultanate, the Mali Empire, the kingdoms of western Europe, Japan, and the Mexica (Aztec) and Inca states, developed ways to control territory, collect revenue, and keep the loyalty of the people they ruled.
+
+Evaluate the extent to which states in different regions used similar methods to govern in the period from 1200 to 1450.
+
+*You may focus on some of these states; you are not expected to discuss all of them.*`,
+    parts: [
+      {
+        label: 'Essay',
+        prompt: 'Write your long essay in response to the prompt above. When you grade it, check your essay against each row of the 6-point rubric.',
+        maxPoints: 6,
+        rubric: leqRubric({
+          thesisKeywords: ['to a great extent', 'to a large extent', 'to a limited extent', 'to some extent', 'largely', 'primarily', 'although', 'similar', 'differ'],
+          context: 'earlier models of rule that these states inherited or replaced, such as the Tang dynasty\'s examination system and bureaucracy, the Abbasid caliphate and its breakup into regional sultanates, the collapse of the western Roman Empire and of Charlemagne\'s empire, the Ghana kingdom\'s control of the gold trade, and earlier American states such as the Maya city-states, Teotihuacan, and Wari and Tiwanaku in the Andes.',
+          contextKeywords: ['tang', 'abbasid', 'caliphate', 'roman empire', 'charlemagne', 'carolingian', 'ghana', 'maya', 'teotihuacan', 'toltec', 'wari', 'tiwanaku', 'heian', 'before 1200'],
+          evidence: 'the Song civil service examinations, Confucian scholar-officials, and salaried bureaucracy; the Delhi Sultanate\'s iqta land grants and the jizya tax on non-Muslims; Mali\'s control of the gold and salt trade, its provincial governors, and Mansa Musa\'s support for Islamic scholarship; European feudalism and manorialism, Magna Carta (1215), and the English Parliament; the Kamakura shogunate and the samurai in Japan; the Mexica tribute system and the Triple Alliance (1428); the Inca mit\'a labor tax, road system, and quipu records; the Khmer Empire and Angkor; Great Zimbabwe; the Swahili city-states.',
+          evidenceKeywords: ['civil service', 'examination', 'scholar', 'bureaucra', 'confucian', 'delhi sultanate', 'iqta', 'jizya', 'mali', 'mansa musa', 'gold', 'feudal', 'manor', 'vassal', 'magna carta', 'parliament'],
+          supportKeywords: ['shogun', 'samurai', 'daimyo', 'kamakura', 'tribute', 'triple alliance', 'tenochtitlan', "mit'a", 'mita', 'quipu', 'inca road', 'khmer', 'angkor', 'great zimbabwe', 'swahili', 'serf', 'chinampa', 'sapa inca'],
+          complexity: 'showing both similarity and difference, for example that almost all states relied on religion and on taxing farmers or trade, while only Song China staffed its government through examinations; contrasting centralized states (Song China, the Inca) with decentralized ones (feudal Europe, Japan, the Swahili city-states); explaining why methods differed, such as geography, the lack of writing or draft animals in the Andes, or the presence of rival nobles; noting change within the period, such as the growth of royal power in England and France.',
+        }),
+        sampleAnswer: `**Thesis:** Between 1200 and 1450, states in different regions governed in similar ways to a limited extent. Nearly all of them drew revenue from farmers or trade and used religion to justify their rule. However, they differed greatly in how centralized they were, from the salaried bureaucracy of Song China and the labor state of the Inca to the divided lordships of feudal Europe and Japan.
+
+**Contextualization:** The states of this period built on older foundations. In China, the Tang dynasty had already used written examinations and a large bureaucracy, which the Song inherited. In the Islamic world, the Abbasid caliphate had broken up into regional sultanates ruled by military elites. In western Europe, the collapse of Roman and then Carolingian authority had left power in the hands of local lords. In the Americas, earlier states such as Teotihuacan and Wari had shown how to rule many peoples without iron tools or draft animals.
+
+**Similar methods:** Most states took wealth from the people who produced it and used religion to explain why. Song emperors taxed a growing farm economy and claimed the Mandate of Heaven. The sultans of Delhi collected land revenue through iqta grants and charged the jizya to non-Muslims, while presenting themselves as defenders of Islam. In Mali, rulers taxed the trade in gold and salt, and Mansa Musa's pilgrimage of 1324 showed his standing as a Muslim king. The Mexica demanded tribute in cloth, food, and other goods from conquered cities and justified their wars as service to the god Huitzilopochtli. In each case, revenue and religious legitimacy supported each other.
+
+**Different methods:** The way states were staffed and held together differed sharply. Song China chose officials through civil service examinations based on Confucian texts, so government was run by salaried scholar-officials who could be moved or dismissed. In contrast, European kings depended on feudal ties with nobles who held land in return for military service. Because those nobles had their own soldiers, they could resist the king, as when English barons forced King John to accept Magna Carta in 1215. Japan was similar: the emperor reigned, but the shogun and the samurai held real power. The Inca used a third method. Without markets or money, they required labor through the mit'a system, moved goods on state roads, and kept records on quipu cords.
+
+**Complexity:** These differences had causes. Song China could support examinations because of printing, a long written tradition, and a rich farm economy, whereas western Europe was poorer and more rural in 1200. Yet the gap narrowed during the period: by 1450 the kings of England and France had stronger courts and tax systems than before, so Europe was moving toward the centralized rule that China already had. States therefore shared common needs for revenue and legitimacy, but the methods they used to meet those needs depended on local conditions and changed over time.`,
       },
     ],
     totalPoints: 6,
@@ -869,6 +1279,100 @@ const dbqFRQs: WorldHistoryFRQ[] = [
 **Continuity of empire:** The settlement largely ignored these demands. Article 22 of the League Covenant (Doc 6) described former Ottoman and German territories as inhabited by peoples "not yet able to stand by themselves" and placed them under the "tutelage" of "advanced nations," which gave colonial rule a new legal form. Beyond the documents, the secret Sykes–Picot Agreement of 1916 had already divided the Arab lands between Britain and France, and in 1920 France drove Faisal from Damascus. The Balfour Declaration (Doc 1), written while Britain was fighting the Ottomans and seeking Jewish support for the war, promised Palestine to two peoples at once and planted a lasting conflict. Japan kept Korea and crushed the March First Movement, and the conference gave Germany's rights in Shandong to Japan rather than to China.
 
 **Complexity:** This disappointment itself changed the relationship between empires and their subjects. The Beijing students (Doc 5), writing for a domestic audience, turned anger at Paris into the May Fourth Movement, which helped give rise to the Chinese Communist Party in 1921. The Vietnamese petitioner later known as Ho Chi Minh moved from asking for reform to demanding independence, and in India the Amritsar massacre of 1919 led Gandhi to launch mass non-cooperation. Formal empire survived and even expanded after 1919, but colonized peoples lost faith that the imperial powers would reform themselves, and anticolonial nationalism became a mass movement.`,
+      },
+    ],
+    totalPoints: 7,
+    timeRecommendation: '60 minutes (incl. 15-min reading period)',
+    calculatorAllowed: false,
+  },
+  {
+    id: 'wh-dbq-4',
+    type: 'dbq' as const,
+    unit: 8,
+    title: 'DBQ: The Cold War and Decolonization, 1945–1975',
+    prompt: DBQ_DIRECTIONS + `
+
+**Question:** Evaluate the extent to which the Cold War shaped the process of decolonization in Asia and Africa in the period from 1945 to 1975.
+
+---
+
+**Document 1**
+
+*Source: Charter of the United Nations, Article 73, signed by 50 states in San Francisco, June 26, 1945. Britain, France, and other colonial powers were among the signers.*
+
+> "Members of the United Nations which have or assume responsibilities for the administration of territories whose peoples have not yet attained a full measure of self-government recognize the principle that the interests of the inhabitants of these territories are paramount, and accept as a sacred trust the obligation . . . to develop self-government, to take due account of the political aspirations of the peoples, and to assist them in the progressive development of their free political institutions, according to the particular circumstances of each territory and its peoples and their varying stages of advancement . . ."
+
+---
+
+**Document 2**
+
+*Source: Ho Chi Minh, leader of the Viet Minh independence movement and a founder of the Indochinese Communist Party, Declaration of Independence of the Democratic Republic of Vietnam, read to a crowd in Hanoi, September 2, 1945, shortly after the surrender of Japan. The declaration opens by quoting the United States Declaration of Independence (English translation published in Hanoi).*
+
+> "This immortal statement was made in the Declaration of Independence of the United States of America in 1776. In a broader sense, this means: All the peoples on the earth are equal from birth, all the peoples have a right to live, to be happy and free. . . . Nevertheless, for more than eighty years, the French imperialists, abusing the standard of Liberty, Equality, and Fraternity, have violated our Fatherland and oppressed our fellow-citizens."
+
+---
+
+**Document 3**
+
+*Source: Dwight D. Eisenhower, president of the United States, answering a reporter's question about the importance of French Indochina at a news conference in Washington, April 7, 1954, while Viet Minh forces were besieging the French army at Dien Bien Phu.*
+
+> "Finally, you have broader considerations that might follow what you would call the 'falling domino' principle. You have a row of dominoes set up, you knock over the first one, and what will happen to the last one is the certainty that it will go over very quickly. So you could have a beginning of a disintegration that would have the most profound influences."
+
+---
+
+**Document 4**
+
+*Source: Sukarno, president of Indonesia, speech opening the Asian-African Conference of 29 states at Bandung, Indonesia, April 18, 1955.*
+
+> "I beg of you do not think of colonialism only in the classic form which we of Indonesia, and our brothers in different parts of Asia and Africa, knew. Colonialism has also its modern dress, in the form of economic control, intellectual control, actual physical control by a small but alien community within a nation."
+
+---
+
+**Document 5**
+
+*Source: United Nations General Assembly, Resolution 1514, Declaration on the Granting of Independence to Colonial Countries and Peoples, December 14, 1960. The resolution was sponsored by 43 Asian and African states and passed by 89 votes to 0. Nine states abstained, including the United States, Britain, France, Belgium, and Portugal.*
+
+> "1. The subjection of peoples to alien subjugation, domination and exploitation constitutes a denial of fundamental human rights, is contrary to the Charter of the United Nations and is an impediment to the promotion of world peace and co-operation. . . .
+>
+> 3. Inadequacy of political, economic, social or educational preparedness should never serve as a pretext for delaying independence."
+
+---
+
+**Document 6**
+
+*Source: Summary of a speech by Nikita Khrushchev, leader of the Soviet Union, to Communist Party organizations in Moscow, January 6, 1961, later published in the Soviet press.*
+
+> Khrushchev divided wars into three kinds: world wars, local wars, and wars of national liberation. He said that communists opposed the first two because they could lead to nuclear destruction. Wars of national liberation, in which colonized peoples fought for independence, were different. He said that such wars were just and could not be avoided as long as colonialism existed, and that communists supported them fully. He gave the wars in Vietnam and Algeria and the revolution in Cuba as examples.
+
+---
+
+**Document 7**
+
+*Source: John F. Kennedy, president of the United States, inaugural address, Washington, January 20, 1961.*
+
+> "To those new states whom we welcome to the ranks of the free, we pledge our word that one form of colonial control shall not have passed away merely to be replaced by a far more iron tyranny. We shall not always expect to find them supporting our view. But we shall always hope to find them strongly supporting their own freedom . . ."`,
+    parts: [
+      {
+        label: 'Essay',
+        prompt: 'Write your DBQ essay in response to the question above. When you grade it, check your essay against each row of the 7-point rubric.',
+        maxPoints: 7,
+        rubric: dbqRubric({
+          thesisKeywords: ['although', 'while', 'cold war', 'nationalism', 'superpower', 'extent', 'non-aligned', 'but'],
+          context: 'the growth of nationalist movements before 1945 (the Indian National Congress; disappointment with the 1919 peace settlement); the Second World War, which bankrupted Britain and France, saw Japan overthrow European rule in Southeast Asia, and produced the Atlantic Charter (1941); the emergence after 1945 of two rival superpowers, the United States and the Soviet Union, both of which claimed to oppose old-style colonial empires.',
+          contextKeywords: ['World War II', 'Second World War', 'Atlantic Charter', 'Japan', 'Indian National Congress', 'nationalis', 'superpower', 'weakened', 'bankrupt', 'self-determination', 'Versailles', 'mandate'],
+          outside: 'Indian independence and partition (1947); Ghana\'s independence under Kwame Nkrumah (1957); the French defeat at Dien Bien Phu and the Geneva Accords (1954); the Algerian War (1954–1962); the Suez Crisis (1956) and Soviet funding of the Aswan High Dam; the Congo crisis and the killing of Patrice Lumumba (1961); the Non-Aligned Movement founded at Belgrade (1961) by Nehru, Nasser, Tito, Nkrumah, and Sukarno; the Mau Mau uprising in Kenya; the Vietnam War; Cuban and Soviet support for the MPLA in Angola (1975); the Korean War.',
+          outsideKeywords: ['India', 'partition', 'Gandhi', 'Nehru', 'Ghana', 'Nkrumah', 'Dien Bien Phu', 'Geneva', 'Algeria', 'Suez', 'Nasser', 'Aswan', 'Congo', 'Lumumba', 'Non-Aligned', 'nonaligned', 'Tito', 'Mau Mau', 'Kenya', 'Vietnam War', 'Angola', 'MPLA', 'Korean War', 'Mozambique'],
+          complexity: 'distinguishing the causes of decolonization (nationalism and the weakening of Europe) from the way it unfolded, which the Cold War often shaped; comparing peaceful transfers of power little affected by the Cold War (India, Ghana) with wars the superpowers entered (Vietnam, Congo, Angola); showing that new states were not only objects of superpower rivalry but used it, through non-alignment and the United Nations, for their own ends (Docs 4 and 5).',
+        }),
+        sampleAnswer: `**Thesis:** The Cold War did not cause decolonization, which grew out of nationalist movements and the weakening of the European empires in the Second World War. It did, however, strongly shape how decolonization unfolded. Superpower rivalry turned some independence struggles into long wars, pushed both blocs to compete for the loyalty of new states, and gave those states an opening to press their own demands through non-alignment and the United Nations.
+
+**Contextualization:** Nationalist movements such as the Indian National Congress had demanded self-rule long before 1945. The Second World War then left Britain and France deeply in debt, while Japan's conquest of Southeast Asia showed that European rule could be overthrown. In the Atlantic Charter of 1941, Britain and the United States had promised to respect the right of peoples to choose their own government. After the war, the United States and the Soviet Union emerged as rival superpowers, and each criticized old-style colonialism while seeking allies around the world.
+
+**Decolonization had its own causes:** The earliest documents show demands for independence that owed little to the Cold War. Ho Chi Minh (Doc 2) declared Vietnam independent in September 1945, before the Cold War had taken shape, and based his case on the "immortal statement" of the American Declaration of Independence and on eighty years of French oppression. His purpose helps explain his words: although he was a communist, he quoted American and French ideals because he hoped to win the support of the Allied powers that had just defeated Japan. The UN Charter (Doc 1) shows that the colonial powers themselves accepted in 1945 a duty "to develop self-government," though only by slow stages. Beyond the documents, India won independence in 1947 through the mass movement led by Gandhi and Nehru, and Ghana followed peacefully in 1957 under Kwame Nkrumah, in neither case because of superpower rivalry.
+
+**The Cold War changed the course of events:** Once the superpowers saw colonial conflicts as part of their own contest, those conflicts changed. Eisenhower (Doc 3) described Indochina as the first in a "row of dominoes." Because he was speaking as president during the siege of Dien Bien Phu, when the United States was paying most of the cost of the French war, his remark shows that Washington now saw a colonial war as a struggle against communism. That view led the United States to back South Vietnam after the Geneva Accords of 1954, turning a war for independence into a conflict that lasted until 1975. Khrushchev (Doc 6) offered Soviet support for "wars of national liberation," and Kennedy (Doc 7), speaking two weeks later, warned new states against replacing colonial rule with "a far more iron tyranny," meaning communism. Kennedy's audience included the leaders of the newly independent states, whom he hoped to win over. Together the two speeches show each bloc competing for the same new nations. In the Congo, this competition helped destroy the elected government of Patrice Lumumba, who was overthrown in 1960, after he turned to the Soviet Union for help, and killed in January 1961.
+
+**Complexity:** Colonized and newly independent peoples were not simply pawns. At Bandung, Sukarno (Doc 4) warned that colonialism could return in "modern dress" as "economic control," a warning aimed at both blocs, and many of the states present went on to found the Non-Aligned Movement in 1961. In the UN, Asian and African states used their growing numbers to pass Resolution 1514 (Doc 5), which rejected the gradual approach of Doc 1 by declaring that lack of "preparedness" could never justify delay. That the United States, Britain, and France abstained rather than vote no suggests that Cold War competition for the goodwill of new states made open defense of empire costly. Some leaders, such as Nasser of Egypt, played the blocs against each other, obtaining Soviet funds for the Aswan High Dam after the United States withdrew its offer. The Cold War therefore shaped the timing and violence of decolonization and the choices open to new states, but the drive for independence came from the colonized peoples themselves.`,
       },
     ],
     totalPoints: 7,

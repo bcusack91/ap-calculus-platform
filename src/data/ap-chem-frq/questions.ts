@@ -3,7 +3,8 @@
  * Based on College Board AP Chemistry FRQ format:
  * - 3 long FRQs (10 pts each, ~23 min each)
  * - 4 short FRQs (4 pts each, ~9 min each)
- * Topics span all 9 units
+ * Topics span all 9 units, with at least two questions per unit
+ * Bank: 7 long + 11 short (two questions in each of the 9 units)
  */
 
 import { shuffleArray } from '@/lib/shuffle-options'
@@ -339,6 +340,155 @@ The cell operates at 25°C with [$Ag^{+}$] = 1.0 M and [$Zn^{2+}$] = 1.0 M.`,
       },
     ],
   },
+  {
+    id: 'chem-long-6',
+    type: 'long',
+    unit: 5,
+    title: 'Kinetics: Integrated Rate Law, Half-Life & Mechanism',
+    prompt: `Hydrogen peroxide decomposes in aqueous solution according to the equation:
+
+$2\\text{H}_2\\text{O}_2(aq) \\rightarrow 2\\text{H}_2\\text{O}(l) + \\text{O}_2(g)$
+
+A student adds a small amount of KI(aq) to a solution of $H_{2}O_{2}$ at 25°C and measures [$H_{2}O_{2}$] over time. The concentration of $I^{-}$ stays constant at 0.10 M during the experiment. The data and two calculated columns are shown below:
+
+| Time (s) | [$H_{2}O_{2}$] (M) | ln[$H_{2}O_{2}$] | 1/[$H_{2}O_{2}$] ($M^{-1}$) |
+|:---:|:---:|:---:|:---:|
+| 0 | 1.000 | 0.000 | 1.00 |
+| 200 | 0.741 | -0.300 | 1.35 |
+| 400 | 0.549 | -0.600 | 1.82 |
+| 600 | 0.407 | -0.899 | 2.46 |
+| 800 | 0.301 | -1.201 | 3.32 |`,
+    totalPoints: 10,
+    timeRecommendation: '~23 minutes',
+    calculatorAllowed: true,
+    parts: [
+      {
+        label: '(a)',
+        prompt: 'Determine the order of the reaction with respect to $H_{2}O_{2}$. Justify your answer using the data in the table.',
+        maxPoints: 2,
+        rubric: [
+          { points: 1, description: 'States that the reaction is first order with respect to $H_{2}O_{2}$', keywords: ['first order', 'first-order', '1st order', 'order 1', 'order of 1'] },
+          { points: 1, description: 'Justifies with the data: ln[$H_{2}O_{2}$] changes by the same amount (about -0.300) in every 200 s interval, so a plot of ln[$H_{2}O_{2}$] versus time is linear, while [$H_{2}O_{2}$] and 1/[$H_{2}O_{2}$] do not change by constant amounts', keywords: ['ln', 'linear', 'straight line', 'constant', '0.300', '-0.300', 'same amount'] },
+        ],
+        sampleAnswer: 'The reaction is first order with respect to $H_{2}O_{2}$.\n\nIn each 200 s interval, ln[$H_{2}O_{2}$] decreases by the same amount (about 0.300), so a graph of ln[$H_{2}O_{2}$] versus time is a straight line. That is the test for a first-order reaction.\n\nThe other two columns do not change by constant amounts. [$H_{2}O_{2}$] drops by 0.259, 0.192, 0.142, and 0.106 M, so the reaction is not zero order. 1/[$H_{2}O_{2}$] rises by 0.35, 0.47, 0.64, and 0.86 $M^{-1}$, so the reaction is not second order.',
+      },
+      {
+        label: '(b)',
+        prompt: 'Because [$I^{-}$] stays constant, the rate law for this experiment can be written as rate = $k$[$H_{2}O_{2}$]$^{n}$, where $n$ is the order found in part (a). Calculate the value of the rate constant, $k$. Include units.',
+        maxPoints: 2,
+        rubric: [
+          { points: 1, description: 'Uses the slope of ln[$H_{2}O_{2}$] versus time (slope = -k) or the first-order integrated rate law with data from the table, for example (-1.201 - 0.000)/(800 s - 0 s)', keywords: ['slope', '-k', 'ln', '-1.201', '800', 'kt'] },
+          { points: 1, description: 'Calculates k = $1.50 \\times 10^{-3}$ $s^{-1}$ with correct units', keywords: ['1.50 × 10⁻³', '1.50 x 10^-3', '1.5 x 10^-3', '0.00150', '0.0015', 's⁻¹', 's^-1', '1/s', 'per second'] },
+        ],
+        sampleAnswer: 'For a first-order reaction, ln$[H_{2}O_{2}]_{t}$ = -kt + ln$[H_{2}O_{2}]_{0}$, so the slope of ln[$H_{2}O_{2}$] versus time equals -k.\n\nslope = (-1.201 - 0.000)/(800 s - 0 s) = $-1.50 \\times 10^{-3}$ $s^{-1}$\n\nk = $1.50 \\times 10^{-3}$ $s^{-1}$',
+      },
+      {
+        label: '(c)',
+        prompt: 'Calculate the time, in seconds, required for [$H_{2}O_{2}$] to decrease from 1.000 M to 0.125 M under these conditions.',
+        maxPoints: 2,
+        rubric: [
+          { points: 1, description: 'Sets up the first-order integrated rate law, ln(0.125/1.000) = -kt, or recognizes that 0.125 M is reached after three half-lives with $t_{1/2}$ = 0.693/k = 462 s', keywords: ['ln', '0.125', 'half-life', 'half life', 'three half', '3 half', '0.693', '462'] },
+          { points: 1, description: 'Calculates t = $1.39 \\times 10^{3}$ s (accepts 1380 to 1390 s)', keywords: ['1386', '1390', '1.39', '1380'] },
+        ],
+        sampleAnswer: 'ln($[H_{2}O_{2}]_{t}$/$[H_{2}O_{2}]_{0}$) = -kt\nln(0.125/1.000) = $-(1.50 \\times 10^{-3}$ $s^{-1})t$\n-2.079 = $-(1.50 \\times 10^{-3}$ $s^{-1})t$\nt = 1386 s = $1.39 \\times 10^{3}$ s\n\nCheck with half-lives: $t_{1/2}$ = 0.693/k = 0.693/$(1.50 \\times 10^{-3}$ $s^{-1})$ = 462 s. Going from 1.000 M to 0.125 M takes three half-lives (1.000 → 0.500 → 0.250 → 0.125), and 3 × 462 s = 1386 s.',
+      },
+      {
+        label: '(d)',
+        prompt: 'The following two-step mechanism is proposed for the reaction:\n\nStep 1: $H_{2}O_{2}$ + $I^{-}$ → $H_{2}O$ + $IO^{-}$ (slow)\nStep 2: $H_{2}O_{2}$ + $IO^{-}$ → $H_{2}O$ + $O_{2}$ + $I^{-}$ (fast)\n\n(i) Identify the catalyst and the intermediate in the mechanism. Justify each choice.\n(ii) Write the rate law that is consistent with the mechanism, and explain why this rate law agrees with the order found in part (a).',
+        maxPoints: 2,
+        rubric: [
+          { points: 1, description: 'Identifies $I^{-}$ as the catalyst (consumed in step 1 and regenerated in step 2) and $IO^{-}$ as the intermediate (produced in step 1 and consumed in step 2)', keywords: ['I⁻', 'I-', 'iodide', 'catalyst', 'IO⁻', 'IO-', 'intermediate', 'regenerated', 'consumed'] },
+          { points: 1, description: 'Writes rate = $k_{1}$[$H_{2}O_{2}$][$I^{-}$] from the slow step (any symbol for the rate constant is acceptable) and explains that [$I^{-}$] is constant, so the rate depends only on [$H_{2}O_{2}$] to the first power', keywords: ['rate = k[H2O2][I-]', 'k[H₂O₂][I⁻]', 'slow step', 'rate-determining', 'rate determining', 'constant', 'first order'] },
+        ],
+        sampleAnswer: '(i) $I^{-}$ is the catalyst. It is used up in step 1 and formed again in step 2, so it does not appear in the overall equation and is not consumed overall. $IO^{-}$ is the intermediate. It is produced in step 1 and used up in step 2, so it also does not appear in the overall equation.\n\n(ii) The rate law comes from the slow (rate-determining) elementary step: rate = $k_{1}$[$H_{2}O_{2}$][$I^{-}$], where $k_{1}$ is the rate constant of step 1.\n\nBecause $I^{-}$ is regenerated, [$I^{-}$] stays constant at 0.10 M during the experiment. The rate law then becomes rate = k[$H_{2}O_{2}$], where k = $k_{1}$[$I^{-}$] is the constant found in part (b). This is first order in $H_{2}O_{2}$, which agrees with part (a).',
+      },
+      {
+        label: '(e)',
+        prompt: 'Answer the following in terms of particle collisions and energy.\n\n(i) When the experiment is repeated at 45°C with the same concentrations, the rate constant is larger. Explain why.\n(ii) When the experiment is repeated at 25°C with no KI added, the reaction is much slower. Explain how the $I^{-}$ ion increases the rate of the reaction.',
+        maxPoints: 2,
+        rubric: [
+          { points: 1, description: 'Explains that at the higher temperature the particles have a greater average kinetic energy, so a larger fraction of collisions have energy equal to or greater than the activation energy', keywords: ['kinetic energy', 'fraction', 'activation energy', 'enough energy', 'sufficient energy', 'Ea'] },
+          { points: 1, description: 'Explains that the catalyst provides a different reaction pathway (mechanism) with a lower activation energy, so a larger fraction of collisions are successful at the same temperature', keywords: ['lower activation energy', 'lowers the activation energy', 'alternative pathway', 'different pathway', 'different mechanism', 'new pathway'] },
+        ],
+        sampleAnswer: '(i) At 45°C the particles have a greater average kinetic energy than at 25°C. A larger fraction of the collisions between reactant particles have energy equal to or greater than the activation energy, so a larger fraction of collisions lead to reaction. (The particles also collide slightly more often, but the change in the fraction of collisions with enough energy is the main effect.) This makes the rate constant larger.\n\n(ii) $I^{-}$ gives the reaction a different pathway, the two-step mechanism in part (d), that has a lower activation energy than the pathway without a catalyst. At the same temperature, a larger fraction of collisions have enough energy to get over the lower energy barrier, so the reaction is faster. The catalyst does not change the energy of the particles or the overall energy change of the reaction.',
+      },
+    ],
+  },
+  {
+    id: 'chem-long-7',
+    type: 'long',
+    unit: 6,
+    title: 'Thermochemistry: Calorimetry, Hess\'s Law & Bond Enthalpies',
+    prompt: `A student uses a coffee-cup calorimeter to study the reaction of magnesium metal with hydrochloric acid:
+
+Reaction 1: $\\text{Mg}(s) + 2\\text{HCl}(aq) \\rightarrow \\text{MgCl}_2(aq) + \\text{H}_2(g)$
+
+The student adds 0.243 g of Mg(s) to 100.0 mL of 1.00 M HCl(aq) in the calorimeter. The HCl is in excess and all of the Mg reacts. The data are shown below:
+
+| Measurement | Value |
+|:---:|:---:|
+| Mass of Mg(s) | 0.243 g |
+| Molar mass of Mg | 24.30 g/mol |
+| Mass of final solution | 100.0 g |
+| Specific heat of solution | 4.18 J/(g·°C) |
+| Initial temperature of HCl(aq) | 22.0°C |
+| Highest temperature reached | 33.0°C |`,
+    totalPoints: 10,
+    timeRecommendation: '~23 minutes',
+    calculatorAllowed: true,
+    parts: [
+      {
+        label: '(a)',
+        prompt: 'Calculate the amount of heat, in joules, absorbed by the solution during the reaction.',
+        maxPoints: 2,
+        rubric: [
+          { points: 1, description: 'Uses q = mcΔT with ΔT = 33.0°C - 22.0°C = 11.0°C', keywords: ['q = mc', 'mcΔT', 'mcT', '11.0', '4.18', '100.0'] },
+          { points: 1, description: 'Calculates q = (100.0 g)(4.18 J/(g·°C))(11.0°C) = $4.60 \\times 10^{3}$ J', keywords: ['4598', '4600', '4.60', '4.6 × 10³', '4.6 x 10^3'] },
+        ],
+        sampleAnswer: 'ΔT = 33.0°C - 22.0°C = 11.0°C\n\nq = mcΔT = (100.0 g)(4.18 J/(g·°C))(11.0°C) = 4598 J = $4.60 \\times 10^{3}$ J',
+      },
+      {
+        label: '(b)',
+        prompt: 'Calculate the enthalpy change of Reaction 1, ΔH, in kJ per mole of Mg reacted. Include the correct sign. Assume that all of the heat released by the reaction is absorbed by the solution.',
+        maxPoints: 2,
+        rubric: [
+          { points: 1, description: 'Calculates moles of Mg: 0.243 g / 24.30 g/mol = 0.0100 mol', keywords: ['0.0100', '0.01 mol', '0.010 mol', '24.30'] },
+          { points: 1, description: 'Calculates ΔH = -4.60 kJ / 0.0100 mol = -460 kJ/mol, with a negative sign because the reaction is exothermic', keywords: ['-460', '-459.8', '-4.60 × 10²', '-4.6 x 10^2', 'exothermic', 'negative'] },
+        ],
+        sampleAnswer: 'mol Mg = 0.243 g / 24.30 g/mol = 0.0100 mol\n\nThe temperature of the solution went up, so the reaction released heat: $q_{rxn}$ = $-q_{solution}$ = -4598 J = -4.60 kJ\n\nΔH = -4.60 kJ / 0.0100 mol = -460 kJ/mol (to three significant figures, $-4.60 \\times 10^{2}$ kJ/mol)',
+      },
+      {
+        label: '(c)',
+        prompt: 'The student wants to find the enthalpy change for the reaction Mg(s) + $\\frac{1}{2}O_{2}(g)$ → MgO(s). The student has the following additional information:\n\nReaction 2: MgO(s) + 2HCl(aq) → $MgCl_{2}(aq)$ + $H_{2}O(l)$, ΔH = -148 kJ/mol\nReaction 3: $H_{2}(g)$ + $\\frac{1}{2}O_{2}(g)$ → $H_{2}O(l)$, ΔH = -285.8 kJ/mol\n\nUse your answer to part (b) and the information above to calculate ΔH, in kJ/mol, for the reaction Mg(s) + $\\frac{1}{2}O_{2}(g)$ → MgO(s).',
+        maxPoints: 2,
+        rubric: [
+          { points: 1, description: 'Combines the equations correctly: Reaction 1 as written, Reaction 2 reversed (sign of ΔH changed to +148 kJ/mol), Reaction 3 as written', keywords: ['reverse', 'reversed', '+148', 'flip', 'Hess', 'add'] },
+          { points: 1, description: 'Calculates ΔH = (-460) + (+148) + (-285.8) = -598 kJ/mol (consistent with the answer to part (b))', keywords: ['-598', '-597.8', '-597', '-600'] },
+        ],
+        sampleAnswer: 'Use Hess\'s law. Keep Reaction 1, reverse Reaction 2, and keep Reaction 3:\n\nMg(s) + 2HCl(aq) → $MgCl_{2}(aq)$ + $H_{2}(g)$, ΔH = -460 kJ/mol\n$MgCl_{2}(aq)$ + $H_{2}O(l)$ → MgO(s) + 2HCl(aq), ΔH = +148 kJ/mol\n$H_{2}(g)$ + $\\frac{1}{2}O_{2}(g)$ → $H_{2}O(l)$, ΔH = -285.8 kJ/mol\n\nHCl(aq), $MgCl_{2}(aq)$, $H_{2}(g)$, and $H_{2}O(l)$ cancel, leaving Mg(s) + $\\frac{1}{2}O_{2}(g)$ → MgO(s).\n\nΔH = (-460) + (+148) + (-285.8) = -597.8 kJ/mol ≈ -598 kJ/mol',
+      },
+      {
+        label: '(d)',
+        prompt: 'The coffee cup had no lid, and some heat was lost to the air during the experiment. Because of this heat loss, is the magnitude of the ΔH calculated in part (b) greater than, less than, or equal to the magnitude of the actual ΔH of Reaction 1? Justify your answer.',
+        maxPoints: 2,
+        rubric: [
+          { points: 1, description: 'States that the magnitude of the calculated ΔH is less than the magnitude of the actual ΔH', keywords: ['less than', 'smaller', 'too small', 'lower', 'too low', 'underestimate'] },
+          { points: 1, description: 'Justifies: heat lost to the air makes the highest temperature reached (and so ΔT) smaller than it should be, so the calculated q = mcΔT, and the ΔH found from it, is too small in magnitude', keywords: ['ΔT', 'temperature change', 'final temperature', 'highest temperature', 'smaller q', 'q is smaller', 'less heat', 'not absorbed', 'not all'] },
+        ],
+        sampleAnswer: 'The magnitude of the calculated ΔH is less than the magnitude of the actual ΔH.\n\nSome of the heat released by the reaction went into the air and not into the solution, so the highest temperature reached was lower than it would have been with no heat loss. The measured ΔT is too small, which makes the calculated q = mcΔT too small. Since ΔH is calculated from q divided by the moles of Mg, its magnitude is also too small.',
+      },
+      {
+        label: '(e)',
+        prompt: 'Average bond enthalpies are given below:\n\nH-H: 436 kJ/mol\nO=O: 498 kJ/mol\nO-H: 463 kJ/mol\n\n(i) Use the bond enthalpies to estimate ΔH, in kJ/mol, for the reaction $H_{2}(g)$ + $\\frac{1}{2}O_{2}(g)$ → $H_{2}O(g)$.\n(ii) The value in part (e)(i) is for the formation of gaseous water. Explain why the ΔH of Reaction 3, which forms liquid water, is more negative.',
+        maxPoints: 2,
+        rubric: [
+          { points: 1, description: 'Calculates ΔH = (bonds broken) - (bonds formed) = [436 + $\\frac{1}{2}$(498)] - [2(463)] = 685 - 926 = -241 kJ/mol', keywords: ['-241', '685', '926', 'bonds broken', 'bonds formed'] },
+          { points: 1, description: 'Explains that energy is released when $H_{2}O(g)$ condenses to $H_{2}O(l)$ because intermolecular attractions (hydrogen bonds) form between water molecules, so forming the liquid releases more energy than forming the gas', keywords: ['condens', 'intermolecular', 'hydrogen bond', 'vaporiz', 'gas to liquid', 'releases', 'released'] },
+        ],
+        sampleAnswer: '(i) Bonds broken: one H-H bond and one half of an O=O bond: 436 + $\\frac{1}{2}$(498) = 685 kJ\nBonds formed: two O-H bonds: 2(463) = 926 kJ\n\nΔH = (energy of bonds broken) - (energy of bonds formed) = 685 - 926 = -241 kJ/mol\n\n(ii) Reaction 3 forms $H_{2}O(l)$ and not $H_{2}O(g)$. When gaseous water condenses to liquid water, intermolecular attractions (mainly hydrogen bonds) form between the water molecules, and this releases additional energy. Forming one mole of liquid water therefore releases more energy than forming one mole of gaseous water, so ΔH is more negative (-285.8 kJ/mol compared with about -241 kJ/mol).',
+      },
+    ],
+  },
 ]
 
 // ─── Short FRQs (4 points each, ~9 minutes) ─────────────────────────
@@ -597,6 +747,116 @@ const shortFRQs: ChemFRQ[] = [
           { points: 1, description: 'Shows calculation with [$Cl^{-}$] = 0.10+2s ≈ 0.10, giving s ≈ $1.7 \\times 10^{-3}$ M', keywords: ['1.7 × 10⁻³', '1.7 × 10^-3', '0.0017', '0.10'] },
         ],
         sampleAnswer: 'The solubility DECREASES due to the common ion effect. NaCl provides $Cl^{-}$ ions.\n\nKsp = [$Pb^{2+}$][$Cl^{-}$]$ {}^{2}$ = $(s)(0.10 + 2s)^{2}$\n\nSince s << 0.10: $(s)(0.10)^{2}$ = $1.7 \\times 10^{-5}$\ns = $1.7 \\times 10^{-5}$ / 0.010 = $1.7 \\times 10^{-3}$ M\n\nThis is about 10× less soluble than in pure water (0.016 M vs 0.0017 M).',
+      },
+    ],
+  },
+  {
+    id: 'chem-short-9',
+    type: 'short',
+    unit: 1,
+    title: 'Mass Spectrum & Empirical Formula',
+    prompt: `The mass spectrum of a pure sample of an unknown element X shows exactly two peaks. The data are shown below:
+
+| Peak | Mass (amu) | Relative Abundance (%) |
+|:---:|:---:|:---:|
+| 1 | 62.93 | 69.15 |
+| 2 | 64.93 | 30.85 |`,
+    totalPoints: 4,
+    timeRecommendation: '~9 minutes',
+    calculatorAllowed: true,
+    parts: [
+      {
+        label: '(a)',
+        prompt: 'Calculate the average atomic mass of element X, and identify element X.',
+        maxPoints: 2,
+        rubric: [
+          { points: 1, description: 'Calculates the weighted average: (62.93)(0.6915) + (64.93)(0.3085) = 63.55 amu', keywords: ['63.55', '63.5', '0.6915', '0.3085', '43.52', '20.03'] },
+          { points: 1, description: 'Identifies element X as copper (Cu), consistent with the calculated average atomic mass', keywords: ['copper', 'Cu'] },
+        ],
+        sampleAnswer: 'Average atomic mass = (62.93 amu)(0.6915) + (64.93 amu)(0.3085)\n= 43.52 amu + 20.03 amu\n= 63.55 amu\n\nThe element with an average atomic mass of 63.55 amu on the periodic table is copper, Cu.',
+      },
+      {
+        label: '(b)',
+        prompt: 'A student has a 2.000 g sample of a pure compound that contains only element X and oxygen. The student heats the sample in a stream of hydrogen gas, which removes all of the oxygen and leaves 1.776 g of pure X. Determine the empirical formula of the compound. Use your answer to part (a) for the molar mass of X. The molar mass of O is 16.00 g/mol.',
+        maxPoints: 2,
+        rubric: [
+          { points: 1, description: 'Calculates the moles of each element: mass of O = 2.000 g - 1.776 g = 0.224 g, so 0.0140 mol O, and 1.776 g / 63.55 g/mol = 0.02795 mol X', keywords: ['0.224', '0.0140', '0.014 mol', '0.02795', '0.0279', '0.0280'] },
+          { points: 1, description: 'Finds the mole ratio X : O = 2 : 1 and writes the empirical formula $Cu_{2}O$ (or $X_{2}O$)', keywords: ['Cu₂O', 'Cu2O', 'X₂O', 'X2O', '2:1', '2 : 1', '2 to 1'] },
+        ],
+        sampleAnswer: 'Mass of O = 2.000 g - 1.776 g = 0.224 g\n\nmol O = 0.224 g / 16.00 g/mol = 0.0140 mol\nmol Cu = 1.776 g / 63.55 g/mol = 0.02795 mol\n\nMole ratio Cu : O = 0.02795 / 0.0140 = 2.00 : 1\n\nThe empirical formula is $Cu_{2}O$.',
+      },
+    ],
+  },
+  {
+    id: 'chem-short-10',
+    type: 'short',
+    unit: 2,
+    title: 'Ionic Bonding & Formal Charge',
+    prompt: 'Answer the following questions about bonding in ionic solids and in a polyatomic ion.',
+    totalPoints: 4,
+    timeRecommendation: '~9 minutes',
+    calculatorAllowed: false,
+    parts: [
+      {
+        label: '(a)',
+        prompt: 'NaF and MgO are ionic solids with the same crystal structure. The melting point of NaF is 993°C and the melting point of MgO is 2852°C. The ionic radii are: $Na^{+}$ = 102 pm, $F^{-}$ = 133 pm, $Mg^{2+}$ = 72 pm, $O^{2-}$ = 140 pm.\n\nUsing Coulomb\'s law, explain why MgO has a much higher melting point than NaF.',
+        maxPoints: 2,
+        rubric: [
+          { points: 1, description: 'Compares the ions: the charges in MgO (2+ and 2-) are greater in magnitude than the charges in NaF (1+ and 1-). Noting that the distance between ion centers in MgO (212 pm) is slightly smaller than in NaF (235 pm) supports the answer but is not required', keywords: ['2+', '2-', 'charge', 'greater charge', 'higher charge', '212', '235', 'distance', 'radius', 'radii'] },
+          { points: 1, description: 'Links to Coulomb\'s law and melting: the force of attraction between ions increases as the charges increase (and as the distance decreases), so the attractions in MgO are stronger and more energy is needed to separate the ions', keywords: ['Coulomb', 'stronger', 'attraction', 'more energy', 'lattice energy', 'electrostatic'] },
+        ],
+        sampleAnswer: 'By Coulomb\'s law, the force of attraction between two ions is proportional to the product of their charges and gets weaker as the distance between them increases.\n\nIn MgO the ions have charges of 2+ and 2-. In NaF the ions have charges of 1+ and 1-. The product of the charges is four times as large in MgO. The distance between the centers of the ions is also a little smaller in MgO (72 + 140 = 212 pm) than in NaF (102 + 133 = 235 pm).\n\nBoth factors make the attractions between ions stronger in MgO, and the charge difference is the main factor. More energy is needed to overcome these attractions so that the ions can move past each other, so MgO melts at a much higher temperature.',
+      },
+      {
+        label: '(b)',
+        prompt: 'Two possible Lewis structures for the cyanate ion, $OCN^{-}$, are described below. In both structures the atoms are connected in the order O, C, N, and every atom has a complete octet.\n\nStructure A: a single bond between O and C and a triple bond between C and N. O has three lone pairs, C has no lone pairs, and N has one lone pair.\nStructure B: a triple bond between O and C and a single bond between C and N. O has one lone pair, C has no lone pairs, and N has three lone pairs.\n\n(i) Determine the formal charge on each atom in Structure A and in Structure B.\n(ii) Identify the structure that is the better representation of the bonding in $OCN^{-}$. Justify your choice using formal charges.',
+        maxPoints: 2,
+        rubric: [
+          { points: 1, description: 'Gives correct formal charges. Structure A: O = -1, C = 0, N = 0. Structure B: O = +1, C = 0, N = -2', keywords: ['-1', '+1', '-2', 'O = -1', 'N = -2', 'O = +1', 'formal charge'] },
+          { points: 1, description: 'Chooses Structure A because its formal charges are closer to zero and its negative formal charge is on oxygen, the most electronegative atom (Structure B puts a positive formal charge on oxygen)', keywords: ['Structure A', 'closer to zero', 'smaller formal charge', 'smallest formal charge', 'minimize', 'electronegative', 'negative charge on O', 'negative formal charge on O'] },
+        ],
+        sampleAnswer: 'Formal charge = (valence electrons) - (lone pair electrons) - (number of bonds)\n\n(i) Structure A:\nO: 6 - 6 - 1 = -1\nC: 4 - 0 - 4 = 0\nN: 5 - 2 - 3 = 0\n\nStructure B:\nO: 6 - 2 - 3 = +1\nC: 4 - 0 - 4 = 0\nN: 5 - 6 - 1 = -2\n\nIn each structure the formal charges add up to -1, the charge of the ion.\n\n(ii) Structure A is the better representation. Its formal charges are closer to zero (only one atom has a formal charge, and it is -1), and the negative formal charge is on oxygen, the most electronegative atom in the ion. Structure B has larger formal charges (+1 and -2) and puts a positive formal charge on oxygen, the most electronegative atom.',
+      },
+    ],
+  },
+  {
+    id: 'chem-short-11',
+    type: 'short',
+    unit: 3,
+    title: 'Spectrophotometry & the Beer-Lambert Law',
+    prompt: `A student uses a spectrophotometer to find the concentration of $Co^{2+}(aq)$ in a pink solution of cobalt(II) nitrate. The student measures the absorbance of four standard solutions at 510 nm in a cuvette with a path length of 1.00 cm. The data are shown below:
+
+| Standard | [$Co^{2+}$] (M) | Absorbance at 510 nm |
+|:---:|:---:|:---:|
+| 1 | 0.0200 | 0.102 |
+| 2 | 0.0400 | 0.204 |
+| 3 | 0.0600 | 0.306 |
+| 4 | 0.0800 | 0.408 |
+
+The student then pipets 10.00 mL of a stock solution of unknown concentration into a 50.00 mL volumetric flask and adds distilled water to the mark. The absorbance of this diluted solution, measured in the same cuvette at 510 nm, is 0.255.`,
+    totalPoints: 4,
+    timeRecommendation: '~9 minutes',
+    calculatorAllowed: true,
+    parts: [
+      {
+        label: '(a)',
+        prompt: 'Calculate [$Co^{2+}$] in the diluted solution.',
+        maxPoints: 2,
+        rubric: [
+          { points: 1, description: 'Uses the standards to find the proportionality between absorbance and concentration: slope = 0.102/0.0200 M = 5.10 $M^{-1}$ (molar absorptivity = 5.10 $M^{-1}cm^{-1}$), or sets up an equivalent proportion', keywords: ['5.10', '5.1', 'slope', 'A = εbc', 'A = abc', 'Beer', 'proportional', 'molar absorptivity'] },
+          { points: 1, description: 'Calculates [$Co^{2+}$] = 0.255 / 5.10 $M^{-1}$ = 0.0500 M', keywords: ['0.0500', '0.050 M', '0.05 M', '5.00 × 10⁻²', '5.00 x 10^-2'] },
+        ],
+        sampleAnswer: 'By the Beer-Lambert law, A = εbc, so absorbance is directly proportional to concentration. From the standards:\n\nslope = A/c = 0.102 / 0.0200 M = 5.10 $M^{-1}$ (the same for all four standards, so ε = 5.10 $M^{-1}cm^{-1}$ with b = 1.00 cm)\n\nFor the diluted solution:\n[$Co^{2+}$] = A/slope = 0.255 / 5.10 $M^{-1}$ = 0.0500 M',
+      },
+      {
+        label: '(b)',
+        prompt: '(i) Calculate [$Co^{2+}$] in the original stock solution.\n(ii) Just before measuring the diluted solution, the student rinsed the cuvette with distilled water and did not dry it, so a few drops of water were still inside the cuvette when the diluted solution was added. Will the stock concentration that the student calculates be greater than, less than, or equal to the actual stock concentration? Justify your answer.',
+        maxPoints: 2,
+        rubric: [
+          { points: 1, description: 'Calculates the stock concentration with the dilution relationship: (0.0500 M)(50.00 mL) / (10.00 mL) = 0.250 M', keywords: ['0.250', '0.25 M', 'M1V1', 'M₁V₁', '50.00', '10.00', 'factor of 5', '5 times'] },
+          { points: 1, description: 'States that the calculated concentration will be less than the actual concentration, because the water in the cuvette dilutes the sample, which lowers the measured absorbance and so the concentration calculated from it', keywords: ['less than', 'too low', 'lower', 'dilute', 'diluted', 'lower absorbance', 'absorbance decreases', 'smaller absorbance'] },
+        ],
+        sampleAnswer: '(i) $M_{1}V_{1}$ = $M_{2}V_{2}$\n$M_{1}$(10.00 mL) = (0.0500 M)(50.00 mL)\n$M_{1}$ = 0.250 M\n\n(ii) The calculated stock concentration will be less than the actual stock concentration. The drops of water left in the cuvette dilute the sample in the cuvette, so [$Co^{2+}$] in the light path is lower than it should be. Because absorbance is directly proportional to concentration, the measured absorbance is too low. The concentration of the diluted solution found from that absorbance is too low, and so is the stock concentration calculated from it.',
       },
     ],
   },

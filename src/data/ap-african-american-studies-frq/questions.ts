@@ -5,7 +5,8 @@
  *   - 1 document-based question (DBQ) with 5 sources, 45 minutes, 7 points.
  * The exam-day validation question about the Individual Student Project is not
  * represented, and the course has no long essay. The bank holds two questions of each
- * SAQ type and three DBQs. Every rubric line is worth one point. Sources are real,
+ * SAQ type, a third no-source SAQ (so that every unit has at least two questions), and
+ * three DBQs. Every rubric line is worth one point. Sources are real,
  * public-domain texts and images; any excerpt that is not verbatim is labelled
  * "adapted". The official per-SAQ point values are not published; 4/3/3 matches the
  * full-length practice exam.
@@ -409,6 +410,59 @@ Black women organized and led many campaigns of the mid-twentieth-century freedo
           },
         ],
         sampleAnswer: 'The Combahee River Collective, a group of Black feminists in Boston, issued a statement in 1977 arguing that racism, sexism, heterosexism, and class oppression are "interlocking." Because neither the male-led Black movement nor the white-led women\'s movement addressed all of these at once, they argued that Black women had to organize around their own experiences, an idea Kimberlé Crenshaw later called intersectionality.',
+      },
+    ],
+    totalPoints: 3,
+    timeRecommendation: '~13 minutes',
+    calculatorAllowed: false,
+  },
+  {
+    id: 'aas-saq-nosource-3',
+    type: 'saq-nosource',
+    unit: 1,
+    title: 'SAQ 3 (No Source): The Kingdom of Kongo and Christianity',
+    prompt: `**Question 3: No source (3 points).** Respond to all parts of the question. Use complete sentences.
+
+In 1491, Nzinga a Nkuwu, the ruler of the Kingdom of Kongo in West Central Africa, was baptized by Portuguese priests and took the name João I. His son Afonso I, who ruled from 1509 until the early 1540s, made Roman Catholicism the religion of the Kongo state.`,
+    parts: [
+      {
+        label: '(a)',
+        prompt: 'Identify ONE reason the rulers of Kongo chose to adopt Christianity.',
+        maxPoints: 1,
+        rubric: [
+          {
+            points: 1,
+            description: 'Identifies a reason: Kongo\'s rulers converted by their own choice, not by conquest, to build a diplomatic and trading alliance with Portugal; the alliance brought trade goods, wealth, priests, teachers, literacy, and at times military support; the new faith and its ties to Europe strengthened the authority of the king and the nobles.',
+            keywords: ['trade', 'alliance', 'ally', 'allies', 'portug', 'diploma', 'wealth', 'literacy', 'military', 'weapons', 'authority', 'legitima', 'strengthen'],
+          },
+        ],
+        sampleAnswer: 'The rulers of Kongo adopted Christianity by their own choice in order to build an alliance with Portugal. Sharing a religion with the Portuguese strengthened trade and diplomatic ties, which brought the king trade goods, teachers, priests, and at times military support, and this increased his wealth and authority.',
+      },
+      {
+        label: '(b)',
+        prompt: 'Describe ONE way people in Kongo combined Christianity with their existing beliefs or practices.',
+        maxPoints: 1,
+        rubric: [
+          {
+            points: 1,
+            description: 'Describes a blending (syncretism): Kongo Christians used Nzambi a Mpungu, their own name for the supreme creator, as the name of the Christian God; the cross was already a sacred sign in Kongo (the cosmogram that marks the boundary between the living and the dead), so the Christian cross took on both meanings, as in crucifixes made by Kongo artists; people kept honoring ancestors and used Kikongo religious words for Christian ideas and objects.',
+            keywords: ['nzambi', 'cross', 'crucifix', 'cosmogram', 'ancestor', 'syncreti', 'blend', 'kikongo', 'spirit'],
+          },
+        ],
+        sampleAnswer: 'People in Kongo understood Christianity through their own religion. The cross was already a sacred sign in Kongo that stood for the meeting point between the world of the living and the world of the dead, so Kongo artists made crucifixes that carried both the Christian meaning and the older Kongo meaning. Kongo Christians also kept honoring their ancestors.',
+      },
+      {
+        label: '(c)',
+        prompt: 'Explain ONE way Kongo\'s relationship with Portugal OR Christianity in Kongo shaped the African diaspora in the Americas.',
+        maxPoints: 1,
+        rubric: [
+          {
+            points: 1,
+            description: 'Explains an effect on the diaspora: Portuguese demand for captives grew beyond the control of Kongo\'s kings (Afonso I protested in letters to the king of Portugal in 1526), and West Central Africa became the largest source of captives in the transatlantic slave trade; about a quarter of the enslaved Africans taken directly to what became the United States came from West Central Africa; many of them were already Christian when they arrived, which shaped African American religious life and naming practices; leaders of the Stono Rebellion in South Carolina (1739) are thought to have been Catholics from Kongo; Kongo beliefs and symbols such as the cosmogram survived in the Americas.',
+            keywords: ['slave trade', 'captives', 'enslaved', 'west central africa', 'quarter', 'already christian', 'catholic', 'stono', 'names', 'naming', 'cosmogram', '1526'],
+          },
+        ],
+        sampleAnswer: 'Kongo\'s tie to Portugal drew the kingdom into the transatlantic slave trade. Portuguese traders demanded more and more captives, and Afonso I complained to the king of Portugal in 1526 that even free people of Kongo were being seized. West Central Africa became the largest source of captives in the trade, and about a quarter of the enslaved Africans taken directly to what became the United States came from that region. Because many of them were already Christian, they brought a blended African Catholic faith with them to the Americas.',
       },
     ],
     totalPoints: 3,

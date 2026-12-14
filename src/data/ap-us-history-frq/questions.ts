@@ -6,9 +6,10 @@
  *   - 1 document-based question (DBQ), 60 minutes including a 15-minute reading
  *     period, 7 points, 7 documents;
  *   - 1 required long essay question (LEQ), 40 minutes, 6 points, one broad prompt.
- * The bank holds two complete SAQ sets (six SAQs, six different periods), three DBQs
- * and two LEQs. Every rubric line is worth one point, as on the official scoring
- * guidelines. Sources are real, public-domain texts quoted from the published
+ * The bank holds four complete SAQ sets (twelve SAQs; the three in each set come from
+ * three different periods), four DBQs and three LEQs. Every period, 1 through 9, has at
+ * least two questions (unit field). Every rubric line is worth one point, as on the
+ * official scoring guidelines. Sources are real, public-domain texts quoted from the published
  * editions; any excerpt that is not verbatim is labelled "adapted".
  */
 
@@ -430,6 +431,369 @@ Lange's caption: "Destitute pea pickers in California. Mother of seven children.
     timeRecommendation: '~13 minutes',
     calculatorAllowed: false,
   },
+
+  // ---------------- Set 3: Periods 1, 2, 9 ----------------
+  {
+    id: 'apush-saq-3-1',
+    type: 'saq',
+    unit: 1,
+    saqSet: 3,
+    saqSlot: 1,
+    title: 'SAQ 1 (Secondary Source): Bourne on Spanish Colonization',
+    prompt: `**SAQ 1: Secondary source.** Use the passage below to answer all parts of the question.
+
+> "The Spanish colonial empire lasted three centuries, a period nearly as long as that of the sway of imperial Rome over western Europe. During these ten generations the language, the religion, the culture, and the political institutions of Castile were transplanted over an area twenty times as large as that of the parent state. What Rome did for Spain, Spain in turn did for Spanish America. In surveying, therefore, the work of Spain in the New World, we must realize from the start that we are studying one of the great historical examples of the transmission of culture by the establishment of imperial domain, and not, as in the case of English America, by the growth of little settlements of immigrants acting on their own impulse."
+
+*Edward Gaylord Bourne, historian, Spain in America, 1450–1580, published in 1904*`,
+    parts: [
+      {
+        label: '(a)',
+        prompt: "Briefly describe Bourne's argument about Spanish colonization in the Americas.",
+        maxPoints: 1,
+        rubric: [
+          {
+            points: 1,
+            description: 'Describes the argument: Spain used imperial rule to carry its language, religion, culture, and political institutions to the Americas, much as Rome had done in Europe; this was a different process from English colonization, which grew out of small settlements of migrants acting on their own. Naming Spain or Rome without describing the transfer of culture through empire does not earn the point.',
+            keywords: ['language', 'religion', 'culture', 'institutions', 'transplant', 'transmi', 'spread', 'imposed', 'rome', 'roman', 'imperial', 'empire', 'catholic'],
+          },
+        ],
+        sampleAnswer: 'Bourne argues that Spanish colonization was above all the transfer of a culture by an empire. Like Rome in Europe, Spain used imperial rule to plant its language, religion, and political institutions across the Americas, unlike English America, which grew from small settlements of migrants.',
+      },
+      {
+        label: '(b)',
+        prompt: "Briefly explain how ONE specific historical development from the period 1491–1607 that is not mentioned in the passage could be used to support Bourne's argument.",
+        maxPoints: 1,
+        rubric: [
+          {
+            points: 1,
+            description: 'Explains how a specific development supports the argument. Acceptable: the conquests of the Aztec Empire (1519–1521) and the Inca Empire (1532–1533), which placed millions of people under Spanish rule; royal government through the viceroyalties of New Spain (1535) and Peru (1542); Catholic missions and the conversion of Native peoples by Franciscan, Dominican, and Jesuit priests; the encomienda system, which tied Native labor to Spanish landholders who were to see to Christian instruction; universities founded in Mexico City and Lima (1551); the founding of St. Augustine (1565) and Spanish settlement in New Mexico (1598).',
+            keywords: ['aztec', 'inca', 'cortes', 'cortés', 'pizarro', 'viceroy', 'new spain', 'mission', 'convert', 'franciscan', 'jesuit', 'dominican', 'encomienda', 'university', 'st. augustine', 'saint augustine', 'new mexico', 'conquistador'],
+          },
+        ],
+        sampleAnswer: 'The mission system supports Bourne. After the conquest of the Aztec Empire (1519–1521), Franciscan and Dominican priests founded missions across New Spain, baptized Native people, and taught Catholic doctrine. This shows the Spanish Crown and Church deliberately transplanting their religion and culture through imperial rule.',
+      },
+      {
+        label: '(c)',
+        prompt: "Briefly explain how ONE specific historical development from the period 1491–1607 that is not mentioned in the passage could be used to challenge Bourne's argument.",
+        maxPoints: 1,
+        rubric: [
+          {
+            points: 1,
+            description: 'Explains how a specific development challenges or qualifies the argument. Acceptable: epidemic diseases such as smallpox killed a large share of the Native population, so colonization was a demographic catastrophe and not only a "transmission of culture"; the encomienda system and forced labor in mines, criticized by Bartolomé de las Casas and debated at Valladolid (1550–1551), show exploitation; Native peoples kept their languages and blended their beliefs with Catholicism, and resisted Spanish rule (the Mixtón War, 1540–1542; Acoma, 1599); the Columbian Exchange carried American crops such as maize and potatoes to Europe, so influence ran both ways; enslaved Africans and the mixing of peoples (the casta system) produced a new society, not a copy of Castile.',
+            keywords: ['disease', 'smallpox', 'epidemic', 'population', 'las casas', 'valladolid', 'forced labor', 'exploit', 'resist', 'revolt', 'mixton', 'mixtón', 'acoma', 'columbian exchange', 'maize', 'potato', 'syncreti', 'blend', 'casta', 'mestizo', 'african', 'enslaved'],
+          },
+        ],
+        sampleAnswer: 'The spread of epidemic disease challenges Bourne. Smallpox and other European diseases, to which Native peoples had no immunity, killed a large share of the Native population of the Caribbean and Mexico in the 1500s. Describing Spanish rule mainly as the "transmission of culture," as Rome did in Europe, leaves out this destruction and the forced labor of the encomienda system.',
+      },
+    ],
+    totalPoints: 3,
+    timeRecommendation: '~13 minutes',
+    calculatorAllowed: false,
+  },
+  {
+    id: 'apush-saq-3-2',
+    type: 'saq',
+    unit: 2,
+    saqSet: 3,
+    saqSlot: 2,
+    title: 'SAQ 2 (Primary Source): Virginia Laws on Slavery (1662 and 1667)',
+    prompt: `**SAQ 2: Primary text source.** Use the excerpts below to answer all parts of the question.
+
+> "Whereas some doubts have arisen whether children got by any Englishman upon a Negro woman should be slave or free, be it therefore enacted and declared by this present Grand Assembly, that all children born in this country shall be held bond or free only according to the condition of the mother . . ."
+
+*Act of the Virginia General Assembly, December 1662 (spelling modernized)*
+
+> "Whereas some doubts have risen whether children that are slaves by birth, and by the charity and piety of their owners made partakers of the blessed sacrament of baptism, should by virtue of their baptism be made free; it is enacted and declared by this Grand Assembly, and the authority thereof, that the conferring of baptism doth not alter the condition of the person as to his bondage or freedom . . ."
+
+*Act of the Virginia General Assembly, September 1667 (spelling modernized)*`,
+    parts: [
+      {
+        label: '(a)',
+        prompt: 'Briefly describe ONE way the laws in the excerpts defined slavery in Virginia.',
+        maxPoints: 1,
+        rubric: [
+          {
+            points: 1,
+            description: 'Describes a feature of slavery set by the laws. Acceptable: slavery became hereditary, passing from an enslaved mother to her children whoever the father was (1662); becoming a Christian through baptism did not make an enslaved person free (1667), so slavery rested on ancestry and race, not religion; slavery was a permanent, lifelong status fixed by law.',
+            keywords: ['hereditary', 'inherit', 'mother', 'children', 'born', 'baptism', 'baptiz', 'christian', 'religion', 'race', 'racial', 'permanent', 'lifelong', 'for life'],
+          },
+        ],
+        sampleAnswer: 'The 1662 law made slavery hereditary: a child was enslaved or free according to the status of the mother, even if the father was a free Englishman. The 1667 law added that baptism did not free an enslaved person, so slavery was a permanent status based on birth, not religion.',
+      },
+      {
+        label: '(b)',
+        prompt: 'Briefly explain ONE specific historical development in the period 1607–1700 that contributed to the growth of slavery in the Chesapeake colonies.',
+        maxPoints: 1,
+        rubric: [
+          {
+            points: 1,
+            description: 'Explains a cause. Acceptable: the tobacco economy, which needed a large labor force and rewarded planters who controlled workers for life; the falling supply of English indentured servants later in the century as wages and conditions improved in England; Bacon\'s Rebellion (1676), which made planters fear landless former servants and prefer enslaved laborers; the Royal African Company (chartered 1672) and the end of its monopoly (1698), which increased the supply of enslaved Africans; the headright system, which rewarded planters with land for importing laborers.',
+            keywords: ['tobacco', 'indentured', 'servant', 'bacon', 'royal african company', 'slave trade', 'headright', 'labor', 'plantation', 'cash crop', 'middle passage'],
+          },
+        ],
+        sampleAnswer: 'Tobacco was the Chesapeake\'s cash crop, and growing it took many workers. At first planters relied on English indentured servants, but the supply fell later in the 1600s, and Bacon\'s Rebellion (1676) showed planters the danger of a large class of landless former servants. Planters turned to enslaved Africans, whom they could hold for life.',
+      },
+      {
+        label: '(c)',
+        prompt: 'Briefly explain ONE specific way the growth of slavery shaped society in the British North American colonies in the period 1660–1754.',
+        maxPoints: 1,
+        rubric: [
+          {
+            points: 1,
+            description: 'Explains an effect. Acceptable: comprehensive slave codes such as Virginia\'s of 1705 and South Carolina\'s Negro Act (1740) defined enslaved people as property and restricted their movement, assembly, and education; a wealthy planter gentry came to dominate the southern colonies; a racial hierarchy united white colonists of different classes; resistance such as the Stono Rebellion (1739) and the New York revolt of 1712; enslaved Africans built communities, kept African traditions, and created new cultures such as Gullah; rice in South Carolina produced a Black majority there; New England and Middle Colony merchants profited from the Atlantic slave trade.',
+            keywords: ['slave code', '1705', 'negro act', 'stono', 'new york', 'planter', 'gentry', 'racial', 'race', 'hierarchy', 'resist', 'rebellion', 'gullah', 'rice', 'south carolina', 'triangular', 'atlantic', 'merchant', 'property', 'culture'],
+          },
+        ],
+        sampleAnswer: 'As slavery grew, colonial assemblies wrote full slave codes. Virginia\'s code of 1705 defined enslaved people as property, and after the Stono Rebellion (1739) South Carolina\'s Negro Act (1740) barred enslaved people from assembling, earning money, or learning to write. These laws built a society ordered by race, with a wealthy planter class at the top.',
+      },
+    ],
+    totalPoints: 3,
+    timeRecommendation: '~13 minutes',
+    calculatorAllowed: false,
+  },
+  {
+    id: 'apush-saq-3-3',
+    type: 'saq',
+    unit: 9,
+    saqSet: 3,
+    saqSlot: 3,
+    title: 'SAQ 3 (Non-Text Source): The Foreign-Born Population, 1960–2010',
+    prompt: `**SAQ 3: Non-text source.** Use the data below to answer all parts of the question.
+
+**Foreign-born population of the United States, selected years (approximate)**
+
+- 1960: 9.7 million (5.4 percent of the total population)
+- 1970: 9.6 million (4.7 percent)
+- 1980: 14.1 million (6.2 percent)
+- 1990: 19.8 million (7.9 percent)
+- 2000: 31.1 million (11.1 percent)
+- 2010: 40.0 million (12.9 percent)
+
+*Source: U.S. Census Bureau (decennial census, 1960 to 2000; American Community Survey, 2010)*`,
+    parts: [
+      {
+        label: '(a)',
+        prompt: 'Briefly describe ONE pattern shown in the data.',
+        maxPoints: 1,
+        rubric: [
+          {
+            points: 1,
+            description: 'Describes a pattern: after changing little between 1960 and 1970, the foreign-born population grew in every decade, from about 9.6 million in 1970 to about 40 million in 2010 (roughly four times as large); the foreign-born share of the population rose from 4.7 percent to 12.9 percent; the largest increase in numbers came in the 1990s.',
+            keywords: ['increase', 'rose', 'grew', 'growth', 'quadrupl', 'doubled', 'tripled', 'four times', 'share', 'percent', 'steady', 'rapid', 'every decade', 'each decade'],
+          },
+        ],
+        sampleAnswer: 'After staying nearly level in the 1960s, the foreign-born population rose in every decade, from about 9.6 million in 1970 to about 40 million in 2010. Its share of the total population also rose, from 4.7 percent to 12.9 percent.',
+      },
+      {
+        label: '(b)',
+        prompt: 'Briefly explain ONE specific historical development that contributed to the growth of the foreign-born population shown in the data after 1970.',
+        maxPoints: 1,
+        rubric: [
+          {
+            points: 1,
+            description: 'Explains a cause. Acceptable: the Immigration and Nationality Act of 1965 (Hart-Celler), which ended the national-origins quotas and favored family reunification, opening the way for large-scale immigration from Latin America and Asia (this law earns the point even though it was passed before 1970, because its effects appear in the data after 1970); refugee admissions after the Vietnam War and the Refugee Act of 1980; the Immigration Reform and Control Act (1986), which gave legal status to nearly 3 million people; the Immigration Act of 1990, which raised the yearly limits; demand for workers in agriculture, construction, and services, and economic hardship in Mexico and Central America; the growth of unauthorized immigration.',
+            keywords: ['1965', 'hart-celler', 'immigration and nationality act', 'national origins', 'quota', 'family reunification', 'refugee', 'vietnam', 'cuba', 'immigration reform and control', '1986', 'amnesty', 'immigration act of 1990', 'mexico', 'latin america', 'asia', 'central america', 'unauthorized', 'undocumented', 'jobs', 'labor'],
+          },
+        ],
+        sampleAnswer: 'The Immigration and Nationality Act of 1965 ended the national-origins quotas of the 1920s and gave preference to relatives of people already in the United States. As immigrants sponsored family members, immigration from Latin America and Asia grew in each decade, which explains the steady rise after 1970.',
+      },
+      {
+        label: '(c)',
+        prompt: 'Briefly explain ONE specific political or social effect of the change shown in the data in the period 1980–2010.',
+        maxPoints: 1,
+        rubric: [
+          {
+            points: 1,
+            description: 'Explains an effect. Acceptable: debates over unauthorized immigration that produced the Immigration Reform and Control Act (1986), with penalties for employers and legal status for many immigrants; California\'s Proposition 187 (1994), which tried to deny public services to unauthorized immigrants; tighter enforcement in the 1996 immigration law and the Secure Fence Act (2006); the immigrant rights marches of 2006 and Arizona\'s SB 1070 (2010); the growth of Latino and Asian American communities and their political influence, especially in the Sun Belt; debates over bilingual education and national identity.',
+            keywords: ['immigration reform and control', '1986', 'amnesty', 'employer', 'proposition 187', 'prop 187', 'border', 'fence', 'sb 1070', 'arizona', 'latino', 'hispanic', 'asian american', 'sun belt', 'sunbelt', 'bilingual', 'nativis', 'dream act', 'marches', 'voters', 'diversity', 'diverse'],
+          },
+        ],
+        sampleAnswer: 'Rising immigration made immigration policy a major political issue. In California, voters passed Proposition 187 in 1994 to deny public schooling and other services to unauthorized immigrants. Federal courts blocked the measure, but it showed a new wave of nativist reaction, and it pushed many Latino voters to become more active in politics.',
+      },
+    ],
+    totalPoints: 3,
+    timeRecommendation: '~13 minutes',
+    calculatorAllowed: false,
+  },
+
+  // ---------------- Set 4: Periods 5, 9, 1 ----------------
+  {
+    id: 'apush-saq-4-1',
+    type: 'saq',
+    unit: 5,
+    saqSet: 4,
+    saqSlot: 1,
+    title: 'SAQ 1 (Secondary Source): Du Bois on Reconstruction',
+    prompt: `**SAQ 1: Secondary source.** Use the passage below to answer all parts of the question.
+
+> "In the midst of all these difficulties the negro governments in the South accomplished much of positive good. We may recognize three things which negro rule gave to the South:
+>
+> 1. Democratic government.
+> 2. Free public schools.
+> 3. New social legislation. . . .
+>
+> Practically the whole new growth of the South has been accomplished under laws which black men helped to frame thirty years ago. I know of no greater compliment to negro suffrage."
+
+*W. E. B. Du Bois, historian and sociologist, "Reconstruction and Its Benefits," American Historical Review, July 1910. The passage keeps the wording of its time. By "negro governments" Du Bois means the Reconstruction state governments elected with the votes of Black men.*`,
+    parts: [
+      {
+        label: '(a)',
+        prompt: "Briefly describe Du Bois's argument about the Reconstruction governments of the South.",
+        maxPoints: 1,
+        rubric: [
+          {
+            points: 1,
+            description: 'Describes the argument: the Reconstruction governments elected with Black votes did lasting good for the South, bringing more democratic government, free public schools, and new social legislation, and these achievements show that Black suffrage was a success. Listing "Reconstruction" without the claim that it brought positive, lasting results does not earn the point.',
+            keywords: ['positive', 'good', 'success', 'benefit', 'achiev', 'accomplish', 'democratic', 'democracy', 'public school', 'schools', 'education', 'social legislation', 'lasting', 'suffrage'],
+          },
+        ],
+        sampleAnswer: 'Du Bois argues that the Reconstruction governments chosen with the votes of Black men were a success. They gave the South more democratic government, its first free public schools, and new social laws, and those laws lasted long after Reconstruction ended.',
+      },
+      {
+        label: '(b)',
+        prompt: "Briefly explain how ONE specific historical development from the period 1865–1877 that is not explicitly mentioned in the passage could be used to support Du Bois's argument.",
+        maxPoints: 1,
+        rubric: [
+          {
+            points: 1,
+            description: 'Explains supporting evidence that the passage does not name (free public schools are named in the passage and do not earn the point). Acceptable: the new southern state constitutions of 1868, written by conventions that included Black delegates, which established universal male suffrage and removed property requirements for voting and holding office; Black officeholders such as U.S. Senators Hiram Revels (1870) and Blanche K. Bruce and Representative Robert Smalls; the southern legislatures\' ratification of the Fourteenth and Fifteenth Amendments; state funding for hospitals, orphanages, and asylums, and state civil rights laws.',
+            keywords: ['constitution', '1868', 'universal male suffrage', 'revels', 'bruce', 'smalls', 'officehold', 'office', 'elected', 'fourteenth', '14th', 'fifteenth', '15th', 'property', 'hospital', 'asylum', 'civil rights', 'convention'],
+          },
+        ],
+        sampleAnswer: 'The state constitutions written in 1868 support Du Bois. In South Carolina, a convention with a majority of Black delegates removed property requirements for voting and holding office, so that nearly all adult men could vote. Black men then won office, among them Hiram Revels of Mississippi, who entered the U.S. Senate in 1870. This shows that these governments made the South more democratic, as Du Bois claims.',
+      },
+      {
+        label: '(c)',
+        prompt: "Briefly explain how ONE specific historical development from the period 1865–1900 could be used to challenge or qualify Du Bois's argument.",
+        maxPoints: 1,
+        rubric: [
+          {
+            points: 1,
+            description: 'Explains evidence that challenges or qualifies the argument. Acceptable: corruption, rising taxes, and state debts (for example, railroad bond scandals), which critics of Reconstruction stressed; white violence by the Ku Klux Klan and the White League (Colfax, 1873) and the Mississippi Plan (1875) that overthrew these governments; the Compromise of 1877 and the withdrawal of federal troops; the failure to give freedpeople land, which left most as sharecroppers; segregated, poorly funded Black schools; the later loss of the vote through poll taxes and literacy tests (Mississippi, 1890) and Plessy v. Ferguson (1896), which shows the gains in democracy did not last for Black southerners.',
+            keywords: ['corrupt', 'debt', 'taxes', 'scandal', 'ku klux', 'klan', 'white league', 'colfax', 'mississippi plan', 'redeem', 'redemption', '1877', 'troops', 'sharecrop', 'land', 'forty acres', 'segregat', 'poll tax', 'literacy test', 'disfranchis', 'disenfranchis', 'plessy', 'jim crow'],
+          },
+        ],
+        sampleAnswer: 'The end of Reconstruction qualifies Du Bois\'s claim. White Democrats used violence and fraud, as in the Mississippi Plan of 1875, to retake state governments, and after the Compromise of 1877 the last federal troops stopped protecting Republican governments. By 1890 Mississippi was using poll taxes and literacy tests to stop Black men from voting, so the "democratic government" Du Bois praises did not last for the people who created it.',
+      },
+    ],
+    totalPoints: 3,
+    timeRecommendation: '~13 minutes',
+    calculatorAllowed: false,
+  },
+  {
+    id: 'apush-saq-4-2',
+    type: 'saq',
+    unit: 9,
+    saqSet: 4,
+    saqSlot: 2,
+    title: 'SAQ 2 (Primary Source): Ronald Reagan, First Inaugural Address (1981)',
+    prompt: `**SAQ 2: Primary text source.** Use the excerpt below to answer all parts of the question.
+
+> "In this present crisis, government is not the solution to our problem; government is the problem. . . .
+>
+> It is my intention to curb the size and influence of the Federal establishment and to demand recognition of the distinction between the powers granted to the Federal Government and those reserved to the States or to the people. All of us need to be reminded that the Federal Government did not create the States; the States created the Federal Government."
+
+*President Ronald Reagan, First Inaugural Address, Washington, D.C., January 20, 1981*`,
+    parts: [
+      {
+        label: '(a)',
+        prompt: 'Briefly describe ONE argument Reagan makes in the excerpt.',
+        maxPoints: 1,
+        rubric: [
+          {
+            points: 1,
+            description: 'Describes an argument: the federal government had grown too large and was itself the cause of the nation\'s problems; its size and influence should be reduced; power should return to the states and the people, since the states created the federal government.',
+            keywords: ['too large', 'too big', 'too much', 'size', 'smaller', 'limit', 'reduce', 'shrink', 'curb', 'the problem', 'states', 'federal', 'big government', 'the people'],
+          },
+        ],
+        sampleAnswer: 'Reagan argues that the federal government had grown so large that it was causing the country\'s problems instead of solving them. He promises to reduce its size and influence and to return power to the states and the people.',
+      },
+      {
+        label: '(b)',
+        prompt: 'Briefly explain ONE specific historical development in the period 1964–1981 that contributed to support for the ideas expressed in the excerpt.',
+        maxPoints: 1,
+        rubric: [
+          {
+            points: 1,
+            description: 'Explains a contributing development. Acceptable: stagflation (high inflation with high unemployment) and the oil shocks of 1973 and 1979, which weakened faith in government management of the economy; the growth of federal programs and spending under the Great Society and the reaction against it; loss of trust in government after the Vietnam War and Watergate; tax revolts such as California\'s Proposition 13 (1978); the rise of the New Right and groups such as the Moral Majority (1979), building on Barry Goldwater\'s 1964 campaign; the Iran hostage crisis and frustration with the Carter administration.',
+            keywords: ['stagflation', 'inflation', 'unemployment', 'oil', 'energy crisis', 'great society', 'welfare', 'vietnam', 'watergate', 'proposition 13', 'tax revolt', 'new right', 'moral majority', 'goldwater', 'iran', 'hostage', 'carter', 'sun belt', 'sunbelt', 'conservative'],
+          },
+        ],
+        sampleAnswer: 'In the 1970s the economy suffered from stagflation: prices rose quickly, partly because of the oil shocks of 1973 and 1979, while unemployment stayed high. Federal policies did not seem able to fix either problem, so many voters came to agree with conservatives that high taxes, regulation, and federal spending were holding the economy back.',
+      },
+      {
+        label: '(c)',
+        prompt: 'Briefly explain ONE specific way federal policy in the period 1981–1992 either reflected OR departed from the ideas expressed in the excerpt.',
+        maxPoints: 1,
+        rubric: [
+          {
+            points: 1,
+            description: 'Explains a policy that reflected or departed from the ideas. Reflected: the Economic Recovery Tax Act (1981), which cut income tax rates and lowered the top rate from 70 to 50 percent, and the Tax Reform Act (1986); cuts to social programs such as food stamps and job training; deregulation of industries. Departed: a large military buildup raised federal spending; budget deficits grew and the national debt rose from about $1 trillion to nearly $3 trillion in the 1980s; Social Security and Medicare were preserved (the 1983 Social Security amendments raised payroll taxes); the federal government did not shrink; President George H. W. Bush agreed to a tax increase in 1990.',
+            keywords: ['tax cut', 'economic recovery tax act', 'tax reform act', 'reaganomics', 'supply-side', 'supply side', 'deregulat', 'food stamps', 'social programs', 'welfare', 'military', 'defense', 'deficit', 'national debt', 'social security', 'medicare', 'bush', 'spending'],
+          },
+        ],
+        sampleAnswer: 'Reagan\'s tax policy reflected the excerpt. The Economic Recovery Tax Act of 1981 cut income tax rates, lowering the top rate from 70 to 50 percent, on the theory that leaving more money in private hands would do more for growth than federal programs. Yet federal spending kept rising because of the military buildup, so the national debt nearly tripled in the 1980s, a departure from his promise to curb the federal establishment.',
+      },
+    ],
+    totalPoints: 3,
+    timeRecommendation: '~13 minutes',
+    calculatorAllowed: false,
+  },
+  {
+    id: 'apush-saq-4-3',
+    type: 'saq',
+    unit: 1,
+    saqSet: 4,
+    saqSlot: 3,
+    title: 'SAQ 3 (Non-Text Source): John White, The Village of Secotan (1585)',
+    prompt: `**SAQ 3: Non-text source.** Use the image described below to answer all parts of the question.
+
+**Image (described):** A watercolor painted by John White, an English artist who sailed with the 1585 expedition that Sir Walter Raleigh sent to Roanoke Island, on the coast of present-day North Carolina. It shows Secotan, an Algonquian village near the coast. Houses built of bent poles and covered with woven mats stand along a wide central path. Beside the path are three fields of maize (corn) at different stages of growth, which White labeled "Their rype corne," "Their greene corne," and "Corne newly sprong." In the field of ripe corn stands a small covered platform where a person sits to watch over the crop. In the middle of the path, people sit at a meal. At the edge of the village, others dance in a circle around a ring of carved wooden posts.`,
+    parts: [
+      {
+        label: '(a)',
+        prompt: 'Briefly describe ONE feature of Native American society on the Atlantic coast in the late 1500s shown in the image.',
+        maxPoints: 1,
+        rubric: [
+          {
+            points: 1,
+            description: 'Describes a feature shown in the image. Acceptable: a settled, permanent village with built houses; an economy based on farming maize, planted at different times so that it ripened in stages and was guarded from pests; organized community life, such as shared meals and religious ceremonies. Must refer to what the image shows.',
+            keywords: ['settled', 'permanent', 'village', 'farm', 'agricultur', 'maize', 'corn', 'crop', 'planted', 'stages', 'houses', 'ceremon', 'dance', 'religio', 'community', 'organized'],
+          },
+        ],
+        sampleAnswer: 'The image shows a settled farming society. The people of Secotan lived in a permanent village of mat-covered houses and grew maize in several fields planted at different times, so that one field was ripe while another was just coming up.',
+      },
+      {
+        label: '(b)',
+        prompt: 'Briefly explain ONE way Native Americans in a different region of North America adapted to their environment in the period before 1607.',
+        maxPoints: 1,
+        rubric: [
+          {
+            points: 1,
+            description: 'Explains an adaptation in another region. Acceptable: in the arid Southwest, Pueblo peoples built irrigation systems to grow maize and lived in multistory adobe or stone towns; on the Great Plains and in the Great Basin, where farming was hard, peoples lived in mobile bands and hunted bison and other game and gathered plants; in the Pacific Northwest, plentiful salmon and cedar forests supported large permanent villages of plank houses without farming; in California, peoples such as the Chumash relied on acorns, fishing, and trade. Must link the way of life to the environment.',
+            keywords: ['southwest', 'pueblo', 'irrigat', 'adobe', 'great plains', 'plains', 'great basin', 'bison', 'buffalo', 'mobile', 'nomad', 'hunt', 'pacific northwest', 'northwest', 'salmon', 'fish', 'cedar', 'plank', 'california', 'chumash', 'acorn', 'arid', 'dry'],
+          },
+        ],
+        sampleAnswer: 'In the dry Southwest, Pueblo peoples adapted to scarce rainfall by building irrigation channels to water fields of maize, beans, and squash. Because farming tied them to their fields and water sources, they lived in permanent towns of multistory adobe and stone buildings.',
+      },
+      {
+        label: '(c)',
+        prompt: 'Briefly explain ONE specific effect of contact with Europeans on Native American societies in North America in the period 1492–1607.',
+        maxPoints: 1,
+        rubric: [
+          {
+            points: 1,
+            description: 'Explains an effect. Acceptable: epidemic diseases such as smallpox and measles, carried by Europeans, killed large numbers of Native people and weakened their societies; Spanish expeditions such as Hernando de Soto\'s (1539–1543) brought violence and disease to the Southeast; the Spanish founded St. Augustine (1565) and missions and demanded Native labor and tribute; English colonists at Roanoke (1585–1587) depended on Native food supplies, and relations turned violent; trade brought metal tools and other European goods into Native economies; Spanish rule in New Mexico after 1598 met resistance at Acoma (1599).',
+            keywords: ['disease', 'smallpox', 'measles', 'epidemic', 'population', 'de soto', 'soto', 'st. augustine', 'saint augustine', 'mission', 'convert', 'encomienda', 'labor', 'tribute', 'roanoke', 'trade', 'metal', 'acoma', 'new mexico', 'violence', 'war', 'columbian exchange'],
+          },
+        ],
+        sampleAnswer: 'Contact brought epidemic diseases. Native peoples had no immunity to smallpox and measles, which spread from European explorers and colonists and killed large numbers of people. The deaths weakened villages near Roanoke, disrupted farming and leadership, and made it harder for Native societies to resist later colonization.',
+      },
+    ],
+    totalPoints: 3,
+    timeRecommendation: '~13 minutes',
+    calculatorAllowed: false,
+  },
 ]
 
 /* ------------------------------------------------------------------ */
@@ -543,6 +907,47 @@ Evaluate the extent to which migration changed American society in the period fr
 **Restriction and reopening:** Migration also produced lasting restrictions. Chinese workers helped build the transcontinental railroad, but the Chinese Exclusion Act (1882) barred most Chinese immigration, the first major federal law to bar immigrants by nationality. The Immigration Act of 1924 set national-origins quotas that sharply cut immigration from southern and eastern Europe. In contrast, the Immigration and Nationality Act of 1965 ended the national-origins system, leading to large new migrations from Asia and Latin America.
 
 **Internal migration and complexity:** The Great Migration of Black southerners to cities like Chicago and New York after 1915 created the Harlem Renaissance and new Black political power in the North. However, migrants met redlining and segregated housing, so migration changed where African Americans lived more than it ended discrimination. Similarly, the Bracero Program (1942) brought Mexican workers when farms needed labor but gave them few rights. Migration therefore transformed American society, but the persistence of nativism and racial exclusion qualifies that transformation.`,
+      },
+    ],
+    totalPoints: 6,
+    timeRecommendation: '40 minutes',
+    calculatorAllowed: false,
+  },
+  {
+    id: 'apush-leq-3',
+    type: 'leq',
+    unit: 8,
+    title: 'LEQ: Movements for Civil Rights, 1945–1980',
+    prompt: LEQ_DIRECTIONS + `
+
+**Prompt:** In the decades after the Second World War, African Americans led a mass movement against segregation and the denial of voting rights. Their example and their methods were taken up by women, Mexican Americans, American Indians, gay and lesbian Americans, and others who sought equal treatment. These movements won court rulings and new federal laws, and they also met strong resistance.
+
+Evaluate the extent to which movements for civil rights changed American society in the period from 1945 to 1980.
+
+*You may focus on one or more of the developments in the prompt; you are not expected to address the entire period.*`,
+    parts: [
+      {
+        label: 'Essay',
+        prompt: 'Write your long essay in response to the prompt above. When you grade it, check your essay against each row of the 6-point rubric.',
+        maxPoints: 6,
+        rubric: leqRubric({
+          thesisKeywords: ['to a great extent', 'to a large extent', 'to a limited extent', 'to some extent', 'largely', 'primarily', 'although', 'transformed'],
+          context: 'the Jim Crow system of segregation and disfranchisement in the South, upheld by Plessy v. Ferguson (1896); the Great Migration of Black southerners to northern and western cities; the Second World War, including the "Double V" campaign, A. Philip Randolph\'s planned march on Washington, and Executive Order 8802 (1941); the Cold War, which made segregation an embarrassment to a nation claiming to lead the "free world."',
+          contextKeywords: ['jim crow', 'plessy', 'separate but equal', 'great migration', 'double v', 'world war ii', 'second world war', 'randolph', 'executive order 8802', 'cold war', 'reconstruction', 'fourteenth amendment', 'naacp'],
+          evidence: 'the desegregation of the armed forces (Executive Order 9981, 1948); Brown v. Board of Education (1954); the Montgomery bus boycott (1955–1956); the Little Rock crisis (1957); the Greensboro sit-ins (1960) and the Freedom Rides (1961); the Birmingham campaign and the March on Washington (1963); the Civil Rights Act of 1964; Selma and the Voting Rights Act of 1965; the Fair Housing Act (1968); Black Power; the National Organization for Women (1966), Title IX (1972), and the Equal Rights Amendment; Cesar Chavez and the United Farm Workers; the occupation of Alcatraz by Indians of All Tribes (1969–1971) and the American Indian Movement at Wounded Knee (1973); the Stonewall uprising (1969).',
+          evidenceKeywords: ['executive order 9981', 'brown v. board', 'brown v board', 'montgomery', 'rosa parks', 'little rock', 'sit-in', 'greensboro', 'freedom rides', 'freedom riders', 'birmingham', 'march on washington', 'martin luther king', 'civil rights act', 'selma', 'voting rights act', 'sncc', 'freedom summer'],
+          supportKeywords: ['fair housing act', 'black power', 'malcolm x', 'black panther', 'watts', 'national organization for women', 'feminine mystique', 'title ix', 'equal rights amendment', 'roe v. wade', 'chavez', 'united farm workers', 'american indian movement', 'alcatraz', 'wounded knee', 'stonewall', 'busing', 'milliken', 'bakke', 'affirmative action', 'southern manifesto', 'massive resistance'],
+          complexity: 'distinguishing legal and political change (the end of legal segregation, Black voting in the South) from slower economic change (poverty, housing, and school segregation in northern cities); explaining how the Black freedom movement served as a model for other movements; weighing the reaction against these movements (massive resistance, opposition to busing, the defeat of the Equal Rights Amendment).',
+        }),
+        sampleAnswer: `**Thesis:** Between 1945 and 1980, movements for civil rights changed American society to a great extent in law and politics: they ended legal segregation, restored voting rights to Black southerners, and gave other groups a model for demanding equality. However, they changed economic inequality and patterns of housing and schooling far less, and they produced a strong political reaction.
+
+**Contextualization:** Since the end of Reconstruction, southern states had enforced Jim Crow segregation, which the Supreme Court approved in Plessy v. Ferguson (1896), and had kept most Black citizens from voting through poll taxes, literacy tests, and violence. The Second World War raised expectations of change. Black Americans fought for a "Double V," victory over fascism abroad and over racism at home, and the Great Migration gave Black voters new influence in northern cities. During the Cold War, segregation also damaged the image of a nation that claimed to lead the free world.
+
+**Legal and political change:** The movement first won in the courts. In Brown v. Board of Education (1954), the Supreme Court ruled that segregated public schools were unconstitutional. Because court rulings alone changed little in the South, activists turned to mass protest. The Montgomery bus boycott (1955–1956) and the Greensboro sit-ins (1960) showed that nonviolent direct action could force change, and the televised violence against demonstrators in Birmingham in 1963 built national support for a federal law. As a result, Congress passed the Civil Rights Act of 1964, which banned segregation in public accommodations and discrimination in employment. After the Selma marches, the Voting Rights Act of 1965 suspended literacy tests and sent federal examiners to the South. In Mississippi, the share of eligible Black citizens registered to vote rose from under 10 percent to about 60 percent within a few years, and Black southerners began to win public office.
+
+**A model for other movements:** The Black freedom movement led to wider change because other groups adopted its goals and methods. The National Organization for Women (1966) used the Civil Rights Act's ban on sex discrimination, and Title IX (1972) opened school programs to women. Cesar Chavez and the United Farm Workers used boycotts and marches to win contracts for mostly Mexican American farm workers, and Native activists occupied Alcatraz (1969–1971), and the American Indian Movement occupied Wounded Knee (1973), to demand that the government honor its treaties.
+
+**Complexity:** These changes had clear limits. The laws of 1964 and 1965 did not end poverty or residential segregation, as the Watts uprising of 1965 showed, and leaders of the Black Power movement argued that legal equality without economic power was not enough. When courts ordered busing to integrate northern schools, white parents in cities such as Boston protested, and in Milliken v. Bradley (1974) the Supreme Court limited busing between cities and suburbs. Similarly, the Equal Rights Amendment was never ratified. Civil rights movements therefore transformed American law and politics, but the persistence of economic inequality and the rise of a conservative reaction qualify how far they changed American society.`,
       },
     ],
     totalPoints: 6,
@@ -865,6 +1270,102 @@ const dbqFRQs: USHistoryFRQ[] = [
 **Continuity:** Supporters of empire justified it with familiar arguments. Beveridge (Doc 2) pointed out that "we govern the Indians without their consent," linking overseas rule to a century of continental conquest. Because he was a Republican campaign speaker addressing a rally during the 1898 elections, his purpose was to make empire sound like a natural continuation of American history. Kipling (Doc 3), writing as a British imperialist, urged Americans to join an Anglo-Saxon civilizing mission, which shows that U.S. expansion was also part of a transatlantic imperial culture. The Anti-Imperialist League (Doc 4) also appealed to tradition, invoking "the land of Washington and Lincoln" and the consent of the governed. In other words, both sides claimed that the past was on their side.
 
 **Complexity:** The real change lay in method rather than motive. Earlier expansion had added territories that were expected to become states, while the Insular Cases (1901) ruled that the Constitution did not fully apply to the new possessions. The shift from settlement and statehood to colonial rule and intervention marks 1898–1904 as a turning point, even though the drive for land, markets, and security was continuous with the past.`,
+      },
+    ],
+    totalPoints: 7,
+    timeRecommendation: '60 minutes (incl. 15-min reading period)',
+    calculatorAllowed: false,
+  },
+  {
+    id: 'apush-dbq-4',
+    type: 'dbq' as const,
+    unit: 4,
+    title: 'DBQ: The Expansion of Democracy, 1820–1848',
+    prompt: DBQ_DIRECTIONS + `
+
+**Question:** Evaluate the extent to which political democracy expanded in the United States in the period from 1820 to 1848.
+
+---
+
+**Document 1**
+
+*Source: James Kent, chancellor (the highest judge of New York's Court of Chancery), speech to the New York constitutional convention against a proposal to end the property requirement for voting for state senators, 1821.*
+
+> "The apprehended danger from the experiment of universal suffrage applied to the whole legislative department, is no dream of the imagination. It is too mighty an excitement for the moral constitution of men to endure. The tendency of universal suffrage, is to jeopardize the rights of property, and the principles of liberty. There is a constant tendency in human society, and the history of every age proves it; there is a tendency in the poor to covet and to share the plunder of the rich; in the debtor to relax or avoid the obligation of contracts . . ."
+
+---
+
+**Document 2**
+
+*Source: Margaret Bayard Smith, Washington writer and hostess, family letter describing the public reception at the White House after the inauguration of President Andrew Jackson, March 11, 1829. First published in 1906.*
+
+> "But what a scene did we witness! . . . No arrangements had been made no police officers placed on duty and the whole house had been inundated by the rabble mob. . . . Ladies and gentlemen, only had been expected at this Levee, not the people en masse. But it was the People's day, and the People's President and the People would rule. God grant that one day or other, the People, do not put down all rule and rulers."
+
+---
+
+**Document 3**
+
+*Source: President Andrew Jackson, first annual message to Congress, December 8, 1829.*
+
+> "The duties of all public officers are, or at least admit of being made, so plain and simple that men of intelligence may readily qualify themselves for their performance; and I can not but believe that more is lost by the long continuance of men in office than is generally to be gained by their experience."
+
+---
+
+**Document 4**
+
+*Source: Address of the Committee and Council of the Cherokee Nation to the people of the United States, July 1830, written after Congress passed the Indian Removal Act.*
+
+> "We wish to remain on the land of our fathers. We have a perfect and original right to remain without interruption or molestation. The treaties with us, and laws of the United States made in pursuance of treaties, guaranty our residence and our privileges, and secure us against intruders. Our only request is, that these treaties may be fulfilled, and these laws executed."
+
+---
+
+**Document 5**
+
+*Source: President Andrew Jackson, message to the Senate vetoing the bill to recharter the Second Bank of the United States, July 10, 1832.*
+
+> "It is to be regretted that the rich and powerful too often bend the acts of government to their selfish purposes. Distinctions in society will always exist under every just government. Equality of talents, of education, or of wealth can not be produced by human institutions. . . . [B]ut when the laws undertake to add to these natural and just advantages artificial distinctions, to grant titles, gratuities, and exclusive privileges, to make the rich richer and the potent more powerful, the humble members of society . . . have a right to complain of the injustice of their Government."
+
+---
+
+**Document 6**
+
+*Source:* Appeal of Forty Thousand Citizens, Threatened with Disfranchisement, to the People of Pennsylvania, *written by a committee of Black Philadelphians led by Robert Purvis, 1838. A state convention had just proposed a new constitution that limited voting to "white freemen."*
+
+> "We appeal to you from the decision of the 'Reform Convention,' which has stripped us of a right peaceably enjoyed during forty-seven years under the Constitution of this commonwealth. . . . Was it made the business of the Convention to deny 'that all men are born equally free,' by making political rights depend upon the skin in which a man is born? . . . When you have taken from an individual his right to vote, you have made the government, in regard to him, a mere despotism . . ."
+
+---
+
+**Document 7**
+
+*Source: Declaration of Sentiments, adopted by the women's rights convention at Seneca Falls, New York, July 1848.*
+
+> "We hold these truths to be self-evident: that all men and women are created equal . . .
+>
+> He [man] has never permitted her [woman] to exercise her inalienable right to the elective franchise.
+>
+> He has compelled her to submit to laws, in the formation of which she had no voice."`,
+    parts: [
+      {
+        label: 'Essay',
+        prompt: 'Write your DBQ essay in response to the question above. When you grade it, check your essay against each row of the 7-point rubric.',
+        maxPoints: 7,
+        rubric: dbqRubric({
+          thesisKeywords: ['although', 'while', 'expanded', 'limited', 'excluded', 'white men', 'extent', 'but'],
+          context: 'the property requirements for voting that most of the original states kept after the Revolution; new western states such as Indiana (1816), Illinois (1818), and Alabama (1819) entering the Union with voting open to nearly all white men; the market revolution and the growth of a class of wage earners without land; the Panic of 1819 and popular anger at banks; the collapse of the Federalist Party and the disputed election of 1824 (the "corrupt bargain").',
+          contextKeywords: ['property requirement', 'property qualification', 'Revolution', 'western states', 'market revolution', 'Panic of 1819', 'Federalist', 'Era of Good Feelings', 'corrupt bargain', '1824', 'War of 1812', 'Missouri Compromise'],
+          outside: 'the New York constitution of 1821, which ended the freehold requirement for white men but kept a $250 requirement for Black men; the election of 1828 and the sharp rise in voter turnout; national nominating conventions replacing the caucus (1831–1832); the spoils system; Worcester v. Georgia (1832) and the Trail of Tears (1838–1839); the Whig Party and the "log cabin" campaign of 1840; the Dorr Rebellion in Rhode Island (1842); the gag rule on antislavery petitions (1836–1844); the Nullification Crisis (1832–1833).',
+          outsideKeywords: ['1828', 'turnout', 'nominating convention', 'caucus', 'spoils system', 'Worcester', 'Trail of Tears', 'Whig', 'log cabin', '1840', 'Dorr', 'gag rule', 'Nullification', 'Tocqueville', 'Second Great Awakening', '$250', 'Kitchen Cabinet'],
+          complexity: 'showing that the same reforms that widened the vote for white men narrowed it for free Black men (Docs 1, 6); distinguishing wider participation (voting, office holding, parties) from the question of who counted as part of "the people" (Docs 4, 6, 7); explaining how those left out used democratic language to make their own claims; comparing the views of supporters and critics of "the rule of the people" (Docs 1, 2, 3, 5).',
+        }),
+        sampleAnswer: `**Thesis:** Between 1820 and 1848, political democracy expanded greatly for white men, who gained the vote without owning property, new access to public office, and parties that competed for their support. Yet this expansion was defined by race and sex: free Black men lost voting rights, Native nations were removed, and women remained outside politics, so democracy grew wider and more exclusive at the same time.
+
+**Contextualization:** After the Revolution, most states allowed only men who owned property or paid taxes to vote, on the theory that only independent men could be trusted with power. That system weakened after the War of 1812. New western states such as Indiana, Illinois, and Alabama entered the Union with voting open to nearly all white men, and the market revolution created a growing class of wage earners who owned no land. The Panic of 1819 turned many of them against banks and the "moneyed" men who seemed to control government.
+
+**Expansion for white men:** The old order did not give way quietly. At New York's convention in 1821, Chancellor Kent (Doc 1) warned that universal suffrage would "jeopardize the rights of property" because the poor would "share the plunder of the rich." As one of the state's highest judges speaking to delegates who were about to vote, his purpose was to keep at least the state senate in the hands of landowners. He lost: the convention ended the freehold requirement for white men. Beyond the documents, voter turnout roughly doubled between the elections of 1824 and 1828, when Andrew Jackson won as the candidate of the "common man." Jackson then turned democratic feeling into policy. In his first annual message (Doc 3) he claimed that the duties of public office were "so plain and simple" that any intelligent man could perform them, which justified rotation in office. In the Bank veto (Doc 5) he attacked laws that "make the rich richer and the potent more powerful." Because the veto was issued in an election year and was meant to be read by voters as much as by senators, its language of "the humble members of society" was a campaign appeal as well as a constitutional argument. Margaret Bayard Smith (Doc 2), a member of Washington's older elite writing privately to her family, saw the same change with alarm: she admitted that "the People would rule" but feared they would "put down all rule and rulers."
+
+**Limits and exclusions:** The "people" who now ruled were white men. In Pennsylvania, the so-called "Reform Convention" (Doc 6) took away a right that Black men had held for "forty-seven years" by adding the word "white" to the voting clause. New York's 1821 constitution did something similar, keeping a $250 property requirement for Black voters only. The Cherokee (Doc 4) asked only that treaties "be fulfilled" and laws "executed," but a government that answered to white voters in Georgia chose removal, and the result was the Trail of Tears. Women had no vote at all, and at Seneca Falls (Doc 7) they listed the denial of the "elective franchise" first among their grievances.
+
+**Complexity:** The expansion and the exclusions were connected. As property stopped being the test for voting, race and sex became the test, so the same conventions that enfranchised poor white men disfranchised Black men. At the same time, the documents show that democratic ideas could not be kept inside those limits. The Pennsylvania appeal quoted the state's own promise that "all men are born equally free," and the Declaration of Sentiments rewrote the Declaration of Independence to include women. Although neither group won the vote in this period, their arguments show that the democracy of the Jacksonian era gave later reformers the language they would use to widen it.`,
       },
     ],
     totalPoints: 7,

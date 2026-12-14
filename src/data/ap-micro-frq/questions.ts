@@ -274,6 +274,84 @@ const longFRQs: MicroFRQ[] = [
     totalPoints: 10,
     timeRecommendation: "~25 minutes",
     calculatorAllowed: false,
+  },
+  {
+    id: "micro-long-5",
+    type: 'long' as const,
+    unit: 1,
+    title: "Production Possibilities, Comparative Advantage, and Gains from Trade",
+    prompt: "Two countries, Alba and Brin, have the same amount of resources and produce only two goods: wheat and cloth. Using all of its resources, Alba can produce either 120 units of wheat or 60 units of cloth per day. Using all of its resources, Brin can produce either 40 units of wheat or 40 units of cloth per day. Each country's opportunity costs are constant, and all resources are fully employed unless stated otherwise.",
+    parts: [
+      {
+        label: "(a)",
+        prompt: "Draw a correctly labeled graph of Alba's production possibilities curve (PPC) with wheat on the vertical axis and cloth on the horizontal axis. Label the numerical value of each intercept. Label as point X a combination of wheat and cloth that shows Alba using its resources inefficiently.",
+        maxPoints: 2,
+        rubric: [
+          { points: 1, description: "Axes labeled wheat (vertical) and cloth (horizontal) with a straight, downward-sloping PPC from 120 units of wheat to 60 units of cloth", keywords: ["wheat", "cloth", "straight line", "linear", "downward sloping", "120", "60", "intercepts", "PPC"] },
+          { points: 1, description: "Point X is labeled INSIDE (below and to the left of) the PPC", keywords: ["point X", "inside the PPC", "inside the curve", "below the PPC", "inefficient", "unemployed resources"] }
+        ],
+        sampleAnswer: "Graph: wheat on the vertical axis and cloth on the horizontal axis. Alba's PPC is a straight, downward-sloping line from 120 units of wheat on the vertical axis to 60 units of cloth on the horizontal axis. It is a straight line because the opportunity cost is constant. Point X is any point inside the PPC, for example 40 units of wheat and 20 units of cloth, because Alba could produce more of both goods with the resources it has.",
+      },
+      {
+        label: "(b)",
+        prompt: "Which country has the absolute advantage in producing cloth? Explain.",
+        maxPoints: 1,
+        rubric: [
+          { points: 1, description: "ALBA: with the same amount of resources, Alba can produce more cloth than Brin (60 units vs. 40 units)", keywords: ["Alba", "absolute advantage", "60 > 40", "more cloth", "same resources", "60 vs 40"] }
+        ],
+        sampleAnswer: "Alba has the absolute advantage in cloth. Using the same amount of resources, Alba can produce 60 units of cloth per day and Brin can produce only 40 units.",
+      },
+      {
+        label: "(c)",
+        prompt: "Calculate the opportunity cost of producing 1 unit of cloth in (i) Alba and (ii) Brin. Show your work.",
+        maxPoints: 2,
+        rubric: [
+          { points: 1, description: "Alba: 120 wheat / 60 cloth = 2 units of wheat per unit of cloth", keywords: ["120/60", "2 wheat", "2 units of wheat", "Alba"] },
+          { points: 1, description: "Brin: 40 wheat / 40 cloth = 1 unit of wheat per unit of cloth", keywords: ["40/40", "1 wheat", "1 unit of wheat", "Brin"] }
+        ],
+        sampleAnswer: "(i) Alba gives up 120 units of wheat to produce 60 units of cloth, so 1 unit of cloth costs 120/60 = 2 units of wheat.\n\n(ii) Brin gives up 40 units of wheat to produce 40 units of cloth, so 1 unit of cloth costs 40/40 = 1 unit of wheat.",
+      },
+      {
+        label: "(d)",
+        prompt: "Which country has the comparative advantage in producing wheat? Explain using opportunity costs.",
+        maxPoints: 1,
+        rubric: [
+          { points: 1, description: "ALBA: its opportunity cost of 1 unit of wheat is 1/2 unit of cloth, which is lower than Brin's opportunity cost of 1 unit of wheat (1 unit of cloth)", keywords: ["Alba", "comparative advantage", "lower opportunity cost", "1/2 cloth", "0.5 cloth", "half a unit of cloth", "1/2 < 1"] }
+        ],
+        sampleAnswer: "Alba has the comparative advantage in wheat. Producing 1 unit of wheat costs Alba 60/120 = 1/2 unit of cloth, and it costs Brin 40/40 = 1 unit of cloth. Alba gives up less cloth for each unit of wheat, so Alba has the lower opportunity cost.",
+      },
+      {
+        label: "(e)",
+        prompt: "Suppose the two countries specialize according to comparative advantage and agree to trade 1 unit of cloth for 1.5 units of wheat. Will both countries benefit from trading at these terms? Explain.",
+        maxPoints: 1,
+        rubric: [
+          { points: 1, description: "YES: 1.5 units of wheat per unit of cloth lies between the two opportunity costs (1 and 2 units of wheat). Alba buys cloth for less than its own cost of 2 wheat, and Brin sells cloth for more than its own cost of 1 wheat", keywords: ["yes", "between 1 and 2", "between the opportunity costs", "1.5 < 2", "1.5 > 1", "both benefit", "mutually beneficial"] }
+        ],
+        sampleAnswer: "Yes. The terms of trade, 1.5 units of wheat for 1 unit of cloth, fall between the two countries' opportunity costs of cloth (1 unit of wheat in Brin and 2 units of wheat in Alba). Alba gets a unit of cloth for 1.5 units of wheat instead of the 2 units of wheat it would give up to make the cloth itself. Brin receives 1.5 units of wheat for a unit of cloth that costs it only 1 unit of wheat to make.",
+      },
+      {
+        label: "(f)",
+        prompt: "Suppose each country completely specializes in the good in which it has the comparative advantage, and Alba then trades 45 units of wheat to Brin for 30 units of cloth. (i) Calculate the quantities of wheat and cloth that Alba consumes after the trade. (ii) Is this combination inside, on, or outside Alba's PPC? Explain using numbers.",
+        maxPoints: 2,
+        rubric: [
+          { points: 1, description: "Alba produces 120 wheat and 0 cloth, then consumes 120 − 45 = 75 units of wheat and 30 units of cloth", keywords: ["75 wheat", "30 cloth", "120 - 45", "120 − 45", "75 units of wheat"] },
+          { points: 1, description: "OUTSIDE the PPC: producing 30 cloth on its own would leave Alba only 120 − 2(30) = 60 units of wheat, and 75 > 60", keywords: ["outside", "beyond", "unattainable without trade", "60 wheat", "75 > 60", "120 - 60"] }
+        ],
+        sampleAnswer: "(i) Alba specializes in wheat and produces 120 units of wheat and 0 units of cloth. After trading away 45 units of wheat for 30 units of cloth, Alba consumes 120 − 45 = 75 units of wheat and 30 units of cloth.\n\n(ii) Outside the PPC. Without trade, producing 30 units of cloth costs Alba 2 × 30 = 60 units of wheat, leaving 120 − 60 = 60 units of wheat. With trade Alba has 75 units of wheat along with the 30 units of cloth, and 75 > 60, so the combination lies beyond Alba's PPC.",
+      },
+      {
+        label: "(g)",
+        prompt: "Return to the original production numbers. Now suppose a new technology doubles the amount of wheat Brin can produce with its resources, and the amount of cloth Brin can produce does not change. Calculate Brin's new opportunity cost of producing 1 unit of cloth, and explain whether the two countries can still gain from specialization and trade.",
+        maxPoints: 1,
+        rubric: [
+          { points: 1, description: "Brin's new opportunity cost of 1 cloth = 80 wheat / 40 cloth = 2 units of wheat, the same as Alba's, so neither country has a comparative advantage and there are NO gains from specialization and trade", keywords: ["80/40", "2 wheat", "2 units of wheat", "same opportunity cost", "equal opportunity costs", "no comparative advantage", "no gains from trade"] }
+        ],
+        sampleAnswer: "Brin can now produce either 80 units of wheat or 40 units of cloth, so 1 unit of cloth costs 80/40 = 2 units of wheat. That is the same as Alba's opportunity cost of 2 units of wheat. Because the opportunity costs are equal, neither country has a comparative advantage, and the countries can no longer gain from specialization and trade.",
+      }
+    ],
+    totalPoints: 10,
+    timeRecommendation: "~25 minutes",
+    calculatorAllowed: false,
   }
 ]
 
@@ -468,6 +546,169 @@ const shortFRQs: MicroFRQ[] = [
           { points: 1, description: "New Nash equilibrium: (HIGH, HIGH) with payoffs (\\$50M, \\$50M)", keywords: ["(high, high)", "high, high", "both choose high", "both high"] }
         ],
         sampleAnswer: "New payoffs (Skyway, Highflyer): HIGH/HIGH (50, 50); HIGH/LOW (10, 45); LOW/HIGH (45, 10); LOW/LOW (5, 5).\n\n(i) Yes. HIGH is now Skyway's dominant strategy: 50 > 45 if Highflyer plays HIGH, and 10 > 5 if Highflyer plays LOW.\n\n(ii) The game is symmetric, so HIGH is also Highflyer's dominant strategy. The new Nash equilibrium is (HIGH, HIGH) with \\$50 million each.",
+      }
+    ],
+    totalPoints: 5,
+    timeRecommendation: "~12 minutes",
+    calculatorAllowed: false,
+  },
+  {
+    id: "micro-short-5",
+    type: 'short' as const,
+    unit: 1,
+    title: "Marginal Analysis and Utility Maximization",
+    prompt: "Maya spends her entire weekly snack budget of \\$20 on tacos and smoothies. The price of a taco is \\$4 and the price of a smoothie is \\$2. The table shows the marginal utility, in utils, that Maya receives from each taco and each smoothie.\n\n| Quantity | Marginal utility of tacos | Marginal utility of smoothies |\n|--|---|---|\n| 1st | 40 | 24 |\n| 2nd | 32 | 20 |\n| 3rd | 24 | 16 |\n| 4th | 16 | 12 |\n| 5th | 8 | 8 |\n| 6th | 4 | 4 |",
+    parts: [
+      {
+        label: "(a)",
+        prompt: "Calculate Maya's total utility from consuming 3 tacos. Show your work.",
+        maxPoints: 1,
+        rubric: [
+          { points: 1, description: "Total utility = 40 + 32 + 24 = 96 utils", keywords: ["96", "96 utils", "40 + 32 + 24"] }
+        ],
+        sampleAnswer: "Total utility is the sum of the marginal utilities: 40 + 32 + 24 = 96 utils.",
+      },
+      {
+        label: "(b)",
+        prompt: "Maya is currently buying 4 tacos and 2 smoothies. Calculate the marginal utility per dollar of the 4th taco and of the 2nd smoothie. Show your work.",
+        maxPoints: 1,
+        rubric: [
+          { points: 1, description: "4th taco: 16/\\$4 = 4 utils per dollar; 2nd smoothie: 20/\\$2 = 10 utils per dollar", keywords: ["16/4", "4 utils per dollar", "20/2", "10 utils per dollar", "MU/P"] }
+        ],
+        sampleAnswer: "4th taco: 16 utils / \\$4 = 4 utils per dollar. 2nd smoothie: 20 utils / \\$2 = 10 utils per dollar.",
+      },
+      {
+        label: "(c)",
+        prompt: "Is Maya maximizing her utility by buying 4 tacos and 2 smoothies? If not, state which good she should buy more of. Explain using marginal analysis.",
+        maxPoints: 1,
+        rubric: [
+          { points: 1, description: "NO: the marginal utility per dollar of smoothies (10) is greater than that of tacos (4), so she should buy more smoothies and fewer tacos", keywords: ["no", "not maximizing", "10 > 4", "more smoothies", "fewer tacos", "marginal utility per dollar", "MU/P"] }
+        ],
+        sampleAnswer: "No. The last dollar spent on smoothies gives 10 utils and the last dollar spent on tacos gives only 4 utils. Moving spending from tacos to smoothies raises her total utility, so she should buy more smoothies and fewer tacos.",
+      },
+      {
+        label: "(d)",
+        prompt: "Identify the utility-maximizing combination of tacos and smoothies for Maya with her \\$20 budget. Show that the combination satisfies the utility-maximizing rule and uses the whole budget.",
+        maxPoints: 1,
+        rubric: [
+          { points: 1, description: "3 tacos and 4 smoothies: MU/P of the 3rd taco = 24/\\$4 = 6 and MU/P of the 4th smoothie = 12/\\$2 = 6; spending = 3(\\$4) + 4(\\$2) = \\$20", keywords: ["3 tacos", "4 smoothies", "24/4", "12/2", "6 = 6", "equal marginal utility per dollar", "$20"] }
+        ],
+        sampleAnswer: "3 tacos and 4 smoothies. The marginal utility per dollar of the 3rd taco is 24/\\$4 = 6, and the marginal utility per dollar of the 4th smoothie is 12/\\$2 = 6, so the two are equal. Spending is 3 × \\$4 + 4 × \\$2 = \\$12 + \\$8 = \\$20, which uses the whole budget.",
+      },
+      {
+        label: "(e)",
+        prompt: "Suppose Maya's budget increases to \\$26 and the prices do not change. Identify her new utility-maximizing combination of tacos and smoothies. Explain.",
+        maxPoints: 1,
+        rubric: [
+          { points: 1, description: "4 tacos and 5 smoothies: MU/P of the 4th taco = 16/\\$4 = 4 and MU/P of the 5th smoothie = 8/\\$2 = 4; spending = 4(\\$4) + 5(\\$2) = \\$26", keywords: ["4 tacos", "5 smoothies", "16/4", "8/2", "4 = 4", "$26"] }
+        ],
+        sampleAnswer: "4 tacos and 5 smoothies. With the extra \\$6 she buys the 4th taco (16/\\$4 = 4 utils per dollar) and the 5th smoothie (8/\\$2 = 4 utils per dollar). The marginal utility per dollar is again equal for the two goods, and spending is 4 × \\$4 + 5 × \\$2 = \\$16 + \\$10 = \\$26.",
+      }
+    ],
+    totalPoints: 5,
+    timeRecommendation: "~12 minutes",
+    calculatorAllowed: false,
+  },
+  {
+    id: "micro-short-6",
+    type: 'short' as const,
+    unit: 3,
+    title: "Short-Run Production and Costs",
+    prompt: "Crumb and Co. is a bakery that produces cakes. In the short run its only fixed cost is \\$120 per day for equipment, and labor is its only variable input. Each worker is paid \\$60 per day. The table shows the bakery's total output per day at each quantity of labor.\n\n| Number of workers | Total output (cakes per day) |\n|--|---|\n| 0 | 0 |\n| 1 | 8 |\n| 2 | 20 |\n| 3 | 30 |\n| 4 | 36 |\n| 5 | 40 |",
+    parts: [
+      {
+        label: "(a)",
+        prompt: "Calculate the marginal product of the 3rd worker. Show your work.",
+        maxPoints: 1,
+        rubric: [
+          { points: 1, description: "Marginal product = 30 − 20 = 10 cakes", keywords: ["10 cakes", "30 - 20", "30 − 20", "marginal product"] }
+        ],
+        sampleAnswer: "Marginal product of the 3rd worker = change in total output = 30 − 20 = 10 cakes per day.",
+      },
+      {
+        label: "(b)",
+        prompt: "With the hiring of which worker do diminishing marginal returns begin? Explain using numbers from the table.",
+        maxPoints: 1,
+        rubric: [
+          { points: 1, description: "The 3RD worker: marginal product falls from 12 cakes (2nd worker) to 10 cakes (3rd worker)", keywords: ["3rd worker", "third worker", "marginal product falls", "12 to 10", "diminishing marginal returns"] }
+        ],
+        sampleAnswer: "With the 3rd worker. The marginal products are 8, 12, 10, 6, and 4 cakes. Marginal product rises from 8 to 12 with the 2nd worker and first falls, from 12 to 10, when the 3rd worker is hired.",
+      },
+      {
+        label: "(c)",
+        prompt: "Calculate the average total cost of producing 20 cakes per day. Show your work.",
+        maxPoints: 1,
+        rubric: [
+          { points: 1, description: "Total cost = \\$120 + 2(\\$60) = \\$240; ATC = \\$240/20 = \\$12 per cake", keywords: ["$240", "240/20", "$12", "ATC = $12", "$120 + $120"] }
+        ],
+        sampleAnswer: "Producing 20 cakes takes 2 workers. Total cost = fixed cost + variable cost = \\$120 + 2 × \\$60 = \\$240. Average total cost = \\$240 / 20 = \\$12 per cake.",
+      },
+      {
+        label: "(d)",
+        prompt: "Calculate the marginal cost per cake when the bakery increases output from 30 cakes to 36 cakes per day. Show your work.",
+        maxPoints: 1,
+        rubric: [
+          { points: 1, description: "Marginal cost = change in total cost / change in output = \\$60 / 6 = \\$10 per cake", keywords: ["$60/6", "60/6", "$10", "MC = $10", "change in total cost"] }
+        ],
+        sampleAnswer: "Going from 30 to 36 cakes requires hiring the 4th worker, which adds \\$60 to total cost (from \\$300 to \\$360) and 6 cakes to output. Marginal cost = \\$60 / 6 = \\$10 per cake.",
+      },
+      {
+        label: "(e)",
+        prompt: "The marginal cost per cake is higher for the cakes added by the 4th worker than for the cakes added by the 3rd worker. Explain why, using the marginal products of the two workers.",
+        maxPoints: 1,
+        rubric: [
+          { points: 1, description: "Each worker costs the same \\$60, but the 4th worker adds fewer cakes (6) than the 3rd worker (10), so the cost per additional cake rises (\\$60/10 = \\$6 to \\$60/6 = \\$10): marginal cost rises as marginal product falls", keywords: ["marginal product falls", "diminishing marginal returns", "fewer cakes", "6 vs 10", "same wage", "$6", "$10", "inverse relationship"] }
+        ],
+        sampleAnswer: "Both workers are paid \\$60, but because of diminishing marginal returns the 4th worker adds only 6 cakes while the 3rd worker adds 10 cakes. The same \\$60 is spread over fewer additional cakes, so marginal cost rises from \\$60/10 = \\$6 per cake to \\$60/6 = \\$10 per cake. Marginal cost rises when marginal product falls.",
+      }
+    ],
+    totalPoints: 5,
+    timeRecommendation: "~12 minutes",
+    calculatorAllowed: false,
+  },
+  {
+    id: "micro-short-7",
+    type: 'short' as const,
+    unit: 5,
+    title: "Hiring Labor in a Perfectly Competitive Factor Market",
+    prompt: "Harvest Hill Orchard sells apples in a perfectly competitive product market at a price of \\$5 per crate. It hires apple pickers in a perfectly competitive labor market at a wage of \\$50 per worker per day. Labor is the orchard's only variable input. The table shows the orchard's total output per day at each quantity of labor.\n\n| Number of workers | Total output (crates per day) |\n|--|---|\n| 0 | 0 |\n| 1 | 20 |\n| 2 | 38 |\n| 3 | 53 |\n| 4 | 65 |\n| 5 | 74 |\n| 6 | 80 |",
+    parts: [
+      {
+        label: "(a)",
+        prompt: "Calculate the marginal revenue product of the 3rd worker. Show your work.",
+        maxPoints: 1,
+        rubric: [
+          { points: 1, description: "Marginal product = 53 − 38 = 15 crates; MRP = 15 × \\$5 = \\$75", keywords: ["15 crates", "53 - 38", "53 − 38", "15 × $5", "$75", "MRP = $75"] }
+        ],
+        sampleAnswer: "Marginal product of the 3rd worker = 53 − 38 = 15 crates. Marginal revenue product = marginal product × price = 15 × \\$5 = \\$75 per day.",
+      },
+      {
+        label: "(b)",
+        prompt: "How many workers should the orchard hire to maximize profit? Explain using marginal analysis.",
+        maxPoints: 1,
+        rubric: [
+          { points: 1, description: "4 workers: the MRP of the 4th worker (12 × \\$5 = \\$60) is greater than the wage of \\$50, but the MRP of the 5th worker (9 × \\$5 = \\$45) is less than the wage", keywords: ["4 workers", "four workers", "$60 > $50", "$45 < $50", "MRP", "MRC", "marginal resource cost", "wage"] }
+        ],
+        sampleAnswer: "4 workers. The orchard hires each worker whose marginal revenue product is at least as large as the marginal resource cost, which is the \\$50 wage. The marginal revenue products are \\$100, \\$90, \\$75, \\$60, \\$45, and \\$30. The 4th worker adds \\$60 of revenue and costs \\$50, so hiring that worker adds to profit. The 5th worker would add only \\$45 of revenue and cost \\$50, so hiring that worker would lower profit.",
+      },
+      {
+        label: "(c)",
+        prompt: "Draw correctly labeled side-by-side graphs of the labor market for apple pickers and of Harvest Hill Orchard. Show the market wage of \\$50 on both graphs, and on the orchard's graph show the profit-maximizing quantity of labor, labeled L*.",
+        maxPoints: 2,
+        rubric: [
+          { points: 1, description: "Labor market graph: wage on the vertical axis and quantity of labor on the horizontal axis, downward-sloping labor demand and upward-sloping labor supply, with the equilibrium wage of \\$50 at their intersection", keywords: ["wage", "quantity of labor", "labor demand", "labor supply", "downward sloping", "upward sloping", "equilibrium wage", "$50"] },
+          { points: 1, description: "Firm graph: horizontal labor supply = MRC curve at the market wage of \\$50, downward-sloping MRP (labor demand) curve, and L* where MRP = MRC", keywords: ["horizontal", "MRC", "MRC = wage", "perfectly elastic supply", "MRP", "downward sloping", "MRP = MRC", "L*", "wage taker"] }
+        ],
+        sampleAnswer: "Market graph: wage on the vertical axis and quantity of labor on the horizontal axis. The downward-sloping market demand for labor and the upward-sloping market supply of labor intersect at the equilibrium wage of \\$50.\n\nFirm graph: same axes. The orchard is a wage taker, so its labor supply curve is horizontal at \\$50, carried over from the market graph, and it is also the marginal resource cost curve (S = MRC = wage). The marginal revenue product curve slopes downward and is the orchard's demand for labor. L* is on the horizontal axis directly below the point where MRP = MRC.",
+      },
+      {
+        label: "(d)",
+        prompt: "Suppose the price of apples increases to \\$8 per crate and the wage stays at \\$50 per day. How many workers will the orchard now hire to maximize profit? Explain.",
+        maxPoints: 1,
+        rubric: [
+          { points: 1, description: "5 workers: the higher price raises MRP at every quantity of labor; the MRP of the 5th worker is now 9 × \\$8 = \\$72 > \\$50, and the MRP of the 6th worker is 6 × \\$8 = \\$48 < \\$50", keywords: ["5 workers", "five workers", "$72", "$48", "$72 > $50", "$48 < $50", "MRP increases", "MRP shifts right", "demand for labor increases"] }
+        ],
+        sampleAnswer: "5 workers. Marginal revenue product = marginal product × price, so the higher price raises the marginal revenue product of every worker and increases the orchard's demand for labor. The 5th worker now has a marginal revenue product of 9 × \\$8 = \\$72, which is greater than the \\$50 wage. The 6th worker has a marginal revenue product of 6 × \\$8 = \\$48, which is less than the wage, so the orchard stops at 5 workers.",
       }
     ],
     totalPoints: 5,

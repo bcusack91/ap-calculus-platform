@@ -6,8 +6,9 @@
  * - Every FRQ is worth 9 points (~15 min each); 54 points in 90 minutes.
  * The `type` field ('long' | 'short') is a legacy grouping kept for the content store;
  * the page groups and times questions by `calculatorAllowed` (Part A vs Part B).
- * Topics span all 8 units. The ext group (2027 expansion) balances the bank to the
- * exam mix: 6 calculator-active and 10 no-calculator FRQs in total.
+ * Topics span all 8 units, with at least two FRQs per unit. The ext group (2027
+ * expansion) holds the exam-mix set plus five Units 1-3 questions: 7 calculator-active
+ * and 14 no-calculator FRQs in total (21 questions).
  */
 
 export interface FRQRubricItem {
@@ -442,7 +443,7 @@ The semicircle has center $(2, 0)$ and radius 2, lying below the $x$-axis (from 
 ]
 
 // ─── 2027 bank expansion (9 points each, ~15 minutes) ──────────────
-// Eight exam-mix FRQs: Part A families (rate in/out with a table, particle motion,
+// First eight (ext-1 to ext-8) are exam-mix FRQs: Part A families (rate in/out with a table, particle motion,
 // area/volume) are calculator-active; the rest are no-calculator, matching Q3–Q6.
 // Tables are KaTeX arrays because this page renders Markdown without GFM tables.
 
@@ -988,6 +989,374 @@ $$h'(-2) = -\\frac{3}{2} + (-2)(2) = -\\frac{11}{2}$$`,
         sampleAnswer: `$g''(x) = f'(x)$. The graph of $f$ is increasing on $(-4, -2)$, decreasing on $(-2, 1)$ and increasing on $(1, 4)$, so $g''$ changes sign at $x = -2$ and at $x = 1$.
 
 The graph of $g$ has points of inflection at **$x = -2$ and $x = 1$**.`,
+      },
+    ],
+  },
+  // ─── Units 1–3 coverage (limits, derivative rules, chain/implicit/inverse) ───
+  // Five FRQs added so every unit has at least two. No integrals are needed.
+  {
+    id: 'calcab-ext-9',
+    type: 'long',
+    unit: 1,
+    title: 'Limits, Asymptotes & Continuity: Piecewise Rational Function',
+    prompt: `Let $f$ be the function defined by
+
+$$f(x) = \\begin{cases} \\dfrac{x^2 - 9}{x^2 - 2x - 3} & \\text{if } x < 3 \\text{ and } x \\neq -1 \\\\[8pt] \\dfrac{kx - 3}{x + 1} & \\text{if } x \\ge 3 \\end{cases}$$
+
+where $k$ is a constant.`,
+    totalPoints: 9,
+    timeRecommendation: '~15 minutes',
+    calculatorAllowed: false,
+    parts: [
+      {
+        label: '(a)',
+        prompt: `Find $\\displaystyle\\lim_{x \\to 3^-} f(x)$. Show the work that leads to your answer.`,
+        maxPoints: 2,
+        rubric: [
+          { points: 1, description: `Factors and simplifies: $\\dfrac{(x - 3)(x + 3)}{(x - 3)(x + 1)} = \\dfrac{x + 3}{x + 1}$ for $x \\neq 3$ and $x \\neq -1$`, keywords: ['(x-3)(x+3)', '(x - 3)(x + 3)', '(x-3)(x+1)', '(x - 3)(x + 1)', '(x+3)/(x+1)', '(x + 3)/(x + 1)', 'factor'] },
+          { points: 1, description: `Answer: $\\displaystyle\\lim_{x \\to 3^-} f(x) = \\dfrac{6}{4} = \\dfrac{3}{2}$`, keywords: ['3/2', '1.5', '6/4'] },
+        ],
+        sampleAnswer: `For $x < 3$ and $x \\neq -1$,
+$$f(x) = \\frac{x^2 - 9}{x^2 - 2x - 3} = \\frac{(x - 3)(x + 3)}{(x - 3)(x + 1)} = \\frac{x + 3}{x + 1}$$
+
+$$\\lim_{x \\to 3^-} f(x) = \\lim_{x \\to 3^-} \\frac{x + 3}{x + 1} = \\frac{6}{4} = \\frac{3}{2}$$`,
+      },
+      {
+        label: '(b)',
+        prompt: `Find the value of $k$ for which $f$ is continuous at $x = 3$. Justify your answer using the definition of continuity.`,
+        maxPoints: 2,
+        rubric: [
+          { points: 1, description: `Uses the definition of continuity at $x = 3$: $\\displaystyle\\lim_{x \\to 3^-} f(x) = \\lim_{x \\to 3^+} f(x) = f(3)$, with $f(3) = \\displaystyle\\lim_{x \\to 3^+} f(x) = \\dfrac{3k - 3}{4}$`, keywords: ['(3k-3)/4', '(3k - 3)/4', 'f(3)', 'left', 'right', 'one-sided', 'equal'] },
+          { points: 1, description: `Answer: $\\dfrac{3k - 3}{4} = \\dfrac{3}{2}$, so $k = 3$`, keywords: ['k = 3', 'k=3'] },
+        ],
+        sampleAnswer: `$f$ is continuous at $x = 3$ if $\\displaystyle\\lim_{x \\to 3} f(x)$ exists and equals $f(3)$. That requires
+$$\\lim_{x \\to 3^-} f(x) = \\lim_{x \\to 3^+} f(x) = f(3)$$
+
+From part (a), $\\displaystyle\\lim_{x \\to 3^-} f(x) = \\frac{3}{2}$. From the second piece, $f(3) = \\displaystyle\\lim_{x \\to 3^+} f(x) = \\frac{3k - 3}{4}$.
+
+$$\\frac{3k - 3}{4} = \\frac{3}{2} \\implies 3k - 3 = 6 \\implies k = 3$$
+
+With $k = 3$, both one-sided limits and $f(3)$ equal $\\frac{3}{2}$, so $f$ is continuous at $x = 3$.`,
+      },
+      {
+        label: '(c)',
+        prompt: `Use the value of $k$ found in part (b). Write an equation for each vertical asymptote and each horizontal asymptote of the graph of $f$. Justify each asymptote with a limit.`,
+        maxPoints: 3,
+        rubric: [
+          { points: 1, description: `Vertical asymptote $x = -1$, justified by an infinite one-sided limit: $\\displaystyle\\lim_{x \\to -1^+} f(x) = \\infty$ (or $\\displaystyle\\lim_{x \\to -1^-} f(x) = -\\infty$)`, keywords: ['x = -1', 'x=-1'] },
+          { points: 1, description: `Horizontal asymptote $y = 1$, justified by $\\displaystyle\\lim_{x \\to -\\infty} f(x) = \\lim_{x \\to -\\infty} \\dfrac{x^2 - 9}{x^2 - 2x - 3} = 1$`, keywords: ['y = 1', 'y=1'] },
+          { points: 1, description: `Horizontal asymptote $y = 3$, justified by $\\displaystyle\\lim_{x \\to \\infty} f(x) = \\lim_{x \\to \\infty} \\dfrac{3x - 3}{x + 1} = 3$`, keywords: ['y = 3', 'y=3'] },
+        ],
+        sampleAnswer: `**Vertical asymptote.** For $x < 3$ and $x \\neq -1$, $f(x) = \\dfrac{x + 3}{x + 1}$. As $x \\to -1^+$, the numerator approaches $2$ and the denominator approaches $0$ through positive values, so
+$$\\lim_{x \\to -1^+} f(x) = \\infty \\quad \\left(\\text{and } \\lim_{x \\to -1^-} f(x) = -\\infty\\right)$$
+The line $x = -1$ is a vertical asymptote. It is the only one: at $x = 3$ the limit is the finite number $\\frac{3}{2}$, and the second piece is used only for $x \\ge 3$, where $x + 1 \\neq 0$.
+
+**Horizontal asymptotes.**
+$$\\lim_{x \\to -\\infty} f(x) = \\lim_{x \\to -\\infty} \\frac{x^2 - 9}{x^2 - 2x - 3} = \\lim_{x \\to -\\infty} \\frac{1 - \\frac{9}{x^2}}{1 - \\frac{2}{x} - \\frac{3}{x^2}} = 1$$
+$$\\lim_{x \\to \\infty} f(x) = \\lim_{x \\to \\infty} \\frac{3x - 3}{x + 1} = \\lim_{x \\to \\infty} \\frac{3 - \\frac{3}{x}}{1 + \\frac{1}{x}} = 3$$
+
+The horizontal asymptotes are $y = 1$ (as $x \\to -\\infty$) and $y = 3$ (as $x \\to \\infty$).`,
+      },
+      {
+        label: '(d)',
+        prompt: `Use the value of $k$ found in part (b). Must there be a value $c$, for $3 < c < 7$, such that $f(c) = 2$? Justify your answer.`,
+        maxPoints: 2,
+        rubric: [
+          { points: 1, description: `States that $f$ is continuous on $[3, 7]$ and evaluates $f(3) = \\dfrac{3}{2}$ and $f(7) = \\dfrac{18}{8} = \\dfrac{9}{4}$`, keywords: ['continuous', 'f(7) = 9/4', 'f(7) = 18/8', 'f(7) = 2.25', '9/4', '2.25'] },
+          { points: 1, description: `Yes: since $f(3) = \\dfrac{3}{2} < 2 < \\dfrac{9}{4} = f(7)$, the Intermediate Value Theorem guarantees a value $c$ in $(3, 7)$ with $f(c) = 2$`, keywords: ['intermediate value', 'ivt'] },
+        ],
+        sampleAnswer: `With $k = 3$, $f(x) = \\dfrac{3x - 3}{x + 1}$ for $x \\ge 3$. This is a rational function whose denominator is not zero on $[3, 7]$, so $f$ is continuous on $[3, 7]$.
+
+$f(3) = \\dfrac{6}{4} = \\dfrac{3}{2}$ and $f(7) = \\dfrac{18}{8} = \\dfrac{9}{4}$.
+
+**Yes.** Since $f$ is continuous on $[3, 7]$ and $f(3) = \\frac{3}{2} < 2 < \\frac{9}{4} = f(7)$, the Intermediate Value Theorem guarantees that there is a value $c$, with $3 < c < 7$, such that $f(c) = 2$.
+
+(Check: $\\dfrac{3c - 3}{c + 1} = 2$ gives $c = 5$.)`,
+      },
+    ],
+  },
+  {
+    id: 'calcab-ext-10',
+    type: 'long',
+    unit: 2,
+    title: 'Definition of the Derivative & Differentiation Rules',
+    prompt: `Let $f$ be the function defined by $f(x) = 2x^2 - 3x$.`,
+    totalPoints: 9,
+    timeRecommendation: '~15 minutes',
+    calculatorAllowed: false,
+    parts: [
+      {
+        label: '(a)',
+        prompt: `Use the limit definition of the derivative to find $f'(1)$. Show the work that leads to your answer.`,
+        maxPoints: 3,
+        rubric: [
+          { points: 1, description: `Sets up the limit of a difference quotient at $x = 1$: $\\displaystyle\\lim_{h \\to 0} \\dfrac{f(1 + h) - f(1)}{h}$ (or $\\displaystyle\\lim_{x \\to 1} \\dfrac{f(x) - f(1)}{x - 1}$)`, keywords: ['f(1+h)', 'f(1 + h)', '(f(x) - f(1))/(x - 1)', 'lim', 'h -> 0', 'h → 0', 'difference quotient'] },
+          { points: 1, description: `Simplifies the difference quotient: $\\dfrac{2(1 + h)^2 - 3(1 + h) - (-1)}{h} = \\dfrac{h + 2h^2}{h} = 1 + 2h$ (or $\\dfrac{(2x - 1)(x - 1)}{x - 1} = 2x - 1$)`, keywords: ['1 + 2h', '1+2h', 'h + 2h^2', 'h+2h^2', '2h^2 + h', '2x - 1', '(2x - 1)(x - 1)'] },
+          { points: 1, description: `Evaluates the limit: $f'(1) = 1$`, keywords: ["f'(1) = 1", "f'(1)=1", '= 1'] },
+        ],
+        sampleAnswer: `$f(1) = 2 - 3 = -1$.
+
+$$f'(1) = \\lim_{h \\to 0} \\frac{f(1 + h) - f(1)}{h} = \\lim_{h \\to 0} \\frac{2(1 + h)^2 - 3(1 + h) - (-1)}{h}$$
+$$= \\lim_{h \\to 0} \\frac{2 + 4h + 2h^2 - 3 - 3h + 1}{h} = \\lim_{h \\to 0} \\frac{h + 2h^2}{h} = \\lim_{h \\to 0} (1 + 2h) = 1$$`,
+      },
+      {
+        label: '(b)',
+        prompt: `Write an equation for the line tangent to the graph of $f$ at $x = 1$. Then find the $x$-coordinate of the point on the graph of $f$ at which the tangent line is parallel to the line $y = 5x + 7$.`,
+        maxPoints: 2,
+        rubric: [
+          { points: 1, description: `Tangent line at $x = 1$: $y = -1 + 1(x - 1)$, that is, $y = x - 2$`, keywords: ['y = x - 2', 'y=x-2', 'y + 1 = x - 1', 'y + 1 = 1(x - 1)', 'y = -1 + (x - 1)', 'y = -1 + 1(x - 1)'] },
+          { points: 1, description: `Uses $f'(x) = 4x - 3$ and solves $4x - 3 = 5$ to get $x = 2$`, keywords: ['4x - 3 = 5', '4x-3=5', 'x = 2', 'x=2'] },
+        ],
+        sampleAnswer: `The tangent line at $x = 1$ passes through $(1, f(1)) = (1, -1)$ with slope $f'(1) = 1$:
+$$y + 1 = 1(x - 1), \\quad \\text{that is,} \\quad y = x - 2$$
+
+By the power rule, $f'(x) = 4x - 3$. The line $y = 5x + 7$ has slope $5$, so the tangent line is parallel to it when
+$$4x - 3 = 5 \\implies x = 2$$`,
+      },
+      {
+        label: '(c)',
+        prompt: `Let $g$ be the function defined by
+
+$$g(x) = \\begin{cases} f(x) & \\text{if } x \\le 2 \\\\[4pt] ax^2 + b & \\text{if } x > 2 \\end{cases}$$
+
+where $a$ and $b$ are constants. Find the values of $a$ and $b$ for which $g$ is differentiable at $x = 2$. Justify your answer.`,
+        maxPoints: 2,
+        rubric: [
+          { points: 1, description: `Continuity at $x = 2$ (required for differentiability): $4a + b = f(2) = 2$`, keywords: ['4a + b = 2', '4a+b=2', 'continuous', 'continuity'] },
+          { points: 1, description: `Equal one-sided derivatives at $x = 2$: $4a = f'(2) = 5$, so $a = \\dfrac{5}{4}$ and $b = -3$`, keywords: ['a = 5/4', 'a=5/4', 'a = 1.25', 'b = -3', 'b=-3', '4a = 5'] },
+        ],
+        sampleAnswer: `If $g$ is differentiable at $x = 2$, then $g$ is continuous at $x = 2$, so the two pieces must have the same value there:
+$$a(2)^2 + b = f(2) \\implies 4a + b = 2(4) - 3(2) = 2$$
+
+The slopes from the left and from the right must also be equal at $x = 2$. The left piece has derivative $f'(x) = 4x - 3$, and the right piece has derivative $2ax$:
+$$2a(2) = f'(2) \\implies 4a = 5 \\implies a = \\frac{5}{4}$$
+
+Then $b = 2 - 4a = 2 - 5 = -3$.
+
+With $a = \\frac{5}{4}$ and $b = -3$, $g$ is continuous at $x = 2$ and the left-hand and right-hand derivatives both equal $5$, so $g$ is differentiable at $x = 2$.`,
+      },
+      {
+        label: '(d)',
+        prompt: `Let $p$ be the function defined by $p(x) = e^x f(x)$. Find $p'(2)$. Show the work that leads to your answer.`,
+        maxPoints: 2,
+        rubric: [
+          { points: 1, description: `Product rule: $p'(x) = e^x f(x) + e^x f'(x)$`, keywords: ["e^x f(x) + e^x f'(x)", "e^x(f(x) + f'(x))", 'product rule', 'e^x(2x^2 - 3x) + e^x(4x - 3)', 'e^x(2x^2 + x - 3)'] },
+          { points: 1, description: `Answer: $p'(2) = e^2(2 + 5) = 7e^2$`, keywords: ['7e^2', '7e²', '7 e^2', '7e^{2}'] },
+        ],
+        sampleAnswer: `By the product rule,
+$$p'(x) = e^x f(x) + e^x f'(x) = e^x\\left(2x^2 - 3x\\right) + e^x(4x - 3)$$
+
+With $f(2) = 2$ and $f'(2) = 5$:
+$$p'(2) = e^2(2) + e^2(5) = 7e^2$$`,
+      },
+    ],
+  },
+  {
+    id: 'calcab-ext-11',
+    type: 'long',
+    unit: 2,
+    title: 'Rates of Change: Two Drones',
+    prompt: `Two drones are launched at time $t = 0$ from a platform 5 meters above the ground. The altitude of drone $A$, in meters, is given by a differentiable function $H$ of time $t$, where $t$ is measured in seconds. Selected values of $H(t)$ are given in the table.
+
+$$\\begin{array}{c|c|c|c|c|c} t \\text{ (seconds)} & 0 & 4 & 10 & 16 & 20 \\\\ \\hline H(t) \\text{ (meters)} & 5 & 21 & 42 & 54 & 50 \\end{array}$$
+
+The altitude of drone $B$, in meters, is modeled by $G(t) = 5 + 14\\sqrt{t} - 0.6t$ for $0 \\le t \\le 20$.`,
+    totalPoints: 9,
+    timeRecommendation: '~15 minutes',
+    calculatorAllowed: true,
+    parts: [
+      {
+        label: '(a)',
+        prompt: `Use the data in the table to estimate $H'(7)$. Show the computations that lead to your answer. Indicate units of measure.`,
+        maxPoints: 2,
+        rubric: [
+          { points: 1, description: `Difference quotient using the values that bracket $t = 7$: $\\dfrac{H(10) - H(4)}{10 - 4} = \\dfrac{42 - 21}{6}$`, keywords: ['(42 - 21)/6', '(42-21)/6', '21/6', '(42 - 21)/(10 - 4)', 'h(10) - h(4)'] },
+          { points: 1, description: `Answer with units: $H'(7) \\approx 3.5$ meters per second`, keywords: ['3.5', '7/2'] },
+        ],
+        sampleAnswer: `$$H'(7) \\approx \\frac{H(10) - H(4)}{10 - 4} = \\frac{42 - 21}{6} = 3.5 \\text{ meters per second}$$`,
+      },
+      {
+        label: '(b)',
+        prompt: `Must there be a time $t$, for $16 < t < 20$, at which the altitude of drone $A$ is exactly 52 meters? Justify your answer.`,
+        maxPoints: 2,
+        rubric: [
+          { points: 1, description: `States that $H$ is continuous on $[16, 20]$ because $H$ is differentiable`, keywords: ['differentiable', 'continuous'] },
+          { points: 1, description: `Yes: since $H(20) = 50 < 52 < 54 = H(16)$, the Intermediate Value Theorem guarantees a time $t$ in $(16, 20)$ with $H(t) = 52$`, keywords: ['intermediate value', 'ivt'] },
+        ],
+        sampleAnswer: `$H$ is differentiable, so $H$ is continuous on $[16, 20]$.
+
+$H(16) = 54$ and $H(20) = 50$, so $H(20) < 52 < H(16)$.
+
+**Yes.** By the Intermediate Value Theorem, there is a time $t$, with $16 < t < 20$, at which $H(t) = 52$.`,
+      },
+      {
+        label: '(c)',
+        prompt: `Find $G'(7)$. Using correct units, interpret the meaning of $G'(7)$ in the context of the problem.`,
+        maxPoints: 2,
+        rubric: [
+          { points: 1, description: `Value: $G'(7) = \\dfrac{7}{\\sqrt{7}} - 0.6 \\approx 2.046$ (2.045 truncated is also accepted)`, keywords: ['2.046', '2.045', '√7 - 0.6', 'sqrt(7) - 0.6'] },
+          { points: 1, description: `Interpretation with units: at time $t = 7$ seconds, the altitude of drone $B$ is increasing at a rate of about 2.046 meters per second`, keywords: ['meters per second', 'm/s', 'increasing', 'rising', 'rate'] },
+        ],
+        sampleAnswer: `$$G'(t) = \\frac{7}{\\sqrt{t}} - 0.6, \\qquad G'(7) = \\frac{7}{\\sqrt{7}} - 0.6 \\approx 2.046$$
+
+At time $t = 7$ seconds, the altitude of drone $B$ is increasing at a rate of about 2.046 meters per second.`,
+      },
+      {
+        label: '(d)',
+        prompt: `Find the average rate of change of the altitude of drone $B$ over the interval $0 \\le t \\le 20$. Then find the time $t$, for $0 < t < 20$, at which the instantaneous rate of change of the altitude of drone $B$ equals that average rate of change. Show the work that leads to your answers.`,
+        maxPoints: 3,
+        rubric: [
+          { points: 1, description: `Average rate of change: $\\dfrac{G(20) - G(0)}{20 - 0} = \\dfrac{55.610 - 5}{20} \\approx 2.530$ meters per second (exactly $0.7\\sqrt{20} - 0.6$)`, keywords: ['2.530', '2.53', '(g(20) - g(0))/20', '50.61'] },
+          { points: 1, description: `Sets the derivative equal to the average rate of change: $\\dfrac{7}{\\sqrt{t}} - 0.6 = 2.530$ (or $G'(t) = \\dfrac{G(20) - G(0)}{20}$)`, keywords: ["g'(t) =", '7/√t - 0.6 =', '7/sqrt(t) - 0.6 =', '7/√t', '7/sqrt(t)'] },
+          { points: 1, description: `Answer: $t = 5$ seconds`, keywords: ['t = 5', 't=5', '5 seconds', '5.00', '5.0'] },
+        ],
+        sampleAnswer: `$G(0) = 5$ and $G(20) = 5 + 14\\sqrt{20} - 12 \\approx 55.610$.
+
+$$\\frac{G(20) - G(0)}{20 - 0} \\approx \\frac{55.610 - 5}{20} \\approx 2.530 \\text{ meters per second}$$
+
+The instantaneous rate of change is $G'(t) = \\dfrac{7}{\\sqrt{t}} - 0.6$. Solving
+$$\\frac{7}{\\sqrt{t}} - 0.6 = \\frac{G(20) - G(0)}{20}$$
+with a calculator gives $t = 5$ seconds.
+
+(Exactly: the average rate is $0.7\\sqrt{20} - 0.6$, so $\\dfrac{7}{\\sqrt{t}} = 0.7\\sqrt{20}$, $\\sqrt{t} = \\dfrac{10}{\\sqrt{20}} = \\sqrt{5}$ and $t = 5$.)`,
+      },
+    ],
+  },
+  {
+    id: 'calcab-ext-12',
+    type: 'long',
+    unit: 3,
+    title: 'Implicit Differentiation: Tangent Lines to a Curve',
+    prompt: `Consider the curve given by the equation $x^2 + xy + y^2 = 3$.`,
+    totalPoints: 9,
+    timeRecommendation: '~15 minutes',
+    calculatorAllowed: false,
+    parts: [
+      {
+        label: '(a)',
+        prompt: `Show that $\\dfrac{dy}{dx} = -\\dfrac{2x + y}{x + 2y}$.`,
+        maxPoints: 2,
+        rubric: [
+          { points: 1, description: `Implicit differentiation with the product rule on $xy$ and the chain rule on $y^2$: $2x + y + x\\dfrac{dy}{dx} + 2y\\dfrac{dy}{dx} = 0$`, keywords: ['2x + y + x', "2x + y + xy'", '2y dy/dx', "2yy'", "2y y'", 'x dy/dx'] },
+          { points: 1, description: `Solves for $\\dfrac{dy}{dx}$: $(x + 2y)\\dfrac{dy}{dx} = -(2x + y)$, which gives the stated result`, keywords: ['(x + 2y)', '(x+2y)', '-(2x + y)', '-(2x+y)', '-2x - y'] },
+        ],
+        sampleAnswer: `Differentiating both sides with respect to $x$:
+$$2x + \\left(y + x\\frac{dy}{dx}\\right) + 2y\\frac{dy}{dx} = 0$$
+$$(x + 2y)\\frac{dy}{dx} = -(2x + y)$$
+$$\\frac{dy}{dx} = -\\frac{2x + y}{x + 2y}$$`,
+      },
+      {
+        label: '(b)',
+        prompt: `Write an equation for the line tangent to the curve at the point $(1, 1)$.`,
+        maxPoints: 1,
+        rubric: [
+          { points: 1, description: `Slope $-\\dfrac{3}{3} = -1$ at $(1, 1)$, so the tangent line is $y - 1 = -(x - 1)$, that is, $y = -x + 2$`, keywords: ['y = -x + 2', 'y=-x+2', 'y = 2 - x', 'y - 1 = -(x - 1)', 'y - 1 = -1(x - 1)', 'x + y = 2'] },
+        ],
+        sampleAnswer: `At $(1, 1)$: $\\dfrac{dy}{dx} = -\\dfrac{2(1) + 1}{1 + 2(1)} = -1$.
+
+Tangent line: $y - 1 = -(x - 1)$, that is, $y = -x + 2$.`,
+      },
+      {
+        label: '(c)',
+        prompt: `Find the coordinates of each point on the curve at which the line tangent to the curve is horizontal. Show the work that leads to your answer.`,
+        maxPoints: 3,
+        rubric: [
+          { points: 1, description: `Sets the numerator equal to zero: $2x + y = 0$, so $y = -2x$`, keywords: ['2x + y = 0', '2x+y=0', 'y = -2x', 'y=-2x'] },
+          { points: 1, description: `Substitutes into the equation of the curve: $x^2 - 2x^2 + 4x^2 = 3$, so $3x^2 = 3$ and $x = \\pm 1$`, keywords: ['3x^2 = 3', '3x² = 3', 'x^2 = 1', 'x² = 1', 'x = ±1', 'x = 1 or x = -1', 'x = 1 and x = -1'] },
+          { points: 1, description: `Answer: $(1, -2)$ and $(-1, 2)$ (the denominator $x + 2y$ is not zero at either point)`, keywords: ['(1, -2)', '(1,-2)', '(-1, 2)', '(-1,2)'] },
+        ],
+        sampleAnswer: `The tangent line is horizontal where $\\dfrac{dy}{dx} = 0$, that is, where $2x + y = 0$ and $x + 2y \\neq 0$.
+
+Substituting $y = -2x$ into $x^2 + xy + y^2 = 3$:
+$$x^2 + x(-2x) + (-2x)^2 = 3 \\implies 3x^2 = 3 \\implies x = \\pm 1$$
+
+If $x = 1$, then $y = -2$. If $x = -1$, then $y = 2$. At these points $x + 2y = -3$ and $x + 2y = 3$, so the denominator is not zero.
+
+The tangent line is horizontal at $(1, -2)$ and at $(-1, 2)$.`,
+      },
+      {
+        label: '(d)',
+        prompt: `Find the value of $\\dfrac{d^2y}{dx^2}$ at the point $(1, 1)$. Show the work that leads to your answer.`,
+        maxPoints: 3,
+        rubric: [
+          { points: 1, description: `Differentiates a second time with respect to $x$: $\\dfrac{d^2y}{dx^2} = -\\dfrac{\\left(2 + \\frac{dy}{dx}\\right)(x + 2y) - (2x + y)\\left(1 + 2\\frac{dy}{dx}\\right)}{(x + 2y)^2}$ (or $2 + 2\\dfrac{dy}{dx} + 2\\left(\\dfrac{dy}{dx}\\right)^2 + (x + 2y)\\dfrac{d^2y}{dx^2} = 0$)`, keywords: ['quotient rule', '(x + 2y)^2', '(x+2y)^2', "(2 + y')", "(1 + 2y')", "y''", 'd^2y/dx^2', '2 + dy/dx', '1 + 2 dy/dx'] },
+          { points: 1, description: `Substitutes $x = 1$, $y = 1$ and $\\dfrac{dy}{dx} = -1$: $-\\dfrac{(1)(3) - (3)(-1)}{3^2}$`, keywords: ['dy/dx = -1', "y' = -1", '(1)(3) - (3)(-1)', '6/9', '3 + 3'] },
+          { points: 1, description: `Answer: $\\dfrac{d^2y}{dx^2} = -\\dfrac{6}{9} = -\\dfrac{2}{3}$`, keywords: ['-2/3', '-6/9', '-0.667', '-0.666'] },
+        ],
+        sampleAnswer: `Using the quotient rule on $\\dfrac{dy}{dx} = -\\dfrac{2x + y}{x + 2y}$:
+$$\\frac{d^2y}{dx^2} = -\\frac{\\left(2 + \\frac{dy}{dx}\\right)(x + 2y) - (2x + y)\\left(1 + 2\\frac{dy}{dx}\\right)}{(x + 2y)^2}$$
+
+At $(1, 1)$, $\\dfrac{dy}{dx} = -1$ from part (b):
+$$\\frac{d^2y}{dx^2} = -\\frac{(2 - 1)(3) - (3)(1 - 2)}{3^2} = -\\frac{3 + 3}{9} = -\\frac{2}{3}$$
+
+(Check: differentiating $2x + y + x\\frac{dy}{dx} + 2y\\frac{dy}{dx} = 0$ again gives $2 + 2\\frac{dy}{dx} + 2\\left(\\frac{dy}{dx}\\right)^2 + (x + 2y)\\frac{d^2y}{dx^2} = 0$. At $(1, 1)$: $2 - 2 + 2 + 3\\frac{d^2y}{dx^2} = 0$, so $\\frac{d^2y}{dx^2} = -\\frac{2}{3}$.)`,
+      },
+    ],
+  },
+  {
+    id: 'calcab-ext-13',
+    type: 'long',
+    unit: 3,
+    title: 'Chain Rule & Inverse Functions from a Table',
+    prompt: `The functions $f$ and $g$ are differentiable for all real numbers, and $f$ is strictly increasing. The table gives values of the functions and their first derivatives at selected values of $x$.
+
+$$\\begin{array}{c|c|c|c|c} x & f(x) & f'(x) & g(x) & g'(x) \\\\ \\hline 1 & 2 & 4 & 4 & -2 \\\\ 2 & 3 & \\tfrac{1}{2} & 3 & -5 \\\\ 3 & 5 & 3 & 1 & -1 \\\\ 4 & 8 & 2 & 2 & 6 \\end{array}$$`,
+    totalPoints: 9,
+    timeRecommendation: '~15 minutes',
+    calculatorAllowed: false,
+    parts: [
+      {
+        label: '(a)',
+        prompt: `Let $h$ be the function defined by $h(x) = f(g(x))$. Find $h'(2)$, and write an equation for the line tangent to the graph of $h$ at $x = 2$. Show the work that leads to your answers.`,
+        maxPoints: 3,
+        rubric: [
+          { points: 1, description: `Chain rule: $h'(x) = f'(g(x))\\,g'(x)$, so $h'(2) = f'(g(2))\\,g'(2) = f'(3)\\,g'(2)$`, keywords: ["f'(g(x))g'(x)", "f'(g(x)) g'(x)", "f'(g(2))g'(2)", "f'(g(2)) g'(2)", "f'(3)g'(2)", "f'(3) g'(2)", 'chain rule', '(3)(-5)', '3(-5)'] },
+          { points: 1, description: `Answer: $h'(2) = (3)(-5) = -15$`, keywords: ['-15'] },
+          { points: 1, description: `Tangent line: $h(2) = f(g(2)) = f(3) = 5$, so $y = 5 - 15(x - 2)$, that is, $y = -15x + 35$`, keywords: ['y = 5 - 15(x - 2)', 'y - 5 = -15(x - 2)', 'y = -15x + 35', 'y=-15x+35', 'y = 35 - 15x'] },
+        ],
+        sampleAnswer: `By the chain rule, $h'(x) = f'(g(x))\\,g'(x)$.
+$$h'(2) = f'(g(2))\\,g'(2) = f'(3)\\,g'(2) = (3)(-5) = -15$$
+
+$h(2) = f(g(2)) = f(3) = 5$, so the tangent line is
+$$y - 5 = -15(x - 2), \\quad \\text{that is,} \\quad y = -15x + 35$$`,
+      },
+      {
+        label: '(b)',
+        prompt: `Let $k$ be the function defined by $k(x) = x\\,g\\left(x^2\\right)$. Find $k'(2)$. Show the work that leads to your answer.`,
+        maxPoints: 2,
+        rubric: [
+          { points: 1, description: `Product rule and chain rule: $k'(x) = g\\left(x^2\\right) + x\\,g'\\left(x^2\\right)(2x) = g\\left(x^2\\right) + 2x^2 g'\\left(x^2\\right)$`, keywords: ["g(x^2) + 2x^2 g'(x^2)", "g(x^2) + 2x^2g'(x^2)", "g(x^2) + x g'(x^2)(2x)", "g(4) + 8g'(4)", "g(4) + 8 g'(4)", "2x^2 g'(x^2)", "g'(x^2)(2x)", "g'(x^2) * 2x", '2 + 48', '2 + 8(6)'] },
+          { points: 1, description: `Answer: $k'(2) = g(4) + 8g'(4) = 2 + 8(6) = 50$`, keywords: ['50'] },
+        ],
+        sampleAnswer: `By the product rule and the chain rule,
+$$k'(x) = g\\left(x^2\\right) + x \\cdot g'\\left(x^2\\right) \\cdot 2x = g\\left(x^2\\right) + 2x^2 g'\\left(x^2\\right)$$
+
+$$k'(2) = g(4) + 2(4)\\,g'(4) = 2 + 8(6) = 50$$`,
+      },
+      {
+        label: '(c)',
+        prompt: `Let $f^{-1}$ be the inverse function of $f$. Find $\\left(f^{-1}\\right)'(3)$. Show the work that leads to your answer.`,
+        maxPoints: 2,
+        rubric: [
+          { points: 1, description: `Uses the derivative of an inverse function with $f^{-1}(3) = 2$ (because $f(2) = 3$): $\\left(f^{-1}\\right)'(3) = \\dfrac{1}{f'\\left(f^{-1}(3)\\right)} = \\dfrac{1}{f'(2)}$`, keywords: ["1/f'(2)", "1 / f'(2)", "1/f'(f^{-1}(3))", "1/f'(f^-1(3))", 'f^{-1}(3) = 2', 'f^-1(3) = 2', 'f(2) = 3', '1/(1/2)'] },
+          { points: 1, description: `Answer: $\\left(f^{-1}\\right)'(3) = \\dfrac{1}{1/2} = 2$`, keywords: ['1/(1/2)', '1/0.5', "'(3) = 2", "'(3) is 2", 'derivative of the inverse is 2', 'equals 2'] },
+        ],
+        sampleAnswer: `Since $f(2) = 3$, $f^{-1}(3) = 2$.
+
+$$\\left(f^{-1}\\right)'(3) = \\frac{1}{f'\\left(f^{-1}(3)\\right)} = \\frac{1}{f'(2)} = \\frac{1}{1/2} = 2$$`,
+      },
+      {
+        label: '(d)',
+        prompt: `Let $m$ be the function defined by $m(x) = \\arctan\\left(f(x)\\right)$. Find $m'(1)$. Show the work that leads to your answer.`,
+        maxPoints: 2,
+        rubric: [
+          { points: 1, description: `Chain rule with the derivative of arctangent: $m'(x) = \\dfrac{f'(x)}{1 + \\left(f(x)\\right)^2}$`, keywords: ["f'(x)/(1 + (f(x))^2)", "f'(x)/(1 + f(x)^2)", "f'(x)/(1+f(x)^2)", "f'(1)/(1 + f(1)^2)", "f'(1)/(1 + (f(1))^2)", '1/(1 + (f(x))^2)', '1/(1 + f(x)^2)', '4/(1 + 4)', '4/(1 + 2^2)'] },
+          { points: 1, description: `Answer: $m'(1) = \\dfrac{4}{1 + 2^2} = \\dfrac{4}{5}$`, keywords: ['4/5', '0.8'] },
+        ],
+        sampleAnswer: `By the chain rule,
+$$m'(x) = \\frac{1}{1 + \\left(f(x)\\right)^2} \\cdot f'(x)$$
+
+$$m'(1) = \\frac{f'(1)}{1 + \\left(f(1)\\right)^2} = \\frac{4}{1 + 2^2} = \\frac{4}{5}$$`,
       },
     ],
   },

@@ -281,6 +281,76 @@ const longFRQs: MacroFRQ[] = [
     totalPoints: 10,
     timeRecommendation: "~25 minutes",
     calculatorAllowed: false,
+  },
+  {
+    id: "macro-long-5",
+    type: 'long' as const,
+    unit: 3,
+    title: "Inflationary Gap, Multipliers, and Long-Run Self-Adjustment",
+    prompt: "The economy of Solara is in short-run equilibrium with real GDP of \\$520 billion. Full-employment real GDP is \\$500 billion. The marginal propensity to consume (MPC) is 0.75. Solara has no international trade, and all taxes mentioned below are lump-sum taxes unless stated otherwise.",
+    parts: [
+      {
+        label: "(a)",
+        prompt: "Draw a correctly labeled graph of aggregate demand (AD), short-run aggregate supply (SRAS), and long-run aggregate supply (LRAS) for Solara. Show the current equilibrium real GDP, labeled Y_1, the current equilibrium price level, labeled PL_1, and full-employment output, labeled Y_f.",
+        maxPoints: 2,
+        rubric: [
+          { points: 1, description: "Correctly labels axes (Price Level on Y-axis, Real GDP on X-axis) with downward-sloping AD and upward-sloping SRAS, and shows Y_1 and PL_1 at the intersection of AD and SRAS", keywords: ["price level", "real GDP", "downward-sloping AD", "upward-sloping SRAS", "AD intersects SRAS", "PL_1", "Y_1"] },
+          { points: 1, description: "Shows a vertical LRAS curve at Y_f, with Y_f to the LEFT of Y_1 (current output is above full-employment output)", keywords: ["vertical LRAS", "LRAS is vertical", "left of Y_1", "Y_f to the left", "Y_1 is to the right", "right of LRAS", "right of Y_f", "above full employment", "above full-employment"] }
+        ],
+        sampleAnswer: "The vertical axis is the price level and the horizontal axis is real GDP. AD slopes downward and SRAS slopes upward. They intersect at Y_1 = \\$520 billion and PL_1. LRAS is vertical at Y_f = \\$500 billion, which lies to the left of Y_1, because current output is above full-employment output.",
+      },
+      {
+        label: "(b)",
+        prompt: "Is the actual unemployment rate in Solara greater than, less than, or equal to the natural rate of unemployment? Explain.",
+        maxPoints: 1,
+        rubric: [
+          { points: 1, description: "States LESS THAN the natural rate, because real GDP (\\$520 billion) is greater than full-employment real GDP (\\$500 billion): an inflationary (positive) output gap", keywords: ["less than", "below the natural rate", "lower than the natural rate", "inflationary gap", "positive output gap", "above full employment", "above full-employment", "exceeds full-employment"] }
+        ],
+        sampleAnswer: "The actual unemployment rate is less than the natural rate. Solara is producing \\$520 billion, which is more than its full-employment output of \\$500 billion (an inflationary gap of \\$20 billion). Producing more than full-employment output requires employing more workers than at full employment, so unemployment is below the natural rate.",
+      },
+      {
+        label: "(c)",
+        prompt: "Calculate the spending multiplier. Then calculate the minimum change in government spending needed to close the output gap, and state whether it is an increase or a decrease. Show your work.",
+        maxPoints: 2,
+        rubric: [
+          { points: 1, description: "Spending multiplier = 1 / (1 − MPC) = 1 / (1 − 0.75) = 1 / 0.25 = 4", keywords: ["1/(1-0.75)", "1/(1 - 0.75)", "1/0.25", "1 / 0.25", "multiplier = 4", "multiplier is 4", "multiplier of 4", "= 4"] },
+          { points: 1, description: "Government spending must DECREASE by \\$5 billion (output gap of \\$20 billion / multiplier of 4 = \\$5 billion)", keywords: ["$5 billion", "5 billion", "20/4", "20 / 4", "$20 billion / 4"] }
+        ],
+        sampleAnswer: "Spending multiplier = 1/(1 − MPC) = 1/(1 − 0.75) = 1/0.25 = 4. The output gap is \\$520 billion − \\$500 billion = \\$20 billion, and real GDP must fall by that amount. Required change in government spending = \\$20 billion / 4 = \\$5 billion. Government spending must decrease by \\$5 billion.",
+      },
+      {
+        label: "(d)",
+        prompt: "Suppose instead that the government decreases government spending by \\$8 billion and, at the same time, decreases taxes by \\$8 billion. Calculate the maximum change in real GDP that results, and state whether real GDP increases or decreases. Show your work.",
+        maxPoints: 2,
+        rubric: [
+          { points: 1, description: "Calculates the two separate effects: the spending decrease lowers real GDP by \\$8 billion × 4 = \\$32 billion, and the tax decrease raises real GDP by \\$8 billion × 3 = \\$24 billion (tax multiplier = MPC / (1 − MPC) = 0.75 / 0.25 = 3 in absolute value)", keywords: ["$32 billion", "32 billion", "$24 billion", "24 billion", "8 × 4", "8 x 4", "8 × 3", "8 x 3", "tax multiplier", "0.75/0.25", "balanced budget multiplier", "balanced-budget multiplier"] },
+          { points: 1, description: "Net effect: real GDP DECREASES by \\$8 billion (−\\$32 billion + \\$24 billion = −\\$8 billion)", keywords: ["decreases by $8 billion", "decrease of $8 billion", "falls by $8 billion", "decreases by 8 billion", "falls by 8 billion", "-$8 billion", "−$8 billion", "32 - 24", "24 - 32", "-32 + 24"] }
+        ],
+        sampleAnswer: "The spending multiplier is 4, so the \\$8 billion decrease in government spending lowers real GDP by at most \\$8 billion × 4 = \\$32 billion. The tax multiplier is MPC/(1 − MPC) = 0.75/0.25 = 3 in absolute value, so the \\$8 billion tax decrease raises real GDP by at most \\$8 billion × 3 = \\$24 billion. Net change = −\\$32 billion + \\$24 billion = −\\$8 billion. Real GDP decreases by \\$8 billion. The tax cut has the smaller effect because households save part of it (25 cents of each dollar) instead of spending all of it.",
+      },
+      {
+        label: "(e)",
+        prompt: "Now assume that the government and the central bank take no policy action. Explain how the economy of Solara adjusts in the long run. In your explanation, state what happens to nominal wages, which curve shifts and in which direction, and what happens to real GDP and the price level. On your graph from part (a), show the adjustment and label the new long-run equilibrium price level PL_2.",
+        maxPoints: 2,
+        rubric: [
+          { points: 1, description: "Explains that nominal wages (and other input prices) RISE because the labor market is tight, which raises production costs and shifts SRAS to the LEFT", keywords: ["SRAS shifts left", "SRAS shifts to the left", "SRAS decreases", "leftward shift of SRAS", "short-run aggregate supply shifts left", "short-run aggregate supply decreases", "short-run aggregate supply shifts to the left"] },
+          { points: 1, description: "States that real GDP falls back to full-employment output (Y_f = \\$500 billion) and the price level rises to PL_2, shown above PL_1 where the new SRAS crosses AD and LRAS", keywords: ["PL_2", "price level rises", "price level increases", "higher price level", "returns to Y_f", "returns to full employment", "returns to full-employment", "back to full employment", "back to full-employment", "$500 billion"] }
+        ],
+        sampleAnswer: "Because output is above full-employment output, unemployment is below the natural rate and the labor market is tight. As wage contracts are renegotiated, nominal wages rise. Higher wages raise firms' production costs, so SRAS shifts to the left. The economy moves up along the AD curve until the new SRAS crosses AD on the LRAS curve. In the long run, real GDP falls from \\$520 billion back to Y_f = \\$500 billion, and the price level rises from PL_1 to PL_2. On the graph, the new curve SRAS_2 is to the left of SRAS, and PL_2 is above PL_1 at output Y_f.",
+      },
+      {
+        label: "(f)",
+        prompt: "Solara replaces its lump-sum taxes with a progressive income tax. Explain how a progressive income tax acts as an automatic stabilizer when the economy is producing above full-employment output.",
+        maxPoints: 1,
+        rubric: [
+          { points: 1, description: "Explains that as incomes rise, tax collections rise automatically (with no new law), which reduces disposable income and consumption and so limits the increase in aggregate demand", keywords: ["tax revenue rises", "tax revenues rise", "tax revenue increases", "tax revenues increase", "taxes rise automatically", "taxes increase automatically", "pay more in taxes", "pay more taxes", "higher tax bracket", "disposable income", "without new legislation", "no new legislation", "automatically"] }
+        ],
+        sampleAnswer: "When the economy is producing above full-employment output, incomes are high. With a progressive income tax, households pay a larger share of their income in taxes as their income rises, so tax revenue increases automatically, without any new legislation. This slows the growth of disposable income and consumption, which holds back aggregate demand and reduces the size of the inflationary gap.",
+      }
+    ],
+    totalPoints: 10,
+    timeRecommendation: "~25 minutes",
+    calculatorAllowed: false,
   }
 ]
 
@@ -475,6 +545,177 @@ const shortFRQs: MacroFRQ[] = [
           { points: 1, description: "Real GDP holds prices constant, so it isolates changes in OUTPUT (volume) from changes in PRICES (inflation)", keywords: ["real GDP", "constant prices", "isolates output", "removes inflation", "volume", "purchasing power"] }
         ],
         sampleAnswer: "Real GDP holds prices constant at the base-year level, so changes reflect changes in physical output (and thus living standards), not just changes in the price level. Nominal GDP can rise simply because of inflation, even when output falls.",
+      }
+    ],
+    totalPoints: 5,
+    timeRecommendation: "~12 minutes",
+    calculatorAllowed: false,
+  },
+  {
+    id: "macro-short-5",
+    type: 'short' as const,
+    unit: 1,
+    title: "Production Possibilities Curve and Opportunity Cost",
+    prompt: "The country of Verdia uses all of its resources to produce two goods: tractors and wheat. The table below shows five combinations on Verdia's production possibilities curve (PPC).\n\n| Combination | Tractors | Wheat (tons) |\n|-------------|----------|--------------|\n| A           | 0        | 100          |\n| B           | 10       | 90           |\n| C           | 20       | 70           |\n| D           | 30       | 40           |\n| E           | 40       | 0            |",
+    parts: [
+      {
+        label: "(a)",
+        prompt: "Verdia moves from combination B to combination C. Calculate the opportunity cost of ONE additional tractor, in tons of wheat. Show your work.",
+        maxPoints: 1,
+        rubric: [
+          { points: 1, description: "2 tons of wheat per tractor (wheat falls by 90 − 70 = 20 tons while tractors rise by 20 − 10 = 10, and 20 / 10 = 2)", keywords: ["2 tons", "20/10", "20 / 10", "two tons", "2 wheat"] }
+        ],
+        sampleAnswer: "Moving from B to C, tractor output rises by 20 − 10 = 10 tractors and wheat output falls by 90 − 70 = 20 tons. Opportunity cost of one tractor = 20 tons / 10 tractors = 2 tons of wheat.",
+      },
+      {
+        label: "(b)",
+        prompt: "Does Verdia's PPC show constant, increasing, or decreasing opportunity cost of producing tractors? Explain using numbers from the table.",
+        maxPoints: 1,
+        rubric: [
+          { points: 1, description: "States INCREASING opportunity cost, supported by the table: each additional 10 tractors costs 10, then 20, then 30, then 40 tons of wheat (1, 2, 3, then 4 tons per tractor)", keywords: ["increasing opportunity cost", "increasing cost", "opportunity cost increases", "opportunity cost rises", "increasing"] }
+        ],
+        sampleAnswer: "The PPC shows increasing opportunity cost. The first 10 tractors (A to B) cost 10 tons of wheat, the next 10 (B to C) cost 20 tons, the next 10 (C to D) cost 30 tons, and the last 10 (D to E) cost 40 tons. Each additional tractor costs more wheat than the one before (1, 2, 3, then 4 tons per tractor), because resources are not equally suited to producing both goods.",
+      },
+      {
+        label: "(c)",
+        prompt: "Draw a correctly labeled graph of Verdia's PPC with tractors on the horizontal axis and wheat on the vertical axis. On your graph, plot point X, which represents producing 20 tractors and 50 tons of wheat.",
+        maxPoints: 1,
+        rubric: [
+          { points: 1, description: "Labels the axes (tractors on the horizontal axis, wheat on the vertical axis), draws a PPC that is bowed outward (concave to the origin) from 100 tons of wheat to 40 tractors, and plots point X INSIDE the curve (directly below combination C)", keywords: ["bowed out", "bowed outward", "bows out", "bows outward", "concave", "inside the curve", "inside the PPC", "below the curve", "below the PPC", "below combination C", "below point C"] }
+        ],
+        sampleAnswer: "The horizontal axis is labeled tractors and the vertical axis is labeled wheat (tons). The PPC runs from 100 tons of wheat on the vertical axis to 40 tractors on the horizontal axis and is bowed outward (concave to the origin), because opportunity cost is increasing. Point X, at 20 tractors and 50 tons of wheat, is plotted inside the curve, directly below combination C (20 tractors and 70 tons).",
+      },
+      {
+        label: "(d)",
+        prompt: "Is point X efficient, inefficient, or unattainable? Explain.",
+        maxPoints: 1,
+        rubric: [
+          { points: 1, description: "States INEFFICIENT, because X lies inside the PPC: with 20 tractors Verdia could produce 70 tons of wheat instead of 50, so some resources are unemployed or not used well", keywords: ["inefficient", "not efficient", "inefficiency", "unemployed resources", "underused resources", "underutilized"] }
+        ],
+        sampleAnswer: "Point X is inefficient. It is attainable, but it lies inside the PPC. When Verdia produces 20 tractors, it is able to produce 70 tons of wheat (combination C), so producing only 50 tons means some resources are unemployed or are not being used well. Verdia could produce more wheat without giving up any tractors.",
+      },
+      {
+        label: "(e)",
+        prompt: "Tractors are capital goods and wheat is a consumer good. Explain how choosing to produce combination D instead of combination B this year will affect Verdia's PPC in the future.",
+        maxPoints: 1,
+        rubric: [
+          { points: 1, description: "Explains that producing more capital goods now (30 tractors instead of 10) increases Verdia's stock of capital, so the PPC shifts outward by more in the future (faster economic growth)", keywords: ["shifts outward", "shift outward", "shifts out", "shift out", "shifts to the right", "shifts right", "outward shift", "economic growth", "capital stock", "stock of capital"] }
+        ],
+        sampleAnswer: "Combination D has 30 tractors and combination B has only 10. Tractors are capital goods, so choosing D adds more to Verdia's capital stock. With more capital, Verdia will be able to produce more of both goods in the future, so its PPC will shift outward by more (faster economic growth) than if it had chosen B. The cost is less wheat to consume this year (40 tons instead of 90).",
+      }
+    ],
+    totalPoints: 5,
+    timeRecommendation: "~12 minutes",
+    calculatorAllowed: false,
+  },
+  {
+    id: "macro-short-6",
+    type: 'short' as const,
+    unit: 1,
+    title: "Supply, Demand, and Market Equilibrium",
+    prompt: "The table below shows the weekly demand and supply schedules in the competitive market for coffee beans in the country of Brevia. Consumers view coffee beans and tea as substitutes.\n\n| Price (per pound) | Quantity demanded (thousands of pounds) | Quantity supplied (thousands of pounds) |\n|-------------------|------------------------------------------|------------------------------------------|\n| \\$2 | 100 | 20  |\n| \\$3 | 80  | 40  |\n| \\$4 | 60  | 60  |\n| \\$5 | 40  | 80  |\n| \\$6 | 20  | 100 |",
+    parts: [
+      {
+        label: "(a)",
+        prompt: "Identify the equilibrium price and the equilibrium quantity of coffee beans.",
+        maxPoints: 1,
+        rubric: [
+          { points: 1, description: "Equilibrium price = \\$4 per pound and equilibrium quantity = 60 thousand pounds (where quantity demanded equals quantity supplied)", keywords: ["$4", "4 dollars", "60 thousand", "60,000"] }
+        ],
+        sampleAnswer: "The equilibrium price is \\$4 per pound and the equilibrium quantity is 60 thousand pounds. At \\$4, quantity demanded (60 thousand pounds) equals quantity supplied (60 thousand pounds).",
+      },
+      {
+        label: "(b)",
+        prompt: "Suppose the price is \\$5 per pound. Is there a shortage or a surplus of coffee beans? Calculate its size. Show your work.",
+        maxPoints: 1,
+        rubric: [
+          { points: 1, description: "SURPLUS of 40 thousand pounds (quantity supplied of 80 thousand − quantity demanded of 40 thousand = 40 thousand pounds)", keywords: ["surplus of 40", "40 thousand", "40,000", "80 − 40", "80 - 40", "excess supply"] }
+        ],
+        sampleAnswer: "At \\$5, quantity supplied is 80 thousand pounds and quantity demanded is 40 thousand pounds. Quantity supplied is greater than quantity demanded, so there is a surplus of 80 − 40 = 40 thousand pounds.",
+      },
+      {
+        label: "(c)",
+        prompt: "Draw a correctly labeled graph of the coffee bean market. Show the equilibrium price, labeled P_1, and the equilibrium quantity, labeled Q_1.",
+        maxPoints: 1,
+        rubric: [
+          { points: 1, description: "Labels the axes (Price on Y-axis, Quantity on X-axis), draws a downward-sloping demand curve (D) and an upward-sloping supply curve (S), and shows P_1 and Q_1 at their intersection", keywords: ["downward-sloping demand", "downward sloping demand", "demand slopes down", "demand curve slopes down", "upward-sloping supply", "upward sloping supply", "supply slopes up", "supply curve slopes up", "P_1", "Q_1"] }
+        ],
+        sampleAnswer: "The vertical axis is price and the horizontal axis is quantity of coffee beans. The demand curve D slopes downward and the supply curve S slopes upward. They intersect at P_1 = \\$4 on the price axis and Q_1 = 60 thousand pounds on the quantity axis.",
+      },
+      {
+        label: "(d)",
+        prompt: "Now suppose the price of tea increases. On your graph from part (c), show the effect on the coffee bean market. Label the new equilibrium price P_2 and the new equilibrium quantity Q_2, and state how each compares with P_1 and Q_1.",
+        maxPoints: 1,
+        rubric: [
+          { points: 1, description: "Shows the DEMAND curve for coffee beans shifting to the RIGHT (D to D_2) with supply unchanged, so that P_2 is higher than P_1 and Q_2 is greater than Q_1", keywords: ["demand shifts right", "demand shifts to the right", "demand curve shifts right", "demand curve shifts to the right", "demand increases", "increase in demand", "rightward shift of demand", "D_2", "D shifts right"] }
+        ],
+        sampleAnswer: "Tea is a substitute for coffee. When the price of tea rises, some consumers switch from tea to coffee, so the demand for coffee beans increases. The demand curve shifts to the right from D to D_2, and the supply curve does not shift. The new equilibrium is at a higher price and a larger quantity: P_2 is above P_1 and Q_2 is to the right of Q_1.",
+      },
+      {
+        label: "(e)",
+        prompt: "Suppose that, at the same time as the increase in the price of tea, a frost destroys part of Brevia's coffee crop. Compared with the original equilibrium (P_1 and Q_1), what will happen to the equilibrium price and to the equilibrium quantity of coffee beans? Explain.",
+        maxPoints: 1,
+        rubric: [
+          { points: 1, description: "States that the equilibrium PRICE INCREASES and the change in equilibrium QUANTITY is INDETERMINATE, because demand increases (raising price and quantity) while supply decreases (raising price and lowering quantity)", keywords: ["indeterminate", "ambiguous", "uncertain", "cannot be determined", "can't be determined", "depends on the size", "depends on which shift", "depends on the relative", "may increase, decrease", "could increase, decrease", "could rise or fall", "may rise or fall"] }
+        ],
+        sampleAnswer: "The equilibrium price will increase, and the change in the equilibrium quantity is indeterminate. The frost decreases the supply of coffee beans (the supply curve shifts left), while the higher price of tea increases the demand (the demand curve shifts right). Both shifts push the price up, so the price definitely rises. The increase in demand raises quantity and the decrease in supply lowers quantity, so the quantity may rise, fall, or stay the same, depending on which shift is larger.",
+      }
+    ],
+    totalPoints: 5,
+    timeRecommendation: "~12 minutes",
+    calculatorAllowed: false,
+  },
+  {
+    id: "macro-short-7",
+    type: 'short' as const,
+    unit: 2,
+    title: "Unemployment, the CPI, and Real Wages",
+    prompt: "The country of Norvale has a working-age population of 250 million people. Of these, 180 million are employed and 20 million are unemployed (not working but actively looking for work). The remaining working-age people are not in the labor force. Norvale's consumer price index (CPI) was 120 last year and is 126 this year.",
+    parts: [
+      {
+        label: "(a)",
+        prompt: "Calculate Norvale's unemployment rate. Show your work.",
+        maxPoints: 1,
+        rubric: [
+          { points: 1, description: "Unemployment rate = unemployed / labor force × 100 = 20 million / (180 million + 20 million) × 100 = 20 / 200 × 100 = 10%", keywords: ["10%", "10 percent", "20/200", "20 / 200", "0.10"] }
+        ],
+        sampleAnswer: "Labor force = employed + unemployed = 180 million + 20 million = 200 million. Unemployment rate = (20 million / 200 million) × 100 = 10%.",
+      },
+      {
+        label: "(b)",
+        prompt: "Calculate Norvale's labor force participation rate. Show your work.",
+        maxPoints: 1,
+        rubric: [
+          { points: 1, description: "Labor force participation rate = labor force / working-age population × 100 = 200 million / 250 million × 100 = 80%", keywords: ["80%", "80 percent", "200/250", "200 / 250", "0.80", "0.8"] }
+        ],
+        sampleAnswer: "Labor force participation rate = (labor force / working-age population) × 100 = (200 million / 250 million) × 100 = 80%.",
+      },
+      {
+        label: "(c)",
+        prompt: "Suppose 5 million of the unemployed workers become discouraged and stop looking for work, and nothing else changes. Will the unemployment rate increase, decrease, or stay the same? Explain.",
+        maxPoints: 1,
+        rubric: [
+          { points: 1, description: "States DECREASE, because discouraged workers are no longer counted as unemployed or as part of the labor force (the rate falls from 20 / 200 = 10% to 15 / 195, about 7.7%)", keywords: ["decrease", "decreases", "falls", "fall", "lower", "15/195", "15 / 195", "7.7%", "7.69%"] }
+        ],
+        sampleAnswer: "The unemployment rate will decrease. Discouraged workers are not looking for work, so they are counted as not in the labor force instead of as unemployed. The number of unemployed falls to 15 million and the labor force falls to 195 million, so the unemployment rate falls from 10% to 15/195, which is about 7.7%. The measured rate falls even though no one found a job.",
+      },
+      {
+        label: "(d)",
+        prompt: "Calculate Norvale's inflation rate from last year to this year. Show your work.",
+        maxPoints: 1,
+        rubric: [
+          { points: 1, description: "Inflation rate = (126 − 120) / 120 × 100 = 6 / 120 × 100 = 5%", keywords: ["5%", "5 percent", "6/120", "6 / 120", "0.05"] }
+        ],
+        sampleAnswer: "Inflation rate = ((126 − 120) / 120) × 100 = (6 / 120) × 100 = 5%.",
+      },
+      {
+        label: "(e)",
+        prompt: "A worker in Norvale received a 3% increase in her nominal wage from last year to this year. Did her real wage increase, decrease, or stay the same? Explain.",
+        maxPoints: 1,
+        rubric: [
+          { points: 1, description: "States DECREASE, because her nominal wage rose by less (3%) than the price level (5%), so her wage buys fewer goods and services (real wage falls by about 2%)", keywords: ["real wage decreased", "real wage decreases", "real wage fell", "real wage falls", "decrease", "decreased", "purchasing power fell", "purchasing power falls", "less than the inflation rate", "less than inflation", "3% − 5%", "3% - 5%", "-2%", "−2%"] }
+        ],
+        sampleAnswer: "Her real wage decreased. Her nominal wage rose by 3%, but prices rose by 5%, so her wage buys fewer goods and services than it did last year. The change in her real wage is approximately 3% − 5% = −2%.",
       }
     ],
     totalPoints: 5,

@@ -1,10 +1,13 @@
 // AP US Government and Politics — Free-Response Practice Bank
 // Built to the real exam: four typed FRQs per exam, 100 minutes.
 //   Concept Application 3 · Quantitative Analysis 4 · SCOTUS Comparison 4 · Argument Essay 6
-// Two questions per type (two complete exams). Units follow the CED:
+// Eleven questions: three Concept Application, three Quantitative Analysis, two SCOTUS
+// Comparison and three Argument Essay (two complete exams plus one extra of three types).
+// Units follow the CED:
 // 1 Foundations of American Democracy, 2 Interactions Among Branches of Government,
 // 3 Civil Liberties and Civil Rights, 4 American Political Ideologies and Beliefs,
 // 5 Political Participation.
+// Every unit has at least two questions: Unit 1 has 3, and Units 2, 3, 4 and 5 have 2 each.
 // The 2026-27 CED adds four required foundational documents (Federalist No. 39, the
 // Gettysburg Address, the Emancipation Proclamation, and The Wealth of Nations). They
 // appear in gov-frq-ca-2 (Smith), gov-frq-ae-1 (Emancipation Proclamation) and
@@ -202,6 +205,73 @@ const usGovFRQs: USGovFRQ[] = [
   },
 
   // =========================================================================
+  // Concept Application 3 — A third-party presidential campaign (Unit 5)
+  // =========================================================================
+  {
+    id: 'gov-frq-ca-3',
+    type: 'concept-application',
+    unit: 5,
+    title: 'Concept Application: A Third-Party Run for President',
+    prompt:
+      'Respond to parts A, B, and C.\n\n' +
+      '*The following scenario is hypothetical.*\n\n' +
+      '> A former governor is running for president as the nominee of a new political party, the Common Ground Party. The campaign\'s main issue is reducing the national debt. Two months before the election, national polls show the governor with the support of 12 percent of voters, spread fairly evenly across the country, and the governor does not lead in any state. The organization that sponsors the televised presidential debates invites only candidates who reach 15 percent in national polls, so the governor is not invited. Most news stories about the campaign discuss the latest poll numbers and ask which major-party nominee the governor will "spoil" the election for. In the same weeks, both the Democratic and the Republican nominees release new plans to reduce the national debt and begin to talk about the issue at their rallies.',
+    totalPoints: 3,
+    timeRecommendation: '~20 minutes',
+    calculatorAllowed: false,
+    parts: [
+      {
+        label: 'A',
+        prompt:
+          'Describe a feature of the United States electoral system that makes it difficult for the candidate in the scenario to win the presidency.',
+        maxPoints: 1,
+        rubric: [
+          {
+            points: 1,
+            description:
+              'Describes a structural barrier to third-party candidates: the winner-take-all allocation of electoral votes used by almost every state (the candidate with the most votes in a state receives all of its electoral votes, so a candidate with 12 percent everywhere wins none); plurality elections in general; or the rule that a candidate needs a majority of electoral votes (270) to win. Describing state ballot-access laws also earns the point.',
+            keywords: ['winner-take-all', 'winner take all', 'electoral college', 'electoral votes', 'plurality', 'single-member', 'single member', 'ballot access', '270'],
+          },
+        ],
+        sampleAnswer:
+          'Almost every state gives all of its electoral votes to the candidate who wins the most votes in that state (the winner-take-all system). The governor has about 12 percent support spread evenly across the country and does not lead in any state, so the governor would probably win no electoral votes at all, even with millions of votes. A candidate needs a majority of electoral votes, 270, to become president.',
+      },
+      {
+        label: 'B',
+        prompt:
+          'In the context of the scenario, explain why the Democratic and Republican nominees most likely began to promote their own plans to reduce the national debt.',
+        maxPoints: 1,
+        rubric: [
+          {
+            points: 1,
+            description:
+              'Explains that major parties adopt a third party\'s popular issue in order to win over its supporters: the 12 percent backing the governor could decide a close election, so each major-party nominee takes up debt reduction to attract those voters. (This is how third parties influence the policy agenda even when they do not win.)',
+            keywords: ['adopt', 'absorb', 'incorporate', 'co-opt', 'win over', 'attract', 'take votes', 'appeal to', 'win back', 'platform', 'agenda', 'close election'],
+          },
+        ],
+        sampleAnswer:
+          'The major-party nominees are trying to win over the governor\'s supporters. Twelve percent of voters is more than enough to decide a close election, and those voters have shown that the national debt matters to them. By adding debt reduction to their own platforms, the Democratic and Republican nominees give those voters a reason to choose a candidate who can actually win. This is the usual way third parties affect politics: they rarely win office, but the major parties adopt their most popular issues.',
+      },
+      {
+        label: 'C',
+        prompt:
+          'Explain how the type of news coverage described in the scenario could affect the governor\'s campaign.',
+        maxPoints: 1,
+        rubric: [
+          {
+            points: 1,
+            description:
+              'Explains an effect of horse-race coverage (reporting on polls and who is ahead instead of on policy): voters hear little about the governor\'s debt plan and are told the governor cannot win or will act as a spoiler, so they may see a vote for the governor as wasted and switch to a major-party nominee, and donors and volunteers may give less. A response that explains how the coverage gives the campaign free attention and name recognition also earns the point.',
+            keywords: ['horse race', 'horse-race', 'polls instead of', 'who is ahead', 'who is winning', 'spoiler', 'wasted vote', 'waste their vote', 'cannot win', 'less coverage of', 'name recognition', 'donations', 'donors', 'fundrais'],
+          },
+        ],
+        sampleAnswer:
+          'The stories are an example of horse-race journalism: they report on poll numbers and on who is winning instead of on the candidates\' policies. Voters who follow this coverage learn little about the governor\'s plan for the national debt. They mostly learn that the governor is behind and might "spoil" the election. That message can convince supporters that a vote for the governor would be wasted, so some will switch to the major-party nominee they dislike least, and donors may stop giving money to a campaign that the news describes as unable to win.',
+      },
+    ],
+  },
+
+  // =========================================================================
   // Quantitative Analysis 1 — House seats and the midterm loss (Units 2 and 5)
   // =========================================================================
   {
@@ -381,6 +451,97 @@ const usGovFRQs: USGovFRQ[] = [
         ],
         sampleAnswer:
           'All four nominees confirmed after the 2017 change received fewer than 60 yea votes: Gorsuch 54, Kavanaugh 50, Barrett 52, and Jackson 53. Under the old rule, ending debate (cloture) required 60 votes, so the minority party could have filibustered these nominations. The rule change (the "nuclear option") let a majority confirm nominees with no support from the other party, which helps explain why the votes became so close and so partisan.',
+      },
+    ],
+  },
+
+  // =========================================================================
+  // Quantitative Analysis 3 — Ideological self-identification (Unit 4)
+  // =========================================================================
+  {
+    id: 'gov-frq-qa-3',
+    type: 'quantitative-analysis',
+    unit: 4,
+    title: 'Quantitative Analysis: How Americans Describe Their Political Views, 1992 and 2024',
+    prompt:
+      'Each year a national polling organization asks U.S. adults to describe their political views as conservative, moderate, or liberal. The table shows the results for all U.S. adults in 1992 and in 2024, and the 2024 results for adults who identify as Republicans and for adults who identify as Democrats.\n\n' +
+      'Use the table to respond to parts A, B, C, and D.',
+    dataTableHtml:
+      '<table><tr><th>Group</th><th>Year</th><th>Conservative</th><th>Moderate</th><th>Liberal</th></tr>' +
+      '<tr><td>All U.S. adults</td><td>1992</td><td>36%</td><td>43%</td><td>17%</td></tr>' +
+      '<tr><td>All U.S. adults</td><td>2024</td><td>37%</td><td>34%</td><td>25%</td></tr>' +
+      '<tr><td>Republicans</td><td>2024</td><td>77%</td><td>18%</td><td>4%</td></tr>' +
+      '<tr><td>Democrats</td><td>2024</td><td>9%</td><td>34%</td><td>55%</td></tr></table>' +
+      '<p>"Conservative" combines the answers "very conservative" and "conservative." "Liberal" combines the answers "very liberal" and "liberal." Rows do not add to 100% because some respondents gave no answer.</p>' +
+      '<p>In 1994, the first year with results by party, 58% of Republicans described their views as conservative and 25% of Democrats described their views as liberal.</p>' +
+      '<p>Source: Gallup, annual averages of national telephone surveys of U.S. adults, 1992 to 2024.</p>',
+    totalPoints: 4,
+    timeRecommendation: '~20 minutes',
+    calculatorAllowed: false,
+    parts: [
+      {
+        label: 'A',
+        prompt:
+          'Using the data in the table, identify the political view (conservative, moderate, or liberal) whose share of all U.S. adults changed by the largest number of percentage points from 1992 to 2024.',
+        maxPoints: 1,
+        rubric: [
+          {
+            points: 1,
+            description:
+              'Identifies moderate: the moderate share fell 9 percentage points, from 43% to 34%. (Liberal rose 8 points, from 17% to 25%; conservative rose 1 point, from 36% to 37%.)',
+            keywords: ['moderate'],
+          },
+        ],
+        sampleAnswer:
+          'Moderate. The share of all adults who called themselves moderate fell from 43% in 1992 to 34% in 2024, a change of 9 percentage points. The liberal share rose 8 points and the conservative share rose 1 point.',
+      },
+      {
+        label: 'B',
+        prompt:
+          'Describe a difference shown in the table between the political views of Republicans and the political views of Democrats in 2024.',
+        maxPoints: 1,
+        rubric: [
+          {
+            points: 1,
+            description:
+              'Describes a difference using the 2024 party rows: most Republicans call themselves conservative (77%) and very few call themselves liberal (4%), while most Democrats call themselves liberal (55%) and few call themselves conservative (9%). Also acceptable: Democrats are more likely than Republicans to call themselves moderate (34% compared with 18%), or Republicans are more uniform in their views (77% in one category) than Democrats (55%).',
+            keywords: ['77', '55', '34', '18', 'more likely to be conservative', 'more likely to be liberal', 'mostly conservative', 'mostly liberal', 'most republicans', 'most democrats', 'majority of republicans', 'majority of democrats', 'more moderate'],
+          },
+        ],
+        sampleAnswer:
+          'In 2024 a large majority of Republicans (77%) described their views as conservative and only 4% described them as liberal. Democrats were the reverse: a majority (55%) described their views as liberal and only 9% described them as conservative. Democrats were also about twice as likely as Republicans to call themselves moderate (34% compared with 18%).',
+      },
+      {
+        label: 'C',
+        prompt:
+          'Using the table and the 1994 figures given below it, draw a conclusion about how the two major parties have changed since 1994.',
+        maxPoints: 1,
+        rubric: [
+          {
+            points: 1,
+            description:
+              'Concludes that the parties have become more ideologically uniform and further apart (more polarized, or "sorted" by ideology): the conservative share of Republicans rose from 58% to 77% and the liberal share of Democrats rose from 25% to 55%, so each party now has fewer members whose views overlap with the other party.',
+            keywords: ['polariz', 'sorted', 'sorting', 'further apart', 'farther apart', 'more ideological', 'more uniform', 'more homogeneous', 'more divided', 'less overlap', 'fewer moderates', 'more extreme', 'more conservative', 'more liberal'],
+          },
+        ],
+        sampleAnswer:
+          'The two parties have become more polarized. In 1994, 58% of Republicans called themselves conservative; in 2024, 77% did. In 1994 only 25% of Democrats called themselves liberal; in 2024, 55% did. Each party is now made up mostly of people who share one ideology, so there are fewer liberal or moderate Republicans and fewer conservative or moderate Democrats whose views overlap with the other party.',
+      },
+      {
+        label: 'D',
+        prompt:
+          'Explain how the 2024 data in the table could influence the policy positions a candidate takes when running in a party\'s primary election.',
+        maxPoints: 1,
+        rubric: [
+          {
+            points: 1,
+            description:
+              'Explains that primary voters are mostly members of one party, and the table shows that most Republicans are conservative and most Democrats are liberal, so a candidate has an incentive to take more conservative positions in a Republican primary or more liberal positions in a Democratic primary to win the nomination. A response may add that the candidate then faces a general electorate in which about one third of adults are moderate.',
+            keywords: ['primary voters', 'party\'s voters', 'party voters', 'base', 'nomination', 'more conservative positions', 'more liberal positions', 'move to the right', 'move to the left', 'further right', 'further left', 'appeal to conservative', 'appeal to liberal', 'general election'],
+          },
+        ],
+        sampleAnswer:
+          'The voters in a primary election are mostly members of one party. The table shows that 77% of Republicans are conservative and 55% of Democrats are liberal, so a candidate who wants to win a Republican primary has a reason to take clearly conservative positions, and a candidate in a Democratic primary has a reason to take clearly liberal positions. A candidate with moderate positions risks losing the nomination to a rival who is closer to the views of most of the party\'s voters. After winning the nomination, the same candidate may move toward the center, because 34% of all adults call themselves moderate.',
       },
     ],
   },
@@ -668,6 +829,76 @@ const usGovFRQs: USGovFRQ[] = [
           'In Federalist No. 39, James Madison defined a republic as "a government which derives all its powers directly or indirectly from the great body of the people." House members are elected directly, senators have been elected directly since 1913, and presidents and judges are chosen through officials whom the people elect. No branch holds power by birth or by its own appointment. This shows that the people\'s will is the source of all federal power, even when it reaches an office indirectly, and voters can replace their representatives at regular elections if those representatives ignore them.\n\n' +
           'The system has also become more responsive over time. The Seventeenth Amendment (1913) moved the election of senators from state legislatures to the voters, and the Nineteenth and Twenty-sixth Amendments extended the vote to women and to eighteen-year-olds. In Baker v. Carr (1962), the Supreme Court allowed federal courts to hear challenges to unequal legislative districts, which led to the principle of "one person, one vote." Each change shows the people using the Constitution\'s own amendment and judicial processes to make representation reflect them more closely, in the spirit of Lincoln\'s call in the Gettysburg Address for "government of the people, by the people, for the people."\n\n' +
           'Critics, following Brutus No. 1, argue that a republic as large as the United States cannot truly reflect the people, and they point to the Electoral College, which in 2000 and 2016 elected a president who lost the national popular vote. That is a real limit on majority rule. But Madison argued in Federalist No. 10 that representation will "refine and enlarge the public views, by passing them through the medium of a chosen body of citizens," and that a large republic makes it harder for a single majority faction to oppress minorities. Reflecting the will of the people does not mean carrying out every momentary majority; it means a government that answers to the people over time. Because representatives face regular elections and the people have repeatedly expanded their own power, the system does reflect the will of the people.',
+      },
+    ],
+  },
+
+  // =========================================================================
+  // Argument Essay 3 — Courts or citizen action in advancing civil rights (Unit 3)
+  // =========================================================================
+  {
+    id: 'gov-frq-ae-3',
+    type: 'argument-essay',
+    unit: 3,
+    title: 'Argument Essay: Courts, Citizens, and Civil Rights',
+    prompt:
+      'Develop an argument that explains which is the more effective way to advance the civil rights of groups that have faced discrimination: decisions by the federal courts, or action by citizens that pressures elected officials to pass new laws.\n\n' +
+      'Use at least one piece of evidence from one of the following foundational documents:\n\n' +
+      '- Federalist No. 10\n' +
+      '- Federalist No. 78\n' +
+      '- Letter from a Birmingham Jail\n\n' +
+      ESSAY_DIRECTIONS,
+    totalPoints: 6,
+    timeRecommendation: '~40 minutes',
+    calculatorAllowed: false,
+    parts: [
+      {
+        label: 'Essay',
+        prompt: 'Write your argument essay. Your response is scored on the six-point rubric below.',
+        maxPoints: 6,
+        rubric: [
+          {
+            points: 1,
+            description:
+              'Claim or thesis: responds to the prompt with a defensible claim that establishes a line of reasoning (for example, that citizen action is more effective because courts cannot enforce their own decisions, or that court decisions are more effective because judges who do not face election can protect a minority when the majority will not). Restating the prompt does not earn the point.',
+            keywords: ['more effective', 'most effective', 'is the better way', 'more effective way', 'less effective', 'courts are more', 'citizen action is more', 'citizens are more', 'direct action is more'],
+          },
+          {
+            points: 1,
+            description:
+              'Evidence (1 of 3): provides one piece of specific evidence relevant to how civil rights are advanced, such as a foundational document, a required case (Brown v. Board of Education), the equal protection clause of the Fourteenth Amendment, the Civil Rights Act of 1964, or the Voting Rights Act of 1965.',
+            keywords: ['federalist no. 78', 'federalist 78', 'federalist no. 10', 'federalist 10', 'birmingham jail', 'brown v. board', 'fourteenth amendment', '14th amendment', 'equal protection', 'civil rights act', 'voting rights act'],
+          },
+          {
+            points: 1,
+            description:
+              'Evidence (2 of 3): uses one piece of specific evidence from the listed documents (Federalist No. 10, Federalist No. 78, or Letter from a Birmingham Jail) to SUPPORT the claim, not just mention it.',
+            keywords: ['neither force nor will', 'merely judgment', 'least dangerous', 'sword or the purse', 'permanent tenure', 'good behavior', 'good behaviour', 'independence of the judges', 'majority faction', 'tyranny of the majority', 'rights of the minority', 'direct action', 'justice too long delayed', 'never voluntarily given', 'demanded by the oppressed', 'unjust law', 'tension'],
+          },
+          {
+            points: 1,
+            description:
+              'Evidence (3 of 3): uses a SECOND piece of specific evidence to support the claim: another listed document, a different foundational document (such as the Declaration of Independence), Brown v. Board of Education, the Fourteenth Amendment, the Civil Rights Act of 1964, the Voting Rights Act of 1965, Title IX, or another specific example.',
+            keywords: ['brown v. board', 'civil rights act of 1964', 'civil rights act', 'voting rights act', 'fourteenth amendment', '14th amendment', 'equal protection', 'title ix', 'little rock', 'deliberate speed', 'declaration of independence', 'twenty-fourth amendment', '24th amendment', 'nineteenth amendment', '19th amendment'],
+          },
+          {
+            points: 1,
+            description:
+              'Reasoning: explains why or how the evidence supports the claim (for example, that a court ruling changes little until elected officials enforce it, or that judges with life tenure can act when elected officials fear the voters).',
+            keywords: ['this shows', 'this demonstrates', 'which shows', 'therefore', 'this means', 'because of this', 'as a result'],
+          },
+          {
+            points: 1,
+            description:
+              'Alternative perspective: responds to an opposing or alternate perspective using refutation, concession, or rebuttal. Simply stating that others disagree does not earn the point.',
+            keywords: ['opponents', 'critics', 'some argue', 'others argue', 'some may argue', 'one might argue', 'it could be argued', 'admittedly', 'although', 'while it is true'],
+          },
+        ],
+        sampleAnswer:
+          'Action by citizens that pressures elected officials to pass new laws is the more effective way to advance civil rights, because courts can declare what the Constitution requires but depend on the elected branches to make that declaration real, while laws passed under public pressure come with the money and enforcement power that change daily life.\n\n' +
+          'In Federalist No. 78, Alexander Hamilton admitted this limit on the courts. He wrote that the judiciary "has no influence over either the sword or the purse" and "may truly be said to have neither FORCE nor WILL, but merely judgment," so it "must ultimately depend upon the aid of the executive arm even for the efficacy of its judgments." Brown v. Board of Education (1954) shows what that means in practice. The Supreme Court ruled unanimously that racially segregated public schools violate the equal protection clause of the Fourteenth Amendment, but the Court could not carry out its own decision. Many Southern states resisted, and ten years later the great majority of Black children in the South still attended segregated schools. This shows that a court decision, by itself, announces a right without delivering it.\n\n' +
+          'Citizen action produced the laws that did deliver it. In his Letter from a Birmingham Jail (1963), Martin Luther King Jr. wrote that "freedom is never voluntarily given by the oppressor; it must be demanded by the oppressed," and he explained that nonviolent direct action "seeks to create such a crisis and foster such a tension that a community which has constantly refused to negotiate is forced to confront the issue." The marches, sit-ins, and boycotts of the civil rights movement created that pressure on Congress and the president. The result was the Civil Rights Act of 1964, which banned discrimination in public accommodations and employment and allowed the national government to cut off federal money to segregated schools, and the Voting Rights Act of 1965, which suspended literacy tests in the places that had used them to keep Black citizens from voting and sent federal officials to register voters. School desegregation and Black voter registration in the South both rose sharply after these laws passed. Therefore the change that people could see came when citizens moved the branches that control the "sword" and the "purse."\n\n' +
+          'Critics argue that courts are the better protector because elected officials answer to the majority. In Federalist No. 10, James Madison warned that a majority faction can sacrifice "the rights of other citizens" to its own interests, and Hamilton argued that judges with "permanent tenure" can guard individual rights against the "ill humors" of the public. This point has real force: Brown gave the civil rights movement a constitutional principle to rally around at a time when Southern legislatures and many members of Congress would not act. But the same example shows that the ruling was a beginning, not a result. It took citizens demanding action, and elected officials responding with enforceable laws, to turn the principle into practice. For that reason, citizen pressure on elected officials is the more effective path.',
       },
     ],
   },

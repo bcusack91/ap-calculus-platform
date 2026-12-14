@@ -9,6 +9,9 @@
  * The legacy long/short groups span BC-only content (series, parametric/polar, advanced
  * integration). The ext group (2027 expansion) adds six AB-type FRQs in BC-level settings,
  * since about 60% of the BC exam is AB content, plus one vector-motion and one series FRQ.
+ * ext-9 to ext-17 (May 2027 coverage pass) add two FRQs each for Units 1 to 4 and a second
+ * for Unit 5, so every unit has at least two. 26 questions in all; by unit:
+ * U1: 2, U2: 2, U3: 2, U4: 2, U5: 2, U6: 3, U7: 2, U8: 3, U9: 3, U10: 5.
  */
 
 export interface FRQRubricItem {
@@ -469,6 +472,7 @@ const shortFRQs: CalcBCFRQ[] = [
 // questions, so six of these eight are AB families in a BC-level setting (ext-1 to
 // ext-6); ext-7 (vector motion) and ext-8 (series) are BC-only. Part A families are
 // calculator-active. Tables are KaTeX arrays (the page has no GFM table support).
+// ext-9 to ext-17 fill Units 1 to 5 (see the note above ext-9).
 
 const extFRQs: CalcBCFRQ[] = [
   {
@@ -999,6 +1003,619 @@ Interval of convergence: $-\\sqrt{3} \\le x \\le \\sqrt{3}$.`,
 
 The series $f(1) = 1 - \\frac{1}{9} + \\frac{1}{45} - \\frac{1}{189} + \\cdots$ alternates, and its terms $\\frac{1}{(2n+1)3^n}$ decrease in absolute value to $0$. By the alternating series error bound,
 $$\\left|f(1) - \\frac{8}{9}\\right| \\le \\frac{1}{45} < \\frac{1}{40}$$`,
+      },
+    ],
+  },
+
+  // ─── Units 1 to 5 coverage (ext-9 to ext-17) ─────────────────────
+  // Two FRQs each for Units 1 to 4 and a second analytical FRQ for Unit 5. None of
+  // these uses integration, so each stays inside its own unit (or earlier units).
+  {
+    id: 'calcbc-ext-9',
+    type: 'long',
+    unit: 1,
+    title: 'Piecewise Function: Limits, Continuity & Asymptotes',
+    prompt: `Let $k$ be a constant, and let $f$ be the function defined by
+
+$$f(x) = \\begin{cases} \\dfrac{x^2 - 4}{x^2 - x - 2} & \\text{for } x < 2,\\ x \\ne -1 \\\\[2ex] k & \\text{for } x = 2 \\\\[1ex] \\dfrac{8\\left(\\sqrt{x + 7} - 3\\right)}{x - 2} & \\text{for } x > 2 \\end{cases}$$`,
+    totalPoints: 9,
+    timeRecommendation: '~15 minutes',
+    calculatorAllowed: false,
+    parts: [
+      {
+        label: '(a)',
+        prompt: `Find $\\displaystyle\\lim_{x \\to 2^-} f(x)$ and $\\displaystyle\\lim_{x \\to 2^+} f(x)$. Show the work that leads to your answers.`,
+        maxPoints: 3,
+        rubric: [
+          { points: 1, description: `Left-hand limit: factors and cancels to $\\dfrac{x + 2}{x + 1}$, so $\\lim_{x \\to 2^-} f(x) = \\dfrac{4}{3}$`, keywords: ['(x + 2)/(x + 1)', '(x+2)/(x+1)', '(x - 2)(x + 2)', '(x-2)(x+2)', '(x - 2)(x + 1)'] },
+          { points: 1, description: `Right-hand limit: multiplies by the conjugate $\\sqrt{x + 7} + 3$ to get $\\dfrac{8}{\\sqrt{x + 7} + 3}$`, keywords: ['conjugate', 'sqrt(x + 7) + 3', 'sqrt(x+7) + 3', '√(x + 7) + 3', '√(x+7) + 3', '8/(sqrt', '8/(√'] },
+          { points: 1, description: `Both limits equal $\\dfrac{4}{3}$ (right-hand limit $\\dfrac{8}{6} = \\dfrac{4}{3}$)`, keywords: ['4/3', '8/6'] },
+        ],
+        sampleAnswer: `For $x < 2$, $x \\ne -1$:
+$$f(x) = \\frac{(x - 2)(x + 2)}{(x - 2)(x + 1)} = \\frac{x + 2}{x + 1}, \\qquad \\lim_{x \\to 2^-} f(x) = \\frac{4}{3}$$
+
+For $x > 2$, multiply numerator and denominator by $\\sqrt{x + 7} + 3$:
+$$f(x) = \\frac{8\\left((x + 7) - 9\\right)}{(x - 2)\\left(\\sqrt{x + 7} + 3\\right)} = \\frac{8}{\\sqrt{x + 7} + 3}, \\qquad \\lim_{x \\to 2^+} f(x) = \\frac{8}{6} = \\frac{4}{3}$$`,
+      },
+      {
+        label: '(b)',
+        prompt: `Find the value of $k$ for which $f$ is continuous at $x = 2$. Justify your answer using the definition of continuity.`,
+        maxPoints: 1,
+        rubric: [
+          { points: 1, description: `$k = \\dfrac{4}{3}$, because the one-sided limits agree, so $\\lim_{x \\to 2} f(x) = \\dfrac{4}{3}$, and continuity at $x = 2$ requires $f(2) = \\lim_{x \\to 2} f(x)$`, keywords: ['k = 4/3', 'k=4/3', 'f(2) = 4/3', 'k is 4/3'] },
+        ],
+        sampleAnswer: `Since $\\lim_{x \\to 2^-} f(x) = \\lim_{x \\to 2^+} f(x) = \\frac{4}{3}$, $\\lim_{x \\to 2} f(x) = \\frac{4}{3}$. For $f$ to be continuous at $x = 2$ we need $f(2) = \\lim_{x \\to 2} f(x)$, so $k = \\frac{4}{3}$.`,
+      },
+      {
+        label: '(c)',
+        prompt: `Write an equation for each vertical asymptote and each horizontal asymptote of the graph of $f$. Use limits to justify your answers.`,
+        maxPoints: 3,
+        rubric: [
+          { points: 1, description: `Vertical asymptote $x = -1$ only, because $\\lim_{x \\to -1^-} f(x) = -\\infty$ (or $\\lim_{x \\to -1^+} f(x) = \\infty$); there is no vertical asymptote at $x = 2$, where the limit is finite`, keywords: ['x = -1', 'x=-1'] },
+          { points: 1, description: `Horizontal asymptote $y = 1$, because $\\lim_{x \\to -\\infty} f(x) = \\lim_{x \\to -\\infty} \\dfrac{x + 2}{x + 1} = 1$`, keywords: ['y = 1', 'y=1'] },
+          { points: 1, description: `Horizontal asymptote $y = 0$, because $\\lim_{x \\to \\infty} f(x) = \\lim_{x \\to \\infty} \\dfrac{8}{\\sqrt{x + 7} + 3} = 0$`, keywords: ['y = 0', 'y=0'] },
+        ],
+        sampleAnswer: `**Vertical.** For $x < 2$, $f(x) = \\frac{x + 2}{x + 1}$. As $x \\to -1$ the numerator approaches $1$ and the denominator approaches $0$:
+$$\\lim_{x \\to -1^-} f(x) = -\\infty, \\qquad \\lim_{x \\to -1^+} f(x) = \\infty$$
+so $x = -1$ is a vertical asymptote. At $x = 2$ the limit is the finite number $\\frac{4}{3}$, so there is no vertical asymptote there. The only vertical asymptote is $x = -1$.
+
+**Horizontal.**
+$$\\lim_{x \\to -\\infty} f(x) = \\lim_{x \\to -\\infty} \\frac{x + 2}{x + 1} = 1, \\qquad \\lim_{x \\to \\infty} f(x) = \\lim_{x \\to \\infty} \\frac{8}{\\sqrt{x + 7} + 3} = 0$$
+The horizontal asymptotes are $y = 1$ and $y = 0$.`,
+      },
+      {
+        label: '(d)',
+        prompt: `Let $k$ have the value found in part (b). Must there be a value $c$, for $2 < c < 9$, such that $f(c) = \\dfrac{5}{4}$? Justify your answer.`,
+        maxPoints: 2,
+        rubric: [
+          { points: 1, description: `States that $f$ is continuous on $[2, 9]$ and finds $f(2) = \\dfrac{4}{3}$ and $f(9) = \\dfrac{8}{7}$`, keywords: ['8/7', 'continuous on [2, 9]', 'continuous on [2,9]', 'f(9)'] },
+          { points: 1, description: `Yes, by the Intermediate Value Theorem, because $\\dfrac{8}{7} < \\dfrac{5}{4} < \\dfrac{4}{3}$`, keywords: ['intermediate value theorem', 'ivt'] },
+        ],
+        sampleAnswer: `With $k = \\frac{4}{3}$, $f$ is continuous at $x = 2$, and for $x > 2$ it is a quotient of continuous functions with a nonzero denominator. So $f$ is continuous on $[2, 9]$.
+
+$$f(2) = \\frac{4}{3} \\approx 1.333, \\qquad f(9) = \\frac{8(4 - 3)}{7} = \\frac{8}{7} \\approx 1.143$$
+
+Since $\\frac{8}{7} < \\frac{5}{4} < \\frac{4}{3}$, the Intermediate Value Theorem guarantees a value $c$ with $2 < c < 9$ such that $f(c) = \\frac{5}{4}$. **Yes.**`,
+      },
+    ],
+  },
+  {
+    id: 'calcbc-ext-10',
+    type: 'long',
+    unit: 1,
+    title: 'Squeeze Theorem & Continuity',
+    prompt: `The function $g$ is defined for all real numbers and satisfies $3 - x^2 \\le g(x) \\le 3 + x^2$ for all $x$. The function $h$ is defined by
+
+$$h(x) = \\begin{cases} \\dfrac{\\sin(6x)}{2x} & \\text{for } x < 0 \\\\[2ex] g(x) & \\text{for } x \\ge 0 \\end{cases}$$`,
+    totalPoints: 9,
+    timeRecommendation: '~15 minutes',
+    calculatorAllowed: false,
+    parts: [
+      {
+        label: '(a)',
+        prompt: `Find $\\displaystyle\\lim_{x \\to 0} g(x)$. Justify your answer.`,
+        maxPoints: 2,
+        rubric: [
+          { points: 1, description: `Limits of the bounds: $\\lim_{x \\to 0}(3 - x^2) = 3$ and $\\lim_{x \\to 0}(3 + x^2) = 3$`, keywords: ['3 - x^2', '3 + x^2', '3 - x²', '3 + x²', 'both 3', 'both equal 3', 'both approach 3'] },
+          { points: 1, description: `Concludes $\\lim_{x \\to 0} g(x) = 3$ by the Squeeze Theorem`, keywords: ['squeeze', 'sandwich'] },
+        ],
+        sampleAnswer: `$$\\lim_{x \\to 0}(3 - x^2) = 3 \\quad\\text{and}\\quad \\lim_{x \\to 0}(3 + x^2) = 3$$
+
+Because $3 - x^2 \\le g(x) \\le 3 + x^2$ for all $x$ and both bounds approach $3$, the Squeeze Theorem gives $\\displaystyle\\lim_{x \\to 0} g(x) = 3$.`,
+      },
+      {
+        label: '(b)',
+        prompt: `Is $h$ continuous at $x = 0$? Justify your answer.`,
+        maxPoints: 3,
+        rubric: [
+          { points: 1, description: `Left-hand limit: $\\lim_{x \\to 0^-} \\dfrac{\\sin(6x)}{2x} = 3\\lim_{x \\to 0^-}\\dfrac{\\sin(6x)}{6x} = 3$`, keywords: ['sin(6x)/(6x)', 'sin(6x)/6x', '3 * 1', '3(1)', '3 · 1', '6/2'] },
+          { points: 1, description: `$h(0) = g(0) = 3$ (the inequality at $x = 0$ gives $3 \\le g(0) \\le 3$) and $\\lim_{x \\to 0^+} h(x) = \\lim_{x \\to 0^+} g(x) = 3$`, keywords: ['g(0) = 3', 'h(0) = 3', 'g(0)=3', 'h(0)=3'] },
+          { points: 1, description: `Yes: $\\lim_{x \\to 0^-} h(x) = \\lim_{x \\to 0^+} h(x) = h(0) = 3$, so $h$ is continuous at $x = 0$`, keywords: ['continuous', 'equals h(0)', '= h(0)'] },
+        ],
+        sampleAnswer: `**Left-hand limit.**
+$$\\lim_{x \\to 0^-} \\frac{\\sin(6x)}{2x} = \\lim_{x \\to 0^-} 3\\cdot\\frac{\\sin(6x)}{6x} = 3(1) = 3$$
+
+**Right-hand limit.** For $x \\ge 0$, $h(x) = g(x)$, so by part (a) $\\displaystyle\\lim_{x \\to 0^+} h(x) = 3$.
+
+**Value.** At $x = 0$ the inequality reads $3 \\le g(0) \\le 3$, so $h(0) = g(0) = 3$.
+
+Since $\\displaystyle\\lim_{x \\to 0^-} h(x) = \\lim_{x \\to 0^+} h(x) = 3 = h(0)$, **yes**, $h$ is continuous at $x = 0$.`,
+      },
+      {
+        label: '(c)',
+        prompt: `Find $\\displaystyle\\lim_{x \\to -\\infty} h(x)$. Justify your answer.`,
+        maxPoints: 2,
+        rubric: [
+          { points: 1, description: `Bounds for $x < 0$: since $-1 \\le \\sin(6x) \\le 1$, $\\dfrac{1}{2x} \\le \\dfrac{\\sin(6x)}{2x} \\le -\\dfrac{1}{2x}$ (equivalently $\\left|h(x)\\right| \\le \\dfrac{1}{2|x|}$)`, keywords: ['-1 <= sin', '-1 ≤ sin', '1/(2|x|)', '1/(2x)', 'bounded', 'between -1 and 1'] },
+          { points: 1, description: `Answer: $\\lim_{x \\to -\\infty} h(x) = 0$, because both bounds approach $0$ (Squeeze Theorem)`, keywords: ['= 0', 'is 0', 'equals 0', 'approaches 0'] },
+        ],
+        sampleAnswer: `For $x < 0$, $h(x) = \\frac{\\sin(6x)}{2x}$. Since $-1 \\le \\sin(6x) \\le 1$ and $2x < 0$,
+$$\\frac{1}{2x} \\le \\frac{\\sin(6x)}{2x} \\le -\\frac{1}{2x}$$
+
+Both $\\frac{1}{2x}$ and $-\\frac{1}{2x}$ approach $0$ as $x \\to -\\infty$, so by the Squeeze Theorem
+$$\\lim_{x \\to -\\infty} h(x) = 0$$`,
+      },
+      {
+        label: '(d)',
+        prompt: `Find $\\displaystyle\\lim_{x \\to 0} \\frac{g(x) - 3}{x}$. Justify your answer.`,
+        maxPoints: 2,
+        rubric: [
+          { points: 1, description: `From $-x^2 \\le g(x) - 3 \\le x^2$, obtains $-|x| \\le \\dfrac{g(x) - 3}{x} \\le |x|$ for $x \\ne 0$ (equivalently $\\left|\\dfrac{g(x) - 3}{x}\\right| \\le |x|$)`, keywords: ['-x^2 <= g(x) - 3', '-x² ≤ g(x) - 3', '|x|', '-x <=', '-x ≤', 'divide by x', 'dividing by x'] },
+          { points: 1, description: `Answer: the limit is $0$, by the Squeeze Theorem, because $\\lim_{x \\to 0} |x| = 0$`, keywords: ['= 0', 'is 0', 'equals 0', 'limit is 0'] },
+        ],
+        sampleAnswer: `Subtracting $3$ from the given inequality: $-x^2 \\le g(x) - 3 \\le x^2$, so $\\left|g(x) - 3\\right| \\le x^2$. For $x \\ne 0$, dividing by $|x|$ gives
+$$\\left|\\frac{g(x) - 3}{x}\\right| \\le |x|, \\quad\\text{that is,}\\quad -|x| \\le \\frac{g(x) - 3}{x} \\le |x|$$
+
+Since $\\displaystyle\\lim_{x \\to 0}\\left(-|x|\\right) = \\lim_{x \\to 0} |x| = 0$, the Squeeze Theorem gives
+$$\\lim_{x \\to 0} \\frac{g(x) - 3}{x} = 0$$`,
+      },
+    ],
+  },
+  {
+    id: 'calcbc-ext-11',
+    type: 'long',
+    unit: 2,
+    title: 'Differentiability of a Piecewise Function',
+    prompt: `Let $a$ and $b$ be constants, and let $g$ be the function defined by
+
+$$g(x) = \\begin{cases} x^2 + 3x & \\text{for } x \\le 1 \\\\[1ex] a\\sqrt{x} + b & \\text{for } x > 1 \\end{cases}$$`,
+    totalPoints: 9,
+    timeRecommendation: '~15 minutes',
+    calculatorAllowed: false,
+    parts: [
+      {
+        label: '(a)',
+        prompt: `Use the limit definition of the derivative to show that $g'(x) = 2x + 3$ for $x < 1$.`,
+        maxPoints: 2,
+        rubric: [
+          { points: 1, description: `Difference quotient: $\\dfrac{(x + h)^2 + 3(x + h) - (x^2 + 3x)}{h}$ inside a limit as $h \\to 0$`, keywords: ['(x + h)^2', '(x+h)^2', '(x + h)²', '(x+h)²', 'lim'] },
+          { points: 1, description: `Simplifies to $\\lim_{h \\to 0}(2x + h + 3) = 2x + 3$`, keywords: ['2x + h + 3', '2x+h+3', '2xh + h^2 + 3h', '2xh + h² + 3h'] },
+        ],
+        sampleAnswer: `For $x < 1$ (and $h$ small enough that $x + h < 1$):
+$$g'(x) = \\lim_{h \\to 0} \\frac{(x + h)^2 + 3(x + h) - (x^2 + 3x)}{h} = \\lim_{h \\to 0} \\frac{2xh + h^2 + 3h}{h} = \\lim_{h \\to 0}(2x + h + 3) = 2x + 3$$`,
+      },
+      {
+        label: '(b)',
+        prompt: `Find the values of $a$ and $b$ for which $g$ is differentiable at $x = 1$. Show the work that leads to your answer.`,
+        maxPoints: 3,
+        rubric: [
+          { points: 1, description: `Continuity at $x = 1$: $a + b = 4$`, keywords: ['a + b = 4', 'a+b=4', 'a + b = 1 + 3'] },
+          { points: 1, description: `Equal one-sided derivatives at $x = 1$: $\\dfrac{a}{2\\sqrt{1}} = 2(1) + 3$, that is, $\\dfrac{a}{2} = 5$`, keywords: ['a/2 = 5', 'a/2=5', 'a/(2sqrt', 'a/(2√'] },
+          { points: 1, description: `Answer: $a = 10$ and $b = -6$`, keywords: ['a = 10', 'b = -6', 'a=10', 'b=-6'] },
+        ],
+        sampleAnswer: `A function that is differentiable at $x = 1$ must be continuous there:
+$$\\lim_{x \\to 1^-} g(x) = 1 + 3 = 4 = g(1), \\qquad \\lim_{x \\to 1^+} g(x) = a + b, \\qquad\\text{so } a + b = 4$$
+
+The one-sided derivatives must also agree. From the left the slope is $2(1) + 3 = 5$. For $x > 1$, $g'(x) = \\dfrac{a}{2\\sqrt{x}}$, so from the right the slope is $\\dfrac{a}{2}$:
+$$\\frac{a}{2} = 5 \\implies a = 10, \\qquad b = 4 - 10 = -6$$`,
+      },
+      {
+        label: '(c)',
+        prompt: `Using the values of $a$ and $b$ from part (b), write an equation for the line tangent to the graph of $g$ at $x = 4$.`,
+        maxPoints: 2,
+        rubric: [
+          { points: 1, description: `$g(4) = 10\\sqrt{4} - 6 = 14$ and $g'(4) = \\dfrac{10}{2\\sqrt{4}} = \\dfrac{5}{2}$`, keywords: ['14', '5/2', '2.5'] },
+          { points: 1, description: `Tangent line: $y - 14 = \\dfrac{5}{2}(x - 4)$ (equivalently $y = \\dfrac{5}{2}x + 4$)`, keywords: ['y - 14 = (5/2)(x - 4)', 'y - 14 = 5/2(x - 4)', 'y - 14 = 2.5(x - 4)', 'y = (5/2)x + 4', 'y = 5/2x + 4', 'y = 2.5x + 4', 'y - 14'] },
+        ],
+        sampleAnswer: `For $x > 1$, $g(x) = 10\\sqrt{x} - 6$ and $g'(x) = \\dfrac{5}{\\sqrt{x}}$.
+
+$$g(4) = 10(2) - 6 = 14, \\qquad g'(4) = \\frac{5}{2}$$
+
+Tangent line: $y - 14 = \\dfrac{5}{2}(x - 4)$, which is the same as $y = \\dfrac{5}{2}x + 4$.`,
+      },
+      {
+        label: '(d)',
+        prompt: `Using the values of $a$ and $b$ from part (b), let $h(x) = \\dfrac{g(x)}{x}$. Find $h'(4)$.`,
+        maxPoints: 2,
+        rubric: [
+          { points: 1, description: `Quotient rule: $h'(x) = \\dfrac{x\\,g'(x) - g(x)}{x^2}$ (or differentiates $h(x) = 10x^{-1/2} - 6x^{-1}$ term by term)`, keywords: ["xg'(x) - g(x)", "x g'(x) - g(x)", "g'(x)x - g(x)", 'quotient rule', '10x^{-1/2}', '10x^(-1/2)', '-5x^(-3/2)', '-5x^{-3/2}'] },
+          { points: 1, description: `Answer: $h'(4) = \\dfrac{4\\left(\\frac{5}{2}\\right) - 14}{16} = -\\dfrac{1}{4}$`, keywords: ['-1/4', '-0.25', '-4/16'] },
+        ],
+        sampleAnswer: `By the quotient rule,
+$$h'(x) = \\frac{x\\,g'(x) - g(x)}{x^2}, \\qquad h'(4) = \\frac{4\\left(\\frac{5}{2}\\right) - 14}{16} = \\frac{10 - 14}{16} = -\\frac{1}{4}$$
+
+Check: for $x > 1$, $h(x) = 10x^{-1/2} - 6x^{-1}$, so $h'(x) = -5x^{-3/2} + 6x^{-2}$ and $h'(4) = -\\frac{5}{8} + \\frac{6}{16} = -\\frac{1}{4}$.`,
+      },
+    ],
+  },
+  {
+    id: 'calcbc-ext-12',
+    type: 'long',
+    unit: 2,
+    title: 'Table of Values: Product Rule, Quotient Rule & a Limit',
+    prompt: `The functions $f$ and $g$ are differentiable for all real numbers. Selected values of $f$, $g$ and their derivatives are given in the table.
+
+$$\\begin{array}{c|c|c|c|c} x & f(x) & f'(x) & g(x) & g'(x) \\\\ \\hline 1 & 2 & 5 & -3 & 4 \\\\ 2 & 6 & 3 & 4 & -5 \\\\ 4 & 8 & 3 & 1 & 2 \\end{array}$$`,
+    totalPoints: 9,
+    timeRecommendation: '~15 minutes',
+    calculatorAllowed: false,
+    parts: [
+      {
+        label: '(a)',
+        prompt: `Let $h(x) = f(x)\\,g(x)$. Find $h'(2)$.`,
+        maxPoints: 2,
+        rubric: [
+          { points: 1, description: `Product rule: $h'(2) = f'(2)g(2) + f(2)g'(2)$`, keywords: ["f'(2)g(2) + f(2)g'(2)", "f(2)g'(2) + f'(2)g(2)", 'product rule', '3(4) + 6(-5)', '(3)(4) + (6)(-5)', '12 - 30'] },
+          { points: 1, description: `Answer: $3(4) + 6(-5) = -18$`, keywords: ['-18'] },
+        ],
+        sampleAnswer: `$$h'(2) = f'(2)g(2) + f(2)g'(2) = (3)(4) + (6)(-5) = 12 - 30 = -18$$`,
+      },
+      {
+        label: '(b)',
+        prompt: `Let $k(x) = \\dfrac{g(x)}{f(x)}$. Find $k'(1)$.`,
+        maxPoints: 2,
+        rubric: [
+          { points: 1, description: `Quotient rule: $k'(1) = \\dfrac{g'(1)f(1) - g(1)f'(1)}{\\left(f(1)\\right)^2}$`, keywords: ["g'(1)f(1) - g(1)f'(1)", "f(1)g'(1) - g(1)f'(1)", 'quotient rule', '4(2) - (-3)(5)', '(4)(2) - (-3)(5)', '8 + 15'] },
+          { points: 1, description: `Answer: $\\dfrac{4(2) - (-3)(5)}{2^2} = \\dfrac{23}{4}$`, keywords: ['23/4', '5.75'] },
+        ],
+        sampleAnswer: `$$k'(1) = \\frac{g'(1)f(1) - g(1)f'(1)}{\\left(f(1)\\right)^2} = \\frac{(4)(2) - (-3)(5)}{4} = \\frac{8 + 15}{4} = \\frac{23}{4}$$`,
+      },
+      {
+        label: '(c)',
+        prompt: `Find $\\displaystyle\\lim_{x \\to 4} \\frac{\\sqrt{x}\\,f(x) - 16}{x - 4}$. Show the work that leads to your answer.`,
+        maxPoints: 3,
+        rubric: [
+          { points: 1, description: `Recognizes the limit as $p'(4)$ for $p(x) = \\sqrt{x}\\,f(x)$, since $p(4) = 2(8) = 16$ (also accept L'Hospital's Rule applied to the form $\\dfrac{0}{0}$)`, keywords: ["p'(4)", "l'hospital", "l'hopital", 'derivative of', 'definition of the derivative', 'definition of derivative', 'derivative at x = 4', 'derivative at 4'] },
+          { points: 1, description: `Product rule with the power rule: $p'(x) = \\dfrac{1}{2\\sqrt{x}}f(x) + \\sqrt{x}\\,f'(x)$`, keywords: ['1/(2sqrt(x))', '1/(2√x)', 'f(x)/(2sqrt(x))', 'f(x)/(2√x)', "sqrt(x)f'(x)", "√x f'(x)", '(1/4)(8)', '8/4 + 2(3)'] },
+          { points: 1, description: `Answer: $\\dfrac{8}{4} + 2(3) = 8$`, keywords: ['= 8', 'is 8', 'equals 8', '2 + 6'] },
+        ],
+        sampleAnswer: `Let $p(x) = \\sqrt{x}\\,f(x)$. Then $p(4) = 2 \\cdot 8 = 16$, so the limit is the definition of the derivative of $p$ at $x = 4$:
+$$\\lim_{x \\to 4} \\frac{\\sqrt{x}\\,f(x) - 16}{x - 4} = \\lim_{x \\to 4} \\frac{p(x) - p(4)}{x - 4} = p'(4)$$
+
+By the product rule, $p'(x) = \\dfrac{1}{2\\sqrt{x}}f(x) + \\sqrt{x}\\,f'(x)$, so
+$$p'(4) = \\frac{1}{4}(8) + 2(3) = 2 + 6 = 8$$`,
+      },
+      {
+        label: '(d)',
+        prompt: `Let $w(x) = \\dfrac{e^x g(x)}{x}$. Write an equation for the line tangent to the graph of $w$ at $x = 1$.`,
+        maxPoints: 2,
+        rubric: [
+          { points: 1, description: `Slope: $w'(1) = \\dfrac{\\left(e\\,g(1) + e\\,g'(1)\\right)(1) - e\\,g(1)}{1^2} = e(-3 + 4) + 3e = 4e$`, keywords: ['4e'] },
+          { points: 1, description: `Tangent line through $(1, -3e)$: $y + 3e = 4e(x - 1)$ (equivalently $y = 4ex - 7e$)`, keywords: ['y + 3e = 4e(x - 1)', 'y - (-3e) = 4e(x - 1)', 'y = 4ex - 7e', 'y = 4e(x - 1) - 3e', '-3e', '7e'] },
+        ],
+        sampleAnswer: `The numerator $e^x g(x)$ has derivative $e^x g(x) + e^x g'(x)$ by the product rule. By the quotient rule,
+$$w'(x) = \\frac{\\left(e^x g(x) + e^x g'(x)\\right)x - e^x g(x)}{x^2}$$
+
+$$w'(1) = \\left(e(-3) + e(4)\\right)(1) - e(-3) = e + 3e = 4e, \\qquad w(1) = \\frac{e(-3)}{1} = -3e$$
+
+Tangent line: $y + 3e = 4e(x - 1)$.`,
+      },
+    ],
+  },
+  {
+    id: 'calcbc-ext-13',
+    type: 'long',
+    unit: 3,
+    title: 'Implicit Differentiation on a Curve',
+    prompt: `Consider the curve defined by the equation $xy^2 - x^3y = 6$. The points $(1, -2)$ and $(1, 3)$ are on the curve.`,
+    totalPoints: 9,
+    timeRecommendation: '~15 minutes',
+    calculatorAllowed: false,
+    parts: [
+      {
+        label: '(a)',
+        prompt: `Show that $\\dfrac{dy}{dx} = \\dfrac{3x^2y - y^2}{2xy - x^3}$.`,
+        maxPoints: 2,
+        rubric: [
+          { points: 1, description: `Implicit differentiation with the product rule on both terms: $y^2 + 2xy\\dfrac{dy}{dx} - 3x^2y - x^3\\dfrac{dy}{dx} = 0$`, keywords: ['y^2 + 2xy', 'y² + 2xy', '2xy dy/dx', "2xyy'", "2xy y'", '- 3x^2y - x^3', "x^3 dy/dx", "x^3y'"] },
+          { points: 1, description: `Solves for $\\dfrac{dy}{dx}$: $\\dfrac{dy}{dx}\\left(2xy - x^3\\right) = 3x^2y - y^2$`, keywords: ['(2xy - x^3)', '(2xy - x³)', '3x^2y - y^2', '3x²y - y²'] },
+        ],
+        sampleAnswer: `Differentiate both sides with respect to $x$, using the product rule on each term:
+$$y^2 + 2xy\\frac{dy}{dx} - 3x^2y - x^3\\frac{dy}{dx} = 0$$
+
+$$\\frac{dy}{dx}\\left(2xy - x^3\\right) = 3x^2y - y^2 \\implies \\frac{dy}{dx} = \\frac{3x^2y - y^2}{2xy - x^3}$$`,
+      },
+      {
+        label: '(b)',
+        prompt: `Write an equation for the line tangent to the curve at the point $(1, -2)$.`,
+        maxPoints: 2,
+        rubric: [
+          { points: 1, description: `Slope at $(1, -2)$: $\\dfrac{3(1)(-2) - (-2)^2}{2(1)(-2) - 1} = \\dfrac{-10}{-5} = 2$`, keywords: ['-10/-5', '(-10)/(-5)', 'slope = 2', 'slope is 2', 'dy/dx = 2', 'm = 2'] },
+          { points: 1, description: `Tangent line: $y + 2 = 2(x - 1)$ (equivalently $y = 2x - 4$)`, keywords: ['y + 2 = 2(x - 1)', 'y - (-2) = 2(x - 1)', 'y = 2x - 4', 'y+2=2(x-1)', 'y=2x-4'] },
+        ],
+        sampleAnswer: `$$\\frac{dy}{dx}\\bigg|_{(1, -2)} = \\frac{3(1)^2(-2) - (-2)^2}{2(1)(-2) - (1)^3} = \\frac{-6 - 4}{-4 - 1} = \\frac{-10}{-5} = 2$$
+
+Tangent line: $y + 2 = 2(x - 1)$, which is the same as $y = 2x - 4$.`,
+      },
+      {
+        label: '(c)',
+        prompt: `Find the coordinates of each point on the curve at which the line tangent to the curve is horizontal. Show the work that leads to your answer.`,
+        maxPoints: 2,
+        rubric: [
+          { points: 1, description: `Sets the numerator equal to $0$: $y(3x^2 - y) = 0$, and rejects $y = 0$ (no point of the curve has $y = 0$, since that would give $0 = 6$), leaving $y = 3x^2$`, keywords: ['y = 3x^2', 'y = 3x²', 'y=3x^2', '3x^2 - y = 0', '3x^2y - y^2 = 0', 'y(3x^2 - y)'] },
+          { points: 1, description: `Substitutes into the curve: $9x^5 - 3x^5 = 6$, so $x = 1$ and the only such point is $(1, 3)$ (where $2xy - x^3 = 5 \\ne 0$)`, keywords: ['(1, 3)', '(1,3)', '6x^5 = 6', 'x^5 = 1', 'x = 1 and y = 3'] },
+        ],
+        sampleAnswer: `The tangent line is horizontal where $3x^2y - y^2 = y(3x^2 - y) = 0$ and $2xy - x^3 \\ne 0$.
+
+No point on the curve has $y = 0$, because that would give $0 = 6$. So $y = 3x^2$. Substituting into the equation of the curve:
+$$x(3x^2)^2 - x^3(3x^2) = 9x^5 - 3x^5 = 6x^5 = 6 \\implies x = 1,\\ y = 3$$
+
+At $(1, 3)$ the denominator is $2(1)(3) - 1 = 5 \\ne 0$. The tangent line is horizontal only at the point $(1, 3)$.`,
+      },
+      {
+        label: '(d)',
+        prompt: `Find the value of $\\dfrac{d^2y}{dx^2}$ at the point $(1, 3)$. Show the work that leads to your answer.`,
+        maxPoints: 3,
+        rubric: [
+          { points: 1, description: `Differentiates a second time, with the product and chain rules (either the quotient for $\\dfrac{dy}{dx}$ or the relation $y^2 + 2xy\\dfrac{dy}{dx} - 3x^2y - x^3\\dfrac{dy}{dx} = 0$)`, keywords: ['6xy', "d^2y/dx^2", "y''", 'quotient rule', 'differentiate again', 'second derivative'] },
+          { points: 1, description: `Uses $\\dfrac{dy}{dx} = 0$ at $(1, 3)$ in the second-derivative expression`, keywords: ['dy/dx = 0', "y' = 0", 'dy/dx=0', "y'=0"] },
+          { points: 1, description: `Answer: $\\dfrac{d^2y}{dx^2} = \\dfrac{6(1)(3)}{5} = \\dfrac{18}{5}$`, keywords: ['18/5', '3.6'] },
+        ],
+        sampleAnswer: `From part (c), $\\dfrac{dy}{dx} = 0$ at $(1, 3)$. Differentiate the quotient from part (a):
+$$\\frac{d^2y}{dx^2} = \\frac{\\left(6xy + 3x^2\\frac{dy}{dx} - 2y\\frac{dy}{dx}\\right)\\left(2xy - x^3\\right) - \\left(3x^2y - y^2\\right)\\left(2y + 2x\\frac{dy}{dx} - 3x^2\\right)}{\\left(2xy - x^3\\right)^2}$$
+
+At $(1, 3)$, $\\dfrac{dy}{dx} = 0$ and $3x^2y - y^2 = 0$, so the second product is $0$:
+$$\\frac{d^2y}{dx^2}\\bigg|_{(1, 3)} = \\frac{\\left(6(1)(3)\\right)(5) - 0}{5^2} = \\frac{90}{25} = \\frac{18}{5}$$
+
+Check: differentiating $y^2 + 2xy\\,y' - 3x^2y - x^3y' = 0$ once more and setting $y' = 0$ at $(1, 3)$ gives $2xy\\,y'' - 6xy - x^3y'' = 0$, that is, $6y'' - 18 - y'' = 0$, so $y'' = \\frac{18}{5}$.`,
+      },
+    ],
+  },
+  {
+    id: 'calcbc-ext-14',
+    type: 'long',
+    unit: 3,
+    title: 'Table of Values: Chain Rule & Inverse Functions',
+    prompt: `The function $f$ is differentiable and strictly increasing for all real numbers. Selected values of $f$ and its derivative $f'$ are given in the table. The function $g$ is the inverse of $f$, so $g(f(x)) = x$ for all $x$.
+
+$$\\begin{array}{c|c|c|c|c} x & 1 & 2 & 3 & 6 \\\\ \\hline f(x) & 2 & 3 & 6 & 10 \\\\ \\hline f'(x) & 4 & \\frac{1}{2} & 5 & 2 \\end{array}$$`,
+    totalPoints: 9,
+    timeRecommendation: '~15 minutes',
+    calculatorAllowed: false,
+    parts: [
+      {
+        label: '(a)',
+        prompt: `Write an equation for the line tangent to the graph of $g$ at $x = 3$.`,
+        maxPoints: 2,
+        rubric: [
+          { points: 1, description: `$g(3) = 2$ and $g'(3) = \\dfrac{1}{f'(g(3))} = \\dfrac{1}{f'(2)} = 2$`, keywords: ["1/f'(2)", "1/f'(g(3))", "g'(3) = 2", '1/(1/2)'] },
+          { points: 1, description: `Tangent line: $y - 2 = 2(x - 3)$ (equivalently $y = 2x - 4$)`, keywords: ['y - 2 = 2(x - 3)', 'y-2=2(x-3)', 'y = 2x - 4', 'y=2x-4'] },
+        ],
+        sampleAnswer: `Since $f(2) = 3$, $g(3) = 2$.
+
+$$g'(3) = \\frac{1}{f'(g(3))} = \\frac{1}{f'(2)} = \\frac{1}{1/2} = 2$$
+
+Tangent line: $y - 2 = 2(x - 3)$.`,
+      },
+      {
+        label: '(b)',
+        prompt: `Let $h(x) = f(f(x))$. Find $h'(1)$.`,
+        maxPoints: 2,
+        rubric: [
+          { points: 1, description: `Chain rule: $h'(1) = f'(f(1))\\cdot f'(1) = f'(2)\\cdot f'(1)$`, keywords: ["f'(f(1))", "f'(2)f'(1)", "f'(2) * f'(1)", "f'(2)·f'(1)", "f'(f(x))f'(x)", "f'(f(x)) f'(x)", '(1/2)(4)', 'chain rule'] },
+          { points: 1, description: `Answer: $\\dfrac{1}{2}(4) = 2$`, keywords: ["h'(1) = 2", '= 2', 'is 2', 'equals 2'] },
+        ],
+        sampleAnswer: `$$h'(x) = f'(f(x))\\cdot f'(x), \\qquad h'(1) = f'(f(1))\\cdot f'(1) = f'(2)\\cdot f'(1) = \\frac{1}{2}(4) = 2$$`,
+      },
+      {
+        label: '(c)',
+        prompt: `Let $k(x) = \\arctan(f(x))$. Find $k'(1)$.`,
+        maxPoints: 2,
+        rubric: [
+          { points: 1, description: `Derivative: $k'(x) = \\dfrac{f'(x)}{1 + \\left(f(x)\\right)^2}$`, keywords: ["f'(x)/(1 + (f(x))^2)", "f'(x)/(1 + f(x)^2)", "f'(1)/(1 + f(1)^2)", '1/(1 + (f(x))^2)', '1/(1 + f(x)^2)', '4/(1 + 4)', '4/(1 + 2^2)'] },
+          { points: 1, description: `Answer: $k'(1) = \\dfrac{4}{1 + 2^2} = \\dfrac{4}{5}$`, keywords: ['4/5', '0.8'] },
+        ],
+        sampleAnswer: `$$k'(x) = \\frac{1}{1 + \\left(f(x)\\right)^2}\\cdot f'(x), \\qquad k'(1) = \\frac{f'(1)}{1 + \\left(f(1)\\right)^2} = \\frac{4}{1 + 4} = \\frac{4}{5}$$`,
+      },
+      {
+        label: '(d)',
+        prompt: `Let $m(x) = x^2 g(2x)$. Find $m'(3)$. Show the work that leads to your answer.`,
+        maxPoints: 3,
+        rubric: [
+          { points: 1, description: `Product rule with the chain rule: $m'(x) = 2x\\,g(2x) + 2x^2 g'(2x)$`, keywords: ["2xg(2x) + 2x^2g'(2x)", "2x g(2x) + 2x^2 g'(2x)", "2x^2g'(2x)", "2x^2 g'(2x)", "x^2 * 2g'(2x)", "2x²g'(2x)", "18g'(6)", "6g(6)"] },
+          { points: 1, description: `Inverse values: $g(6) = 3$ and $g'(6) = \\dfrac{1}{f'(3)} = \\dfrac{1}{5}$`, keywords: ["g'(6) = 1/5", "1/f'(3)", 'g(6) = 3', "g'(6)=1/5"] },
+          { points: 1, description: `Answer: $m'(3) = 6(3) + 18\\left(\\dfrac{1}{5}\\right) = \\dfrac{108}{5}$`, keywords: ['108/5', '21.6'] },
+        ],
+        sampleAnswer: `$$m'(x) = 2x\\,g(2x) + x^2\\cdot g'(2x)\\cdot 2 = 2x\\,g(2x) + 2x^2 g'(2x)$$
+
+Since $f(3) = 6$, $g(6) = 3$ and $g'(6) = \\dfrac{1}{f'(3)} = \\dfrac{1}{5}$.
+
+$$m'(3) = 2(3)g(6) + 2(9)g'(6) = 6(3) + 18\\left(\\frac{1}{5}\\right) = 18 + \\frac{18}{5} = \\frac{108}{5}$$`,
+      },
+    ],
+  },
+  {
+    id: 'calcbc-ext-15',
+    type: 'long',
+    unit: 4,
+    title: 'Related Rates: Tracking a Drone',
+    prompt: `A drone flies in a straight line at a constant height of 60 meters above level ground, moving directly away from a camera that sits on the ground at point $C$. Let $x$ be the horizontal distance, in meters, from $C$ to the point on the ground directly below the drone, let $z$ be the straight-line distance, in meters, from the camera to the drone, and let $\\theta$ be the angle of elevation, in radians, from the camera to the drone. The drone moves so that $\\dfrac{dx}{dt} = 9$ meters per second at all times, where $t$ is time in seconds.`,
+    totalPoints: 9,
+    timeRecommendation: '~15 minutes',
+    calculatorAllowed: false,
+    parts: [
+      {
+        label: '(a)',
+        prompt: `Find the rate of change of $z$ with respect to time, in meters per second, at the instant when $x = 80$.`,
+        maxPoints: 2,
+        rubric: [
+          { points: 1, description: `Differentiates $z^2 = x^2 + 60^2$ with respect to $t$: $2z\\dfrac{dz}{dt} = 2x\\dfrac{dx}{dt}$`, keywords: ['2z dz/dt = 2x dx/dt', 'z dz/dt = x dx/dt', '2z(dz/dt) = 2x(dx/dt)', 'z^2 = x^2 + 3600', 'z^2 = x^2 + 60^2', 'z² = x² + 3600'] },
+          { points: 1, description: `Answer: with $z = 100$, $\\dfrac{dz}{dt} = \\dfrac{80(9)}{100} = 7.2$ meters per second`, keywords: ['7.2', '36/5', '720/100'] },
+        ],
+        sampleAnswer: `$z^2 = x^2 + 60^2$. Differentiating with respect to $t$:
+$$2z\\frac{dz}{dt} = 2x\\frac{dx}{dt} \\implies \\frac{dz}{dt} = \\frac{x}{z}\\cdot\\frac{dx}{dt}$$
+
+When $x = 80$, $z = \\sqrt{80^2 + 60^2} = 100$, so
+$$\\frac{dz}{dt} = \\frac{80}{100}(9) = 7.2 \\text{ meters per second}$$`,
+      },
+      {
+        label: '(b)',
+        prompt: `Find the rate of change of $\\theta$ with respect to time, in radians per second, at the instant when $x = 80$.`,
+        maxPoints: 3,
+        rubric: [
+          { points: 1, description: `Relates $\\theta$ and $x$: $\\tan\\theta = \\dfrac{60}{x}$ (or an equivalent equation such as $\\theta = \\arctan\\dfrac{60}{x}$)`, keywords: ['tan(theta) = 60/x', 'tanθ = 60/x', 'tan θ = 60/x', 'arctan(60/x)', 'cot', 'sin(theta) = 60/z', 'sinθ = 60/z'] },
+          { points: 1, description: `Differentiates with respect to $t$: $\\sec^2\\theta\\,\\dfrac{d\\theta}{dt} = -\\dfrac{60}{x^2}\\dfrac{dx}{dt}$`, keywords: ['sec^2', 'sec²', '-60/x^2', '-60/x²', '-60/(x^2 + 3600)', '-60/(x² + 3600)'] },
+          { points: 1, description: `Answer: $\\dfrac{d\\theta}{dt} = -\\dfrac{60(9)}{80^2 + 60^2} = -0.054$ radian per second`, keywords: ['-0.054', '-27/500', '-540/10000'] },
+        ],
+        sampleAnswer: `$\\tan\\theta = \\dfrac{60}{x}$. Differentiating with respect to $t$:
+$$\\sec^2\\theta\\,\\frac{d\\theta}{dt} = -\\frac{60}{x^2}\\cdot\\frac{dx}{dt}$$
+
+When $x = 80$, $z = 100$ and $\\sec^2\\theta = \\dfrac{z^2}{x^2} = \\dfrac{10000}{6400}$, so
+$$\\frac{d\\theta}{dt} = -\\frac{60(9)}{6400}\\cdot\\frac{6400}{10000} = -\\frac{540}{10000} = -0.054 \\text{ radian per second}$$
+
+The angle of elevation is decreasing at $0.054$ radian per second.`,
+      },
+      {
+        label: '(c)',
+        prompt: `Consider $z$ as a function of $x$. Use the line tangent to the graph of $z$ at $x = 80$ to approximate the value of $z$ when $x = 83$.`,
+        maxPoints: 2,
+        rubric: [
+          { points: 1, description: `Slope: $\\dfrac{dz}{dx} = \\dfrac{x}{\\sqrt{x^2 + 3600}} = \\dfrac{x}{z}$, which is $\\dfrac{80}{100} = 0.8$ at $x = 80$`, keywords: ['0.8', '4/5', '80/100', 'x/z', 'x/sqrt(x^2 + 3600)', 'x/√(x² + 3600)'] },
+          { points: 1, description: `Approximation: $z \\approx 100 + 0.8(83 - 80) = 102.4$ meters`, keywords: ['102.4'] },
+        ],
+        sampleAnswer: `$z = \\sqrt{x^2 + 3600}$, so $\\dfrac{dz}{dx} = \\dfrac{x}{\\sqrt{x^2 + 3600}}$, which equals $\\dfrac{80}{100} = 0.8$ at $x = 80$.
+
+Tangent line: $z \\approx 100 + 0.8(x - 80)$. At $x = 83$:
+$$z \\approx 100 + 0.8(3) = 102.4 \\text{ meters}$$`,
+      },
+      {
+        label: '(d)',
+        prompt: `Find $\\dfrac{d^2z}{dt^2}$ at the instant when $x = 80$. Show the work that leads to your answer.`,
+        maxPoints: 2,
+        rubric: [
+          { points: 1, description: `Differentiates $z\\dfrac{dz}{dt} = x\\dfrac{dx}{dt}$ with respect to $t$, using $\\dfrac{d^2x}{dt^2} = 0$: $\\left(\\dfrac{dz}{dt}\\right)^2 + z\\dfrac{d^2z}{dt^2} = \\left(\\dfrac{dx}{dt}\\right)^2$ (or an equivalent second derivative)`, keywords: ['(dz/dt)^2 + z', '(dz/dt)² + z', '(dx/dt)^2', '(dx/dt)²', '81 - 51.84', '3600/z^3', '3600/z³', '7.2^2', '51.84'] },
+          { points: 1, description: `Answer: $\\dfrac{d^2z}{dt^2} = \\dfrac{81 - 7.2^2}{100} = 0.2916$ meter per second per second`, keywords: ['0.2916', '0.292', '729/2500', '29.16/100'] },
+        ],
+        sampleAnswer: `From part (a), $z\\dfrac{dz}{dt} = x\\dfrac{dx}{dt}$. Differentiate with respect to $t$. Because $\\dfrac{dx}{dt} = 9$ is constant, $\\dfrac{d^2x}{dt^2} = 0$:
+$$\\left(\\frac{dz}{dt}\\right)^2 + z\\frac{d^2z}{dt^2} = \\left(\\frac{dx}{dt}\\right)^2 + x\\frac{d^2x}{dt^2} = 81$$
+
+When $x = 80$: $z = 100$ and $\\dfrac{dz}{dt} = 7.2$, so
+$$\\frac{d^2z}{dt^2} = \\frac{81 - (7.2)^2}{100} = \\frac{81 - 51.84}{100} = 0.2916 \\text{ meter per second per second}$$`,
+      },
+    ],
+  },
+  {
+    id: 'calcbc-ext-16',
+    type: 'long',
+    unit: 4,
+    title: 'Particle Motion from a Position Function',
+    prompt: `A particle moves along the $x$-axis so that its position at time $t$, for $0 \\le t \\le 6$, is given by $x(t) = 4te^{-0.5t} - t$, where $x(t)$ is measured in meters and $t$ is measured in seconds.`,
+    totalPoints: 9,
+    timeRecommendation: '~15 minutes',
+    calculatorAllowed: true,
+    parts: [
+      {
+        label: '(a)',
+        prompt: `Find the velocity and the acceleration of the particle at time $t = 3$. Is the speed of the particle increasing or decreasing at time $t = 3$? Give a reason for your answer.`,
+        maxPoints: 2,
+        rubric: [
+          { points: 1, description: `$v(3) = x'(3) \\approx -1.446$ and $a(3) = x''(3) \\approx -0.223$`, keywords: ['-1.446', '-1.45', '-0.223', '-2e^{-1.5} - 1', '-e^{-1.5}', '-e^(-1.5)'] },
+          { points: 1, description: `Increasing, because $v(3)$ and $a(3)$ have the same sign (both negative)`, keywords: ['increasing', 'speeding up'] },
+        ],
+        sampleAnswer: `$$v(t) = x'(t) = 4e^{-0.5t}(1 - 0.5t) - 1, \\qquad a(t) = v'(t) = (t - 4)e^{-0.5t}$$
+
+$$v(3) = -2e^{-1.5} - 1 \\approx -1.446 \\text{ meters per second}, \\qquad a(3) = -e^{-1.5} \\approx -0.223 \\text{ meter per second per second}$$
+
+Since $v(3) < 0$ and $a(3) < 0$ have the same sign, the speed of the particle is **increasing** at $t = 3$.`,
+      },
+      {
+        label: '(b)',
+        prompt: `Find the time $t$, for $0 < t < 6$, at which the particle is at rest. Find the total distance traveled by the particle over the time interval $0 \\le t \\le 6$.`,
+        maxPoints: 3,
+        rubric: [
+          { points: 1, description: `Solves $v(t) = 0$: $t \\approx 1.123$`, keywords: ['1.123', '1.12'] },
+          { points: 1, description: `Positions: $x(0) = 0$, $x(1.123) \\approx 1.439$ and $x(6) = 24e^{-3} - 6 \\approx -4.805$ (or sets up $\\int_0^6 \\left|v(t)\\right|\\,dt$, which uses a later unit but is also correct)`, keywords: ['|v(t)|', 'abs(v', 'integral of |v', '1.439', '1.44', '-4.805', '-4.81', '24e^{-3} - 6', '24e^(-3) - 6'] },
+          { points: 1, description: `Total distance: $\\left|x(1.123) - x(0)\\right| + \\left|x(6) - x(1.123)\\right| \\approx 1.439 + 6.244 = 7.683$ meters`, keywords: ['7.683', '7.68'] },
+        ],
+        sampleAnswer: `$v(t) = 4e^{-0.5t}(1 - 0.5t) - 1 = 0$ at $t \\approx 1.123$, the only such time in $0 < t < 6$. The particle moves right for $0 \\le t < 1.123$ and left for $1.123 < t \\le 6$.
+
+$$x(0) = 0, \\qquad x(1.123) \\approx 1.439, \\qquad x(6) = 24e^{-3} - 6 \\approx -4.805$$
+
+$$\\text{Total distance} = \\left|x(1.123) - x(0)\\right| + \\left|x(6) - x(1.123)\\right| \\approx 1.439 + 6.244 = 7.683 \\text{ meters}$$`,
+      },
+      {
+        label: '(c)',
+        prompt: `Find all times $t$, for $0 < t < 6$, at which the speed of the particle is 1 meter per second.`,
+        maxPoints: 2,
+        rubric: [
+          { points: 1, description: `$v(t) = 1$ at $t \\approx 0.630$`, keywords: ['0.630', '0.63', '0.629'] },
+          { points: 1, description: `$v(t) = -1$ at $t = 2$ (since $4e^{-0.5t}(1 - 0.5t) = 0$ only when $t = 2$)`, keywords: ['t = 2', 't=2', 'v(2) = -1', '2 seconds'] },
+        ],
+        sampleAnswer: `Speed is $\\left|v(t)\\right|$, so the speed is $1$ when $v(t) = 1$ or $v(t) = -1$.
+
+- $v(t) = 1$: $4e^{-0.5t}(1 - 0.5t) = 2$, which gives $t \\approx 0.630$.
+- $v(t) = -1$: $4e^{-0.5t}(1 - 0.5t) = 0$, which gives $t = 2$.
+
+The speed is 1 meter per second at $t \\approx 0.630$ and at $t = 2$.`,
+      },
+      {
+        label: '(d)',
+        prompt: `Find $\\displaystyle\\lim_{t \\to 0^+} \\frac{x(t)}{\\ln(1 + 2t)}$. Show the work that leads to your answer.`,
+        maxPoints: 2,
+        rubric: [
+          { points: 1, description: `Shows the form $\\dfrac{0}{0}$ ($\\lim_{t \\to 0^+} x(t) = 0$ and $\\lim_{t \\to 0^+} \\ln(1 + 2t) = 0$) and applies L'Hospital's Rule: $\\lim_{t \\to 0^+} \\dfrac{x'(t)}{2/(1 + 2t)}$`, keywords: ["l'hospital", "l'hopital", "l'hôpital", '0/0', 'lhopital', 'lhospital'] },
+          { points: 1, description: `Answer: $\\dfrac{x'(0)}{2} = \\dfrac{3}{2}$`, keywords: ['3/2', '1.5'] },
+        ],
+        sampleAnswer: `$\\displaystyle\\lim_{t \\to 0^+} x(t) = 0$ and $\\displaystyle\\lim_{t \\to 0^+} \\ln(1 + 2t) = 0$, so the limit has the indeterminate form $\\frac{0}{0}$. By L'Hospital's Rule,
+$$\\lim_{t \\to 0^+} \\frac{x(t)}{\\ln(1 + 2t)} = \\lim_{t \\to 0^+} \\frac{4e^{-0.5t}(1 - 0.5t) - 1}{\\dfrac{2}{1 + 2t}} = \\frac{4(1)(1) - 1}{2} = \\frac{3}{2}$$`,
+      },
+    ],
+  },
+  {
+    id: 'calcbc-ext-17',
+    type: 'long',
+    unit: 5,
+    title: 'Analysis of a Logarithmic Function',
+    prompt: `Let $f$ be the function defined by $f(x) = \\dfrac{\\ln x}{x^2}$ for $x > 0$.`,
+    totalPoints: 9,
+    timeRecommendation: '~15 minutes',
+    calculatorAllowed: false,
+    parts: [
+      {
+        label: '(a)',
+        prompt: `Find $f'(x)$. Find the $x$-coordinate of the critical point of $f$, and determine whether $f$ has a relative minimum, a relative maximum, or neither at this point. Justify your answer.`,
+        maxPoints: 3,
+        rubric: [
+          { points: 1, description: `$f'(x) = \\dfrac{x - 2x\\ln x}{x^4} = \\dfrac{1 - 2\\ln x}{x^3}$`, keywords: ['(1 - 2ln x)/x^3', '(1 - 2lnx)/x^3', '(1 - 2ln(x))/x^3', '(x - 2xlnx)/x^4', '(x - 2x ln x)/x^4', '1 - 2ln'] },
+          { points: 1, description: `Critical point: $1 - 2\\ln x = 0$, so $x = e^{1/2} = \\sqrt{e}$`, keywords: ['e^{1/2}', 'e^(1/2)', 'sqrt(e)', '√e', 'e^0.5', 'ln x = 1/2'] },
+          { points: 1, description: `Relative maximum, because $f'$ changes from positive to negative at $x = \\sqrt{e}$`, keywords: ['positive to negative', 'changes sign from positive', 'relative maximum', 'relative max', 'local maximum'] },
+        ],
+        sampleAnswer: `By the quotient rule,
+$$f'(x) = \\frac{\\frac{1}{x}\\cdot x^2 - (\\ln x)(2x)}{x^4} = \\frac{x - 2x\\ln x}{x^4} = \\frac{1 - 2\\ln x}{x^3}$$
+
+$f'(x) = 0$ when $\\ln x = \\frac{1}{2}$, that is, $x = e^{1/2} = \\sqrt{e}$ ($f'$ exists for all $x > 0$, so this is the only critical point).
+
+For $0 < x < \\sqrt{e}$, $1 - 2\\ln x > 0$, so $f'(x) > 0$; for $x > \\sqrt{e}$, $f'(x) < 0$. Because $f'$ changes from positive to negative at $x = \\sqrt{e}$, $f$ has a **relative maximum** there.`,
+      },
+      {
+        label: '(b)',
+        prompt: `Find the absolute minimum value and the absolute maximum value of $f$ on the closed interval $1 \\le x \\le e^2$. Justify your answer.`,
+        maxPoints: 2,
+        rubric: [
+          { points: 1, description: `Evaluates the candidates: $f(1) = 0$, $f(\\sqrt{e}) = \\dfrac{1}{2e}$ and $f(e^2) = \\dfrac{2}{e^4}$`, keywords: ['f(1) = 0', '1/(2e)', '1/2e', '2/e^4', '2e^{-4}', '2e^(-4)'] },
+          { points: 1, description: `Answer: absolute minimum value $0$ (at $x = 1$) and absolute maximum value $\\dfrac{1}{2e}$ (at $x = \\sqrt{e}$)`, keywords: ['minimum value is 0', 'minimum is 0', 'min is 0', 'minimum of 0', 'minimum value of 0', 'maximum value is 1/(2e)', 'maximum is 1/(2e)', 'max is 1/(2e)', 'maximum of 1/(2e)'] },
+        ],
+        sampleAnswer: `$f$ is continuous on $[1, e^2]$, so by the Extreme Value Theorem its absolute extrema occur at the endpoints or at the critical point $x = \\sqrt{e}$.
+
+$$f(1) = \\frac{0}{1} = 0, \\qquad f(\\sqrt{e}) = \\frac{1/2}{e} = \\frac{1}{2e} \\approx 0.184, \\qquad f(e^2) = \\frac{2}{e^4} \\approx 0.037$$
+
+The absolute minimum value is $0$ (at $x = 1$) and the absolute maximum value is $\\dfrac{1}{2e}$ (at $x = \\sqrt{e}$).`,
+      },
+      {
+        label: '(c)',
+        prompt: `Find the $x$-coordinate of the point of inflection of the graph of $f$. Justify your answer.`,
+        maxPoints: 2,
+        rubric: [
+          { points: 1, description: `$f''(x) = \\dfrac{6\\ln x - 5}{x^4}$`, keywords: ['(6ln x - 5)/x^4', '(6lnx - 5)/x^4', '(6ln(x) - 5)/x^4', '6ln x - 5', '6lnx - 5', '6ln(x) - 5', '-5 + 6ln'] },
+          { points: 1, description: `$x = e^{5/6}$, because $f''$ changes sign there (from negative to positive)`, keywords: ['e^{5/6}', 'e^(5/6)', 'ln x = 5/6'] },
+        ],
+        sampleAnswer: `$$f''(x) = \\frac{\\left(-\\frac{2}{x}\\right)x^3 - (1 - 2\\ln x)(3x^2)}{x^6} = \\frac{-2 - 3 + 6\\ln x}{x^4} = \\frac{6\\ln x - 5}{x^4}$$
+
+$f''(x) = 0$ when $\\ln x = \\frac{5}{6}$, that is, $x = e^{5/6}$. For $0 < x < e^{5/6}$, $f''(x) < 0$; for $x > e^{5/6}$, $f''(x) > 0$. Because $f''$ changes sign (from negative to positive) at $x = e^{5/6}$, the graph of $f$ has a point of inflection at $x = e^{5/6}$.`,
+      },
+      {
+        label: '(d)',
+        prompt: `Explain why there must be a value $c$, for $1 < c < e$, such that $f'(c) = \\dfrac{1}{e^3 - e^2}$.`,
+        maxPoints: 2,
+        rubric: [
+          { points: 1, description: `Average rate of change on $[1, e]$: $\\dfrac{f(e) - f(1)}{e - 1} = \\dfrac{\\frac{1}{e^2} - 0}{e - 1} = \\dfrac{1}{e^3 - e^2}$`, keywords: ['f(e) - f(1)', '(1/e^2 - 0)/(e - 1)', '1/(e^2(e - 1))', '(1/e^2)/(e - 1)', 'f(e) = 1/e^2', 'average rate of change'] },
+          { points: 1, description: `Mean Value Theorem, with its conditions: $f$ is continuous on $[1, e]$ and differentiable on $(1, e)$ (also accept the Intermediate Value Theorem applied to the continuous function $f'$ on $[1, e]$, since $f'(e) < \\dfrac{1}{e^3 - e^2} < f'(1)$)`, keywords: ['mean value theorem', 'mvt', 'intermediate value theorem', 'ivt'] },
+        ],
+        sampleAnswer: `$f$ is differentiable for all $x > 0$, so it is continuous on $[1, e]$ and differentiable on $(1, e)$.
+
+$$\\frac{f(e) - f(1)}{e - 1} = \\frac{\\frac{1}{e^2} - 0}{e - 1} = \\frac{1}{e^2(e - 1)} = \\frac{1}{e^3 - e^2}$$
+
+By the Mean Value Theorem, there is a value $c$ with $1 < c < e$ such that $f'(c) = \\dfrac{1}{e^3 - e^2}$.`,
       },
     ],
   },

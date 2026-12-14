@@ -14,6 +14,7 @@ import {
   getApCSAFRQs,
   generateFullExamFRQs,
   CSA_FRQ_TYPES,
+  csaTypeOf,
   type CSAFRQ,
   type FRQRubricItem,
 } from '@/data/ap-csa-frq/questions'
@@ -320,7 +321,7 @@ function APCSAFRQPageInner() {
                 <div key={frq.id} className="bg-white dark:bg-gray-800 rounded-xl border border-gray-200 dark:border-gray-700 p-4">
                   <div className="flex items-center justify-between">
                     <div>
-                      <span className={`text-xs font-bold px-2 py-0.5 rounded ${frq.type === 'long' ? 'bg-orange-100 dark:bg-orange-900/30 text-orange-600' : 'bg-purple-100 dark:bg-purple-900/30 text-purple-600'}`}>{TYPE_BY_ID[frq.id]?.label ?? (frq.type === 'long' ? 'Long FRQ' : 'Short FRQ')}</span>
+                      <span className={`text-xs font-bold px-2 py-0.5 rounded ${frq.type === 'long' ? 'bg-orange-100 dark:bg-orange-900/30 text-orange-600' : 'bg-purple-100 dark:bg-purple-900/30 text-purple-600'}`}>{csaTypeOf(frq)?.label ?? (frq.type === 'long' ? 'Long FRQ' : 'Short FRQ')}</span>
                       <span className="ml-2 text-sm font-medium text-gray-900 dark:text-white">{frq.title}</span>
                     </div>
                     <span className={`font-bold ${frqTotal >= frq.totalPoints * 0.7 ? 'text-green-600' : frqTotal >= frq.totalPoints * 0.4 ? 'text-yellow-600' : 'text-red-600'}`}>{frqTotal}/{frq.totalPoints}</span>
@@ -364,7 +365,7 @@ function APCSAFRQPageInner() {
           <div className="bg-gradient-to-r from-orange-600 to-amber-600 text-white px-6 py-4">
             <div className="flex items-center justify-between flex-wrap gap-2">
               <div>
-                <span className={`text-xs font-bold px-2 py-0.5 rounded mr-2 ${currentFRQ.type === 'long' ? 'bg-orange-800' : 'bg-purple-700'}`}>{TYPE_BY_ID[currentFRQ.id]?.label ?? (currentFRQ.type === 'long' ? 'Long FRQ' : 'Short FRQ')}</span>
+                <span className={`text-xs font-bold px-2 py-0.5 rounded mr-2 ${currentFRQ.type === 'long' ? 'bg-orange-800' : 'bg-purple-700'}`}>{csaTypeOf(currentFRQ)?.label ?? (currentFRQ.type === 'long' ? 'Long FRQ' : 'Short FRQ')}</span>
                 <h2 className="text-lg font-bold mt-1">{currentFRQ.title}</h2>
               </div>
               <div className="flex items-center gap-3 text-sm">

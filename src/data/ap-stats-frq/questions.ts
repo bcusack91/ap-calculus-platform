@@ -5,7 +5,9 @@
 //   Q2 Multi-Focus on Practices 3 and 4 (analyze data, interpret results)
 //   Q3 Inference (a complete hypothesis test or confidence interval)
 //   Q4 Multi-Focus on Practices 2, 3, and 4 (several content areas)
-// Two questions per type (two complete exams). The old Investigative Task is gone.
+// Three questions per type except Q1, which has two (11 questions). Every unit has at least
+// two questions: Unit 1 has 3, Unit 2 has 2, Unit 3 has 2, Unit 4 has 2, Unit 5 has 2.
+// The old Investigative Task is gone.
 // Units follow the 2026–27 CED: 1 Exploring One-Variable Data and Collecting Data,
 // 2 Probability, Random Variables, and Probability Distributions, 3 Inference for
 // Categorical Data: Proportions, 4 Inference for Quantitative Data: Means, 5 Regression Analysis.
@@ -550,6 +552,130 @@ const statsFRQs: StatsFRQ[] = [
   },
 
   // =========================================================================
+  // Q2 (Practices 3 & 4) — 3: A discrete random variable and a binomial count
+  // =========================================================================
+  {
+    id: 'stats-frq-q2-3',
+    type: 'practices-3-4',
+    unit: 2,
+    title: 'Practices 3 & 4: Drinks per Coffee Shop Order',
+    prompt:
+      'A coffee shop takes orders through its app, which allows at most 4 drinks in one order. Using the more than 20,000 orders placed last year, the shop built the probability distribution shown for $X$, the number of drinks in a randomly selected order from last year. One probability is missing from the table.\n\nUse the given information to respond to parts A, B, C, D, and E. Show the work that leads to your answers.',
+    totalPoints: 10,
+    timeRecommendation: '~22 minutes',
+    calculatorAllowed: true,
+    dataTableHtml:
+      '<table><tr><th>Number of drinks, x</th><th>1</th><th>2</th><th>3</th><th>4</th></tr><tr><td>Probability, P(X = x)</td><td>0.50</td><td>0.30</td><td>?</td><td>0.05</td></tr></table>',
+    parts: [
+      {
+        label: 'A',
+        prompt:
+          '(i) Calculate the missing probability, $P(X = 3)$. (ii) Given that a randomly selected order has at least 2 drinks, calculate the probability that it has at least 3 drinks.',
+        maxPoints: 2,
+        rubric: [
+          {
+            points: 1,
+            description: 'The probabilities must add to 1: $P(X = 3) = 1 - (0.50 + 0.30 + 0.05) = 0.15$.',
+            keywords: ['0.15'],
+          },
+          {
+            points: 1,
+            description:
+              'Conditional probability: $P(X \\geq 3 \\mid X \\geq 2) = \\dfrac{P(X \\geq 3)}{P(X \\geq 2)} = \\dfrac{0.15 + 0.05}{0.30 + 0.15 + 0.05} = \\dfrac{0.20}{0.50} = 0.40$.',
+            keywords: ['0.40', '0.4', '2/5', '0.20/0.50', '0.2/0.5'],
+          },
+        ],
+        sampleAnswer:
+          '(i) The probabilities in a probability distribution add to 1, so $P(X = 3) = 1 - (0.50 + 0.30 + 0.05) = 0.15$.\n\n(ii) $P(X \\geq 2) = 0.30 + 0.15 + 0.05 = 0.50$ and $P(X \\geq 3) = 0.15 + 0.05 = 0.20$. Every order with at least 3 drinks also has at least 2 drinks, so $P(X \\geq 3 \\mid X \\geq 2) = 0.20/0.50 = 0.40$.',
+      },
+      {
+        label: 'B',
+        prompt: '(i) Calculate the mean of $X$. (ii) Interpret the mean in context.',
+        maxPoints: 2,
+        rubric: [
+          {
+            points: 1,
+            description: '$\\mu_X = 1(0.50) + 2(0.30) + 3(0.15) + 4(0.05) = 1.75$ drinks.',
+            keywords: ['1.75'],
+          },
+          {
+            points: 1,
+            description:
+              'Interpretation as a long-run average, in context: if many orders were selected at random, the average number of drinks per order would be about 1.75. Saying that a single order is expected to have exactly 1.75 drinks does not earn the point.',
+            keywords: ['many orders', 'long run', 'long-run', 'average number of drinks', 'on average'],
+          },
+        ],
+        sampleAnswer:
+          '(i) $\\mu_X = 1(0.50) + 2(0.30) + 3(0.15) + 4(0.05) = 0.50 + 0.60 + 0.45 + 0.20 = 1.75$ drinks.\n\n(ii) If many, many orders were selected at random from last year, the average number of drinks per order would be about 1.75.',
+      },
+      {
+        label: 'C',
+        prompt: '(i) Calculate the standard deviation of $X$. (ii) Interpret the standard deviation in context.',
+        maxPoints: 2,
+        rubric: [
+          {
+            points: 1,
+            description:
+              '$\\sigma_X^2 = (1 - 1.75)^2(0.50) + (2 - 1.75)^2(0.30) + (3 - 1.75)^2(0.15) + (4 - 1.75)^2(0.05) = 0.7875$, so $\\sigma_X = \\sqrt{0.7875} \\approx 0.887$ drink.',
+            keywords: ['0.887', '0.89', '0.8874'],
+          },
+          {
+            points: 1,
+            description:
+              'Interpretation in context: the number of drinks in a randomly selected order typically differs from the mean of 1.75 drinks by about 0.887 drink.',
+            keywords: ['typically', 'typical', 'on average', 'from the mean'],
+          },
+        ],
+        sampleAnswer:
+          '(i) $\\sigma_X^2 = (1 - 1.75)^2(0.50) + (2 - 1.75)^2(0.30) + (3 - 1.75)^2(0.15) + (4 - 1.75)^2(0.05) = 0.28125 + 0.01875 + 0.234375 + 0.253125 = 0.7875$, so $\\sigma_X = \\sqrt{0.7875} \\approx 0.887$ drink.\n\n(ii) The number of drinks in a randomly selected order typically differs from the mean of 1.75 drinks by about 0.887 drink.',
+      },
+      {
+        label: 'D',
+        prompt:
+          'A "large order" is an order with at least 3 drinks. The manager selects a random sample of 10 of last year’s orders. Let $Y$ be the number of large orders in the sample. (i) Identify the probability distribution of $Y$, including its parameters, and explain why it applies. (ii) Calculate $P(Y \\geq 6)$.',
+        maxPoints: 2,
+        rubric: [
+          {
+            points: 1,
+            description:
+              'Binomial with $n = 10$ and $p = 0.20$: a fixed number of orders (10), each order is either large or not, the probability of a large order is 0.20 for each order, and the orders are close to independent because 10 is less than 10% of the more than 20,000 orders.',
+            keywords: ['binomial'],
+          },
+          {
+            points: 1,
+            description:
+              '$P(Y \\geq 6) = \\sum_{k=6}^{10} \\binom{10}{k}(0.2)^k(0.8)^{10-k} \\approx 0.0064$ (or 1 − binomcdf(10, 0.2, 5)).',
+            keywords: ['0.0064', '0.00637'],
+          },
+        ],
+        sampleAnswer:
+          '(i) $Y$ is binomial with $n = 10$ and $p = P(X \\geq 3) = 0.20$. There is a fixed number of orders (10), each order either is a large order or is not, the probability of a large order is 0.20 for every order, and the orders are close to independent because 10 is far less than 10% of the more than 20,000 orders.\n\n(ii) $P(Y \\geq 6) = P(6) + P(7) + P(8) + P(9) + P(10) \\approx 0.00551 + 0.00079 + 0.00007 + 0.00000 + 0.00000 \\approx 0.0064$, or 1 − binomcdf(10, 0.2, 5) ≈ 0.0064.',
+      },
+      {
+        label: 'E',
+        prompt:
+          '(i) Calculate the mean and the standard deviation of $Y$. (ii) This year the shop began offering a discount on the third drink in an order. In a random sample of 10 orders placed after the discount began, 6 were large orders. Based on your answer to part D, does this result give convincing evidence that the probability of a large order is now greater than 0.20? Explain.',
+        maxPoints: 2,
+        rubric: [
+          {
+            points: 1,
+            description: '$\\mu_Y = np = 10(0.20) = 2$ large orders and $\\sigma_Y = \\sqrt{np(1 - p)} = \\sqrt{10(0.20)(0.80)} \\approx 1.265$ large orders.',
+            keywords: ['1.265', '1.26', '1.27'],
+          },
+          {
+            points: 1,
+            description:
+              'Yes: if the probability of a large order were still 0.20, getting 6 or more large orders in a random sample of 10 would happen only about 0.6% of the time. Because that is very unlikely to happen by chance, the result is convincing evidence that the probability of a large order is now greater than 0.20.',
+            keywords: ['convincing evidence', 'unlikely', 'very small', 'rarely', 'unusual'],
+          },
+        ],
+        sampleAnswer:
+          '(i) $\\mu_Y = np = 10(0.20) = 2$ large orders. $\\sigma_Y = \\sqrt{np(1 - p)} = \\sqrt{10(0.20)(0.80)} = \\sqrt{1.6} \\approx 1.265$ large orders.\n\n(ii) Yes. If the probability of a large order were still 0.20, the probability of getting 6 or more large orders in a random sample of 10 orders would be only about 0.0064. A result that happens by chance less than 1% of the time is very unlikely, so the sample gives convincing evidence that the probability of a large order is now greater than 0.20.',
+      },
+    ],
+  },
+
+  // =========================================================================
   // Q3 (Inference) — 1: Two-sample z-test for proportions
   // =========================================================================
   {
@@ -779,6 +905,125 @@ const statsFRQs: StatsFRQ[] = [
         ],
         sampleAnswer:
           'No. The value 10 is not in the interval (3.12, 8.38): every plausible value for the mean reduction is less than 10 seconds. The interval does suggest the new shoes help, because all plausible values are positive, but it does not support a 10-second average reduction for runners like these.',
+      },
+    ],
+  },
+
+  // =========================================================================
+  // Q3 (Inference) — 3: Two-sample z-interval for a difference in proportions
+  // =========================================================================
+  {
+    id: 'stats-frq-q3-3',
+    type: 'inference',
+    unit: 3,
+    title: 'Inference: Public Transit Use in Two Cities',
+    prompt:
+      'A regional transit agency wants to estimate the difference between two cities in the proportion of adult residents who rode public transit at least once in the past month. The agency selected a random sample of 400 adult residents of Riverton, which has about 85,000 adult residents, and an independent random sample of 500 adult residents of Lakeside, which has about 120,000 adult residents. In the Riverton sample, 172 of the 400 adults had ridden public transit at least once in the past month. In the Lakeside sample, 165 of the 500 adults had ridden public transit at least once in the past month.\n\nUse the given information to respond to parts A, B, C, D, and E.',
+    totalPoints: 10,
+    timeRecommendation: '~23 minutes',
+    calculatorAllowed: true,
+    parts: [
+      {
+        label: 'A',
+        prompt: 'Identify the two variables in the study and classify each as categorical or quantitative.',
+        maxPoints: 2,
+        rubric: [
+          {
+            points: 1,
+            description:
+              'Variables identified: the city where the adult lives (Riverton or Lakeside) and whether the adult rode public transit at least once in the past month (yes or no).',
+            keywords: ['city', 'riverton'],
+          },
+          {
+            points: 1,
+            description: 'Variables classified: both variables are categorical.',
+            keywords: ['both categorical', 'both are categorical', 'both variables are categorical', 'categorical and categorical'],
+          },
+        ],
+        sampleAnswer:
+          'One variable is the city where the adult lives (Riverton or Lakeside). The other variable is whether the adult rode public transit at least once in the past month (yes or no). Both variables are categorical.',
+      },
+      {
+        label: 'B',
+        prompt: 'Identify the appropriate inference procedure for estimating the difference in proportions.',
+        maxPoints: 1,
+        rubric: [
+          {
+            points: 1,
+            description: 'A two-sample z-interval for a difference between two population proportions.',
+            keywords: ['two-sample z', 'two sample z', '2-sample z', '2 sample z', '2-prop', '2 prop', 'two-proportion z', 'two proportion z'],
+          },
+        ],
+        sampleAnswer: 'A two-sample z-interval for a difference between two population proportions, $p_R - p_L$.',
+      },
+      {
+        label: 'C',
+        prompt:
+          'Complete the procedure to construct a 95% confidence interval for the difference in proportions (Riverton minus Lakeside), including defining the parameters, checking conditions, and calculating the interval.',
+        maxPoints: 5,
+        rubric: [
+          {
+            points: 1,
+            description:
+              'Parameters defined in context: $p_R$ and $p_L$ are the true proportions of all adult residents of Riverton and of Lakeside, respectively, who rode public transit at least once in the past month.',
+            keywords: ['true proportion', 'population proportion', 'proportion of all'],
+          },
+          {
+            points: 1,
+            description:
+              'Randomization condition: the data come from two independent random samples, one from each city. (The 10% condition is also met: 400 is less than 10% of 85,000 and 500 is less than 10% of 120,000.)',
+            keywords: ['independent random samples', 'random sample', 'random samples', 'randomly selected'],
+          },
+          {
+            points: 1,
+            description: 'Large counts condition: the numbers of successes and failures, 172, 228, 165, and 335, are all at least 10.',
+            keywords: ['large counts', 'at least 10', '>= 10', '≥ 10'],
+          },
+          {
+            points: 1,
+            description: 'Sample statistics and critical value: $\\hat{p}_R = 172/400 = 0.43$, $\\hat{p}_L = 165/500 = 0.33$, and $z^* = 1.96$.',
+            keywords: ['1.96'],
+          },
+          {
+            points: 1,
+            description:
+              'Interval: $(0.43 - 0.33) \\pm 1.96\\sqrt{\\dfrac{0.43(0.57)}{400} + \\dfrac{0.33(0.67)}{500}} = 0.10 \\pm 1.96(0.0325) = 0.10 \\pm 0.064$, about (0.036, 0.164).',
+            keywords: ['0.036', '0.0363', '0.164', '0.1637', '0.064', '0.0637'],
+          },
+        ],
+        sampleAnswer:
+          'Parameters: $p_R$ = the true proportion of all adult residents of Riverton who rode public transit at least once in the past month, and $p_L$ = the true proportion of all adult residents of Lakeside who did.\n\nConditions: Random: the data come from independent random samples of adults from the two cities. 10%: 400 is less than 10% of 85,000 and 500 is less than 10% of 120,000. Large counts: 172, 228, 165, and 335 are all at least 10.\n\n$\\hat{p}_R = 172/400 = 0.43$, $\\hat{p}_L = 165/500 = 0.33$, and $z^* = 1.96$.\n\n$(0.43 - 0.33) \\pm 1.96\\sqrt{\\dfrac{0.43(0.57)}{400} + \\dfrac{0.33(0.67)}{500}} = 0.10 \\pm 1.96(0.0325) = 0.10 \\pm 0.064$, giving about (0.036, 0.164).',
+      },
+      {
+        label: 'D',
+        prompt: 'Interpret the interval in context.',
+        maxPoints: 1,
+        rubric: [
+          {
+            points: 1,
+            description:
+              'We are 95% confident that the interval from 0.036 to 0.164 captures the difference (Riverton minus Lakeside) in the true proportions of adult residents who rode public transit at least once in the past month.',
+            keywords: ['95% confident', '95 percent confident'],
+          },
+        ],
+        sampleAnswer:
+          'We are 95% confident that the interval from 0.036 to 0.164 captures the difference (Riverton minus Lakeside) in the true proportions of adult residents who rode public transit at least once in the past month. In other words, the proportion for Riverton is between about 3.6 and 16.4 percentage points higher than the proportion for Lakeside.',
+      },
+      {
+        label: 'E',
+        prompt:
+          'A city council member claims that the proportion of adult residents who rode public transit at least once in the past month is the same in the two cities. Does the interval support the claim? Explain.',
+        maxPoints: 1,
+        rubric: [
+          {
+            points: 1,
+            description:
+              'No: the claim means the difference is 0, and 0 is not in the interval (0.036, 0.164). Every plausible value of the difference is positive, so the interval gives convincing evidence that the proportion is higher in Riverton than in Lakeside.',
+            keywords: ['not in the interval', 'not contained', 'not within the interval', 'outside the interval', 'does not contain 0', 'does not include 0', 'does not contain zero', 'does not include zero', 'not a plausible', 'all positive', 'entirely positive', 'entirely above 0'],
+          },
+        ],
+        sampleAnswer:
+          'No. If the two proportions were the same, the difference would be 0, and 0 is not in the interval (0.036, 0.164). All of the plausible values for the difference are positive, so the interval gives convincing evidence that a higher proportion of adults rode public transit in Riverton than in Lakeside.',
       },
     ],
   },
@@ -1026,6 +1271,133 @@ const statsFRQs: StatsFRQ[] = [
         ],
         sampleAnswer:
           '$z = (16.08 - 16.2)/0.05 = -2.4$, so $P(\\bar{x} \\leq 16.08) \\approx 0.008$ if the machine is working properly. A sample mean this low would happen only about 8 times in 1,000 hours by chance, so this is convincing evidence that the machine’s mean fill weight has dropped below 16.2 ounces.',
+      },
+    ],
+  },
+
+  // =========================================================================
+  // Q4 (Practices 2, 3 & 4) — 3: Regression from summary statistics, a residual, extrapolation
+  // =========================================================================
+  {
+    id: 'stats-frq-q4-3',
+    type: 'practices-2-3-4',
+    unit: 5,
+    title: 'Practices 2, 3 & 4: Temperature and Bike-Share Rentals',
+    prompt:
+      'A city runs a bike-share program from April through September, a season of 183 days. To study how daily rentals relate to the weather, the program manager selected a random sample of 12 days from last season and recorded the high temperature, in degrees Fahrenheit (°F), and the number of bike rentals on each day. The data and summary statistics are shown. A scatterplot of the data shows a linear pattern, and a residual plot for the least-squares regression of number of rentals on high temperature shows no apparent pattern.\n\nUse the given information to respond to parts A, B, C, D, and E. Show all work for calculations.',
+    totalPoints: 10,
+    timeRecommendation: '~23 minutes',
+    calculatorAllowed: true,
+    dataTableHtml:
+      '<table><tr><th>Day</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>10</th><th>11</th><th>12</th></tr><tr><td>High temperature (°F)</td><td>51</td><td>55</td><td>58</td><td>62</td><td>64</td><td>68</td><td>71</td><td>73</td><td>77</td><td>80</td><td>83</td><td>86</td></tr><tr><td>Rentals</td><td>138</td><td>150</td><td>171</td><td>180</td><td>203</td><td>207</td><td>230</td><td>228</td><td>252</td><td>258</td><td>281</td><td>284</td></tr></table><p>Summary statistics:</p><pre>Variable                 Mean      SD\nHigh temperature (°F)    69.00     11.306\nRentals                  215.17    48.852\n\nCorrelation r = 0.9943</pre>',
+    parts: [
+      {
+        label: 'A',
+        prompt:
+          '(i) The manager concludes that higher temperatures cause more people to rent bikes. Explain why the design of this study does not justify that conclusion. (ii) To what population of days can the results of this study be generalized? Explain.',
+        maxPoints: 2,
+        rubric: [
+          {
+            points: 1,
+            description:
+              'This is an observational study: the temperatures were only recorded, not randomly assigned to days, so other variables that go along with temperature (for example, rain, hours of daylight, or school vacation) could explain the difference in rentals. Cause and effect cannot be concluded.',
+            keywords: ['observational', 'not randomly assigned', 'no random assignment', 'not an experiment', 'confound'],
+          },
+          {
+            points: 1,
+            description:
+              'All 183 days of last season for this city’s bike-share program, because the 12 days were randomly selected from that season. The response must name the population (the days of last season); saying only that the sample was random does not earn the point. The results do not extend to other seasons, other times of year, or other cities.',
+            keywords: ['all 183', '183 days', 'last season', 'days of the season', 'days in the season'],
+          },
+        ],
+        sampleAnswer:
+          '(i) This is an observational study, not an experiment. The manager only recorded the temperature on each day; temperatures were not randomly assigned to days. Other variables that change along with temperature, such as rain, hours of daylight, or whether school is in session, could be the reason for the difference in rentals, so the study cannot show that higher temperatures cause more rentals.\n\n(ii) The 12 days were randomly selected from the 183 days of last season, so the results can be generalized to all of the days in last season for this city’s bike-share program. They should not be generalized to other seasons, other months of the year, or other cities.',
+      },
+      {
+        label: 'B',
+        prompt:
+          'Use the summary statistics to calculate (i) the slope and (ii) the y-intercept of the least-squares regression line for predicting the number of rentals from the high temperature. Write the equation of the line and define the variables you use.',
+        maxPoints: 2,
+        rubric: [
+          {
+            points: 1,
+            description: 'Slope: $b = r \\cdot \\dfrac{s_y}{s_x} = 0.9943 \\cdot \\dfrac{48.852}{11.306} \\approx 4.296$, about 4.30 rentals per degree (accept 4.29 to 4.30).',
+            keywords: ['4.30', '4.296', '4.297', '4.29', '4.3'],
+          },
+          {
+            points: 1,
+            description:
+              'Intercept and equation: the line passes through $(\\bar{x}, \\bar{y})$, so $a = \\bar{y} - b\\bar{x} = 215.17 - 4.2963(69.00) \\approx -81.27$ (accept −80.8 to −81.6, which covers slopes from 4.29 to 4.30). The equation is $\\hat{y} = -81.27 + 4.296x$, where $x$ is the high temperature in °F and $\\hat{y}$ is the predicted number of rentals.',
+            keywords: ['-80.8', '−80.8', '-80.84', '−80.84', '-80.9', '−80.9', '-81.0', '−81.0', '-81.1', '−81.1', '-81.2', '−81.2', '-81.27', '−81.27', '-81.3', '−81.3', '-81.4', '−81.4', '-81.5', '−81.5', '-81.53', '−81.53', '-81.6', '−81.6'],
+          },
+        ],
+        sampleAnswer:
+          '(i) $b = r \\cdot \\dfrac{s_y}{s_x} = 0.9943 \\cdot \\dfrac{48.852}{11.306} \\approx 4.296$, or about 4.30 rentals per degree.\n\n(ii) $a = \\bar{y} - b\\bar{x} = 215.17 - 4.2963(69.00) \\approx -81.27$ (using the unrounded slope).\n\nThe equation is $\\hat{y} = -81.27 + 4.296x$, where $x$ is the high temperature in °F and $\\hat{y}$ is the predicted number of rentals for the day.',
+      },
+      {
+        label: 'C',
+        prompt:
+          '(i) Interpret the slope of the least-squares regression line in context. (ii) Use the line to predict the number of rentals on a day in last season with a high temperature of 75°F.',
+        maxPoints: 2,
+        rubric: [
+          {
+            points: 1,
+            description:
+              'Slope: for each additional degree Fahrenheit in the high temperature, the predicted number of rentals increases by about 4.30. The interpretation must say "predicted" (or "on average") and be in context.',
+            keywords: ['predicted', 'on average'],
+          },
+          {
+            points: 1,
+            description: 'Prediction: $\\hat{y} = -81.27 + 4.296(75) \\approx 240.9$, about 241 rentals (accept 240.9 to 241.2).',
+            keywords: ['241', '240.9'],
+          },
+        ],
+        sampleAnswer:
+          '(i) For each additional 1°F in the high temperature, the predicted number of bike rentals for the day increases by about 4.30.\n\n(ii) $\\hat{y} = -81.27 + 4.296(75) \\approx 240.9$, so about 241 rentals.',
+      },
+      {
+        label: 'D',
+        prompt:
+          '(i) Calculate the value of $r^2$ and interpret it in context. (ii) Explain what the residual plot indicates about using a linear model for these data.',
+        maxPoints: 2,
+        rubric: [
+          {
+            points: 1,
+            description:
+              '$r^2 = (0.9943)^2 \\approx 0.989$: about 98.9% of the variation in the number of rentals is accounted for by the linear relationship with high temperature.',
+            keywords: ['98.9', '0.989', '0.9886'],
+          },
+          {
+            points: 1,
+            description:
+              'Because the residual plot shows no apparent pattern (the residuals are scattered randomly around 0), a linear model is appropriate for these data.',
+            keywords: ['appropriate', 'good fit', 'reasonable', 'linear model fits', 'no pattern'],
+          },
+        ],
+        sampleAnswer:
+          '(i) $r^2 = (0.9943)^2 \\approx 0.989$. About 98.9% of the variation in the number of daily rentals is accounted for by the linear relationship between rentals and high temperature.\n\n(ii) The residual plot shows no apparent pattern, so the residuals are scattered randomly around 0. That means a line describes the relationship well, and a linear model is appropriate for these data.',
+      },
+      {
+        label: 'E',
+        prompt:
+          '(i) On the day in the sample with a high temperature of 64°F, there were 203 rentals. Calculate the residual for this day and interpret it in context. (ii) During a heat advisory last season, the high temperature on one day was 99°F. Explain why the least-squares regression line should not be used to predict the number of rentals on that day.',
+        maxPoints: 2,
+        rubric: [
+          {
+            points: 1,
+            description:
+              'Residual: the predicted value is $\\hat{y} = -81.27 + 4.296(64) \\approx 193.7$ rentals, so the residual is $203 - 193.7 \\approx 9.3$ rentals (accept 9.1 to 9.4). Interpretation: the actual number of rentals on that day was about 9.3 more than the number predicted by the line from its high temperature.',
+            keywords: ['9.3', '9.33', '9.1', '9.2', '9.4'],
+          },
+          {
+            points: 1,
+            description:
+              'Extrapolation: 99°F is far outside the range of high temperatures in the data (51°F to 86°F). The data give no information about whether the linear pattern continues at temperatures that high, so a prediction there would be an extrapolation and may not be trustworthy.',
+            keywords: ['extrapolat', 'outside the range', 'beyond the range', 'outside of the range', 'out of the range', 'not in the range', 'outside the data', 'beyond the data', 'far above the temperatures'],
+          },
+        ],
+        sampleAnswer:
+          '(i) The predicted number of rentals is $\\hat{y} = -81.27 + 4.296(64) \\approx 193.7$. The residual is actual minus predicted: $203 - 193.7 \\approx 9.3$ rentals. On that day there were about 9.3 more rentals than the line predicts for a day with a high temperature of 64°F.\n\n(ii) The high temperatures in the sample range from 51°F to 86°F, and 99°F is well above that range. Using the line there would be extrapolation: the data cannot show whether the linear pattern continues at such high temperatures (the line would predict about 344 rentals, but people may ride less in extreme heat), so the prediction should not be trusted.',
       },
     ],
   },
