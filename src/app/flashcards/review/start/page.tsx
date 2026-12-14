@@ -19,6 +19,8 @@ import 'katex/dist/katex.min.css'
 import { formatFlashcardContent } from '@/lib/format-flashcard-content'
 import { detectCloze } from '@/lib/cloze-utils'
 import { ClozeFlashcard } from '@/components/cloze-flashcard'
+import { RatingKeyHint } from '@/components/flashcard-rating-key-hint'
+import { flashcardKeyAction } from '@/lib/flashcard-keys'
 import { formatTimeUntil } from '@/lib/format-due-time'
 import { releaseDue, returnsThisSession, scheduleReturn, type PendingCard } from '@/lib/flashcard-session-queue'
 import { signUpUrl } from '@/lib/auth-redirect'
@@ -513,6 +515,25 @@ function FlashcardReviewSession() {
     }
   }
 
+  // Keyboard: Space/Enter reveals a basic card; 1–4 rate it (Again, Hard, Good, Easy).
+  // Cloze cards handle their own keys inside ClozeFlashcard (they reveal blank by blank).
+  const handleRatingRef = useRef(handleRating)
+  handleRatingRef.current = handleRating
+  const keyCard = reviewComplete ? undefined : cards[currentIndex]
+  const keyCardIsCloze = keyCard ? detectCloze(keyCard.flashcard.front).isCloze : false
+  useEffect(() => {
+    if (!keyCard || keyCardIsCloze) return
+    function onKey(e: KeyboardEvent) {
+      const action = flashcardKeyAction(e, isFlipped)
+      if (!action) return
+      e.preventDefault()
+      if (action === 'reveal') setIsFlipped(true)
+      else if (!reviewing) void handleRatingRef.current(action)
+    }
+    window.addEventListener('keydown', onKey)
+    return () => window.removeEventListener('keydown', onKey)
+  }, [keyCard, keyCardIsCloze, isFlipped, reviewing])
+
   const offlineBanner = offline ? (
     <div role="status" className="mb-4 flex items-start gap-2 rounded-lg border border-amber-300 dark:border-amber-600/60 bg-amber-50 dark:bg-amber-900/20 px-4 py-3 text-sm text-amber-900 dark:text-amber-200">
       <WifiOff className="mt-0.5 h-4 w-4 shrink-0" aria-hidden />
@@ -876,6 +897,7 @@ function FlashcardReviewSession() {
                       </div>
                       <div className="mt-8 text-sm text-muted-foreground text-center italic">
                         Click to reveal answer
+                        <span className="hidden sm:inline not-italic"> · or press <kbd className="rounded border border-gray-300 dark:border-gray-600 bg-gray-100 dark:bg-gray-700 px-1.5 py-0.5 font-mono text-xs">Space</kbd></span>
                       </div>
                     </div>
                   </div>
@@ -948,6 +970,7 @@ function FlashcardReviewSession() {
                 >
                   <div className="text-sm mb-1">{b.label}</div>
                   <div className="text-xs opacity-75">{b.time}</div>
+                  <RatingKeyHint rating={b.key} />
                 </button>
               ))}
             </div>
@@ -970,6 +993,7 @@ function FlashcardReviewSession() {
           <div className="mt-6 p-4 bg-blue-50 dark:bg-blue-950/40 border border-blue-200 dark:border-blue-800 rounded-lg">
             <p className="text-sm text-blue-900 dark:text-blue-200">
               <strong>Rate your recall:</strong>
+              <span className="hidden sm:inline"> (keys <kbd className="font-mono">1</kbd> to <kbd className="font-mono">4</kbd>)</span>
             </p>
             <ul className="text-sm text-blue-900 dark:text-blue-200 mt-2 space-y-1 ml-4">
               <li>• <strong>Again:</strong> Completely forgot - see it again soon</li>

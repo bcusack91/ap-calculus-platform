@@ -10,6 +10,8 @@ import rehypeKatex from 'rehype-katex'
 import { formatFlashcardContent } from '@/lib/format-flashcard-content'
 import { clozeRevealOrder, detectCloze } from '@/lib/cloze-utils'
 import { ClozeText } from '@/components/cloze-text'
+import { RatingKeyHint } from '@/components/flashcard-rating-key-hint'
+import { flashcardKeyAction } from '@/lib/flashcard-keys'
 
 // GFM for pipe tables in card text. singleTilde off: cards write
 // approximations like "~70%", which single-tilde strikethrough would eat.
@@ -28,7 +30,6 @@ interface ClozeFlashcardProps {
 }
 
 // Same rating keys as FlashcardStudySession.
-const RATING_KEYS: Partial<Record<string, Rating>> = { '1': 'again', '2': 'hard', '3': 'good', '4': 'easy' }
 
 export function ClozeFlashcard({ front, back, hint, topicTitle, onRate, reviewing, intervals }: ClozeFlashcardProps) {
   // Multi-blank cards reveal one deletion group at a time so the student
@@ -68,22 +69,11 @@ export function ClozeFlashcard({ front, back, hint, topicTitle, onRate, reviewin
   // Space can't blow through every blank.
   useEffect(() => {
     function handleKey(e: KeyboardEvent) {
-      if (e.repeat || e.metaKey || e.ctrlKey || e.altKey) return
-      const target = e.target
-      if (
-        target instanceof HTMLElement &&
-        target.closest('button, a, input, textarea, select, [contenteditable="true"]')
-      ) {
-        return
-      }
-      if (e.key === ' ' || e.key === 'Enter') {
-        if (isRevealed) return
-        e.preventDefault()
-        setRevealedSteps((n) => Math.min(n + 1, totalSteps))
-        return
-      }
-      const rating = RATING_KEYS[e.key]
-      if (rating && isRevealed && !reviewing) onRate(rating)
+      const action = flashcardKeyAction(e, isRevealed)
+      if (!action) return
+      e.preventDefault()
+      if (action === 'reveal') setRevealedSteps((n) => Math.min(n + 1, totalSteps))
+      else if (!reviewing) onRate(action)
     }
     window.addEventListener('keydown', handleKey)
     return () => window.removeEventListener('keydown', handleKey)
@@ -194,6 +184,7 @@ export function ClozeFlashcard({ front, back, hint, topicTitle, onRate, reviewin
             >
               <div className="text-sm mb-1">{b.label}</div>
               <div className="text-xs opacity-75">{b.time}</div>
+              <RatingKeyHint rating={b.key} />
             </button>
           ))}
         </div>

@@ -11,6 +11,7 @@ import { formatTimeUntil } from '@/lib/format-due-time'
 import { useCardShownTimer } from '@/hooks/useCardShownTimer'
 import { useIncludeOwnCards } from '@/hooks/useIncludeOwnCards'
 import { escapeTagOpeners } from '@/lib/user-flashcard-ids'
+import { flashcardKeyAction } from '@/lib/flashcard-keys'
 
 interface SessionCard {
   id: string
@@ -171,20 +172,15 @@ export default function FlashcardStudySession({ topicSlug, onComplete }: Flashca
     [cards, currentIndex, topicSlug, pending, cardShownMs, ownParam]
   )
 
-  // Keyboard shortcuts
+  // Keyboard shortcuts: Space/Enter reveal; 1–4 rate (shared with the review page).
   useEffect(() => {
     function handleKey(e: KeyboardEvent) {
       if (sessionComplete) return
-      if (e.key === ' ' || e.key === 'Enter') {
-        e.preventDefault()
-        if (!flipped) setFlipped(true)
-      }
-      if (flipped) {
-        if (e.key === '1') handleRating('again')
-        if (e.key === '2') handleRating('hard')
-        if (e.key === '3') handleRating('good')
-        if (e.key === '4') handleRating('easy')
-      }
+      const action = flashcardKeyAction(e, flipped)
+      if (!action) return
+      e.preventDefault()
+      if (action === 'reveal') setFlipped(true)
+      else handleRating(action)
     }
     window.addEventListener('keydown', handleKey)
     return () => window.removeEventListener('keydown', handleKey)
