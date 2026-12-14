@@ -970,6 +970,15 @@ const quizLoaders: Record<string, QuizLoader> = {
   'act-english-transitions-organization-act': () => import('./lesson-built/act-english-transitions-organization-act'),
   'act-english-adding-deleting-purpose-act': () => import('./lesson-built/act-english-adding-deleting-purpose-act'),
   'act-english-pacing-strategy-act': () => import('./lesson-built/act-english-pacing-strategy-act'),
+  'act-reading-main-idea-summary-act': () => import('./lesson-built/act-reading-main-idea-summary-act'),
+  'act-reading-details-relationships-act': () => import('./lesson-built/act-reading-details-relationships-act'),
+  'act-reading-inferences-act': () => import('./lesson-built/act-reading-inferences-act'),
+  'act-reading-words-in-context-act': () => import('./lesson-built/act-reading-words-in-context-act'),
+  'act-reading-purpose-tone-view-act': () => import('./lesson-built/act-reading-purpose-tone-view-act'),
+  'act-reading-structure-function-act': () => import('./lesson-built/act-reading-structure-function-act'),
+  'act-reading-paired-arguments-act': () => import('./lesson-built/act-reading-paired-arguments-act'),
+  'act-reading-passage-genres-act': () => import('./lesson-built/act-reading-passage-genres-act'),
+  'act-reading-pacing-strategy-act': () => import('./lesson-built/act-reading-pacing-strategy-act'),
   // ── end ACT rebuild ──
   // ═══════════════════════════════════════════════════
   // AP Human Geography Exit Quizzes

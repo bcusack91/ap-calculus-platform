@@ -194,4 +194,67 @@ export const registryActRebuild: Record<string, InteractiveTopicConfig> = {
       { title: 'Pacing and Common Traps', loader: () => import('./act-act-english-pacing-strategy-act-part3').then(m => m.actEngPacingPart3Data) },
     ],
   },
+  'act-reading-main-idea-summary-act': {
+    parts: [
+      { title: 'The Main Idea of a Passage', loader: () => import('./act-act-reading-main-idea-summary-act-part1').then(m => m.actReadMainPart1Data) },
+      { title: 'Paragraphs and Summaries', loader: () => import('./act-act-reading-main-idea-summary-act-part2').then(m => m.actReadMainPart2Data) },
+      { title: 'Focus and Theme in Literary Narrative', loader: () => import('./act-act-reading-main-idea-summary-act-part3').then(m => m.actReadMainPart3Data) },
+    ],
+  },
+  'act-reading-details-relationships-act': {
+    parts: [
+      { title: 'Finding Stated Details', loader: () => import('./act-act-reading-details-relationships-act-part1').then(m => m.actReadDetailsPart1Data) },
+      { title: 'Sequence and Cause', loader: () => import('./act-act-reading-details-relationships-act-part2').then(m => m.actReadDetailsPart2Data) },
+      { title: 'Comparisons and Paraphrase', loader: () => import('./act-act-reading-details-relationships-act-part3').then(m => m.actReadDetailsPart3Data) },
+    ],
+  },
+  'act-reading-inferences-act': {
+    parts: [
+      { title: 'The Supported Inference', loader: () => import('./act-act-reading-inferences-act-part1').then(m => m.actReadInferPart1Data) },
+      { title: 'Feelings and Motives in Narrative', loader: () => import('./act-act-reading-inferences-act-part2').then(m => m.actReadInferPart2Data) },
+      { title: 'Assumptions and Generalizations', loader: () => import('./act-act-reading-inferences-act-part3').then(m => m.actReadInferPart3Data) },
+    ],
+  },
+  'act-reading-words-in-context-act': {
+    parts: [
+      { title: 'Common Words, Uncommon Meanings', loader: () => import('./act-act-reading-words-in-context-act-part1').then(m => m.actReadWordsPart1Data) },
+      { title: 'Phrases and Figurative Language', loader: () => import('./act-act-reading-words-in-context-act-part2').then(m => m.actReadWordsPart2Data) },
+      { title: 'How Word Choice Shapes Meaning', loader: () => import('./act-act-reading-words-in-context-act-part3').then(m => m.actReadWordsPart3Data) },
+    ],
+  },
+  'act-reading-purpose-tone-view-act': {
+    parts: [
+      { title: 'Why the Author Wrote It', loader: () => import('./act-act-reading-purpose-tone-view-act-part1').then(m => m.actReadPurposePart1Data) },
+      { title: 'Tone and Attitude', loader: () => import('./act-act-reading-purpose-tone-view-act-part2').then(m => m.actReadPurposePart2Data) },
+      { title: 'Whose View Is It?', loader: () => import('./act-act-reading-purpose-tone-view-act-part3').then(m => m.actReadPurposePart3Data) },
+    ],
+  },
+  'act-reading-structure-function-act': {
+    parts: [
+      { title: 'Passage Maps & Organization Patterns', loader: () => import('./act-act-reading-structure-function-act-part1').then(m => m.actReadStructurePart1Data) },
+      { title: 'The Function of a Paragraph or Sentence', loader: () => import('./act-act-reading-structure-function-act-part2').then(m => m.actReadStructurePart2Data) },
+      { title: 'Shifts in Focus & Time', loader: () => import('./act-act-reading-structure-function-act-part3').then(m => m.actReadStructurePart3Data) },
+    ],
+  },
+  'act-reading-paired-arguments-act': {
+    parts: [
+      { title: 'One Passage at a Time, Then Compare', loader: () => import('./act-act-reading-paired-arguments-act-part1').then(m => m.actReadPairedPart1Data) },
+      { title: 'How One Author Answers the Other', loader: () => import('./act-act-reading-paired-arguments-act-part2').then(m => m.actReadPairedPart2Data) },
+      { title: 'Arguments, Facts and Figures', loader: () => import('./act-act-reading-paired-arguments-act-part3').then(m => m.actReadPairedPart3Data) },
+    ],
+  },
+  'act-reading-passage-genres-act': {
+    parts: [
+      { title: 'Literary Narrative', loader: () => import('./act-act-reading-passage-genres-act-part1').then(m => m.actReadGenresPart1Data) },
+      { title: 'Social Science & Natural Science', loader: () => import('./act-act-reading-passage-genres-act-part2').then(m => m.actReadGenresPart2Data) },
+      { title: 'Humanities & Reading by Type', loader: () => import('./act-act-reading-passage-genres-act-part3').then(m => m.actReadGenresPart3Data) },
+    ],
+  },
+  'act-reading-pacing-strategy-act': {
+    parts: [
+      { title: 'Plan the Forty Minutes', loader: () => import('./act-act-reading-pacing-strategy-act-part1').then(m => m.actReadPacingPart1Data) },
+      { title: 'Go Back to the Text', loader: () => import('./act-act-reading-pacing-strategy-act-part2').then(m => m.actReadPacingPart2Data) },
+      { title: 'Eliminate, Then Finish', loader: () => import('./act-act-reading-pacing-strategy-act-part3').then(m => m.actReadPacingPart3Data) },
+    ],
+  },
 }

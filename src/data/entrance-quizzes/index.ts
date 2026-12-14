@@ -314,6 +314,15 @@ const entranceQuizLoaders: Record<string, EntranceQuizLoader> = {
   'act-english-transitions-organization-act': () => import('./act-english-transitions-organization-act'),
   'act-english-adding-deleting-purpose-act': () => import('./act-english-adding-deleting-purpose-act'),
   'act-english-pacing-strategy-act': () => import('./act-english-pacing-strategy-act'),
+  'act-reading-main-idea-summary-act': () => import('./act-reading-main-idea-summary-act'),
+  'act-reading-details-relationships-act': () => import('./act-reading-details-relationships-act'),
+  'act-reading-inferences-act': () => import('./act-reading-inferences-act'),
+  'act-reading-words-in-context-act': () => import('./act-reading-words-in-context-act'),
+  'act-reading-purpose-tone-view-act': () => import('./act-reading-purpose-tone-view-act'),
+  'act-reading-structure-function-act': () => import('./act-reading-structure-function-act'),
+  'act-reading-paired-arguments-act': () => import('./act-reading-paired-arguments-act'),
+  'act-reading-passage-genres-act': () => import('./act-reading-passage-genres-act'),
+  'act-reading-pacing-strategy-act': () => import('./act-reading-pacing-strategy-act'),
   // ── end ACT rebuild ──
 
   // ═══════════════════════════════════════════════════

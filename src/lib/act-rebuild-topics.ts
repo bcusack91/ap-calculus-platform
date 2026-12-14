@@ -32,6 +32,15 @@ export const ACT_REBUILD_TOPICS: { slug: string; title: string; section: ActSect
   { slug: 'act-english-transitions-organization-act', title: 'Transitions & Organization', section: 'english' },
   { slug: 'act-english-adding-deleting-purpose-act', title: 'Adding, Deleting & Writer\'s Purpose', section: 'english' },
   { slug: 'act-english-pacing-strategy-act', title: 'English Strategy & Pacing', section: 'english' },
+  { slug: 'act-reading-main-idea-summary-act', title: 'Main Ideas & Summaries', section: 'reading' },
+  { slug: 'act-reading-details-relationships-act', title: 'Details & Relationships', section: 'reading' },
+  { slug: 'act-reading-inferences-act', title: 'Inferences', section: 'reading' },
+  { slug: 'act-reading-words-in-context-act', title: 'Words & Phrases in Context', section: 'reading' },
+  { slug: 'act-reading-purpose-tone-view-act', title: 'Purpose, Tone & Point of View', section: 'reading' },
+  { slug: 'act-reading-structure-function-act', title: 'Text Structure & Function', section: 'reading' },
+  { slug: 'act-reading-paired-arguments-act', title: 'Paired Passages & Arguments', section: 'reading' },
+  { slug: 'act-reading-passage-genres-act', title: 'The Four Passage Types', section: 'reading' },
+  { slug: 'act-reading-pacing-strategy-act', title: 'Reading Strategy & Pacing', section: 'reading' },
 ]
 
 const SLUGS = new Set(ACT_REBUILD_TOPICS.map((t) => t.slug))
