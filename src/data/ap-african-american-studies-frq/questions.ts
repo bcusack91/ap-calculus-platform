@@ -6,10 +6,13 @@
  * The exam-day validation question about the Individual Student Project is not
  * represented, and the course has no long essay. The bank holds two questions of each
  * SAQ type, a third no-source SAQ (so that every unit has at least two questions), and
- * three DBQs. Every rubric line is worth one point. Sources are real,
- * public-domain texts and images; any excerpt that is not verbatim is labelled
- * "adapted". The official per-SAQ point values are not published; 4/3/3 matches the
- * full-length practice exam.
+ * three DBQs. Every rubric line is worth one point. Quoted sources are real,
+ * public-domain texts (published before 1931, or works of the U.S. federal government),
+ * quoted verbatim with ellipses and brackets marking cuts. Three sources are our own
+ * words: the two images are described in words, the Catalan Atlas caption is our own
+ * translation of the 1375 Catalan, and the Black Panther Party's Ten-Point Program
+ * (1966, still in copyright) appears only as our own summary. The official per-SAQ
+ * point values are not published; 4/3/3 matches the full-length practice exam.
  */
 
 import { shuffleArray } from '@/lib/shuffle-options'
@@ -209,7 +212,7 @@ const saqFRQs: AASFRQ[] = [
 
 **Image (described):** A detail of the Catalan Atlas, a world map made around 1375 on the Mediterranean island of Majorca and attributed to the Jewish mapmaker Abraham Cresques. In the part of the map that shows West Africa, a Black ruler sits on a throne wearing a gold crown. He holds a scepter in one hand and raises a round gold object, usually read as a gold nugget, in the other. A veiled rider on a camel approaches him. Nearby the map marks trading towns, including Timbuktu ("Tenbuch") and the city of Mali.
 
-The caption beside the ruler reads, in translation (adapted): "This Black lord is called Musse Melly, lord of the Black people of Guinea. This king is the richest and most noble lord of all this land because of the abundance of gold that is gathered in his land."`,
+The caption beside the ruler, translated for this question from the original Catalan, reads: "This Black lord is called Musse Melly, lord of the Black people of Guinea. This king is the richest and most noble lord of all this region because of the abundance of gold that is gathered in his land."`,
     parts: [
       {
         label: '(a)',
@@ -405,11 +408,11 @@ Black women organized and led many campaigns of the mid-twentieth-century freedo
         rubric: [
           {
             points: 1,
-            description: 'Explains a response: the National Black Feminist Organization (1973); the Combahee River Collective Statement (1977), which argued that racial, sexual, and class oppression are "interlocking"; Shirley Chisholm\'s 1972 presidential campaign; Alice Walker\'s concept of "womanism"; bell hooks\'s Ain\'t I a Woman (1981); Angela Davis\'s Women, Race and Class (1981); Kimberlé Crenshaw\'s theory of intersectionality (1989).',
+            description: 'Explains a response: the National Black Feminist Organization (1973); the Combahee River Collective Statement (1977), which argued that racial, sexual, and class oppression are bound together and cannot be fought one at a time; Shirley Chisholm\'s 1972 presidential campaign; Alice Walker\'s concept of womanism; bell hooks\'s Ain\'t I a Woman (1981); Angela Davis\'s Women, Race and Class (1981); Kimberlé Crenshaw\'s theory of intersectionality (1989).',
             keywords: ['national black feminist organization', 'combahee', 'interlocking', 'chisholm', 'womanism', 'womanist', 'alice walker', 'bell hooks', 'angela davis', 'crenshaw', 'intersectional', 'audre lorde'],
           },
         ],
-        sampleAnswer: 'The Combahee River Collective, a group of Black feminists in Boston, issued a statement in 1977 arguing that racism, sexism, heterosexism, and class oppression are "interlocking." Because neither the male-led Black movement nor the white-led women\'s movement addressed all of these at once, they argued that Black women had to organize around their own experiences, an idea Kimberlé Crenshaw later called intersectionality.',
+        sampleAnswer: 'The Combahee River Collective, a group of Black feminists in Boston, issued a statement in 1977 arguing that racism, sexism, heterosexism, and class oppression are bound together and operate at the same time. Because neither the male-led Black movement nor the white-led women\'s movement addressed all of these at once, they argued that Black women had to organize around their own experiences, an idea Kimberlé Crenshaw later called intersectionality.',
       },
     ],
     totalPoints: 3,
@@ -529,7 +532,7 @@ const dbqFRQs: AASFRQ[] = [
 
 **Source 2**
 
-*Source: Henry Highland Garnet, Black Presbyterian minister who had escaped slavery as a child, "An Address to the Slaves of the United States of America," delivered at the National Convention of Colored Citizens in Buffalo, New York, August 1843. The convention narrowly voted not to endorse the address.*
+*Source: Henry Highland Garnet, Black Presbyterian minister who had escaped slavery as a child, "An Address to the Slaves of the United States of America," delivered at the National Convention of Colored Citizens in Buffalo, New York, August 1843 (text as Garnet reprinted it in A Memorial Discourse, 1865). The convention narrowly voted not to endorse the address.*
 
 > "Brethren, arise, arise! Strike for your lives and liberties. Now is the day and the hour. . . . Let your motto be resistance! resistance! RESISTANCE! No oppressed people have ever secured their liberty without resistance."
 
@@ -623,7 +626,7 @@ const dbqFRQs: AASFRQ[] = [
 
 *Source: Declaration of Principles of the Niagara Movement, adopted by Du Bois and other Black leaders meeting at Fort Erie, Ontario, near Niagara Falls, July 1905.*
 
-> "We believe that this class of American citizens should protest emphatically and continually against the curtailment of their political rights. . . . Persistent manly agitation is the way to liberty . . ."
+> "[W]e believe that this class of American citizens should protest emphatically and continually against the curtailment of their political rights. . . . Persistent manly agitation is the way to liberty . . ."
 
 ---
 
@@ -699,9 +702,9 @@ const dbqFRQs: AASFRQ[] = [
 
 **Source 4**
 
-*Source: Black Panther Party for Self-Defense, founded by Huey P. Newton and Bobby Seale in Oakland, California, "What We Want, What We Believe" (the Ten-Point Program), October 1966 (summary adapted from the program).*
+*Source: Summary of the Ten-Point Program ("What We Want, What We Believe"), written for this question. The program was issued in October 1966 by the Black Panther Party for Self-Defense, which Huey P. Newton and Bobby Seale founded in Oakland, California.*
 
-> The program's first point demanded freedom and the power for the Black community to determine its own destiny. Other points demanded full employment, decent housing, education that taught Black people's true history, exemption of Black men from military service, and an immediate end to police brutality against Black people.
+> The program is a list of ten demands, each followed by a short statement of what the party believes. It opens by calling for Black communities to run their own affairs. It goes on to call for a job for every Black worker, housing fit to live in, and schools that teach Black history honestly. It says that Black men should not have to serve in the armed forces, and it calls for police violence against Black people to stop at once. The tone is direct and urgent: these are demands, not requests.
 
 ---
 
@@ -729,7 +732,7 @@ const dbqFRQs: AASFRQ[] = [
 
 **Legal goals met:** The Civil Rights Act (Source 1) outlawed segregation in public accommodations, achieving a central aim of the sit-ins and Freedom Rides. The Voting Rights Act (Source 2) banned any practice that denied the vote "on account of race or color." Its context shows that federal action followed grassroots pressure: Johnson signed it five months after state troopers attacked marchers in Selma. Beyond the sources, Black voter registration in Mississippi rose from under 7 percent in 1964 to about 60 percent by 1968.
 
-**Economic goals unmet:** Johnson himself (Source 3) admitted that legal equality was not enough and promised "equality as a fact and equality as a result." Because he was speaking to graduates of a historically Black university, he was promising the movement's next stage directly to its future leaders. Federal programs did not deliver on that promise. The Black Panther Party's Ten-Point Program (Source 4) demanded jobs, housing, and an end to police brutality, issues that the 1964 and 1965 laws did not address. The Kerner Commission (Source 5), appointed by Johnson himself, concluded in 1968 that the nation was "moving toward two societies." Because it was a federal commission rather than an activist group, its conclusion that "white institutions created" the ghetto carried unusual weight as an admission of federal failure.
+**Economic goals unmet:** Johnson himself (Source 3) admitted that legal equality was not enough and promised "equality as a fact and equality as a result." Because he was speaking to graduates of a historically Black university, he was promising the movement's next stage directly to its future leaders. Federal programs did not deliver on that promise. The Black Panther Party's Ten-Point Program (Source 4) demanded jobs, housing, and an end to police violence, issues that the 1964 and 1965 laws did not address. The Kerner Commission (Source 5), appointed by Johnson himself, concluded in 1968 that the nation was "moving toward two societies." Because it was a federal commission rather than an activist group, its conclusion that "white institutions created" the ghetto carried unusual weight as an admission of federal failure.
 
 **Reasoning (change over time):** Federal action caught up with the movement's early goals but not its later ones. Early campaigns sought to end legal segregation in the South, and Congress responded in 1964 and 1965. After the Watts uprising of 1965 and the call for "Black Power" in 1966, activists focused on economic inequality and community control in cities across the country. The Fair Housing Act of 1968 passed only after King's assassination, and it did little to change housing patterns, so federal action addressed the movement's legal goals far more fully than its economic ones.`,
       },

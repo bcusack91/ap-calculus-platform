@@ -193,7 +193,7 @@ ${ANALYSIS_BULLETS}
 >
 > I wander thro' each charter'd street,\\
 > Near where the charter'd Thames does flow,\\
-> And mark in every face I meet,\\
+> And mark in every face I meet\\
 > Marks of weakness, marks of woe.
 >
 > In every cry of every Man,\\
@@ -206,12 +206,12 @@ ${ANALYSIS_BULLETS}
 > And the hapless Soldier's sigh\\
 > Runs in blood down Palace walls.
 >
-> But most, thro' midnight streets I hear\\
+> But most thro' midnight streets I hear\\
 > How the youthful Harlot's curse\\
 > Blasts the new born Infant's tear,\\
 > And blights with plagues the Marriage hearse.
 
-*Text from* Songs of Experience *(1794), as transcribed in Wikisource, with lightly modernized spelling and punctuation.*`,
+*Text of* Songs of Experience *(1794) as printed in* The Poetical Works of William Blake*, edited by John Sampson (Oxford: Clarendon Press, 1905).*`,
     parts: [
       {
         label: 'Essay',
@@ -279,7 +279,7 @@ ${ANALYSIS_BULLETS}
 > When it goes, 't is like the distance\\
 > On the look of death.
 
-*Text as published in* Poems *(1890). Dickinson's manuscript version differs in some words and punctuation.*`,
+*Text as first published in* Poems by Emily Dickinson *(1890), edited by Mabel Loomis Todd and T. W. Higginson. Dickinson's manuscript version differs in some words and punctuation.*`,
     parts: [
       {
         label: 'Essay',

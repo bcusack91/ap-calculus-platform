@@ -9,10 +9,12 @@
  * The bank holds four complete SAQ sets, four DBQs and three LEQs. Within a set the
  * three SAQs come from three different periods, so the timed simulation always uses
  * one whole set. Every unit (1 to 9) has at least two questions. Every rubric line is
- * worth one point, as on the official scoring guidelines. Sources are real texts,
- * public-domain or official (United Nations and government documents), quoted from
- * the published editions; any excerpt that is not verbatim is labelled "adapted" or
- * "summary".
+ * worth one point, as on the official scoring guidelines. Every quoted source is
+ * public domain in the United States: either a text or a named English translation
+ * published before 1931, a United States government text, or an official United
+ * Nations document. Where the only English wording is a later translation or a later
+ * speech, the document is our own summary and its source line begins "Summary of".
+ * Data sets give figures only, with their citation.
  */
 
 import { shuffleArray } from '@/lib/shuffle-options'
@@ -696,7 +698,7 @@ Sultan Mehmed II died in 1481. In 1683 the empire was at its greatest extent.
 >
 > Whatever silver the merchants may carry with them as far as Cathay the lord of Cathay will take from them and put into his treasury. And to merchants who thus bring silver they give that paper money of theirs in exchange. . . . [A]nd with this money you can readily buy silk and all other merchandize that you have a desire to buy. And all the people of the country are bound to receive it."
 
-*Francesco Balducci Pegolotti, agent of the Bardi banking company of Florence, from a handbook of advice for merchants written c. 1340; translated by Henry Yule, 1866 (revised 1916). Pegolotti did not travel the route himself.*`,
+*Francesco Balducci Pegolotti, agent of the Bardi banking company of Florence, from a handbook of advice for merchants written c. 1340; translated by Henry Yule, 1866 (revised edition by Henri Cordier, 1914). Pegolotti did not travel the route himself.*`,
     parts: [
       {
         label: '(a)',
@@ -1018,57 +1020,57 @@ const dbqFRQs: WorldHistoryFRQ[] = [
 
 **Document 1**
 
-*Source: Christopher Columbus, letter to Luis de Santángel, an official of the Spanish court who helped finance the voyage, written on the return voyage in February 1493 and printed in Spain that year (adapted from an English translation).*
+*Source: Christopher Columbus, letter to Luis de Santángel, an official of the Spanish court who helped finance the voyage, written on the return voyage in February 1493 and printed in Spain that year (English translation by Cecil Jane, 1930).*
 
-> "They are so guileless and so generous with all they possess, that no one would believe it who has not seen it. . . . [Their Highnesses] may see that I shall give them as much gold as they need . . . and slaves, as many as they shall order to be shipped, and these shall be from the idolaters."
+> "[T]hey are so guileless and so generous with all they possess, that no one would believe it who has not seen it. . . . [T]heir highnesses can see that I will give them as much gold as they may need, if their highnesses will render me very slight assistance . . . and slaves, as many as they shall order to be shipped and who will be from the idolaters."
 
 ---
 
 **Document 2**
 
-*Source: The* Requerimiento *("Requirement"), a statement drafted for the Spanish Crown by the jurist Juan López de Palacios Rubios in 1513 and read aloud, in Spanish, by conquistadors to Indigenous peoples before battle (English translation).*
+*Source: The* Requerimiento *("Requirement"), a statement drafted for the Spanish Crown by the jurist Juan López de Palacios Rubios in 1513 and read aloud, in Spanish, by conquistadors to Indigenous peoples before battle (English translation by Arthur Helps, 1855).*
 
-> "But if you do not do this, and maliciously make delay in it, I certify to you that, with the help of God, we shall powerfully enter into your country, and shall make war against you in all ways and manners that we can, and shall subject you to the yoke and obedience of the Church and of their Highnesses; we shall take you and your wives and your children, and shall make slaves of them . . . and we shall take away your goods . . ."
+> "But, if you do not do this, and maliciously make delay in it, I certify to you that, with the help of God, we shall powerfully enter into your country, and shall make war against you in all ways and manners that we can, and shall subject you to the yoke and obedience of the Church and of their Highnesses; we shall take you and your wives and your children, and shall make slaves of them . . . and we shall take away your goods . . ."
 
 ---
 
 **Document 3**
 
-*Source: Afonso I (Nzinga Mbemba), Christian king of Kongo, letter to King João III of Portugal, July 6, 1526 (adapted from an English translation).*
+*Source: Summary of a letter from Afonso I (Nzinga Mbemba), Christian king of Kongo, to King João III of Portugal, July 6, 1526.*
 
-> "Each day the traders are kidnapping our people—children of this country, sons of our nobles and vassals, even people of our own family. . . . This corruption and depravity are so widespread that our land is entirely depopulated. . . . It is our will that in these Kingdoms there should not be any trade of slaves nor outlet for them."
+> Afonso told the Portuguese king that the goods Portuguese merchants spread through Kongo had led many of his vassals to stop obeying him. He wrote that the merchants carried off people of Kongo every day, among them the sons of nobles and members of his own family, whom kidnappers seized and sold to get those goods, and that his kingdom was being emptied of people. He stated that Kongo needed nothing from Portugal except priests, a few teachers for its schools, and wine and flour for the Mass. He asked João to send no more merchants or merchandise, because he wanted no trade in enslaved people in his kingdom and no export of them from it.
 
 ---
 
 **Document 4**
 
-*Source: Bartolomé de las Casas, Spanish Dominican friar and former* encomendero, *A Short Account of the Destruction of the Indies, written in 1542 for the future King Philip II and published in 1552 (adapted).*
+*Source: Bartolomé de las Casas, Spanish Dominican friar and former* encomendero, *A Short Account of the Destruction of the Indies, written in 1542 for the future King Philip II and published in 1552 (English translation by Francis A. MacNutt, 1909).*
 
-> "The reason the Christians have killed and destroyed such an infinite number of souls is solely that they have made gold their ultimate aim, seeking to grow rich in a very short time and to rise to high positions out of all proportion to their station."
+> "The reason why the Christians have killed and destroyed such infinite numbers of souls, is solely because they have made gold their ultimate aim, seeking to load themselves with riches in the shortest time and to mount by high steps, disproportioned to their condition [that is, to rise far above their rank in society] . . ."
 
 ---
 
 **Document 5**
 
-*Source: The New Laws, issued by King Charles I of Spain (Holy Roman Emperor Charles V), 1542 (adapted from an English translation).*
+*Source: Summary of provisions of the New Laws, issued by King Charles I of Spain (Holy Roman Emperor Charles V), 1542.*
 
-> "We order and command that from now on, for no cause of war or any other, even that of rebellion, nor by ransom nor in any other manner, can an Indian be made a slave, and we wish that they be treated as our vassals of the Crown of Castile, since they are such."
+> The king ordered that from then on no Indigenous person could be enslaved for any reason, whether through war, as a punishment for rebellion, or by purchase. He declared that Indigenous people were vassals of the Crown of Castile and had to be treated as such. The same laws stated that no new *encomiendas* would be granted and that existing ones would return to the Crown when their holders died.
 
 ---
 
 **Document 6**
 
-*Source: Juan Ginés de Sepúlveda, Spanish humanist scholar and royal chronicler, arguing against Las Casas in* Democrates Alter, *written c. 1544 and debated at Valladolid in 1550–1551 (adapted from an English translation).*
+*Source: Summary of the argument made against Las Casas by Juan Ginés de Sepúlveda, Spanish humanist scholar and royal chronicler, in* Democrates Alter, *written c. 1544 and debated at Valladolid in 1550–1551.*
 
-> "The Spanish have a perfect right to rule these barbarians of the New World and the adjacent islands, who in prudence, skill, virtues, and humanity are as inferior to the Spanish as children to adults, or women to men."
+> Sepúlveda argued that the Spanish were fully justified in ruling the peoples of the Americas, whom he called barbarians. He claimed that in judgment, ability, virtue, and humanity they stood as far below the Spanish as children stand below adults, and he drew on Aristotle's idea that some peoples are slaves by nature. He concluded that war against them was just if they refused Spanish rule, and that conquest would benefit them by bringing Christianity and Spanish customs.
 
 ---
 
 **Document 7**
 
-*Source: Felipe Guaman Poma de Ayala, Andean nobleman, summary of his* First New Chronicle and Good Government, *a nearly 1,200-page illustrated letter addressed to King Philip III of Spain, completed around 1615 (adapted).*
+*Source: Summary of complaints made by Felipe Guaman Poma de Ayala, Andean nobleman, in his* First New Chronicle and Good Government, *a nearly 1,200-page illustrated letter addressed to King Philip III of Spain, completed around 1615.*
 
-> Guaman Poma complained to the king that Spanish colonial magistrates (*corregidores*), priests, and *encomenderos* seized Andean people's goods, forced them into unpaid labor, and sent them to the mines under the *mita* labor draft, from which many never returned, so that the Indigenous towns of Peru were being emptied of people.`,
+> Guaman Poma complained to the king that Spanish colonial magistrates (*corregidores*), priests, and *encomenderos* seized Andean people's goods, forced them into unpaid labor, and sent them to the mines under the *mita* labor draft, where many died, so that the Indigenous towns of Peru were being emptied of people.`,
     parts: [
       {
         label: 'Essay',
@@ -1086,7 +1088,7 @@ const dbqFRQs: WorldHistoryFRQ[] = [
 
 **Contextualization:** Iberian expansion grew out of the Reconquista, which ended with the fall of Granada in 1492 and combined religious war with the reward of conquered land. From the 1420s, Portuguese voyages along the West African coast searched for gold and a sea route to Asian spices, partly to bypass Muslim and Venetian middlemen in the eastern Mediterranean. New ships and navigational tools let monarchs sponsor these ventures in the hope of quick returns.
 
-**Economic motives:** From the first voyage, profit framed European views of other peoples. Columbus (Doc 1) followed his praise of the Taínos' generosity with a promise of "as much gold as they need" and "slaves." Because he was writing to Santángel, an official who had helped pay for the voyage, his purpose was to prove the venture would pay off, which explains why he stressed gold. Las Casas (Doc 4), a former *encomendero* himself, concluded that the destruction of Indigenous peoples came "solely" from the colonists' desire for gold. In Africa, Afonso of Kongo (Doc 3) complained that Portuguese traders were "kidnapping our people" so fast that his kingdom was being depopulated. Beyond the documents, the discovery of silver at Potosí in 1545 made the Andes the center of a global silver trade that reached Ming China through Manila after 1571. Guaman Poma (Doc 7) shows the human cost of that wealth: the *mita* labor draft emptied Andean towns to supply the mines.
+**Economic motives:** From the first voyage, profit framed European views of other peoples. Columbus (Doc 1) followed his praise of the Taínos' generosity with a promise of "as much gold as they may need" and "slaves." Because he was writing to Santángel, an official who had helped pay for the voyage, his purpose was to prove the venture would pay off, which explains why he stressed gold. Las Casas (Doc 4), a former *encomendero* himself, concluded that the destruction of Indigenous peoples came "solely" from the colonists' desire for gold. In Africa, Afonso of Kongo (Doc 3) complained that Portuguese traders were carrying off his subjects, nobles' sons among them, so fast that his kingdom was being depopulated. Beyond the documents, the discovery of silver at Potosí in 1545 made the Andes the center of a global silver trade that reached Ming China through Manila after 1571. Guaman Poma (Doc 7) shows the human cost of that wealth: the *mita* labor draft emptied Andean towns to supply the mines.
 
 **Religious and legal justifications:** Economic aims were wrapped in religious and legal language. The *Requerimiento* (Doc 2) threatened to enslave anyone who refused the Church, making conversion the legal pretext for seizing people and "goods." Sepúlveda (Doc 6), a royal chronicler arguing at Valladolid, used Aristotle's idea of natural inferiority to defend Spanish rule. As a scholar writing for an elite audience of jurists and theologians, he gave colonists an intellectual defense of the labor systems they already relied on.
 
@@ -1110,11 +1112,11 @@ const dbqFRQs: WorldHistoryFRQ[] = [
 
 **Document 1**
 
-*Source: Declaration of the Rights of Man and of the Citizen, adopted by the French National Assembly, August 26, 1789 (English translation).*
+*Source: Declaration of the Rights of Man and of the Citizen, adopted by the French National Assembly, August 26, 1789 (English translation by James Harvey Robinson, 1906).*
 
 > "Article 1. Men are born and remain free and equal in rights. Social distinctions may be founded only upon the general good. . . .
 >
-> Article 6. Law is the expression of the general will. Every citizen has a right to participate personally, or through his representative, in its foundation."
+> Article 6. Law is the expression of the general will. Every citizen has a right to participate personally, or through his representative, in its formation."
 
 ---
 
@@ -1122,39 +1124,37 @@ const dbqFRQs: WorldHistoryFRQ[] = [
 
 *Source: Summary of the voting rules in the French Constitution of 1791, written by the National Assembly.*
 
-> The Constitution divided adult men into "active citizens," who could vote, and "passive citizens," who could not. To be an active citizen, a man had to be at least 25 years old, live in the same place for at least a year, not work as a household servant, and pay a direct tax equal to at least three days' wages. Women could not vote.
+> The Constitution gave the vote only to "active citizens." To be an active citizen, a man had to be French, be at least 25 years old, have lived in his town or district for a period set by law, pay a direct tax equal to the value of at least three days' labor, not work as a household servant for wages, be enrolled in the National Guard, and have taken the civic oath. Men who did not meet these conditions, often called "passive citizens," could not vote. The voting rules did not mention women, and no woman could vote.
 
 ---
 
 **Document 3**
 
-*Source: Olympe de Gouges, French playwright, Declaration of the Rights of Woman and the Female Citizen, a pamphlet addressed to Queen Marie Antoinette, 1791 (English translation).*
+*Source: Summary of the Declaration of the Rights of Woman and the Female Citizen, a pamphlet by Olympe de Gouges, French playwright, addressed to Queen Marie Antoinette, 1791.*
 
-> "Article 1. Woman is born free and lives equal to man in her rights. Social distinctions can be based only on the common utility. . . .
->
-> Article 10. . . . [W]oman has the right to mount the scaffold; she must equally have the right to mount the rostrum."
+> De Gouges rewrote the Declaration of the Rights of Man article by article so that it named women as well as men. Her first article stated that woman is born free and remains equal to man in rights. Her sixth article said that all citizens, female and male, must take part in making the law and must be equally eligible for public office. In her tenth article she argued that because a woman can be sent to the scaffold to be executed, she must also have the right to speak from the rostrum (the speaker's platform).
 
 ---
 
 **Document 4**
 
-*Source: Decree of the French National Convention, February 4, 1794 (16 Pluviôse, Year II), passed after delegates elected in Saint-Domingue, including the formerly enslaved Jean-Baptiste Belley, took their seats (English translation).*
+*Source: Summary of a decree of the French National Convention, February 4, 1794 (16 Pluviôse, Year II), passed after delegates elected in Saint-Domingue, including the formerly enslaved Jean-Baptiste Belley, took their seats.*
 
-> "The National Convention declares that the slavery of Negroes in all the colonies is abolished; consequently it decrees that all men, without distinction of color, domiciled in the colonies, are French citizens and will enjoy all the rights assured by the constitution."
+> The Convention declared slavery abolished in every French colony. It decreed that all men living in the colonies, whatever their color, were French citizens and would enjoy all the rights guaranteed by the constitution.
 
 ---
 
 **Document 5**
 
-*Source: Constitution of the French colony of Saint-Domingue, issued under the authority of Toussaint Louverture, the colony's formerly enslaved governor and military commander, 1801 (adapted from an English translation).*
+*Source: Summary of articles of the Constitution of the French colony of Saint-Domingue, issued under the authority of Toussaint Louverture, the colony's formerly enslaved governor and military commander, 1801.*
 
-> "Article 3. There can be no slaves on this territory; servitude has been forever abolished. All men are born, live and die there free and French."
+> Article 3 stated that slavery could not exist in the colony and that servitude was abolished there forever. It declared that all men in Saint-Domingue were born, lived, and died free and French. Article 4 opened every kind of employment to men of every color, and Article 28 named Louverture governor for the rest of his life.
 
 ---
 
 **Document 6**
 
-*Source: French Civil Code (the Napoleonic Code), promulgated by First Consul Napoleon Bonaparte, 1804 (English translation).*
+*Source: French Civil Code (the Napoleonic Code), promulgated by First Consul Napoleon Bonaparte, 1804 (English translation by a barrister of the Inner Temple, London, 1827).*
 
 > "Article 213. The husband owes protection to his wife, the wife obedience to her husband."
 
@@ -1162,9 +1162,9 @@ const dbqFRQs: WorldHistoryFRQ[] = [
 
 **Document 7**
 
-*Source: Simón Bolívar, leader of independence movements in South America, letter written in exile in Kingston, Jamaica, to a British resident of the island, September 6, 1815 (English translation).*
+*Source: Summary of a passage from a letter by Simón Bolívar, leader of independence movements in South America, written in exile in Kingston, Jamaica, to a British resident of the island, September 6, 1815.*
 
-> "We are, moreover, neither Indian nor European, but a species midway between the legitimate proprietors of this country and the Spanish usurpers. In short, though Americans by birth we derive our rights from Europe, and we have to assert these rights against the rights of the natives, and at the same time we must defend ourselves against the invaders."`,
+> Writing of his own group, the creoles (American-born descendants of Spaniards), Bolívar stated that they were neither Indigenous nor European. He placed them between the rightful owners of the land and the Spanish who had taken it. Creoles were American by birth, he explained, yet their rights came from Europe, so they had to contest those rights with the native peoples while also holding their ground against the invaders. He added that Spain had kept creoles out of government, which left them with no experience of ruling themselves.`,
     parts: [
       {
         label: 'Essay',
@@ -1184,7 +1184,7 @@ const dbqFRQs: WorldHistoryFRQ[] = [
 
 **Expansion in principle:** The Declaration of the Rights of Man (Doc 1) proclaimed that men are "born and remain free and equal in rights" and that every citizen may take part in making law. Enslaved and free people of color pushed these principles further than the National Assembly intended. The Convention's 1794 decree (Doc 4) abolished slavery and made all men in the colonies citizens. Its historical situation matters: it came after the Saint-Domingue uprising of 1791 and after Jean-Baptiste Belley, a formerly enslaved deputy, took his seat, so abolition was forced by revolt as much as granted by principle. Toussaint Louverture's 1801 constitution (Doc 5) wrote that abolition into the colony's fundamental law. Beyond the documents, Haiti declared independence in 1804, the first state founded by formerly enslaved people.
 
-**Limits in practice:** Political rights were narrower than the rhetoric. The Constitution of 1791 (Doc 2) excluded "passive citizens," servants, the poor, and all women from voting. Olympe de Gouges (Doc 3) used the language of Doc 1 to demand equal rights for women, pointing out that women could be executed but not heard. As a woman with no vote of her own, writing for a public that had just heard the Assembly's promises, she turned the language of Doc 1 against its authors; she was guillotined in 1793. Napoleon's Civil Code (Doc 6) then wrote wives' "obedience" into law, and in 1802 he restored slavery in the French colonies. In Spanish America, Bolívar (Doc 7) described creoles as "neither Indian nor European." As a creole leader writing in exile to a British reader, his purpose was to justify independence and attract British support, but his words also show that the creoles' main dispute was with Spain over who would rule, not over extending rights to Indigenous and African-descended people.
+**Limits in practice:** Political rights were narrower than the rhetoric. The Constitution of 1791 (Doc 2) excluded "passive citizens," servants, the poor, and all women from voting. Olympe de Gouges (Doc 3) used the language of Doc 1 to demand equal rights for women, pointing out that women could be executed but not heard. As a woman with no vote of her own, writing for a public that had just heard the Assembly's promises, she turned the language of Doc 1 against its authors; she was guillotined in 1793. Napoleon's Civil Code (Doc 6) then wrote wives' "obedience" into law, and in 1802 he restored slavery in the French colonies. In Spanish America, Bolívar (Doc 7) described creoles as a group that was neither Indigenous nor European. As a creole leader writing in exile to a British reader, his purpose was to justify independence and attract British support, but his words also show that the creoles' main dispute was with Spain over who would rule, not over extending rights to Indigenous and African-descended people.
 
 **Complexity:** Rights expanded in waves and then contracted: slavery was abolished in 1794 and restored in 1802, and the universal language of 1789 gave way to the order of the Napoleonic Code. Yet the documents' principles outlived their authors' limits. Groups excluded in 1791, including women, the enslaved, and the poor, used the same language in later struggles, which makes this period a lasting expansion of the idea of rights even where it did not expand the vote.`,
       },
@@ -1222,15 +1222,15 @@ const dbqFRQs: WorldHistoryFRQ[] = [
 
 **Document 3**
 
-*Source: Emir Faisal, son of Sharif Hussein of Mecca and commander of the Arab Revolt against the Ottoman Empire, memorandum to the Paris Peace Conference, January 1, 1919 (adapted).*
+*Source: Summary of a memorandum submitted to the Paris Peace Conference on January 1, 1919, by Emir Faisal, son of Sharif Hussein of Mecca and commander of the Arab Revolt against the Ottoman Empire.*
 
-> "The aim of the Arab nationalist movements . . . is to unite the Arabs eventually into one nation. . . . In our opinion, if our independence be conceded and our local competence established, the natural influences of race, language, and interest will soon draw us together into one people."
+> Faisal stated that the goal of the Arab national movement was to bring the Arabs together, in time, as one nation. He defended that goal by pointing to the Arabs' shared language, the principles the Allies had declared, the Arabs' past, their long resistance to Turkish rule and, to a lesser degree, their part in the war. He accepted that the Arab provinces differed too much to be placed under one government at once. Syria, he wrote, could manage its own internal affairs and would pay for foreign technical help, but would not give up any of its freedom in return. Iraq would need the backing of a great foreign power, though its government should be Arab, and the Hejaz would stay fully independent. For Palestine, where he noted that most people were Arabs, he wanted a great power to act as trustee. He argued that once independence was granted, common language and interests would draw the Arabs into one people. He asked the great powers to take no step that would block a future union and to set aside their own profits and rivalries.
 
 ---
 
 **Document 4**
 
-*Source: Declaration of Independence read by Korean religious and civic leaders in Seoul, March 1, 1919, beginning the March First Movement against Japanese rule (English translation).*
+*Source: Declaration of Independence read by Korean religious and civic leaders in Seoul, March 1, 1919, beginning the March First Movement against Japanese rule (English translation published in F. A. McKenzie, Korea's Fight for Freedom, 1920).*
 
 > "We herewith proclaim the independence of Korea and the liberty of the Korean people. We tell it to the world in witness of the equality of all nations and we pass it on to our posterity as their inherent right."
 
@@ -1238,9 +1238,9 @@ const dbqFRQs: WorldHistoryFRQ[] = [
 
 **Document 5**
 
-*Source: Manifesto distributed by students in Beijing, May 4, 1919, after news that the Paris Peace Conference would give Germany's rights in Shandong province to Japan (adapted from an English translation).*
+*Source: Summary of a manifesto distributed by students in Beijing, May 4, 1919, after news that the Paris Peace Conference would give Germany's rights in Shandong province to Japan.*
 
-> "Japan's demand for the possession of Qingdao and other rights in Shandong is now going to be acceded to in the Paris Peace Conference. . . . China's territory may be conquered, but it cannot be given away! The Chinese people may be massacred, but they will not surrender!"
+> The students announced that Japan's demand at the Paris Peace Conference for Qingdao and control of all rights in Shandong was about to succeed. They warned that the loss of Shandong would break up China's territory and that the ruin of the country would follow. They said that students were marching to the foreign legations that day to ask the powers to uphold justice. They called on people in industry and commerce across the country to rise up and hold citizens' mass meetings, to defend China's sovereignty against foreign powers, and to get rid of the traitors at home. They declared that China's land could be conquered but never given away, and that its people could be killed but would never bow their heads.
 
 ---
 
@@ -1254,9 +1254,9 @@ const dbqFRQs: WorldHistoryFRQ[] = [
 
 **Document 7**
 
-*Source: Summary of "Demands of the Annamite People," a petition delivered to the Paris Peace Conference in June 1919 by a group of Vietnamese nationalists in France and signed "Nguyen Ai Quoc," a name later associated with Ho Chi Minh (summary).*
+*Source: Summary of "Demands of the Annamite People," a petition delivered to the Paris Peace Conference in June 1919 by a group of Vietnamese nationalists in France and signed "Nguyen Ai Quoc," a name later associated with Ho Chi Minh.*
 
-> The petition did not ask for independence. It asked France for an amnesty for Vietnamese political prisoners, equal legal rights for Vietnamese and Europeans in Indochina, freedom of the press and of association, freedom to emigrate and travel abroad, freedom of education with technical and professional schools in every province, rule by law rather than by decree, and permanent Vietnamese representation in the French parliament.`,
+> The petition did not ask for independence. It asked the Allied governments, and France in particular, for an amnesty for all Vietnamese political prisoners, the same protections in the courts that Europeans in Indochina had, an end to special tribunals, freedom of the press and of speech, freedom of association and assembly, freedom to emigrate and travel abroad, freedom of education with technical and professional schools in every province, rule by law rather than by decree, and a permanent delegation of elected Vietnamese representatives to the French parliament.`,
     parts: [
       {
         label: 'Essay',
@@ -1274,7 +1274,7 @@ const dbqFRQs: WorldHistoryFRQ[] = [
 
 **Contextualization:** By 1914, European powers had divided Africa after the Berlin Conference and carved spheres of influence in China, while Japan had annexed Korea in 1910. Educated nationalist movements were already growing, such as the Indian National Congress, founded in 1885. The war mobilized empires totally, drawing on colonial soldiers and laborers, and it destroyed the Ottoman, Russian, Austro-Hungarian, and German empires, leaving their lands open for the victors to divide.
 
-**Rising expectations:** Wartime diplomacy raised hopes. Wilson's Fourteen Points (Doc 2) said the "interests of the populations concerned" must count in colonial settlements. Because Wilson was speaking to Congress in early 1918, his purpose was to give the war a liberal aim and to answer the Bolsheviks' call for self-determination, not to dismantle the British and French empires. Colonized peoples took him at his word anyway. Faisal (Doc 3), who had led the Arab Revolt with British support, asked the conference to recognize Arab independence. Korean leaders (Doc 4) proclaimed independence "in witness of the equality of all nations," echoing Wilson's language, and the Vietnamese petitioners of 1919 (Doc 7) asked for equal rights within the French empire.
+**Rising expectations:** Wartime diplomacy raised hopes. Wilson's Fourteen Points (Doc 2) said the "interests of the populations concerned" must count in colonial settlements. Because Wilson was speaking to Congress in early 1918, his purpose was to give the war a liberal aim and to answer the Bolsheviks' call for self-determination, not to dismantle the British and French empires. Colonized peoples took him at his word anyway. Faisal (Doc 3), who had led the Arab Revolt with British support, set out the Arab case for independence and eventual unity, while accepting foreign help or supervision in some regions. Korean leaders (Doc 4) proclaimed independence "in witness of the equality of all nations," echoing Wilson's language, and the Vietnamese petitioners of 1919 (Doc 7) asked for civil liberties and equal treatment in the courts under French rule.
 
 **Continuity of empire:** The settlement largely ignored these demands. Article 22 of the League Covenant (Doc 6) described former Ottoman and German territories as inhabited by peoples "not yet able to stand by themselves" and placed them under the "tutelage" of "advanced nations," which gave colonial rule a new legal form. Beyond the documents, the secret Sykes–Picot Agreement of 1916 had already divided the Arab lands between Britain and France, and in 1920 France drove Faisal from Damascus. The Balfour Declaration (Doc 1), written while Britain was fighting the Ottomans and seeking Jewish support for the war, promised Palestine to two peoples at once and planted a lasting conflict. Japan kept Korea and crushed the March First Movement, and the conference gave Germany's rights in Shandong to Japan rather than to China.
 
@@ -1306,9 +1306,9 @@ const dbqFRQs: WorldHistoryFRQ[] = [
 
 **Document 2**
 
-*Source: Ho Chi Minh, leader of the Viet Minh independence movement and a founder of the Indochinese Communist Party, Declaration of Independence of the Democratic Republic of Vietnam, read to a crowd in Hanoi, September 2, 1945, shortly after the surrender of Japan. The declaration opens by quoting the United States Declaration of Independence (English translation published in Hanoi).*
+*Source: Summary of the Declaration of Independence of the Democratic Republic of Vietnam, written by Ho Chi Minh, leader of the Viet Minh independence movement and a founder of the Indochinese Communist Party, and read by him to a crowd in Hanoi, September 2, 1945, shortly after the surrender of Japan.*
 
-> "This immortal statement was made in the Declaration of Independence of the United States of America in 1776. In a broader sense, this means: All the peoples on the earth are equal from birth, all the peoples have a right to live, to be happy and free. . . . Nevertheless, for more than eighty years, the French imperialists, abusing the standard of Liberty, Equality, and Fraternity, have violated our Fatherland and oppressed our fellow-citizens."
+> Ho Chi Minh opened with the words of the United States Declaration of Independence of 1776 on the equality of all men and their rights to life, liberty, and the pursuit of happiness. He argued that the same principle applies to nations: every people on earth is born equal and has the right to life, happiness, and freedom. He also cited the Declaration of the Rights of Man and of the Citizen from the French Revolution. He then charged that for more than eighty years the French colonizers had used the banner of liberty, equality, and fraternity as cover for seizing Vietnam and oppressing its people, against humanity and justice. He ended by declaring that Vietnam had the right to be free and independent and had in fact already become so.
 
 ---
 
@@ -1322,9 +1322,9 @@ const dbqFRQs: WorldHistoryFRQ[] = [
 
 **Document 4**
 
-*Source: Sukarno, president of Indonesia, speech opening the Asian-African Conference of 29 states at Bandung, Indonesia, April 18, 1955.*
+*Source: Summary of a passage from the speech by Sukarno, president of Indonesia, opening the Asian-African Conference of 29 states at Bandung, Indonesia, April 18, 1955.*
 
-> "I beg of you do not think of colonialism only in the classic form which we of Indonesia, and our brothers in different parts of Asia and Africa, knew. Colonialism has also its modern dress, in the form of economic control, intellectual control, actual physical control by a small but alien community within a nation."
+> Sukarno told the delegates that colonialism was not yet dead, since large parts of Asia and Africa were still unfree. He urged them not to picture it only in the old form that Indonesia and other countries of Asia and Africa had lived under. He said that it now also took newer forms: control of a nation's economy, control of its ideas, and physical control by a small foreign community living inside it. He described it as a clever and stubborn opponent that wears many disguises and does not readily let go of what it has taken. He called it an evil that had to be ended everywhere, in whatever form it took.
 
 ---
 
@@ -1368,11 +1368,11 @@ const dbqFRQs: WorldHistoryFRQ[] = [
 
 **Contextualization:** Nationalist movements such as the Indian National Congress had demanded self-rule long before 1945. The Second World War then left Britain and France deeply in debt, while Japan's conquest of Southeast Asia showed that European rule could be overthrown. In the Atlantic Charter of 1941, Britain and the United States had promised to respect the right of peoples to choose their own government. After the war, the United States and the Soviet Union emerged as rival superpowers, and each criticized old-style colonialism while seeking allies around the world.
 
-**Decolonization had its own causes:** The earliest documents show demands for independence that owed little to the Cold War. Ho Chi Minh (Doc 2) declared Vietnam independent in September 1945, before the Cold War had taken shape, and based his case on the "immortal statement" of the American Declaration of Independence and on eighty years of French oppression. His purpose helps explain his words: although he was a communist, he quoted American and French ideals because he hoped to win the support of the Allied powers that had just defeated Japan. The UN Charter (Doc 1) shows that the colonial powers themselves accepted in 1945 a duty "to develop self-government," though only by slow stages. Beyond the documents, India won independence in 1947 through the mass movement led by Gandhi and Nehru, and Ghana followed peacefully in 1957 under Kwame Nkrumah, in neither case because of superpower rivalry.
+**Decolonization had its own causes:** The earliest documents show demands for independence that owed little to the Cold War. Ho Chi Minh (Doc 2) declared Vietnam independent in September 1945, before the Cold War had taken shape, and based his case on the words of the American Declaration of Independence and on eighty years of French oppression. His purpose helps explain his words: although he was a communist, he quoted American and French ideals because he hoped to win the support of the Allied powers that had just defeated Japan. The UN Charter (Doc 1) shows that the colonial powers themselves accepted in 1945 a duty "to develop self-government," though only by slow stages. Beyond the documents, India won independence in 1947 through the mass movement led by Gandhi and Nehru, and Ghana followed peacefully in 1957 under Kwame Nkrumah, in neither case because of superpower rivalry.
 
 **The Cold War changed the course of events:** Once the superpowers saw colonial conflicts as part of their own contest, those conflicts changed. Eisenhower (Doc 3) described Indochina as the first in a "row of dominoes." Because he was speaking as president during the siege of Dien Bien Phu, when the United States was paying most of the cost of the French war, his remark shows that Washington now saw a colonial war as a struggle against communism. That view led the United States to back South Vietnam after the Geneva Accords of 1954, turning a war for independence into a conflict that lasted until 1975. Khrushchev (Doc 6) offered Soviet support for "wars of national liberation," and Kennedy (Doc 7), speaking two weeks later, warned new states against replacing colonial rule with "a far more iron tyranny," meaning communism. Kennedy's audience included the leaders of the newly independent states, whom he hoped to win over. Together the two speeches show each bloc competing for the same new nations. In the Congo, this competition helped destroy the elected government of Patrice Lumumba, who was overthrown in 1960, after he turned to the Soviet Union for help, and killed in January 1961.
 
-**Complexity:** Colonized and newly independent peoples were not simply pawns. At Bandung, Sukarno (Doc 4) warned that colonialism could return in "modern dress" as "economic control," a warning aimed at both blocs, and many of the states present went on to found the Non-Aligned Movement in 1961. In the UN, Asian and African states used their growing numbers to pass Resolution 1514 (Doc 5), which rejected the gradual approach of Doc 1 by declaring that lack of "preparedness" could never justify delay. That the United States, Britain, and France abstained rather than vote no suggests that Cold War competition for the goodwill of new states made open defense of empire costly. Some leaders, such as Nasser of Egypt, played the blocs against each other, obtaining Soviet funds for the Aswan High Dam after the United States withdrew its offer. The Cold War therefore shaped the timing and violence of decolonization and the choices open to new states, but the drive for independence came from the colonized peoples themselves.`,
+**Complexity:** Colonized and newly independent peoples were not simply pawns. At Bandung, Sukarno (Doc 4) warned that colonialism could return in newer forms, such as control of a nation's economy, a warning aimed at both blocs, and many of the states present went on to found the Non-Aligned Movement in 1961. In the UN, Asian and African states used their growing numbers to pass Resolution 1514 (Doc 5), which rejected the gradual approach of Doc 1 by declaring that lack of "preparedness" could never justify delay. That the United States, Britain, and France abstained rather than vote no suggests that Cold War competition for the goodwill of new states made open defense of empire costly. Some leaders, such as Nasser of Egypt, played the blocs against each other, obtaining Soviet funds for the Aswan High Dam after the United States withdrew its offer. The Cold War therefore shaped the timing and violence of decolonization and the choices open to new states, but the drive for independence came from the colonized peoples themselves.`,
       },
     ],
     totalPoints: 7,

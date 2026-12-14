@@ -9,8 +9,10 @@
  * The bank holds four complete SAQ sets (twelve SAQs; the three in each set come from
  * three different periods), four DBQs and three LEQs. Every period, 1 through 9, has at
  * least two questions (unit field). Every rubric line is worth one point, as on the
- * official scoring guidelines. Sources are real, public-domain texts quoted from the published
- * editions; any excerpt that is not verbatim is labelled "adapted".
+ * official scoring guidelines. Sources are real, public-domain texts: works first published
+ * before 1931 (quoted from the named or original printing) and works of the U.S. federal
+ * government. Where we have modernized old spelling ourselves, the source line says so.
+ * Images are described in our own words; data tables give federal figures.
  */
 
 import { shuffleArray } from '@/lib/shuffle-options'
@@ -139,7 +141,7 @@ const saqFRQs: USHistoryFRQ[] = [
 >
 > We must delight in each other; make others' conditions our own; rejoice together, mourn together, labor and suffer together, always having before our eyes our commission and community in the work, as members of the same body. . . . For we must consider that we shall be as a city upon a hill. The eyes of all people are upon us."
 
-*John Winthrop, Puritan leader and governor of the Massachusetts Bay Colony, "A Model of Christian Charity," written in 1630 for the colonists sailing to New England (spelling modernized)*`,
+*John Winthrop, Puritan leader and governor of the Massachusetts Bay Colony, "A Model of Christian Charity," written in 1630 for the colonists sailing to New England (first printed by the Massachusetts Historical Society in 1838; spelling modernized)*`,
     parts: [
       {
         label: '(a)',
@@ -501,11 +503,11 @@ Lange's caption: "Destitute pea pickers in California. Mother of seven children.
 
 > "Whereas some doubts have arisen whether children got by any Englishman upon a Negro woman should be slave or free, be it therefore enacted and declared by this present Grand Assembly, that all children born in this country shall be held bond or free only according to the condition of the mother . . ."
 
-*Act of the Virginia General Assembly, December 1662 (spelling modernized)*
+*Act of the Virginia General Assembly, December 1662 (text from Hening's Statutes at Large, 1823; spelling modernized)*
 
 > "Whereas some doubts have risen whether children that are slaves by birth, and by the charity and piety of their owners made partakers of the blessed sacrament of baptism, should by virtue of their baptism be made free; it is enacted and declared by this Grand Assembly, and the authority thereof, that the conferring of baptism doth not alter the condition of the person as to his bondage or freedom . . ."
 
-*Act of the Virginia General Assembly, September 1667 (spelling modernized)*`,
+*Act of the Virginia General Assembly, September 1667 (text from Hening's Statutes at Large, 1823; spelling modernized)*`,
     parts: [
       {
         label: '(a)',
@@ -1014,23 +1016,23 @@ const dbqFRQs: USHistoryFRQ[] = [
 
 **Document 2**
 
-*Source: Abigail Adams, letter to her husband, John Adams, a delegate to the Continental Congress, March 31, 1776.*
+*Source: Abigail Adams, letter to her husband, John Adams, a delegate to the Continental Congress, March 31, 1776. Text as printed in Familiar Letters of John Adams and His Wife Abigail Adams, edited by Charles Francis Adams, 1876.*
 
-> "I long to hear that you have declared an independency—and by the way in the new Code of Laws which I suppose it will be necessary for you to make I desire you would Remember the Ladies, and be more generous and favourable to them than your ancestors. Do not put such unlimited power into the hands of the Husbands. Remember all Men would be tyrants if they could."
+> "I long to hear that you have declared an independency. And, by the way, in the new code of laws which I suppose it will be necessary for you to make, I desire you would remember the ladies and be more generous and favorable to them than your ancestors. Do not put such unlimited power into the hands of the husbands. Remember, all men would be tyrants if they could."
 
 ---
 
 **Document 3**
 
-*Source: John Adams, reply to Abigail Adams, April 14, 1776.*
+*Source: John Adams, reply to Abigail Adams, April 14, 1776. Text as printed in Familiar Letters of John Adams and His Wife Abigail Adams, edited by Charles Francis Adams, 1876.*
 
-> "As to your extraordinary Code of Laws, I cannot but laugh. We have been told that our Struggle has loosened the bands of Government every where. That Children and Apprentices were disobedient—that schools and Colledges were grown turbulent—that Indians slighted their Guardians and Negroes grew insolent to their Masters. But your Letter was the first Intimation that another Tribe more numerous and powerfull than all the rest were grown discontented."
+> "As to your extraordinary code of laws, I cannot but laugh. We have been told that our struggle has loosened the bonds of government everywhere; that children and apprentices were disobedient; that schools and colleges were grown turbulent; that Indians slighted their guardians, and negroes grew insolent to their masters. But your letter was the first intimation that another tribe, more numerous and powerful than all the rest, were grown discontented."
 
 ---
 
 **Document 4**
 
-*Source: Petition of Prince Hall and other Black residents of Boston to the Massachusetts General Court (legislature), January 13, 1777. Spelling modernized.*
+*Source: Petition of Prince Hall and other Black residents of Boston to the Massachusetts General Court (legislature), January 13, 1777. Spelling modernized from the text printed in the Collections of the Massachusetts Historical Society, 1877.*
 
 > "The petition of a great number of Blacks detained in a state of slavery in the bowels of a free and Christian country humbly shows that your petitioners apprehend that they have in common with all other men a natural and unalienable right to that freedom which the Great Parent of the Universe hath bestowed equally on all mankind and which they have never forfeited by any compact or agreement whatever."
 
@@ -1098,7 +1100,7 @@ const dbqFRQs: USHistoryFRQ[] = [
 
 **Document 1**
 
-*Source: Preamble to the constitution of the Knights of Labor, adopted at the order's general assembly in Reading, Pennsylvania, 1878 (adapted).*
+*Source: Preamble to the constitution of the Knights of Labor, adopted at the order's general assembly in Reading, Pennsylvania, 1878, as printed in Terence V. Powderly, Thirty Years of Labor, 1889.*
 
 > "The recent alarming development and aggression of aggregated wealth, which, unless checked, will invariably lead to the pauperization and hopeless degradation of the toiling masses, render it imperative, if we desire to enjoy the blessings of life, that a check should be placed upon its power and upon unjust accumulation..."
 
@@ -1132,7 +1134,7 @@ const dbqFRQs: USHistoryFRQ[] = [
 
 *Source: Platform of the People's (Populist) Party, adopted at its national convention in Omaha, Nebraska, July 4, 1892.*
 
-> "We meet in the midst of a nation brought to the verge of moral, political, and material ruin. Corruption dominates the ballot-box, the Legislatures, the Congress, and touches even the ermine of the bench. . . . The fruits of the toil of millions are boldly stolen to build up colossal fortunes for a few, unprecedented in the history of mankind; and the possessors of these, in turn despise the Republic and endanger liberty."
+> "We meet in the midst of a nation brought to the verge of moral, political, and material ruin. Corruption dominates the ballot-box, the Legislatures, the Congress, and touches even the ermine of the bench. . . . The fruits of the toil of millions are boldly stolen to build up colossal fortunes for a few, unprecedented in the history of mankind; and the possessors of those, in turn, despise the Republic and endanger liberty."
 
 ---
 
@@ -1231,7 +1233,7 @@ const dbqFRQs: USHistoryFRQ[] = [
 
 *Source: President William McKinley, remarks to a delegation of Methodist church leaders at the White House, November 21, 1899, as recalled by delegation member James F. Rusling and published in* The Christian Advocate *in 1903.*
 
-> "(1) That we could not give them [the Philippines] back to Spain—that would be cowardly and dishonorable; (2) that we could not turn them over to France and Germany—our commercial rivals in the Orient—that would be bad business and discreditable; (3) that we could not leave them to themselves—they were unfit for self-government . . . and (4) that there was nothing left for us to do but to take them all, and to educate the Filipinos, and uplift and civilize and Christianize them . . ."
+> "(1) That we could not give them [the Philippines] back to Spain—that would be cowardly and dishonorable; (2) that we could not turn them over to France or Germany—our commercial rivals in the Orient—that would be bad business and discreditable; (3) that we could not leave them to themselves—they were unfit for self-government . . . and (4) that there was nothing left for us to do but to take them all, and to educate the Filipinos, and uplift and civilize and Christianize them . . ."
 
 ---
 

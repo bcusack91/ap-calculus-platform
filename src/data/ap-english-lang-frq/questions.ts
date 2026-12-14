@@ -9,8 +9,9 @@
  * Two questions per type, so the bank holds two complete exams.
  *
  * Passages are real public-domain texts quoted from the editions named in each prompt.
- * Synthesis sources are either real documents (summarized, marked "adapted") or
- * clearly labelled practice sources written for this question.
+ * Synthesis sources are never quoted from copyrighted documents. Each one is either
+ * our own-words summary of a real document or public record (marked "summary"), a
+ * table we calculated, or a clearly labelled practice source written for this question.
  *
  * Self-grading: the page's keyword matcher lowercases the student's essay. A rubric
  * item is earned when at least `minMatches` of its keywords appear (a keyword may list
@@ -216,7 +217,7 @@ const ESSAY_PART_PROMPT = 'Write your essay in response to the prompt above. Whe
 
 const SYNTHESIS_DIRECTIONS = `**Directions:** The following prompt is based on the accompanying sources. This question requires you to integrate a variety of sources into a coherent, well-written essay. Refer to the sources to support your position; avoid mere paraphrase or summary. Your argument should be central; the sources should support this argument. Remember to attribute both direct and indirect citations. Suggested time: 15 minutes for reading the sources and 40 minutes for writing.
 
-**Note on the sources:** sources marked *adapted* summarize real documents; sources marked *practice source* were written for this practice question and are not real publications.`
+**Note on the sources:** sources marked *summary* describe real documents in our own words and do not quote them; sources marked *practice source* were written for this practice question and are not real publications.`
 
 const SYNTHESIS_BULLETS = `In your response you should do the following:
 
@@ -260,19 +261,19 @@ ${SYNTHESIS_BULLETS}
 
 ---
 
-**Source A** (American Academy of Pediatrics) — *adapted*
+**Source A** (American Academy of Pediatrics) — *summary*
 
-Summary of: Adolescent Sleep Working Group, Committee on Adolescence, and Council on School Health, "School Start Times for Adolescents," policy statement, *Pediatrics*, September 2014.
+Summary of the position the American Academy of Pediatrics took in its policy statement "School Start Times for Adolescents," *Pediatrics*, September 2014.
 
-The American Academy of Pediatrics recommends that middle and high schools aim for a start time of 8:30 a.m. or later. The statement explains that the sleep-wake cycle shifts as much as two hours later at the start of puberty, making it hard for many teenagers to fall asleep early, while adolescents need about 8.5 to 9.5 hours of sleep a night. It identifies early school start times as a key modifiable cause of chronic sleep loss among teenagers and links insufficient sleep to poorer academic performance, depressed mood, obesity, and a higher risk of drowsy-driving crashes.
+The American Academy of Pediatrics, a national organization of children's doctors, advises middle schools and high schools not to begin the day before 8:30 a.m. Its reasoning starts with biology. Around puberty the body's daily rhythm moves later, by as much as two hours, so many teenagers cannot fall asleep early even when they try. They still need about 8.5 to 9.5 hours of sleep a night. The Academy treats an early first bell as one cause of teenage sleep loss that schools have the power to change. It connects too little sleep with lower achievement in school, depressed mood, obesity, and a greater risk of drowsy-driving crashes.
 
 ---
 
-**Source B** (California law) — *adapted*
+**Source B** (California law) — *summary*
 
-Summary of: California Senate Bill 328, signed into law in October 2019.
+Summary of California Education Code section 46148, added by Senate Bill 328, which the governor signed in October 2019.
 
-Beginning July 1, 2022, the regular school day at most California public high schools may begin no earlier than 8:30 a.m., and at middle schools no earlier than 8:00 a.m. Rural school districts are exempt, and optional "zero periods" offered before the regular day do not count toward the start time.
+The regular school day at California public high schools, including charter schools, may begin no earlier than 8:30 a.m., and at middle schools no earlier than 8:00 a.m. Districts had to comply by July 1, 2022, or when a labor agreement already in force expired, whichever came later. Rural school districts are exempt. A school may still offer optional classes before the regular day begins (often called zero periods) to a limited number of students.
 
 ---
 
@@ -368,27 +369,27 @@ ${SYNTHESIS_BULLETS}
 
 ---
 
-**Source A** (Sunshine Protection Act) — *adapted*
+**Source A** (Sunshine Protection Act) — *summary*
 
-Summary of the congressional record, 2022.
+Summary of Senate bill S. 623 of the 117th Congress, the Sunshine Protection Act of 2021, and of the public record of action on it.
 
-The Sunshine Protection Act would have made daylight saving time permanent across the United States, ending the November return to standard time. On March 15, 2022, the U.S. Senate passed the bill by unanimous consent. The House of Representatives did not vote on it, and the bill died when that Congress ended. Similar bills have been introduced in later sessions.
-
----
-
-**Source B** (American Academy of Sleep Medicine) — *adapted*
-
-Summary of: "Daylight Saving Time: An American Academy of Sleep Medicine Position Statement," *Journal of Clinical Sleep Medicine*, 2020.
-
-The American Academy of Sleep Medicine argues that the United States should eliminate seasonal time changes in favor of permanent **standard** time. Standard time, it says, aligns best with human circadian biology, because morning light helps set the body's internal clock. The statement warns that the spring change to daylight saving time is associated with short-term health and safety risks and that permanent daylight saving time would leave many people waking and commuting in darkness for months.
+The bill's stated purpose was to make daylight saving time permanent. Beginning in November 2023 it would have ended the yearly return to standard time across the United States, although states that already stay on standard time all year could have kept doing so. On March 15, 2022, the U.S. Senate passed the bill by unanimous consent. The House of Representatives did not vote on it, and the bill died when that Congress ended. Similar bills have been introduced in later sessions.
 
 ---
 
-**Source C** (the 1974 experiment) — *adapted*
+**Source B** (American Academy of Sleep Medicine) — *summary*
 
-Summary of the historical record.
+Summary of the position the American Academy of Sleep Medicine took in "Daylight Saving Time: An American Academy of Sleep Medicine Position Statement," *Journal of Clinical Sleep Medicine*, 2020.
 
-During the 1973–74 energy crisis, Congress placed the country on year-round daylight saving time as a two-year experiment that began in January 1974. The dark winter mornings proved unpopular, and concern for children traveling to school before sunrise was widely reported. In October 1974, Congress amended the law to restore standard time for the winter months, ending the experiment early.
+The American Academy of Sleep Medicine, a professional society of sleep doctors and researchers, wants the United States to stop changing its clocks and to stay on **standard** time all year. In its view, standard time is the better match for human circadian biology. Light is the main signal that sets the body's internal clock: morning light keeps that clock on schedule, while dark mornings and bright evenings push it later. The Academy also points to short-term health and safety risks in the days after the spring change, including more traffic crashes and heart attacks, and it notes that year-round daylight saving time would bring more morning darkness, especially in winter.
+
+---
+
+**Source C** (the 1974 experiment) — *summary*
+
+Summary of two federal laws: the Emergency Daylight Saving Time Energy Conservation Act of 1973 (Public Law 93-182) and the amendment to it approved on October 5, 1974 (Public Law 93-434).
+
+In December 1973, during an energy crisis, Congress put the country on year-round daylight saving time as a two-year experiment that began in January 1974. The law told the Secretary of Transportation to report on its effects, with particular attention to energy use and to the safety of children traveling to and from school. The dark winter mornings proved unpopular. In October 1974, before the trial was over, Congress amended the law to put the country back on standard time from late October 1974 through late February 1975. Year-round daylight saving time had lasted a single winter.
 
 ---
 
@@ -419,7 +420,7 @@ From a letter to a newspaper editor:
 
 ---
 
-**Source G** (U.S. Department of Energy) — *adapted*
+**Source G** (U.S. Department of Energy) — *summary*
 
 Summary of: U.S. Department of Energy, *Impact of Extended Daylight Saving Time on National Energy Consumption*, report to Congress, October 2008.
 
@@ -444,7 +445,7 @@ The strongest reason to prefer standard time is biological. The American Academy
 
 Source D turns that abstraction into a schedule. In Detroit, on the shortest day of the year, permanent daylight time would push sunrise to about 8:58 a.m. Students who board a bus near 7:00 would travel, sit through first period, and begin second period before the sun rises. A bus driver in Source F describes exactly this fear, noting that the first pickup at 6:50 a.m. is already dark in December and would stay dark "until almost nine." The letter is anecdotal, but the table proves that the driver's worry is accurate arithmetic, not exaggeration. **[Row B: the quantitative source and a practice source are linked so each strengthens the other; the commentary explains how.]**
 
-History confirms the arithmetic. In January 1974, Congress put the country on year-round daylight time as a two-year experiment, yet dark winter mornings and concern for schoolchildren led Congress to restore winter standard time that October (Source C). The lesson is not that Americans love changing clocks; it is that the appeal of permanent daylight time lasts only until people experience the mornings it creates. Therefore, the unanimous Senate vote in Source A tells us that the country wants to stop switching, not that it has thought through which time to keep. That is the central tension of the whole debate: a broad agreement about the problem hides a deep disagreement about the solution. **[Row B: commentary consistently explains how each source advances the line of reasoning; Row C develops: the essay distinguishes what the public wants (no switching) from what it would tolerate (dark mornings).]**
+History confirms the arithmetic. In January 1974, the country went onto year-round daylight time as a two-year experiment, yet the dark winter mornings proved so unpopular that Congress restored winter standard time that October, after a single winter (Source C). The lesson is not that Americans love changing clocks; it is that the appeal of permanent daylight time lasts only until people experience the mornings it creates. Therefore, the unanimous Senate vote in Source A tells us that the country wants to stop switching, not that it has thought through which time to keep. That is the central tension of the whole debate: a broad agreement about the problem hides a deep disagreement about the solution. **[Row B: commentary consistently explains how each source advances the line of reasoning; Row C develops: the essay distinguishes what the public wants (no switching) from what it would tolerate (dark mornings).]**
 
 Supporters of permanent daylight time make a real case, and it deserves an answer rather than dismissal. The restaurant association in Source E is right that evening light brings "patio dining, youth soccer, and walks," and those are genuine goods. But the case for daylight time on energy grounds, the original justification for it, has largely evaporated: the Department of Energy found that adding four weeks of daylight time saved only about 0.03 percent of annual electricity use (Source G). Without an energy rationale, the argument for daylight time rests mainly on leisure, and leisure cannot outweigh the safety of children waiting for buses in the dark. Moreover, under permanent standard time Detroit would still see the sun set after 8:00 p.m. in late June (Source D), so summer evenings would remain long. **[Row B: the counterargument is answered with specific evidence from two more sources.]**
 
