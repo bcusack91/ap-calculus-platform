@@ -41,6 +41,16 @@ export const ACT_REBUILD_TOPICS: { slug: string; title: string; section: ActSect
   { slug: 'act-reading-paired-arguments-act', title: 'Paired Passages & Arguments', section: 'reading' },
   { slug: 'act-reading-passage-genres-act', title: 'The Four Passage Types', section: 'reading' },
   { slug: 'act-reading-pacing-strategy-act', title: 'Reading Strategy & Pacing', section: 'reading' },
+  { slug: 'act-science-tables-graphs-act', title: 'Reading Tables & Graphs', section: 'science' },
+  { slug: 'act-science-trends-predictions-act', title: 'Trends, Interpolation & Extrapolation', section: 'science' },
+  { slug: 'act-science-combining-figures-act', title: 'Combining Data from Several Figures', section: 'science' },
+  { slug: 'act-science-experimental-design-act', title: 'Experimental Design', section: 'science' },
+  { slug: 'act-science-research-summaries-act', title: 'Research Summaries', section: 'science' },
+  { slug: 'act-science-conflicting-viewpoints-act', title: 'Conflicting Viewpoints', section: 'science' },
+  { slug: 'act-science-evaluating-hypotheses-act', title: 'Evaluating Hypotheses & Conclusions', section: 'science' },
+  { slug: 'act-science-background-knowledge-act', title: 'Science Background Knowledge', section: 'science' },
+  { slug: 'act-science-math-units-act', title: 'Science Math & Units', section: 'science' },
+  { slug: 'act-science-pacing-strategy-act', title: 'Science Strategy & Pacing', section: 'science' },
 ]
 
 const SLUGS = new Set(ACT_REBUILD_TOPICS.map((t) => t.slug))

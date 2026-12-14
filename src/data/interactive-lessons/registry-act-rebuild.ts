@@ -257,4 +257,74 @@ export const registryActRebuild: Record<string, InteractiveTopicConfig> = {
       { title: 'Eliminate, Then Finish', loader: () => import('./act-act-reading-pacing-strategy-act-part3').then(m => m.actReadPacingPart3Data) },
     ],
   },
+  'act-science-tables-graphs-act': {
+    parts: [
+      { title: 'Reading Tables', loader: () => import('./act-act-science-tables-graphs-act-part1').then(m => m.actSciTablesPart1Data) },
+      { title: 'Reading Graphs', loader: () => import('./act-act-science-tables-graphs-act-part2').then(m => m.actSciTablesPart2Data) },
+      { title: 'The Right Figure and Unfamiliar Figures', loader: () => import('./act-act-science-tables-graphs-act-part3').then(m => m.actSciTablesPart3Data) },
+    ],
+  },
+  'act-science-trends-predictions-act': {
+    parts: [
+      { title: 'Describing Trends', loader: () => import('./act-act-science-trends-predictions-act-part1').then(m => m.actSciTrendsPart1Data) },
+      { title: 'Interpolation and Extrapolation', loader: () => import('./act-act-science-trends-predictions-act-part2').then(m => m.actSciTrendsPart2Data) },
+      { title: 'New Trials and Matching Graphs', loader: () => import('./act-act-science-trends-predictions-act-part3').then(m => m.actSciTrendsPart3Data) },
+    ],
+  },
+  'act-science-combining-figures-act': {
+    parts: [
+      { title: 'Bridging Two Figures', loader: () => import('./act-act-science-combining-figures-act-part1').then(m => m.actSciCombinePart1Data) },
+      { title: 'Comparing and Ranking', loader: () => import('./act-act-science-combining-figures-act-part2').then(m => m.actSciCombinePart2Data) },
+      { title: 'Using the Passage Text with a Figure', loader: () => import('./act-act-science-combining-figures-act-part3').then(m => m.actSciCombinePart3Data) },
+    ],
+  },
+  'act-science-experimental-design-act': {
+    parts: [
+      { title: 'Variables, Controls and Purpose', loader: () => import('./act-act-science-experimental-design-act-part1').then(m => m.actSciDesignPart1Data) },
+      { title: 'Procedures and Fair Tests', loader: () => import('./act-act-science-experimental-design-act-part2').then(m => m.actSciDesignPart2Data) },
+      { title: 'Improving a Design, Error and Engineering', loader: () => import('./act-act-science-experimental-design-act-part3').then(m => m.actSciDesignPart3Data) },
+    ],
+  },
+  'act-science-research-summaries-act': {
+    parts: [
+      { title: 'How the Experiments Differ', loader: () => import('./act-act-science-research-summaries-act-part1').then(m => m.actSciResearchPart1Data) },
+      { title: 'Combining Results Across Experiments', loader: () => import('./act-act-science-research-summaries-act-part2').then(m => m.actSciResearchPart2Data) },
+      { title: 'Predicting New Trials', loader: () => import('./act-act-science-research-summaries-act-part3').then(m => m.actSciResearchPart3Data) },
+    ],
+  },
+  'act-science-conflicting-viewpoints-act': {
+    parts: [
+      { title: 'Mapping Each Viewpoint', loader: () => import('./act-act-science-conflicting-viewpoints-act-part1').then(m => m.actSciViewpointsPart1Data) },
+      { title: 'Testing Views Against New Evidence', loader: () => import('./act-act-science-conflicting-viewpoints-act-part2').then(m => m.actSciViewpointsPart2Data) },
+      { title: 'Predictions and Assumptions', loader: () => import('./act-act-science-conflicting-viewpoints-act-part3').then(m => m.actSciViewpointsPart3Data) },
+    ],
+  },
+  'act-science-evaluating-hypotheses-act': {
+    parts: [
+      { title: 'Do the Data Support the Claim?', loader: () => import('./act-act-science-evaluating-hypotheses-act-part1').then(m => m.actSciEvaluatePart1Data) },
+      { title: 'Choosing the Conclusion the Results Justify', loader: () => import('./act-act-science-evaluating-hypotheses-act-part2').then(m => m.actSciEvaluatePart2Data) },
+      { title: 'New Information and Two-Part Claims', loader: () => import('./act-act-science-evaluating-hypotheses-act-part3').then(m => m.actSciEvaluatePart3Data) },
+    ],
+  },
+  'act-science-background-knowledge-act': {
+    parts: [
+      { title: 'Life Science', loader: () => import('./act-act-science-background-knowledge-act-part1').then(m => m.actSciKnowledgePart1Data) },
+      { title: 'Chemistry', loader: () => import('./act-act-science-background-knowledge-act-part2').then(m => m.actSciKnowledgePart2Data) },
+      { title: 'Physics and Earth & Space', loader: () => import('./act-act-science-background-knowledge-act-part3').then(m => m.actSciKnowledgePart3Data) },
+    ],
+  },
+  'act-science-math-units-act': {
+    parts: [
+      { title: 'Units, Prefixes and Scientific Notation', loader: () => import('./act-act-science-math-units-act-part1').then(m => m.actSciMathPart1Data) },
+      { title: 'Ratios, Percents and Averages', loader: () => import('./act-act-science-math-units-act-part2').then(m => m.actSciMathPart2Data) },
+      { title: 'Rates, Slope and Formulas', loader: () => import('./act-act-science-math-units-act-part3').then(m => m.actSciMathPart3Data) },
+    ],
+  },
+  'act-science-pacing-strategy-act': {
+    parts: [
+      { title: 'Questions First on Data Passages', loader: () => import('./act-act-science-pacing-strategy-act-part1').then(m => m.actSciPacingPart1Data) },
+      { title: 'Strange Words and Opposing Views', loader: () => import('./act-act-science-pacing-strategy-act-part2').then(m => m.actSciPacingPart2Data) },
+      { title: 'Pace, Eliminate, Guess', loader: () => import('./act-act-science-pacing-strategy-act-part3').then(m => m.actSciPacingPart3Data) },
+    ],
+  },
 }

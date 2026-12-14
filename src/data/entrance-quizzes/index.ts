@@ -323,6 +323,16 @@ const entranceQuizLoaders: Record<string, EntranceQuizLoader> = {
   'act-reading-paired-arguments-act': () => import('./act-reading-paired-arguments-act'),
   'act-reading-passage-genres-act': () => import('./act-reading-passage-genres-act'),
   'act-reading-pacing-strategy-act': () => import('./act-reading-pacing-strategy-act'),
+  'act-science-tables-graphs-act': () => import('./act-science-tables-graphs-act'),
+  'act-science-trends-predictions-act': () => import('./act-science-trends-predictions-act'),
+  'act-science-combining-figures-act': () => import('./act-science-combining-figures-act'),
+  'act-science-experimental-design-act': () => import('./act-science-experimental-design-act'),
+  'act-science-research-summaries-act': () => import('./act-science-research-summaries-act'),
+  'act-science-conflicting-viewpoints-act': () => import('./act-science-conflicting-viewpoints-act'),
+  'act-science-evaluating-hypotheses-act': () => import('./act-science-evaluating-hypotheses-act'),
+  'act-science-background-knowledge-act': () => import('./act-science-background-knowledge-act'),
+  'act-science-math-units-act': () => import('./act-science-math-units-act'),
+  'act-science-pacing-strategy-act': () => import('./act-science-pacing-strategy-act'),
   // ── end ACT rebuild ──
 
   // ═══════════════════════════════════════════════════

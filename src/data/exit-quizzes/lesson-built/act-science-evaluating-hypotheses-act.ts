@@ -1,0 +1,664 @@
+/**
+ * Exit-quiz pool for the ACT Science lesson "Evaluating Hypotheses & Conclusions"
+ * (yes/no plus reason, results that support or contradict a hypothesis, choosing the
+ * justified conclusion, what the data do not show, new-information questions, two-part
+ * and numeric claims), written from the 3-part lesson and tagged by exam-yield tier
+ * (see ../lesson-built.ts).
+ */
+import { makeLessonExitQuiz, type LessonExitItem } from '../lesson-built'
+
+export const EXIT_POOL: LessonExitItem[] = [
+  // ───────────────────────── Part 1: Do the Data Support the Claim? ─────────────────────────
+  {
+    question: `A student hypothesized, "The mass of a pendulum's bob has no effect on the time it takes to complete one swing." She kept the string length at 1.0 m and recorded the results below.
+
+| Bob mass (g) | Time per swing (s) |
+|---|---|
+| 50 | 2.01 |
+| 100 | 2.00 |
+| 200 | 2.01 |
+| 400 | 2.00 |
+
+Do the results support her hypothesis?`,
+    options: [
+      `No, because the swing time did not rise as the bob mass increased`,
+      `Yes, because the swing time stayed about the same at every mass`,
+      `No, because the swing times were not exactly equal in every trial`,
+      `Yes, because the swing time rose steadily as the mass increased`,
+    ],
+    correctAnswer: 1,
+    explanation: `A "no effect" hypothesis predicts that the time stays about the same as mass changes, and the times stayed within 0.01 s of 2.00 s while the mass grew eightfold. A time that did not rise is exactly what the hypothesis predicts, so treating that as a failure misreads the claim. Differences of 0.01 s are ordinary measurement variation, and the times did not rise steadily.`,
+    difficulty: 'medium',
+    yield: 'ULTRA_HIGH',
+    part: 1,
+  },
+  {
+    question: `A chemist hypothesized that Reaction T runs faster when more of Catalyst M is added. She timed how long each mixture took to turn cloudy, which marks the end of the reaction.
+
+| Catalyst M (g) | Time to turn cloudy (s) |
+|---|---|
+| 0.5 | 38 |
+| 1.0 | 52 |
+| 2.0 | 75 |
+
+What is the best response to these results?`,
+    options: [
+      `Accept the hypothesis, since more catalyst gave the larger number of seconds`,
+      `Accept the hypothesis, since all three mixtures did eventually turn cloudy`,
+      `Discard the results, since they disagree with the chemist's prediction`,
+      `Revise or reject it, since more catalyst made the reaction take longer`,
+    ],
+    correctAnswer: 3,
+    explanation: `A longer time to turn cloudy means a slower reaction, so adding more catalyst slowed Reaction T, the opposite of the prediction; the hypothesis must be revised or rejected. Reading the larger number of seconds as "faster" reverses the measure. Every mixture reacting says nothing about speed, and data are never discarded just because they contradict a prediction.`,
+    difficulty: 'medium',
+    yield: 'HIGH',
+    part: 1,
+  },
+  {
+    question: `A student hypothesized that the height a ball bounces depends only on the height from which it is dropped. Her results are shown below.
+
+| Trial | Drop height (cm) | Ball | Bounce height (cm) |
+|---|---|---|---|
+| 1 | 100 | Rubber | 72 |
+| 2 | 150 | Rubber | 108 |
+| 3 | 150 | Tennis | 81 |
+| 4 | 200 | Tennis | 110 |
+
+Which two trials, taken together, contradict the hypothesis?`,
+    options: [`Trials 2 and 3`, `Trials 1 and 2`, `Trials 3 and 4`, `Trials 1 and 4`],
+    correctAnswer: 0,
+    explanation: `Trials 2 and 3 used the same 150 cm drop height but gave different bounce heights, so something besides drop height (the type of ball) matters, which breaks the word "only." Each of the other pairs compares different drop heights that gave different bounces, which is consistent with drop height mattering, as the hypothesis already claims.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 1,
+  },
+  {
+    question: `A student hypothesizes, "As the salt content of soil increases, the height of bean plants decreases." Which finding would neither support nor weaken this hypothesis?`,
+    options: [
+      `Beans in saltier soil grew shorter than beans in less salty soil`,
+      `Beans in saltier soil grew taller than beans in less salty soil`,
+      `Beans in sandy soil grew more leaves than beans in clay soil`,
+      `Beans in the saltiest soil were the shortest of all the beans`,
+    ],
+    correctAnswer: 2,
+    explanation: `The hypothesis is about salt and plant height, so a finding about soil texture and leaf number does not test it either way. Shorter beans in saltier soil, including the saltiest soil producing the shortest beans, is the predicted pattern and supports the hypothesis. Taller beans in saltier soil is the opposite pattern and weakens it.`,
+    difficulty: 'easy',
+    yield: 'HIGH',
+    part: 1,
+  },
+  {
+    question: `A microbiologist grew one bacterial strain in broth at five pH levels for 24 hours.
+
+| pH | Cells (millions per mL) |
+|---|---|
+| 4 | 12 |
+| 5 | 30 |
+| 6 | 55 |
+| 7 | 48 |
+| 8 | 20 |
+
+A student concludes that growth increases as pH increases from 4 to 8. Is this conclusion supported?`,
+    options: [
+      `Yes; growth rose from 12 to 55 between pH 4 and pH 6`,
+      `Yes; growth at pH 8 was greater than growth at pH 4`,
+      `No; growth fell from 55 to 20 between pH 6 and pH 8`,
+      `No; growth was lowest of all at pH 4, the most acidic`,
+    ],
+    correctAnswer: 2,
+    explanation: `The cell count peaked at pH 6 and then dropped to 48 and 20, so growth did not increase across the whole range. The rise from pH 4 to pH 6 is real but covers only part of the data, and comparing only the two ends hides the drop in between. The lowest count at pH 4 is a true fact, but it fits a rising trend rather than refuting one, so it gives the wrong reason for rejecting the claim.`,
+    difficulty: 'medium',
+    yield: 'ULTRA_HIGH',
+    part: 1,
+  },
+  {
+    question: `A student predicted that a candle burns longer under a larger glass jar. She lit identical candles and covered each with a jar.
+
+| Jar volume (mL) | Burn time (s) |
+|---|---|
+| 250 | 9 |
+| 500 | 18 |
+| 1,000 | 37 |
+
+Do the results support the prediction?`,
+    options: [
+      `No; the burn time rose as the jar volume rose.`,
+      `Yes; the burn time fell as the jar volume rose.`,
+      `No; the burn time fell as the jar volume rose.`,
+      `Yes; the burn time rose as the jar volume rose.`,
+    ],
+    correctAnswer: 3,
+    explanation: `"Burns longer" predicts larger burn times under larger jars, and the times rose from 9 s to 18 s to 37 s, so the prediction is supported. The two choices that say the burn time fell misread the table. Answering No because the time rose treats a longer burn as a shorter one.`,
+    difficulty: 'easy',
+    yield: 'ULTRA_HIGH',
+    part: 1,
+  },
+  {
+    question: `A student hypothesizes that tomato plants grow taller in soil mixed with compost than in soil without compost. Which of the following results would support this hypothesis?`,
+    options: [
+      `Plants with compost averaged 40 cm; plants without it averaged 31 cm.`,
+      `Plants with compost averaged 31 cm; plants without it averaged 40 cm.`,
+      `Plants with compost averaged 35 cm; plants without it averaged 35 cm.`,
+      `Plants with compost had darker leaves than the plants without it had.`,
+    ],
+    correctAnswer: 0,
+    explanation: `The hypothesis predicts greater height with compost, and 40 cm against 31 cm is that pattern. The reversed heights contradict the hypothesis, and equal heights show no effect. Leaf color is a different variable from height, so it neither supports nor contradicts a hypothesis about how tall the plants grow.`,
+    difficulty: 'easy',
+    yield: 'HIGH',
+    part: 1,
+  },
+  {
+    question: `A student predicted that winding more coils of wire around an iron nail makes the nail a weaker electromagnet. She counted how many paper clips each nail lifted.
+
+| Number of coils | Paper clips lifted |
+|---|---|
+| 10 | 3 |
+| 20 | 7 |
+| 30 | 10 |
+| 40 | 14 |
+
+Do the results support the prediction?`,
+    options: [
+      `Yes; the number of clips lifted fell as coils were added.`,
+      `Yes; the number of clips lifted rose as coils were added.`,
+      `No; the number of clips lifted rose as coils were added.`,
+      `No; the number of clips lifted fell as coils were added.`,
+    ],
+    correctAnswer: 2,
+    explanation: `A weaker magnet would lift fewer clips, so the prediction expects the count to fall as coils are added. The count rose from 3 to 14, the opposite, so the answer is No for that reason. Saying Yes because the count rose forgets what "weaker" predicts, and the two choices that say the count fell misread the table.`,
+    difficulty: 'easy',
+    yield: 'ULTRA_HIGH',
+    part: 1,
+  },
+  {
+    question: `A student left open dishes of water in closed rooms for 24 hours.
+
+| Trial | Dish diameter (cm) | Air temperature (°C) | Water lost (mL) |
+|---|---|---|---|
+| 1 | 6 | 20 | 10 |
+| 2 | 12 | 20 | 38 |
+| 3 | 6 | 30 | 19 |
+| 4 | 12 | 30 | 72 |
+
+Which two trials, compared with each other, best support the hypothesis that raising the air temperature increases the amount of water lost from a dish?`,
+    options: [`Trials 1 and 2`, `Trials 1 and 3`, `Trials 1 and 4`, `Trials 2 and 3`],
+    correctAnswer: 1,
+    explanation: `Trials 1 and 3 used the same 6 cm dish, so the rise in water lost from 10 mL to 19 mL goes with the change in temperature alone. Trials 1 and 2 were at the same temperature, so they say nothing about it. In Trials 1 and 4 and in Trials 2 and 3, the dish size changed along with the temperature, so the difference in water lost cannot be tied to temperature.`,
+    difficulty: 'medium',
+    yield: 'HIGH',
+    part: 1,
+  },
+  {
+    question: `Small disks cut from a leaf sink in water at first and float once they have made enough oxygen by photosynthesis, so a shorter float time means faster photosynthesis. A student hypothesized that raising the light intensity speeds up photosynthesis only up to a point, beyond which more light makes no difference.
+
+| Light intensity (units) | Time for disks to float (min) |
+|---|---|
+| 100 | 22 |
+| 200 | 14 |
+| 300 | 9 |
+| 400 | 9 |
+| 500 | 9 |
+
+Do the results support the hypothesis?`,
+    options: [
+      `Yes; float time fell up to 300 units and then stayed at 9 min.`,
+      `Yes; float time kept falling across the whole range of light.`,
+      `No; float time fell as the light rose from 100 to 300 units.`,
+      `No; float time never rose as the light intensity was increased.`,
+    ],
+    correctAnswer: 0,
+    explanation: `The hypothesis predicts that photosynthesis speeds up (float time falls) and then stops changing. The times fell from 22 to 9 min by 300 units and stayed at 9 min after that, which is that pattern. The fall from 100 to 300 units agrees with the hypothesis, so it is not a reason for No, and the hypothesis never expects float time to rise. Float time did not keep falling after 300 units.`,
+    difficulty: 'hard',
+    yield: 'ULTRA_HIGH',
+    part: 1,
+  },
+  {
+    question: `A student hypothesized that the brand of battery has no effect on how long a flashlight stays lit. She ran three trials with each brand in the same flashlight.
+
+| Brand | Trial 1 (h) | Trial 2 (h) | Trial 3 (h) |
+|---|---|---|---|
+| X | 5.1 | 4.8 | 5.3 |
+| Y | 5.0 | 5.2 | 4.9 |
+
+Are the results consistent with her hypothesis?`,
+    options: [
+      `No; Brand X had the longest single trial, at 5.3 hours.`,
+      `No; the six trials did not all last exactly the same time.`,
+      `Yes; every Brand Y trial outlasted every Brand X trial.`,
+      `Yes; the two brands gave times in the same narrow range.`,
+    ],
+    correctAnswer: 3,
+    explanation: `Brand X ran from 4.8 to 5.3 h and Brand Y from 4.9 to 5.2 h, with nearly equal averages (about 5.1 h and 5.0 h), so the brands do not differ by more than the trial-to-trial scatter. One longest trial does not show a brand effect when the same brand also had the shortest trial. Repeated trials never match exactly, and Brand Y did not outlast Brand X in every trial.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 1,
+  },
+  {
+    question: `A student hypothesized that the solubility of Salt Z in water increases with temperature at all temperatures from 0°C to 100°C. She measured the mass of Salt Z that dissolved in 100 mL of water.
+
+| Temperature (°C) | 20 | 40 | 60 | 80 |
+|---|---|---|---|---|
+| Salt Z dissolved (g) | 30 | 44 | 61 | 75 |
+
+Which statement best evaluates the hypothesis in light of these data?`,
+    options: [
+      `It is fully confirmed, because solubility rose at every tested step.`,
+      `It is contradicted, because solubility rose by unequal amounts.`,
+      `It is supported from 20°C to 80°C but untested outside that range.`,
+      `It is contradicted, because no trial was run at 0°C or at 100°C.`,
+    ],
+    correctAnswer: 2,
+    explanation: `Solubility rose at every step from 20°C to 80°C, which agrees with the hypothesis there, but nothing was measured from 0°C to 20°C or from 80°C to 100°C, so the claim about "all temperatures" is only partly tested. Calling it fully confirmed ignores the untested ends. Unequal increases are still increases, and a missing trial leaves a claim untested, not contradicted.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 1,
+  },
+
+  // ───────────────────────── Part 2: Choosing the Conclusion the Results Justify ─────────────────────────
+  {
+    question: `A gardener sprayed a new insecticide on 50 rose bushes and left 50 other rose bushes unsprayed. Aphids on the sprayed bushes dropped by 90%, while aphids on the unsprayed bushes did not change; no other plants or insects were studied. Which conclusion is best supported?`,
+    options: [
+      `The spray reduced aphids on the roses tested`,
+      `The spray removes aphids from every kind of plant`,
+      `The spray kills every insect that feeds on roses`,
+      `The spray has no effect on insects besides aphids`,
+    ],
+    correctAnswer: 0,
+    explanation: `The evidence covers only aphids on roses, so the supported conclusion is limited to the rose bushes that were tested. Extending the result to every kind of plant or every rose-feeding insect overgeneralizes beyond the evidence. Claiming no effect on other insects is also unsupported, because no other insects were studied at all.`,
+    difficulty: 'easy',
+    yield: 'ULTRA_HIGH',
+    part: 2,
+  },
+  {
+    question: `Data from 40 towns show that towns with more fire trucks also have more fires each year. A council member concludes that fire trucks cause fires. Which alternative explanation best accounts for the data?`,
+    options: [
+      `Fire trucks are usually sent out to fires within minutes`,
+      `Larger towns have both more buildings to burn and more trucks`,
+      `Fires are recorded more carefully than truck purchases`,
+      `Some towns share their fire trucks with neighboring towns`,
+    ],
+    correctAnswer: 1,
+    explanation: `Town size is a third factor: a larger town has more buildings that can catch fire and also buys more trucks, so the two rise together without one causing the other. How quickly trucks respond does not explain why towns with more trucks have more fires. Record-keeping differences do not create a shared rise, and sharing trucks between towns would blur the pattern rather than explain it.`,
+    difficulty: 'medium',
+    yield: 'ULTRA_HIGH',
+    part: 2,
+  },
+  {
+    question: `A student grew pea plants in one greenhouse kept at 22 °C, giving them 8, 12, or 16 hours of lamp light per day, and found that the plants given more hours of light grew taller. Do the results show how temperature affects pea plant growth?`,
+    options: [
+      `Yes, because every plant was kept at 22 °C`,
+      `No, because temperature was not varied`,
+      `Yes, because plant height differed by group`,
+      `No, because the plants grew in a greenhouse`,
+    ],
+    correctAnswer: 1,
+    explanation: `Every plant grew at 22 °C, so temperature was a constant, and a study cannot show the effect of a variable it never changed. Keeping all plants at one temperature is exactly why temperature cannot be evaluated. Height differed among the groups because the hours of light changed, not the temperature, and growing plants in a greenhouse is not itself what prevents the conclusion.`,
+    difficulty: 'easy',
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `A student hung loads from a spring and measured its stretch: 1 N stretched it 2.0 cm, 2 N stretched it 4.0 cm, and 3 N stretched it 6.0 cm. She concluded that a 20 N load is certain to stretch the spring exactly 40 cm. Which evaluation of this conclusion is best?`,
+    options: [
+      `It is supported, because the stretch doubled when the load doubled`,
+      `It overreaches, because no load above 3 N was tested`,
+      `It contradicts the data, because the stretch grew by less each time`,
+      `It is supported, because 20 N lies between two tested loads`,
+    ],
+    correctAnswer: 1,
+    explanation: `The steady 2 cm per newton pattern holds only from 1 to 3 N, and stating an exact, certain value at 20 N goes far beyond the tested range; the spring could bend permanently or stop stretching evenly. The doubling is real within the data, but it cannot make an untested value certain. The stretch grew by the same 2.0 cm each time, not by less, and 20 N lies outside the tested loads rather than between two of them.`,
+    difficulty: 'medium',
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `A survey of 500 dog owners found that dogs taken on more walks per week had fewer joint problems. A student concludes that walking prevents joint problems in dogs. Which statement, if true, offers an alternative explanation for the survey's finding?`,
+    options: [
+      `Dogs that walk more often show fewer joint problems in the survey`,
+      `Walking strengthens the muscles that support a dog's joints`,
+      `Dogs with healthy joints are better able to go on more walks`,
+      `Owners reported walks per week rather than walks per day`,
+    ],
+    correctAnswer: 2,
+    explanation: `If healthy joints let dogs walk more, the cause runs backward, and walking need not prevent anything; a survey cannot rule this out. Restating that walking and joint health go together repeats the finding rather than explaining it another way. Strengthened muscles is a mechanism for the student's own conclusion, and the time unit for counting walks has no bearing on cause.`,
+    difficulty: 'medium',
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `Researchers measured the chirp rate of one cricket species at four air temperatures.
+
+| Air temperature (°C) | 15 | 20 | 25 | 30 |
+|---|---|---|---|---|
+| Chirps per minute | 62 | 95 | 128 | 161 |
+
+Which conclusion stays within the scope of this study?`,
+    options: [
+      `All cricket species chirp faster as the air temperature rises from 15°C to 30°C`,
+      `For this species, chirp rate will keep rising as the air warms above 30°C`,
+      `For this species, chirp rate fell as air temperature rose from 15°C to 30°C`,
+      `For this species, chirp rate rose as air temperature rose from 15°C to 30°C`,
+    ],
+    correctAnswer: 3,
+    explanation: `The table shows chirp rate climbing from 62 to 161 per minute across the tested range for this one species, so that conclusion stays inside the data. Only one species was studied, so a claim about all crickets overreaches even within the tested temperatures, and nothing above 30°C was measured, so predicting the rise continues there goes beyond the data. Saying chirp rate fell reverses the trend.`,
+    difficulty: 'medium',
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `Students measured the mass of Compound Q that dissolved in 100 mL of water at four temperatures.
+
+| Water temperature (°C) | 10 | 30 | 50 | 70 |
+|---|---|---|---|---|
+| Compound Q dissolved (g) | 15 | 24 | 36 | 52 |
+
+Which conclusion is supported by the results?`,
+    options: [
+      `Less Compound Q dissolved as the water temperature was raised.`,
+      `Compound Q does not dissolve in water that is colder than 10°C.`,
+      `More Compound Q dissolved at the higher temperatures tested.`,
+      `All solid compounds dissolve better in warm water than in cold.`,
+    ],
+    correctAnswer: 2,
+    explanation: `The mass dissolved rose from 15 g to 52 g as temperature rose from 10°C to 70°C, so more dissolved at the higher tested temperatures. Saying less dissolved reverses the trend. Nothing was measured below 10°C, and only Compound Q was studied, so the claims about colder water and about all solid compounds go beyond the data.`,
+    difficulty: 'easy',
+    yield: 'ULTRA_HIGH',
+    part: 2,
+  },
+  {
+    question: `A student grew 30 bean plants under red light and 30 bean plants under blue light for 4 weeks. The only measurement recorded was the height of each plant. Which of the following questions can the results answer?`,
+    options: [
+      `Did the beans grow taller under red light or under blue light?`,
+      `Did the beans make more seeds under red light or under blue light?`,
+      `Would the beans grow taller under green light than under red light?`,
+      `Did the beans grow greener leaves under red light or under blue light?`,
+    ],
+    correctAnswer: 0,
+    explanation: `Height was measured for plants under the two light colors, so the results can compare height under red and blue light. Seeds and leaf color were never measured, so the results say nothing about them. Green light was not one of the conditions, so a question about it lies outside what was tested.`,
+    difficulty: 'easy',
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `The activity of an enzyme was measured at five pH values and at no others.
+
+| pH | 5 | 6 | 7 | 8 | 9 |
+|---|---|---|---|---|---|
+| Activity (units) | 12 | 30 | 41 | 28 | 10 |
+
+Which conclusion about this enzyme over the range from pH 5 to pH 9 is best supported by the results?`,
+    options: [
+      `The enzyme is most active at a pH of exactly 7.0.`,
+      `The enzyme has no activity at any pH lower than 5.`,
+      `The enzyme becomes more active as pH rises from 5 to 9.`,
+      `The enzyme is most active somewhere between pH 6 and pH 8.`,
+    ],
+    correctAnswer: 3,
+    explanation: `Activity rose to 41 units at pH 7 and was lower at pH 6 and pH 8 on either side, so the peak lies somewhere between pH 6 and pH 8. Because no values such as 6.5 or 7.5 were tested, "exactly 7.0" claims more than the data show: pH 7 is only the best tested value. Nothing below pH 5 was measured, and activity fell after pH 7, so it did not rise across the whole range.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `Study 1: Researchers sampled 30 ponds and found that ponds with more nitrate in the water had more algae.
+
+Study 2: The researchers filled 10 identical tanks with the same pond water, added nitrate to 5 of them, and kept all 10 in the same light and at the same temperature. After 2 weeks, the 5 tanks with added nitrate had about 3 times as much algae as the other 5.
+
+Which conclusion is supported by Study 2 but not by Study 1 alone?`,
+    options: [
+      `Adding nitrate to the water caused more algae to grow.`,
+      `Ponds that had more nitrate tended to have more algae.`,
+      `A large amount of algae causes nitrate levels to rise.`,
+      `Nitrate is the only factor that controls algae growth.`,
+    ],
+    correctAnswer: 0,
+    explanation: `In Study 2 the researchers changed only the nitrate and kept everything else the same, so the extra algae can be tied to the nitrate: that is evidence of cause. Study 1 only observed ponds, so by itself it shows the association in the second choice and cannot rule out a third factor or a backward cause. Neither study shows algae raising nitrate, and neither tested any other factor, so "only" is unsupported.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 2,
+  },
+  {
+    question: `A student placed 100 g of dry sand under a heat lamp at three distances.
+
+| Lamp distance (cm) | Temperature rise in 10 min (°C) |
+|---|---|
+| 20 | 12 |
+| 40 | 6 |
+| 60 | 4 |
+
+The student then wrote three statements:
+
+I. The temperature rise was smaller when the lamp was farther away.
+II. A larger mass of sand would warm more slowly under the lamp.
+III. With the lamp 100 cm away, the sand's temperature would not rise.
+
+Which of the statements is supported by the results?`,
+    options: [`I only`, `II only`, `I and II only`, `I and III only`],
+    correctAnswer: 0,
+    explanation: `Statement I matches the table: the rise fell from 12°C to 6°C to 4°C as the distance grew. Statement II cannot be judged, because every trial used 100 g of sand, so mass never changed. Statement III is about a distance beyond anything tested, and the trend (a smaller but still positive rise) does not show the rise reaching zero.`,
+    difficulty: 'medium',
+    yield: 'HIGH',
+    part: 2,
+  },
+
+  // ───────────────────────── Part 3: New Information and Two-Part Claims ─────────────────────────
+  {
+    question: `A gardener hypothesizes that her tomato plants are wilting because the soil is too dry, not because the air is too hot. Suppose that she waters the wilted plants and, with the air temperature unchanged at 34°C, they stand upright again within 2 hours. This finding:`,
+    options: [
+      `weakens the hypothesis, because the air was still at 34°C.`,
+      `weakens the hypothesis, because the plants stood up quickly.`,
+      `supports the hypothesis, because the plants wilted in hot air.`,
+      `supports the hypothesis, because water alone revived the plants.`,
+    ],
+    correctAnswer: 3,
+    explanation: `If dry soil is the cause, adding water should end the wilting even when the heat stays the same, and it did, so the finding supports the hypothesis. The unchanged 34°C air is what rules out heat, so it does not weaken her idea, and a quick recovery is what the hypothesis expects. That the plants wilted in hot air is the original observation, which fits either cause.`,
+    difficulty: 'easy',
+    yield: 'HIGH',
+    part: 3,
+  },
+  {
+    question: `A solution is acidic if its pH is less than 7.
+
+| Solution | pH |
+|---|---|
+| W | 3.1 |
+| X | 6.8 |
+| Y | 7.4 |
+| Z | 9.0 |
+
+A student claims that Solution Y is acidic. Is the claim correct?`,
+    options: [
+      `Yes; its pH of 7.4 is very close to 7.`,
+      `No; its pH of 7.4 is greater than 7.`,
+      `Yes; its pH is less than Solution Z's.`,
+      `No; its pH is greater than Solution Z's.`,
+    ],
+    correctAnswer: 1,
+    explanation: `The rule says acidic means a pH below 7, and 7.4 is above 7, so Solution Y is not acidic. Being close to 7 does not meet the rule, and having a lower pH than Solution Z compares Y with the wrong thing: the cutoff is 7, not another solution. Solution Y's pH is less than Solution Z's, not greater.`,
+    difficulty: 'easy',
+    yield: 'ULTRA_HIGH',
+    part: 3,
+  },
+  {
+    question: `A biologist measured adult birds of two species.
+
+| Species | Mean wingspan (cm) | Mean mass (g) |
+|---|---|---|
+| G | 24 | 30 |
+| H | 31 | 22 |
+
+A student claims that Species H has both a larger wingspan and a greater mass than Species G. Do the data support this claim?`,
+    options: [
+      `No; Species H has the larger wingspan but the smaller mass.`,
+      `No; Species H has the smaller wingspan and the smaller mass.`,
+      `Yes; Species H has the larger wingspan and the larger mass.`,
+      `Yes; Species H has a wingspan 7 cm larger than Species G's.`,
+    ],
+    correctAnswer: 0,
+    explanation: `Species H has the larger wingspan (31 cm against 24 cm) but the smaller mass (22 g against 30 g), so the second half of the claim is false and the claim is not supported. Citing only the 7 cm wingspan difference checks half of the claim. The choices that give H the smaller wingspan or the larger mass misread the table.`,
+    difficulty: 'easy',
+    yield: 'ULTRA_HIGH',
+    part: 3,
+  },
+  {
+    question: `A biologist hypothesizes that fish in Lake N are dying because of low dissolved oxygen in the water.
+
+| Month | Dissolved oxygen (mg/L) | Dead fish counted |
+|---|---|---|
+| May | 9 | 2 |
+| June | 7 | 5 |
+| July | 4 | 40 |
+| August | 3 | 65 |
+
+Suppose that in September the dissolved oxygen was 9 mg/L and 70 dead fish were counted. The September result would:`,
+    options: [
+      `support the hypothesis, because the most fish died in September.`,
+      `support the hypothesis, because oxygen and deaths both went up.`,
+      `weaken the hypothesis, because deaths stayed high with oxygen high.`,
+      `weaken the hypothesis, because oxygen was lower than it was in May.`,
+    ],
+    correctAnswer: 2,
+    explanation: `The hypothesis predicts few deaths when oxygen is high, as in May (9 mg/L, 2 dead fish). In September oxygen was back to 9 mg/L but 70 fish died, so something other than low oxygen must be killing fish, which weakens the hypothesis. A high death count supports the hypothesis only if oxygen is low, and September's oxygen equaled May's.`,
+    difficulty: 'medium',
+    yield: 'HIGH',
+    part: 3,
+  },
+  {
+    question: `A student counted the flowers on plants given Plant Food A or Plant Food B.
+
+| Week | Flowers with A | Flowers with B |
+|---|---|---|
+| 1 | 4 | 9 |
+| 2 | 6 | 13 |
+| 3 | 8 | 15 |
+
+The student claims that in each of the three weeks, the plants given B had at least twice as many flowers as the plants given A. Do the data support this claim?`,
+    options: [
+      `Yes; B had more flowers than A in all three weeks.`,
+      `Yes; B had at least twice as many in Weeks 1 and 2.`,
+      `No; B had fewer flowers than A did in Week 3.`,
+      `No; in Week 3, B had fewer than twice as many as A.`,
+    ],
+    correctAnswer: 3,
+    explanation: `Twice A is 8, 12 and 16 for the three weeks. B had 9 and 13, which pass, but 15 in Week 3 is less than 16, so the claim fails for "each of the three weeks". More flowers in every week is true but is a weaker claim than "at least twice", and passing in two weeks out of three is not enough. B did not have fewer flowers than A in Week 3.`,
+    difficulty: 'medium',
+    yield: 'HIGH',
+    part: 3,
+  },
+  {
+    question: `Volunteers washed their hands with or without Soap P, and the bacteria left on their skin were counted.
+
+| Study | Water temperature (°C) | Bacteria per cm², no soap | Bacteria per cm², Soap P |
+|---|---|---|---|
+| 1 | 20 | 800 | 120 |
+| 2 | 5 | 790 | 760 |
+
+A student claims that Soap P cut the bacteria count by more than half in both studies. Do the results support this claim?`,
+    options: [
+      `Yes; the count with Soap P was lower in both studies.`,
+      `No; in Study 2 the count fell only from 790 to 760.`,
+      `No; in Study 1 the count with Soap P was above 100.`,
+      `Yes; in Study 1 the count fell from 800 to 120.`,
+    ],
+    correctAnswer: 1,
+    explanation: `In Study 1 the count dropped from 800 to 120, far more than half, but in Study 2 it dropped only from 790 to 760, nowhere near half, so the claim about both studies fails. A lower count in both studies is true but is not "more than half", and the Study 1 result covers only one of the two studies. A count above 100 in Study 1 has nothing to do with the claim.`,
+    difficulty: 'medium',
+    yield: 'HIGH',
+    part: 3,
+  },
+  {
+    question: `Students measured the mean height of one plant species growing at three distances from a busy road.
+
+| Distance from road (m) | 5 | 20 | 50 |
+|---|---|---|---|
+| Mean plant height (cm) | 20 | 28 | 35 |
+
+They hypothesize that exhaust from cars stunts the plants' growth. Which of the following new findings would most weaken this hypothesis?`,
+    options: [
+      `Soil within 20 m of the road holds far more road salt than soil 50 m away.`,
+      `The amount of exhaust in the air is greatest within 5 m of the road.`,
+      `Plants grown in a chamber with added exhaust were shorter than usual.`,
+      `Plants 100 m from the road were about as tall as plants 50 m from it.`,
+    ],
+    correctAnswer: 0,
+    explanation: `Road salt in the soil is a second factor that also gets stronger near the road, so it could explain the short plants without any effect of exhaust; that weakens the hypothesis. More exhaust near the road and shorter plants in an exhaust chamber both fit the hypothesis. Plants leveling off far from the road, where little exhaust reaches, is also what the hypothesis would expect.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 3,
+  },
+  {
+    question: `A material is called a superabsorber if it can absorb more than 50 times its own dry mass of water.
+
+| Material | Dry mass (g) | Water absorbed (g) |
+|---|---|---|
+| J | 2 | 90 |
+| K | 5 | 240 |
+| L | 4 | 210 |
+| M | 3 | 160 |
+
+A student claims that Material K is a superabsorber. Is the claim correct?`,
+    options: [
+      `Yes; Material K absorbed 240 g, the most of the four materials.`,
+      `Yes; Material K absorbed far more than 50 g of water.`,
+      `No; Material K had the greatest dry mass of the four materials.`,
+      `No; Material K absorbed 48 times its dry mass, which is under 50.`,
+    ],
+    correctAnswer: 3,
+    explanation: `The rule compares water absorbed with dry mass: 240 ÷ 5 = 48, which is less than 50, so Material K is not a superabsorber. Absorbing the most water, or more than 50 g, uses the raw amount instead of the ratio the definition asks for. K does have the greatest dry mass, but that fact alone is not the test; the ratio is.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 3,
+  },
+  {
+    question: `A researcher hypothesizes that bats of species B find flying insects by hearing the echoes of their own calls and do not need sight to do so. In a lit room, she will count the insects caught by bats with their eyes covered and by bats with their ears covered, and compare each count with that of bats with nothing covered. Which pair of results would support the hypothesis?`,
+    options: [
+      `Eyes covered: far fewer caught. Ears covered: about as many caught.`,
+      `Eyes covered: far fewer caught. Ears covered: far fewer caught.`,
+      `Eyes covered: about as many caught. Ears covered: far fewer caught.`,
+      `Eyes covered: about as many caught. Ears covered: about as many caught.`,
+    ],
+    correctAnswer: 2,
+    explanation: `If hearing is what the bats use, covering the ears should cut the catch sharply, and if sight is not needed, covering the eyes should change little. The reversed pair points to sight instead of hearing. A sharp drop with the eyes covered contradicts "do not need sight" even if the ears matter too, and no drop in either case would mean neither sense is needed, so hearing is not shown to matter.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 3,
+  },
+  {
+    question: `Students wrapped identical ice cubes in cork or in wool and timed how long each cube took to melt completely.
+
+| Material | Thickness (cm) | Time to melt (min) |
+|---|---|---|
+| Cork | 1 | 40 |
+| Cork | 2 | 75 |
+| Wool | 1 | 55 |
+| Wool | 2 | 110 |
+
+A student claims: "For both materials, doubling the thickness at least doubled the melting time, and wool kept the ice frozen longer than cork at each thickness." Do the data support this claim?`,
+    options: [
+      `Yes; wool's time doubled, and wool beat cork at both thicknesses.`,
+      `No; cork's time rose from 40 min to 75 min, less than double.`,
+      `No; ice wrapped in wool melted sooner than ice wrapped in cork.`,
+      `Yes; the melting time rose for both materials at 2 cm thickness.`,
+    ],
+    correctAnswer: 1,
+    explanation: `Check each part. Wool: 55 to 110 min is exactly double. Cork: 40 to 75 min is less than the 80 min that doubling requires, so "for both materials" fails and the whole claim fails. The first "Yes" choice checks wool and the comparison but skips cork, and a rise is not the same as a doubling. Wool's times were longer than cork's, so its ice melted later, not sooner.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 3,
+  },
+  {
+    question: `Researchers recorded 25 apple orchards and found that orchards visited by more bees produced more fruit per tree. They hypothesize that pollination by the bees causes the trees to produce more fruit. Which of the following new results would give the strongest support for this hypothesis?`,
+    options: [
+      `In 20 more orchards, those with more bees again had more fruit per tree.`,
+      `Orchards with more bees also had more wildflowers growing at the edges.`,
+      `The apple trees in the orchards with more bees were older and taller.`,
+      `Branches netted to keep bees out made far less fruit than open branches.`,
+    ],
+    correctAnswer: 3,
+    explanation: `Netting some branches changes only whether bees can reach the flowers, so less fruit on the netted branches ties fruit directly to the bees. More orchards with the same pattern only repeats the association and cannot rule out a third factor. Extra wildflowers and older, taller trees are third factors of that kind: they offer other explanations, so they weaken the hypothesis instead of supporting it.`,
+    difficulty: 'hard',
+    yield: 'HIGH',
+    part: 3,
+  },
+]
+
+export const generateExitQuiz = makeLessonExitQuiz(EXIT_POOL, 'act-science-evaluating-hypotheses-act')
