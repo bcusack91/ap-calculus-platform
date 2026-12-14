@@ -292,6 +292,9 @@ const nextConfig: NextConfig = {
     // Deleted category slugs.
     redirects.push(
       { source: '/categories/probability-stats', destination: '/categories/intro-statistics', permanent: true },
+      // SAT tracks split into eight domain categories each (owner, 2026-12-14; prisma/split-sat-track-categories.ts).
+      { source: '/categories/sat-700-800-track', destination: '/courses/sat-prep#sat-700-800-algebra', permanent: true },
+      { source: '/categories/sat-core-skills-track', destination: '/courses/sat-prep#sat-core-skills-algebra', permanent: true },
       { source: '/categories/linear-equations', destination: '/categories/algebra1-quadratics', permanent: true },
     )
     // AP units retired because the May 2027 exam does not test them (topics: LEGACY_TOPIC_REDIRECTS).
