@@ -60,3 +60,5 @@ The validator's final summary line for each set, and a short list of cards where
 
 ## The site reads generated JSON (2026-11-28)
 The site does not import these TS files: `src/data/flashcard-checks/index.ts` reads `generated/*.json`, built from the TS by `npx tsx scripts/flashcard-checks/build-json.ts` (register.ts runs it for you). After adding or editing a check or variant file, or the video-deck tables (now in `src/data/flashcard-checks/compose.ts`), run register.ts or build-json.ts and commit the JSON with the TS; `tests/lib/flashcard-checks-json.test.ts` fails while it is stale.
+
+Partly covered topics: if you register checks for only SOME of a topic's cards (the topic has no full rollout), add the topic slug to `src/data/flashcard-checks/optional-topics.ts` so its cards offer the daily check instead of making it required. Remove it from that list when the topic's full rollout is registered; `tests/lib/flashcard-checks-json.test.ts` fails if a listed topic is fully covered.

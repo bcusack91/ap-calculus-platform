@@ -27,7 +27,7 @@ type Graded = {
     pulledBack: boolean
   }[]
 }
-type State = { required: boolean; eligible: boolean; questions: number; reviews: number; afterReviews: number; dueNow: number; doneRecently: boolean; last: { attemptId: string } | null }
+type State = { required: boolean; optional?: boolean; eligible: boolean; questions: number; reviews: number; afterReviews: number; dueNow: number; doneRecently: boolean; last: { attemptId: string } | null }
 
 const RATING_LABEL = { AGAIN: 'Again', HARD: 'Hard', GOOD: 'Good', EASY: 'Easy' } as const
 /** Cloze cards store their answers as {{c1::answer}}; show the answer text. */
@@ -205,6 +205,14 @@ function CardCheck() {
             <p className="font-semibold text-gray-900 dark:text-gray-100">The card check opens when today&apos;s cards are done.</p>
             <p className="mt-2 text-gray-700 dark:text-gray-300">
               You have {s.dueNow} card{s.dueNow === 1 ? '' : 's'} still due. Finish them, or reach {s.afterReviews} reviews today (you&apos;re at {s.reviews}), and the check opens.
+            </p>
+            <Link href="/flashcards/review/start" className={`${primaryBtn} mt-4`}>Keep reviewing</Link>
+          </>
+        ) : s?.optional ? (
+          <>
+            <p className="font-semibold text-gray-900 dark:text-gray-100">The optional card check opens when today&apos;s cards are done.</p>
+            <p className="mt-2 text-gray-700 dark:text-gray-300">
+              You have {s.dueNow} card{s.dueNow === 1 ? '' : 's'} still due. Your flashcards count as done without it; finish your cards, or reach {s.afterReviews} reviews today, if you&apos;d like to take it.
             </p>
             <Link href="/flashcards/review/start" className={`${primaryBtn} mt-4`}>Keep reviewing</Link>
           </>

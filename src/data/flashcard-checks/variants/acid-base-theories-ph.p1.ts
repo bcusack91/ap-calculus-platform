@@ -1,6 +1,3 @@
-// PENDING (Dec 2026 overhaul, W8b): written, validated and blind-solved, but NOT registered. This AP topic has no
-// other card checks, so registering it would make the daily card check required for just these few cards. To go live:
-// move this file to src/data/flashcard-checks/variants/ and run scripts/flashcard-checks/register.ts.
 import type { CardCheckVariants } from '@/lib/flashcard-check-core'
 
 /**
@@ -18,7 +15,7 @@ export const variants: Record<string, CardCheckVariants> = {
         question: r`A glass of tomato juice has pH 4.00 at 25 °C. What is [H⁺] in the juice?`,
         options: [r`1.0 × 10⁻¹⁰ M`, r`1.0 × 10⁻⁴ M`, r`1.0 × 10⁴ M`, r`1.8 × 10⁻² M`],
         correctAnswer: 1,
-        explanation: r`Reversing pH = −log[H⁺] gives [H⁺] = 10^(−pH) = 1.0 × 10⁻⁴ M. "1.0 × 10⁻¹⁰ M" is [OH⁻] (it uses 14.00 − 4.00), "1.0 × 10⁴ M" drops the minus sign, and "1.8 × 10⁻² M" uses e instead of 10 as the base (e⁻⁴ ≈ 0.018).`,
+        explanation: r`Reversing pH = −log[H⁺] gives [H⁺] = $10^{-\text{pH}}$ = 1.0 × 10⁻⁴ M. "1.0 × 10⁻¹⁰ M" is [OH⁻] (it uses 14.00 − 4.00), "1.0 × 10⁴ M" drops the minus sign, and "1.8 × 10⁻² M" uses e instead of 10 as the base (e⁻⁴ ≈ 0.018).`,
       },
       {
         question: r`A strong acid solution used to model stomach acid has [H⁺] = 10 mM. What is its pH?`,
@@ -71,7 +68,7 @@ export const variants: Record<string, CardCheckVariants> = {
         question: r`A baking soda solution has pH 9.00 at 25 °C. What is [OH⁻] in the solution?`,
         options: [r`1.0 × 10⁻⁹ M`, r`1.0 × 10⁵ M`, r`1.0 × 10⁻²³ M`, r`1.0 × 10⁻⁵ M`],
         correctAnswer: 3,
-        explanation: r`pOH = 14.00 − 9.00 = 5.00, so [OH⁻] = 10^(−5.00) = 1.0 × 10⁻⁵ M. "1.0 × 10⁻⁹ M" is [H⁺], not [OH⁻], "1.0 × 10⁵ M" drops the minus sign, and "1.0 × 10⁻²³ M" adds 9.00 to 14.00 instead of subtracting.`,
+        explanation: r`pOH = 14.00 − 9.00 = 5.00, so [OH⁻] = $10^{-5.00}$ = 1.0 × 10⁻⁵ M. "1.0 × 10⁻⁹ M" is [H⁺], not [OH⁻], "1.0 × 10⁵ M" drops the minus sign, and "1.0 × 10⁻²³ M" adds 9.00 to 14.00 instead of subtracting.`,
       },
       {
         question: r`During a reaction at 25 °C, the pH of a solution rises from 3.00 to 5.00. How does its pOH change?`,

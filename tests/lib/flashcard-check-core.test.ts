@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest'
 import {
   CARD_CHECK_DEFAULT_AFTER_REVIEWS,
   CARD_CHECK_MAX,
+  checkDemand,
   checkKey,
   effectiveAfterReviews,
   gradeChoice,
@@ -76,5 +77,18 @@ describe('daily card check rules', () => {
 
   it('matches a card to its question by front text with whitespace collapsed', () => {
     expect(checkKey('  What is\n  $e$? ')).toBe('What is $e$?')
+  })
+
+  it('is required only by cards in fully rolled-out topics; cards in optional topics alone only offer it', () => {
+    const optional = new Set(['solubility-ksp', 'limits-continuity-calcab'])
+    const at = (topicSlug: string): CheckCandidate => ({ ...cand(topicSlug, 'GOOD'), topicSlug })
+    expect(checkDemand([], optional)).toBe('none')
+    // A student who only reviewed partly covered AP topics: offered, never required.
+    expect(checkDemand([at('solubility-ksp')], optional)).toBe('optional')
+    expect(checkDemand([at('solubility-ksp'), at('limits-continuity-calcab')], optional)).toBe('optional')
+    // Any card from a full rollout (MCAT, SAT, ACT, AP Physics) keeps the check required, exactly as before.
+    expect(checkDemand([at('mcat-physics-mechanics-fluids-mcat')], optional)).toBe('required')
+    expect(checkDemand([at('solubility-ksp'), at('fluids-buoyancy')], optional)).toBe('required')
+    expect(checkDemand([at('fluids-buoyancy')], new Set())).toBe('required')
   })
 })

@@ -1,7 +1,8 @@
 import { prisma } from '@/lib/prisma'
-import { cardCheckFor, cardChecksFor, CARD_CHECK_TOPICS } from '@/data/flashcard-checks'
+import { cardCheckFor, cardChecksFor, CARD_CHECK_TOPICS, OPTIONAL_CHECK_TOPICS, REQUIRED_CHECK_TOPICS } from '@/data/flashcard-checks'
 import {
   CARD_CHECK_MAX,
+  checkDemand,
   checkKey,
   effectiveAfterReviews,
   gradeChoice,
@@ -28,7 +29,11 @@ import { isOwnCardId } from '@/lib/user-flashcard-ids'
  *   with several questions is asked the one this student saw least recently.
  * - It is REQUIRED whenever that window holds such a card: the day's
  *   flashcards don't count as done until it is taken (the teacher's 7-day
- *   grid reads this through `checkedDays`).
+ *   grid reads this through `checkedDays`). Exception (Dec 2026): cards in
+ *   OPTIONAL_CHECK_TOPICS (topics where only a few cards have checks yet)
+ *   never make it required. They are asked alongside the others, and when
+ *   they are all the window holds, the check is OPTIONAL: offered on the
+ *   same terms, but the day counts as done without it.
  * - The student may TAKE it once nothing is due right now, or, with a
  *   backlog, after `afterReviews` reviews in the window (repeats count; 150
  *   unless one of their classes sets another number).
@@ -47,7 +52,9 @@ export type CardCheckResult = { attemptId: string; correct: number; total: numbe
 export type CardCheckState = {
   /** Reviewed cards are waiting on a check. */
   required: boolean
-  /** The check can be taken now. */
+  /** Only cards in OPTIONAL_CHECK_TOPICS have questions: the check is offered, not required. */
+  optional: boolean
+  /** The check can be taken now (required or optional). */
   eligible: boolean
   /** Questions the check would ask. */
   questions: number
@@ -122,13 +129,14 @@ export async function getCardCheckState(userId: string, now: Date = new Date()):
     afterReviewsFor(userId),
     getActiveStudyContext(userId),
   ])
-  if (doneRecently) return { required: false, eligible: false, questions: 0, reviews: 0, afterReviews, dueNow: 0, last, doneRecently: true }
+  if (doneRecently) return { required: false, optional: false, eligible: false, questions: 0, reviews: 0, afterReviews, dueNow: 0, last, doneRecently: true }
   const [{ candidates, reviews }, queue] = await Promise.all([candidatesSince(userId, windowStart), getDailyQueueState(userId, context, now)])
-  const required = candidates.length > 0
+  const demand = checkDemand(candidates, OPTIONAL_CHECK_TOPICS)
   const dueNow = queue.dueToday
   return {
-    required,
-    eligible: required && (dueNow === 0 || reviews >= afterReviews),
+    required: demand === 'required',
+    optional: demand === 'optional',
+    eligible: demand !== 'none' && (dueNow === 0 || reviews >= afterReviews),
     questions: Math.min(candidates.length, CARD_CHECK_MAX),
     reviews,
     afterReviews,
@@ -329,15 +337,15 @@ export async function getCardCheckResult(userId: string, attemptId: string): Pro
 
 /**
  * For the teacher's 7-day flashcard grid: per student, the UTC days (YYYY-MM-DD)
- * on which they reviewed a card that has a check question, and whether a
- * completed check covers that day (taken that day, or its window reaches the
- * day's reviews).
+ * on which they reviewed a card whose check is required (OPTIONAL_CHECK_TOPICS
+ * left out), and whether a completed check covers that day (taken that day, or
+ * its window reaches the day's reviews).
  */
 export async function checkedDays(userIds: readonly string[], since: Date): Promise<Map<string, { day: string; done: boolean; score: string | null }[]>> {
   const out = new Map<string, { day: string; done: boolean; score: string | null }[]>()
   if (userIds.length === 0) return out
   const topicCards = await prisma.flashcard.findMany({
-    where: { topic: { slug: { in: CARD_CHECK_TOPICS } } },
+    where: { topic: { slug: { in: REQUIRED_CHECK_TOPICS } } },
     select: { id: true, front: true, topic: { select: { slug: true } } },
   })
   const checkable = new Set(topicCards.filter((c) => cardCheckFor(c.topic.slug, c.front)).map((c) => c.id))

@@ -1,6 +1,3 @@
-// PENDING (Dec 2026 overhaul, W8b): written, validated and blind-solved, but NOT registered. This AP topic has no
-// other card checks, so registering it would make the daily card check required for just these few cards. To go live:
-// move this file to src/data/flashcard-checks/variants/ and run scripts/flashcard-checks/register.ts.
 import type { CardCheckVariants } from '@/lib/flashcard-check-core'
 
 /**

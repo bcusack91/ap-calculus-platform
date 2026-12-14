@@ -77,6 +77,19 @@ export type CheckItem = {
   correct: boolean | null
 }
 
+/**
+ * What the window's checkable cards ask of the student (owner, Dec 2026):
+ * `required` when any of them is in a topic with a full check rollout;
+ * `optional` when every one is in a topic still listed in
+ * OPTIONAL_CHECK_TOPICS (only a few of its cards have checks), so the check is
+ * offered but the day counts as done without it; `none` when there are none.
+ */
+export type CheckDemand = 'required' | 'optional' | 'none'
+export function checkDemand(cands: readonly Pick<CheckCandidate, 'topicSlug'>[], optionalTopics: ReadonlySet<string>): CheckDemand {
+  if (cands.length === 0) return 'none'
+  return cands.some((c) => !optionalTopics.has(c.topicSlug)) ? 'required' : 'optional'
+}
+
 /** True when the student told the scheduler they knew the card. */
 export function ratedConfident(rating: CheckRating): boolean {
   return rating === 'GOOD' || rating === 'EASY'

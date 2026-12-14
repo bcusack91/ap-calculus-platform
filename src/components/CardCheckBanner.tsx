@@ -6,6 +6,8 @@ import { CheckCircle2, ClipboardCheck, Lock } from 'lucide-react'
 
 type CheckState = {
   required: boolean
+  /** Only cards from topics still getting their checks: offered, not required. */
+  optional?: boolean
   eligible: boolean
   questions: number
   reviews: number
@@ -64,6 +66,30 @@ export function CardCheckBanner({ refreshKey, className = '', onlyWhenEligible =
       </div>
     )
   }
+  // Optional check (no required card reviewed): a quiet offer once it can be taken, never a lock.
+  if (state.optional && !state.required) {
+    if (!state.eligible) return null
+    return (
+      <div role="status" className={`${box} border-gray-200 bg-card dark:border-gray-700`}>
+        <div className="flex flex-col gap-4 sm:flex-row sm:items-center">
+          <ClipboardCheck className="h-7 w-7 shrink-0 text-accent" aria-hidden />
+          <div className="min-w-0 flex-1">
+            <p className="font-semibold text-gray-900 dark:text-gray-100">Optional: a quick card check</p>
+            <p className="mt-1 text-sm text-gray-700 dark:text-gray-300">
+              {state.questions} multiple-choice question{state.questions === 1 ? '' : 's'} on cards you reviewed today. Your flashcards already count as done; this shows whether your ratings match what you know.
+            </p>
+          </div>
+          <Link
+            href="/flashcards/check"
+            className="inline-flex shrink-0 items-center justify-center rounded-lg border border-accent bg-card px-5 py-3 font-semibold text-accent-dark hover:bg-accent-subtle"
+          >
+            Try it
+          </Link>
+        </div>
+      </div>
+    )
+  }
+
   if (!state.required) return null
 
   if (state.eligible) {

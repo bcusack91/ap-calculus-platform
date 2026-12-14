@@ -1,6 +1,9 @@
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { checkKey, type CardCheck } from '@/lib/flashcard-check-core'
+import { OPTIONAL_CHECK_TOPICS } from './optional-topics'
+
+export { OPTIONAL_CHECK_TOPICS }
 
 /**
  * Card-check questions at run time, read from `generated/` (one JSON file per
@@ -22,6 +25,9 @@ function readJson<T>(file: string): T {
 
 /** Topics with at least one card-check question. */
 export const CARD_CHECK_TOPICS: string[] = readJson<TopicIndex>('index.json').topics
+
+/** Topics whose checks make the daily check required (every topic not in OPTIONAL_CHECK_TOPICS). */
+export const REQUIRED_CHECK_TOPICS: string[] = CARD_CHECK_TOPICS.filter((t) => !OPTIONAL_CHECK_TOPICS.has(t))
 
 const KNOWN = new Set(CARD_CHECK_TOPICS)
 const CACHE = new Map<string, Map<string, CardCheck[]>>()
