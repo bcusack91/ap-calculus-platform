@@ -1307,3 +1307,39 @@ The W13b report numbered Psychology, APES and most US History items by array pos
 - All 24 checks match today's edited card fronts. Blind solve 136/136; two explanations' math formatting was fixed.
 - Tests pin the rule and fail once a listed topic is fully covered (time to remove it from the list).
 - In production the checks appear only after `apply-card-fixes.ts` runs, which is harmless before then.
+
+## Production rollout DONE (2026-12-14, owner: "push everything and run everything through production that needs to be now")
+The owner moved the rollout ahead of this review and the Saturday cadence, so **Fable is now reviewing live work**. Fixes go out as normal follow-up commits.
+
+**Pushes**
+- 4a0f1d1e (26 commits): the overhaul, ACT go-live code with the switch off, and the Physics 2 topic pages. Deploy succeeded. CI lint failed on 9 new errors (fixed in b2536c14).
+- 568f7f01: name-filter fix (f84e690f), lint fixes (b2536c14) and **ACT_REBUILD_LIVE = true**. Deploy and all CI checks passed.
+
+**Production writes, in order**
+1. The 8 overhaul migrations, applied manually. The drift check leaves only a harmless `GhostRun.questionKeys DROP DEFAULT`.
+2. ACT topics: 46 topics, 84 twins and 8 track categories. AP Physics 2: 6 topics.
+3. Owner accounts hidden from rankings: 8. Family student accounts are not hidden.
+4. Names flagged by `flag-bad-names`: 14. The first dry run flagged real names containing "shit" (Rishit, Akshitha, Ashitey), so the filter was fixed (f84e690f) before applying.
+5. Bots reset to "Practice bot · Alex/Sam/Riley": 3.
+6. Study groups retired: 0 existed.
+7. Ghost backfill, timed only: 0 usable runs, because no past match stored per-answer timing. Ghosts build up from new matches.
+8. Ladder backfill: 37 ladder ratings, 92 ledger rows and 19 profiles.
+9. `apply-card-fixes`: 2,569 updates, 23 deletes and 2 inserts; 8 card-check attempts re-pointed.
+   - 785 misses were left alone: 736 ACT cards not yet inserted, plus 49 whose live text already differed from the export.
+   - The backup is in `scripts/overhaul/_card-fixes-backup-prod-*.json` (untracked; not gitignored).
+10. ACT: 736 cards inserted and 168 slide decks stored (0 thin, 0 failed).
+11. Practice exams: 2 created, 37 updated; the `act/exam` row was archived.
+12. FRQs: 111 created, 201 updated. All 312 published rows are fresh; the other 118 were already archived.
+13. SAT vocabulary trim: 180 progress rows removed across 7 students.
+14. SAT track split: 8 domain categories per track. The 2 old categories were removed, and their URLs redirect.
+15. Unit tests: 35 updated, after the ACT switch deploy.
+
+**Still open**
+- The 7 mirror-only cards: a DB script must update the mirror and `prisma/flashcard-yield` together.
+- `/act-practice` redirects through a streamed meta refresh, because the folder has `loading.tsx`. A `next.config` redirect would give a true 308.
+- Items that need the owner:
+  - check `RESEND_API_KEY` in Vercel;
+  - decide on `SEASON_SOFT_RESET`;
+  - issue the battle invite codes from `/admin/teacher-battles`;
+  - check the vercel.json Singapore `mitigate` rule and that the crons still run.
+- The About page ("There are no ads.") and the privacy policy ("No advertising") still say it.
