@@ -24,7 +24,7 @@ Maxwell's four equations describe ALL of classical electromagnetism:
 | Integrate a density | $Q_{enc} = \\int \\rho\\,dV$, $I_{enc} = \\int J\\,dA$, $\\Phi_B = \\int B\\,dA$ |
 | Differentiate a flux | EMF and induced $\\vec{E}$ from Faraday's law |
 
-> 🔑 "Maxwell's equations are the most beautiful equations in physics." — Richard Feynman`
+> 🔑 Many physicists count Maxwell's equations among the most beautiful results in physics: four short statements that cover all of classical electricity, magnetism and light.`
     },
     {
       id: 'physicsc-maxwell-equations-em-p7-mcq1',

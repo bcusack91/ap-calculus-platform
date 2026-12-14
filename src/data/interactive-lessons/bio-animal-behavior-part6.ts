@@ -110,7 +110,7 @@ $$0.5 \\times 0.3 = 0.15 > 0.1 \\checkmark$$
 
 Even warning just one sibling makes the behavior favored by kin selection. Warning two siblings: $0.5 \\times 0.3 \\times 2 = 0.30 > 0.1$ — strongly favored.
 
-> **J.B.S. Haldane's quip**: "I would lay down my life for two brothers or eight cousins" — because $2 \\times 0.5 = 1.0$ and $8 \\times 0.125 = 1.0$.
+> **J.B.S. Haldane's quip**: he is said to have joked that he would give his life for two brothers or for eight cousins, because $2 \\times 0.5 = 1.0$ and $8 \\times 0.125 = 1.0$.
       `
     },
     {

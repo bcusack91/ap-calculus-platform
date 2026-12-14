@@ -16,7 +16,7 @@ export const bioBiodiversityConservationPart1Data = {
 - Biodiversity provides the raw material for **evolution** — without genetic variation, populations cannot adapt to changing environments.
 - Humans depend on biodiversity for food, medicine, clean water, climate regulation, and countless other **ecosystem services**.
 
-> "We are sawing off the branch on which we sit." — Paul Ehrlich
+> The biologist Paul Ehrlich has compared driving other species to extinction to sawing off the branch we are sitting on.
 `
     },
     {

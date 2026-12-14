@@ -36,23 +36,23 @@ export const apushNativeSocietiesExplorationPart6Data = {
 
 ## Document Bank
 
-> **1. Christopher Columbus, Journal of the First Voyage (entry for October 11–12, 1492), adapted from an English translation**
-> "They should be good servants and of quick intelligence... They do not carry arms or know them, for I showed them swords and they took them by the edge and cut themselves out of ignorance."
+> **1. Christopher Columbus, Journal of the First Voyage (entry for October 11–12, 1492; English translation by Clements R. Markham, 1893)**
+> "They neither carry nor know anything of arms, for I showed them swords, and they took them by the blade and cut themselves through ignorance... They should be good servants and intelligent, for I observed that they quickly took in what was said to them, and I believe that they would easily be made Christians."
 
 - **HIPP:** Written at the moment of first contact in the Bahamas, and surviving only in an abstract later made by Bartolomé de Las Casas, so some wording is his; intended audience is Ferdinand and Isabella who funded the voyage; purpose is to justify continued royal investment and to frame the Taíno as easily Christianized AND easily exploited; POV is a Genoese mariner in Spanish royal service who needs to demonstrate the voyage's commercial promise.
 
-> **2. Bartolomé de Las Casas, *A Short Account of the Destruction of the Indies* (written 1542, printed 1552), adapted**
-> "The Spaniards have shown not the slightest consideration for these people... they have set out to line their pockets with gold."
+> **2. Bartolomé de Las Casas, *A Short Account of the Destruction of the Indies* (written 1542, printed 1552; English translation by Francis A. MacNutt, 1909)**
+> "The reason why the Christians have killed and destroyed such infinite numbers of souls, is solely because they have made gold their ultimate aim, seeking to load themselves with riches in the shortest time..."
 
 - **HIPP:** Polemical report written by a former encomendero turned Dominican friar after about four decades in the Caribbean and Mexico; intended audience is Charles V and the Spanish royal court; purpose is to influence the Crown to enact protections for Indigenous peoples (the New Laws of 1542); POV is reformist Catholic clergy attacking the encomienda system.
 
-> **3. Juan Ginés de Sepúlveda, *Democrates Alter* (about 1544–1547), adapted paraphrase**
-> "Native peoples are by nature slavish, and as such are required to serve those of more refined customs."
+> **3. Summary of Juan Ginés de Sepúlveda, *Democrates Alter* (about 1544–1547)**
+> Sepúlveda argues that the Native peoples of the Americas are slaves by nature, and that such peoples are bound to obey and serve nations with more civilized customs. If they refuse, he holds, it is just to compel them by war.
 
 - **HIPP:** Theological treatise written by a Spanish humanist scholar; intended audience is the Council of the Indies and Spanish elite; purpose is to defend the encomienda and Spanish sovereignty against Las Casas's critique; POV is conservative Aristotelian scholar applying the doctrine of "natural slavery" to Indigenous peoples.
 
-> **4. Florentine Codex, Book 12 (compiled by Bernardino de Sahagún with Nahua informants, 1545–90), adapted**
-> "On us they bestowed... grief and torment... There came a great pestilence."
+> **4. Summary of the Florentine Codex, Book 12 (compiled by Bernardino de Sahagún with Nahua informants, 1545–90)**
+> The Nahua narrators describe the suffering the Spaniards brought on their city. Before the final siege, they say, a great epidemic broke out: sores covered people's bodies, many could not walk or even turn over in bed, and very many died of the disease or of hunger because no one was left to care for them.
 
 - **HIPP:** Indigenous account of the conquest of Tenochtitlán dictated by elderly Nahua survivors to a Franciscan friar in Nahuatl; intended audience is future generations and the Catholic Church; purpose is to preserve Nahua memory of the conquest from the conquered's perspective; POV is Indigenous noble survivors mediated through a sympathetic Franciscan transcriber.
 

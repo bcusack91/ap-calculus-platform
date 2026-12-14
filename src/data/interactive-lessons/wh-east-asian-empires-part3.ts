@@ -166,7 +166,7 @@ Europeans wanted Chinese **tea, silk and porcelain**, but China wanted little fr
 Britain sent Lord **Macartney** to ask for more open ports and a permanent ambassador in Beijing. The emperor replied in an edict to King George III:
 
 > "Swaying the wide world, I have but one aim in view, namely, to maintain a perfect governance and to fulfil the duties of the State: strange and costly objects do not interest me... As your Ambassador can see for himself, we possess all things. I set no value on objects strange or ingenious, and have no use for your country's manufactures."
-> (Adapted from the English translation by E. Backhouse and J. O. P. Bland, 1914)
+> (English translation by E. Backhouse and J. O. P. Bland, 1914, abridged)
 
 **HIPP analysis**
 

@@ -20,7 +20,7 @@ export const apushDepressionWwiiPart2Data = {
 | Pressure From Left and Right |
 | The Second New Deal and Its Limits, 1935–1938 |
 
-> 🔑 **Key Concept:** The CED says the New Deal "attempted to end the Great Depression by using government power to provide relief to the poor, stimulate recovery, and reform the American economy," that radical, union and populist movements pushed it further, and that conservatives in Congress and the courts tried to limit it (KC 7.1.III). This part explains **the mechanism** of the collapse and **the sequence** of the response.
+> 🔑 **Key Concept:** The CED says the New Deal tried to end the Great Depression by using federal power for three purposes (relief for the poor, economic recovery, and reform of the economy), that radical, union and populist movements pushed it further, and that conservatives in Congress and the courts tried to limit it (KC 7.1.III). This part explains **the mechanism** of the collapse and **the sequence** of the response.
       `
     },
     {

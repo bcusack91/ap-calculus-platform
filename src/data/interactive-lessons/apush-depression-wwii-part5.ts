@@ -113,9 +113,9 @@ Many women in war plants had worked before, in lower-paid jobs such as domestic 
 
 Defense plants were hiring again, but many refused to hire Black workers or confined them to menial jobs, and the armed forces were segregated. A. Philip Randolph, president of the Brotherhood of Sleeping Car Porters, called for a mass march on Washington.
 
-> "We call upon you to fight for jobs in National Defense. We call upon you to struggle for the integration of Negroes in the armed forces.... This is an hour of crisis. It is a crisis of democracy. It is a crisis of minority groups. It is a crisis of Negro Americans."
+> Randolph calls on Black Americans to march on Washington on July 1 to demand jobs in the defense industries and an end to segregation in the armed forces. He describes the moment as a crisis for democracy and for Black Americans in particular, and argues that only mass pressure from Black citizens themselves will move the government to act.
 >
-> — A. Philip Randolph, "Call to Negro America to March on Washington," *The Black Worker*, May 1941
+> — Summary of A. Philip Randolph, "Call to Negro America to March on Washington," *The Black Worker*, May 1941
 
 A week before the planned July 1 march, Roosevelt issued an order:
 
@@ -223,14 +223,14 @@ The CED states that the atomic bombings of Hiroshima (August 6, 1945) and Nagasa
       content: `
 **AP-Style Practice: Randolph and Executive Order 8802** 🎯
 
-> "We call upon you to fight for jobs in National Defense. We call upon you to struggle for the integration of Negroes in the armed forces.... This is an hour of crisis. It is a crisis of democracy."
+> Randolph calls on Black Americans to march on Washington to demand jobs in the defense industries and an end to segregation in the armed forces. He describes the moment as a crisis for democracy.
 >
-> — A. Philip Randolph, *The Black Worker*, May 1941
+> — Summary of A. Philip Randolph, "Call to Negro America to March on Washington," *The Black Worker*, May 1941
       `,
       exercise: {
         questions: [
           {
-            question: 'Randolph\'s call in the excerpt is best understood in the context of',
+            question: 'Randolph\'s call in the summary is best understood in the context of',
             options: [
               'defense industries that were hiring again but excluding Black workers',
               'the end of the war and the layoff of Black workers by defense plants',
@@ -241,7 +241,7 @@ The CED states that the atomic bombings of Hiroshima (August 6, 1945) and Nagasa
             explanation: 'In 1941 defense spending was creating jobs, and many plants refused to hire Black workers or confined them to menial work. The war had not yet ended, the school decision came in 1954, and Southern senators blocked every anti-lynching bill.'
           },
           {
-            question: 'Which of the following most directly resulted from the campaign described in the excerpt?',
+            question: 'Which of the following most directly resulted from the campaign described in the summary?',
             options: [
               'The immediate desegregation of all branches of the armed forces',
               'An executive order banning discrimination in defense industries',
@@ -252,7 +252,7 @@ The CED states that the atomic bombings of Hiroshima (August 6, 1945) and Nagasa
             explanation: 'To stop the march, Roosevelt issued Executive Order 8802 and created the FEPC. The armed forces were desegregated by Truman\'s order in 1948, the poll-tax amendment came in 1964, and Southern segregation laws remained in force.'
           },
           {
-            question: 'The campaign described in the excerpt is most similar to which later development?',
+            question: 'The campaign described in the summary is most similar to which later development?',
             options: [
               'The Southern Manifesto signed by members of Congress in 1956',
               'The 1963 March on Washington for Jobs and Freedom',

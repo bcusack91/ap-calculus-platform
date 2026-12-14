@@ -18,18 +18,18 @@ import type { MCQItem } from '@/components/FullLengthPracticeExam'
  *
  * Sets:
  *   SRC_SONG       historian's interpretation, Song economy c. 1200      3 (U1)
- *   SRC_MALI       Ibn Battuta on Mali, 1350s (adapted)                  3 (U1, U2)
+ *   SRC_MALI       Ibn Battuta on Mali, 1350s (Gibb translation, 1929)   3 (U1, U2)
  *   SRC_INCA       historian's interpretation, Inca mit'a               2 (U1, U4)
- *   SRC_CAFFA      de' Mussis on the siege of Caffa, c. 1348 (adapted)   3 (U2)
- *   SRC_BUSBECQ    Busbecq on Ottoman officials, c. 1555 (adapted)       3 (U3)
+ *   SRC_CAFFA      de' Mussis on the siege of Caffa, c. 1348 (summary)   3 (U2)
+ *   SRC_BUSBECQ    Busbecq on Ottoman officials, c. 1555 (1881 transl.)  3 (U3)
  *   SRC_AKBAR      Mughal painting of Akbar's debates, c. 1605           2 (U3, U4)
- *   SRC_LUTHER     Luther, To the Christian Nobility, 1520 (adapted)     3 (U3)
- *   SRC_ATLANTIC   Afonso I of Kongo, 1526 + slave-trade data table      4 (U4)
- *   SRC_SILVER     Flynn and Giráldez on world trade, 1995 (adapted)     2 (U4)
- *   SRC_RIGHTS     Rights of Man 1789 + de Gouges 1791                   3 (U5)
+ *   SRC_LUTHER     Luther, To the Christian Nobility, 1520 (1883 transl.) 3 (U3)
+ *   SRC_ATLANTIC   Afonso I of Kongo, 1526 (summary) + slave-trade table 4 (U4)
+ *   SRC_SILVER     Flynn and Giráldez on world trade, 1995 (summary)     2 (U4)
+ *   SRC_RIGHTS     Rights of Man 1789 + de Gouges 1791 (summary)         3 (U5)
  *   SRC_INDUSTRY   Sadler Committee testimony 1832 + Communist Manifesto 4 (U5, U7)
  *   SRC_MEIJI      Japanese woodblock print of the 1889 constitution     2 (U5)
- *   SRC_EMPIRE     Ferry speech 1885 + map of Africa in 1914             4 (U6)
+ *   SRC_EMPIRE     Ferry speech 1885 (summary) + map of Africa in 1914   4 (U6)
  *   SRC_INDENTURE  table of Indian indentured migration, 1838–1917      3 (U6)
  *   SRC_KEYNES     Keynes, Economic Consequences of the Peace, 1919      2 (U7)
  *   SRC_POSTER     "We Can Do It!" poster, 1943                          2 (U7)
@@ -43,34 +43,35 @@ const SRC_SONG = `Adapted from a historian's interpretation, 2000s
 
 "By the early 1200s, the Song economy had been transformed. Fast-ripening Champa rice, brought from Southeast Asia, let farmers in the south harvest two crops a year. Canals and rivers carried grain, silk, and porcelain to booming cities, and the state, short of copper, issued paper money that merchants accepted across the empire. Iron production had risen so sharply that some scholars compare Song China with eighteenth-century Britain on the eve of industrialization."`
 
-const SRC_MALI = `Adapted from Ibn Battuta, a Moroccan traveler, describing his visit to the Mali Empire in 1352–1353
+const SRC_MALI = `Ibn Battuta, a Moroccan traveler, describing his visit to the Mali Empire in 1352–1353 (English translation by H. A. R. Gibb, 1929; the bracketed words are adapted)
 
-"The people of Mali possess some admirable qualities. They are seldom unjust, and have a greater abhorrence of injustice than any other people. Their sultan shows no mercy to anyone who is guilty of the least act of it. There is complete security in their country. Neither traveler nor inhabitant in it has anything to fear from robbers or men of violence. … They are careful to observe the hours of prayer, … and they are zealous in learning the Qur'an by heart."`
+"[The people of Mali] possess some admirable qualities. They are seldom unjust, and have a greater abhorrence of injustice than any other people. Their sultan shows no mercy to anyone who is guilty of the least act of it. There is complete security in their country. Neither traveller nor inhabitant in it has anything to fear from robbers or men of violence. … They are careful to observe the hours of prayer, and assiduous in attending them in congregations, and in bringing up their children to them. … Yet another [of their good qualities] is their zeal for learning the Koran by heart."`
 
 const SRC_INCA = `Adapted from a historian's interpretation, 2010s
 
 "The Inca state had no markets and no money as Europeans understood them. Instead, each household owed the state a share of its labor, called the mit'a. Men took turns farming state lands, building roads and terraces, and serving in the army, and the harvests they produced filled thousands of storehouses along the royal roads. Officials recorded these obligations on knotted cords called khipu."`
 
-const SRC_CAFFA = `Adapted from Gabriele de' Mussis, an Italian notary, describing the siege of the Genoese trading city of Caffa on the Black Sea, c. 1348
+const SRC_CAFFA = `Summary of an account by Gabriele de' Mussis, an Italian notary, of the siege of the Genoese trading city of Caffa on the Black Sea, written c. 1348
 
-"The Tartars, worn out by the plague and dying in thousands, ordered corpses to be placed in catapults and lobbed into the city, in the hope that the intolerable stench would kill everyone inside. … Soon the air was infected and the water poisoned. … Some of the Genoese escaped by ship, but they carried the disease with them to the ports of Italy."`
+De' Mussis reports that plague broke out in the Mongol army besieging Caffa (he calls the besiegers Tartars) and killed thousands of its soldiers. The besiegers then used their catapults to throw the bodies of the dead over the walls, hoping that the smell would kill the defenders. According to de' Mussis, the air and water inside the city were soon fouled, and Genoese who fled by ship took the disease with them to the ports of Italy.`
 
-const SRC_BUSBECQ = `Adapted from Ogier Ghiselin de Busbecq, Habsburg ambassador to the Ottoman court, letter, c. 1555
+const SRC_BUSBECQ = `Ogier Ghiselin de Busbecq, Habsburg ambassador to the Ottoman court, letter, c. 1555 (English translation by C. T. Forster and F. H. B. Daniell, 1881)
 
-"In making his appointments the Sultan pays no regard to any pretensions on the score of wealth or rank. … It is by merit that men rise in the service. … Those who receive the highest offices from the Sultan are for the most part the sons of shepherds or herdsmen, and so far from being ashamed of their parentage, they actually glory in it. … Our method is very different; there is no room for merit, but everything depends on birth."`
+"In making his appointments the Sultan pays no regard to any pretensions on the score of wealth or rank. … It is by merit that men rise in the service. … Those who receive the highest offices from the Sultan are for the most part the sons of shepherds or herdsmen, and so far from being ashamed of their parentage, they actually glory in it. … These are not our ideas, with us there is no opening left for merit; birth is the standard for everything."`
 
 const SRC_AKBAR = `The image described below is a Mughal painting from about 1605, made for an illustrated history of the reign of the emperor Akbar (r. 1556–1605).
 
 The painting shows Akbar seated in his House of Worship (Ibadat Khana) at Fatehpur Sikri. Before him, Muslim scholars of rival schools argue over open books, and two Jesuit priests in black robes, sent from the Portuguese colony of Goa, sit among them. Akbar also invited Hindu, Jain, and Zoroastrian thinkers to such debates, and he abolished the jizya, a tax on non-Muslims.`
 
-const SRC_LUTHER = `Adapted from Martin Luther, To the Christian Nobility of the German Nation, 1520
+const SRC_LUTHER = `Martin Luther, To the Christian Nobility of the German Nation, 1520 (English translation by C. A. Buchheim, 1883)
 
-"The Romanists have, with great adroitness, drawn three walls round themselves. … First, they have affirmed that the temporal power has no jurisdiction over them, but that the spiritual power is above the temporal. Secondly, … that no one may interpret the Scriptures but the Pope. Thirdly, … that no one may call a council but the Pope. … May God help us, and give us one of those trumpets that overthrew the walls of Jericho."`
+"The Romanists have, with great adroitness, drawn three walls round themselves. … Firstly, if pressed by the temporal power, they have affirmed and maintained that the temporal power has no jurisdiction over them, but, on the contrary, that the spiritual power is above the temporal. Secondly, … they objected that no one may interpret the Scriptures but the Pope. Thirdly, if they are threatened with a council, they pretend that no one may call a council but the Pope. … Now may God help us, and give us one of those trumpets that overthrew the walls of Jericho."`
 
 const SRC_ATLANTIC = `**Source 1**
 
-"Many of our people, keenly desirous as they are of the wares and things of your Kingdoms, which are brought here by your people, and in order to satisfy their voracious appetite, seize many of our people, freed and exempt men; and very often it happens that they kidnap even noblemen and the sons of noblemen, and our relatives, and take them to be sold to the white men who are in our Kingdoms."
-— King Afonso I of Kongo, letter to King João III of Portugal, 1526
+Summary of a letter from King Afonso I of Kongo to King João III of Portugal, 1526
+
+Afonso tells João that many of his own subjects want the goods that Portuguese merchants bring to Kongo so badly that they seize other people of Kongo to pay for them. The victims include free people, and often nobles, the sons of nobles, and members of the king's own family, who are carried off and sold to the white men in his kingdom.
 
 **Source 2**
 
@@ -86,19 +87,20 @@ Approximate share of all enslaved Africans who arrived in the Americas, 1501–1
 | Mainland North America | 4% |
 | Other | 3% |`
 
-const SRC_SILVER = `Adapted from historians Dennis O. Flynn and Arturo Giráldez, 1995
+const SRC_SILVER = `Summary of an argument by the historians Dennis O. Flynn and Arturo Giráldez, 1995
 
-"Global trade emerged when all important populated continents began to exchange products continuously, both directly with each other and indirectly through other continents, and in values large enough to have crucial effects on all the trading partners. This happened in 1571, when the Spanish founded the city of Manila. … China was the dominant buyer of silver, and its demand drew the Americas, Europe, and Asia into one trading world."`
+Flynn and Giráldez argue that trade became global only when every heavily populated continent was exchanging goods with the others on a regular basis, directly or through intermediaries, and on a scale large enough to change each of the economies involved. They date that moment to 1571, the year the Spanish founded Manila. In their view China's demand for silver, the largest in the world, was what pulled the Americas, Europe, and Asia into a single trading system.`
 
 const SRC_RIGHTS = `**Source 1**
 
 "Men are born and remain free and equal in rights. Social distinctions may be founded only upon the general good."
-— Declaration of the Rights of Man and of the Citizen, France, 1789, Article 1
+— Declaration of the Rights of Man and of the Citizen, France, 1789, Article 1 (English translation by J. H. Robinson, 1906)
 
 **Source 2**
 
-"Woman is born free and lives equal to man in her rights. Social distinctions can be based only on the common utility."
-— Olympe de Gouges, Declaration of the Rights of Woman and of the Female Citizen, 1791, Article 1`
+Summary of Olympe de Gouges, Declaration of the Rights of Woman and of the Female Citizen, 1791, Article 1
+
+De Gouges rewrote the first article of the 1789 Declaration so that it named women. Her version states that woman is born free and remains the equal of man in rights, and that social distinctions can rest only on what is useful to all.`
 
 const SRC_INDUSTRY = `**Source 1**
 
@@ -116,8 +118,9 @@ The print shows the Meiji emperor, dressed in a Western-style military uniform, 
 
 const SRC_EMPIRE = `**Source 1**
 
-"We must say openly that indeed the higher races have a right over the lower races. … I repeat, that the superior races have a right because they have a duty. They have the duty to civilize the inferior races."
-— Jules Ferry, speech to the French Chamber of Deputies, 28 July 1885
+Summary of a speech by Jules Ferry to the French Chamber of Deputies, 28 July 1885
+
+Ferry, a former prime minister defending colonial expansion, told the deputies that it had to be said openly that what he called the superior races had a right over the inferior races. He explained that this right came from a duty: the duty, as he saw it, to civilize those he ranked below them.
 
 **Source 2**
 
@@ -372,7 +375,7 @@ export const MCQS: MCQItem[] = [
     ],
     correctAnswer: 0,
     explanation:
-      'Busbecq ends by saying that in Europe "everything depends on birth," using Ottoman practice as a mirror to criticize his own society. The warning about poorly trained officials reverses his argument, which praises Ottoman officials as chosen for merit.',
+      'Busbecq ends by saying that in Europe "birth is the standard for everything," using Ottoman practice as a mirror to criticize his own society. The warning about poorly trained officials reverses his argument, which praises Ottoman officials as chosen for merit.',
     topic: 'unit-3-land-based-empires',
   },
   {

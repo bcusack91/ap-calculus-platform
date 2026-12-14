@@ -52,8 +52,8 @@ export const SAQS: SAQItem[] = [
     type: 'saq',
     topic: 'unit-7-decolonization',
     prompt:
-      '"\'All men are created equal. They are endowed by their Creator with certain inalienable rights; among these are Life, Liberty, and the pursuit of Happiness.\' This immortal statement was made in the Declaration of Independence of the United States of America in 1776. In a broader sense, this means: All the peoples on the earth are equal from birth, all the peoples have a right to live, to be happy and free. . . . Nevertheless, for more than eighty years, the French imperialists, abusing the standard of Liberty, Equality, and Fraternity, have violated our Fatherland and oppressed our fellow-citizens."\n' +
-      '— Hồ Chí Minh, Declaration of Independence of the Democratic Republic of Vietnam, read in Hanoi, September 2, 1945 (English translation)',
+      'Summary of Hồ Chí Minh, Declaration of Independence of the Democratic Republic of Vietnam, read in Hanoi, September 2, 1945\n\n' +
+      'Hồ opens by quoting the statement in the U.S. Declaration of Independence of 1776 that all men are created equal and have rights to life, liberty, and the pursuit of happiness. He says that, read broadly, this means every people on earth is born equal and has the right to live, to be happy, and to be free. He then charges that for more than eighty years the French, while claiming to stand for liberty, equality, and fraternity, have violated Vietnam and oppressed its people.',
     parts: [
       {
         letter: 'a',
@@ -193,9 +193,9 @@ export const DBQ: DBQItem = {
     {
       number: 7,
       source:
-        'Source: Pope Leo XIII, Rerum Novarum ("Of New Things"), an encyclical (letter to Catholic bishops worldwide) on the condition of the working classes, 1891 (English translation).',
+        'Source: Pope Leo XIII, Rerum Novarum ("Of New Things"), an encyclical (letter to Catholic bishops worldwide) on the condition of the working classes, 1891 (English translation printed in The Great Encyclical Letters of Pope Leo XIII, 1903).',
       content:
-        '"[T]he hiring of labor and the conduct of trade are concentrated in the hands of comparatively few; so that a small number of very rich men have been able to lay upon the teeming masses of the laboring poor a yoke little better than that of slavery itself."',
+        '"To this must be added the custom of working by contract, and the concentration of so many branches of trade in the hands of a few individuals; so that a small number of very rich men have been able to lay upon the teeming masses of the laboring poor a yoke little better than that of slavery itself."',
     },
   ],
   rubric: [

@@ -473,7 +473,7 @@ Read this stanza, then answer with one word each, lowercase.
 |--------|------------|---------|
 | **Metaphor** | one thing *is* another (no "like"/"as") | "Hope is the thing with feathers" |
 | **Simile** | comparison *using* "like" or "as" | "O my love is like a red, red rose" |
-| **Personification** | human qualities given to nonhuman things | "Because I could not stop for Death — / He kindly stopped for me" |
+| **Personification** | human qualities given to nonhuman things | "Because I could not stop for Death, / He kindly stopped for me" |
 | **Metonymy** | a thing named by something associated with it | "the **crown** ruled" (= the monarchy) |
 | **Synecdoche** | a part stands for the whole (or vice versa) | "all hands on deck" (= sailors) |
 | **Apostrophe** | direct address to an absent/abstract/dead thing | "Death, be not proud" |
@@ -551,7 +551,7 @@ Read this stanza, then answer with one word each, lowercase.
 
 Type the single best term (one word, lowercase) for the figure of speech in each quotation.
 
-**1)** "Because I could not stop for Death — / He kindly stopped for me" → Death is given human behavior. Figure = ?
+**1)** "Because I could not stop for Death, / He kindly stopped for me" → Death is given human behavior. Figure = ?
 **2)** "She is as fierce as a cornered lioness." Figure = ?  *(it uses "as")*`,
         exercise: {
           boxes: 2,

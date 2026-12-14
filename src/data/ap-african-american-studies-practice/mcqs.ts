@@ -19,10 +19,10 @@ const CATALAN_ATLAS =
   'The following describes part of the Catalan Atlas, a world map made on the Mediterranean island of Majorca around 1375 for European readers.\n\nIn the West African section, the mapmaker drew a crowned Black ruler seated on a throne, holding a gold nugget in one hand and a scepter in the other. A veiled rider on a camel approaches him from the north. The caption names the ruler as the lord of Mali and calls him the richest and most noble king in the region because of the abundance of gold gathered in his land.'
 
 const LEO_AFRICANUS =
-  '"Here are great store of doctors, judges, priests, and other learned men, that are bountifully maintained at the king\'s cost and charges. And hither are brought diverse manuscripts or written books out of Barbary, which are sold for more money than any other merchandise."\n— Leo Africanus (al-Hasan al-Wazzan), describing Timbuktu, which he visited in the early 1500s (English translation, 1600). "Barbary" refers to North Africa.'
+  '"Here are great store of doctors, judges, priests, and other learned men, that are bountifully maintained at the king\'s cost and charges. And hither are brought diverse manuscripts or written books out of Barbary, which are sold for more money than any other merchandise."\n— Leo Africanus (al-Hasan al-Wazzan), describing Timbuktu, which he visited in the early 1500s (English translation by John Pory, 1600, spelling modernized). "Barbary" refers to North Africa.'
 
 const AFONSO_LETTER =
-  '"Each day the traders are kidnapping our people—children of this country, sons of our nobles and vassals, even people of our own family. . . . This corruption and depravity are so widespread that our land is entirely depopulated. . . . We need in this kingdom only priests and schoolteachers, and no merchandise, unless it is wine and flour for Mass. . . . It is our wish that this Kingdom not be a place for the trade or transport of slaves."\n— Afonso I (Nzinga Mbemba), king of Kongo, letter to King João III of Portugal, 1526 (translated)'
+  'Summary of a letter from Afonso I (Nzinga Mbemba), king of Kongo, to King João III of Portugal, 1526\n\nAfonso, a Catholic king writing in Portuguese to a fellow monarch, complains that Portuguese merchants are seizing free people of Kongo every day, including the sons of nobles and members of the royal family, and that the kingdom is losing its population as a result. He says that Kongo needs nothing from Portugal except priests, schoolteachers, and wine and flour for Mass, and he asks João to forbid his subjects to trade in slaves in Kongo or to ship them out of it.'
 
 const IDIA_MASK =
   'The following describes an ivory pendant mask carved in the Kingdom of Benin, in present-day Nigeria, in the early 1500s.\n\nThe face is identified as Idia, mother of the Oba (king) Esigie. She was honored for helping her son secure the throne and for the military and spiritual support she gave during his wars. The Oba wore such pendants at the hip during royal ceremonies. Above the face, the crown is carved with small heads of bearded Portuguese men.'
@@ -55,13 +55,13 @@ const HUGHES_RIVERS =
   'I\'ve known rivers:\nI\'ve known rivers ancient as the world and older than the flow of human blood in human veins.\n\nMy soul has grown deep like the rivers.\n\nI bathed in the Euphrates when dawns were young.\nI built my hut near the Congo and it lulled me to sleep.\nI looked upon the Nile and raised the pyramids above it.\nI heard the singing of the Mississippi when Abe Lincoln went down to New Orleans, and I\'ve seen its muddy bosom turn all golden in the sunset.\n— Langston Hughes, "The Negro Speaks of Rivers," published in The Crisis, 1921'
 
 const KING_BIRMINGHAM =
-  '"Nonviolent direct action seeks to create such a crisis and foster such a tension that a community which has constantly refused to negotiate is forced to confront the issue. . . .\n\nI must confess that over the past few years I have been gravely disappointed with the white moderate. I have almost reached the regrettable conclusion that the Negro\'s great stumbling block in his stride toward freedom is not the White Citizen\'s Counciler or the Ku Klux Klanner, but the white moderate, who is more devoted to \'order\' than to justice."\n— Martin Luther King Jr., "Letter from Birmingham Jail," 1963'
+  'Summary of Martin Luther King Jr., "Letter from Birmingham Jail," 1963\n\nWriting from a jail cell after his arrest in Birmingham, Alabama, King explains that nonviolent direct action is meant to produce a crisis: it builds so much tension that a community which has always refused to negotiate can no longer avoid the issue.\n\nHe then admits that he has become deeply disappointed with white moderates. He has nearly concluded that the greatest obstacle to Black freedom is not the member of the White Citizens\' Council or of the Ku Klux Klan but the moderate who cares more about order than about justice.'
 
 const HAMER_TESTIMONY =
-  'In August 1964 Fannie Lou Hamer, a former sharecropper and a field secretary for the Student Nonviolent Coordinating Committee (SNCC), testified before the Credentials Committee of the Democratic National Convention. She described being forced off the plantation where she worked after she tried to register to vote in Mississippi, and later being jailed and beaten.\n\n"All of this is on account of we want to register, to become first-class citizens, and if the Freedom Democratic Party is not seated now, I question America. Is this America, the land of the free and the home of the brave, where we have to sleep with our telephones off of the hooks because our lives be threatened daily, because we want to live as decent human beings, in America?"'
+  'Summary of testimony by Fannie Lou Hamer, August 1964\n\nIn August 1964 Fannie Lou Hamer, a former sharecropper and a field secretary for the Student Nonviolent Coordinating Committee (SNCC), testified before the Credentials Committee of the Democratic National Convention. She described being forced off the plantation where she worked after she tried to register to vote in Mississippi, and later being jailed and beaten.\n\nSumming up, Hamer told the committee that the violence had one cause: Black Mississippians wanted to register to vote and be treated as first-class citizens. She warned that if the Freedom Democratic Party\'s delegates were not seated she would doubt the country itself, and she asked how a nation that calls itself free could be one where people who only wanted to live decently received daily threats on their lives.'
 
 const COMBAHEE =
-  '"We are actively committed to struggling against racial, sexual, heterosexual, and class oppression, and see as our particular task the development of integrated analysis and practice based upon the fact that the major systems of oppression are interlocking. . . . We realize that the only people who care enough about us to work consistently for our liberation are us."\n— Combahee River Collective Statement, 1977'
+  'Summary of the Combahee River Collective Statement, 1977\n\nThe Collective, a group of Black feminists in Boston, states that its members are committed to fighting racial, sexual, heterosexual, and class oppression at the same time. Because these major systems of oppression are bound up with one another, the group sees its particular task as building an analysis and a practice that deal with all of them together. The members add that no one else cares enough about Black women to work steadily for their liberation, so they must do that work themselves.'
 
 export const MCQS: MCQItem[] = [
   /* ===== UNIT 1: Origins of the African Diaspora (13) ===== */
@@ -827,7 +827,7 @@ export const MCQS: MCQItem[] = [
     type: 'mcq',
     topic: 'unit-4',
     stimulus: KING_BIRMINGHAM,
-    question: 'According to the excerpt, the purpose of creating tension through direct action was to',
+    question: 'According to the summary, the purpose of creating tension through direct action was to',
     options: [
       'provoke violent arrests that would justify armed self-defense by Black residents.',
       'persuade the federal government to send troops to take control of the city.',
@@ -836,13 +836,13 @@ export const MCQS: MCQItem[] = [
     ],
     correctAnswer: 3,
     explanation:
-      'King says direct action creates a crisis so that "a community which has constantly refused to negotiate is forced to confront the issue." He criticizes white moderates for preferring order over justice, so he is not claiming segregation would collapse on its own.',
+      'King says direct action creates a crisis so that a community which has refused to negotiate has to face the issue. He criticizes white moderates for preferring order over justice, so he is not claiming segregation would collapse on its own.',
   },
   {
     type: 'mcq',
     topic: 'unit-4',
     stimulus: KING_BIRMINGHAM,
-    question: 'Later in the 1960s, advocates of Black Power, a slogan Stokely Carmichael popularized in 1966, differed from the approach in the excerpt chiefly by',
+    question: 'Later in the 1960s, advocates of Black Power, a slogan Stokely Carmichael popularized in 1966, differed from the approach in the summary chiefly by',
     options: [
       'emphasizing interracial coalitions, federal legislation, and appeals to white moderates.',
       'emphasizing court cases, lobbying, and patience with gradual change in the Southern states.',
@@ -902,7 +902,7 @@ export const MCQS: MCQItem[] = [
     type: 'mcq',
     topic: 'unit-4',
     stimulus: COMBAHEE,
-    question: 'The main argument of the excerpt is that',
+    question: 'The main argument of the statement is that',
     options: [
       'racism should be challenged first, since gains against it would end sexism and class oppression.',
       'class oppression is the root of racism, sexism, and homophobia, so labor organizing should come first.',

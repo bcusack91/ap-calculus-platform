@@ -494,7 +494,7 @@ The CED singles out two policy fights that ran through the 1990s: "the scope of 
 | Debate | What happened | Why it matters |
 |--------|---------------|----------------|
 | **Welfare reform (1996)** | The Personal Responsibility and Work Opportunity Reconciliation Act replaced AFDC with time-limited, block-granted aid (TANF) tied to work requirements | Conservatives had long argued that welfare discouraged work; a Democratic president signing the law showed how far the debate had moved |
-| **Programs that survived** | Social Security and Medicare stayed popular and largely intact | Efforts to shrink government "met with inertia and liberal opposition, as many programs remained popular with voters" (KC-9.1.I.B) |
+| **Programs that survived** | Social Security and Medicare stayed popular and largely intact | Efforts to shrink government ran into inertia and liberal opposition, because many programs stayed popular with voters (KC-9.1.I.B) |
 | **NAFTA (1994)** | Business groups and most economists backed it; labor unions and many Democrats opposed it, fearing factory jobs would move to Mexico | Free trade split both parties and became a lasting fault line |
 
 > 💡 **The pattern:** Period 9 conservatives won some battles over the size of government, but popular entitlement programs proved very hard to cut.`,
@@ -599,7 +599,7 @@ The response reshaped American government and foreign policy:
                 'Whether to cut defense spending in order to balance the federal budget',
               ],
               correctAnswer: 1,
-              explanation: 'Expanded surveillance and indefinite detention prompted the debate the CED names: the war on terrorism "sought to improve security within the United States but also raised questions about the protection of civil liberties and human rights" (KC-9.3.II.B). The other debates were not what these measures provoked.',
+              explanation: 'Expanded surveillance and indefinite detention prompted the debate the CED names: the war on terrorism aimed to make the United States more secure, but it also raised questions about protecting civil liberties and human rights (KC-9.3.II.B). The other debates were not what these measures provoked.',
             },
           ],
         },

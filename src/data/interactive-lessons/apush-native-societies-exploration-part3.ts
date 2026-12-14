@@ -86,11 +86,11 @@ Hernán Cortés landed on the Gulf coast of Mexico in 1519 with roughly 500 sold
       content: `
 ## Source Study: The Requerimiento (1513)
 
-The Spanish Crown ordered conquistadors to read a legal declaration, the **Requerimiento** ("requirement"), before making war on Native peoples. Written by the jurist Juan López de Palacios Rubios, it summarized Christian history, asserted that the Pope had granted the Americas to the monarchs of Castile, and demanded submission. Its closing threat reads, in a common English translation:
+The Spanish Crown ordered conquistadors to read a legal declaration, the **Requerimiento** ("requirement"), before making war on Native peoples. Written by the jurist Juan López de Palacios Rubios, it summarized Christian history, asserted that the Pope had granted the Americas to the monarchs of Castile, and demanded submission. Its closing threat reads, in a nineteenth-century English translation:
 
-> "But if you do not do this, and maliciously make delay in it, I certify to you that, with the help of God, we shall powerfully enter into your country, and shall make war against you in all ways and manners that we can, and shall subject you to the yoke and obedience of the Church and of their Highnesses."
+> "But, if you do not do this, and maliciously make delay in it, I certify to you that, with the help of God, we shall powerfully enter into your country, and shall make war against you in all ways and manners that we can, and shall subject you to the yoke and obedience of the Church and of their Highnesses."
 >
-> — The Requerimiento, 1513 (English translation; wording varies slightly between editions)
+> — The Requerimiento, 1513 (English translation by Arthur Helps, *The Spanish Conquest in America*, 1855)
 
 ### HIPP Walkthrough
 
@@ -117,7 +117,7 @@ The Spanish Crown ordered conquistadors to read a legal declaration, the **Reque
 
 > "...we shall powerfully enter into your country, and shall make war against you in all ways and manners that we can, and shall subject you to the yoke and obedience of the Church and of their Highnesses."
 >
-> — The Requerimiento, 1513 (English translation)
+> — The Requerimiento, 1513 (English translation by Arthur Helps, 1855)
       `,
       exercise: {
         questions: [

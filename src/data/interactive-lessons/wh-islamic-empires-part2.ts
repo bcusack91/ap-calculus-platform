@@ -68,8 +68,8 @@ The label comes from twentieth-century historians **Marshall Hodgson** and **Wil
 - **Artillery and navy:** the state cast its own cannon and, under admirals such as Hayreddin Barbarossa, built a Mediterranean fleet.
 
 ### A Source on 1453
-> "The stone, borne with tremendous force and velocity, hit the wall, which it immediately shook and knocked down."
-> — *Adapted from* Kritovoulos, a Greek official who served Mehmed II, *History of Mehmed the Conqueror* (c. 1467)
+> Kritovoulos reports that a stone ball fired by one of the great cannons struck the city wall with enormous force and speed, shook it and brought it down.
+> — *Summary of a passage in* Kritovoulos, a Greek official who served Mehmed II, *History of Mehmed the Conqueror* (c. 1467)
 
 **Sourcing note:** Kritovoulos wrote for the conqueror. His praise of Ottoman power reflects his **purpose and audience**, yet the military detail agrees with other accounts of the siege.
 `
@@ -137,10 +137,10 @@ The label comes from twentieth-century historians **Marshall Hodgson** and **Wil
 - **1680s:** Aurangzeb conquers the **Deccan** sultanates of Bijapur (1686) and Golconda (1687), bringing the empire to its greatest extent.
 
 ### A Source on 1526
-> "Following the custom of Rum, we joined the carts together with chains and ox-hide ropes. Between each pair of carts, matchlockmen stood behind shields to fire."
-> — *Adapted from* Babur, *Baburnama* (memoir, written c. 1520s), describing his preparations at Panipat
+> "...these carts should be joined together in Ottoman fashion, but using ropes of raw hide instead of chains, and that between every two carts 5 or 6 mantelets should be fixed, behind which the matchlockmen were to stand to fire."
+> — Babur, *Baburnama* (memoir, written c. 1520s), describing the order he gave before Panipat (English translation by A. S. Beveridge, 1922)
 
-"Rum" here means the Ottoman lands. Babur is crediting the cart-and-gun tactic to Ottoman practice, and Ottoman gunners served in his army.
+A mantelet is a movable shield. Babur is crediting the cart-and-gun tactic to Ottoman practice, and Ottoman gunners served in his army.
 `
     },
     {
@@ -152,7 +152,7 @@ The label comes from twentieth-century historians **Marshall Hodgson** and **Wil
       exercise: {
         questions: [
           {
-            question: "Babur's description of chained carts and matchlockmen at Panipat best illustrates which broader development?",
+            question: "Babur's description of linked carts and matchlockmen at Panipat best illustrates which broader development?",
             options: [
               "Gunpowder tactics spreading among Islamic states",
               "The decline of firearms in favor of elephant warfare",
@@ -160,7 +160,7 @@ The label comes from twentieth-century historians **Marshall Hodgson** and **Wil
               "The Mughal reliance on naval power to invade India"
             ],
             correctAnswer: 0,
-            explanation: "Babur credits the tactic to Rum, the Ottoman lands, so the passage shows military technology and methods moving between Islamic empires. It says nothing about Europeans, ships or a turn away from guns."
+            explanation: "Babur credits the tactic to the Ottomans, so the passage shows military technology and methods moving between Islamic empires. It says nothing about Europeans, ships or a turn away from guns."
           },
           {
             question: "Why did Shah Abbas I create a corps of ghulam soldiers?",

@@ -44,7 +44,7 @@ When the two differ, the gap is itself a choice you can analyze.
 | **Ellipsis (time gap)** | A stretch of story time skipped entirely | "Two years passed." |
 | **Narrating present** | The moment from which a retrospective narrator tells the story | A diarist writing on the night after the events |
 
-One famous opening sentence uses both moves at once: "Many years later, as he faced the firing squad, Colonel Aureliano Buendía was to remember that distant afternoon when his father took him to discover ice." (Gabriel García Márquez, *One Hundred Years of Solitude*, 1967, tr. Gregory Rabassa, 1970.) The sentence leaps ahead to the firing squad, then back to the afternoon with the ice, before the novel has properly begun.
+One famous opening sentence uses both moves at once. Gabriel García Márquez's *One Hundred Years of Solitude* (1967) begins with a colonel standing before a firing squad, many years in the story's future, and remembering a childhood afternoon when his father first showed him ice. (The novel is still under copyright, so the sentence is summarized here and not quoted.) The sentence leaps ahead to the firing squad, then back to the afternoon with the ice, before the novel has properly begun.
 `
     },
     {
@@ -170,7 +170,7 @@ William Faulkner's *The Sound and the Fury* (1929; public domain in the United S
             options: ['analepsis', 'prolepsis', 'ellipsis', 'in medias res']
           },
           {
-            label: `"Many years later, as he faced the firing squad, Colonel Aureliano Buendía was to remember...": the first clause is ___`,
+            label: `A novel's first sentence shows a colonel facing a firing squad many years in the future, then turns to his childhood. The leap ahead to the firing squad is ___`,
             options: ['prolepsis', 'analepsis', 'ellipsis', 'narrating present']
           },
           {
@@ -182,7 +182,7 @@ William Faulkner's *The Sound and the Fury* (1929; public domain in the United S
         hint1: 'The story moves from the present back into childhood.',
         hint2: 'The sentence leaps forward to a moment that has not happened yet in the story.',
         hint3: 'The poem starts with the war already long under way.',
-        explanation: 'Caddy freeing Benjy is a move back in time (analepsis); "Many years later... was to remember" leaps ahead (prolepsis); and beginning in the war\'s tenth year starts the story in the middle of things (in medias res).'
+        explanation: 'Caddy freeing Benjy is a move back in time (analepsis); the jump to the firing squad leaps ahead (prolepsis); and beginning in the war\'s tenth year starts the story in the middle of things (in medias res).'
       }
     },
     {

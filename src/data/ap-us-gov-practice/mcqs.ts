@@ -526,7 +526,7 @@ export const MCQS: MCQItem[] = [
     type: 'mcq',
     topic: 'unit-3-civil-liberties-rights',
     stimulus:
-      '"One has not only a legal but a moral responsibility to obey just laws. Conversely, one has a moral responsibility to disobey unjust laws. ... One who breaks an unjust law must do so openly, lovingly, and with a willingness to accept the penalty."\n— Martin Luther King Jr., "Letter from a Birmingham Jail" (1963)',
+      'Summary of a passage from Martin Luther King Jr., "Letter from a Birmingham Jail" (1963): King writes that people have a moral duty, not only a legal one, to obey laws that are just, and an equal moral duty to disobey laws that are unjust. A person who breaks an unjust law, he adds, must do it in the open, without hatred, and must be willing to accept the punishment.',
     question: 'King\'s argument in the passage most directly supports which approach to securing civil rights?',
     options: [
       'Litigation in federal court as the only proper way to win civil rights.',

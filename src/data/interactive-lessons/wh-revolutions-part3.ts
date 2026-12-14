@@ -40,7 +40,7 @@ export const whRevolutionsPart3Data = {
               'Bismarck opposed German unification and accepted it only after the Kaiser forced him to act in 1871',
             ],
             correctAnswer: 0,
-            explanation: 'Bismarck\'s "blood and iron" approach is AP\'s definitive contrast with liberal nationalism: the Frankfurt Parliament (1848-1849) tried to unify Germany through constitutional deliberation and popular legitimacy — and failed because it had no military force. Bismarck unified Germany through three wars (against Denmark 1864; Austria 1866; France 1870-71) that Prussia won by military superiority. "The great questions of the day are not decided by speeches and majority votes but by blood and iron" (Bismarck, 1862) was not rhetoric — it was his strategy.'
+            explanation: 'Bismarck\'s "blood and iron" approach is AP\'s definitive contrast with liberal nationalism: the Frankfurt Parliament (1848-1849) tried to unify Germany through constitutional deliberation and popular legitimacy — and failed because it had no military force. Bismarck unified Germany through three wars (against Denmark 1864; Austria 1866; France 1870-71) that Prussia won by military superiority. The claim Bismarck made in 1862, that the great questions of the day would be settled by "blood and iron" and not by speeches and majority votes, was not rhetoric — it was his strategy.'
           }
         ]
       }

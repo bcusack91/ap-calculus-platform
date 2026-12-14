@@ -291,9 +291,7 @@ For a program that *recommends a movie based on the user's chosen genre*, sort e
         type: 'text' as const,
         content: `## Written Response 1: Program Design, Function, and Purpose
 
-On exam day, Written Response 1 asks about your program's design, function, and purpose. A sample prompt from the CED:
-
-> *Identify an expected user of your program. Describe one way your program's design meets the needs of this user.*
+On exam day, Written Response 1 asks about your program's design, function, and purpose. The sample prompt in the CED has two parts: you name someone you expect to use your program, and you describe one way the program's design meets that person's needs.
 
 To earn the point, **name a user** and **connect a specific design choice to that user's need** — and the description must be accurate for your program. For the water-tracker: "A student athlete who forgets to drink water. The program shows a warning in red when the running total is below the daily goal, so the user notices right away."
 
@@ -795,7 +793,7 @@ The PPR procedure needs **all three** constructs. The most common near-miss is a
         type: 'text' as const,
         content: `## The Four Prompt Categories
 
-| Prompt | Category | Sample prompt from the CED |
+| Prompt | Category | What the CED's sample prompt asks (in our words) |
 |--------|----------|----------------------------|
 | **WR 1** | Program Design, Function, and Purpose | Identify an expected user and describe one way your design meets that user's needs. |
 | **WR 2(a)** | Algorithm Development | For the first loop in your PPR procedure: how many times does its body run, and what condition or error would make it an infinite loop? |

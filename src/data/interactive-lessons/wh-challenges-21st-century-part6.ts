@@ -42,7 +42,7 @@ export const whChallenges21stCenturyPart6Data = {
 - **HIPP:** Adopted three years after World War II and the Holocaust; intended audience is the world's governments and peoples; purpose is to set a common standard of rights; point of view is a coalition of UN member states, drafted by a committee chaired by Eleanor Roosevelt. It was a declaration, not a binding treaty.
 
 > **2. Rachel Carson, Silent Spring (1962)**
-> "Over increasingly large areas of the United States, spring now comes unheralded by the return of the birds, and the early mornings are strangely silent where once they were filled with the beauty of bird song."
+> *Summary, not a quotation:* Carson describes an American spring gone quiet: across a growing share of the country the birds no longer come back, and mornings once full of birdsong are silent.
 
 - **HIPP:** Written by a marine biologist who had worked for the U.S. Fish and Wildlife Service, during the postwar boom in chemical pesticides such as DDT; intended audience is the American reading public; purpose is to warn that pesticides were poisoning wildlife and people; point of view is a scientist writing for non-scientists, attacked at the time by chemical companies.
       `
@@ -88,7 +88,7 @@ export const whChallenges21stCenturyPart6Data = {
 - **HIPP:** A UN commission chaired by Norwegian prime minister Gro Harlem Brundtland; intended audience is governments and international agencies; purpose is to reconcile economic growth in poorer countries with environmental protection; point of view is a body of officials from both rich and developing countries seeking a compromise. Its idea of "sustainable development" shaped the 1992 Rio Earth Summit.
 
 > **4. Declaration of Alma-Ata, Article I (International Conference on Primary Health Care, 1978)**
-> "The Conference strongly reaffirms that health, which is a state of complete physical, mental and social wellbeing, and not merely the absence of disease or infirmity, is a fundamental human right..."
+> *Summary, not a quotation:* The conference reaffirmed that health is a fundamental human right, and it described health as complete physical, mental and social wellbeing rather than simply the absence of disease.
 
 - **HIPP:** Adopted in 1978 at a conference in Alma-Ata (Soviet Kazakhstan) organized by the World Health Organization and UNICEF, a year after the last naturally occurring case of smallpox; intended audience is the world's governments and health workers; purpose is to commit states to "Health for All by the Year 2000" through basic primary care rather than only big hospitals; point of view is delegations from 134 governments, many of them newly independent states, so the text states broad goals that rich and poor countries alike could sign. Like the Universal Declaration, it set goals but did not bind states or fund them.
 

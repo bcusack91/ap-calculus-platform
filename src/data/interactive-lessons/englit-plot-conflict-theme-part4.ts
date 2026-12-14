@@ -63,7 +63,7 @@ On a Sunday walk she meets Madame Forestier, "still young, still beautiful, stil
 >
 > "Oh, my poor Mathilde! Why, my necklace was paste! It was worth at most only five hundred francs!"
 >
-> — Guy de Maupassant, "The Diamond Necklace," 1884 (in an early English translation)
+> — Guy de Maupassant, "The Diamond Necklace," 1884 (English translation by Albert M. C. McMaster, A. E. Henderson, Mme. Quesada and others, c. 1909)
 
 ### The Four Questions Applied
 

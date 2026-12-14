@@ -88,7 +88,7 @@ The discipline asks four signature questions every time:
       content: `
 ## 📌 The Spatial Perspective & Tobler's First Law
 
-> **"Everything is related to everything else, but near things are more related than distant things."** — Waldo Tobler, 1970
+> **All places are related to one another, but places that are close together are more strongly related than places that are far apart.** (Summary of the law the geographer Waldo Tobler stated in 1970)
 
 Tobler's First Law is the foundation of **spatial autocorrelation**: nearby places are usually more similar than far-apart places (housing prices, dialects, disease outbreaks, vegetation).
 

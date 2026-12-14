@@ -22,8 +22,8 @@ import type { MCQItem } from '@/components/FullLengthPracticeExam'
  *  15  Immigrant origins, 1880s vs 1900s (data)         P6 ×1, P7 ×2
  *  16  Wilson, war message (primary)                    P7 ×3
  *  17  F. D. Roosevelt, First Inaugural (primary)       P7 ×2
- *  18  Kennan, "The Sources of Soviet Conduct" (primary) P8 ×3
- *  19  King, "Letter from Birmingham Jail" (primary)    P8 ×3
+ *  18  Kennan, "The Sources of Soviet Conduct" (summary) P8 ×3
+ *  19  King, "Letter from Birmingham Jail" (summary)    P8 ×3
  *  20  Reagan, First Inaugural (primary)                P9 ×3
  *
  * Period totals follow the CED weightings: P1 3, P2 4, P3 8, P4 8, P5 8,
@@ -31,7 +31,7 @@ import type { MCQItem } from '@/components/FullLengthPracticeExam'
  */
 
 const DIAZ =
-  '"When we saw so many cities and villages built in the water and other great towns on dry land and that straight and level causeway going towards Mexico, we were amazed and said that it was like the enchantments they tell of in the legend of Amadis, on account of the great towers and cues and buildings rising from the water, and all built of masonry."\n\n— Bernal Díaz del Castillo, a soldier with Hernán Cortés, The True History of the Conquest of New Spain, written c. 1568, recalling the Spanish approach to the Mexica capital of Tenochtitlan in 1519 ("cues" were temples)'
+  '"When we saw so many cities and villages built in the water and other great towns on dry land and that straight and level causeway going towards Mexico, we were amazed and said that it was like the enchantments they tell of in the legend of Amadis, on account of the great towers and cues and buildings rising from the water, and all built of masonry."\n\n— Bernal Díaz del Castillo, a soldier with Hernán Cortés, The True History of the Conquest of New Spain, written c. 1568, English translation by A. P. Maudslay, 1910, recalling the Spanish approach to the Mexica capital of Tenochtitlan in 1519 ("cues" were temples)'
 
 const WINTHROP =
   '"For we must consider that we shall be as a city upon a hill. The eyes of all people are upon us. So that if we shall deal falsely with our God in this work we have undertaken . . . we shall be made a story and a by-word through the world."\n\n— John Winthrop, "A Model of Christian Charity," sermon delivered to colonists sailing to Massachusetts Bay, 1630'
@@ -82,10 +82,10 @@ const FDR_1933 =
   '"This great Nation will endure as it has endured, will revive and will prosper. So, first of all, let me assert my firm belief that the only thing we have to fear is fear itself . . . Our greatest primary task is to put people to work. This is no unsolvable problem if we face it wisely and courageously."\n\n— President Franklin D. Roosevelt, First Inaugural Address, March 4, 1933'
 
 const KENNAN =
-  '"In these circumstances it is clear that the main element of any United States policy toward the Soviet Union must be that of a long-term, patient but firm and vigilant containment of Russian expansive tendencies."\n\n— George F. Kennan, State Department official, writing as "X," "The Sources of Soviet Conduct," Foreign Affairs, July 1947'
+  'Summary of George F. Kennan, State Department official, writing as "X," "The Sources of Soviet Conduct," Foreign Affairs, July 1947: Kennan argues that Soviet leaders see the outside world as hostile and will keep pressing to expand their power wherever they meet no resistance, but that they are in no hurry and will pull back when they meet firm opposition. He concludes that the United States should therefore adopt a long-term policy of containment, meeting Soviet pressure patiently and firmly at each point where it appears, without bluster and without war.'
 
 const KING_1963 =
-  '"We know through painful experience that freedom is never voluntarily given by the oppressor; it must be demanded by the oppressed. Frankly, I have yet to engage in a direct-action campaign that was \'well timed\' in the view of those who have not suffered unduly from the disease of segregation."\n\n— Martin Luther King Jr., "Letter from Birmingham Jail," written while he was jailed for leading protests in Birmingham, Alabama, April 1963'
+  'Summary of Martin Luther King Jr., "Letter from Birmingham Jail," written while he was jailed for leading protests in Birmingham, Alabama, April 1963: King replies to white clergymen who had called the demonstrations badly timed. He writes that hard experience has taught him that those who hold power never hand over freedom of their own accord, so the people who are denied it have to demand it. He adds that he has never taken part in a direct-action campaign that seemed well timed to people who have not themselves suffered under segregation.'
 
 const REAGAN_1981 =
   '"In this present crisis, government is not the solution to our problem; government is the problem. . . . It is my intention to curb the size and influence of the Federal establishment."\n\n— President Ronald Reagan, First Inaugural Address, January 20, 1981'
@@ -853,7 +853,7 @@ export const MCQS: MCQItem[] = [
     ],
     correctAnswer: 2,
     explanation:
-      'King answers clergymen who called the Birmingham demonstrations "untimely," arguing that nonviolent direct action creates a crisis that forces negotiation. He rejects waiting for officials to act, insisting that freedom "must be demanded by the oppressed."',
+      'King answers clergymen who called the Birmingham demonstrations "untimely," arguing that nonviolent direct action creates a crisis that forces negotiation. He rejects waiting for officials to act, insisting that people who are denied freedom must demand it.',
     topic: 'period-8-1945-1980',
   },
   {

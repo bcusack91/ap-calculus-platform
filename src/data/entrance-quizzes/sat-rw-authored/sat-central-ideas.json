@@ -61,7 +61,7 @@
   },
   {
     "part": 3,
-    "question": "The following text is Christina Rossetti's 1872 poem \"Who Has Seen the Wind?\"\n\nWho has seen the wind? / Neither I nor you: / But when the leaves hang trembling, / The wind is passing through.\n\nWho has seen the wind? / Neither you nor I: / But when the trees bow down their heads, / The wind is passing by.\n\nWhich choice best states the main idea of the text?",
+    "question": "The following text is Christina Rossetti's 1872 poem \"Who Has Seen the Wind?\"\n\nWho has seen the wind? / Neither I nor you: / But when the leaves hang trembling / The wind is passing thro'.\n\nWho has seen the wind? / Neither you nor I: / But when the trees bow down their heads / The wind is passing by.\n\nWhich choice best states the main idea of the text?",
     "options": [
       "The speaker fears the harm that a strong wind can do to trees.",
       "The wind cannot be seen, but its effects show that it is there.",

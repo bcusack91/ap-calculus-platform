@@ -101,8 +101,8 @@ Ivan IV's dynasty died out in 1598. Famine, rival claimants and Polish and Swedi
 ### Serfdom Codified: The Ulozhenie (1649)
 Russia had a vast territory and few people. To keep peasants working the estates of the gentry who served in the army, the state gradually limited peasant movement. The **Law Code of 1649** (*Sobornoe Ulozhenie*) completed the process:
 
-> "...return those fugitive peasants, with their wives and children and all their movable property, to the lords from whom they fled, without any time limit."
-> (Adapted from the Law Code of 1649, chapter 11)
+> Chapter 11 orders that runaway peasants be handed back to the lords they fled from, together with their wives, their children and all their movable property, and it sets no time limit on the lord's claim.
+> (Summary of the Law Code of 1649, chapter 11)
 
 Peasants on gentry estates were now bound to the land and to their lords **hereditarily**. Western Europe was moving away from serfdom in this period; Russia moved toward it.
 

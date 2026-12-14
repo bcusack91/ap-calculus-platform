@@ -59,7 +59,7 @@ When constructing AP federalism arguments, draw on AP-required foundational docu
 | **Brutus No. 1 (Anti-Federalist, 1787)** | Argues that the proposed federal government will absorb state authority through Necessary and Proper + Supremacy; pro-state-authority argument |
 | **Articles of Confederation (1781-89)** | Constitutional precursor — illustrates the dangers of confederation without federal authority |
 | **U.S. Constitution + Bill of Rights** | Article I § 8 (federal authority); Article I § 10 (state prohibitions); Article IV (interstate); Article VI cl 2 (Supremacy); 10th Amendment (reserved); 14th Amendment (Federal limits on state action) |
-| **Letter from a Birmingham Jail (Dr. King, 1963)** | Implicit federalism argument — federal authority needed to overcome state resistance to civil rights; "We were able to make the conscience of the nation respond. There was a time when the church was very powerful . . . . We must use time creatively, in the knowledge that the time is always ripe to do right" |
+| **Letter from a Birmingham Jail (Dr. King, 1963)** | Implicit federalism argument — federal authority needed to overcome state resistance to civil rights; King appeals to the conscience of the whole nation, not only to Alabama, and argues that time must be used actively because it is always the right time to do what is right |
 
 ## AP Argumentative-Essay Structure for Federalism
 

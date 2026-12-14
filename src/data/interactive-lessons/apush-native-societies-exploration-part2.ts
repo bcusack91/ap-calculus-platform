@@ -107,7 +107,7 @@ The CED groups North American societies into regional patterns. For each one, le
 
 1. **Settled without farming.** Northwest coast and California peoples show that agriculture is not the only route to permanent villages. Salmon runs and acorn harvests (leached of bitter tannins and stored) gave them a reliable, storable food supply. Their societies developed hereditary rank, elaborate art, and the potlatch, a ceremonial distribution of goods that displayed and confirmed a family's status.
 
-2. **Mobile because of scarcity, not "backwardness."** The CED says societies "responded to the lack of natural resources in the Great Basin and the western Great Plains" by developing mobile lifestyles. Mobility was a rational adaptation: in a dry landscape, staying in one place meant exhausting the food within walking distance.
+2. **Mobile because of scarcity, not "backwardness."** The CED says societies in the Great Basin and the western Great Plains answered a shortage of natural resources by developing mobile lifestyles. Mobility was a rational adaptation: in a dry landscape, staying in one place meant exhausting the food within walking distance.
 
 ### The Mississippian Example in Detail
 

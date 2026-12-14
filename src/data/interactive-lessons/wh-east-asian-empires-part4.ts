@@ -146,11 +146,11 @@ Court nobles and clergy stood outside the scheme, and outcast groups were placed
 - The **Shimabara Rebellion (1637–1638)**: peasants in Shimabara and Amakusa, many of them Christian, rose against crushing taxes and persecution under the teenage leader **Amakusa Shirō**. The shogunate besieged them in Hara Castle and killed almost all of them; a Dutch ship fired on the castle at the shogunate's request.
 - Afterward, every household had to register with a Buddhist temple, and suspected Christians were forced to step on Christian images (*fumi-e*).
 
-### The 1635 Edict (Adapted)
-The shogunate's 1635 orders to the commissioners of Nagasaki said, in part:
+### The 1635 Edict (Summary)
+The shogunate's 1635 orders to the commissioners of Nagasaki, summarized in our own words:
 
-> "Japanese ships are strictly forbidden to leave for foreign countries. No Japanese is permitted to go abroad. If anyone attempts to do so secretly, he must be executed... If any Japanese returns from overseas after residing there, he must be put to death... If there is any place where the teachings of the priests are practiced, you must order a thorough investigation."
-> (Adapted from the 1635 edict to the Nagasaki commissioners)
+> The orders ban Japanese ships from sailing to foreign countries and ban Japanese people from travelling abroad. Anyone caught trying to leave in secret is to be put to death, and so is any Japanese who comes home after living overseas. The commissioners must also investigate thoroughly wherever the teaching of the Christian priests is reported.
+> (Summary of the 1635 edict to the Nagasaki commissioners)
 
 The **Portuguese were expelled in 1639**. The Dutch, who did not preach, were moved in **1641** to **Dejima**, a small artificial island in Nagasaki harbor, and their captain had to report world news to the shogunate.
 

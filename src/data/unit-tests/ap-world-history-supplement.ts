@@ -386,7 +386,7 @@ export const AP_WORLD_HISTORY_UNIT_SUPPLEMENT: UnitPoolQuestion[] = [
   {
     domain: 'cold-war-decolonization',
     topicSlug: 'wh-newly-independent-states',
-    question: '"Seek ye first the political kingdom and all other things will be added unto you." — Kwame Nkrumah, leader of Ghana\'s independence movement, 1950s\nWhich view of decolonization does this slogan best express?',
+    question: 'Kwame Nkrumah, leader of Ghana\'s independence movement in the 1950s, urged his followers to seek "the political kingdom" first and promised that everything else would then follow (paraphrase of his slogan).\nWhich view of decolonization does this slogan best express?',
     options: [
       'Economic development had to precede any demand for self-rule',
       'Winning control of the state would make other gains possible',

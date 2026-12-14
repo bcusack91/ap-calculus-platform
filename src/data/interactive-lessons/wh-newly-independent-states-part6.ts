@@ -37,7 +37,7 @@ export const whNewlyIndependentStatesPart6Data = {
 ## Document Bank
 
 > **1. Nehru: "Tryst with Destiny" (August 14–15, 1947)**
-> "At the stroke of the midnight hour, when the world sleeps, India will awake to life and freedom."
+> *Summary, not a quotation:* Nehru told the assembly that at midnight, while the rest of the world slept, India would wake to life and freedom.
 
 - **HIPP:** Speech delivered to the Constituent Assembly on the eve of Indian independence; intended audience is the Indian people AND the international community; purpose is to consecrate the founding moment; POV is the secular, modernist, English-educated Congress leadership.
 
@@ -47,7 +47,7 @@ export const whNewlyIndependentStatesPart6Data = {
 - **HIPP:** Speech in Alexandria announcing nationalization of the Suez Canal Company; intended audience is the Egyptian and Arab public AND the British and French governments; purpose is to assert Egyptian sovereignty against European interests; POV is Arab nationalist, anti-imperialist, pan-Arab.
 
 > **3. Nyerere: Arusha Declaration (February 1967)**
-> "Without good policies and good leadership, even the most fertile land does not benefit the people."
+> *Summary, not a quotation:* The declaration states that even the most fertile land does the people no good without sound policies and sound leadership.
 
 - **HIPP:** Joint statement of Tanzania\'s ruling party (TANU); intended audience is the Tanzanian people AND African socialists across the continent; purpose is to commit Tanzania to Ujamaa village socialism and self-reliance; POV is African socialist, post-independence single-party.
 
@@ -57,7 +57,7 @@ export const whNewlyIndependentStatesPart6Data = {
 - **HIPP:** Speech delivered on the day Khomeini returned from more than 14 years of exile (in Turkey, then Iraq, and from late 1978 near Paris); intended audience is the Iranian people AND Western governments; purpose is to consolidate religious-political authority and to denounce U.S. influence; POV is Shia clerical, anti-imperial, anti-monarchical.
 
 > **5. Mandela: Inaugural Address (May 10, 1994)**
-> "Never, never, and never again shall it be that this beautiful land will again experience the oppression of one by another."
+> *Summary, not a quotation:* Mandela vowed that South Africa would never again be a country in which one group oppressed another.
 
 - **HIPP:** Speech at the inauguration of Mandela as the first president elected in a multiracial South African vote; intended audience is the South African people, the African continent, and the global community; purpose is to formally end apartheid and to commit to reconciliation; POV is ANC, formerly imprisoned anti-apartheid leader.
 

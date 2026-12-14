@@ -59,8 +59,8 @@ Devshirme recruits were legally the sultan's slaves (*kul*), yet the most able r
 In the 1500s, **sipahi** cavalry were paid with **timars**. As muskets made salaried infantry more important, the state needed **cash**, so in the 1600s it shifted toward **tax farming** (*iltizam*). Tax farming raised money quickly, but it also handed local wealth and power to tax farmers.
 
 ### A European Observer
-> "In making appointments the Sultan pays no regard to any claims of wealth or rank... Those who hold the highest posts are very often the sons of shepherds or herdsmen. Among the Turks, honors and high positions are the rewards of ability and good service."
-> — *Adapted from* Ogier Ghiselin de Busbecq, Habsburg ambassador to Suleiman I, *Turkish Letters* (written 1555–1562)
+> "In making his appointments the Sultan pays no regard to any pretensions on the score of wealth or rank... Those who receive the highest offices from the Sultan are for the most part the sons of shepherds or herdsmen... Among the Turks, therefore, honours, high posts, and judgeships are the rewards of great ability and good service."
+> — Ogier Ghiselin de Busbecq, Habsburg ambassador to Suleiman I, *Turkish Letters* (written 1555–1562), English translation by C. T. Forster and F. H. B. Daniell (1881)
 
 **Sourcing (HIPP):**
 - **Historical situation:** the Habsburgs and Ottomans were rivals; Busbecq was negotiating a truce.

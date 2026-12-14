@@ -14,8 +14,7 @@ export const SAQS: SAQItem[] = [
       'SAQ 1 — Required. Use the passage to answer parts (a), (b), and (c).\n\n' +
       '"The American Revolution was, on its political side, a struggle for power between two systems of government — the older system of imperial control… and the newer system of self-government that had grown up in the colonies. The Revolution did not so much create the political institutions of the United States as it ratified institutions that had already developed in the colonies during the previous century and a half."\n' +
       '— Charles M. Andrews, historian, The Colonial Background of the American Revolution, 1924 (adapted)\n\n' +
-      '"The Revolution made America\'s society democratic. It made the interests and prosperity of ordinary people — their pursuits of happiness — the goal of society and government… It transformed monarchical Americans, taught to be subjects of a king, into republican citizens, conscious of their equal rights."\n' +
-      '— Gordon S. Wood, historian, The Radicalism of the American Revolution, 1991 (adapted)',
+      'Summary of the interpretation of historian Gordon S. Wood in The Radicalism of the American Revolution, 1991: Wood argues that the Revolution was a radical social change, not only a transfer of political power. In his view it broke down the old ties of rank and dependence that had bound colonial society, turned people who had been raised as subjects of a monarch into citizens who thought of themselves as equals, and made the well-being of ordinary people the main purpose of government. For Wood, this is what made American society democratic.',
     parts: [
       {
         letter: 'a',
@@ -221,9 +220,9 @@ export const DBQ: DBQItem = {
     {
       number: 5,
       source:
-        'Source: Martin Luther King Jr., "Letter from Birmingham Jail," April 16, 1963.',
+        'Source: Summary of Martin Luther King Jr., "Letter from Birmingham Jail," April 16, 1963.',
       content:
-        '"For years now I have heard the word \'Wait!\' It rings in the ear of every Negro with piercing familiarity. This \'Wait\' has almost always meant \'Never.\' We must come to see, with one of our distinguished jurists, that \'justice too long delayed is justice denied\'… I had hoped that the white moderate would understand that law and order exist for the purpose of establishing justice and that when they fail in this purpose they become the dangerously structured dams that block the flow of social progress."',
+        'Summary of the letter: Writing from a jail cell after his arrest for leading demonstrations against segregation in Birmingham, Alabama, King answers local white clergymen who had called the protests untimely. He says that Black Americans have been told to wait for years and that in practice waiting has nearly always meant never, so that justice put off for too long is justice refused. He adds that he is gravely disappointed in white moderates who value order above justice. Law and order, he argues, exist to produce justice, and when they fail to do so they hold back social progress instead of protecting it.',
     },
     {
       number: 6,
@@ -235,9 +234,9 @@ export const DBQ: DBQItem = {
     {
       number: 7,
       source:
-        'Source: Fannie Lou Hamer, testimony before the Credentials Committee of the Democratic National Convention on behalf of the Mississippi Freedom Democratic Party, August 22, 1964.',
+        'Source: Summary of Fannie Lou Hamer, testimony before the Credentials Committee of the Democratic National Convention on behalf of the Mississippi Freedom Democratic Party, August 22, 1964.',
       content:
-        '"All of this is on account of we want to register, to become first-class citizens. And if the Freedom Democratic Party is not seated now, I question America. Is this America, the land of the free and the home of the brave, where we have to sleep with our telephones off the hooks because our lives be threatened daily, because we want to live as decent human beings, in America?"',
+        'Summary of the testimony: Hamer, a Black sharecropper from Mississippi, tells the committee, in a hearing carried on national television, what happened to her after she tried to register to vote: she was forced off the plantation where she had worked for 18 years, shots were fired into a house where she was staying, and she was arrested and badly beaten in a county jail. She says that all of this happened because Black Mississippians wanted to register and become first-class citizens. She ends by saying that if the Freedom Democratic Party delegation is not seated, she doubts whether the United States is truly the land of the free, since people who only want to live decently face daily threats to their lives.',
     },
   ],
   rubric: [

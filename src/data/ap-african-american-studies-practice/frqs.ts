@@ -62,7 +62,7 @@ Respond to all parts of the question. Use complete sentences.`,
 
 *Source: Jacob Lawrence, African American painter,* The Migration Series, *Panel 1, 1940–1941, casein tempera on hardboard.*
 
-**Image description:** A dense crowd of Black travelers, many carrying bags, bundles, and suitcases, presses toward three gateways at a railroad station. Above the gateways are the names of three destinations: CHICAGO, NEW YORK, and ST. LOUIS. The figures are painted in flat, simplified shapes and bold colors, and most face away from the viewer. Lawrence's original caption reads: "During the World War there was a great migration North by Southern Negroes."
+**Image description:** A dense crowd of Black travelers, many carrying bags, bundles, and suitcases, presses toward three gateways at a railroad station. Above the gateways are the names of three destinations: CHICAGO, NEW YORK, and ST. LOUIS. The figures are painted in flat, simplified shapes and bold colors, and most face away from the viewer. Lawrence's caption for the panel states that during the First World War a great many Black Southerners migrated to the North.
 
 Respond to all parts of the question. Use complete sentences.`,
     parts: [

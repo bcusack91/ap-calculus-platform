@@ -62,11 +62,11 @@ Most plots mix all four. The interpretive work lies in asking **which kind of li
       content: `
 ## Worked Example: The Chain in "The Diamond Necklace"
 
-Guy de Maupassant's story (1884) is quoted here in an early English translation. It opens with a woman who believes she has been misplaced by life:
+Guy de Maupassant's story (1884) is quoted here in the English translation by Albert M. C. McMaster, A. E. Henderson, Mme. Quesada and others, c. 1909. It opens with a woman who believes she has been misplaced by life:
 
 > The girl was one of those pretty and charming young creatures who sometimes are born, as if by a slip of fate, into a family of clerks.
 >
-> — Guy de Maupassant, "The Diamond Necklace," 1884
+> — Guy de Maupassant, "The Diamond Necklace," 1884 (English translation by Albert M. C. McMaster, A. E. Henderson, Mme. Quesada and others, c. 1909)
 
 Mathilde Loisel is married to "a little clerk of the Ministry of Public Instruction" and dreams of salons, silver and admirers. Here is the chain that follows, link by link.
 

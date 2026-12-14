@@ -41,7 +41,7 @@ export const AP_US_HISTORY_UNIT_SUPPLEMENT: UnitPoolQuestion[] = [
   {
     domain: 'period-1',
     topicSlug: 'apush-native-societies-exploration',
-    question: 'Bernal Díaz del Castillo, a soldier who served with Cortés, later wrote that he and his companions came to the Americas "to serve God and His Majesty, to give light to those who were in darkness, and to grow rich, as all men desire to do." Which motives for exploration does this passage best illustrate?',
+    question: 'Bernal Díaz del Castillo, a soldier who served with Cortés, later wrote that he and his companions came to the Americas to serve God and the king, to bring the Christian faith to peoples who did not have it, and to win the riches that all men want. Which motives for exploration does this passage best illustrate?',
     options: ['Religious conversion and personal wealth', 'Scientific curiosity and national pride', 'Escape from persecution and land for farming', 'Fur-trade alliances and missionary schools'],
     correctAnswer: 0,
     explanation: 'Díaz names spreading Christianity ("give light to those in darkness") and getting rich, the classic "God and gold" motives of Spanish conquest. Scientific curiosity was not his stated aim, escaping persecution describes later English Puritans, and fur-trade alliances describe the French approach in Canada.',

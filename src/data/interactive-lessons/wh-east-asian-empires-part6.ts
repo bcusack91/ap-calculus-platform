@@ -46,9 +46,9 @@ export const whEastAsianEmpiresPart6Data = {
       content: `
 **Stimulus Set 1** 🎯
 
-> "The entire kingdom is administered by the order of the learned, commonly known as the philosophers. The responsibility for the orderly management of the whole realm is wholly committed to their charge and care. The army, officers and soldiers alike, holds them in high respect and obeys them promptly... No one may rise to high office without first succeeding in the examinations in letters."
+> Ricci reports that the whole kingdom is governed by the class of the learned, whom Europeans called the philosophers, and that the running of the entire realm is placed in their hands. Even the army, he says, from officers to common soldiers, respects them and obeys them at once. No one can reach high office without first passing the examinations in letters.
 >
-> Adapted from the journals of Matteo Ricci, an Italian Jesuit who lived in China from 1582 until his death in 1610. The journals were edited and published in Latin by Nicolas Trigault in 1615.
+> Summary of a passage in the journals of Matteo Ricci, an Italian Jesuit who lived in China from 1582 until his death in 1610. The journals were edited and published in Latin by Nicolas Trigault in 1615.
       `,
       exercise: {
         questions: [
@@ -94,9 +94,9 @@ export const whEastAsianEmpiresPart6Data = {
       content: `
 **Stimulus Set 2** 🎯
 
-> "Henceforth, in accordance with this decree of the Sovereign, all court attendants, provincial service men, government officials of all ranks, military men, and all merchants of the leading guilds are to shave their beards and moustaches. If any of them do not wish to shave, a yearly tax is to be collected from them... Peasants who keep their beards are to pay a small fee each time they pass through the town gates."
+> The decree orders court attendants, provincial servicemen, officials of every rank, military men and the merchants of the leading guilds to shave off their beards and moustaches from now on. Anyone in these groups who refuses must pay a tax every year. Peasants who keep their beards must pay a small fee each time they enter a town through its gates.
 >
-> Adapted from Peter I's decree on the shaving of beards, Russia, January 1705.
+> Summary of Peter I's decree on the shaving of beards, Russia, January 1705.
       `,
       exercise: {
         questions: [

@@ -282,7 +282,7 @@ Type the single appeal each sentence relies on most. Use exactly one of: **ethos
 
 | Choice | Example | What it can do in an argument |
 |--------|---------|-------------------------------|
-| **Repeating the opening words** of successive clauses | "We shall fight on the beaches, we shall fight on the landing grounds…" (Churchill, 1940) | Holds one commitment steady while the details change, building momentum and resolve |
+| **Repeating the opening words** of successive clauses | "I will not equivocate—I will not excuse—I will not retreat a single inch…" (Garrison, 1831) | Holds one commitment steady while the details change, building momentum and resolve |
 | **Repeating the closing words** | "…government of the people, by the people, for the people…" (Lincoln, 1863) | Makes one idea the place every phrase lands, so it becomes the point the audience remembers |
 | **Parallel structure**: the same grammatical form across items | "To err is human; to forgive, divine." (Pope) | Presents ideas as equal or related, so the reader compares them |
 | **Contrast in parallel form**: opposed ideas in matching frames | "That’s one small step for man, one giant leap for mankind." (Armstrong, 1969) | Sharpens a difference, because the matching frame isolates the words that change |

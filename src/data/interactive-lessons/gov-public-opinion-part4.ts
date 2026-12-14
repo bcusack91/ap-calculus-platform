@@ -260,7 +260,7 @@ Trump 2024 victory partly attributed to:
           }
         ],
         correctAnswers: ['Determines issue salience and importance', 'Shapes how issues are interpreted/understood', 'Sets criteria voters use to evaluate'],
-        hint1: 'AGENDA-SETTING — McCombs + Shaw 1972 Chapel Hill Study; correlation between media coverage volume + public ranking of issue importance; "press may not be successful much of the time in telling people what to think, but it is stunningly successful in telling its readers what to think about" (Bernard Cohen 1963 originated phrase).',
+        hint1: 'AGENDA-SETTING — McCombs + Shaw 1972 Chapel Hill Study; correlation between media coverage volume + public ranking of issue importance; the press often fails to tell people what to think but is very good at telling them what to think about (the idea comes from Bernard Cohen, 1963).',
         hint2: 'FRAMING — Tversky + Kahneman 1981 prospect theory experimental research; media framing shapes interpretation (e.g., "tax relief for job creators" vs "tax cut for wealthy" — same policy different responses); episodic framing (individual stories) vs thematic framing (systemic analysis) shifts attribution of responsibility (Iyengar IS ANYONE RESPONSIBLE? 1991).',
         hint3: 'PRIMING — Iyengar + Kinder NEWS THAT MATTERS (1987); when media covers issue X heavily, voters use issue X as criterion to evaluate president + candidates; e.g., heavy Iraq coverage → Bush evaluated on Iraq performance → approval ratings reflect Iraq judgment; works alongside agenda-setting + framing to shape political evaluations.'
       }

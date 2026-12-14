@@ -49,7 +49,7 @@ export const whColdWarDecolonizationPart6Data = {
 - **HIPP:** Top-secret National Security Council planning document; intended audience is U.S. cabinet; purpose is to justify a massive U.S. military buildup; POV is U.S. national security state at the dawn of the hot Cold War.
 
 > **3. Khrushchev: "We Will Bury You" (November 1956, at the Polish Embassy in Moscow)**
-> "Whether you like it or not, history is on our side. We will bury you."
+> *Summary, not a quotation:* Khrushchev told the Western diplomats that history was on the Soviet side whether they liked it or not, and he ended with the boast that gives the speech its name.
 
 - **HIPP:** Soviet leader addressing Western diplomats during a tense moment after the Hungarian Revolution; intended audience is the Western diplomatic community AND the Soviet public; purpose is intimidation and ideological assertion; POV is Soviet confidence in 1950s industrial growth.
 

@@ -37,12 +37,12 @@ export const apushColonialSocietyConflictsPart6Data = {
 ## Document Bank
 
 > **1. Antonio de Otermín, letters and reports on the Pueblo Revolt (1680–1681)**
-> "...an Indian named Popé... persuaded the other Indians... to rise against the Spaniards." (adapted from Otermín's reports and the sworn declarations he collected)
+> Summary: Otermín and the witnesses he questioned under oath report that a Pueblo man named Popé convinced the other Pueblo peoples to rise together against the Spaniards. (Our summary of Otermín's reports and the sworn declarations he collected.)
 
 - **HIPP:** Spanish governor's account of the 1680 Pueblo Revolt in New Mexico, in which Pueblo nations led by Popé expelled Spanish colonists for over a decade; intended audience is the viceroy of New Spain and the Spanish Crown; purpose is to explain the colonial defeat and request resources to reconquer the province; POV is Spanish colonial governor seeking to attribute the revolt to a single charismatic leader rather than systematic missionary abuses, suppression of Pueblo religion, and forced labor.
 
 > **2. Increase Mather, *A Brief History of the Warr with the Indians in New-England* (1676)**
-> "God has allowed the heathen to rise against us as a judgment for our sins, so that we might repent and return to Him." (adapted summary of Mather's argument, not his exact words)
+> Summary: Mather argues that God has allowed the Native peoples to rise against New England as a judgment for the colonists' sins, so that the colonists will repent and return to Him. (Our summary of Mather's argument, not his exact words.)
 
 - **HIPP:** Puritan minister's published narrative of King Philip's War (1675–76) between New England colonists and the Wampanoag-Narragansett alliance led by Metacom (King Philip); intended audience is the New England Puritan community and the Crown; purpose is to interpret the war as a divine providential test of the Puritan covenant and justify the brutal suppression of Indigenous nations; POV is Puritan minister writing within the providential interpretive framework of New England covenantal theology.
 

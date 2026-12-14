@@ -187,7 +187,7 @@ The strong version names specific developments and connects them to the topic. T
 
 > "And when we saw so many cities and villages built in the water and other great towns on dry land and that straight and level causeway going towards Mexico, we were amazed and said that it was like the enchantments they tell of in the legend of Amadis, on account of the great towers and temples and buildings rising from the water, and all built of masonry."
 >
-> — Adapted from Bernal Díaz del Castillo, a soldier with Cortés, *The True History of the Conquest of New Spain*, written decades after 1519 (English translation)
+> — Adapted from Bernal Díaz del Castillo, a soldier with Cortés, *The True History of the Conquest of New Spain*, written decades after 1519 (English translation by A. P. Maudslay, 1910; "cues" replaced with "temples")
       `,
       exercise: {
         questions: [
