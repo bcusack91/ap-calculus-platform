@@ -1,0 +1,82 @@
+[
+ {
+  "topicSlug": "act-science-experimental-design-act",
+  "front": "A student chose watering amounts of 10, 20, 40 and 80 mL per day, used the same pot size for every plant, and recorded each plant's height after 3 weeks. Label each variable with the pick, record, keep test.",
+  "back": "Picked: watering amount, so it is independent. Recorded: height, so it is dependent. Kept: pot size, so it is controlled; a quantity named in the procedure but the same in every trial is never the independent variable."
+ },
+ {
+  "topicSlug": "act-science-experimental-design-act",
+  "front": "Dishes of seeds are sprayed with 0, 1, 2 or 4 g/L of salt, all at 22°C, and 19, 15, 9 and 2 seeds sprout. Which dish is the control, and what is the effect of 2 g/L of salt?",
+  "back": "The 0 g/L dish: the control is the one trial with none of the treatment. The 1 g/L dish is still a dose, and 22°C is a constant, not a control. A treatment's effect is its difference from the control: 19 − 9 = 10 fewer seeds sprouted."
+ },
+ {
+  "topicSlug": "act-science-experimental-design-act",
+  "front": "A pain drug is dissolved in a sweet syrup, and patients may feel better just because they expect to. What should the control group receive?",
+  "back": "The same syrup with no drug, looking identical: a placebo. The control must differ from the treated group only in the part being tested, so giving nothing at all is the wrong comparison."
+ },
+ {
+  "topicSlug": "act-science-experimental-design-act",
+  "front": "A stem asks 'Which question was the experiment designed to answer?' How do you build the answer, and which choices can be crossed out at once?",
+  "back": "Build it from your labels: how does the independent variable affect the dependent variable? Cross out any choice about a variable that was held constant, and any choice that reverses the two variables."
+ },
+ {
+  "topicSlug": "act-science-experimental-design-act",
+  "front": "A procedure says a student rinsed the probe between samples and zeroed the balance with the empty dish on it. How do you find the job of a step like this?",
+  "back": "Ask what would go wrong if the step were skipped: here, leftovers or the dish's mass would change the reading. A wrong choice often gives a true reason for a different step, such as why every sample was cut to the same size."
+ },
+ {
+  "topicSlug": "act-science-experimental-design-act",
+  "front": "In a study, the people scoring the results are not told which subjects got the treatment. What is this step called, and what does it prevent?",
+  "back": "Blinding. It keeps expectations from shaping the results, since a scorer who knows may judge the treated group differently without meaning to. It does not create a control group or assign subjects by chance."
+ },
+ {
+  "topicSlug": "act-science-experimental-design-act",
+  "front": "A student weighs an empty beaker, adds a sample, weighs it again, and reports the sample's mass. Which quantities were measured and which was calculated?",
+  "back": "The two balance readings were measured: read straight from an instrument. The sample's mass was calculated by subtracting. Anything found by subtracting or dividing (a change, a rate, a density) is calculated."
+ },
+ {
+  "topicSlug": "act-science-experimental-design-act",
+  "front": "A table lists four trials that each vary in surface, block mass and ramp angle. How do you pick the two trials that show the effect of surface alone?",
+  "back": "For each pair, list what differs. The right pair differs in surface only. A pair that differs in two variables is confounded, so either change could explain the result."
+ },
+ {
+  "topicSlug": "act-science-experimental-design-act",
+  "front": "Trial 3 used felt, a 400 g block and a 30° ramp. Which trial should be added to show the effect of ramp angle on felt with a 400 g block?",
+  "back": "Copy the existing trial and change only the variable asked about: felt, 400 g, and a new angle such as 40°. Changing a second variable at the same time would make the new comparison confounded."
+ },
+ {
+  "topicSlug": "act-science-experimental-design-act",
+  "front": "Brand A batteries were tested outdoors in the morning and Brand B indoors in the afternoon, and A lasted longer. Why can't the student conclude that A lasts longer?",
+  "back": "Place and time changed along with the brand, so they are confounding variables: either could explain the result. For 'Why can't the student conclude...?', the answer is the difference between the trials that is not the variable being tested. A big difference in results does not rescue an unfair test."
+ },
+ {
+  "topicSlug": "act-science-experimental-design-act",
+  "front": "Volunteers chose for themselves whether to take a vitamin, and the vitamin group had fewer colds. What is the flaw in this design, and what fixes it?",
+  "back": "The groups may have differed before the test began, since people who choose vitamins may already be healthier. Random assignment to the groups fixes it. A bigger dose or a longer study makes the result bigger, not fairer."
+ },
+ {
+  "topicSlug": "act-science-experimental-design-act",
+  "front": "To estimate how much the students at a school sleep, a researcher surveys only the members of the early-morning swim team. What is the flaw, and does surveying more swimmers fix it?",
+  "back": "Sampling bias: the sample comes from an unusual subset of the population. Surveying more swimmers does not help. The fix is to sample the whole school at random."
+ },
+ {
+  "topicSlug": "act-science-experimental-design-act",
+  "front": "A student's reaction time makes stopwatch readings run a little long or short, and the balance always reads 2 g high. Which of these errors does repeating trials and averaging reduce?",
+  "back": "Only the reaction-time scatter: random error goes both high and low, so averaging shrinks it. The balance's error is systematic, pushing every reading the same way, so averaging leaves it; fix the setup instead."
+ },
+ {
+  "topicSlug": "act-science-experimental-design-act",
+  "front": "Hot metal is dropped into water in an open cup, and some heat escapes to the air. Is the measured temperature rise of the water too big or too small, and does repeating help?",
+  "back": "Too small: the heat that escapes never reaches the water. This is a systematic error that pushes every trial the same way, so averaging does not cancel it. Find the direction by asking what the lost quantity would have added."
+ },
+ {
+  "topicSlug": "act-science-experimental-design-act",
+  "front": "A bridge must hold at least 5 kg and use no more than 60 sticks, and the goal is the lowest mass. Which is a criterion, which is a constraint, and how do you choose the best design?",
+  "back": "Holding 5 kg is a criterion (what it must achieve); 60 sticks is a constraint (a limit). Cross out every design that breaks a constraint or fails a criterion, then pick the lightest of the rest. The design that holds the most often breaks a limit."
+ },
+ {
+  "topicSlug": "act-science-experimental-design-act",
+  "front": "Prototype 1 failed a drop test. Prototype 2 had thicker foam and a new shell plastic, and it passed the same test. What can the engineers conclude, and how should they have redesigned?",
+  "back": "Neither change alone can get the credit, since two features changed at once. Change one feature per redesign, and test every prototype the same way."
+ }
+]

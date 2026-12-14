@@ -1,0 +1,82 @@
+[
+ {
+  "topicSlug": "act-science-evaluating-hypotheses-act",
+  "front": "A Science question gives a claim, a table and four choices: two begin 'Yes' and two begin 'No'. What are the four steps of the method?",
+  "back": "Turn the claim into a prediction of what the numbers should do, and check every row against it. Decide Yes or No and cross out the two choices with the wrong verdict. Of the two left, pick the one whose reason is true."
+ },
+ {
+  "topicSlug": "act-science-evaluating-hypotheses-act",
+  "front": "Two choices give the same true reason, 'the time to dissolve fell as the temperature rose', one after 'Yes' and one after 'No'. How do you choose?",
+  "back": "The reason does not settle it; the claim does. If that fact is what the claim predicts, only the Yes choice can be right, and if it is the opposite, only the No choice can. A true fact attached to the wrong verdict is a trap."
+ },
+ {
+  "topicSlug": "act-science-evaluating-hypotheses-act",
+  "front": "A claim says seeds sprout 'sooner' with more water, and the table column is 'Days to germinate'. What does a larger number in that column mean?",
+  "back": "More days means slower, so 'sooner' predicts the days should fall as water rises. When a table reports a time, a bigger value is not 'more' of the effect. Say what a large value means before judging the claim."
+ },
+ {
+  "topicSlug": "act-science-evaluating-hypotheses-act",
+  "front": "A hypothesis says, 'As X increases, Y increases.' What does it predict, and which results contradict it?",
+  "back": "It predicts higher Y at higher X. Y falling as X rises contradicts it, and so does Y staying flat, since no rise is not a rise. Check every row: a rise that later turns into a fall fails over that part of the range."
+ },
+ {
+  "topicSlug": "act-science-evaluating-hypotheses-act",
+  "front": "A hypothesis says, 'X has no effect on Y.' Which results contradict it, and do swing times of 2.00 s and 2.01 s count as a change?",
+  "back": "It predicts about the same Y at every X, so only a clear change (such as 21, 23, 26, 30) contradicts it. A difference of 0.01 s is ordinary measurement scatter and supports 'no effect'. Groups whose trials overlap and whose averages are nearly equal do not really differ."
+ },
+ {
+  "topicSlug": "act-science-evaluating-hypotheses-act",
+  "front": "A hypothesis says, 'Y depends only on X.' What kind of result contradicts it?",
+  "back": "Two trials with the same X that give clearly different Y, because then something else matters too. Trials at different X that give different Y fit the hypothesis, since X is supposed to matter."
+ },
+ {
+  "topicSlug": "act-science-evaluating-hypotheses-act",
+  "front": "A hypothesis links two variables, and one choice reports a result about a third variable (minutes to boil, when the hypothesis is about boiling temperature). Does that result support or contradict it?",
+  "back": "Neither. A result about a variable the hypothesis never mentions cannot test it. Before calling a result support, check that it reports the same variables the hypothesis names."
+ },
+ {
+  "topicSlug": "act-science-evaluating-hypotheses-act",
+  "front": "The stem asks, 'Which conclusion is supported by the results?' What four faults let you reject a choice at once?",
+  "back": "It misstates the trend (says 'increased' when the values rose and then leveled off or fell), it leaves the tested range, it changes the subject (other species, materials or conditions), or it uses an absolute word such as all, always, exactly or proves."
+ },
+ {
+  "topicSlug": "act-science-evaluating-hypotheses-act",
+  "front": "One choice says only 'mass was greater at 600 lux than at 200 lux'; another says 'mass increased with every increase in light'. Why is the modest one often right?",
+  "back": "'Supported' means safely true from the data, so a choice that only compares rows beats a bolder one that may fail at some step. Likewise, the highest value in a table is the best tested value; the true peak may lie between two tested values."
+ },
+ {
+  "topicSlug": "act-science-evaluating-hypotheses-act",
+  "front": "Every trial in a study was run at 25°C, and only plant height was recorded. What can the results not show?",
+  "back": "They cannot show the effect of temperature, because a study can only show the effect of something it changed. They also support no conclusion about anything never measured, such as leaf color."
+ },
+ {
+  "topicSlug": "act-science-evaluating-hypotheses-act",
+  "front": "Researchers only counted lakes and found that lakes with more motorboats had fewer frogs. What kind of conclusion is justified?",
+  "back": "Only an association: lakes with more motorboats tended to have fewer frogs. Records alone cannot show cause, since a third factor may drive both or the cause may run backward. Only a controlled experiment, changing one factor and keeping the rest the same, can show cause."
+ },
+ {
+  "topicSlug": "act-science-evaluating-hypotheses-act",
+  "front": "A question asks for 'another explanation' of a pattern found in records. What must the right choice do, and what two traps sit beside it?",
+  "back": "It must name a different cause for the same pattern: a third factor that affects both things, or a cause running backward. One trap restates the finding in new words, and another gives a reason the original conclusion is right."
+ },
+ {
+  "topicSlug": "act-science-evaluating-hypotheses-act",
+  "front": "'Suppose a later trial showed...' asks whether a new finding supports or weakens a hypothesis. How do you decide?",
+  "back": "Ask what the hypothesis predicts for the new situation, then compare: a match supports it and the opposite weakens it. The answer turns on the new fact, so a choice that quotes a true result from the original table is a trap."
+ },
+ {
+  "topicSlug": "act-science-evaluating-hypotheses-act",
+  "front": "The stem gives a rule, such as 'a good insulator lets less than 5 units of heat through per minute' or 'absorbs more than 50 times its own mass'. How do you test a row against it?",
+  "back": "Compare the row's value with the cutoff, watching the direction of the inequality (7 is not less than 5, so No). If the rule is a ratio, divide first, then compare. Beating the other rows is not the test; only the cutoff is."
+ },
+ {
+  "topicSlug": "act-science-evaluating-hypotheses-act",
+  "front": "A student claims Alloy S is both denser than Alloy R and has a higher melting point. When is a claim joined by 'and' or 'both' supported?",
+  "back": "Only when every part is true, so check the parts one at a time; one false part sinks the claim. The trap is a choice giving a true reason for only half of the claim. A claim about 'both experiments' fails if it holds in only one."
+ },
+ {
+  "topicSlug": "act-science-evaluating-hypotheses-act",
+  "front": "A claim names an amount: 'more than twice as great' or 'cut in half each time the length doubled'. How do you test it?",
+  "back": "Do the arithmetic: a rate rising from 12 to 26 passes 'more than twice', since twice 12 is 24, but 22 would fail even though it rose. For 'each time X doubled', compare only rows where X doubles (1 to 2, 2 to 4), not 2 to 3."
+ }
+]

@@ -1,0 +1,82 @@
+[
+ {
+  "topicSlug": "act-science-tables-graphs-act",
+  "front": "Table 1 has columns for height at Day 10 (cm), height at Day 20 (cm) and leaves at Day 20. A question asks for the Day 20 height at a dose of 15 g. What are the three steps of the look-up?",
+  "back": "Find the column by matching the question's words to a header, check the units in that header, then find the 15 g row and read across. Every wrong choice is a real number from the table, so the answer must sit in the right column AND the right row."
+ },
+ {
+  "topicSlug": "act-science-tables-graphs-act",
+  "front": "A question gives a result ('the eggs took 14 days to hatch') and asks for the condition that produced it. How do you read the table?",
+  "back": "Reverse look-up: find the number in its own column (days until hatching), then read left along that row to the condition. The same number in another column is the trap."
+ },
+ {
+  "topicSlug": "act-science-tables-graphs-act",
+  "front": "A column is headed 'Total mass of sediment in trap (g)' and reads 12, 33, 40 for Weeks 1 to 3. How much sediment entered during Week 3, and how do you know?",
+  "back": "7 g. 'Total' or 'cumulative' means a running total, so the amount for one interval is the later total minus the earlier one: 40 − 33. The largest total only marks the sum so far, not the interval when the most happened."
+ },
+ {
+  "topicSlug": "act-science-tables-graphs-act",
+  "front": "A table cell reads 'ND' and another value carries an asterisk (*). What must you do before you answer?",
+  "back": "Read the note under the table first. ND usually means not detected, so it is not a number to count. An asterisk marks a special condition (such as a filtered sample) that can put that row outside the question."
+ },
+ {
+  "topicSlug": "act-science-tables-graphs-act",
+  "front": "'Of the wells deeper than 30 m, which had the highest nitrate level?' In what order do you work, and does a well exactly 30 m deep count?",
+  "back": "Cross out every row that fails the condition first, then scan the one column you need in the rows that are left. A 30 m well is not deeper than 30 m, so it is out. The highest value in the whole column often belongs to a crossed-out row."
+ },
+ {
+  "topicSlug": "act-science-tables-graphs-act",
+  "front": "An axis is labeled 0, 20, 40, 60 with one unlabeled gridline between each pair of labels. What is one gridline worth, and what does a point halfway between the 40 and 50 gridlines read?",
+  "back": "Each gridline is worth 10, since each 20 is split into two steps. Halfway between 40 and 50 is 45. Work out the scale before reading: a wrong choice always uses the wrong gridline value."
+ },
+ {
+  "topicSlug": "act-science-tables-graphs-act",
+  "front": "A bar graph shows two bars for each soil: the key says dark bars are plants watered daily and light bars are plants watered weekly. A question asks about weekly watering. What do you check first?",
+  "back": "The key. Weekly is the light bar, so read only the top of that bar across to the axis. The other bar in the same group gives the most common wrong choice."
+ },
+ {
+  "topicSlug": "act-science-tables-graphs-act",
+  "front": "On a scatterplot of body mass (x-axis) against heart rate (y-axis), what does one dot stand for, and how do you answer 'How many animals heavier than 10 kg had a rate above 72?'",
+  "back": "One dot is one animal (one object or trial), read down for x and across for y. Use the first condition to cut the dots, then count the dots left that pass the second condition."
+ },
+ {
+  "topicSlug": "act-science-tables-graphs-act",
+  "front": "One graph has a solid, a dashed and a dotted line for three groups, all read on the same axes. How do you compare the groups at one time, and what does a point where two lines cross tell you?",
+  "back": "Name each line from the key, then stay at the same x-value and move straight up. Where two lines on the same axes cross, the two groups have equal values at that x."
+ },
+ {
+  "topicSlug": "act-science-tables-graphs-act",
+  "front": "A graph has a left y-axis in °C for the solid line and a right y-axis in mg/L for the dashed line. How do you read a value on the dashed line?",
+  "back": "Each line belongs to one axis, so read the dashed line against the right axis only. Say 'this line, that axis' before each reading. The same height on the page means different numbers on the two axes."
+ },
+ {
+  "topicSlug": "act-science-tables-graphs-act",
+  "front": "A passage has two graphs with the same axes, and the stem does not say which figure to use. How do you pick the right one?",
+  "back": "Take the quantity and its units from the stem and match them to an axis label or column header. Then check each caption's condition ('at pH 8', 'Site 2', 'after 24 h'): two figures can have the same axes and differ only there."
+ },
+ {
+  "topicSlug": "act-science-tables-graphs-act",
+  "front": "A stem describes a result ('began at 1.5 V and was still above 1.1 V after 10 h') and asks which brand it fits. How do you test the choices?",
+  "back": "Split the description into separate facts and test each fact against one value. One failed fact removes a choice. The trap is a choice that passes the first fact but fails a later one."
+ },
+ {
+  "topicSlug": "act-science-tables-graphs-act",
+  "front": "A diagram has temperature on the x-axis and pressure on the y-axis, with regions labeled 'liquid' and 'gas'. How do you find the state at 200°C and 50 atm?",
+  "back": "Region diagram: place the point from BOTH coordinates, then read the label of the region it falls in. At 200°C, see whether 50 atm is above or below the boundary there. Going by one coordinate or by the shape of the figure gives the trap."
+ },
+ {
+  "topicSlug": "act-science-tables-graphs-act",
+  "front": "A graph of lake temperature puts depth (m) on the vertical axis, with 0 m at the top. Where on the page is the surface, and where is the deepest water?",
+  "back": "Reversed axis: the surface (0 m) is at the top of the page, and lower on the page means deeper. Reading it like an ordinary axis swaps the surface and the bottom."
+ },
+ {
+  "topicSlug": "act-science-tables-graphs-act",
+  "front": "A log-scale axis has evenly spaced gridlines labeled 1, 10, 100, 1,000. What does each step up one gridline do to the value, and how many times larger is the fourth gridline than the second?",
+  "back": "Each step up multiplies the value by 10. The fourth gridline (1,000) is two steps above the second (10), so it is 10 × 10 = 100 times larger. Counting gridlines as equal added amounts is the trap."
+ },
+ {
+  "topicSlug": "act-science-tables-graphs-act",
+  "front": "A stacked bar runs from 0% to 100%: sand from 0% to 40%, silt from 40% to 70%, clay from 70% to 100%. What percent of the soil is silt?",
+  "back": "30%. A segment's value is its top minus its bottom: 70 − 40. Reading 70% takes the segment's top edge, which includes the sand below it."
+ }
+]

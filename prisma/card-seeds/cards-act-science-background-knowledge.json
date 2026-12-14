@@ -1,0 +1,82 @@
+[
+ {
+  "topicSlug": "act-science-background-knowledge-act",
+  "front": "An unlabeled cell sample has a cell wall but no nucleus. What kind of organism did it come from, and which cell-part facts decide it?",
+  "back": "Bacteria. Animal cells never have a cell wall, and every plant cell has a nucleus, so a wall with no nucleus leaves bacteria. Chloroplasts would point to a plant cell that carries out photosynthesis."
+ },
+ {
+  "topicSlug": "act-science-background-knowledge-act",
+  "front": "A water plant in a sealed jar makes the oxygen level rise in bright light, but the oxygen level falls in darkness. Why does it fall in the dark?",
+  "back": "Photosynthesis (uses carbon dioxide, releases oxygen) needs light, but respiration (uses oxygen, releases carbon dioxide) runs day and night. Plants do both, and animals only respire. In light, photosynthesis is simply the faster process."
+ },
+ {
+  "topicSlug": "act-science-background-knowledge-act",
+  "front": "What are the two steps that take a gene to a finished protein, and what part of the cell carries out the second step?",
+  "back": "Transcription copies the gene's DNA into mRNA. Translation: a ribosome reads the mRNA and builds the protein. The order is always DNA → mRNA → protein."
+ },
+ {
+  "topicSlug": "act-science-background-knowledge-act",
+  "front": "In a cross Aa × Aa, what fraction of the offspring show the recessive trait? What fraction in a cross Aa × aa?",
+  "back": "Aa × Aa gives 1 AA : 2 Aa : 1 aa, so 1/4 show the recessive trait and 3/4 the dominant one. Aa × aa gives half Aa and half aa, so 1/2 show each trait. AA crossed with anything gives only the dominant trait."
+ },
+ {
+  "topicSlug": "act-science-background-knowledge-act",
+  "front": "In the food chain grass → rabbits → foxes, a disease kills most of the foxes. What happens to the rabbits, and then to the grass?",
+  "back": "Fewer predators means more prey, so the rabbits increase. More rabbits eat more grass, so the grass decreases. Each arrow points from the food to the eater: follow one link at a time."
+ },
+ {
+  "topicSlug": "act-science-background-knowledge-act",
+  "front": "A particle has 16 protons, 16 neutrons and 18 electrons. What are its charge and its mass number?",
+  "back": "Charge = protons − electrons = 16 − 18 = −2, because gaining electrons makes an ion negative. Mass number = protons + neutrons = 32 (electrons are not counted). The 16 protons, the atomic number, decide the element."
+ },
+ {
+  "topicSlug": "act-science-background-knowledge-act",
+  "front": "Solution A has a pH of 2 and solution B has a pH of 5. Which is more acidic, and by what factor?",
+  "back": "A, because a lower pH is more acidic. Each pH unit is a factor of 10, so 3 units is 10 × 10 × 10 = 1,000 times. Below 7 is an acid, 7 is neutral and above 7 is a base."
+ },
+ {
+  "topicSlug": "act-science-background-knowledge-act",
+  "front": "A solid is heated at a steady rate, and its temperature graph has a flat stretch even though heat is still going in. What is happening during the flat stretch?",
+  "back": "A phase change, such as melting or boiling: the temperature stays constant until the change is complete. The heat goes into changing the phase, not into raising the temperature. The first flat stretch is the melting point and the second is the boiling point."
+ },
+ {
+  "topicSlug": "act-science-background-knowledge-act",
+  "front": "A block has a mass of 18 g and a volume of 24 cm³. Will it float or sink in water, and how do you know?",
+  "back": "Density = mass ÷ volume = 18 ÷ 24 = 0.75 g/cm³, less than water's 1.0 g/cm³, so it floats. An object sinks only if it is denser than the liquid. Mass alone does not decide, and a piece cut from the block has the same density."
+ },
+ {
+  "topicSlug": "act-science-background-knowledge-act",
+  "front": "10 g of substance A reacts completely with substance B to make 26 g of product and nothing else. What mass of B reacted, and what law tells you?",
+  "back": "16 g, by conservation of mass: a reaction only rearranges atoms, so the reactants' total mass equals the products' total mass. If the mass in an open container changes, a gas has entered or left."
+ },
+ {
+  "topicSlug": "act-science-background-knowledge-act",
+  "front": "A sled slides across level ice at a constant 3 m/s in a straight line. Is there a net force on it?",
+  "back": "No. Constant velocity means zero acceleration, so the forces on the sled balance and the net force is zero. A leftover forward force would make it speed up (net force = mass × acceleration)."
+ },
+ {
+  "topicSlug": "act-science-background-knowledge-act",
+  "front": "A ball is dropped from rest with 60 J of potential energy. With no air resistance, what is its kinetic energy when its potential energy has fallen to 15 J?",
+  "back": "45 J. Energy is conserved, so potential plus kinetic stays at the starting total of 60 J: 60 − 15 = 45. With friction or air resistance, part of the total becomes heat instead."
+ },
+ {
+  "topicSlug": "act-science-background-knowledge-act",
+  "front": "Two sound waves travel through the same air at the same speed, and one has twice the frequency of the other. How do their wavelengths compare?",
+  "back": "Wave speed = frequency × wavelength. At a fixed speed, doubling the frequency halves the wavelength, so the higher-frequency wave has half the wavelength."
+ },
+ {
+  "topicSlug": "act-science-background-knowledge-act",
+  "front": "Three bulbs are connected in parallel to a battery, and one burns out. What happens to the other two, and why?",
+  "back": "They stay lit: each parallel branch is its own complete path and gets the full battery voltage. In series (one loop), one bulb out breaks the loop and every bulb goes out, and the current is the same everywhere."
+ },
+ {
+  "topicSlug": "act-science-background-knowledge-act",
+  "front": "Earth is closest to the Sun in early January. Why is January winter in the Northern Hemisphere?",
+  "back": "Seasons come from the tilt of Earth's axis, not its distance from the Sun. In January the Northern Hemisphere is tilted away from the Sun: lower Sun, shorter days. The two hemispheres always have opposite seasons."
+ },
+ {
+  "topicSlug": "act-science-background-knowledge-act",
+  "front": "A rock is made of thin layers of cemented sand grains and holds a fossil shell. What type of rock is it, and in an undisturbed stack of such layers, where is the oldest layer?",
+  "back": "Sedimentary: sediment pressed and cemented in layers, the rock type that holds fossils. Each layer settles on top of the one before, so the oldest is at the bottom. Igneous rock forms as magma or lava cools; metamorphic rock is existing rock changed by heat and pressure."
+ }
+]

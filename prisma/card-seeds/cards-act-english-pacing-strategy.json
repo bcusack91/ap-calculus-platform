@@ -1,0 +1,82 @@
+[
+ {
+  "topicSlug": "act-english-pacing-strategy-act",
+  "front": "The four choices are the same verb in different tenses, and each is good English on its own. Where is the answer?",
+  "back": "In the verbs of the sentences around it. If the passage says 'climbs,' 'trims' and 'polishes,' it is in the present tense, and the bracketed verb must match. This is why you read the passage from the top, not bracket to bracket."
+ },
+ {
+  "topicSlug": "act-english-pacing-strategy-act",
+  "front": "The choices are 'it,' 'they,' 'this' and 'one.' Where do you look to decide?",
+  "back": "At the noun the pronoun stands for, which is often one sentence back. Match its number: after 'the two oldest bridges,' the pronoun is 'they,' not 'it.'"
+ },
+ {
+  "topicSlug": "act-english-pacing-strategy-act",
+  "front": "A bracketed transition word opens a sentence. What must you read before you choose it?",
+  "back": "The sentence before AND the sentence after. Decide how they relate (contrast, cause and effect, example, one more similar fact), then pick the word that names that relation. An exception to 'most roses bloom only in June' needs 'However,' not 'For example.'"
+ },
+ {
+  "topicSlug": "act-english-pacing-strategy-act",
+  "front": "Before you decide which choice sounds best, what one question do you ask about the four choices?",
+  "back": "What changes from one choice to the next? The difference names the rule being tested: punctuation at one spot means sentence boundaries, verb forms mean agreement or tense, linking words mean transitions. Then apply only that rule."
+ },
+ {
+  "topicSlug": "act-english-pacing-strategy-act",
+  "front": "Three choices use a plural verb ('are,' 'were,' 'have been') and one uses a singular verb. What is tested, and what is your one job?",
+  "back": "Agreement. Find the subject: cross out phrases like 'of rare maps' and see whether what is left is singular or plural. You never have to weigh 'are' against 'were.'"
+ },
+ {
+  "topicSlug": "act-english-pacing-strategy-act",
+  "front": "The choices differ in two places, such as an apostrophe and a verb. How do you work through them?",
+  "back": "One difference at a time. Settle the first, cross out every choice that fails it, then settle the second difference among the choices that are left."
+ },
+ {
+  "topicSlug": "act-english-pacing-strategy-act",
+  "front": "NO CHANGE is offered. How often is it the answer, and when do you choose it?",
+  "back": "About as often as any other choice, roughly one time in four or five. Choose it when the original passes the rule the choices test and no other choice says the same thing in fewer words. Then move on; do not hunt for a second problem the choices never offer to fix."
+ },
+ {
+  "topicSlug": "act-english-pacing-strategy-act",
+  "front": "The original sounds stiff, like 'Had the rain stopped earlier' or 'the neighbor to whom the letter was addressed.' What do you ask?",
+  "back": "Which rule does this break? Strange is not the same as wrong. If you cannot name a broken rule, and each other choice breaks a rule you can name, keep the original."
+ },
+ {
+  "topicSlug": "act-english-pacing-strategy-act",
+  "front": "All four choices are grammatical and mean the same thing. Which one wins, and which choice do you test first when it is offered?",
+  "back": "The shortest, because the ACT rewards saying a thing once ('merge,' not 'merge together and join'). When 'DELETE the bracketed portion' is offered, test it first: if the sentence still works and loses nothing, it is the answer."
+ },
+ {
+  "topicSlug": "act-english-pacing-strategy-act",
+  "front": "A shorter choice is available. What three checks must it pass before you take it over a longer one?",
+  "back": "It is still a correct sentence. It keeps the same information, with no fact dropped or made vague. The stem sets no goal that length cannot decide. Shortest is a tiebreaker among correct choices, not a rule."
+ },
+ {
+  "topicSlug": "act-english-pacing-strategy-act",
+  "front": "ACT English gives 50 questions in 35 minutes. How long is that per question, and where should you be at 17 minutes?",
+  "back": "35 minutes is 2,100 seconds, so 42 seconds per question. Be near question 25 when 17 minutes have gone (25 questions at 42 seconds is 1,050 seconds, about 17.5 minutes)."
+ },
+ {
+  "topicSlug": "act-english-pacing-strategy-act",
+  "front": "On your first pass, a question still has you stuck after a minute. What do you do?",
+  "back": "Cross out what you can, mark your best guess, circle the number and move on. Come back on the second pass with the time that is left. There is no penalty for a wrong answer, so never leave a blank."
+ },
+ {
+  "topicSlug": "act-english-pacing-strategy-act",
+  "front": "A question has a stem, such as 'Which choice best shows that the repair was difficult work?' How do you choose among three good sentences?",
+  "back": "Find the goal words in the stem ('difficult work') and test each choice against those words and nothing else. Do not pick the most interesting or most detailed sentence. For a question about a whole paragraph or essay, finish reading that part first."
+ },
+ {
+  "topicSlug": "act-english-pacing-strategy-act",
+  "front": "'Me and my sister went,' 'could of' and 'the reason is because' all sound right. How do you check forms like these?",
+  "back": "With a rule, not your ear. Drop the other person ('me went' fails, so 'my sister and I went'). 'Of' is never a verb ('could have'). 'The reason is' is finished with 'that,' not 'because.'"
+ },
+ {
+  "topicSlug": "act-english-pacing-strategy-act",
+  "front": "You spot an error and find a choice that fixes it. What must you do before moving on?",
+  "back": "Put that choice into the sentence and reread it to the period. Wrong choices often fix the error you spotted and keep, or add, another one, such as fixing the verb but not the comma."
+ },
+ {
+  "topicSlug": "act-english-pacing-strategy-act",
+  "front": "'Should the writer add this sentence?' You decide the answer is No, and two choices say No. How do you pick?",
+  "back": "Read each reason as a claim about the passage. It must be true, and it must be the reason that matters. 'No, because it repeats an earlier point' is wrong if nothing was repeated, even though 'No' is right."
+ }
+]

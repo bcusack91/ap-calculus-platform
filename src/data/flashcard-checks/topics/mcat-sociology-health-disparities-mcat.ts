@@ -189,7 +189,7 @@ export const checks: Record<string, CardCheck> = {
     explanation: r`Access is limited by more than cost: transportation, distance and inflexible work hours block care even when insurance is complete. Premiums and deductibles are ruled out by his full coverage with no copay, and nothing in the scenario involves trouble understanding forms or biased treatment by clinicians.`,
   },
   [r`Distinguish health equality from health equity.`]: {
-    question: r`A state has $1 million for blood pressure control. Plan 1 gives each of its 10 counties $100,000. Plan 2 gives $250,000 to each of the three counties with the highest stroke death rates and divides the remainder among the other seven. Which statement is correct?`,
+    question: r`A state has 1 million dollars for blood pressure control. Plan 1 gives each of its 10 counties 100,000 dollars. Plan 2 gives 250,000 dollars to each of the three counties with the highest stroke death rates and divides the remainder among the other seven. Which statement is correct?`,
     options: [r`Both plans are examples of equity`, r`Plan 1 is equality; Plan 2 is equity`, r`Plan 1 is equity; Plan 2 is equality`, r`Both plans are examples of equality`],
     correctAnswer: 1,
     explanation: r`Equality gives every county the same amount, as Plan 1 does. Equity allocates according to need to reach fair outcomes, as Plan 2 does by directing more money to the counties with the highest stroke deaths. Swapping the labels reverses the definitions, and the two plans differ, so one label cannot fit both.`,

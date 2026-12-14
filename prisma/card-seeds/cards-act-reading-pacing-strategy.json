@@ -1,0 +1,82 @@
+[
+ {
+  "topicSlug": "act-reading-pacing-strategy-act",
+  "front": "ACT Reading gives 36 questions in 40 minutes on four passages. How long do you spend per passage, how does that time split, and when do you check the clock?",
+  "back": "About 10 minutes a passage: roughly 3 to read and 7 to answer its nine questions. Check the clock at 10, 20 and 30 minutes; each check should find one more passage done."
+ },
+ {
+  "topicSlug": "act-reading-pacing-strategy-act",
+  "front": "You have about 3 minutes to read a passage before its questions. What are you reading for, and what do you note after each paragraph?",
+  "back": "Structure, not memory: learn where things are, since the passage stays in front of you. After each paragraph, note its job in three or four words ('trade ends'). That list is your map."
+ },
+ {
+  "topicSlug": "act-reading-pacing-strategy-act",
+  "front": "On your first read of a passage, one sentence makes no sense to you. Do you reread it until it does?",
+  "back": "No. Note where it is and keep reading. Come back to it only if a question asks about it; rereading on the first pass eats the time you need for the questions."
+ },
+ {
+  "topicSlug": "act-reading-pacing-strategy-act",
+  "front": "Main-idea question: one choice covers only paragraph 2, one makes a claim about small towns in general, and one covers every paragraph's job. Which is right, and what are the other two called?",
+  "back": "The one that covers every stage of your map. A choice that covers a single paragraph is too narrow; a choice wider than the passage's subject (all towns, every city) is too broad."
+ },
+ {
+  "topicSlug": "act-reading-pacing-strategy-act",
+  "front": "The four Reading passages usually come as literary narrative, social science, humanities, natural science. Must you work them in that order?",
+  "back": "No, you may work them in any order. Start with the passage type you read best and leave your slowest type for last, so a slow passage cannot steal time from easier points."
+ },
+ {
+  "topicSlug": "act-reading-pacing-strategy-act",
+  "front": "Inside one passage, which questions do you answer first, and which do you leave for last?",
+  "back": "First the located questions, the ones that name a place: 'in the second paragraph', 'the last sentence', a quoted phrase. They are quick, and each trip back teaches you more of the passage. Whole-passage questions come last."
+ },
+ {
+  "topicSlug": "act-reading-pacing-strategy-act",
+  "front": "A question quotes a character's words and asks what they suggest. How much of the passage do you read, and which choices fail?",
+  "back": "One sentence before and one sentence after the quote; the answer is often in the neighbor. A choice that fits the quoted words alone is plausible but unsupported, and one that clashes with the next sentence is contradicted."
+ },
+ {
+  "topicSlug": "act-reading-pacing-strategy-act",
+  "front": "A detail question asks why something in the passage happened. What are the three steps of going back to the text?",
+  "back": "1. Find a keyword from the stem that is easy to spot (a name, a year, an unusual noun). 2. Read the whole sentence, and the next one if the idea continues. 3. Answer in your own words before reading the choices, then pick the match."
+ },
+ {
+  "topicSlug": "act-reading-pacing-strategy-act",
+  "front": "A choice uses the passage's own words and states something the passage really says, but not what the stem asks. What is this trap, and what do you match instead?",
+  "back": "True but not asked. Wrong choices are built from the passage's vocabulary, so a familiar phrase proves nothing. Match the idea of the sentence that answers the stem, and watch for a later result offered as the cause."
+ },
+ {
+  "topicSlug": "act-reading-pacing-strategy-act",
+  "front": "A passage says a ferry first ran in 1948, 'six years after the bridge plan was dropped.' A question asks when the plan was dropped. What is the answer, and which wrong answers wait?",
+  "back": "1942: do the arithmetic the sentence sets up (1948 minus 6). The traps are the printed number (1948) and the wrong operation (1948 plus 6, which is 1954)."
+ },
+ {
+  "topicSlug": "act-reading-pacing-strategy-act",
+  "front": "You know from a science class that a choice is true, but you cannot point to any words in the passage that support it. Do you pick it?",
+  "back": "No. Every answer is on the page, and outside knowledge does not count, even when it is true. If no words in the passage support a choice, it is wrong."
+ },
+ {
+  "topicSlug": "act-reading-pacing-strategy-act",
+  "front": "A stem reads 'The passage states all of the following EXCEPT that...'. How do you work it, and when in the passage do you do it?",
+  "back": "Mark the EXCEPT, then check each choice against the passage and label it yes (stated) or no. The answer is the one no. It takes four trips back, so do it after the quicker questions."
+ },
+ {
+  "topicSlug": "act-reading-pacing-strategy-act",
+  "front": "A wrong choice is often nine-tenths right. Which kinds of words do you test first to find the one word that sinks it?",
+  "back": "Extreme words (all, every, never, only, proves, best), amounts (most, half, doubled, sharply), order and cause (before, after, because, led to) and feelings (angry, delighted). One unsupported word makes the whole choice wrong, so read every choice to its last word."
+ },
+ {
+  "topicSlug": "act-reading-pacing-strategy-act",
+  "front": "You are stuck between two choices on one question. What do you do, and how long may it take?",
+  "back": "Put your finger on the words that support each one: one has support on the page, the other needs a small leap. Still unsure? Take the choice that claims less, mark the question and move on. About a minute is the limit."
+ },
+ {
+  "topicSlug": "act-reading-pacing-strategy-act",
+  "front": "Five minutes are left and one passage is still unread. What do you do?",
+  "back": "Skip the full read. Answer the questions that name a place or carry a searchable keyword (a name, a number, a word in italics): scan for it and read that sentence and its neighbors, checking it is about what the stem asks. Whole-passage questions go last."
+ },
+ {
+  "topicSlug": "act-reading-pacing-strategy-act",
+  "front": "The final minute of the Reading section is running and six questions are still blank. What do you do?",
+  "back": "Fill in every blank with a guess. A wrong answer costs nothing, and a blank can never score."
+ }
+]

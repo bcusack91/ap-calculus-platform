@@ -1,0 +1,82 @@
+[
+ {
+  "topicSlug": "act-exponentials-logarithms-act",
+  "front": "In $y = a \\cdot b^t$, what is the factor $b$ for a 6% increase and for a 6% decrease each period? What does $y = 800(0.9)^t$ say about the change each period?",
+  "back": "Growth uses $b = 1 + r$ and decay uses $b = 1 - r$, with $r$ as a decimal: $1.06$ and $0.94$. In $y = 800(0.9)^t$ the start is 800 and the amount falls 10% each period, not 90%. The number in front, $a$, is the value at $t = 0$."
+ },
+ {
+  "topicSlug": "act-exponentials-logarithms-act",
+  "front": "A car bought for 20,000 dollars loses 15% of its value each year. How do you find its value after 3 years, and what is the trap?",
+  "back": "Use the factor $1 - 0.15 = 0.85$ and type it in one line: $20{,}000(0.85)^3 = 12{,}282.50$ dollars. The trap is taking $3 \\times 15\\% = 45\\%$ off, which gives 11,000. Each year's 15% comes from a smaller value."
+ },
+ {
+  "topicSlug": "act-exponentials-logarithms-act",
+  "front": "In $A = P\\left(1 + \\frac{r}{n}\\right)^{nt}$, what are the factor and the exponent for 6% annual interest compounded monthly for 2 years?",
+  "back": "Split the rate and multiply the periods: the factor is $1 + \\frac{0.06}{12} = 1.005$ and the exponent is $12 \\cdot 2 = 24$. Compounded once a year it is just $A = P(1 + r)^t$."
+ },
+ {
+  "topicSlug": "act-exponentials-logarithms-act",
+  "front": "A colony of 300 bacteria doubles every 4 hours. How many bacteria are there after 12 hours, and what is the trap?",
+  "back": "Count the doublings: $\\frac{12}{4} = 3$, so $300 \\cdot 2^3 = 2{,}400$, from $y = a \\cdot 2^{t/k}$. The trap is $300 \\cdot 2 \\cdot 3 = 1{,}800$, multiplying by 6 instead of by $2^3 = 8$. A half-life uses base $\\frac{1}{2}$ the same way."
+ },
+ {
+  "topicSlug": "act-exponentials-logarithms-act",
+  "front": "An 80-milligram dose falls to 10 milligrams in 18 hours. How do you find the half-life?",
+  "back": "Count the halvings: $80 \\to 40 \\to 20 \\to 10$ is 3 half-lives, so one half-life is $18 \\div 3 = 6$ hours. To find a time instead, divide final by start, write it as a power of the factor, and multiply that count by the period."
+ },
+ {
+  "topicSlug": "act-exponentials-logarithms-act",
+  "front": "A table has $f(1) = 12$, $f(2) = 36$, $f(3) = 108$. Is $f$ linear or exponential, and how do you write its equation?",
+  "back": "A constant difference is linear and a constant ratio is exponential; here each value is 3 times the last. The number in front is the value at $x = 0$, so step back once: $12 \\div 3 = 4$, giving $f(x) = 4(3)^x$. In words, \"adds 50 dollars a month\" is linear and \"rises 5% a month\" is exponential."
+ },
+ {
+  "topicSlug": "act-exponentials-logarithms-act",
+  "front": "Solve $4^{x + 1} = 8^{x - 1}$. What are the steps, and where is the trap?",
+  "back": "Write both sides as powers of the same base and set the exponents equal: $2^{2x + 2} = 2^{3x - 3}$, so $x = 5$. The trap is not multiplying every term of the exponent: $2x + 1 = 3x - 1$ gives the wrong $x = 2$."
+ },
+ {
+  "topicSlug": "act-exponentials-logarithms-act",
+  "front": "Solve $2^x = \\frac{1}{32}$ and $25^x = 125$. What do fractions and mismatched powers do to the exponent?",
+  "back": "A fraction is a negative power: $\\frac{1}{32} = 2^{-5}$, so $x = -5$. Match the bases even when the exponent comes out a fraction: $5^{2x} = 5^3$, so $x = \\frac{3}{2}$. Never treat the bases as multipliers: $25^x = 125$ is not $25x = 125$."
+ },
+ {
+  "topicSlug": "act-exponentials-logarithms-act",
+  "front": "What does $\\log_b a = c$ mean? Evaluate $\\log_2 8$, $\\log 1{,}000$ and $\\log_2 \\frac{1}{8}$.",
+  "back": "It means $b^c = a$: the log is the exponent, so ask \"$b$ to what power gives $a$?\" $\\log_2 8 = 3$, $\\log 1{,}000 = 3$ (no base written means base 10), and a fraction between 0 and 1 gives a negative log, $-3$. Also $\\log_b b = 1$ and $\\log_b 1 = 0$."
+ },
+ {
+  "topicSlug": "act-exponentials-logarithms-act",
+  "front": "What is $\\log_8 4$, and between which two consecutive integers is $\\log_2 20$?",
+  "back": "Let $8^c = 4$ and use base 2: $2^{3c} = 2^2$, so $c = \\frac{2}{3}$. To estimate, bracket 20 between powers of 2: $16 < 20 < 32$, so $\\log_2 20$ is between 4 and 5. A log is never found by dividing: $\\log_3 81$ is 4, not 27."
+ },
+ {
+  "topicSlug": "act-exponentials-logarithms-act",
+  "front": "If $\\log_5 x = 3$, what is $x$? If $\\log_x 49 = 2$, what is $x$?",
+  "back": "Rewrite in exponential form: $x = 5^3 = 125$, not $5 \\cdot 3 = 15$ and not $3^5 = 243$. For the second, $x^2 = 49$, so $x = 7$, since a base is always positive."
+ },
+ {
+  "topicSlug": "act-exponentials-logarithms-act",
+  "front": "State the product, quotient and power rules for logs. Find $\\log_2 48 - \\log_2 3$ and write $2\\log a + \\log b - \\log c$ as one log.",
+  "back": "Same base only: multiply inside means add outside, divide inside means subtract outside, and an exponent inside comes down in front. $\\log_2 \\frac{48}{3} = \\log_2 16 = 4$. Move coefficients up as powers first: $\\log \\frac{a^2b}{c}$."
+ },
+ {
+  "topicSlug": "act-exponentials-logarithms-act",
+  "front": "If $\\log_b 2 = p$ and $\\log_b 5 = q$, how do you write $\\log_b 50$ in terms of $p$ and $q$?",
+  "back": "Factor 50 using only 2 and 5: $50 = 2 \\cdot 5^2$. The product rule adds and the power rule brings down the 2: $\\log_b 50 = p + 2q$."
+ },
+ {
+  "topicSlug": "act-exponentials-logarithms-act",
+  "front": "Which of these are log rules: $\\log(M + N) = \\log M + \\log N$, $(\\log M)(\\log N) = \\log(MN)$, $\\frac{\\log M}{\\log N} = \\log \\frac{M}{N}$?",
+  "back": "None of them. The rules work only on a product, quotient or power inside one log. A sum inside a log, or a product or quotient of two logs, cannot be simplified, and $3 + \\log_2 x$ is not $3\\log_2 x$."
+ },
+ {
+  "topicSlug": "act-exponentials-logarithms-act",
+  "front": "Solve $\\log_6 x + \\log_6(x - 5) = 2$. What are the four steps, and which root do you reject?",
+  "back": "Combine into one log, rewrite in exponential form, solve, then check: $x(x - 5) = 36$ gives $x = 9$ or $x = -4$. Reject $-4$, since every log must have a positive number inside. Answer: $x = 9$."
+ },
+ {
+  "topicSlug": "act-exponentials-logarithms-act",
+  "front": "An investment is worth $1{,}000(1.05)^t$ dollars after $t$ years. Which expression gives the time when it is worth 2,000 dollars?",
+  "back": "Divide first: $1.05^t = 2$, so $t = \\log_{1.05} 2$. Change of base gives $\\frac{\\log 2}{\\log 1.05}$: the number inside goes on top and the base on the bottom. Flipping that fraction is the trap."
+ }
+]

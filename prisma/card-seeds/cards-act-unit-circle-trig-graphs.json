@@ -1,0 +1,82 @@
+[
+ {
+  "topicSlug": "act-unit-circle-trig-graphs-act",
+  "front": "How do you convert $150^\\circ$ to radians, and $\\frac{4\\pi}{3}$ radians to degrees?",
+  "back": "Use $180^\\circ = \\pi$ radians. Degrees to radians: multiply by $\\frac{\\pi}{180}$, so $150^\\circ = \\frac{150\\pi}{180} = \\frac{5\\pi}{6}$. Radians to degrees: replace π with 180°, so $\\frac{4\\pi}{3} = \\frac{4(180^\\circ)}{3} = 240^\\circ$."
+ },
+ {
+  "topicSlug": "act-unit-circle-trig-graphs-act",
+  "front": "What is $\\sin\\frac{5\\pi}{2}$? Which coordinate of a unit-circle point is the sine, and what do you do with an angle past $2\\pi$ or below 0?",
+  "back": "The point at angle θ is $(\\cos\\theta, \\sin\\theta)$: x is cosine, y is sine. Add or subtract full turns to get a coterminal angle: $\\frac{5\\pi}{2} - 2\\pi = \\frac{\\pi}{2}$, the point $(0, 1)$, so the sine is 1. Trap: reading the point backward, since $\\cos 180^\\circ = -1$ and $\\sin 180^\\circ = 0$."
+ },
+ {
+  "topicSlug": "act-unit-circle-trig-graphs-act",
+  "front": "Which trig functions are positive in each quadrant, and in which quadrant is θ if $\\cos\\theta < 0$ and $\\tan\\theta > 0$?",
+  "back": "All Students Take Calculus: all three are positive in Quadrant I, only sine in II, only tangent in III, only cosine in IV. Cosine is negative in II and III and tangent is positive in I and III, so θ is in Quadrant III."
+ },
+ {
+  "topicSlug": "act-unit-circle-trig-graphs-act",
+  "front": "What is $\\cos\\frac{7\\pi}{6}$? Give the three steps, and say how the reference angle is found in each quadrant.",
+  "back": "Quadrant: $\\frac{7\\pi}{6} = 210^\\circ$, Quadrant III. Reference angle, the acute angle to the x-axis ($180^\\circ - \\theta$ in II, $\\theta - 180^\\circ$ in III, $360^\\circ - \\theta$ in IV): $30^\\circ$, with $\\cos 30^\\circ = \\frac{\\sqrt{3}}{2}$. Sign: cosine is negative in III, so $-\\frac{\\sqrt{3}}{2}$. Never measure to the y-axis: 300° has reference angle 60°, not 30°."
+ },
+ {
+  "topicSlug": "act-unit-circle-trig-graphs-act",
+  "front": "Which other angle between 0° and 360° has the same sine as 40°? Which two angles in that range have $\\cos\\theta = -\\frac{1}{2}$?",
+  "back": "Find the quadrants where the function has the needed sign, then put the reference angle in each. Sine is positive in I and II, so $180^\\circ - 40^\\circ = 140^\\circ$. Cosine is negative in II and III, and $\\frac{1}{2}$ means a 60° reference angle: $120^\\circ$ and $240^\\circ$."
+ },
+ {
+  "topicSlug": "act-unit-circle-trig-graphs-act",
+  "front": "Angle θ is in Quadrant III and $\\sin\\theta = -\\frac{8}{17}$. What is $\\tan\\theta$, and what are the three steps?",
+  "back": "Draw a reference triangle ignoring the sign: opposite 8, hypotenuse 17. Find the third side: $\\sqrt{17^2 - 8^2} = 15$ (watch for 3-4-5, 5-12-13, 8-15-17, 7-24-25). Write the ratio and attach the quadrant's sign: tangent is positive in III, so $\\tan\\theta = \\frac{8}{15}$."
+ },
+ {
+  "topicSlug": "act-unit-circle-trig-graphs-act",
+  "front": "The terminal side of θ passes through $(-3, 4)$. What are $\\sin\\theta$, $\\cos\\theta$ and $\\tan\\theta$?",
+  "back": "Let $r = \\sqrt{x^2 + y^2} = 5$, the distance from the origin, always positive. Then $\\sin\\theta = \\frac{y}{r} = \\frac{4}{5}$, $\\cos\\theta = \\frac{x}{r} = -\\frac{3}{5}$ and $\\tan\\theta = \\frac{y}{x} = -\\frac{4}{3}$. The signs of x and y carry the quadrant for you."
+ },
+ {
+  "topicSlug": "act-unit-circle-trig-graphs-act",
+  "front": "If $\\sin x = k$ for an acute angle $x$, what are $\\cos x$ and $\\tan x$ in terms of $k$?",
+  "back": "Draw a right triangle with opposite side $k$ and hypotenuse 1. The adjacent side is $\\sqrt{1 - k^2}$, so $\\cos x = \\sqrt{1 - k^2}$ and $\\tan x = \\frac{k}{\\sqrt{1 - k^2}}$."
+ },
+ {
+  "topicSlug": "act-unit-circle-trig-graphs-act",
+  "front": "If $\\cos\\theta = -\\frac{2}{7}$, what is $\\sec\\theta$? Which function is the reciprocal of which?",
+  "back": "$\\sec\\theta = \\frac{1}{\\cos\\theta}$, $\\csc\\theta = \\frac{1}{\\sin\\theta}$ and $\\cot\\theta = \\frac{1}{\\tan\\theta} = \\frac{\\cos\\theta}{\\sin\\theta}$: secant goes with cosine, cosecant with sine. A reciprocal keeps the sign, so $\\sec\\theta = -\\frac{7}{2}$."
+ },
+ {
+  "topicSlug": "act-unit-circle-trig-graphs-act",
+  "front": "What is $\\sin^2 23^\\circ + \\cos^2 23^\\circ$? What are the rearranged forms of the Pythagorean identity?",
+  "back": "$\\sin^2\\theta + \\cos^2\\theta = 1$ for every angle, so the sum is 1 with no calculator. Rearranged: $1 - \\sin^2\\theta = \\cos^2\\theta$ and $1 - \\cos^2\\theta = \\sin^2\\theta$; dividing by $\\cos^2\\theta$ gives $\\tan^2\\theta + 1 = \\sec^2\\theta$. Trap: it is about squares, so $1 - \\sin\\theta$ is not $\\cos\\theta$."
+ },
+ {
+  "topicSlug": "act-unit-circle-trig-graphs-act",
+  "front": "Simplify $\\cot\\theta\\,(1 - \\cos^2\\theta)$. What are the three steps, and what is the calculator backup?",
+  "back": "Rewrite in sines and cosines, cancel common factors, and look for a Pythagorean pattern: $\\frac{\\cos\\theta}{\\sin\\theta} \\cdot \\sin^2\\theta = \\sin\\theta\\cos\\theta$. Backup: put θ = 20° into the original and into each choice and match the numbers. Avoid 45°, where sine and cosine are equal."
+ },
+ {
+  "topicSlug": "act-unit-circle-trig-graphs-act",
+  "front": "For $y = -3\\cos(4x) + 5$, what are the amplitude, period, midline, maximum and minimum?",
+  "back": "Amplitude $\\lvert A\\rvert = 3$ (never negative), period $\\frac{2\\pi}{B} = \\frac{\\pi}{2}$, midline $y = 5$, maximum $5 + 3 = 8$, minimum $5 - 3 = 2$. The negative A flips the wave, so it starts at its minimum. Trap: the period is $\\frac{2\\pi}{B}$, not B, so a bigger B means a shorter wave."
+ },
+ {
+  "topicSlug": "act-unit-circle-trig-graphs-act",
+  "front": "How far, and in which direction, is $y = \\sin\\left(2x - \\frac{\\pi}{3}\\right)$ shifted from $y = \\sin(2x)$?",
+  "back": "Factor out the coefficient of x first: $\\sin\\left(2\\left(x - \\frac{\\pi}{6}\\right)\\right)$, so the shift is $\\frac{\\pi}{6}$ to the right, not $\\frac{\\pi}{3}$. In $\\sin(x - h)$ the shift is h units right, and $x + h$ means left."
+ },
+ {
+  "topicSlug": "act-unit-circle-trig-graphs-act",
+  "front": "A graph of $y = A\\cos(Bx) + D$ has a maximum at $(0, 9)$ and its next minimum at $(4, 1)$. What are A, B and D?",
+  "back": "Amplitude $\\frac{9 - 1}{2} = 4$ and midline $\\frac{9 + 1}{2} = 5$. A maximum to the next minimum is half a wave, so the period is 8 and $B = \\frac{2\\pi}{8} = \\frac{\\pi}{4}$. On a Ferris wheel the amplitude is the radius (not the diameter) and D is the height of the center."
+ },
+ {
+  "topicSlug": "act-unit-circle-trig-graphs-act",
+  "front": "In a model $y = A\\cos(Bt) + D$ or $A\\sin(Bt) + D$ with A > 0, which form matches each starting point at t = 0: maximum, minimum, average and rising, average and falling?",
+  "back": "At the maximum: $A\\cos(Bt) + D$. At the minimum: $-A\\cos(Bt) + D$. At the average and rising: $A\\sin(Bt) + D$; at the average and falling: $-A\\sin(Bt) + D$."
+ },
+ {
+  "topicSlug": "act-unit-circle-trig-graphs-act",
+  "front": "The depth at a pier is at its low of 5 feet at t = 0, its high is 13 feet, and one cycle takes 12 hours. When is the depth 9 feet and rising, 13 feet, and 9 feet and falling?",
+  "back": "Each quarter of a period moves one step: minimum, average, maximum, average, minimum. A quarter of 12 hours is 3, so the depth is 9 feet and rising at t = 3, 13 feet at t = 6, 9 feet and falling at t = 9, and back to 5 at t = 12. High to the next low is only half a period."
+ }
+]

@@ -1,0 +1,82 @@
+[
+ {
+  "topicSlug": "act-ratios-rates-proportions-act",
+  "front": "A 72-ounce drink is juice and seltzer in the ratio $2 : 7$. How many ounces are seltzer, and what fraction of the drink is juice?",
+  "back": "Write the amounts as $2k$ and $7k$: the whole is $9k = 72$, so $k = 8$ and seltzer is $7k = 56$ ounces. Juice is $\\frac{2}{9}$ of the drink, not $\\frac{2}{7}$, because the ratio compares part to part. If the clue is a difference instead, use $7k - 2k$."
+ },
+ {
+  "topicSlug": "act-ratios-rates-proportions-act",
+  "front": "If $a : b = 2 : 3$ and $b : c = 4 : 5$, how do you find $a : b : c$?",
+  "back": "Scale both ratios so the shared letter matches: $a : b = 8 : 12$ and $b : c = 12 : 15$, so $a : b : c = 8 : 12 : 15$. Stringing them together as $2 : 3 : 5$ is the trap."
+ },
+ {
+  "topicSlug": "act-ratios-rates-proportions-act",
+  "front": "Members to guests is $3 : 4$. After 10 more members arrive, the ratio is $5 : 4$. How do you set up the equation?",
+  "back": "Start with $3k$ members and $4k$ guests, then write $\\frac{3k + 10}{4k} = \\frac{5}{4}$. Cross-multiply: $12k + 40 = 20k$, so $k = 5$ and there are 20 guests. Only the group that changed gets the $+10$."
+ },
+ {
+  "topicSlug": "act-ratios-rates-proportions-act",
+  "front": "A recipe uses 5 cups of flour for 12 muffins. How do you find the flour for 30 muffins, and what is the trap?",
+  "back": "Put the same units in the same places, $\\frac{5 \\text{ cups}}{12 \\text{ muffins}} = \\frac{x \\text{ cups}}{30 \\text{ muffins}}$, and cross-multiply: $12x = 150$, so $x = 12.5$ cups. Proportions multiply; they never add, so 18 more muffins does not mean 18 more cups."
+ },
+ {
+  "topicSlug": "act-ratios-rates-proportions-act",
+  "front": "On a map, $\\frac{3}{4}$ inch represents 60 miles. Two towns are 2.5 inches apart on the map. How far apart are they?",
+  "back": "200 miles. First find what 1 inch represents, $60 \\div 0.75 = 80$ miles, then multiply: $2.5 \\times 80 = 200$. A scale is a ratio of drawing length to real length, so every scale question is a proportion."
+ },
+ {
+  "topicSlug": "act-ratios-rates-proportions-act",
+  "front": "On a floor plan, 1 inch represents 4 feet. How many square feet does 1 square inch on the plan represent?",
+  "back": "16 square feet, because areas use the scale twice: $4 \\times 4 = 16$. Safest: convert each length first, then find the area. A room 3 inches by 5 inches on the plan is 12 feet by 20 feet, or 240 square feet."
+ },
+ {
+  "topicSlug": "act-ratios-rates-proportions-act",
+  "front": "A pump moves 45 gallons in 6 minutes. How do you find how much it moves in 20 minutes, and which way do you divide?",
+  "back": "Find the unit rate, gallons per minute $= 45 \\div 6 = 7.5$, then multiply: $7.5 \\times 20 = 150$ gallons. \"Per\" means divide in the order the units are named; $6 \\div 45$ gives minutes per gallon. With letters, $w$ parts in $m$ minutes is $\\frac{w}{m}$ parts per minute."
+ },
+ {
+  "topicSlug": "act-ratios-rates-proportions-act",
+  "front": "A car travels at 45 miles per hour for 80 minutes. How far does it go, and what must you do first?",
+  "back": "60 miles. Match the units first: with miles per hour, time must be in hours, so 80 minutes is $\\frac{80}{60} = \\frac{4}{3}$ hours and $d = rt = 45 \\times \\frac{4}{3} = 60$. Rearranged, $r = \\frac{d}{t}$ and $t = \\frac{d}{r}$."
+ },
+ {
+  "topicSlug": "act-ratios-rates-proportions-act",
+  "front": "Lee drives 120 miles at 60 miles per hour and returns the same 120 miles at 40 miles per hour. What is Lee's average speed?",
+  "back": "48 miles per hour, not 50. Average speed is total distance over total time: the legs take 2 and 3 hours, so $240 \\div 5 = 48$. Never average the two speeds; if no distance is given, choose an easy one."
+ },
+ {
+  "topicSlug": "act-ratios-rates-proportions-act",
+  "front": "When two movers travel toward each other, and when one chases the other, do you add or subtract their speeds?",
+  "back": "Toward each other or apart: add the speeds. Same direction: subtract them to get the speed at which the gap closes. A jogger with a 5-mile head start at 5 miles per hour, chased at 15 miles per hour, is caught in $5 \\div 10 = \\frac{1}{2}$ hour."
+ },
+ {
+  "topicSlug": "act-ratios-rates-proportions-act",
+  "front": "A snail crawls 18 inches per minute. How do you convert this speed to feet per hour?",
+  "back": "Multiply by fractions equal to 1, placed so the unwanted units cancel: $\\frac{18 \\text{ in}}{1 \\text{ min}} \\times \\frac{60 \\text{ min}}{1 \\text{ hr}} \\times \\frac{1 \\text{ ft}}{12 \\text{ in}} = 90$ feet per hour. Check: a smaller unit means a bigger number."
+ },
+ {
+  "topicSlug": "act-ratios-rates-proportions-act",
+  "front": "How many square feet are in a square yard, and how many cubic feet are in a cubic yard? What is the trap?",
+  "back": "1 square yard = 9 square feet and 1 cubic yard = 27 cubic feet (1 square foot = 144 square inches): square or cube the length factor. Dividing by 3 instead of 9 or 27 is the most common wrong answer. Change inches to feet before you multiply."
+ },
+ {
+  "topicSlug": "act-ratios-rates-proportions-act",
+  "front": "Pipe A fills a tank in 12 hours and pipe B fills it in 4 hours. How long do they take together?",
+  "back": "3 hours. Turn each time into a rate and add the rates: $\\frac{1}{12} + \\frac{1}{4} = \\frac{1}{3}$ tank per hour, then flip. Rates add, times do not, and together must beat the faster pipe alone. To find one worker from a combined time, subtract the rates."
+ },
+ {
+  "topicSlug": "act-ratios-rates-proportions-act",
+  "front": "4 machines make 300 parts in 5 hours. How many parts do 6 machines make in 8 hours?",
+  "back": "720. Count the work in machine-hours: 300 parts took $4 \\times 5 = 20$ machine-hours, or 15 parts per machine-hour, and $6 \\times 8 = 48$ machine-hours make 720. For a fixed job the total stays the same, so more workers means less time."
+ },
+ {
+  "topicSlug": "act-ratios-rates-proportions-act",
+  "front": "What stays constant when $y$ varies directly with $x$, and when $y$ varies inversely with $x$?",
+  "back": "Direct, $y = kx$: the ratio $\\frac{y}{x}$ stays constant, and doubling $x$ doubles $y$. Inverse, $y = \\frac{k}{x}$: the product $xy$ stays constant, and doubling $x$ halves $y$. Find $k$ from the given pair, then substitute; never add the same amount."
+ },
+ {
+  "topicSlug": "act-ratios-rates-proportions-act",
+  "front": "$y$ varies directly with the square of $x$. What happens to $y$ when $x$ is tripled, and what if $y$ varies inversely with the square of $x$?",
+  "back": "Write exactly what the words say. $y = kx^2$ is multiplied by 9, and $y = \\frac{k}{x^2}$ is divided by 9. \"Directly with $x$ and inversely with $w$\" is $y = \\frac{kx}{w}$: find $k$ from one set of values, then substitute."
+ }
+]

@@ -1,0 +1,82 @@
+[
+ {
+  "topicSlug": "act-reading-words-in-context-act",
+  "front": "A Reading stem asks what a word 'most nearly means' as it is used in the passage. What kind of word should you expect, and what is the real question?",
+  "back": "A common word used in a less common sense (sound, host, check), almost never a rare word. The real question is what it means HERE, in this sentence, not what it usually means."
+ },
+ {
+  "topicSlug": "act-reading-words-in-context-act",
+  "front": "What are the four steps of substitute and reread on a words-in-context question?",
+  "back": "Go back and read the sentence and its neighbors. Cover the word and predict a plain word of your own. Match the prediction to a choice, then substitute that choice and reread: the sentence must still say what the passage means."
+ },
+ {
+  "topicSlug": "act-reading-words-in-context-act",
+  "front": "Rock is 'sound enough to carry a road'. The choices are noisy, solid, sensible and thorough. Why can you not answer from memory?",
+  "back": "Every choice is a real meaning of 'sound', so from memory all four look right. Only the sentence decides: rock that can carry a road is solid. Even the familiar meaning must survive being put back in the sentence."
+ },
+ {
+  "topicSlug": "act-reading-words-in-context-act",
+  "front": "'Her reply was terse: three words.' What kind of clue follows the colon, and what other signals introduce it?",
+  "back": "A restatement clue: the words after it say the same thing again, so they hand you the meaning (terse means brief). A colon, a semicolon or 'that is' signals one."
+ },
+ {
+  "topicSlug": "act-reading-words-in-context-act",
+  "front": "'Although the first act dragged, the second was brisk.' What kind of clue is 'although', and how does it give you the meaning?",
+  "back": "A contrast clue (also but, yet, unlike). The word means roughly the opposite of what it is set against: the first act dragged, so brisk means quick."
+ },
+ {
+  "topicSlug": "act-reading-words-in-context-act",
+  "front": "'Thin' describes a person in one sentence and a piece of evidence in another. Which check does this show, and what does 'thin' mean each time?",
+  "back": "Ask what kind of thing is being described. A thin person is slender; thin evidence is weak. The thing the word describes decides which sense fits."
+ },
+ {
+  "topicSlug": "act-reading-words-in-context-act",
+  "front": "A passage praises a short book as 'economical', and readers 'wanted more'. A choice says 'stingy', a sense the dictionary does list. Keep it or reject it?",
+  "back": "Reject it. 'Stingy' is negative, and the passage is praising: check the direction. A choice that points the wrong way is wrong even when it is a real meaning of the word; 'concise' fits."
+ },
+ {
+  "topicSlug": "act-reading-words-in-context-act",
+  "front": "A stem asks what a phrase such as 'the long way round' most nearly refers to. What kind of answer are you after, and where do you look?",
+  "back": "A paraphrase: a plain restatement of what the phrase stands for in this spot. Look backward at the sentences before it, say what it stands for in your own words, then pick the choice that says the same."
+ },
+ {
+  "topicSlug": "act-reading-words-in-context-act",
+  "front": "What are the two traps on a 'the phrase X most nearly refers to' question?",
+  "back": "The wrong referent: grabbing the nearest noun instead of what the phrase points back to. The dictionary sense: reading one word of the phrase literally (the 'long way round' as a road)."
+ },
+ {
+  "topicSlug": "act-reading-words-in-context-act",
+  "front": "A writer says 'the meeting was a storm'. What three steps turn a metaphor or simile into plain terms?",
+  "back": "Ask what is really being described (the meeting). Ask what quality the image lends it (a storm is loud and violent). Put the two together in plain words: the meeting was loud and angry."
+ },
+ {
+  "topicSlug": "act-reading-words-in-context-act",
+  "front": "A captain says of a bridge report that he 'had seen this weather before'. One choice says he had sailed through many storms. Why is that choice tempting, and why is it wrong?",
+  "back": "It is the literal trap: built from the image's own words, so it looks familiar. It misses what the image stands for. The right answer names the real subject: earlier bridge plans that came to nothing."
+ },
+ {
+  "topicSlug": "act-reading-words-in-context-act",
+  "front": "The same small room can be called 'cozy' or 'cramped'. What differs between the two words, and what does the ACT ask about it?",
+  "back": "The connotation: the feeling a word carries. The facts match; the attitude does not (cozy is warm, cramped is unpleasant). The ACT asks what a chosen word suggests or emphasizes."
+ },
+ {
+  "topicSlug": "act-reading-words-in-context-act",
+  "front": "What is the swap test for a question such as 'the author's use of the word X most strongly suggests'?",
+  "back": "Swap the word for a neutral one (marched becomes walked). Ask what idea was lost in the swap: that idea is the answer. Then check it against the rest of the passage."
+ },
+ {
+  "topicSlug": "act-reading-words-in-context-act",
+  "front": "A council 'processed forty residents' at a hearing. A choice says the word suggests the council kept a written record. What trap is this?",
+  "back": "Defining the word instead of saying what it adds. The question asks what the word suggests (people handled like forms, a task to get through), not a dictionary sense of it."
+ },
+ {
+  "topicSlug": "act-reading-words-in-context-act",
+  "front": "Two choices on a words-in-context question both seem close. What three tests separate them?",
+  "back": "Degree: how strong is the word (annoyed, angry, furious)? Direction: positive, negative or neutral (firm praises, stubborn blames)? Fit: what kind of thing does it describe (a reserved person is shy, a reserved seat is booked)? Test every choice, not just the first close one."
+ },
+ {
+  "topicSlug": "act-reading-words-in-context-act",
+  "front": "Mockery fades into 'guarded respect', and 'nobody praised him aloud'. Why is 'wholehearted' wrong even though it points in the right direction?",
+  "back": "It is too strong: it fails on degree. Open praise never comes, so the respect is held back, and 'cautious' fits. A choice that is too strong is as wrong as one that points the wrong way."
+ }
+]

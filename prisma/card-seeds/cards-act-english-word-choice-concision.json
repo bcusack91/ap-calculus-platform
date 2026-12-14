@@ -1,0 +1,82 @@
+[
+ {
+  "topicSlug": "act-english-word-choice-concision-act",
+  "front": "All four choices say the same thing, some in more words and some in fewer. What is being tested, and which choice wins?",
+  "back": "Concision. Pick the shortest choice that is grammatical and keeps the full meaning. Saying the idea once is the goal."
+ },
+ {
+  "topicSlug": "act-english-word-choice-concision-act",
+  "front": "'returned back', 'first began', 'an annual event each year': what error do these share, and how do you fix it?",
+  "back": "Redundancy: one word already says what the other repeats ('return' means go back, 'annual' means each year). Cut the repeat: 'returned', 'began', 'an annual event'."
+ },
+ {
+  "topicSlug": "act-english-word-choice-concision-act",
+  "front": "'The barn was built in 1902. [More than a century old, the] building still shelters forty cows.' Why is 'The' the best choice?",
+  "back": "The first sentence already gives the barn's age, so the bracketed phrase repeats it. The first copy of an idea can sit in a different sentence, so always reread the sentence before the brackets."
+ },
+ {
+  "topicSlug": "act-english-word-choice-concision-act",
+  "front": "Give the concise form of 'due to the fact that', 'in order to', 'at this point in time', 'has the ability to' and 'the reason is because'.",
+  "back": "Because, to, now, can, and 'the reason is that' ('reason' already means 'because'). A wordy phrase is not a repeat; it uses many words to do the job of one, and the short form wins when it keeps the meaning."
+ },
+ {
+  "topicSlug": "act-english-word-choice-concision-act",
+  "front": "One choice reads 'DELETE the bracketed portion.' How do you test it?",
+  "back": "Treat it as a real answer. Take the words out and reread: if the sentence is still complete and nothing the reader needs is lost, DELETE is right. If the sentence breaks or loses a fact, keep the words."
+ },
+ {
+  "topicSlug": "act-english-word-choice-concision-act",
+  "front": "When is the shortest choice wrong on a concision question, and in what order do you check the choices?",
+  "back": "When it breaks the grammar or drops meaning the sentence needs ('stays open late see patients'). Check grammar first, meaning second, length last."
+ },
+ {
+  "topicSlug": "act-english-word-choice-concision-act",
+  "front": "'The drought had a lasting [affect] on the orchards.' Affect or effect, and what is the quick test?",
+  "back": "Effect. 'Affect' is the verb (to influence); 'effect' is the noun (a result). If 'a', 'an' or 'the' fits in front, you need the noun 'effect'."
+ },
+ {
+  "topicSlug": "act-english-word-choice-concision-act",
+  "front": "'fewer' or 'less', 'number' or 'amount': how do you choose?",
+  "back": "Ask whether you could count the things one by one. Countable things take 'fewer' and 'number' (fewer cars, a number of cars); things you cannot count take 'less' and 'amount' (less traffic, an amount of traffic)."
+ },
+ {
+  "topicSlug": "act-english-word-choice-concision-act",
+  "front": "'The river is wider then the creek' and 'They could of won': what is wrong with each?",
+  "back": "'Than' completes a comparison; 'then' is about time or what comes next, so write 'wider than'. 'Could of' is never correct: write 'could have' (likewise 'should have', 'would have')."
+ },
+ {
+  "topicSlug": "act-english-word-choice-concision-act",
+  "front": "The four choices differ only in a preposition (of, to, on, for). How do you decide?",
+  "back": "No grammar rule explains it: find the word just before the brackets and ask which preposition it always takes. Capable of, aware of, interested in, rely on, focus on, insist on, an effect on, responsible for, differ from."
+ },
+ {
+  "topicSlug": "act-english-word-choice-concision-act",
+  "front": "'The lighthouse lamp [emits] a beam.' The other choices are 'expels', 'ejects' and 'evicts'. How do you choose among near-synonyms?",
+  "back": "Each word belongs with a different kind of thing: a school expels a student, a landlord evicts a tenant, light is emitted. Ask what literally does the action to what. Never change a word only because the other choices look fancier."
+ },
+ {
+  "topicSlug": "act-english-word-choice-concision-act",
+  "front": "'Over thousands of years, the river [made] a deep canyon.' The choices are 'made', 'carved', 'did' and 'chopped'. Which wins, and why?",
+  "back": "'Carved'. Vague words such as made, did, got and stuff tell the reader almost nothing, so the ACT wants the exact action. The specific word must still fit literally: rivers cut slowly, so 'chopped' is wrong."
+ },
+ {
+  "topicSlug": "act-english-word-choice-concision-act",
+  "front": "'Which choice best maintains the tone of the passage?' What are the two kinds of wrong answer?",
+  "back": "Too casual (slang such as 'super cool' or 'a total mess') and too inflated (long, stiff words for a simple idea). Match the passage, do not upgrade it: in a relaxed, funny first-person story, the stiff formal choice is the one that breaks the tone."
+ },
+ {
+  "topicSlug": "act-english-word-choice-concision-act",
+  "front": "'The coach admired how [stubborn] the players were.' Three choices have the right dictionary meaning. How do you pick?",
+  "back": "Match the feeling, not just the meaning. Find the attitude word ('admired', 'criticized', 'feared'): 'admired' calls for praise, so 'determined' beats 'stubborn', 'obstinate' and 'pigheaded', which all criticize."
+ },
+ {
+  "topicSlug": "act-english-word-choice-concision-act",
+  "front": "'Which choice most effectively combines the sentences?' What does the best answer do, and what four wrong-answer types do you check for?",
+  "back": "It says everything once in one correct sentence, folding the minor fact in beside the noun it describes ('Dr. Marwick, a soil scientist, spent...'). Reject the comma splice, the dangling opener, the wrong link (because, although) and the wordy 'and ... and' chain."
+ },
+ {
+  "topicSlug": "act-english-word-choice-concision-act",
+  "front": "The two sentences to be combined state a contrast. What must a correct combination keep?",
+  "back": "The logical link: a contrast word such as 'although' or 'but'. A short combination can still change the meaning, for example by turning a contrast into a cause with 'because' or one person into two."
+ }
+]

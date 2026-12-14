@@ -1,0 +1,82 @@
+[
+ {
+  "topicSlug": "act-english-punctuation-marks-act",
+  "front": "\"Although the trail was steep; the view was worth it.\" What test shows the semicolon is wrong?",
+  "back": "Swap the semicolon for a period. A semicolon needs a complete sentence on both sides, and \"Although the trail was steep\" cannot stand alone. Use a comma there instead."
+ },
+ {
+  "topicSlug": "act-english-punctuation-marks-act",
+  "front": "\"However\" or \"therefore\" sits in the bracketed part. How do you choose between \"X; however,\" and \"X, however,\"?",
+  "back": "Cover the word. If two complete sentences remain, use a semicolon before it and a comma after, because \"however\" is not a joining word. If only one sentence remains, the word is an interruption and takes a comma on each side."
+ },
+ {
+  "topicSlug": "act-english-punctuation-marks-act",
+  "front": "\"The kit holds: a wrench, a file, and a level.\" What test shows the colon is wrong?",
+  "back": "Put a period where the colon is. \"The kit holds.\" is unfinished, and the words before a colon must be a complete sentence. What comes after a colon can be a list, a phrase or a sentence."
+ },
+ {
+  "topicSlug": "act-english-punctuation-marks-act",
+  "front": "\"The winners are: Ana and Raj\" and \"herbs, including: basil and mint.\" After which words can a colon never come?",
+  "back": "A verb, a preposition, \"such as\" or \"including.\" These words lead straight into what follows, so the correct choice usually has no mark there at all, not even a comma."
+ },
+ {
+  "topicSlug": "act-english-punctuation-marks-act",
+  "front": "A complete sentence comes before the mark and a list with no verb comes after it. Semicolon or colon?",
+  "back": "Colon. A semicolon needs a complete sentence on both sides. A colon needs one only before it, and after it can come a list, an explanation or another sentence."
+ },
+ {
+  "topicSlug": "act-english-punctuation-marks-act",
+  "front": "\"Both sister's recipe's won ribbons.\" How do you decide which noun gets an apostrophe?",
+  "back": "Ask of each noun on its own: does it own the next thing? The sisters own the recipes, so \"sisters'\" takes the apostrophe. \"Recipes\" is followed by the verb \"won,\" owns nothing, and stays a plain plural."
+ },
+ {
+  "topicSlug": "act-english-punctuation-marks-act",
+  "front": "The maps belong to several pilots, and the coats belong to several children. How is each owner written?",
+  "back": "Write the plural first, then show ownership. A plural ending in s takes only an apostrophe: \"the pilots' maps.\" A plural without s takes 's: \"the children's coats,\" \"the women's team.\""
+ },
+ {
+  "topicSlug": "act-english-punctuation-marks-act",
+  "front": "The choices are \"farmer's,\" \"farmers\" and \"farmers'.\" Where do you look to tell how many owners there are?",
+  "back": "Look for number clues: \"each\" and \"every\" mean one owner at a time, while \"two\" and \"both\" mean several. A later word that refers back to the owner, such as \"its\" for one or \"their\" for several, also settles it, even when it comes after the blank."
+ },
+ {
+  "topicSlug": "act-english-punctuation-marks-act",
+  "front": "\"The owl turned it's head.\" How do you choose between \"its\" and \"it's\"?",
+  "back": "The expand test: read \"it's\" as \"it is\" or \"it has.\" \"Turned it is head\" makes no sense, so write \"its.\" Pronouns never use an apostrophe to show ownership; in a pronoun it always marks a contraction."
+ },
+ {
+  "topicSlug": "act-english-punctuation-marks-act",
+  "front": "\"The guide, who's led this climb forty times, went first.\" Is \"who's\" correct?",
+  "back": "Yes. \"Who's\" can mean \"who has,\" and \"who has led this climb\" makes sense. \"Whose\" shows ownership and must be followed by the thing owned, as in \"whose ropes.\" Expand every time instead of guessing."
+ },
+ {
+  "topicSlug": "act-english-punctuation-marks-act",
+  "front": "\"The geese return in March, and their usually gone by the first frost.\" Which of there, their and they're fits?",
+  "back": "\"They're,\" because the clause needs \"they are.\" \"Their\" means belongs to them and needs something owned after it; \"there\" is a place or starts \"there is\" and \"there are.\" \"Its'\" and \"their's\" are never words."
+ },
+ {
+  "topicSlug": "act-english-punctuation-marks-act",
+  "front": "Extra information in the middle of a sentence opens with a dash and closes with a comma. What rule is broken?",
+  "back": "Pairs must match: two commas, two dashes or two parentheses, never a mix. Look outside the bracketed part for the mark that opened the extra information and close it with the same mark. Lifting out the extra words must leave a complete sentence."
+ },
+ {
+  "topicSlug": "act-english-punctuation-marks-act",
+  "front": "\"The crew had one goal — reaching camp before dark.\" Why is a single dash correct here?",
+  "back": "One dash near the end of a sentence works like a colon. After a complete sentence, it introduces an explanation or a list. The words before the dash must stand alone."
+ },
+ {
+  "topicSlug": "act-english-punctuation-marks-act",
+  "front": "\"The bridge near the old mill — still carries trains.\" What is wrong with the dash?",
+  "back": "A lone dash or comma may not split a subject from its verb. No earlier mark opened anything and nothing can be lifted out, so no mark belongs there: \"The bridge near the old mill still carries trains.\""
+ },
+ {
+  "topicSlug": "act-english-punctuation-marks-act",
+  "front": "\"The children asked where the river went?\" Should it end with a question mark or a period?",
+  "back": "A period. It is an indirect question: it only reports that someone asked. In \"where the river went\" the subject comes before the verb, as in a statement; a direct question puts the verb first (\"Where did the river go?\")."
+ },
+ {
+  "topicSlug": "act-english-punctuation-marks-act",
+  "front": "\"The gates open at nine\", the guard said. What is wrong?",
+  "back": "A comma or period that ends a quotation goes inside the closing quotation mark: \"The gates open at nine,\" the guard said. Quotation marks also come in pairs, so a closing mark needs an opening one."
+ }
+]

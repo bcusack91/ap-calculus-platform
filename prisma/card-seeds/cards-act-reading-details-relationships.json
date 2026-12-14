@@ -1,0 +1,82 @@
+[
+ {
+  "topicSlug": "act-reading-details-relationships-act",
+  "front": "A stem begins 'According to the passage...'. What are the three steps of locate, then verify?",
+  "back": "Pick a search word from the stem: a name, number, date or unusual term. Find it and read the sentences around it, since the answer is often one sentence before or after. Pick only a choice you can point to words for; never answer from memory."
+ },
+ {
+  "topicSlug": "act-reading-details-relationships-act",
+  "front": "On a detail question, a choice uses real words from the passage. How can it still be wrong?",
+  "back": "It may be true but not asked: it answers a different question, such as why a tower was built when the stem asks why it closed. Or it attaches a real detail to the wrong time or the wrong person. Match the choice to the sentence that answers this stem."
+ },
+ {
+  "topicSlug": "act-reading-details-relationships-act",
+  "front": "'The passage mentions all of the following EXCEPT:' What is the method?",
+  "back": "Circle EXCEPT (or NOT), since most misses come from forgetting it. Check each choice against the text and mark it T if the passage says it and F if it does not. The answer is the single F."
+ },
+ {
+  "topicSlug": "act-reading-details-relationships-act",
+  "front": "On an EXCEPT or NOT question, a choice's key word appears in the passage. Can that choice still be the answer?",
+  "back": "Yes. The odd one out is either never mentioned or mentioned but said NOT to be so, like a stall that closed last spring or a studio the council refused to fund. Read the whole sentence around each match: mentioned is not the same as true."
+ },
+ {
+  "topicSlug": "act-reading-details-relationships-act",
+  "front": "A story is told in the past tense. What does a verb such as 'had learned' or 'had opened' signal about that event?",
+  "back": "It happened before the main action of the story. Place it earlier on your timeline than the events told with plain past verbs such as 'handed' or 'tightened'."
+ },
+ {
+  "topicSlug": "act-reading-details-relationships-act",
+  "front": "Besides 'had' verbs, which clues put events in order when a passage is not told in time order?",
+  "back": "Time phrases (years earlier, by then, the summer before) and ages and dates (when she was eight, in 1962). Find each answer choice in the passage and number the events by these clues."
+ },
+ {
+  "topicSlug": "act-reading-details-relationships-act",
+  "front": "On a 'Which event happened first?' question, why is the event in the passage's first sentence often the wrong answer?",
+  "back": "Passages often open in the present and then look back, so the first sentence is often the latest event. Number the events in the order they happened, not the order they are told."
+ },
+ {
+  "topicSlug": "act-reading-details-relationships-act",
+  "front": "Which signal words introduce a cause, and which introduce an effect?",
+  "back": "Because, since and due to are followed by the cause. So, therefore, as a result and led to are followed by the effect. Use them to keep the direction straight."
+ },
+ {
+  "topicSlug": "act-reading-details-relationships-act",
+  "front": "A passage describes a chain in which each effect becomes the next cause. The stem asks why one event in the middle happened. Which link do you pick?",
+  "back": "Sketch the chain with arrows. Answer with the link just before the event in the stem. Links that come after it are its effects, not its causes."
+ },
+ {
+  "topicSlug": "act-reading-details-relationships-act",
+  "front": "On a cause question, what is a 'reversed' choice, and what is a 'wrong cause'?",
+  "back": "A reversed choice names two things the passage does connect but swaps which came first, offering an effect as the cause. A wrong cause is an event mentioned nearby that the passage never links to the result."
+ },
+ {
+  "topicSlug": "act-reading-details-relationships-act",
+  "front": "A passage gives two explanations for an event, and the stem asks for the cause 'according to' one person. Which explanation is the answer?",
+  "back": "That person's own explanation. A view the passage reports but the person doubted or rejected is a wrong cause for this stem, even if others in the passage believed it."
+ },
+ {
+  "topicSlug": "act-reading-details-relationships-act",
+  "front": "Which signal words mark a difference between two things, and which mark a similarity?",
+  "back": "Difference: unlike, whereas, while, by contrast, however, instead. Similarity: both, like, similarly, also, each."
+ },
+ {
+  "topicSlug": "act-reading-details-relationships-act",
+  "front": "'One difference between X and Y is...' or 'X and Y are alike in that both...' What is the method?",
+  "back": "Note whether the stem wants a similarity or a difference. Sort what the passage says into two columns, one for each side. A similarity must be true of both, so a choice true of only one side is the usual trap."
+ },
+ {
+  "topicSlug": "act-reading-details-relationships-act",
+  "front": "On a difference question, what is a 'swap' choice?",
+  "back": "It gives one side's trait to the other: the passage says X planned and Y improvised, and the choice says X improvised and Y planned. A correct difference gives each side its own trait, so check both halves."
+ },
+ {
+  "topicSlug": "act-reading-details-relationships-act",
+  "front": "On a detail question, why should you distrust a choice that copies the passage's exact words?",
+  "back": "The right answer usually says the same thing in different words. Wrong answers often reuse the passage's words in a new arrangement that means something else. Pick the choice that means the same, not the one that looks the same."
+ },
+ {
+  "topicSlug": "act-reading-details-relationships-act",
+  "front": "When you check a paraphrase choice piece by piece, which pieces must match the passage?",
+  "back": "Who, did what, and how much: every piece must match. Watch small words: 'some' turned into 'all', or 'often' into 'always', no longer matches."
+ }
+]

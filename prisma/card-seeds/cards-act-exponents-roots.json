@@ -1,0 +1,82 @@
+[
+ {
+  "topicSlug": "act-exponents-roots-act",
+  "front": "For powers of the same base, when do you add, subtract, or multiply the exponents? Simplify $x^3 \\cdot x^5$, $\\frac{x^9}{x^4}$ and $(x^3)^4$.",
+  "back": "Multiplying powers adds ($x^8$), dividing subtracts ($x^5$), and a power of a power multiplies ($x^{12}$). The trap is adding in a power of a power: $(x^3)^4$ is not $x^7$. If unsure, write out a small case: $x^2 \\cdot x^3 = (xx)(xxx) = x^5$."
+ },
+ {
+  "topicSlug": "act-exponents-roots-act",
+  "front": "Simplify $(2x^3)^4$. What happens to the coefficient, and which two wrong answers should you avoid?",
+  "back": "A power outside parentheses goes to every factor inside: $2^4x^{12} = 16x^{12}$. The traps are $2x^{12}$ (the 2 left out of the power) and $8x^{12}$ (2 times 4 instead of 2 to the 4th). Number coefficients follow ordinary arithmetic."
+ },
+ {
+  "topicSlug": "act-exponents-roots-act",
+  "front": "How do you simplify $\\frac{9^5}{3^4}$, and how do you find $k$ if $(x^k)^3 \\cdot x^2 = x^{20}$ for all $x$?",
+  "back": "Make the bases match first: $9 = 3^2$, so $\\frac{3^{10}}{3^4} = 3^6$. For a missing exponent, simplify each side to one power of the same base and set the exponents equal: $3k + 2 = 20$, so $k = 6$."
+ },
+ {
+  "topicSlug": "act-exponents-roots-act",
+  "front": "What is $2^5 + 2^5$ as a single power of 2? Can $x^3 + x^5$ or $x^3 + x^3$ be combined?",
+  "back": "The exponent rules cover multiplying, not adding. $2^5 + 2^5$ is two copies of $2^5$, so it is $2 \\cdot 2^5 = 2^6$. $x^3 + x^5$ cannot be simplified, and $x^3 + x^3 = 2x^3$, not $x^6$."
+ },
+ {
+  "topicSlug": "act-exponents-roots-act",
+  "front": "What is $4^{-2}$, and how do you rewrite $\\frac{x^{-3}}{y^{-2}}$ and $5x^{-2}$ with positive exponents?",
+  "back": "A negative exponent means reciprocal, never a negative number: $4^{-2} = \\frac{1}{16}$ (and $a^0 = 1$ for nonzero $a$). A factor with a negative exponent crosses the fraction bar and its exponent turns positive: $\\frac{y^2}{x^3}$. Only that factor moves: $5x^{-2} = \\frac{5}{x^2}$, with the 5 on top."
+ },
+ {
+  "topicSlug": "act-exponents-roots-act",
+  "front": "What are $(-3)^2$ and $-3^2$, and when is a power of a negative base negative?",
+  "back": "$(-3)^2 = 9$, but $-3^2 = -9$: without parentheses the exponent belongs only to the 3, and the sign is applied afterward. A negative base gives a positive result for an even power and a negative result for an odd power, so $(-2)^3 = -8$."
+ },
+ {
+  "topicSlug": "act-exponents-roots-act",
+  "front": "Simplify $\\sqrt{72}$, and $\\sqrt{18x^6y^3}$ for positive $x$ and $y$. What do you pull out of the radical?",
+  "back": "Pull out the largest perfect-square factor: $\\sqrt{36} \\cdot \\sqrt{2} = 6\\sqrt{2}$. With variables, halve the even exponents: $\\sqrt{9x^6y^2} \\cdot \\sqrt{2y} = 3x^3y\\sqrt{2y}$. The trap is pulling out 36 itself instead of its root 6."
+ },
+ {
+  "topicSlug": "act-exponents-roots-act",
+  "front": "Simplify $\\sqrt{48} + \\sqrt{27} - \\sqrt{3}$ and $(2\\sqrt{6})(5\\sqrt{3})$. When can radicals be added, and how are they multiplied?",
+  "back": "Simplify each radical first, then add only those with the same inside: $4\\sqrt{3} + 3\\sqrt{3} - \\sqrt{3} = 6\\sqrt{3}$. To multiply, outside times outside and inside times inside: $10\\sqrt{18} = 30\\sqrt{2}$. Never split a sum: $\\sqrt{9 + 16} = 5$, not 7."
+ },
+ {
+  "topicSlug": "act-exponents-roots-act",
+  "front": "A square has sides of length $\\sqrt{12} + \\sqrt{3}$ inches. What is its area, and which two steps avoid the traps?",
+  "back": "Simplify before squaring: $\\sqrt{12} = 2\\sqrt{3}$, so the side is $3\\sqrt{3}$. Then square both parts: $(3\\sqrt{3})^2 = 9 \\cdot 3 = 27$, not 9. A calculator check also works: $5.196^2 \\approx 27$."
+ },
+ {
+  "topicSlug": "act-exponents-roots-act",
+  "front": "What does $x^{m/n}$ mean? Evaluate $27^{2/3}$ and $16^{-3/4}$.",
+  "back": "The denominator is the root and the numerator is the power: $x^{m/n} = (\\sqrt[n]{x})^m$. Take the root first: $\\sqrt[3]{27} = 3$ and $3^2 = 9$, not $27 \\cdot \\frac{2}{3} = 18$. A negative sign adds a reciprocal: $16^{-3/4} = \\frac{1}{2^3} = \\frac{1}{8}$."
+ },
+ {
+  "topicSlug": "act-exponents-roots-act",
+  "front": "For positive $x$, $\\sqrt[4]{x^3} \\cdot \\sqrt{x} = x^k$. How do you find $k$, and how do you solve $x^{2/3} = 9$?",
+  "back": "Rewrite each radical as a power and use the exponent rules: $x^{3/4} \\cdot x^{2/4} = x^{5/4}$, so $k = \\frac{5}{4}$. To undo a fractional exponent, raise both sides to its reciprocal: $x = 9^{3/2} = (\\sqrt{9})^3 = 27$."
+ },
+ {
+  "topicSlug": "act-exponents-roots-act",
+  "front": "Between which two integers is $\\sqrt{70}$, and how do you compare $3\\sqrt{5}$ with $4\\sqrt{3}$ without a calculator?",
+  "back": "Trap the number between perfect squares: $64 < 70 < 81$, so $\\sqrt{70}$ is between 8 and 9, closer to 8 (use cubes for a cube root). To compare radicals, square them: 45 against 48, so $4\\sqrt{3}$ is larger."
+ },
+ {
+  "topicSlug": "act-exponents-roots-act",
+  "front": "Write 149,600,000 and 0.00052 in scientific notation. What do you count, and what is the trap?",
+  "back": "Slide the decimal point until one nonzero digit sits in front of it and count the moves: $1.496 \\times 10^8$ and $5.2 \\times 10^{-4}$. Large numbers get a positive exponent, numbers between 0 and 1 a negative one. The trap is counting zeros: 320,000 has four zeros but is $3.2 \\times 10^5$."
+ },
+ {
+  "topicSlug": "act-exponents-roots-act",
+  "front": "Which is greater, $2 \\times 10^7$ or $9 \\times 10^6$? How do you compare numbers in scientific notation?",
+  "back": "Compare the exponents first: the larger exponent wins whatever the front numbers are, so $2 \\times 10^7$ is greater. Compare front numbers only when the exponents match. First fix any front number that is not between 1 and 10: $45 \\times 10^{-5}$ is really $4.5 \\times 10^{-4}$."
+ },
+ {
+  "topicSlug": "act-exponents-roots-act",
+  "front": "Compute $(3 \\times 10^4)(5 \\times 10^7)$ and $\\frac{8.4 \\times 10^9}{2 \\times 10^3}$ in scientific notation. What final step is easy to forget?",
+  "back": "Work the front numbers and the powers of ten separately: $15 \\times 10^{11}$ and $4.2 \\times 10^6$. Then fix the front number: $15 \\times 10^{11} = 1.5 \\times 10^{12}$ (front number down, exponent up) and $0.4 \\times 10^{-6} = 4 \\times 10^{-7}$ (front number up, exponent down). On a calculator, put each number in parentheses."
+ },
+ {
+  "topicSlug": "act-exponents-roots-act",
+  "front": "Compute $4.2 \\times 10^6 + 3 \\times 10^5$. What must be true before you add the front numbers?",
+  "back": "The powers of ten must match: $3 \\times 10^5 = 0.3 \\times 10^6$, so the sum is $4.5 \\times 10^6$, not $7.2 \\times 10^6$. The same idea handles bare powers: $10^9 - 10^7 = 100 \\times 10^7 - 1 \\times 10^7 = 99 \\times 10^7$."
+ }
+]

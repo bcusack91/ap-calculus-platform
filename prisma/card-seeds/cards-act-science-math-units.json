@@ -1,0 +1,82 @@
+[
+ {
+  "topicSlug": "act-science-math-units-act",
+  "front": "A table column reads 'Length (cm)' and the question asks about a wire 'longer than 2 m'. What do you do before you compare, and which way does the number move?",
+  "back": "Convert the question's number into the table's unit: 2 m × 100 = 200 cm. Big unit to small unit, multiply; small unit to big unit, divide (kilo 1,000, centi one hundredth, milli one thousandth, micro one millionth). Writing 2 m as 0.02 cm converts the wrong way and makes every wire look long enough."
+ },
+ {
+  "topicSlug": "act-science-math-units-act",
+  "front": "A table lists $3 \\times 10^{-4}$ m, $8 \\times 10^{-6}$ m and $1 \\times 10^{-7}$ m. Which value is largest, and what do you compare first?",
+  "back": "$3 \\times 10^{-4}$ m. Compare the exponents first: the larger exponent is the larger value, and -4 is larger than -6 or -7. Compare the front numbers only when the exponents match."
+ },
+ {
+  "topicSlug": "act-science-math-units-act",
+  "front": "An egg cell is $1 \\times 10^{-4}$ m wide and a bacterium is $2 \\times 10^{-6}$ m wide. How do you find how many times as wide the egg cell is?",
+  "back": "Divide the front numbers and subtract the exponents: 1 ÷ 2 = 0.5, and -4 - (-6) = 2, so 0.5 × $10^{2}$ = 50 times. Using only the front numbers, or only the powers of ten, gives a wrong choice."
+ },
+ {
+  "topicSlug": "act-science-math-units-act",
+  "front": "A stem asks what 412 ÷ 7.9 is 'closest to', and the answer choices are far apart. What is the fastest move, and what rounding mistake do you avoid?",
+  "back": "Round to numbers that divide cleanly, 400 ÷ 8 = 50, then pick the closest choice. Round each number to the NEAREST easy number: rounding 2.9 down to 2 changes a product by a third and can land on a different choice."
+ },
+ {
+  "topicSlug": "act-science-math-units-act",
+  "front": "A unit reads 'g/mL', and a question asks for the ratio of 12 to 6. What does 'per' tell you to do, and does the order of a ratio matter?",
+  "back": "Per means divide: grams per milliliter is grams ÷ milliliters. A ratio of A to B is A ÷ B, so order matters: 12 to 6 is 2 to 1, not 1 to 2."
+ },
+ {
+  "topicSlug": "act-science-math-units-act",
+  "front": "Four solutions list salt (g) and water (mL), each with a different amount of water. What is the fast way to find the greatest concentration, and what is the trap?",
+  "back": "Scale every row to the same amount of water, such as 100 mL, and compare the salt per 100 mL. The trap is picking the row with the most salt: it may also have the most water and the lowest concentration. 'Per', 'ratio', 'concentration' and 'rate' always need two columns."
+ },
+ {
+  "topicSlug": "act-science-math-units-act",
+  "front": "A solution has 3 g of salt per 100 mL of water. How much salt is needed for 500 mL of water, and why is adding the wrong method?",
+  "back": "15 g. 500 mL is 5 × 100 mL, so the salt is 5 × 3 g: find how many times the basis amount fits, then multiply. Going from 200 mL to 500 mL adds 300 mL of water, but the salt is multiplied by 2.5, not increased by 300."
+ },
+ {
+  "topicSlug": "act-science-math-units-act",
+  "front": "20 g of salt is stirred into 80 g of water. What percent of the mixture is salt, and what counts as the whole?",
+  "back": "20%. Percent = part ÷ whole × 100, and the whole is everything: 20 + 80 = 100 g of mixture. Dividing by the water alone gives the wrong answer of 25%."
+ },
+ {
+  "topicSlug": "act-science-math-units-act",
+  "front": "The number of seeds that sprouted rose from 30 to 42. What is the percent change, and which value goes on the bottom?",
+  "back": "40%. Percent change = (new - old) ÷ old × 100 = 12 ÷ 30 = 40%. Always divide by the starting value: dividing by the ending value (12 ÷ 42, about 29%) is the usual trap choice."
+ },
+ {
+  "topicSlug": "act-science-math-units-act",
+  "front": "Three trials total 108 seeds sprouted, and a fourth trial brings the average to 38. How do you find the number in the fourth trial?",
+  "back": "Work backward with sum = average × number of values: the four trials total 38 × 4 = 152. The fourth trial is 152 - 108 = 44. Average (mean) = sum ÷ number of values."
+ },
+ {
+  "topicSlug": "act-science-math-units-act",
+  "front": "In Group A, 30 of 40 seeds sprouted; in Group B, 42 of 60 sprouted. Which group had the higher sprouting rate, and what is the trap?",
+  "back": "Group A: 75% against 70%. When the groups are different sizes, compare percents, not counts. Group B has the bigger count only because it started with more seeds."
+ },
+ {
+  "topicSlug": "act-science-math-units-act",
+  "front": "A distance (m) against time (s) graph is a straight line from (6, 20) to (10, 50). How do you find the speed, and what is its unit?",
+  "back": "Slope = change in y ÷ change in x = (50 - 20) ÷ (10 - 6) = 30 ÷ 4 = 7.5 m/s, the y-axis unit per x-axis unit. Dividing a single point (50 ÷ 10) works only when the line starts at (0, 0). A flat line has a rate of zero; a falling line has a negative slope."
+ },
+ {
+  "topicSlug": "act-science-math-units-act",
+  "front": "A cyclist rides at 5 m/s for 4 s, stops for 2 s, then rides at 7.5 m/s for 4 s. What is the average speed for the whole trip, and why is the mean of the three rates wrong?",
+  "back": "5 m/s: total distance ÷ total time = 50 m ÷ 10 s. The mean of 5, 0 and 7.5 is about 4.2 m/s, which is wrong because the pieces last different lengths of time. Likewise, the biggest change is not always the biggest rate: divide each change by its own time."
+ },
+ {
+  "topicSlug": "act-science-math-units-act",
+  "front": "A passage gives $KE = \\frac{1}{2}mv^{2}$, with $m$ in kg and $v$ in m/s. What is the energy of a 4 kg cart at 3 m/s, and what are the three common slips?",
+  "back": "Square the speed first: $3^{2}$ = 9, then ½ × 4 × 9 = 18 J. The slips are skipping the exponent, squaring the whole product instead of the one letter, and using a value in the wrong unit, such as grams when the formula calls for kilograms."
+ },
+ {
+  "topicSlug": "act-science-math-units-act",
+  "front": "A passage gives $V = IR$. A 12 V battery drives a current of 0.5 A. How do you find the resistance $R$?",
+  "back": "Put in what you know, then divide: 12 = 0.5 × R, so R = 12 ÷ 0.5 = 24 Ω. Dividing by 0.5 is the same as doubling."
+ },
+ {
+  "topicSlug": "act-science-math-units-act",
+  "front": "In $KE = \\frac{1}{2}mv^{2}$, the mass doubles in one trial and the speed doubles in another. By what factor does the energy change each time?",
+  "back": "Doubling the mass doubles the energy. Doubling the speed multiplies the energy by $2^{2}$ = 4, because the speed is squared. A quantity on the bottom of a fraction works the opposite way: in $D = \\frac{m}{V}$, doubling V halves D."
+ }
+]

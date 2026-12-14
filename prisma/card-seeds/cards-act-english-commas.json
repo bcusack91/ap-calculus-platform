@@ -1,0 +1,82 @@
+[
+ {
+  "topicSlug": "act-english-commas-act",
+  "front": "Every choice keeps the same words and only the commas move. How do you pick the answer?",
+  "back": "Name the job of each comma: opener, list, adjectives that swap, or a pair around extra information. A comma with no job is wrong. Do not answer by ear or by where you would pause."
+ },
+ {
+  "topicSlug": "act-english-commas-act",
+  "front": "Where does the comma go after an opener such as 'After a long climb' or 'When the bell rang'?",
+  "back": "Find the main clause's subject and verb. The one comma goes at the end of the whole opener, just before that subject, never partway through. The same clause placed last usually takes no comma."
+ },
+ {
+  "topicSlug": "act-english-commas-act",
+  "front": "'The crew patched the roof, replaced two windows, and, painted the porch.' Where is the error?",
+  "back": "The comma after 'and.' In a list of three or more, a comma follows every item except the last, including the one before 'and.' No comma ever follows 'and' or the last item."
+ },
+ {
+  "topicSlug": "act-english-commas-act",
+  "front": "'The hiker packed a map, and a compass.' Does the comma before 'and' belong?",
+  "back": "No. Two items joined by 'and' are a pair, not a list, and a pair takes no comma. Count the items before you add list commas."
+ },
+ {
+  "topicSlug": "act-english-commas-act",
+  "front": "What test decides whether two adjectives before a noun take a comma between them?",
+  "back": "The swap test: reverse them or put 'and' between them. If it still works ('a narrow, quiet street'), use a comma; if not ('a bright red scarf'), use none. No comma ever goes between the last adjective and the noun."
+ },
+ {
+  "topicSlug": "act-english-commas-act",
+  "front": "'two old stone bridges': how many commas, and why?",
+  "back": "None. Words for number, age, color and material almost never swap with the other adjectives, so they fail the swap test and take no comma."
+ },
+ {
+  "topicSlug": "act-english-commas-act",
+  "front": "'The Rialto, which opened in 1931, still shows films.' What test proves the two commas are right?",
+  "back": "The lift-out test. Cover the words between the commas: 'The Rialto still shows films' is still complete with the same basic meaning, so the clause is extra information and takes a comma before and after."
+ },
+ {
+  "topicSlug": "act-english-commas-act",
+  "front": "Extra information comes at the very end of a sentence. How many commas does it need?",
+  "back": "One, before it. The period closes the pair: 'We toured the Rialto, the oldest theater in town.'"
+ },
+ {
+  "topicSlug": "act-english-commas-act",
+  "front": "The choices move commas around a describing phrase in the middle of a sentence. Which wrong answer does the ACT offer most often?",
+  "back": "The one-comma choice. Count the commas: extra information takes two and essential information takes none. A single comma opens a pair that never closes or closes one that never opened."
+ },
+ {
+  "topicSlug": "act-english-commas-act",
+  "front": "'The trail that follows the creek is closed.' Why are there no commas around 'that follows the creek'?",
+  "back": "It tells which trail, so it is essential: lift it out and the sentence goes vague. Essential information takes no commas, and a comma never goes before 'that.' Length does not matter."
+ },
+ {
+  "topicSlug": "act-english-commas-act",
+  "front": "'the poet Mira Castellan' has no commas, but 'the festival's founder, Mira Castellan,' has two. Why?",
+  "back": "'The poet' could be many people, so the name is essential: no commas. 'The festival's founder' already points to one person, so the name is extra: two commas. A title right before a name ('Mayor Dana Whitlock') takes none."
+ },
+ {
+  "topicSlug": "act-english-commas-act",
+  "front": "'The trees along the river, lose their leaves early.' What is wrong, and how do you check a long subject?",
+  "back": "A single comma may not split a subject from its verb, or a verb from its object ('explained, that' is wrong too). Find the verb and ask 'who or what?'; the whole answer is the subject. A pair of commas around extra information is still fine."
+ },
+ {
+  "topicSlug": "act-english-commas-act",
+  "front": "One choice has no commas and the others put a comma in different places. What do you do first?",
+  "back": "Test the no-comma choice first; on the ACT it is very often right. For each comma in the other choices, name its rule (opener, list of three, adjectives that swap, pair around extra information). No rule, no comma."
+ },
+ {
+  "topicSlug": "act-english-commas-act",
+  "front": "'a basket, of apples' and 'fruits such as, plums': what rule does each break?",
+  "back": "No comma goes before a prepositional phrase that follows the word it describes ('a bowl of soup', 'the bridge over the canal'), and none right after the preposition. No comma ever follows 'such as' or 'including.'"
+ },
+ {
+  "topicSlug": "act-english-commas-act",
+  "front": "'The shop was small, but, it was always busy.' Which comma must go?",
+  "back": "The one after 'but.' A comma never follows and, but, or, so, because or although on its own. The comma before 'but' can stay."
+ },
+ {
+  "topicSlug": "act-english-commas-act",
+  "front": "'The crew sealed the cracks, and repainted the deck.' Does the comma before 'and' belong?",
+  "back": "No. 'The crew' is the only subject, with two verbs, so 'and' joins a pair. When 'and' or 'but' joins two words, two phrases or two verbs with the same subject, no comma goes before it."
+ }
+]

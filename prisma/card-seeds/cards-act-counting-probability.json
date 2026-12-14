@@ -1,0 +1,82 @@
+[
+ {
+  "topicSlug": "act-counting-probability-act",
+  "front": "A locker code is 2 letters from A through E (repeats allowed) followed by 2 different digits. How many codes are possible, and how do you count them?",
+  "back": "2,250. Draw a slot for each choice and multiply: $5 \\times 5 \\times 10 \\times 9$; \"may repeat\" keeps a slot full, and \"different\" drops each later slot by one. Adding the slots (29) is the trap, and $n$ on-off switches give $2^n$ settings."
+ },
+ {
+  "topicSlug": "act-counting-probability-act",
+  "front": "Five runners are assigned to 5 lanes, and Maya must take one of the two outside lanes. How many lineups are possible, and which slot do you fill first?",
+  "back": "48. Fill the restricted slot first: Maya has 2 choices, then the other four runners fill the remaining lanes in $4! = 24$ ways, so $2 \\times 24 = 48$. Arranging all $n$ different objects in a row gives $n!$ orders, so $5! = 120$ ignores Maya's rule."
+ },
+ {
+  "topicSlug": "act-counting-probability-act",
+  "front": "How many 3-digit codes that use the digits 1 through 5, with repeats allowed, have at least one repeated digit?",
+  "back": "65. At least one = total minus none: $5 \\times 5 \\times 5 = 125$ codes in all, $5 \\times 4 \\times 3 = 60$ with no repeat, and $125 - 60 = 65$. The same move works for groups: all groups minus the groups with none."
+ },
+ {
+  "topicSlug": "act-counting-probability-act",
+  "front": "Choosing a president and a treasurer from a club, or choosing a 2-person committee from it: which is a permutation, which is a combination, and what test decides?",
+  "back": "Ask whether swapping two chosen people gives a different result. President and treasurer: yes, so order matters (a permutation, use slots). A committee, a team or a set of toppings: no, so it is a combination."
+ },
+ {
+  "topicSlug": "act-counting-probability-act",
+  "front": "A coach picks 3 of 10 players to carry equipment. How many groups are possible, and why is the answer not $10 \\times 9 \\times 8$?",
+  "back": "120. Ordered picks give $10 \\times 9 \\times 8 = 720$, but each group of 3 was counted $3! = 6$ times, so $720 \\div 6 = 120$ (10 nCr 3). Choose-2 questions such as handshakes divide by 2: 7 people make $\\frac{7 \\times 6}{2} = 21$ handshakes."
+ },
+ {
+  "topicSlug": "act-counting-probability-act",
+  "front": "A panel needs 2 of 4 teachers and 3 of 6 students. How many panels are possible?",
+  "back": "120. Count each group, then multiply: $\\frac{4 \\times 3}{2} = 6$ teacher pairs and $\\frac{6 \\times 5 \\times 4}{6} = 20$ student groups, so $6 \\times 20 = 120$. Adding $6 + 20 = 26$ is the trap: the panel needs teachers and students."
+ },
+ {
+  "topicSlug": "act-counting-probability-act",
+  "front": "A jar holds 6 red, 9 blue, and 5 yellow chips. One chip is drawn at random. What is the probability that it is not blue, and what rule gives a shortcut?",
+  "back": "$\\frac{11}{20}$. Probability is favorable over total when outcomes are equally likely, and 11 of the 20 chips are not blue. The complement rule gives the same: $P(\\text{not } A) = 1 - P(A) = 1 - \\frac{9}{20}$."
+ },
+ {
+  "topicSlug": "act-counting-probability-act",
+  "front": "Two fair dice are rolled. What is the probability that the sum is 5, and what counting mistake must you avoid?",
+  "back": "$\\frac{4}{36} = \\frac{1}{9}$. Two dice give $6 \\times 6 = 36$ equally likely outcomes, and a sum of 5 comes from (1,4), (2,3), (3,2) and (4,1). Count (1,4) and (4,1) as different outcomes; the 11 possible sums are not equally likely."
+ },
+ {
+  "topicSlug": "act-counting-probability-act",
+  "front": "An integer from 1 to 20 is chosen at random. What is the probability that it is a multiple of 2 or a multiple of 5?",
+  "back": "$\\frac{3}{5}$. Use $P(A \\text{ or } B) = P(A) + P(B) - P(A \\text{ and } B)$: $\\frac{10 + 4 - 2}{20} = \\frac{12}{20}$, since 10 and 20 are in both. In a Venn diagram fill the overlap first; \"neither\" is the total minus (A + B - both)."
+ },
+ {
+  "topicSlug": "act-counting-probability-act",
+  "front": "A bag holds 3 green and 7 white tiles, and two tiles are drawn. What is the probability that both are green with replacement, and without replacement?",
+  "back": "With replacement the draws are independent, so multiply: $\\frac{3}{10} \\times \\frac{3}{10} = \\frac{9}{100}$. Without replacement, update both counts for the second draw: $\\frac{3}{10} \\times \\frac{2}{9} = \\frac{1}{15}$. \"Two are chosen\" means without replacement."
+ },
+ {
+  "topicSlug": "act-counting-probability-act",
+  "front": "Two tiles are drawn without replacement from a bag of 3 green and 7 white tiles. What is the probability that exactly one is green?",
+  "back": "$\\frac{7}{15}$. There are two orders, so add the cases: green then white is $\\frac{3}{10} \\times \\frac{7}{9} = \\frac{21}{90}$, white then green is $\\frac{7}{10} \\times \\frac{3}{9} = \\frac{21}{90}$, and the total is $\\frac{42}{90}$. Stopping at $\\frac{21}{90}$ counts only one order."
+ },
+ {
+  "topicSlug": "act-counting-probability-act",
+  "front": "A player makes 80% of their free throws, and the shots are independent. What is the probability that the player makes at least one of 3 shots?",
+  "back": "0.992. At least one = 1 minus none: missing all three is $0.2 \\times 0.2 \\times 0.2 = 0.008$, and $1 - 0.008 = 0.992$. Adding $0.8 + 0.8 + 0.8 = 2.4$ gives a probability above 1, which is impossible."
+ },
+ {
+  "topicSlug": "act-counting-probability-act",
+  "front": "In a two-way table, 48 students ride the bus, 18 of them are in Grade 10, and Grade 10 has 50 students. A bus rider is chosen at random. What is the probability that the student is in Grade 10?",
+  "back": "$\\frac{18}{48} = \\frac{3}{8}$. The denominator is the group you are choosing from, and \"a bus rider is chosen\" shrinks it to the 48 bus riders. $\\frac{18}{50}$ reverses the condition; to compare groups, compare rates, not counts."
+ },
+ {
+  "topicSlug": "act-counting-probability-act",
+  "front": "At a clinic, 40% of the patients are children; 50% of the children and 25% of the adults got a flu shot. A patient who got a shot is chosen at random. What is the probability that the patient is a child?",
+  "back": "$\\frac{4}{7}$. Build a table from 100 patients: 40 children and 60 adults, so $0.5 \\times 40 = 20$ children and $0.25 \\times 60 = 15$ adults got shots, and $\\frac{20}{35} = \\frac{4}{7}$. 50% answers the reverse question."
+ },
+ {
+  "topicSlug": "act-counting-probability-act",
+  "front": "A team scores 0, 1, 2 or 3 goals with probabilities 0.2, 0.4, $p$ and 0.1. What is the expected number of goals?",
+  "back": "1.3. Find $p = 1 - 0.7 = 0.3$, then multiply each value by its probability and add: $0(0.2) + 1(0.4) + 2(0.3) + 3(0.1) = 1.3$, not the plain average 1.5. For a game, subtract the cost from the expected winnings; in $n$ tries with success chance $p$, expect $np$ successes."
+ },
+ {
+  "topicSlug": "act-counting-probability-act",
+  "front": "A circular target has a radius of 10 inches and a bullseye of radius 2 inches with the same center. What is the probability that a dart landing at a random point on the target hits the bullseye?",
+  "back": "$\\frac{1}{25}$. Probability = target area over whole area: $\\frac{\\pi(2)^2}{\\pi(10)^2} = \\frac{4}{100}$. $\\frac{2}{10}$ compares radii, but area grows with the square; on a segment use lengths, and for a ring subtract the inner circle."
+ }
+]

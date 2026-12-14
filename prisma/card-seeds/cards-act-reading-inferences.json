@@ -1,0 +1,82 @@
+[
+ {
+  "topicSlug": "act-reading-inferences-act",
+  "front": "A stem reads 'It can reasonably be inferred that...'. How far beyond the passage's words may the right answer go?",
+  "back": "One short step. An inference is a conclusion the passage does not state but clearly supports. A choice that needs a chain of guesses to reach has gone too far."
+ },
+ {
+  "topicSlug": "act-reading-inferences-act",
+  "front": "In the prove-it test, what sentence do you finish for each inference choice, and what must fill the blank?",
+  "back": "'I know this because the passage says ___.' The blank must hold actual words from the passage. If you cannot fill it, cross the choice out."
+ },
+ {
+  "topicSlug": "act-reading-inferences-act",
+  "front": "A passage mentions a dusty trophy case and, separately, that the newest championship banner is dated 1987. How do inference answers usually get built?",
+  "back": "By joining two clues. Neither detail alone says the team has not won in years; together they prove it. Expect the right answer to combine two pieces of the passage."
+ },
+ {
+  "topicSlug": "act-reading-inferences-act",
+  "front": "An inference choice would very likely be true in real life (a new bridge could bring tourists), but no sentence in the passage points to it. Keep it or cross it out?",
+  "back": "Cross it out. 'Could be true' is not the standard; the passage must support it. A sensible choice with no supporting words is the outside-the-text trap."
+ },
+ {
+  "topicSlug": "act-reading-inferences-act",
+  "front": "Two inference choices point the same way, but one says 'every' and the other says 'many'. A trend held in five of six years. Which wording wins, and why?",
+  "back": "The modest one: the right answer is the most modest statement the passage fully supports. Strong words (all, every, none, never, only, causes, proves) need equally strong evidence, and five of six years supports 'generally', never 'every year'."
+ },
+ {
+  "topicSlug": "act-reading-inferences-act",
+  "front": "What are the three kinds of wrong answer on an inference question?",
+  "back": "Too strong: right direction, but it claims more than the evidence gives. Outside the text: sensible, but no words support it. Reversed: the opposite of what the clues show."
+ },
+ {
+  "topicSlug": "act-reading-inferences-act",
+  "front": "A study finds two things together (frogs did better at ponds beside unmowed fields), and the scientist names another possible reason. What may the supported answer say?",
+  "back": "That the two were linked, not that one caused the other. 'Causes' is too strong, especially when the passage itself offers a second explanation."
+ },
+ {
+  "topicSlug": "act-reading-inferences-act",
+  "front": "A narrative question asks what a character feels. What do you do before reading the answer choices?",
+  "back": "Collect the clues (what the character does and says), then name the ONE feeling that explains all of them. Then look for the choice that matches that feeling."
+ },
+ {
+  "topicSlug": "act-reading-inferences-act",
+  "front": "A character says the recital 'didn't matter' but practices the same bars before six and cannot eat breakfast. Which do you trust, the words or the actions?",
+  "back": "The actions. When a character's words and actions disagree, the actions show the real feeling. A choice that takes the words at face value is reversed."
+ },
+ {
+  "topicSlug": "act-reading-inferences-act",
+  "front": "A man goes pale while reading a letter. What may you infer, and what is the tempting wrong answer?",
+  "back": "Only that the letter troubled him: stop at the feeling. The trap adds a second step, such as what the letter said or what he will do next, which the clues do not show."
+ },
+ {
+  "topicSlug": "act-reading-inferences-act",
+  "front": "A stem asks why a character most likely does something ('in order to...'). Where in the passage do you look for the motive?",
+  "back": "Find the action, then read just before it (what the character knows or wants) and just after it (what the action leads to). The right motive fits both."
+ },
+ {
+  "topicSlug": "act-reading-inferences-act",
+  "front": "A shopkeeper who 'could find any bolt in the dark' keeps asking his grandson where things are, and by March the boy knows the whole store. Why is 'his memory is failing' the trap?",
+  "back": "It is the first reason the action alone suggests, but the sentences around it rule it out: his memory is excellent, and the result is that the boy learns the store. The motive is teaching him."
+ },
+ {
+  "topicSlug": "act-reading-inferences-act",
+  "front": "A stem asks what a scientist's conclusion 'depends on the assumption that...'. What question do you ask to find the assumption?",
+  "back": "Find the evidence and the conclusion, then ask: what must be true for THIS evidence to lead to THIS conclusion? The assumption is the unstated link the person takes for granted."
+ },
+ {
+  "topicSlug": "act-reading-inferences-act",
+  "front": "How do you test whether an answer choice is the assumption an argument needs?",
+  "back": "Deny it. If the choice were false and the conclusion falls apart, it is the assumption. If the conclusion still stands, it is not; such choices are often stronger than the argument needs."
+ },
+ {
+  "topicSlug": "act-reading-inferences-act",
+  "front": "A stem says 'Based on the passage, X can best be described as...'. What must the right answer do with the details?",
+  "back": "Cover every detail the passage gives about X and claim nothing beyond them. Gather the details, say what they have in common in your own words, then match a choice."
+ },
+ {
+  "topicSlug": "act-reading-inferences-act",
+  "front": "A description of a person or pattern fits the passage's most vivid detail but clashes with two other details. Is it the generalization?",
+  "back": "No. One detail is not a pattern. The tempting wrong answer is built on the most striking detail; check that your answer fits every detail, including any exception the passage mentions."
+ }
+]

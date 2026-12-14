@@ -1,0 +1,82 @@
+[
+ {
+  "topicSlug": "act-quadratics-polynomials-act",
+  "front": "Simplify $(5x^2 - 2x + 3) - (2x^2 - 6x + 4)$. What is the trap?",
+  "back": "$3x^2 + 4x - 1$. The minus sign reaches every term in the second parentheses: $-2x^2 + 6x - 4$. Changing only the first sign gives $3x^2 - 8x + 7$, which will be among the choices."
+ },
+ {
+  "topicSlug": "act-quadratics-polynomials-act",
+  "front": "Multiply $(3x - 2)(x + 5)$. How do you multiply a binomial by a longer polynomial such as $(x + 2)(x^2 - 3x + 4)$?",
+  "back": "FOIL: $3x^2 + 15x - 2x - 10 = 3x^2 + 13x - 10$. For a longer product, multiply every term of the first by every term of the second, then combine like terms: $x^3 - x^2 - 2x + 8$."
+ },
+ {
+  "topicSlug": "act-quadratics-polynomials-act",
+  "front": "Expand $(2x - 3)^2$. What is the trap, and how can you check an 'equivalent expression' choice fast?",
+  "back": "$4x^2 - 12x + 9$, from $(a - b)^2 = a^2 - 2ab + b^2$. Writing $4x^2 + 9$ drops the middle term, and a squared binomial always has one. To check, plug in $x = 2$: the original and the right choice both give 1."
+ },
+ {
+  "topicSlug": "act-quadratics-polynomials-act",
+  "front": "Factor $2x^3 - 18x$ completely. In what order do you look for factors?",
+  "back": "Common factor first: $2x(x^2 - 9)$. Two terms: a difference of squares, $a^2 - b^2 = (a + b)(a - b)$, so $2x(x + 3)(x - 3)$. Three terms: a trinomial. Stopping at $2x(x^2 - 9)$ is not complete, and a sum of squares such as $x^2 + 25$ does not factor."
+ },
+ {
+  "topicSlug": "act-quadratics-polynomials-act",
+  "front": "Factor $x^2 - 3x - 28$. How do the signs of $b$ and $c$ tell you the signs of the two numbers?",
+  "back": "Find two numbers that multiply to $c$ and add to $b$: $-7$ and $4$, so $(x - 7)(x + 4)$. If $c$ is positive, both numbers take the sign of $b$. If $c$ is negative, the signs differ and the larger number takes the sign of $b$."
+ },
+ {
+  "topicSlug": "act-quadratics-polynomials-act",
+  "front": "How do you factor $2x^2 + 7x + 3$, where the first coefficient is not 1?",
+  "back": "Multiply $a \\cdot c = 6$ and find two numbers that multiply to 6 and add to 7: 6 and 1. Split the middle and group: $2x^2 + 6x + x + 3 = 2x(x + 3) + 1(x + 3) = (2x + 1)(x + 3)$. On the test, multiplying out the choices is often faster."
+ },
+ {
+  "topicSlug": "act-quadratics-polynomials-act",
+  "front": "Solve $x^2 + 2x = 35$ by factoring. What two traps does the method guard against?",
+  "back": "Get zero on one side first: $x^2 + 2x - 35 = 0$, so $(x + 7)(x - 5) = 0$ and $x = -7$ or $x = 5$. Factoring $x(x + 2) = 35$ tells you nothing about $x$. And the solutions have the opposite signs from the numbers in the factors."
+ },
+ {
+  "topicSlug": "act-quadratics-polynomials-act",
+  "front": "Solve $(x - 2)^2 = 49$. What does the square root method need that students forget?",
+  "back": "Both roots: $x - 2 = 7$ or $x - 2 = -7$, so $x = 9$ or $x = -5$. Use it when there is no lone $x$ term: isolate the square, then take plus and minus the root, as in $3x^2 - 75 = 0$, which gives $x = \\pm 5$."
+ },
+ {
+  "topicSlug": "act-quadratics-polynomials-act",
+  "front": "Use the quadratic formula on $x^2 - 6x + 2 = 0$. What are the two traps?",
+  "back": "$x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a} = \\frac{6 \\pm \\sqrt{28}}{2} = 3 \\pm \\sqrt{7}$. With $b = -6$, $-b$ is positive 6. The whole top is divided by $2a$, so both the 6 and the $2\\sqrt{7}$ are halved."
+ },
+ {
+  "topicSlug": "act-quadratics-polynomials-act",
+  "front": "What does the discriminant $b^2 - 4ac$ tell you, and for what $k$ does $x^2 - 10x + k = 0$ have exactly one real solution?",
+  "back": "Positive: 2 real solutions (the graph crosses the $x$-axis twice). Zero: 1 (it touches once). Negative: none (it never meets the axis). One solution means $100 - 4k = 0$, so $k = 25$."
+ },
+ {
+  "topicSlug": "act-quadratics-polynomials-act",
+  "front": "Without solving, what are the sum and the product of the solutions of $2x^2 - 9x + 4 = 0$?",
+  "back": "For $ax^2 + bx + c = 0$ the solutions add to $-\\frac{b}{a}$ and multiply to $\\frac{c}{a}$. Here the sum is $\\frac{9}{2}$ and the product is 2. If one solution is 4, the other is $2 \\div 4 = \\frac{1}{2}$."
+ },
+ {
+  "topicSlug": "act-quadratics-polynomials-act",
+  "front": "What is the vertex of $y = 2x^2 - 12x + 7$, and how do you read the vertex of $y = (x + 4)^2 - 9$?",
+  "back": "Standard form: $x = -\\frac{b}{2a} = 3$ and $y = 18 - 36 + 7 = -11$, so $(3, -11)$, and the minimum value is $-11$, not 3. Vertex form $y = a(x - h)^2 + k$ has vertex $(h, k)$, and the sign of $h$ flips: $(-4, -9)$."
+ },
+ {
+  "topicSlug": "act-quadratics-polynomials-act",
+  "front": "Where is the axis of symmetry of $y = (x - 1)(x - 7)$? If a parabola with axis $x = 4$ passes through $(1, 6)$, what other point must it pass through?",
+  "back": "The axis is halfway between the zeros: $x = \\frac{1 + 7}{2} = 4$. Points at the same height are mirror images across the axis: $(1, 6)$ is 3 units to the left, so $(7, 6)$, 3 units to the right, is on it too."
+ },
+ {
+  "topicSlug": "act-quadratics-polynomials-act",
+  "front": "A ball's height in feet is $h = -16t^2 + 64t + 5$ after $t$ seconds. How do you find its starting height, its maximum height, and when it lands?",
+  "back": "Starting height: put in $t = 0$, so 5 feet. Maximum: the vertex, $t = -\\frac{64}{2(-16)} = 2$, so $h = 69$ feet. Lands: set $h = 0$ and keep the positive $t$. The trap is answering 2, the time, when the question asks for the height."
+ },
+ {
+  "topicSlug": "act-quadratics-polynomials-act",
+  "front": "What are the zeros of $y = x(x - 4)(2x + 3)$, and which quadratic has zeros $-2$ and $5$?",
+  "back": "Set each factor to zero: $0$, $4$ and $-\\frac{3}{2}$. Do not skip the lone $x$. A zero $c$, a factor $(x - c)$ and an $x$-intercept $(c, 0)$ say the same thing, so zeros $-2$ and $5$ give $(x + 2)(x - 5) = x^2 - 3x - 10$."
+ },
+ {
+  "topicSlug": "act-quadratics-polynomials-act",
+  "front": "If $(x - 3)$ is a factor of $x^2 + kx - 12$, what is $k$? What is the remainder when $x^3 - 2x + 5$ is divided by $(x - 2)$?",
+  "back": "Dividing $P(x)$ by $(x - c)$ leaves remainder $P(c)$, and a factor leaves 0. So $9 + 3k - 12 = 0$ gives $k = 1$, and $P(2) = 8 - 4 + 5 = 9$. Trap: the factor $(x - 3)$ goes with $x = 3$, not $-3$."
+ }
+]

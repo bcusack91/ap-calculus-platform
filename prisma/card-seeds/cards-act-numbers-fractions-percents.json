@@ -1,0 +1,82 @@
+[
+ {
+  "topicSlug": "act-numbers-fractions-percents-act",
+  "front": "How do you test whether a number such as 91 is prime, and what is the only even prime?",
+  "back": "Divide by the primes up to its square root: for 91 try 2, 3, 5 and 7, and $91 = 7 \\times 13$, so it is not prime. 1 is not prime, and 2 is the only even prime, so two primes with an odd sum must include 2: $21 = 2 + 19$."
+ },
+ {
+  "topicSlug": "act-numbers-fractions-percents-act",
+  "front": "With $24 = 2^3 \\times 3$ and $60 = 2^2 \\times 3 \\times 5$, what are the GCF and the LCM, and which one does an equal-groups problem want?",
+  "back": "GCF: shared primes, lowest powers, $2^2 \\times 3 = 12$. LCM: every prime, highest powers, $2^3 \\times 3 \\times 5 = 120$. Equal groups that use everything want the GCF; events that repeat until they happen together want the LCM."
+ },
+ {
+  "topicSlug": "act-numbers-fractions-percents-act",
+  "front": "How many positive integers less than 100 are multiples of both 6 and 8?",
+  "back": "4. Every common multiple is a multiple of the LCM, 24, so count 24, 48, 72 and 96. The trap is using $6 \\times 8 = 48$, which finds only 48 and 96."
+ },
+ {
+  "topicSlug": "act-numbers-fractions-percents-act",
+  "front": "If $n$ is odd, which of $n^2$, $3n$, $n + 4$ and $7n + 1$ must be even?",
+  "back": "Only $7n + 1$: odd × odd is odd, and odd + 1 is even. Even ± even and odd ± odd are even, and any integer times an even number is even. If a rule slips, test small numbers such as 2 and 3."
+ },
+ {
+  "topicSlug": "act-numbers-fractions-percents-act",
+  "front": "What is $30 - 18 \\div 3 \\times 2 + 4$, and what is the order-of-operations trap?",
+  "back": "22. Multiplication and division go together, left to right: $18 \\div 3 = 6$, then $6 \\times 2 = 12$, and $30 - 12 + 4 = 22$. Doing $3 \\times 2$ first gives the wrong answer 31."
+ },
+ {
+  "topicSlug": "act-numbers-fractions-percents-act",
+  "front": "What does $|a - b|$ mean on a number line, and which numbers are 5 units from $-2$?",
+  "back": "$|a - b|$ is the distance between $a$ and $b$, so it is never negative. From $-2$, move 5 each way: 3 and $-7$. Simplify inside the bars first: $|3 - 10| = 7$, not 13."
+ },
+ {
+  "topicSlug": "act-numbers-fractions-percents-act",
+  "front": "How do you add $\\frac{5}{6} + \\frac{3}{8}$, and how do you subtract mixed numbers such as $3\\frac{1}{4} - 1\\frac{2}{3}$?",
+  "back": "Use a common denominator and scale each numerator: $\\frac{20}{24} + \\frac{9}{24} = \\frac{29}{24}$. Change mixed numbers to improper fractions first: $\\frac{39}{12} - \\frac{20}{12} = \\frac{19}{12} = 1\\frac{7}{12}$. Never add straight across: $\\frac{1}{2} + \\frac{1}{3}$ is $\\frac{5}{6}$, not $\\frac{2}{5}$."
+ },
+ {
+  "topicSlug": "act-numbers-fractions-percents-act",
+  "front": "A ribbon $5\\frac{1}{4}$ yards long is cut into pieces $\\frac{3}{8}$ yard long. Which operation finds the number of pieces, and how is it done?",
+  "back": "\"How many fit\" means divide, and dividing means multiplying by the reciprocal: $\\frac{21}{4} \\times \\frac{8}{3} = 14$ pieces. Change mixed numbers to improper fractions before you multiply or divide."
+ },
+ {
+  "topicSlug": "act-numbers-fractions-percents-act",
+  "front": "Dev reads $\\frac{2}{5}$ of a book, then $\\frac{1}{3}$ of the remaining pages, and 80 pages are left. How long is the book?",
+  "back": "200 pages. $\\frac{3}{5}$ remains, then $\\frac{2}{3}$ of that: $\\frac{3}{5} \\times \\frac{2}{3} = \\frac{2}{5}$ of the book is 80 pages, and $80 \\div \\frac{2}{5} = 200$. The trap is adding $\\frac{2}{5} + \\frac{1}{3}$: the second fraction is of the remainder, not the whole."
+ },
+ {
+  "topicSlug": "act-numbers-fractions-percents-act",
+  "front": "Order $\\frac{4}{7}$, $0.56$, $\\frac{5}{9}$ and $0.6$ from least to greatest. What is the reliable method?",
+  "back": "Turn each into a decimal to the same number of places: 0.571, 0.560, 0.556 and 0.600. The order is $\\frac{5}{9}$, $0.56$, $\\frac{4}{7}$, $0.6$. More digits does not mean larger: $0.56 < 0.60$."
+ },
+ {
+  "topicSlug": "act-numbers-fractions-percents-act",
+  "front": "$\\frac{1}{7} = 0.142857142857...$, with the block 142857 repeating. What is the 20th digit after the decimal point?",
+  "back": "4. The block has 6 digits and $20 \\div 6 = 3$ remainder 2, so take the 2nd digit of the block. The remainder, not the quotient, gives the position; a remainder of 0 means the last digit of the block."
+ },
+ {
+  "topicSlug": "act-numbers-fractions-percents-act",
+  "front": "Translate \"42 is 30% of what number?\" into an equation. What is the number, and what is the trap?",
+  "back": "\"Is\" means equals, \"of\" means times, \"what\" is the unknown: $42 = 0.30x$, so $x = 140$. The whole follows \"of\", so it must be larger than the part here; $42 \\times 0.30 = 12.6$ is the trap. Letters work the same way: if 20% of $a$ equals 50% of $b$, then $a = 2.5b$."
+ },
+ {
+  "topicSlug": "act-numbers-fractions-percents-act",
+  "front": "An 80-dollar coat is 25% off, and a 6% tax is charged on the sale price. What is the total, and how do percent changes made one after another combine?",
+  "back": "Use one multiplier per change: adding $p\\%$ multiplies by $1 + \\frac{p}{100}$, taking off $p\\%$ by $1 - \\frac{p}{100}$. $80 \\times 0.75 \\times 1.06 = 63.60$ dollars. Successive percents multiply, never add: 30% off then 10% off is $0.70 \\times 0.90 = 0.63$, which is 37% off, not 40%."
+ },
+ {
+  "topicSlug": "act-numbers-fractions-percents-act",
+  "front": "A club has 200 members, and 70% are students. 20% of the students and 50% of the other members ran a race. What percent of all members ran?",
+  "back": "29%. Find the counts: $0.20 \\times 140 = 28$ students and $0.50 \\times 60 = 30$ others ran, which is 58 of 200. Adding the percents (70%) or averaging them (35%) fails because the groups differ in size."
+ },
+ {
+  "topicSlug": "act-numbers-fractions-percents-act",
+  "front": "A price rises from 60 dollars to 75 dollars, then falls back to 60 dollars. What are the two percent changes, and why do they differ?",
+  "back": "Divide the change by the original value: $\\frac{15}{60} = 25\\%$ up, then $\\frac{15}{75} = 20\\%$ down. The base changed, so the percent changed: if $x$ is 25% greater than $y$, then $y$ is 20% less than $x$."
+ },
+ {
+  "topicSlug": "act-numbers-fractions-percents-act",
+  "front": "After a 15% discount, a bike costs 340 dollars. What was the original price, and what is the trap?",
+  "back": "400 dollars. The sale price is 85% of the original: $0.85x = 340$, so $x = 340 \\div 0.85 = 400$. Adding 15% of 340 to get 391 is the trap: the discount was 15% of the original, so undo it by dividing by the multiplier."
+ }
+]

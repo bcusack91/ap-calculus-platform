@@ -1,0 +1,82 @@
+[
+ {
+  "topicSlug": "act-science-conflicting-viewpoints-act",
+  "front": "On a data passage you go straight to the questions. What do you do first on a Conflicting Viewpoints passage, and what do you write?",
+  "back": "Read the whole passage first. The introduction holds the facts every view accepts. After each view, write a map of about five words: its cause and one thing it expects."
+ },
+ {
+  "topicSlug": "act-science-conflicting-viewpoints-act",
+  "front": "'According to Scientist 2...' One choice is exactly what Scientist 1 says. Why is it so tempting, and how do you avoid it?",
+  "back": "A correct statement of the other view is the most common wrong answer: it really is in the passage. Answer only from the paragraph the stem names, checked against that view's map."
+ },
+ {
+  "topicSlug": "act-science-conflicting-viewpoints-act",
+  "front": "A view says something you learned in science class is false. A question asks what that view says. Which answer do you pick?",
+  "back": "The one that matches the view's paragraph, even if it sounds wrong to you. The questions ask what each view says, never which view is true, and the textbook answer is the second most common trap."
+ },
+ {
+  "topicSlug": "act-science-conflicting-viewpoints-act",
+  "front": "'Scientist 1 and Scientist 2 would most likely agree that...' Where does the right answer usually come from?",
+  "back": "From something both paragraphs say or need: the observation in the introduction that both are explaining, or a shared step that both views pass through after starting from different causes."
+ },
+ {
+  "topicSlug": "act-science-conflicting-viewpoints-act",
+  "front": "On an agreement question, a choice is stated clearly by Scientist 1 and never mentioned by Scientist 2. Does it count?",
+  "back": "No. That is partial agreement, the trap on these questions. Demand a clear yes from both views: something one view says and the other is silent on is not agreement."
+ },
+ {
+  "topicSlug": "act-science-conflicting-viewpoints-act",
+  "front": "'The two scientists differ most clearly about whether...' Where do you look?",
+  "back": "At the line of your maps where the entries do not match, which is nearly always the cause. A point both views accept, including anything in the introduction, cannot be where they differ."
+ },
+ {
+  "topicSlug": "act-science-conflicting-viewpoints-act",
+  "front": "A new finding is about something a view never mentions. Does it weaken that view?",
+  "back": "No. Only a contradiction of what the view claims or expects weakens it. A finding the view says nothing about leaves it untouched, and if no view mentions it, the finding is irrelevant."
+ },
+ {
+  "topicSlug": "act-science-conflicting-viewpoints-act",
+  "front": "The choices are 'supports 1 and weakens 2', 'supports 2 and weakens 1', 'supports both' and 'irrelevant to both'. How do you decide?",
+  "back": "Take the views one at a time: did this view expect the result, expect the opposite, or say nothing? A finding that is just the shared observation fits every view, so it favors none."
+ },
+ {
+  "topicSlug": "act-science-conflicting-viewpoints-act",
+  "front": "'Which finding would support Scientist 1's view but not Scientist 2's view?' What two tests must the right finding pass?",
+  "back": "Scientist 1 expects it, and Scientist 2 cannot explain it. The trap is stopping after the first test: many wrong choices support Scientist 1 but fit Scientist 2 just as well."
+ },
+ {
+  "topicSlug": "act-science-conflicting-viewpoints-act",
+  "front": "On a 'supports X but not Y' question, what three kinds of wrong choice keep appearing?",
+  "back": "The shared observation (fits both, so it separates nothing), a finding that supports Y (the views swapped), and a finding that no view mentions."
+ },
+ {
+  "topicSlug": "act-science-conflicting-viewpoints-act",
+  "front": "Three students give views. 'This result is consistent with the explanations of which students?' How do you work it?",
+  "back": "Test the result against each view in turn and mark yes or no. Only a contradiction earns a no, so a view that says nothing against the result stays in the answer."
+ },
+ {
+  "topicSlug": "act-science-conflicting-viewpoints-act",
+  "front": "'Based on Scientist 2's explanation, if X were done, the result would most likely be...' What are the three steps?",
+  "back": "Find Scientist 2's cause. Ask whether X makes it stronger, weaker, removed or unchanged. The effect moves the same way, and an unchanged cause means no change."
+ },
+ {
+  "topicSlug": "act-science-conflicting-viewpoints-act",
+  "front": "'Which explanation of this result is most consistent with Scientist 2's view?' How do you choose, and what is the trap?",
+  "back": "Choose the explanation that uses Scientist 2's cause and nobody else's. The trap is an explanation built on the other view's cause, which is usually among the choices, or on a cause no view mentions."
+ },
+ {
+  "topicSlug": "act-science-conflicting-viewpoints-act",
+  "front": "'Scientist 2's view depends on the assumption that...' How do you test each choice?",
+  "back": "Deny it: if the view falls apart, the view assumed it. A fact the passage states is not an assumption, the other view's claim is not either, and a statement the view can do without is not needed."
+ },
+ {
+  "topicSlug": "act-science-conflicting-viewpoints-act",
+  "front": "'Does this finding support Scientist 1's view?' with two Yes and two No choices. What are the two steps?",
+  "back": "Decide yes or no from your map, which removes two choices. Then pick the reason that is what Scientist 1 says and bears on the finding. The wrong Yes usually borrows the other view's reason."
+ },
+ {
+  "topicSlug": "act-science-conflicting-viewpoints-act",
+  "front": "How long do you read a Conflicting Viewpoints passage, and which of its questions do you answer first?",
+  "back": "Read it for about two minutes before answering. Do the questions about one view first and the questions that compare views last."
+ }
+]

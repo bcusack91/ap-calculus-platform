@@ -1,0 +1,82 @@
+[
+ {
+  "topicSlug": "act-english-sentence-structure-act",
+  "front": "What three things must a group of words have to be a complete sentence (an independent clause)?",
+  "back": "A subject (who or what), a main verb that goes with that subject, and a complete thought that does not leave you waiting. A fragment fails at least one of the three but is punctuated as a sentence."
+ },
+ {
+  "topicSlug": "act-english-sentence-structure-act",
+  "front": "'The ferry leaving at noon.' and 'To carry forty cars.' Why is neither one a sentence?",
+  "back": "An -ing word with no helper is not a main verb, and neither is to + verb. Neither group has a main verb, so both are fragments. Fix: 'The ferry leaves at noon.'"
+ },
+ {
+  "topicSlug": "act-english-sentence-structure-act",
+  "front": "The choices differ only in the mark at one spot: 'spring. Covering', 'spring; covering', 'spring, covering'. How do you decide?",
+  "back": "Test each side. A period and a semicolon each need a complete sentence on both sides. 'Covering every railing' has no subject and no main verb, so it attaches to the sentence with a comma."
+ },
+ {
+  "topicSlug": "act-english-sentence-structure-act",
+  "front": "'The river froze.' is a sentence. Why is 'When the river froze.' not, and how is it fixed?",
+  "back": "'When' makes the clause dependent: it leaves you waiting. So do because, although, since, while, if, unless, after, before, until, who, which and that. Attach it to an independent clause: 'When the river froze, the mill stopped.'"
+ },
+ {
+  "topicSlug": "act-english-sentence-structure-act",
+  "front": "'The old mill that stands beside the river, grinding corn.' The choices swap verb forms (grinding, which grinds, grinds). What check finds the error?",
+  "back": "The cross-out check: cross out every who, which or that clause and anything between a pair of commas; what is left must be a sentence. 'Stands' belongs to 'that', so the mill has no verb; 'river grinds' fixes it. A long sentence can still be a fragment."
+ },
+ {
+  "topicSlug": "act-english-sentence-structure-act",
+  "front": "'The bell rang the hall filled.' and 'The bell rang, the hall filled.' Name each error.",
+  "back": "The first is a run-on: two independent clauses with nothing between them. The second is a comma splice: two independent clauses with only a comma. A splice often sounds fine aloud, so test with the rule, not your ear."
+ },
+ {
+  "topicSlug": "act-english-sentence-structure-act",
+  "front": "What are the four legal ways to join two independent clauses?",
+  "back": "A period; a semicolon; a comma plus a FANBOYS word (for, and, nor, but, or, yet, so); or making one clause dependent ('When the bell rang, the hall filled')."
+ },
+ {
+  "topicSlug": "act-english-sentence-structure-act",
+  "front": "'The pools are shallow, they warm quickly.' Why is this error easy to miss?",
+  "back": "It is a comma splice whose second clause starts with a pronoun. A pronoun such as it, they or this is a full subject, so 'they warm quickly' is a complete sentence and a comma alone cannot join it."
+ },
+ {
+  "topicSlug": "act-english-sentence-structure-act",
+  "front": "'Dana tuned the guitar, and began to play.' Does the comma before 'and' belong?",
+  "back": "No. Cover the conjunction: 'began to play' has no subject of its own, so 'and' joins two verbs and takes no comma. The comma goes in only when a new subject and its verb follow ('Dana tuned the guitar, and the band began')."
+ },
+ {
+  "topicSlug": "act-english-sentence-structure-act",
+  "front": "'The trail was steep, however the view was worth it.' What is wrong, and where does the semicolon go?",
+  "back": "'However' is not a FANBOYS word (nor are therefore, then, instead, consequently, moreover), so the comma makes a splice. Put the semicolon where the first sentence ends: 'steep; however, the view' or 'steep; the view, however, was worth it.'"
+ },
+ {
+  "topicSlug": "act-english-sentence-structure-act",
+  "front": "'Because the road flooded, the bus was late.' has a comma, but 'The bus was late because the road flooded.' has none. What is the rule?",
+  "back": "A dependent clause that comes first takes a comma after it; one that comes last usually takes no comma. Never put a period or a semicolon after an opener: it is not a complete sentence, and a stronger mark never repairs a fragment."
+ },
+ {
+  "topicSlug": "act-english-sentence-structure-act",
+  "front": "'Although the road flooded, but the bus arrived on time.' What is wrong?",
+  "back": "It has two connectors, 'although' and 'but', so no clause is left to stand alone. Two clauses need exactly one connector: drop 'but'."
+ },
+ {
+  "topicSlug": "act-english-sentence-structure-act",
+  "front": "'The orchard has forty trees, most of them are pears.' Name two ways to fix this splice by changing words.",
+  "back": "'Most of which are pears': 'which' makes the second half dependent. 'Most of them planted in 1950': with no main verb it is a phrase. Either can follow a comma, but after a period both are fragments."
+ },
+ {
+  "topicSlug": "act-english-sentence-structure-act",
+  "front": "Only the connecting word changes across the choices (and, so, because, even though). How do you choose?",
+  "back": "It is a logic question. Cover the connector, read both clauses, and name the relationship: cause or result, contrast, condition or time. Pick the connector that says so, then check the sentence is still complete."
+ },
+ {
+  "topicSlug": "act-english-sentence-structure-act",
+  "front": "'Because' and 'so' both signal cause. Which introduces the cause and which the result?",
+  "back": "'Because' introduces the cause; 'so' introduces the result. 'The field flooded, so the game was cancelled' and 'The game was cancelled because the field flooded.' Swap them and the cancelled game floods the field."
+ },
+ {
+  "topicSlug": "act-english-sentence-structure-act",
+  "front": "'The lights stayed on; although the game had ended.' The connector means the right thing. Why is it still wrong?",
+  "back": "Nothing after the semicolon can stand alone, and a semicolon needs a complete sentence on each side. It becomes correct when a full sentence follows: 'The lights stayed on; although the game had ended, nobody switched them off.'"
+ }
+]

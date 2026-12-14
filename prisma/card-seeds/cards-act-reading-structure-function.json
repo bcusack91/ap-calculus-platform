@@ -1,0 +1,82 @@
+[
+ {
+  "topicSlug": "act-reading-structure-function-act",
+  "front": "As you finish each paragraph of a passage, what goes in your passage map, and what should you leave out?",
+  "back": "The paragraph's job in three to six words, starting with a job verb: introduces, gives an example, complicates, concludes. Note the job ('problem appears'), not the facts ('spring, three summers')."
+ },
+ {
+  "topicSlug": "act-reading-structure-function-act",
+  "front": "A 'best described as moving from' choice gets the first two paragraphs right, then puts the last two in the wrong order. Keep or reject?",
+  "back": "Reject. Check every link in the chain, in order, against your map. One link that is missing, added or out of order sinks the whole choice."
+ },
+ {
+  "topicSlug": "act-reading-structure-function-act",
+  "front": "Which organization patterns do these signals mark: 'first, then, finally' and 'shortage, answered, as a result'?",
+  "back": "'First, then, finally' marks chronological: events or steps in time order. 'Shortage, answered, as a result' marks problem-solution: a difficulty, then a response and its outcome."
+ },
+ {
+  "topicSlug": "act-reading-structure-function-act",
+  "front": "Which organization patterns do these signals mark: 'for example, consider, in one study' and 'while, whereas, both, unlike'?",
+  "back": "'For example, consider, in one study' marks claim-evidence: a point, then support for it. 'While, whereas, both, unlike' marks compare-contrast: two things set side by side."
+ },
+ {
+  "topicSlug": "act-reading-structure-function-act",
+  "front": "A passage that argues one claim mentions three dates along the way. Is it organized chronologically?",
+  "back": "Not unless time order holds the passage together. One sentence or a few dates do not set the pattern: choose the pattern that fits MOST of the sentences."
+ },
+ {
+  "topicSlug": "act-reading-structure-function-act",
+  "front": "'The main function of the second paragraph is to...' What should the right answer look like?",
+  "back": "A job verb plus a short description of what the paragraph does for the passage ('offers a case that undercuts the assumption'). A choice that only repeats the paragraph's facts does not name its job."
+ },
+ {
+  "topicSlug": "act-reading-structure-function-act",
+  "front": "You are unsure what a paragraph does for the passage. How does the deletion test find its job?",
+  "back": "Imagine the paragraph gone and ask what the reader would lose: the setup, the example, the outcome. That loss is the paragraph's function."
+ },
+ {
+  "topicSlug": "act-reading-structure-function-act",
+  "front": "On a paragraph-function question, how does the neighbor test work?",
+  "back": "Reread the end of the paragraph before and the start of the paragraph after. A function is a relationship to what surrounds it, so name what this paragraph does to its neighbors."
+ },
+ {
+  "topicSlug": "act-reading-structure-function-act",
+  "front": "On a paragraph-function question, a choice is a true statement about the passage. Why is it still the most common wrong answer?",
+  "back": "It is a correct statement about a DIFFERENT paragraph. Check that the choice describes the paragraph named in the stem, not its neighbor."
+ },
+ {
+  "topicSlug": "act-reading-structure-function-act",
+  "front": "'The third sentence mainly serves to...' How much of the passage do you reread, and what is the usual trap?",
+  "back": "Read one sentence before and one after, then name the job this sentence does between them. The usual trap is a choice that is true of the passage but describes the next sentence."
+ },
+ {
+  "topicSlug": "act-reading-structure-function-act",
+  "front": "A sentence opens 'Most people think...' and the next begins 'In fact'. Later, a short sentence begins 'Yet'. What job does each of these two sentences do?",
+  "back": "The 'Most people think' sentence sets up a view the passage will correct. The short 'Yet' sentence pivots: it turns the passage in a new direction, such as from a thing's plain look to its importance."
+ },
+ {
+  "topicSlug": "act-reading-structure-function-act",
+  "front": "One sentence begins 'It is true that...'. Another is a question that the rest of the passage answers. What job does each do?",
+  "back": "'It is true that...' concedes: it grants a point before the author goes on to their own. The question poses a puzzle that the rest of the passage resolves; it is not the conclusion."
+ },
+ {
+  "topicSlug": "act-reading-structure-function-act",
+  "front": "'The passage shifts from...' How do you find the shift and build the answer?",
+  "back": "Find the pivot word (but, yet, however, still, in fact) or the sentence where the subject changes. Name what comes before and what comes after in a few words each. The answer reads 'from [before] to [after]', such as from a general statement to a specific case."
+ },
+ {
+  "topicSlug": "act-reading-structure-function-act",
+  "front": "A shift choice names two real parts of the passage, but in the opposite order. Keep or reject?",
+  "back": "Reject. A shift answer has two halves, and both must be right, in the right order. The reversed choice is a classic trap because every piece of it comes from the passage."
+ },
+ {
+  "topicSlug": "act-reading-structure-function-act",
+  "front": "In a narrative, what do 'had stood', 'now' and 'would later' each signal about time?",
+  "back": "'Had' plus a verb steps back to an earlier time. 'Now' or 'today' returns to the main time, and 'would later' or 'years afterward' looks ahead. Mark each map note NOW or THEN."
+ },
+ {
+  "topicSlug": "act-reading-structure-function-act",
+  "front": "A story opens on a porch today, recalls a childhood summer, then returns to the porch. Why is 'events told in the order they occurred' wrong?",
+  "back": "The order told is not the order lived: the memory is far older than the opening scene. The structure is present, then memory, then present again. Informational passages do this too, opening with today and going back to explain it."
+ }
+]
